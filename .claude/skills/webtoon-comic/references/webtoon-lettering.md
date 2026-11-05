@@ -1,0 +1,31 @@
+# Webtoon pacing and lettering
+
+## Pacing (adapting prose to panels)
+- **One beat per panel.** One action, one reaction or one line of dialogue that changes something. If a paragraph has three verbs, it may need three panels.
+- A typical prose chapter of 2–4k words becomes 25–45 panels. Dialogue-heavy chapters need more panels, not bigger balloons.
+- **Open every scene with a wide establishing shot.** This fixes the location, interior or exterior, time and lighting before any close-ups.
+- **Vary the shots**: wide → medium → close → reaction. Don't put three close-ups of the same face in a row unless that's the point.
+- **Use silent panels for weight.** An empty panel after a reveal lets the reader feel it. Webtoons scroll, and white space is a pacing tool.
+- **Mark scene breaks** with `scene_break: true`, which gives a long gutter. Use it whenever time or place jumps.
+- **Compose each scene, don't stack identical boxes** (manhwa layout, set per panel with `frame` and `gap`):
+  - action → `wide` strips with `tight` gaps, some with `tilt`; two quick beats → a pair of `half`
+  - reactions → `inset` close-ups, often with `overlap` so they sit on the panel that caused them
+  - suspense → a `pause` gap, then a `tall` reveal; a shock → `bleed`
+  - dialogue → `full` panels with headroom; never cram a conversation into `half` panels
+  - vary it: three panels of the same frame in a row reads like a slideshow
+
+## Balloons
+- **One speaker per balloon. About 25 words at most**, and fewer is better. Split longer speeches into two balloons on consecutive panels or stacked.
+- **Order from top to bottom**: whoever speaks first sits highest. The letterer enforces this inside a panel.
+- **Tails point at the mouth.** Set `to: [x, y]`. Off-panel speakers use `speaker: offpanel` (no tail) or a balloon in the gutter.
+- **Keep balloons off faces and key action.** Give panels headroom: compose shots with empty sky, wall or ceiling at the top. Put "leave empty space at the top of the frame" in `action` if needed.
+- **Balloons and captions live inside the panels** by default, and can break the border (`break: true`) to bridge two panels. Gutter placement (`pos: above` / `below`) is for an off-panel voice or overflow, not the norm.
+- **Pick the balloon by type**:
+  - `thought`: cloud with a trail of bubbles; the character's internal voice
+  - `whisper`: dashed outline
+  - `shout`: spiky burst; use sparingly
+  - `narration`: caption box, top-left inside the panel it introduces; keep it short
+  - `sfx`: big coloured lettering placed on the art, kept to a word or two
+
+## What never goes in an image prompt
+Dialogue, captions, signs with words, sound effects. Image models garble text, and baked-in text can't be fixed. Describe a sign as "a hand-painted warning sign" and letter it as `sfx` if the words matter.

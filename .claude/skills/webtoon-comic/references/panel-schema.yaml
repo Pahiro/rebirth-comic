@@ -1,0 +1,71 @@
+# state.yaml: the continuity ledger. A change applies from its panel onwards, for
+# every later part, until another event changes it again.
+# <char>.<attr> keys change a character's look: <char>.outfit and <char>.hair replace the bible
+# field, and any other attr (injury, dirt, a cast) is added. Each change needs a new reference sheet.
+# <char>.holding / <char>.carrying are props: they go into the prompt but don't need a new sheet.
+initial:
+  power: "on"
+  time: day
+  weather: overcast
+events:
+  - at: 1/p09
+    set: {power: "off"}
+    note: Grid fails during the storm (ch 1). It never comes back unless the story says so.
+  - at: 1/p14
+    set: {time: night}
+  - at: 2/p03
+    set: {mara.injury: "white bandage wrapped around left forearm", tunde.outfit: "oversized heather-grey wool crew-neck sweater with unravelling cuffs, dark blue straight-leg jeans, dirty white canvas high-tops"}
+
+---
+# parts/part-NN.yaml: one entry per panel, in reading order.
+part: 1
+panels:
+  - id: p01
+    scene_break: false          # true = big gutter (a change of time or place)
+    frame: full                 # manhwa framing, see below. Also sets the generated image's shape
+    style_ref: false            # optional: skip the style swatch when the shot shares nothing with it (space, abstract); its content leaks in otherwise
+    pose: {mother: lying face-down and motionless on the carpet}   # optional per character; a body/unconscious pose is also called out in the head count
+    location: rooftop           # key from bible.locations, which fixes interior/exterior
+    characters: [mara]          # bible keys. Everyone visible and nobody else.
+    extras: null                # e.g. "a crowd of distant silhouettes"
+    shot: wide establishing shot, high angle
+    action: Mara crouches at the roof edge, binoculars raised toward the ruined skyline
+    lighting: flat grey overcast daylight
+    time: day                   # optional; must agree with the ledger
+    text:
+      - {type: narration, text: "Day 212 after the Fall."}
+      - {type: thought, speaker: mara, text: "Still no smoke from the east camp.", pos: top-right, to: [0.45, 0.55]}
+  - id: p02
+    location: rooftop
+    characters: [mara, tunde]
+    facing: {mara: back}        # front (default) | side | back. Back uses outfit.back, so no front print
+    shot: medium two-shot from behind Mara
+    action: Tunde climbs out of the roof hatch behind Mara, holding a dented canteen
+    lighting: flat grey overcast daylight
+    text:
+      - {type: speech, speaker: tunde, text: "You've been up here since dawn.", pos: top-right, to: [0.7, 0.4]}
+      - {type: speech, speaker: mara, text: "Someone has to be.", pos: mid-left, to: [0.3, 0.45]}
+      - {type: sfx, text: "CLANK", pos: bottom-right, angle: -8}
+
+# frame (composes the scroll for the scene; the generator draws one bare picture
+# per panel and letter.py crops it into the frame):
+#   full   full width, art's own ratio (generated portrait). The default
+#   wide   short full-width strip (generated wide). Fast action, establishing beats
+#   tall   full width, ~1.75x tall (generated tall). Reveals, falls, looking up a tree
+#   inset  ~62% width, square, alternates right/left. Reaction close-ups (eyes, hands)
+#   half   two consecutive half panels share a row. Quick back-to-back beats with
+#          little or no text; talky beats overflow them, so use full instead
+#   bleed  full width, no border. Big moments (an explosion, a turned face)
+# gap before the panel: tight | normal | pause | scene. Defaults: scene_break -> scene,
+#   tall -> pause, wide/inset/half -> tight, else normal. Use pause before a reveal.
+# overlap: 0.15 (inset) pulls it up over the previous panel
+# align: left|right (inset)   tilt: -6..6 degrees, slanted edges for action
+# focus: [x, y] crop centre as fractions   aspect: override the generated shape
+# camera / positions: see "Location maps" in SKILL.md
+#
+# text types: speech, shout (spiky), whisper (dashed), thought (cloud),
+# narration (caption box, defaults to top-left inside the panel), sfx.
+# break: true puts a top or bottom balloon/caption across the panel border.
+# pos inside the panel:  top-left top top-right, mid-left mid mid-right, bottom-left bottom bottom-right
+# pos in the white gutter: above-left above above-right, below-left below below-right
+# to: [x, y] fractions of the panel where the speaker's mouth is. The tail points there.

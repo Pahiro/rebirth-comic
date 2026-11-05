@@ -1,0 +1,4 @@
+#!/bin/sh
+# Start the comic editor: comic-editor [COMIC_DIR] [--port N]
+DIR="${1:-$PWD/comic}"; [ $# -gt 0 ] && shift
+exec python3 "$(dirname "$(readlink -f "$0")")/server.py" "$DIR" "$@"

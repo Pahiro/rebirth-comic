@@ -1,0 +1,135 @@
+---
+name: webtoon-comic
+description: Adapt prose (fanfic, short stories, chapters) into a vertical webtoon-style comic with consistent characters and continuity. Plans every panel before any art exists, locks each character's look (family members share ethnicity/skin tone), tracks world state (power outages, time of day, injuries, outfits) in a ledger, builds copy-paste prompts for an external image generator, reviews the returned images for drift, and letters the result with speech/thought balloons and narration. Use when someone wants to make a comic or webtoon from a story, plan comic panels, write image prompts for comic panels, check generated comic art for consistency, or add speech bubbles to panels.
+---
+
+# Webtoon comic pipeline
+
+The art comes from an image generator Claude can't drive (e.g. a WhatsApp AI). Claude's job is everything around it:
+- **before**: plan the panels, lock the characters, track continuity, build the prompts
+- **after**: review the returned art, then letter it
+
+Most consistency failures in AI comics come from improvised prompts: the race swaps, rooms that turn into streets, lights that come back on after a blackout. **This pipeline never lets a prompt be improvised.** Prompts are assembled by `scripts/check_script.py` from structured data.
+
+Scripts are in this skill's `scripts/` directory; run them with `python3` (they need PyYAML and Pillow). All comic data lives in a project folder the user picks (e.g. `~/Comics/<title>/`), never in the skill:
+
+```
+<comic>/
+  source/ch-NN.md        prose, one file per chapter
+  bible.yaml             style, families, characters, locations, constraints
+  refsheets.yaml         versions of each character's look; refsheets/<char>-vN.png
+  state.yaml             continuity ledger
+  parts/part-NN.yaml     panel script
+  parts/part-NN.prompts.md   generated, for pasting into the image AI
+  parts/part-NN.review.md    Claude's review of the returned art
+  panels/NN-pXX.png      art returned by the user
+  out/part-NN/           lettered strip.png + slice-NN.jpg
+```
+
+## Hard rules
+1. **Plan before generating.** Don't produce a prompt for a part until its whole panel script exists and `check_script.py` passes.
+2. **Lock strings are untouchable.** A character's look is defined once in `bible.yaml` (`heritage` via their family, `identity`, `outfit`). It changes only through a ledger event (`<char>.outfit`, `<char>.injury`) or a deliberate edit to the bible that the user agrees to.
+3. **Relatives share a heritage.** Ethnicity and skin tone go in `families.<name>.heritage` and never in `identity`. A character only overrides it with a `heritage_reason` grounded in the text (adopted, mixed parentage).
+4. **Every world-state change goes in the ledger** the moment the prose establishes it, and stays in force until the prose undoes it. Examples: the power goes out, night falls, it starts raining, someone is hurt, someone changes clothes. When in doubt, add an event.
+5. **One location equals one setting.** Interior and exterior are fixed per location. A scene that moves from the porch to the lounge uses two locations.
+6. **No text in images.** Dialogue, captions, SFX and signs are all lettered afterwards.
+7. **One art style, stated once.** `bible.style` is detailed: line art, shading, palette and proportions. It goes first in every prompt. Never put medium or style words (anime style, photorealistic, watercolour...) in a panel; the checker rejects them. Once the user approves a panel, record it as `style_reference`. If the generator accepts images, tell the user to attach that panel to every request with "match this art style exactly". During review, compare every panel against it.
+8. **Every character has a current reference sheet**, attached to each panel they appear in, and the sheet is regenerated whenever their look changes (see step 5).
+9. **Held and recurring objects are props.** Each one is defined once under `props:` with type, colour, shape, materials and wear. Characters hold them only by id, through the ledger (`<char>.holding` / `<char>.carrying`, which never triggers a new character sheet). Loose objects in a scene go in the panel's `props:`. Free-text props are rejected. Key props get `sheet: true`, which gives them an object reference sheet that is attached wherever they appear.
+10. **Recurring places have a fixed layout.** Each gets a `layout` with exact counts and positions ("exactly one window, on the wall facing the house"), and `sheet: true` for an environment sheet: a top-down plan plus three views. Changes to a place go in the ledger as `<location>.<attr>` (a door broken in, a fire), which triggers a new location sheet. Panels with two or more characters, or where position matters, get a `blocking` line saying who is where.
+11. **Fill gaps by deriving, then lock them in.** When the prose (or canon) doesn't say what someone wears or looks like, choose specific details that fit the story and record them in the bible, with a `# derived` comment. From then on they are canon for the comic. List the derived choices in your summary so the user can override them. Only when the user wants to settle something themselves, mark it `CONFIRM`: sheets with that marker wait, and a panel prompt containing it is refused.
+12. **Outfits are described down to the details**: colour, fit and material for each garment. Every print, logo, patch or badge is pinned to the side it's on (`outfit.front` / `outfit.back`). Any panel that shows a character from behind sets `facing: {<char>: back}`. Then the prompt describes the back of the outfit and leaves out the front print. Otherwise generators copy a chest print onto the back.
+13. **Lessons from earlier image generation** — the prompt builder already handles the first three:
+   - Reference sheets drag panels toward the sheet's own composition. Prompts open with `Composition: <shot>, framed exactly like this: <action>`; close, insert, POV and under-something shots drop the place sheet; tight shots state that legs and feet are out of frame.
+   - The style swatch leaks its *content* into unrelated scenes (a burning street into deep space): give such panels `style_ref: false`.
+   - A body in frame: give the character a `pose` (lying, motionless) so the head count says so. If the model still animates them or swaps roles with the living character, drop them from `characters` and describe the body under `extras`.
+   - A story detail the model keeps dropping (a platform's height, a door's position) goes in the panel's `blocking` in plain spatial words, not just the bible.
+   - If a location sheet itself got a detail wrong, crop it down to the views that are right, or reject it; the next version is drawn fresh, not from the rejected file.
+
+## Workflow
+
+### 1. Ingest the prose
+For a fanfiction.net story, the chapter URL is `https://m.fanfiction.net/s/<story>/<chapter>/`. FFN is behind a Cloudflare challenge ("Just a moment..."). In a real browser it clears by itself after a few seconds, with no input needed.
+- Headless browsers (Obscura) never clear it. Tested 2026-10-30: the page reached "Verification successful. Waiting for m.fanfiction.net to respond" and stayed there through two minutes of waiting and a reload. Don't spend time retrying.
+- Use Claude in Chrome, and tell the user that's why. Navigate to the page, then wait until the title no longer contains "Just a moment" before reading it. Fetch one chapter at a time at a normal reading pace.
+- If Chrome isn't available, ask the user to paste the chapter text.
+
+Save the clean prose to `source/ch-NN.md`. Strip the site chrome and author's notes, but keep the story text exactly.
+
+### 2. Build or extend the bible (`bible.yaml`)
+Start from `references/bible-template.yaml`. Read the whole chapter first, then fill in the bible:
+- **Characters**: everyone who appears. Use the prose, any canon the story is built on, and existing art, in that order. Where all three are silent, derive concrete details yourself and lock them in (rule 11) rather than stopping to ask. Vague descriptions are what cause drift.
+- **Families**: who is related to whom.
+- **Locations**.
+- **Style**: one art style string.
+
+For later chapters, add new entries and never rewrite existing ones silently.
+
+### 3. Update the ledger (`state.yaml`)
+Walk the chapter and record every state change, using the panel id where it happens (`at: 3/p12`). The format is shown in `references/panel-schema.yaml`. Add `constraints` to the bible for states that have visual consequences. A power-off rule is in the template.
+
+### 4. Write the panel script (`parts/part-NN.yaml`)
+Follow `references/webtoon-lettering.md` for pacing and balloons, and `references/panel-schema.yaml` for the fields. Write `action` and `lighting` as plain visual description. Say what the camera sees; don't quote anyone.
+
+**Lay the scene out as manhwa, not a slideshow.** Give each panel a `frame` (wide / tall / inset / half / full / bleed) and, where pacing needs it, a `gap`: tight wide strips for action, inset close-ups for reactions, a pause and a tall panel for reveals. The frame also sets the shape the generator draws, so pick it before writing prompts. **We compose the page; the generator never does.** Each request is one bare picture with no borders, panels or text.
+
+**Location maps and cameras.** A recurring location with blocking that matters (a yard, a small room) gets a `map` in the bible: a size in metres, `landmarks` (a point, a point with `size`, or a `line`, with `desc`, `aliases`, and `contains` for nesting) and `viewpoints` (named camera spots, with `inside` when the spot is within a landmark and `frame` for foreground framing). Small spaces set `depth_scale`. Panels there use `camera: {at, look_at, lens: tele|normal|wide, height: eye|low|high|overhead}` and `positions: {char: [x, y] | landmark}`. From these the checker computes what's in frame, left or right, and at what depth. It also lists what must NOT appear: anything behind the camera, and the structure the camera is in, so there's no treehouse in a shot from inside it. Shots from the same spot then always agree on left and right. Don't name hidden landmarks in `action`/`blocking`; the checker rejects that. `--map pXX` draws the plan with the view cone into `maps/`, so you can check a shot at a glance. Location sheets get the plan attached.
+
+### 5. Validate, then do the reference sheets, then the panel prompts
+```
+python3 scripts/check_script.py <comic> <part>              # report
+python3 scripts/check_script.py <comic> <part> --show p07   # one panel's state + prompt
+python3 scripts/check_script.py <comic> <part> --write      # sheets first, then panels
+python3 scripts/check_script.py <comic> <part> --approve mara:2 --write
+```
+Fix every ERROR by fixing the data, not by working around the checker. Read the WARNs.
+
+**Reference sheets come before any panel**, for characters, key props and recurring locations. Each distinct look of a character gets a versioned turnaround sheet in `refsheets/<char>-vN.png`, tracked in `refsheets.yaml`. A look is made up of heritage, identity, hair, outfit, plus ledger attributes such as injuries. Any change to the look, from the ledger (`mara.injury`, `mara.hair`, `mara.outfit`) or from editing the bible, makes the checker require a new version from that panel onward. While any sheet the part needs is missing or unapproved, `--write` emits `parts/part-NN.sheets.md` and holds back the panel prompts:
+- A new version is drawn **from the previous sheet**: that sheet is attached, and the prompt says "same person; only these things change: injury, hair". A successor stays on "Wait" until its predecessor is approved, so generate the sheets in rounds.
+- Review each returned sheet with the checklist's *Reference sheets* section. Then run `--approve <char>:<version>`. Never approve a sheet you haven't opened.
+- If earlier art exists that the user likes (a pilot, a commission), crop the best image of the lead into `refsheets/` and set `anchor_seed`. It is attached to the lead's first sheet so the series keeps that look. Minor characters (`sheet: false`) get only a text lock.
+- Set `style_reference` to the lead character's first sheet. That sheet is generated alone first, and every other sheet waits for it and is drawn with it attached, so all sheets share one style. Panels never get a *sheet* as a style reference, because the model would draw that character into the scene. Once the user loves a finished panel, switch `style_reference` to that panel. From then on it is attached to every panel request as well.
+
+
+Once every sheet is approved, `--write` emits `parts/part-NN.prompts.md`. Each panel lists its **Attach:** images: the sheet versions in force for every character in it, plus the style reference. Tell the user:
+- in Instinct, attach exactly those images, then paste the prompt unchanged
+- send one panel per request
+- save the result as `panels/NN-pXX.png`
+
+### 6. Review the returned art
+Work through `references/review-checklist.md`. Open each panel image and compare it with its spec and with the character's earlier approved panels. Write `parts/part-NN.review.md` with a PASS/REDO verdict for each panel. For a REDO:
+- change the structured fields
+- run `--write` again
+- give the user only the prompts that need regenerating
+
+Repeat until every panel passes or the user accepts it.
+
+### 7. Letter
+```
+python3 scripts/letter.py <comic> <part>    # --slice 0 for one long image, --size 26 for larger text
+python3 scripts/letter.py <comic> <part> --pdf --title "Story Title" --credit "Story by Author - fan comic"
+                                            # shareable PDF: cover + one page per phone slice
+                                            # --fonts animeace|komika|comicneue|system (see Fonts)
+```
+Open `out/part-NN/strip.png` with Read and check:
+- reading order
+- tails pointing at the right person
+- no balloon covering a face
+- NOTE lines about overflow
+
+Panels are cropped into their `frame` (`focus` moves the crop), and insets overlap earlier panels. To adjust, change `pos`/`to`/`frame`/`gap` in the script and run it again. Panels with no art yet render as grey placeholders, so lay out the whole part before any art exists. Deliver the slices (≤1280px tall, cut in gutters) for reading on a phone.
+
+## Fonts
+Lettering presets are bundled in `fonts/` with their licence files: `animeace` (default, Anime Ace 2.0 BB, the classic manga/manhwa translation face; free for independent and non-profit comics only), `komika` (Komika Text, free even commercially), `comicneue` (Comic Neue, OFL). All three use Bangers (OFL) for SFX. Switch to `komika` or `comicneue` if the comic is ever sold. Anime Ace lacks some symbols (·, curly quotes in some cases), so keep cover and caption text to plain ASCII punctuation.
+
+## Editor app and the Instinct handoff
+- `app/comic-editor [COMIC_DIR]` (also on PATH as `comic-editor`) starts a local editor on http://127.0.0.1:8780.
+  - **Panels**: drag balloons (this pins them with `at:`) and tails (`to:`); edit text, framing and story fields. Each change is rendered by letter.py. You can approve the art or send a redraw.
+  - **Sheets**: approve, request or redraw reference sheets.
+  - **Instinct**: requests, jobs, and the WhatsApp message to paste.
+  - **Preview & PDF**: phone-width strip, the PDF, and `part-NN.png` (the whole part as one long image, cover on top). letter.py's `--pdf` / `--png` do the same from the command line.
+- Saving rewrites only that panel's block in part-NN.yaml and keeps a `.yaml.bak`.
+- `scripts/handoff.py` is the transport: request JSON goes to Drive via rclone, and results come back into refsheets/ and panels/. It records state in COMIC/handoff.json.
+- The Drive folder defaults to `comics:Comic Handoff/<handoff_folder>` (from `bible.yaml`, falling back to `title`); set `COMIC_HANDOFF_REMOTE` (or pass `--remote`) to use another rclone remote or folder.
+- Only images the generator drew are attached to requests. Local draft art never is.
+- Freshly pulled sheets come back unapproved.

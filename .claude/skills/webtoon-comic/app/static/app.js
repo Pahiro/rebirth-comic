@@ -1,0 +1,550 @@
+// Comic editor front end. Talks to server.py; every lettering change is rendered by letter.py.
+const $ = (s, el = document) => el.querySelector(s);
+const $$ = (s, el = document) => [...el.querySelectorAll(s)];
+const h = (tag, attrs = {}, ...kids) => {
+  const el = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs)) {
+    if (k.startsWith('on')) el.addEventListener(k.slice(2), v);
+    else if (k === 'class') el.className = v;
+    else if (v === true) el.setAttribute(k, '');
+    else if (v !== false && v != null) el.setAttribute(k, v);
+  }
+  for (const kid of kids.flat()) if (kid != null && kid !== false) el.append(kid.nodeType ? kid : String(kid));
+  return el;
+};
+const api = async (path, body) => {
+  const r = await fetch(path, body === undefined ? {} : {
+    method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
+  const j = await r.json().catch(() => ({ error: `HTTP ${r.status}` }));
+  if (!r.ok || j.error) throw new Error(j.error || `HTTP ${r.status}`);
+  return j;
+};
+const clone = o => JSON.parse(JSON.stringify(o));
+const round = x => Math.round(x * 1000) / 1000;
+
+const TYPES = ['speech', 'thought', 'narration', 'shout', 'whisper', 'sfx'];
+const POSITIONS = ['top-left', 'top', 'top-right', 'mid-left', 'mid', 'mid-right', 'bottom-left', 'bottom',
+  'bottom-right', 'above-left', 'above', 'above-right', 'below-left', 'below', 'below-right'];
+const STORY_KEYS = ['shot', 'action', 'lighting', 'blocking', 'extras'];
+
+const S = {
+  part: 1, data: null, cur: null, edit: null, saved: null, sel: null, render: null,
+  renderSeq: 0, renderTimer: null, jobsSeen: new Map(),
+};
+
+// ── boot ──────────────────────────────────────────────────────────────────
+async function boot() {
+  const { parts, comic } = await api('/api/parts');
+  $('#comic-name').textContent = comic.replace(/-/g, ' ');
+  $('#part').replaceChildren(...parts.map(n => h('option', { value: n }, `Part ${n}`)));
+  try { const p = +localStorage.getItem('part'); if (parts.includes(p)) S.part = p; } catch {}
+  $('#part').value = S.part;
+  $('#part').onchange = async e => {
+    if (!confirmLeave()) { e.target.value = S.part; return; }
+    S.part = +e.target.value; try { localStorage.setItem('part', S.part); } catch {}
+    S.cur = null; await load(); };
+  $$('nav button').forEach(b => b.onclick = () => showTab(b.dataset.tab));
+  $('#pull').onclick = async () => trackJob(await api('/api/pull', { part: S.part }));
+  $('#save').onclick = save;
+  $('#revert').onclick = () => { if (S.saved) { S.edit = clone(S.saved); afterEdit(false); } };
+  $('#prev-panel').onclick = () => step(-1);
+  $('#next-panel').onclick = () => step(1);
+  $('#copy-msg').onclick = () => { navigator.clipboard.writeText($('#msg').value); toast('Copied'); };
+  $('#pv-render').onclick = renderPart;
+  $('#lightbox').onclick = () => $('#lightbox').hidden = true;
+  $('#modal').onclick = e => { if (e.target.id === 'modal') closeModal(); };
+  window.addEventListener('beforeunload', e => { if (isDirty()) e.preventDefault(); });
+  document.addEventListener('keydown', onKey);
+  await load();
+  setInterval(pollJobs, 2500);
+}
+
+function showTab(t) {
+  $$('nav button').forEach(b => b.classList.toggle('on', b.dataset.tab === t));
+  $$('.tab').forEach(s => s.classList.toggle('on', s.id === `tab-${t}`));
+}
+
+async function load() {
+  S.data = await api(`/api/state/${S.part}`);
+  for (const j of S.data.jobs) S.jobsSeen.set(j.id, j.state);
+  drawPanelList(); drawSheets(); drawRequests();
+  const pid = S.cur || S.data.panels[0]?.panel.id;
+  if (pid) openPanel(pid, true);
+}
+
+function onKey(e) {
+  const typing = /INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName);
+  if ((e.ctrlKey || e.metaKey) && e.key === 's') { e.preventDefault(); save(); }
+  else if (e.altKey && e.key === 'ArrowDown') { e.preventDefault(); step(1); }
+  else if (e.altKey && e.key === 'ArrowUp') { e.preventDefault(); step(-1); }
+  else if (e.key === 'Escape') { $('#lightbox').hidden = true; closeModal(); }
+  else if (!typing && (e.key === 'Delete' || e.key === 'Backspace') && S.sel != null) { e.preventDefault(); removeItem(S.sel); }
+}
+
+// ── panel list ────────────────────────────────────────────────────────────
+function panelEntry(pid) { return S.data.panels.find(p => p.panel.id === pid); }
+
+function stateDot(e) {
+  if (e.request && e.request.state === 'requested') return h('span', { class: 'dot wait', title: 'waiting for Instinct' });
+  if (e.status.state) return h('span', { class: `dot ${e.status.state}`, title: e.status.state });
+  return null;
+}
+
+function drawPanelList() {
+  const list = $('#panel-list');
+  list.replaceChildren();
+  for (const e of S.data.panels) {
+    const p = e.panel;
+    if (p.scene_break) list.append(h('div', { class: 'scene-sep' }));
+    list.append(h('div', { class: `p-item${p.id === S.cur ? ' on' : ''}`, 'data-id': p.id, onclick: () => openPanel(p.id) },
+      e.image ? h('img', { src: e.image, loading: 'lazy', alt: '' }) : h('div', { class: 'noimg' }),
+      h('div', { class: 'meta' },
+        h('div', { class: 'id' }, p.id, stateDot(e), e.instinct ? h('span', { class: 'tag inst', style: 'margin-left:6px' }, 'Instinct') : null),
+        h('div', { class: 'sub' }, `${p.frame || 'full'} · ${p.shot || ''}`),
+        h('div', { class: 'sub' }, (p.text || []).map(t => t.text).join(' / ') || '(silent)'))));
+  }
+}
+
+function step(d) {
+  const ids = S.data.panels.map(e => e.panel.id);
+  const i = ids.indexOf(S.cur) + d;
+  if (i >= 0 && i < ids.length) openPanel(ids[i]);
+}
+
+function isDirty() { return S.edit && JSON.stringify(S.edit) !== JSON.stringify(S.saved); }
+function confirmLeave() { return !isDirty() || confirm('Discard unsaved changes to this panel?'); }
+
+function openPanel(pid, keepEdits = false) {
+  if (pid !== S.cur && !confirmLeave()) return;
+  const e = panelEntry(pid);
+  if (!e) return;
+  const same = pid === S.cur && keepEdits && isDirty();
+  S.cur = pid;
+  S.saved = clone(e.panel);
+  if (!same) { S.edit = clone(e.panel); S.sel = null; }
+  $$('.p-item').forEach(el => el.classList.toggle('on', el.dataset.id === pid));
+  $(`.p-item[data-id="${pid}"]`)?.scrollIntoView({ block: 'nearest' });
+  afterEdit(false);
+}
+
+// ── editing ───────────────────────────────────────────────────────────────
+function afterEdit(rerender = true) {
+  $('#stage-title').textContent = `${S.cur} · ${S.edit.frame || 'full'}`;
+  $('#dirty').hidden = !isDirty();
+  drawInspector();
+  scheduleRender(rerender ? 250 : 0);
+}
+
+function setPanel(key, value) {
+  if (value === '' || value == null || value === false) delete S.edit[key]; else S.edit[key] = value;
+  afterEdit();
+}
+
+function items() { return S.edit.text || (S.edit.text = []); }
+
+function setItem(i, key, value) {
+  const t = items()[i];
+  if (value === '' || value == null || value === false) delete t[key]; else t[key] = value;
+  if (key === 'pos') delete t.at;          // picking a named position un-pins it
+  afterEdit();
+}
+
+function addItem(type) {
+  const t = { type };
+  if (['speech', 'thought', 'shout', 'whisper'].includes(type)) t.speaker = (S.edit.characters || [])[0] || 'offpanel';
+  t.text = type === 'sfx' ? 'BAM' : '…';
+  items().push(t);
+  S.sel = items().length - 1;
+  afterEdit();
+  setTimeout(() => $('#it-text')?.select(), 0);
+}
+
+function removeItem(i) {
+  items().splice(i, 1);
+  if (!items().length) delete S.edit.text;
+  S.sel = null;
+  afterEdit();
+}
+
+function moveItem(i, d) {
+  const a = items(), j = i + d;
+  if (j < 0 || j >= a.length) return;
+  [a[i], a[j]] = [a[j], a[i]];
+  S.sel = j;
+  afterEdit();
+}
+
+async function save() {
+  if (!S.edit) return;
+  try {
+    const r = await api(`/api/panel/${S.part}/${S.cur}`, S.edit);
+    panelEntry(S.cur).panel = clone(S.edit);
+    S.saved = clone(S.edit);
+    $('#dirty').hidden = true;
+    drawPanelList();
+    const probs = [...r.errors.map(x => `⛔ ${x}`), ...r.warnings.map(x => `⚠ ${x}`)];
+    toast(probs.length ? `Saved. ${probs.join(' · ')}` : 'Saved', probs.length ? 7000 : 1500);
+  } catch (e) { toast(`Not saved: ${e.message}`, 6000); }
+}
+
+// ── stage: real render + drag handles ────────────────────────────────────
+function scheduleRender(delay) {
+  clearTimeout(S.renderTimer);
+  S.renderTimer = setTimeout(doRender, delay);
+}
+
+async function doRender() {
+  const seq = ++S.renderSeq, pid = S.cur;
+  $('#stage').classList.add('busy');
+  try {
+    const r = await api(`/api/render/${S.part}/${pid}`, S.edit);
+    if (seq !== S.renderSeq) return;
+    S.render = r;
+    $('#stage-img').src = r.image;
+    $('#stage-notes').replaceChildren(...r.notes.filter(n => !n.includes('no image found')).map(n => h('div', {}, n)),
+      ...(panelEntry(pid).image ? [] : [h('div', {}, 'No art yet: the grey box stands in for it.')]));
+    drawHandles();
+  } catch (e) {
+    if (seq === S.renderSeq) $('#stage-notes').replaceChildren(h('div', { class: 'err' }, e.message));
+  } finally { if (seq === S.renderSeq) $('#stage').classList.remove('busy'); }
+}
+
+function drawHandles() {
+  const r = S.render, box = $('#handles');
+  if (!r) return;
+  const k = $('#stage').clientWidth / r.w;
+  $('#stage').style.aspectRatio = `${r.w} / ${r.h}`;
+  const [x0, y0, x1, y1] = r.rect, pw = x1 - x0, ph = y1 - y0;
+  box.replaceChildren(h('div', { class: 'h-rect', style: `left:${x0 * k}px;top:${y0 * k}px;width:${pw * k}px;height:${ph * k}px` }));
+  for (const it of r.items) {
+    const [a, b, c, d] = it.rect;
+    const el = h('div', { class: `h-item${it.i === S.sel ? ' on' : ''}`, title: 'drag to move · click to edit',
+      style: `left:${a * k}px;top:${b * k}px;width:${(c - a) * k}px;height:${(d - b) * k}px` });
+    drag(el, (dx, dy) => { el.style.transform = `translate(${dx}px,${dy}px)`; },
+      (dx, dy, moved) => {
+        if (!moved) { S.sel = it.i; drawInspector(); drawHandles(); return; }
+        const cx = (a + c) / 2 + dx / k, cy = (b + d) / 2 + dy / k;
+        const t = items()[it.i];
+        t.at = [round((cx - x0) / pw), round((cy - y0) / ph)];
+        delete t.pos;
+        S.sel = it.i;
+        afterEdit();
+      });
+    box.append(el);
+    if (it.i === S.sel) {        // corner grip: drag sideways to make the balloon wider or narrower
+      const grip = h('div', { class: 'h-grip', title: 'drag to make the balloon wider or narrower',
+        style: `left:${c * k}px;top:${d * k}px` });
+      const w0 = (c - a) * k;
+      drag(grip, dx => { el.style.width = `${Math.max(20, w0 + dx)}px`; grip.style.transform = `translate(${dx}px,0)`; },
+        (dx, dy, moved) => {
+          if (!moved) return;
+          const ratio = Math.max(20, w0 + dx) / w0;
+          items()[it.i].wrap = round(Math.max(0.1, Math.min(0.95, it.tw * ratio / it.base)));
+          afterEdit();
+        });
+      box.append(grip);
+    }
+    const kind = items()[it.i]?.type || 'speech';
+    if (['speech', 'shout', 'whisper', 'thought'].includes(kind) && items()[it.i]?.speaker !== 'offpanel') {
+      const tgt = it.target || [(a + c) / 2, d + 30];
+      const dot = h('div', { class: 'h-tail', title: 'drag to aim the tail', style: `left:${tgt[0] * k}px;top:${tgt[1] * k}px` });
+      drag(dot, (dx, dy) => { dot.style.transform = `translate(${dx}px,${dy}px)`; },
+        (dx, dy, moved) => {
+          if (!moved) return;
+          const tx = tgt[0] + dx / k, ty = tgt[1] + dy / k;
+          const clamp = v => Math.max(-0.3, Math.min(1.3, v));
+          items()[it.i].to = [round(clamp((tx - x0) / pw)), round(clamp((ty - y0) / ph))];
+          S.sel = it.i;
+          afterEdit();
+        });
+      box.append(dot);
+    }
+  }
+}
+
+function drag(el, onMove, onUp) {
+  el.addEventListener('pointerdown', e => {
+    e.preventDefault(); e.stopPropagation();
+    el.setPointerCapture(e.pointerId);
+    const sx = e.clientX, sy = e.clientY;
+    let moved = false;
+    el.classList.add('dragging');
+    const move = ev => { const dx = ev.clientX - sx, dy = ev.clientY - sy;
+      if (Math.abs(dx) + Math.abs(dy) > 3) moved = true; if (moved) onMove(dx, dy); };
+    const up = ev => { el.removeEventListener('pointermove', move); el.removeEventListener('pointerup', up);
+      el.classList.remove('dragging'); onUp(ev.clientX - sx, ev.clientY - sy, moved); };
+    el.addEventListener('pointermove', move);
+    el.addEventListener('pointerup', up);
+  });
+}
+new ResizeObserver(() => drawHandles()).observe(document.getElementById('stage'));
+
+// ── inspector ─────────────────────────────────────────────────────────────
+function field(label, input) { return h('div', {}, h('label', {}, label), input); }
+function sel(options, value, onchange, blank) {
+  const s = h('select', { onchange: e => onchange(e.target.value) },
+    blank != null ? h('option', { value: '' }, blank) : null,
+    ...options.map(o => h('option', { value: o }, o)));
+  s.value = value ?? '';
+  return s;
+}
+function num(value, onchange, attrs = {}) {
+  return h('input', { type: 'number', value: value ?? '', ...attrs,
+    onchange: e => onchange(e.target.value === '' ? null : +e.target.value) });
+}
+function txt(value, onchange, rows = 0, attrs = {}) {
+  return rows ? h('textarea', { rows, ...attrs, oninput: e => onchange(e.target.value, false), onchange: e => onchange(e.target.value, true) }, value ?? '')
+    : h('input', { value: value ?? '', ...attrs, onchange: e => onchange(e.target.value) });
+}
+
+function drawInspector() {
+  const ins = $('#inspector'), p = S.edit, e = panelEntry(S.cur);
+  if (!p) return ins.replaceChildren();
+  const focusEl = document.activeElement?.id;
+  const its = p.text || [];
+
+  // lettering list
+  const list = h('div', { class: 'items' }, its.length ? its.map((t, i) =>
+    h('div', { class: `it-row${i === S.sel ? ' on' : ''}`, onclick: () => { S.sel = i; drawInspector(); drawHandles(); } },
+      h('span', { class: 'k' }, t.type + (t.at ? ' 📌' : '')), h('span', { class: 't' }, t.text))) : h('div', { class: 'muted' }, 'Silent panel'));
+  const add = h('div', { class: 'add-row' }, TYPES.map(t => h('button', { onclick: () => addItem(t) }, `+ ${t}`)));
+
+  // selected item
+  let itemBox = null;
+  const t = its[S.sel];
+  if (t) {
+    const i = S.sel;
+    const speakers = ['offpanel', ...new Set([...(p.characters || []), ...S.data.characters])];
+    itemBox = h('div', { class: 'box' },
+      h('div', { class: 'row' },
+        field('Type', sel(TYPES, t.type, v => setItem(i, 'type', v))),
+        t.type !== 'narration' && t.type !== 'sfx' ? field('Speaker', sel(speakers, t.speaker, v => setItem(i, 'speaker', v), '—')) : null),
+      field('Text', txt(t.text, (v, done) => { t.text = v; if (done) afterEdit(); else { $('#dirty').hidden = !isDirty(); scheduleRender(500); } }, 3, { id: 'it-text' })),
+      h('div', { class: 'row' },
+        field('Text size', h('div', { class: 'btns', style: 'margin:0' },
+          h('button', { onclick: () => setItem(i, 'size', round(Math.max(0.5, (t.size || 1) / 1.15))) }, 'A−'),
+          h('span', { style: 'align-self:center;min-width:44px;text-align:center' }, `${Math.round((t.size || 1) * 100)}%`),
+          h('button', { onclick: () => setItem(i, 'size', round(Math.min(3, (t.size || 1) * 1.15))) }, 'A+'))),
+        field('Width', h('div', { class: 'btns', style: 'margin:0' },
+          h('button', { onclick: () => setItem(i, 'wrap', round(Math.max(0.1, (t.wrap || (t.type === 'narration' ? 0.62 : 0.4)) / 1.2))) }, 'Narrower'),
+          h('button', { onclick: () => setItem(i, 'wrap', round(Math.min(0.95, (t.wrap || (t.type === 'narration' ? 0.62 : 0.4)) * 1.2))) }, 'Wider')))),
+      t.size || t.wrap ? h('button', { onclick: () => { delete t.size; delete t.wrap; afterEdit(); } }, 'Reset size') : null,
+      field('Position', sel(POSITIONS, t.at ? '' : t.pos, v => setItem(i, 'pos', v), t.at ? `pinned at ${t.at.join(', ')} (dragged)` : 'automatic')),
+      t.type === 'sfx' ? h('div', { class: 'row' },
+        field('Angle°', num(t.angle, v => setItem(i, 'angle', v), { step: 1 })),
+        field('Colour', txt(t.color, v => setItem(i, 'color', v), 0, { placeholder: '#e53935' }))) : null,
+      h('label', { class: 'check' }, h('input', { type: 'checkbox', checked: !!t.break, onchange: ev => setItem(i, 'break', ev.target.checked) }),
+        'Straddle the panel border (top/bottom)'),
+      h('div', { class: 'btns' },
+        h('button', { onclick: () => moveItem(i, -1), title: 'earlier in reading order' }, '↑'),
+        h('button', { onclick: () => moveItem(i, 1), title: 'later in reading order' }, '↓'),
+        t.to ? h('button', { onclick: () => setItem(i, 'to', null) }, 'Default tail') : null,
+        t.at ? h('button', { onclick: () => setItem(i, 'at', null) }, 'Unpin') : null,
+        h('span', { class: 'spacer' }),
+        h('button', { class: 'danger', onclick: () => removeItem(i) }, 'Delete')));
+  }
+
+  // framing
+  const framing = h('div', {},
+    h('div', { class: 'row' },
+      field('Frame', sel(S.data.frames, p.frame || 'full', v => setPanel('frame', v === 'full' ? null : v))),
+      field('Gap before', sel(S.data.gaps, p.gap, v => setPanel('gap', v), 'auto'))),
+    h('div', { class: 'row' },
+      field('Crop focus X', num(p.focus?.[0], v => setPanel('focus', v == null ? null : [v, p.focus?.[1] ?? 0.5]), { step: 0.05, min: 0, max: 1, placeholder: '0.5' })),
+      field('Crop focus Y', num(p.focus?.[1], v => setPanel('focus', v == null ? null : [p.focus?.[0] ?? 0.5, v]), { step: 0.05, min: 0, max: 1, placeholder: '0.5' }))),
+    h('div', { class: 'row' },
+      field('Tilt°', num(p.tilt, v => setPanel('tilt', v), { step: 1 })),
+      field('Height ÷ width', num(p.ratio, v => setPanel('ratio', v), { step: 0.05, placeholder: 'auto' }))),
+    p.frame === 'inset' ? h('div', { class: 'row' },
+      field('Inset side', sel(['left', 'right'], p.align, v => setPanel('align', v), 'alternate')),
+      field('Overlap', num(p.overlap, v => setPanel('overlap', v), { step: 0.05, min: 0, max: 0.5 }))) : null,
+    h('label', { class: 'check' }, h('input', { type: 'checkbox', checked: !!p.scene_break, onchange: ev => setPanel('scene_break', ev.target.checked) }), 'Scene break before this panel'));
+
+  // story (changes the prompt)
+  const story = h('div', {},
+    h('p', { class: 'hint' }, 'These words go into the drawing prompt. Change them before asking Instinct to redraw.'),
+    ...STORY_KEYS.filter(k => k in p || ['shot', 'action', 'lighting'].includes(k)).map(k =>
+      field(k[0].toUpperCase() + k.slice(1), txt(p[k], (v, done) => { if (done) setPanel(k, v); }, k === 'shot' ? 1 : 3))),
+    h('div', { class: 'hint' }, `Characters: ${(p.characters || []).join(', ') || 'none'} · location: ${p.location}`));
+
+  // review + instinct
+  const req = e.request;
+  const reviewBox = h('div', {},
+    h('div', {},
+      e.instinct ? h('span', { class: 'tag inst' }, 'drawn by Instinct') : h('span', { class: 'tag' }, e.image ? 'local draft art' : 'no art yet'),
+      req ? h('span', { class: `tag ${req.state === 'requested' ? 'wait' : req.state === 'failed' ? 'bad' : ''}` },
+        `${req.id}: ${req.state === 'requested' ? 'waiting for Instinct' : req.state}`) : null,
+      e.status.state ? h('span', { class: `tag ${e.status.state === 'approved' ? 'ok' : 'bad'}` }, e.status.state) : null),
+    req?.reason ? h('div', { class: 'notes' }, h('div', { class: 'err' }, req.reason)) : null,
+    e.status.note ? h('div', { class: 'hint' }, `Note: ${e.status.note}`) : null,
+    h('div', { class: 'btns' },
+      h('button', { onclick: () => setStatus('approved') }, '✓ Approve art'),
+      h('button', { onclick: () => askRedo('panel', S.cur, e) }, e.instinct || e.status.state ? 'Redraw with Instinct…' : 'Request from Instinct…'),
+      e.status.state ? h('button', { onclick: () => setStatus(null) }, 'Clear') : null));
+
+  const versions = e.versions.length ? h('div', { class: 'versions' }, e.versions.map(v =>
+    h('div', { class: 'ver' }, h('img', { src: v.url, onclick: () => lightbox(v.url), loading: 'lazy', alt: '' }),
+      h('div', { title: v.name }, v.label), h('button', { onclick: () => restore(e.file, v.file) }, 'Use this')))) : h('div', { class: 'muted' }, 'No other versions');
+
+  ins.replaceChildren(
+    h('h3', {}, 'Lettering'), list, add, itemBox,
+    h('h3', {}, 'Art'), e.image ? h('img', { src: e.image, style: 'width:100%;border-radius:6px;cursor:zoom-in', onclick: () => lightbox(e.image), alt: '' }) : null,
+    reviewBox,
+    h('h3', {}, 'Framing'), framing,
+    h('h3', {}, 'Story'), story,
+    h('h3', {}, 'Other versions'), versions);
+  if (focusEl) document.getElementById(focusEl)?.focus();
+}
+
+async function setStatus(state) {
+  let note = '';
+  if (state === 'redo') note = prompt('What is wrong?') || '';
+  await api(`/api/status/${S.part}/${S.cur}`, { state, note });
+  panelEntry(S.cur).status = state ? { state, note } : {};
+  drawPanelList(); drawInspector();
+}
+
+async function restore(target, file) {
+  if (!confirm(`Make ${file.split('/').pop()} the current image? The current one is kept in replaced/.`)) return;
+  try { await api('/api/restore', { target, file }); await load(); toast('Restored'); } catch (e) { toast(e.message, 5000); }
+}
+
+// ── requests to Instinct ──────────────────────────────────────────────────
+function askRedo(kind, target, entry) {
+  const made = entry.instinct;
+  const ta = h('textarea', { rows: 4, placeholder: made ? 'e.g. her dress needs short puffed sleeves; the platform must be above head height' : 'optional: anything to be sure of' });
+  const unsaved = kind === 'panel' && isDirty();
+  openModal(
+    h('h2', {}, `${made ? 'Redraw' : 'Request'} ${kind === 'panel' ? `panel ${target}` : target.split('/').pop()}`),
+    h('p', { class: 'muted' }, made
+      ? 'Instinct gets its previous attempt attached, plus what to change.'
+      : kind === 'panel' ? 'Instinct gets the prompt and the reference sheets it drew.' : 'Instinct draws this sheet from its own original chapter art.'),
+    unsaved ? h('p', { class: 'notes' }, 'This panel has unsaved changes: they will be saved first so the prompt includes them.') : null,
+    ta,
+    h('div', { class: 'btns' }, h('button', { onclick: closeModal }, 'Cancel'),
+      h('button', { class: 'primary', onclick: async () => {
+        if (unsaved) await save();
+        closeModal();
+        try {
+          const job = await api('/api/request', { part: S.part, kind, target, change: ta.value });
+          if (kind === 'panel') await api(`/api/status/${S.part}/${S.cur}`, { state: 'redo', note: ta.value });
+          trackJob(job);
+        } catch (e) { toast(e.message, 5000); }
+      } }, 'Send to Drive')));
+  setTimeout(() => ta.focus(), 0);
+}
+
+function trackJob(job) {
+  S.jobsSeen.set(job.id, job.state);
+  toast(`${job.title}: queued`);
+  pollJobs();
+}
+
+async function pollJobs() {
+  const jobs = await api('/api/jobs').catch(() => null);
+  if (!jobs) return;
+  const active = jobs.filter(j => j.state === 'queued' || j.state === 'running');
+  $('#jobs-badge').textContent = active.length ? `⟳ ${active[0].title}${active.length > 1 ? ` (+${active.length - 1})` : ''}` : '';
+  let changed = false;
+  for (const j of jobs) {
+    const was = S.jobsSeen.get(j.id);
+    if (was !== j.state && (j.state === 'done' || j.state === 'failed')) {
+      changed = true;
+      if (j.state === 'failed') toast(`${j.title} failed. See the Instinct tab.`, 6000);
+      else if (j.message) { $('#msg').value = j.message; showMessage(j); }
+      else toast(`${j.title}: done`, 3000);
+    }
+    S.jobsSeen.set(j.id, j.state);
+  }
+  drawJobs(jobs);
+  if (changed) await load();
+}
+
+function showMessage(job) {
+  const ta = h('textarea', { rows: 5, readonly: true }, job.message);
+  openModal(h('h2', {}, 'Sent to Drive'), h('p', { class: 'muted' }, 'Paste this to Instinct on WhatsApp:'), ta,
+    h('div', { class: 'btns' }, h('button', { class: 'primary', onclick: () => { navigator.clipboard.writeText(job.message); toast('Copied'); closeModal(); } }, 'Copy & close'),
+      h('button', { onclick: closeModal }, 'Close')));
+}
+
+function drawJobs(jobs) {
+  $('#job-list').replaceChildren(...(jobs.length ? [...jobs].reverse().map(j => h('details', { class: 'job' },
+    h('summary', {}, `${j.title} `, h('span', { class: `tag ${j.state === 'done' ? 'ok' : j.state === 'failed' ? 'bad' : 'wait'}` }, j.state)),
+    h('pre', {}, j.log || '…'))) : [h('div', { class: 'muted' }, 'Nothing run yet this session.')]));
+}
+
+function drawRequests() {
+  $('#req-table tbody').replaceChildren(...[...S.data.requests].reverse().map(q => h('tr', {},
+    h('td', {}, q.id), h('td', {}, q.kind), h('td', {}, q.key),
+    h('td', {}, h('span', { class: `tag ${q.state === 'received' ? 'ok' : q.state === 'failed' ? 'bad' : 'wait'}` }, q.state),
+      q.reason ? h('div', { class: 'hint' }, q.reason) : null))));
+  drawJobs(S.data.jobs);
+}
+
+// ── sheets ────────────────────────────────────────────────────────────────
+function drawSheets() {
+  const groups = { Characters: [], Places: [], Objects: [] };
+  for (const s of S.data.sheets) groups[s.key.startsWith('loc:') ? 'Places' : s.key.startsWith('prop:') ? 'Objects' : 'Characters'].push(s);
+  $('#sheet-grid').replaceChildren(...Object.entries(groups).filter(([, v]) => v.length).map(([name, list]) =>
+    h('div', { class: 'sheet-group' }, h('h2', {}, name), h('div', { class: 'sheet-row' }, list.map(sheetCard)))));
+}
+
+function lookText(look) {
+  if (!look) return '';
+  const flat = o => typeof o === 'object' ? Object.values(o).map(flat).join('; ') : String(o);
+  return flat(look);
+}
+
+function sheetCard(s) {
+  const req = s.request;
+  const waiting = req && req.state === 'requested';
+  return h('div', { class: `sheet${s.approved && s.instinct ? ' approved' : ''}` },
+    h('div', { class: 'pic' }, s.url ? h('img', { src: s.url, loading: 'lazy', onclick: () => lightbox(s.url), alt: '' }) : h('div', { class: 'none' }, 'not drawn yet')),
+    h('div', { class: 'body' },
+      h('div', { class: 'title' }, `${s.key} v${s.version}`),
+      h('div', {},
+        s.instinct ? h('span', { class: 'tag inst' }, 'Instinct') : h('span', { class: 'tag' }, s.url ? 'local draft' : 'missing'),
+        s.approved && s.instinct ? h('span', { class: 'tag ok' }, 'approved') : null,
+        req ? h('span', { class: `tag ${waiting ? 'wait' : req.state === 'failed' ? 'bad' : ''}` }, `${req.id} ${waiting ? 'waiting' : req.state}`) : null),
+      h('div', { class: 'hint' }, `first needed ${s.first_needed}`),
+      h('div', { class: 'desc', title: lookText(s.look) }, lookText(s.look)),
+      req?.reason ? h('div', { class: 'notes' }, h('div', { class: 'err' }, req.reason)) : null,
+      h('div', { class: 'btns' },
+        s.instinct ? h('button', { onclick: () => approveSheet(s, !s.approved) }, s.approved ? 'Unapprove' : '✓ Approve') : null,
+        h('button', { onclick: () => askRedo('sheet', s.image, s), disabled: waiting }, s.instinct ? 'Redraw…' : waiting ? 'Requested' : 'Request…'))));
+}
+
+async function approveSheet(s, approved) {
+  try { await api('/api/sheet/approve', { image: s.image, approved }); s.approved = approved; drawSheets(); }
+  catch (e) { toast(e.message, 5000); }
+}
+
+// ── preview ───────────────────────────────────────────────────────────────
+async function renderPart() {
+  const btn = $('#pv-render');
+  if (isDirty() && confirm('Save the open panel first?')) await save();
+  btn.disabled = true; btn.textContent = 'Rendering…';
+  try {
+    const r = await api(`/api/render/${S.part}`, { pdf: $('#pv-pdf').checked, png: $('#pv-png').checked, title: $('#pv-title').value, credit: $('#pv-credit').value });
+    $('#phone-scroll').replaceChildren(...r.slices.map(u => h('img', { src: u, alt: '' })));
+    $('#pv-notes').replaceChildren(...r.notes.map(n => h('div', {}, n)));
+    const a = $('#pv-pdf-link');
+    a.hidden = !r.pdf; if (r.pdf) a.href = r.pdf;
+    const p = $('#pv-png-link');
+    p.hidden = !r.png; if (r.png) p.href = r.png;
+    $('#pv-path').textContent = [r.pdf_path, r.png_path].filter(Boolean).join('  ·  ');
+  } catch (e) { toast(e.message, 6000); }
+  btn.disabled = false; btn.textContent = 'Render part';
+}
+
+// ── overlays ──────────────────────────────────────────────────────────────
+function openModal(...kids) { $('#modal .modal-box').replaceChildren(...kids.filter(Boolean)); $('#modal').hidden = false; }
+function closeModal() { $('#modal').hidden = true; }
+function lightbox(src) { $('#lightbox img').src = src; $('#lightbox').hidden = false; }
+let toastTimer;
+function toast(msg, ms = 2200) {
+  const t = $('#toast'); t.textContent = msg; t.hidden = false;
+  clearTimeout(toastTimer); toastTimer = setTimeout(() => t.hidden = true, ms);
+}
+
+boot().catch(e => { document.body.prepend(h('div', { class: 'notes' }, h('div', { class: 'err' }, `Couldn't start: ${e.message}`))); });

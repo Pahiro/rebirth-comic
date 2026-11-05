@@ -1,0 +1,91 @@
+# bible.yaml: the fixed facts every prompt is built from. Amend it, don't fork it.
+title: My Comic
+source: original            # or the URL of the prose being adapted
+handoff_folder: My Comic   # Drive: Comic Handoff/<this>; keep it fixed even if the title changes
+# Which prose chapters each comic part covers (they need not line up 1:1).
+mapping:
+  1: [1]
+  2: [1, 2]
+
+# One art-style string, put first in every prompt. Pick it once; changing it mid-series
+# changes how every character looks.
+style: >-
+  Korean webtoon style digital illustration; clean even-weight black line art;
+  flat cel shading with one shadow tone and no gradients; muted desaturated palette of
+  olive, rust, slate grey and dusty blue; semi-realistic proportions (7.5 heads tall),
+  expressive eyes, simplified noses; painted soft-focus backgrounds behind crisp characters
+# (Style only. Framing belongs in each panel's `shot`, or sheets and panels fight it.)
+
+# An approved image that defines the look, attached to every sheet and panel request.
+# Use the first approved reference sheet until a panel the user loves exists, then that panel.
+style_reference: refsheets/mara-v1.png
+
+# Reference sheets: each distinct look of a character gets a turnaround sheet
+# (refsheets/<char>-vN.png). It's attached to every panel featuring them, and a new
+# version is generated from the old one when the ledger changes their look. On by default.
+refsheets: true
+
+# Appended to every prompt. Dialogue is lettered afterwards, never generated.
+negative: no text, no letters, no speech bubbles, no captions, no watermark, no signature
+
+# Ethnicity and skin tone live here, once per family, so relatives can't drift apart.
+families:
+  okafor:
+    heritage: Nigerian, deep brown skin
+  reyes:
+    heritage: Filipino, light-tan skin
+
+characters:
+  mara:
+    family: okafor
+    # identity = everything except heritage and clothes. It must never change.
+    # Name first, then age, build, face, hair, eyes and permanent marks. Don't mention skin or ethnicity here.
+    identity: "Mara Okafor: woman, 27, tall and athletic, oval face, dark brown eyes, thin scar through left eyebrow"
+    # hair gets its own field so the ledger can change it (mara.hair) without contradicting identity
+    hair: short natural black coils, shaved at the sides
+    # Outfits: colours, fit and materials, and every print, logo or badge pinned to the
+    # side it's on. A front print that isn't pinned gets copied onto back views.
+    outfit:
+      base: >-
+        fitted charcoal-black cotton crew-neck t-shirt, unzipped olive canvas field jacket with
+        rolled sleeves and two chest pockets, black cargo trousers, scuffed brown leather
+        lace-up boots, fingerless black gloves
+      front: small white skull print centred on the chest of the t-shirt, visible between the open jacket
+      back: plain olive jacket back with no print, patch or logo
+      details: thin silver chain necklace, worn canvas satchel strap across the right shoulder
+  tunde:
+    family: okafor          # Mara's brother, so he gets the same heritage automatically
+    identity: "Tunde Okafor: man, 19, lanky, close-cropped black hair, wire-rimmed glasses"
+    outfit: oversized faded red pullover hoodie with front kangaroo pocket and no print, dark blue straight-leg jeans frayed at the hems, dirty white canvas high-top sneakers
+  sam:
+    # sheet: false            # minor or one-off characters: text lock only, no reference sheet
+    family: reyes
+    heritage: Filipino-Irish, fair skin with freckles   # an override must give a reason
+    heritage_reason: Irish mother, mentioned in ch 3
+    identity: "Sam Reyes: man, 30s, stocky, shaved head, short brown beard"
+    outfit: navy blue mechanic coveralls with sleeves tied at the waist, grease-stained white tank top, steel-toe black work boots
+
+# interior/exterior is fixed per location. A doorway shot is its own location.
+locations:
+  safehouse_kitchen:
+    setting: interior
+    description: cramped apartment kitchen, boarded-up window over the sink, cracked tiles, dead ceiling light
+  rooftop:
+    setting: exterior
+    description: flat concrete rooftop with a water tank, ruined city skyline beyond
+
+# State keys whose current value goes into every prompt.
+prompt_state_keys: [time, weather]
+
+# Rules applied while a state key has a given value.
+#   forbid: words that must not appear (unless negated: "no", "dead", "unlit"...)
+#   append: text added to every prompt while the rule applies
+constraints:
+  power:
+    "off":
+      forbid: [electric light, light bulb, ceiling light, lamp, fluorescent, neon, streetlight,
+               glowing screen, lit screen, monitor glow, headlights, led]
+      append: "The power grid is dead: no electric lights anywhere, every screen and bulb is dark"
+  time:
+    night:
+      forbid: [sunlight, daylight, sunny, blue sky]

@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.bak
+.DS_Store
+# pulled from Drive, then moved into panels/ and refsheets/
+comic/handoff-inbox/
+# superseded art the editor keeps locally
+**/replaced/
+**/rejected/
+# render output except the shareable PDF (Render part rebuilds the rest)
+comic/out/**/slice-*.jpg
+comic/out/**/strip.png
+comic/out/**/part-*.png

@@ -1,0 +1,26 @@
+# bible.yaml: the fixed facts every prompt is built from. Amend it, don't fork it.
+# See .claude/skills/webtoon-comic/references/bible-template.yaml for every field.
+title: Untitled Rebirth   # working title
+source: original          # our own story; the prose lives in source/ch-NN.md
+author: Bennet
+# Drive handoff folder: Comic Handoff/<this>. Keep it fixed even when the title changes.
+handoff_folder: Rebirth Comic
+mapping: {}               # part -> [chapters], filled in as parts are planned
+
+# DRAFT style: dark, gritty manhwa. Lock it before the first reference sheet.
+style: >-
+  Korean manhwa style digital illustration for a dark fantasy webtoon; sharp confident black
+  ink linework with heavy spotted blacks; dramatic chiaroscuro cel shading with two hard
+  shadow tones and a thin rim light; desaturated palette of ash grey, bone white, iron black
+  and dried-blood crimson, with ember-orange as the only warm accent; realistic adult
+  proportions (8 heads tall), sharp angular faces, intense narrow eyes; textured painterly
+  backgrounds of grime, smoke, soot and weathered stone behind crisp characters
+refsheets: true
+negative: no text, no letters, no numbers, no runes or writing, no speech bubbles, no captions, no watermark, no signature
+
+families: {}
+characters: {}
+props: {}
+locations: {}
+prompt_state_keys: [time, weather]
+constraints: []

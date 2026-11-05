@@ -1,0 +1,399 @@
+#!/usr/bin/env python3
+"""Comic editor: a local web app over a comic folder (the same files the skill's scripts use).
+
+  python3 server.py path/to/repo/comic [--port 8780]
+
+then open http://127.0.0.1:8780. Panels: drag balloons and tails, edit text and framing, see the
+real lettering (letter.py renders every change), approve or send a redo to the image generator.
+Sheets: approve, request, redo. Preview: the phone-width strip and the PDF. Requests to the
+generator go through handoff.py (Drive via rclone), one job at a time.
+"""
+import argparse
+import base64
+import io
+import json
+import queue
+import re
+import shutil
+import subprocess
+import sys
+import threading
+import time
+from pathlib import Path
+
+import yaml
+from flask import Flask, abort, jsonify, request, send_file, send_from_directory
+
+SCRIPTS = Path(__file__).resolve().parent.parent / "scripts"
+sys.path.insert(0, str(SCRIPTS))
+import check_script as cs  # noqa: E402
+import letter  # noqa: E402
+
+STATIC = Path(__file__).resolve().parent / "static"
+app = Flask(__name__, static_folder=None)
+app.json.sort_keys = False          # keep panel key order as written
+COMIC: Path = None
+FONTS = None
+LOCK = threading.Lock()          # file writes (part yaml, refsheets, status)
+
+
+# ── files ────────────────────────────────────────────────────────────────────
+def part_path(part):
+    return COMIC / "parts" / f"part-{part:02d}.yaml"
+
+
+def load_part(part):
+    return yaml.safe_load(part_path(part).read_text(encoding="utf-8"))
+
+
+def load_json(path, default):
+    return json.loads(path.read_text(encoding="utf-8")) if path.exists() else default
+
+
+def ledger():
+    return load_json(COMIC / "handoff.json", {"next": 1, "requests": {}})
+
+
+def status_path(part):
+    return COMIC / "parts" / f"part-{part:02d}.status.json"
+
+
+def url(rel):
+    p = COMIC / rel
+    return f"/img/{rel}?t={int(p.stat().st_mtime)}" if p.exists() else None
+
+
+def made_here(led, target):
+    got = [r for r, q in led["requests"].items() if q.get("target") == target and q["state"] == "received"]
+    return got[-1] if got else None
+
+
+def last_request(led, target):
+    got = [(r, q) for r, q in led["requests"].items() if q.get("target") == target]
+    return {"id": got[-1][0], "state": got[-1][1]["state"], "reason": got[-1][1].get("reason")} if got else None
+
+
+def versions_of(rel):
+    """Other files that were (or could be) this image: replaced/rejected copies and A/B variants."""
+    p = COMIC / rel
+    stem, out = p.stem, []
+    for d, label in ((p.parent / "replaced", "replaced"), (p.parent / "rejected", "rejected"), (p.parent, "variant")):
+        if d.exists():
+            for f in sorted(d.glob(f"{stem}.*")):
+                if f != p and f.suffix.lower() in (".png", ".jpg", ".jpeg", ".webp"):
+                    rel_f = str(f.relative_to(COMIC))
+                    out.append({"file": rel_f, "url": url(rel_f), "label": label, "name": f.name})
+    return out
+
+
+# ── part yaml: rewrite one panel's block, keep the rest of the file (and its comments) ──
+def flow(v):
+    s = yaml.safe_dump(v, default_flow_style=True, width=1 << 30, allow_unicode=True, sort_keys=False)
+    return s[:-5].strip() if s.endswith("\n...\n") else s.strip()
+
+
+def flow_text(item):
+    """A balloon as the hand-written files have it: {type: speech, text: "..."}."""
+    q = lambda k, v: json.dumps(v, ensure_ascii=False) if k in ("text", "color") and isinstance(v, str) else flow(v)  # noqa: E731
+    return "{" + ", ".join(f"{k}: {q(k, v)}" for k, v in item.items()) + "}"
+
+
+def emit_panel(panel, comments):
+    keys = ["id"] + [k for k in panel if k != "id"]
+    lines = []
+    for i, k in enumerate(keys):
+        lead = "  - " if i == 0 else "    "
+        v = panel[k]
+        if k == "text" and v:
+            lines.append(f"{lead}text:")
+            lines += [f"      - {flow_text(t)}" for t in v]
+        else:
+            lines.append(f"{lead}{k}: {flow(v)}{comments.get(k, '')}")
+    return lines
+
+
+def panel_block(lines, pid):
+    start = next((i for i, l in enumerate(lines) if re.match(rf"^  - id: {re.escape(pid)}\s*(#.*)?$", l)), None)
+    if start is None:
+        raise KeyError(pid)
+    end = start + 1
+    while end < len(lines) and not re.match(r"^(  - |  #|\S)", lines[end]):
+        end += 1
+    while end > start + 1 and not lines[end - 1].strip():
+        end -= 1
+    return start, end
+
+
+def save_panel(part, panel):
+    path = part_path(part)
+    text = path.read_text(encoding="utf-8")
+    lines = text.split("\n")
+    start, end = panel_block(lines, panel["id"])
+    comments = {}
+    for l in lines[start:end]:
+        m = re.match(r"^(?:  - |    )(\w+): .*?(\s{2,}#[^\"']*)$", l)
+        if m:
+            comments[m.group(1)] = m.group(2)
+    new = lines[:start] + emit_panel(panel, comments) + lines[end:]
+    out = "\n".join(new)
+    back = yaml.safe_load(out)
+    got = next(p for p in back["panels"] if p["id"] == panel["id"])
+    if got != panel:
+        raise ValueError("the edited panel didn't read back identically; nothing was saved")
+    shutil.copy(path, path.with_suffix(".yaml.bak"))
+    path.write_text(out, encoding="utf-8")
+
+
+# ── rendering ───────────────────────────────────────────────────────────────
+def fonts():
+    global FONTS
+    if FONTS is None:
+        FONTS = letter.make_fonts()
+    return FONTS
+
+
+def render_panel(part, panel):
+    script = {"panels": [dict(panel, skip=False)]}
+    strip, placed, items, height, notes = letter.render(COMIC, part, script, fonts())
+    y, img, x = placed[0]
+    rect = [x, y, x + img.width, y + img.height]
+    texts = panel.get("text") or []
+    out = []
+    for it in items:
+        i = next((n for n, t in enumerate(texts) if t is it.spec), None)
+        if i is not None:
+            out.append({"i": i, "kind": it.kind, "rect": list(it.rect), "tw": it.tw, "base": it.base, "target": list(it.target) if it.target else None,
+                        "outside": not it.spec.get("at") and it.pos.startswith(("above", "below"))})
+    buf = io.BytesIO()
+    strip.save(buf, "JPEG", quality=88)
+    return {"image": "data:image/jpeg;base64," + base64.b64encode(buf.getvalue()).decode(),
+            "w": strip.width, "h": strip.height, "rect": rect, "items": out, "notes": notes}
+
+
+# ── jobs: handoff.py runs, one at a time ─────────────────────────────────────
+JOBS, JOBQ = [], queue.Queue()
+
+
+def worker():
+    while True:
+        job = JOBQ.get()
+        job["state"] = "running"
+        job["started"] = time.time()
+        try:
+            r = subprocess.run(job["cmd"], capture_output=True, text=True, cwd=COMIC)
+            log = [l for l in (r.stdout + r.stderr).splitlines() if "client_id" not in l]
+            job["log"] = "\n".join(log)
+            job["message"] = next((l[9:] for l in log if l.startswith("MESSAGE: ")), "")
+            job["state"] = "done" if r.returncode == 0 else "failed"
+        except Exception as e:     # noqa: BLE001
+            job["log"], job["state"] = str(e), "failed"
+        job["finished"] = time.time()
+
+
+def enqueue(title, args):
+    job = {"id": len(JOBS) + 1, "title": title, "state": "queued", "log": "", "message": "",
+           "cmd": [sys.executable, str(SCRIPTS / "handoff.py"), str(COMIC), *map(str, args)]}
+    JOBS.append(job)
+    JOBQ.put(job)
+    return job
+
+
+def public(job):
+    return {k: v for k, v in job.items() if k != "cmd"}
+
+
+# ── routes ──────────────────────────────────────────────────────────────────
+@app.get("/")
+def index():
+    return send_from_directory(STATIC, "index.html")
+
+
+@app.get("/static/<path:name>")
+def static_file(name):
+    return send_from_directory(STATIC, name)
+
+
+@app.get("/img/<path:rel>")
+def img(rel):
+    p = (COMIC / rel).resolve()
+    if COMIC.resolve() not in p.parents or not p.is_file():
+        abort(404)
+    r = send_file(p)
+    r.headers["Cache-Control"] = "no-store"
+    return r
+
+
+@app.get("/api/parts")
+def parts():
+    nums = sorted(int(m.group(1)) for f in (COMIC / "parts").glob("part-*.yaml")
+                  if (m := re.match(r"part-(\d+)\.yaml$", f.name)))
+    return jsonify({"parts": nums, "comic": COMIC.name})
+
+
+@app.get("/api/state/<int:part>")
+def state(part):
+    script = load_part(part)
+    led = ledger()
+    st = load_json(status_path(part), {})
+    bible = cs.load(COMIC / "bible.yaml")
+    panels = []
+    for p in script.get("panels") or []:
+        rel = f"panels/{part:02d}-{p['id']}.png"
+        art = letter.find_art(COMIC, part, p)
+        rel = str(art.relative_to(COMIC)) if art else rel
+        panels.append({"panel": p, "image": url(rel) if art else None, "file": rel,
+                       "instinct": bool(made_here(led, rel)), "request": last_request(led, rel),
+                       "status": st.get(p["id"], {}), "versions": versions_of(rel)})
+    manifest = cs.load(COMIC / "refsheets.yaml") if (COMIC / "refsheets.yaml").exists() else {}
+    sheets = []
+    for key, vs in manifest.items():
+        for v in vs:
+            sheets.append({"key": key, "version": v["version"], "image": v["image"], "url": url(v["image"]),
+                           "approved": bool(v.get("approved")), "first_needed": v.get("first_needed"),
+                           "instinct": bool(made_here(led, v["image"])), "request": last_request(led, v["image"]),
+                           "look": v.get("look"), "versions": versions_of(v["image"])})
+    reqs = [dict(q, id=r) for r, q in led["requests"].items()]
+    return jsonify({"panels": panels, "sheets": sheets, "requests": reqs,
+                    "characters": sorted((bible.get("characters") or {}).keys()),
+                    "frames": list(letter.FRAMES), "gaps": list(letter.GAPS),
+                    "jobs": [public(j) for j in JOBS]})
+
+
+@app.post("/api/render/<int:part>/<pid>")
+def render_one(part, pid):
+    panel = request.get_json()
+    try:
+        return jsonify(render_panel(part, panel))
+    except SystemExit as e:        # letter.py exits on a bad frame name etc.
+        return jsonify({"error": str(e)}), 400
+    except Exception as e:         # noqa: BLE001
+        return jsonify({"error": f"{type(e).__name__}: {e}"}), 400
+
+
+@app.post("/api/panel/<int:part>/<pid>")
+def save(part, pid):
+    panel = request.get_json()
+    if panel.get("id") != pid:
+        return jsonify({"error": "panel id mismatch"}), 400
+    with LOCK:
+        try:
+            save_panel(part, panel)
+        except Exception as e:     # noqa: BLE001
+            return jsonify({"error": str(e)}), 400
+    errors, warns = [], []
+    try:
+        errors, warns, _ = cs.check(COMIC, part)
+    except SystemExit as e:
+        errors = [str(e)]
+    mine = lambda xs: [x for x in xs if re.search(rf"\b{re.escape(pid)}\b", x)]   # noqa: E731
+    return jsonify({"ok": True, "errors": mine(errors), "warnings": mine(warns), "all_errors": len(errors)})
+
+
+@app.post("/api/status/<int:part>/<pid>")
+def set_status(part, pid):
+    body = request.get_json()
+    with LOCK:
+        st = load_json(status_path(part), {})
+        if body.get("state"):
+            st[pid] = {"state": body["state"], "note": body.get("note", ""), "at": time.strftime("%Y-%m-%d %H:%M")}
+        else:
+            st.pop(pid, None)
+        status_path(part).write_text(json.dumps(st, indent=1, ensure_ascii=False), encoding="utf-8")
+    return jsonify({"ok": True})
+
+
+@app.post("/api/sheet/approve")
+def approve_sheet():
+    body = request.get_json()
+    with LOCK:
+        manifest = cs.load(COMIC / "refsheets.yaml")
+        hit = [v for vs in manifest.values() for v in vs if v["image"] == body["image"]]
+        if not hit:
+            return jsonify({"error": "no such sheet"}), 404
+        if body["approved"] and not (COMIC / body["image"]).exists():
+            return jsonify({"error": "there's no image to approve yet"}), 400
+        for v in hit:
+            v["approved"] = bool(body["approved"])
+        (COMIC / "refsheets.yaml").write_text(yaml.safe_dump(manifest, sort_keys=False), encoding="utf-8")
+    return jsonify({"ok": True})
+
+
+@app.post("/api/restore")
+def restore():
+    """Make an older version the current image; the current one moves to replaced/."""
+    body = request.get_json()
+    target, src = (COMIC / body["target"]).resolve(), (COMIC / body["file"]).resolve()
+    root = COMIC.resolve()
+    if root not in target.parents or root not in src.parents or not src.is_file():
+        return jsonify({"error": "bad path"}), 400
+    with LOCK:
+        if target.exists():
+            old = target.parent / "replaced"
+            old.mkdir(exist_ok=True)
+            shutil.move(target, old / f"{target.stem}.before-restore-{time.strftime('%Y%m%d-%H%M%S')}{target.suffix}")
+        shutil.copy(src, target)
+    return jsonify({"ok": True})
+
+
+@app.post("/api/request")
+def make_request():
+    """Ask the generator for a sheet or panel (a redo when there's a change note)."""
+    b = request.get_json()
+    part, change = int(b["part"]), (b.get("change") or "").strip()
+    if b["kind"] == "sheet":
+        args = [part, "sheets", "--image", b["target"]]
+        title = f"{'Redo' if change else 'Request'} sheet {Path(b['target']).stem}"
+    else:
+        args = [part, "panels", "--only", b["target"]]
+        title = f"{'Redo' if change else 'Request'} panel {b['target']}"
+    if change:
+        args += ["--change", change]
+    return jsonify(public(enqueue(title, args)))
+
+
+@app.post("/api/pull")
+def pull():
+    return jsonify(public(enqueue("Pull results from Drive", [int(request.get_json()["part"]), "pull"])))
+
+
+@app.get("/api/jobs")
+def jobs():
+    return jsonify([public(j) for j in JOBS])
+
+
+@app.post("/api/render/<int:part>")
+def render_part(part):
+    b = request.get_json() or {}
+    script = load_part(part)
+    try:
+        strip, placed, items, height, notes = letter.render(COMIC, part, script, fonts())
+    except SystemExit as e:
+        return jsonify({"error": str(e)}), 400
+    out = COMIC / "out" / f"part-{part:02d}"
+    pdf = out / f"part-{part:02d}.pdf" if b.get("pdf") else None
+    front = letter.cover_page(800, fonts(), b.get("title") or script.get("title") or (cs.load(COMIC / "bible.yaml") or {}).get("title") or "Comic", f"Part {part}",
+                              b.get("credit") or script.get("credit")) if pdf or b.get("png") else None
+    long_png = out / f"part-{part:02d}.png" if b.get("png") else None
+    n, _ = letter.write_outputs(strip, placed, items, height, out, 1280, pdf, front, long_png)
+    rel = f"out/part-{part:02d}"
+    return jsonify({"slices": [url(f"{rel}/slice-{i:02d}.jpg") for i in range(1, n + 1)],
+                    "pdf": url(f"{rel}/part-{part:02d}.pdf") if pdf else None,
+                    "png": url(f"{rel}/part-{part:02d}.png") if long_png else None,
+                    "pdf_path": str(pdf) if pdf else None,
+                    "png_path": str(long_png) if long_png else None, "notes": notes})
+
+
+def main():
+    global COMIC
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("comic_dir", type=Path)
+    ap.add_argument("--port", type=int, default=8780)
+    a = ap.parse_args()
+    COMIC = a.comic_dir.expanduser().resolve()
+    threading.Thread(target=worker, daemon=True).start()
+    print(f"Comic editor for {COMIC} on http://127.0.0.1:{a.port}")
+    app.run(host="127.0.0.1", port=a.port, threaded=True)
+
+
+if __name__ == "__main__":
+    main()
