@@ -14,9 +14,13 @@ style: >-
   Korean manhwa style digital illustration for a dark fantasy webtoon; sharp confident black
   ink linework with heavy spotted blacks; dramatic chiaroscuro cel shading with two hard
   shadow tones and a thin rim light; desaturated palette of ash grey, bone white, iron black
-  and dried-blood crimson, with ember-orange and gold as the only warm accents; realistic adult
-  proportions (8 heads tall), sharp angular faces, intense narrow eyes; textured painterly
-  backgrounds of grime, smoke, soot and weathered stone behind crisp characters
+  and dried-blood crimson, with ember-orange and gold as the only warm accents; adults have
+  realistic proportions (8 heads tall), sharp angular faces and intense narrow eyes; children
+  are drawn softer, with rounder faces, larger expressive eyes and gentle features, so they look
+  small and delicate against the hard world; textured painterly backgrounds of grime, smoke,
+  soot and weathered stone behind crisp characters
+# Changed 2026-11-05 after Part 1-2 requests were sent (adults-only wording + children softer),
+# ahead of Part 3, where Wren grows up. Adult panels are unaffected.
 refsheets: true
 # The lead's first sheet sets the look for everything else; it is drawn alone, first.
 style_reference: refsheets/cassian-v1.png
@@ -128,8 +132,27 @@ characters:
   baby_wren:
     sheet: false
     family: ashgrove
-    identity: "baby Wren: a newborn baby girl, red-faced and crying, a few wisps of dark hair"
-    outfit: wrapped in a cream linen swaddling cloth
+    identity: "baby Wren: a newborn baby girl, tiny and round-cheeked, red-faced, with big dark-grey newborn eyes, a few soft wisps of very dark brown hair"
+    outfit: wrapped snugly in a soft cream linen swaddling cloth with a plain folded edge, one tiny fist free
+  wren:
+    # The lead from Part 3 on: Cassian reborn. Cute and delicate on the outside; the only thing
+    # that gives her away is the look in her eyes. All details derived (rule 11) -- override freely.
+    # Her AGE is not in identity: set it through the ledger (wren.age: "6 years old"), so each
+    # age gets its own sheet version while the face stays the same person.
+    family: ashgrove
+    identity: >-
+      Wren Ashgrove: girl, small and slight for her age, a soft round face with a small pointed
+      chin, large expressive grey-green eyes with long dark lashes and a gaze far too steady and
+      knowing for a child, a small straight nose, a tiny pale mole under her left eye
+    hair: long, straight, very dark brown hair, almost black, with a blunt fringe, tied back at the nape with a narrow black ribbon
+    outfit:
+      # derived: a minor noble house's daughter, plainly but properly dressed (the house is in debt)
+      base: >-
+        a high-necked dark slate-blue wool dress with long fitted sleeves and a knee-length full
+        skirt, a small white linen collar, a pale grey linen pinafore apron over it, black wool
+        stockings and black leather buckle shoes
+      back: plain back of the slate-blue dress, the pinafore tied in a neat bow at the small of her back
+  # Wren's family still to design in Part 3: Lord Edric Ashgrove (father), Maribel (sister, 3 years older).
 
 props:
   cassian_sword:
