@@ -37,9 +37,9 @@ her stronger and a little less human.
 - **Shortcuts.** She knows the breathing forms that work and the ones that are frauds, the hidden
   mana springs, and which "lost techniques" are Church propaganda. She also starts cultivating in
   the cradle, years before any child is supposed to begin.
-- **The Kindling Rite (the potential test).** At six, every noble child grips a resonance stone in
+- **The Kindling Rite (the potential test).** At six, every child in the kingdom grips a resonance stone in
   front of a Church examiner. How brightly it glows sets their grade, from First down to Ninth, and
-  their future: knighthood, the academy, a good marriage. **Wren's stone barely flickers. Ninth
+  their future: knighthood, the academy, a good marriage. (Cassian was Fifth Grade: ordinary.) **Wren's stone barely flickers. Ninth
   Grade.** The reason: the stone measures resonance with human mana, and Wren's core has grown
   around the dragon shard and runs on draconic mana, which the stone can't read. The Church's test
   doesn't just miss her; it hides her. She realises this, and for years the low grade is her
@@ -94,7 +94,7 @@ her stronger and a little less human.
 ## Past life (the prologue: the hellscape)
 
 - **Chapter 1 opens at the end.** A burning wasteland, ash for sky, his company dead around him.
-  Cassian, at Ascendant, kills Vharoth and receives the shard. He feels nothing from it.
+  Cassian, at Ascendant, kills Vharoth and receives the shard. It leaves an ember-coloured, scale-shaped scar over his heart and then lies quiet.
 - **The betrayal.** At the victory feast, Halden drugs his wine. **King Osric III** declares him a
   traitor in league with the dragon; the **Church of the Dawn** names him "dragon-tainted". The crowd
   he bled for cheers as he burns on the Sun Altar. Before it ends, the Church drags out his adopted
@@ -167,6 +167,5 @@ her stronger and a little less human.
 
 ## Open questions
 
-- Who dies in Gage's place at the end of Arc 1?
-- What do Wren's father and the house want from her, given her Ninth Grade?
+- Settled in `outline-arc1.md`: Master Rusk dies in Gage's place; the house wants marriages, and Halden asks for Wren's hand.
 - Title ideas for later: *A Heart for a Heart*, *Ninth Grade*, *Ash Remembers*, *Wyrmheart*.
