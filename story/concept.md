@@ -1,4 +1,4 @@
-# Story concept (DRAFT v0.2)
+# Story concept (DRAFT v0.3)
 
 Working notes for the story. Everything here is a proposal to argue with. Once a chapter is written,
 its prose goes in `comic/source/ch-NN.md` and the comic is planned from that. Names are placeholders.
@@ -6,11 +6,12 @@ its prose goes in `comic/source/ch-NN.md` and the comic is planned from that. Na
 ## Pitch
 
 The hero who killed the elder dragon Vharoth is burned alive by the king he saved, because a
-kingdom with no monsters left has only one threat: him. As he died, Vharoth gave him a gift: a
-shard of the dragon's own heart. It carries his soul twelve years back, into the body of an
-overlooked noble girl, and erases him from the world. Nobody he loved has ever met him. He knows
-every shortcut to the power he once had, and this body can go further than his ever could. But
-each dragon heart she devours makes her stronger and a little less human.
+kingdom with no monsters left has only one threat: him. But Vharoth left him a gift, a shard of the
+dragon's heart lodged in his chest. It sleeps until the moment of his death. Then it wakes, and his
+soul is thrown back to the day of his own erasure. He is born again as **Wren Ashgrove**, a noble
+daughter, into a world where Cassian Vale never existed. He knows every shortcut to the power he
+once had, and this body can go further than his ever could. But each dragon heart she devours makes
+her stronger and a little less human.
 
 ## Tone rules
 
@@ -19,41 +20,49 @@ each dragon heart she devours makes her stronger and a little less human.
   punishes people she has caught in the act.** Usually she has set the trap herself (honeypots).
   That rule is the last thread of the hero she used to be. Whether it holds is a question the
   whole story keeps asking.
-- People underestimate her as a girl, and she lets them. In public she wins by a hair.
-- **Identity arc:** Cassian slowly becomes Wren. At first the narration says "I" and means Cassian.
-  The people who love Wren are what change that.
+- She's underestimated as a girl and as a "low-potential" child, and she lets them. In public she
+  wins by a hair.
+- **Identity arc:** Cassian slowly becomes Wren. She is a 33-year-old soldier's mind growing up
+  inside a family that loves their little girl. At first the narration says "I" and means Cassian;
+  the people who love her are what change that.
 
 ## Power: mana cultivation
 
 - **The core.** Mana is drawn from the world through the body's channels and compressed into a
-  core beneath the sternum. Each breakthrough tears and rebuilds the channels. Pushing too fast
-  cripples or kills.
+  core beneath the sternum. Each breakthrough tears and rebuilds the channels. Pushing too fast can
+  maim or kill.
 - **Seven stages:** Awakened, Channelled, Cored, Tempered, Radiant, Sovereign, Ascendant. Most
   knights stop at Cored or Tempered. A Sovereign can hold a battlefield alone. In all of history,
   only Cassian reached Ascendant, at the very end.
 - **Shortcuts.** She knows the breathing forms that work and the ones that are frauds, the hidden
-  mana springs, and which "lost techniques" are really Church propaganda. That lets her climb in
-  months where others need years.
-- **"Hollow".** A hollow person's channels are too wide to hold a core; mana pours straight
-  through them. Society treats them as cripples and the Church calls them cursed. **The secret:**
-  a hollow body is the only kind that can hold a dragon's heart without burning out. Wren is
-  hollow. That's why the gift chose her.
+  mana springs, and which "lost techniques" are Church propaganda. She also starts cultivating in
+  the cradle, years before any child is supposed to begin.
+- **The Kindling Rite (the potential test).** At six, every noble child grips a resonance stone in
+  front of a Church examiner. How brightly it glows sets their grade, from First down to Ninth, and
+  their future: knighthood, the academy, a good marriage. **Wren's stone barely flickers. Ninth
+  Grade.** The reason: the stone measures resonance with human mana, and Wren's core has grown
+  around the dragon shard and runs on draconic mana, which the stone can't read. The Church's test
+  doesn't just miss her; it hides her. She realises this, and for years the low grade is her
+  best disguise.
 
-## The Wyrmheart (the dragon gift)
+## The Wyrmheart (Vharoth's gift)
 
 - **Elder dragons live for battle with a worthy foe.** It's the only thing that still makes them
   feel alive after thousands of years.
 - In the final fight Vharoth recognised Cassian as the best opponent he had faced in a millennium.
   As he died, he pressed a shard of his heart into Cassian's chest: *"A heart for a heart. Find
   me again, little king."*
-- The shard went with Cassian's soul. In Wren it sits beside her mana core and lets her **devour
-  dragon hearts.** A lesser drake's heart gives a sip of power. An elder's heart gives that
-  dragon's dominion.
-- **The cost:** each heart changes her. There are physical marks (ember-coloured eyes under
-  strain, scale-like scarring), and her empathy goes cold. The power that lets her take revenge
-  also makes the cruelty easier. Her one rule is what holds the line.
-- **Hook:** Vharoth is alive in this timeline, and he may remember. He wants the rematch at her
-  full strength.
+- **It stays dormant** through Cassian's last days: the feast, the betrayal, the pyre. It wakes only
+  when he dies. That's the regression power: it carries his soul back and puts him into a newborn.
+  The price is that Cassian Vale is erased from the world.
+- **In Wren** the shard sits at the heart of her mana core and lets her **devour dragon hearts.** A
+  drake's heart gives a surge of power. An elder's heart gives that dragon's dominion.
+- **The cost:** each heart changes her. There are physical marks (ember-coloured eyes under strain,
+  scale-like scarring), and her empathy goes cold. The power that lets her take revenge also makes
+  the cruelty easier. Her one rule is what holds the line.
+- **Vharoth remembers.** He is alive in this timeline and remembers everything. He gave the gift
+  on purpose: he wants the rematch, with her at her full strength. He'll feel it the first time she
+  devours a heart.
 
 ## Dragons
 
@@ -61,82 +70,103 @@ each dragon heart she devours makes her stronger and a little less human.
 - **True dragons** are intelligent and territorial, and rare.
 - **The Seven Elders** are ancient, each with a dominion. Their hearts are the big power-ups, one
   or two per arc:
-  1. **Vharoth the Unending**: ash and fire. The gift-giver, and the one who started the war.
+  1. **Vharoth the Unending**: ash and fire. The gift-giver, and the one who starts the war.
   2. **Sarneth, the Drowned Queen**: tides and crushing pressure.
   3. **Ostrakar, the Stone Throne**: earth, weight and gravity.
   4. **Ythril, the Pale Wind**: storm, lightning and speed.
   5. **Morvaine, the Rot-Mother**: plague and decay. The darkest power.
   6. **Hesk the Silent**: shadow, silence and unseen movement. Perfect for honeypots.
-  7. **Auren, the Last Light**: time. Never seen; possibly a myth. Possibly the true reason rebirth is possible.
-- **Why Vharoth went to war (a late reveal):** the Church's cultivation elixirs are made from
-  dragon young. Vharoth's war was revenge for stolen and butchered children. He and Wren are
-  mirrors, which is part of why he gave the gift.
+  7. **Auren, the Last Light**: time. Never seen; possibly a myth. Possibly the source of
+     Vharoth's ability to send a soul back.
+- **Why Vharoth goes to war (a late reveal):** the Church's cultivation elixirs are made from
+  dragon young. His war is revenge for stolen and butchered children. He and Wren are mirrors.
 
-## The timeline: Cassian is erased
+## The timeline
 
-Recommendation: **the gift's price is that Cassian Vale never existed.**
-- There's no smith's son. His sister never had a brother. The Iron Company never had its sergeant.
-  He can never go back to his old life. That makes becoming Wren a necessity, not a choice.
-- The war still comes, and it goes **worse** without him. Battles he won are now lost. She has
-  to fill the hero's role from the shadows without ever taking his place publicly.
-- **Halden Brask fills the empty hero slot.** With no Cassian, the shield-brother who betrayed
-  him becomes the kingdom's rising champion, and Wren may have to fight beside him.
-- *Alternative kept on file:* Cassian exists, and Wren steers him away from the path that made
-  him the hero.
+- Cassian is erased. There's no smith's son. His sister never had a brother. The Iron Company never
+  had its sergeant. He can never go back to his old life.
+- **The Ashfall War** begins when Wren is about 15. In the old timeline it lasted twelve years
+  (Cassian joined at 21 and died at 33). Without Cassian it goes **worse**: battles he won are now
+  lost. She has to cover for the missing hero without anyone knowing it's her.
+- **Halden Brask fills the empty hero slot.** With no Cassian, the shield-brother who betrayed him
+  becomes the kingdom's rising champion.
 
 ## Past life (the prologue: the hellscape)
 
-- **The Ashfall War** lasted twelve years. Cassian joined at 21 and died at 33.
 - **Chapter 1 opens at the end.** A burning wasteland, ash for sky, his company dead around him.
-  Cassian, at Ascendant, kills Vharoth and receives the shard.
+  Cassian, at Ascendant, kills Vharoth and receives the shard. He feels nothing from it.
 - **The betrayal.** At the victory feast, Halden drugs his wine. **King Osric III** declares him a
   traitor in league with the dragon; the **Church of the Dawn** names him "dragon-tainted". The crowd
-  he bled for cheers as he burns on the Sun Altar. Before it ends, the Church hauls out his adopted
-  daughter Rook, who is hollow and "cursed", and executes her in front of him.
+  he bled for cheers as he burns on the Sun Altar. Before it ends, the Church drags out his adopted
+  daughter Rook and executes her in front of him.
+- He dies. The shard wakes. Darkness, and then a newborn's first breath.
+
+## Childhood (moves fast: montages)
+
+- **0 to 5.** An adult mind in an infant body: frustration, dark comedy, and cultivating in the
+  cradle. Information gathering: the year, the house, the politics. She learns Cassian Vale was
+  never born.
+- **6: the Kindling Rite.** Ninth Grade. Her father's disappointment, the whispers at court, and the
+  relief of the disguise.
+- **The sword bargain.** Wren is obsessed with the sword. Her mother, **Lady Isolde Ashgrove**, is
+  mortified: noble daughters do not fight. (Common-born women can be mercenaries and even knights;
+  noble women never.) They strike a deal: Wren will **become a proper lady**, with etiquette,
+  dance and court manners, and only then may she take sword lessons. Wren has to excel at both.
+- **The sword master: Master Tobin Rusk.** A retired common-born knight, hired as a harmless
+  indulgence. Within a week he realises he is teaching a swordsman better than he ever was. He
+  keeps it to himself, out of fear for her and fascination. He becomes her first ally, and one of
+  the few people who suspects there is more to her.
+- **8: the first drake.** She slips away during a hunt (or a drake raids the estate) and kills it
+  alone. She cuts out its heart and the shard drinks it, and she discovers the Wyrmheart. Far
+  away, Vharoth opens one eye.
+- **9.** She is already well above an average soldier, and no one knows.
 
 ## Emotional anchors
 
-1. **Rook (the daughter).** In his past life she was a starving hollow child of 9, found standing
-   untouched in the ash of her burned village. Dragonfire hadn't killed her, because hollow bodies
-   let fire pass through. Everyone else saw a cripple. Cassian saw a prodigy: a hollow body can't
-   hold a core, but it can channel mana faster than any knight. He invented a fighting style for
-   her and she became a terrifying spear fighter. He took her as a student; she made him her
-   father. Her death is the one that broke him. **In the new timeline she is 4, and she has been
-   sold into Duke Merrow's "refugee charity".** That makes the first honeypot personal. Wren now
-   understands Rook in a way Cassian never could, because Wren is hollow too. Over the series Rook
-   grows from rescued child to Wren's student to her equal.
-2. **Maribel Ashgrove (Wren's half-sister, 17).** The only person in the house who loved the real
-   Wren. She notices "Wren" has changed and loves her anyway. The guilt of living in her dead
-   sister's body, and Maribel's love, are what slowly turn Cassian into Wren. Her political value:
-   she's being married off to secure the house's debts, possibly to Merrow.
-3. **Captain Brannoc Gage (Iron Company).** Cassian's mentor, a gruff mercenary captain who died in
-   the war's first year. He's the first death she sets out to prevent. To join his company she
+1. **Rook (the daughter).** In his past life she was a starving common-born child of 9, found
+   standing untouched in the ash of her burned village. She had a natural draconic affinity, so
+   dragonfire passed over her. Her own Kindling Rite would have marked her Ninth Grade, but
+   Cassian saw that she drew mana faster than any knight. He invented a spear style for her and she
+   became terrifying. He took her as a student; she made him her father. The Church executed her as
+   "dragon-tainted", and that's what broke him. **In this timeline she is born when Wren is about
+   11, and by 4 she has been sold into Duke Merrow's "refugee charity".** That makes the first
+   honeypot personal. Wren's core runs on the same draconic mana, so now she understands what Rook
+   really is. Over the series Rook grows from rescued child to Wren's student to her equal.
+2. **Maribel Ashgrove (older sister, 3 years older).** The one person Wren can't fool and doesn't
+   want to. She covers for Wren's sword lessons and her disappearances. The guilt of being loved as
+   a little sister while being a grown man inside is what slowly turns Cassian into Wren. Her
+   political value: she's being married off to settle the house's debts, possibly to Merrow.
+3. **Captain Brannoc Gage (Iron Company).** Cassian's old mentor, a gruff mercenary captain who died
+   in the war's first year. He's the first death she sets out to prevent. To join his company she
    has to make a grizzled sellsword take a noble girl seriously.
+4. **Master Tobin Rusk (sword master).** He keeps her secret and is the closest thing she has to a
+   confidant in her childhood.
 
 ## Factions and intrigue
 
 - **The Crown.** King Osric: paranoid and brilliant, and quietly willing to let the war drag on.
-- **The Church of the Dawn.** It controls who is allowed to cultivate, brands the hollow as cursed,
-  and secretly farms dragon young for its elixirs.
-- **The Great Houses.** Duke Merrow runs a slave trade behind a refugee charity. He's the first big target.
+- **The Church of the Dawn.** It runs the Kindling Rite, controls who is allowed to cultivate, and
+  secretly farms dragon young for its elixirs.
+- **The Great Houses.** House Ashgrove is minor and in debt. Duke Merrow runs a slave trade behind a
+  refugee charity; he's the first big target.
 - **Halden Brask.** Charming, beloved and ambitious, now the hero in Cassian's absence. Do you
   punish a man for a crime he hasn't committed yet?
 - **The Iron Company.** Cassian's old family of mercenaries, all doomed, and none of them know her.
 
 ## Arc 1 sketch
 
-1. **Prologue:** Vharoth, the gift, the betrayal, the pyre, Rook's death.
-2. Waking as Wren, a hollow girl in a failing house. She learns she was erased. Maribel.
-3. Secret cultivation using her old-life shortcuts. She discovers the Wyrmheart when she devours a
-   drake's heart.
-4. **The royal trials.** She takes first place by a fraction and catches the attention of Halden
-   and the Church.
-5. **Merrow's charity.** She finds Rook, sets the honeypot, catches them in the act, and delivers
-   her first real cruelty. Rumours begin of a ghost in the slums.
-6. **Vharoth's first attack.** Gage is saved. Someone else dies in his place.
+1. **Prologue:** Vharoth, the gift, the betrayal, the pyre, Rook's death, the regression.
+2. **Rebirth montage (0 to 6):** the cradle, cultivation, learning she was erased, the Kindling Rite.
+3. **The bargain (6 to 8):** etiquette and the sword, Master Rusk's secret, Maribel.
+4. **The first drake (8 to 9):** the Wyrmheart awakens. Vharoth stirs.
+5. **The royal trials (about 14):** she takes first place by a fraction and catches the attention
+   of Halden and the Church.
+6. **Merrow's charity (about 15):** she finds Rook, sets the honeypot, catches them in the act, and
+   delivers her first real cruelty. Rumours begin of a ghost in the slums.
+7. **Vharoth's first attack:** the war begins. Gage is saved. Someone else dies in his place.
 
 ## Open questions
 
-- Does Vharoth remember the old timeline? And is Auren, the time dragon, involved in the rebirth?
 - Who dies in Gage's place at the end of Arc 1?
-- Title ideas for later: *A Heart for a Heart*, *Hollow*, *Ash Remembers*, *Wyrmheart*.
+- What do Wren's father and the house want from her, given her Ninth Grade?
+- Title ideas for later: *A Heart for a Heart*, *Ninth Grade*, *Ash Remembers*, *Wyrmheart*.
