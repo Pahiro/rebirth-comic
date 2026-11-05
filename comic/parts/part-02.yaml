@@ -1,0 +1,706 @@
+# Part 2 = prose chapter 2, "The Sun Altar". 64 panels, six scenes.
+# The execution and the burning are drawn as silhouette and fire, never gore: the weight comes
+# from faces and pacing, and it keeps every panel within what image generators will draw.
+title: Untitled Rebirth
+part: 2
+panels:
+  # ── Scene 1: the triumph on the King's Road ──────────────────────────────
+  - id: p01
+    frame: tall
+    scene_break: true
+    location: kings_road
+    characters: []
+    extras: >-
+      thousands of cheering common folk packed along both sides of the road, waving and throwing paper
+      flowers; a procession of riders coming up the middle of the road, led by a knight in shining white armour
+    shot: extreme wide establishing shot, high angle
+    action: the triumphant procession rides up the royal road toward the white walls of the capital between roaring crowds, the air full of drifting paper flowers; leave empty sky at the top of the frame
+    lighting: pale overcast daylight with thin shafts of watery sun
+    props: [dawn_banners]
+    text:
+      - {type: narration, text: "Solmere threw us a triumph."}
+  - id: p02
+    frame: wide
+    location: kings_road
+    characters: []
+    extras: many hands in the crowd tossing folded paper flowers
+    shot: close-up insert
+    action: hand-folded, hand-painted paper flowers in every colour except red tumble through the air
+    lighting: soft pale daylight
+    text:
+      - {type: narration, text: "Most of the flowers were paper. Nothing had grown in the east for twelve years."}
+  - id: p03
+    frame: full
+    location: kings_road
+    characters: [cassian, rook]
+    extras: two horses, a big black warhorse and a grey mare, and the roaring crowd behind
+    blocking: Cassian rides the black warhorse on the left; Rook rides the grey mare on the right with her splinted left leg stuck out stiffly from the stirrup
+    shot: medium two-shot of the riders
+    action: Cassian rides grim and tired through the cheering crowd; Rook rides beside him, scowling at the people as if she wants to stab someone
+    lighting: pale overcast daylight
+    text:
+      - {type: speech, speaker: rook, text: "They're cheering for you.", pos: top-right, to: [0.7, 0.3]}
+      - {type: speech, speaker: cassian, text: "They're cheering because it's over.", pos: top-left, to: [0.3, 0.25]}
+  - id: p04
+    frame: inset
+    overlap: 0.15
+    location: kings_road
+    characters: [rook]
+    extras: blurred cheering faces behind her
+    shot: close-up
+    action: Rook glances sideways at him, unimpressed
+    lighting: pale daylight
+    text:
+      - {type: speech, speaker: rook, text: "They're shouting your name, Cassian.", pos: top, to: [0.5, 0.55]}
+      - {type: sfx, text: "DRAGONSBANE! VALE!", pos: bottom, angle: -4}
+  - id: p05
+    frame: full
+    location: kings_road
+    characters: [cassian, granary_woman, granary_children]
+    extras: the black warhorse and the crowd
+    blocking: Cassian sits on the black horse at the top right; the granary woman clings to his boot in the stirrup at the bottom left, her two children behind her
+    shot: medium shot, low angle from the crowd
+    action: a thin woman pushes through the crowd, grabs Cassian's boot and kisses his stirrup, weeping; Cassian looks down at her awkwardly and gives a small nod
+    lighting: pale daylight
+    text:
+      - {type: narration, text: "We had pulled her out of the burning granary at Harrow Ford. Her and two children.", pos: top-left}
+  - id: p06
+    frame: full
+    location: kings_road
+    characters: [halden, cassian]
+    extras: the knights riding behind, a white horse under Halden, the cheering crowd
+    blocking: Halden rides a white horse in the foreground left, waving to the crowd and grinning back over his shoulder; Cassian rides in the right background
+    shot: medium two-shot
+    action: Halden waves to the crowd as if born to it and calls up to Cassian with a grin; the crowd loves him for it
+    lighting: pale daylight glinting off Halden's armour
+    props: [dawn_banners]
+    text:
+      - {type: speech, speaker: halden, text: "Smile, Cass. You killed a dragon. Try to look like it.", pos: top-left, to: [0.3, 0.3]}
+      - {type: speech, speaker: cassian, text: "I'm tired.", pos: mid-right, to: [0.75, 0.3]}
+  - id: p07
+    frame: full
+    location: kings_road
+    characters: [halden, cassian]
+    extras: their horses side by side
+    blocking: Halden on the left leans across from his white horse and claps Cassian, on the right, on the shoulder
+    shot: medium close two-shot
+    action: Halden laughs and claps Cassian on the shoulder like the brother he has been for twelve years
+    lighting: pale daylight
+    text:
+      - {type: speech, speaker: halden, text: "You're always tired. Tonight you drink. The King himself is pouring.", pos: top-left, to: [0.3, 0.3]}
+      - {type: speech, speaker: halden, text: "Tomorrow you can be tired for the rest of your life.", pos: mid-left, to: [0.3, 0.32]}
+
+  # ── Scene 2: the feast in the Hall of the Dawn ───────────────────────────
+  - id: p08
+    frame: tall
+    scene_break: true
+    location: hall_of_dawn
+    characters: []
+    extras: hundreds of richly dressed noble guests at the long tables and servants carrying gold platters
+    shot: extreme wide establishing shot down the length of the hall toward the throne
+    action: the vast golden hall is packed with feasting nobles; the golden throne glows at the far end; leave empty space under the vaulted ceiling at the top of the frame
+    lighting: warm gold light from the braziers, night beyond the high windows
+    text:
+      - {type: narration, text: "The Hall of the Dawn. The largest room I had ever been in that didn't have a dragon in it."}
+  - id: p09
+    frame: full
+    location: hall_of_dawn
+    characters: [rook, cassian]
+    extras: three noble ladies in gold-threaded gowns in the background staring at Rook with distaste
+    blocking: Rook stands on the left in her borrowed gown, arms folded; Cassian stands on the right; the staring ladies are behind them
+    shot: medium two-shot
+    action: Rook glares back at the noble ladies who are looking at her scarred arms and cropped hair as if she were a stray dog; Cassian stands beside her
+    lighting: warm gold brazier light
+    text:
+      - {type: speech, speaker: rook, text: "I hate this.", pos: top-left, to: [0.3, 0.3]}
+      - {type: speech, speaker: cassian, text: "I know.", pos: top-right, to: [0.7, 0.25]}
+  - id: p10
+    frame: half
+    location: hall_of_dawn
+    characters: [rook]
+    shot: close-up
+    action: Rook narrows her eyes at someone off-panel
+    lighting: warm gold light
+    text:
+      - {type: speech, speaker: rook, text: "That one's staring at me.", pos: top, to: [0.5, 0.5]}
+      - {type: speech, speaker: offpanel, text: "Don't stab her.", pos: bottom}
+  - id: p11
+    frame: half
+    location: hall_of_dawn
+    characters: [rook]
+    shot: close-up
+    action: Rook looks up innocently, then sly
+    lighting: warm gold light
+    text:
+      - {type: speech, speaker: rook, text: "I *wasn't* going to stab her.", pos: top, to: [0.5, 0.5]}
+      - {type: speech, speaker: rook, text: "...Can I stab her a *little*?", pos: bottom, to: [0.5, 0.52]}
+  - id: p12
+    frame: full
+    gap: pause
+    location: hall_of_dawn
+    characters: [king_osric, luminant_crane]
+    blocking: King Osric sits on the golden throne in the centre; High Luminant Crane stands at his right hand, on the left of the frame
+    shot: medium-wide shot, low angle up at the dais
+    action: the thin old king watches the hall from his throne with restless eyes; the soft, well-fed priest beside him smiles thinly
+    lighting: gold light, the throne's rays glowing behind the king
+    text:
+      - {type: narration, text: "King Osric the Third. Beside him, High Luminant Aldous Crane, who smiled like a man reading a contract.", pos: top-left}
+  - id: p13
+    frame: wide
+    location: hall_of_dawn
+    characters: [cassian, king_osric]
+    facing: {cassian: back}
+    extras: rows of silent nobles watching from the tables on both sides
+    blocking: Cassian kneels in the centre aisle in the foreground, seen from behind; the king rises from his throne at the far end
+    shot: wide shot down the aisle
+    action: Cassian kneels on the white marble before the dais; the king rises; the whole hall falls silent
+    lighting: gold light
+  - id: p14
+    frame: full
+    location: hall_of_dawn
+    characters: [king_osric]
+    shot: medium shot from below
+    action: the king stands before his throne and speaks, dry and soft, his eyes never still
+    lighting: gold light, deep shadows in his sunken cheeks
+    text:
+      - {type: speech, speaker: king_osric, text: "Cassian Vale. Twelve years ago you were a smith's son with a Fifth Grade Kindling.", pos: top-left, to: [0.5, 0.3]}
+      - {type: speech, speaker: king_osric, text: "Today the kingdom owes you its life. There is no reward great enough.", pos: mid-right, to: [0.5, 0.32]}
+  - id: p15
+    frame: full
+    location: hall_of_dawn
+    characters: [king_osric, luminant_crane]
+    blocking: the king in the centre, spreading his hands; the Luminant at the left watching Cassian
+    shot: medium-wide shot
+    action: the king spreads his hands generously; the Luminant's eyes slide toward the kneeling hero
+    lighting: gold light
+    text:
+      - {type: speech, speaker: king_osric, text: "So tonight I will not insult you by offering one. Tonight, you will drink with us.", pos: top-right, to: [0.5, 0.3]}
+      - {type: speech, speaker: king_osric, text: "Tomorrow we will discuss what the kingdom owes.", pos: bottom-right, to: [0.5, 0.32]}
+  - id: p16
+    frame: full
+    location: hall_of_dawn
+    characters: [halden, cassian]
+    blocking: Cassian kneels on the right; Halden kneels beside him on the left, holding out the golden cup in both hands
+    shot: medium close two-shot
+    action: Halden kneels beside Cassian and offers him the golden cup in both hands, smiling warmly
+    lighting: warm gold light
+    text:
+      - {type: speech, speaker: halden, text: "To the Dragonsbane!", pos: top-left, to: [0.3, 0.3]}
+      - {type: whisper, speaker: halden, text: "To my brother.", pos: mid-left, to: [0.3, 0.32]}
+  - id: p17
+    frame: inset
+    overlap: 0.15
+    location: hall_of_dawn
+    characters: [cassian]
+    shot: close-up
+    action: Cassian drinks from the golden cup, eyes half closed
+    lighting: warm gold light reflecting off the cup
+    text:
+      - {type: narration, text: "Honeyed wine. And beneath it, something milky and sweet. Like the lilies they put on graves."}
+  - id: p18
+    frame: wide
+    location: hall_of_dawn
+    characters: [cassian]
+    shot: extreme close-up of his hand
+    action: Cassian's fingertips tremble and turn pale and bloodless, as if numbed by a winter river
+    lighting: cold pale light on the hand against the warm gold background
+    text:
+      - {type: narration, text: "It started in my fingertips."}
+  - id: p19
+    frame: full
+    tilt: 3
+    location: hall_of_dawn
+    characters: [cassian]
+    extras: the applauding hall blurred and doubled behind him
+    shot: medium shot, slightly tilted
+    action: Cassian rises and sways, his eyes unfocused, the golden hall smearing around him
+    lighting: gold light going hazy and blurred
+    text:
+      - {type: narration, text: "Every channel in my body closed, one after another. Like doors slamming down a long corridor.", pos: top-left}
+      - {type: narration, text: "I was just a man. A tired man, standing in a golden hall.", pos: bottom-right}
+  - id: p20
+    frame: inset
+    overlap: 0.15
+    location: hall_of_dawn
+    characters: [halden]
+    pose: {halden: still kneeling, head bowed}
+    shot: close-up from above
+    action: Halden kneels with his head bowed and does not look up, his face hidden in shadow
+    lighting: gold light from behind, his face in shadow
+    text:
+      - {type: speech, speaker: offpanel, text: "Hal.", pos: top}
+  - id: p21
+    frame: wide
+    tilt: -4
+    location: hall_of_dawn
+    characters: []
+    props: [golden_cup]
+    shot: low close-up at floor level
+    action: the golden cup bounces on the white marble floor, spilling wine; a man's knees hit the floor just behind it
+    lighting: gold light, the spilled wine dark on white marble
+    text:
+      - {type: sfx, text: "KLANNG", pos: top-right, angle: 6}
+  - id: p22
+    frame: full
+    tilt: 5
+    location: hall_of_dawn
+    characters: [rook]
+    extras: three armoured knights lunging at her from the right, guests scattering
+    shot: dynamic medium-wide action shot
+    action: Rook vaults the banquet table in her torn blue gown with a carving knife in her fist, scattering gold plates, screaming, as three knights lunge to meet her
+    lighting: gold light, flying plates catching it
+    text:
+      - {type: shout, speaker: rook, text: "CASSIAN!", pos: top-left, to: [0.4, 0.3]}
+  - id: p23
+    frame: wide
+    gap: pause
+    location: hall_of_dawn
+    characters: []
+    extras: armoured knights piling onto a small figure in blue, blurred and sideways as if seen by someone falling
+    shot: blurred, tilted view from the floor
+    action: the edges of the frame are going black; in the narrowing blur in the middle, knights pile onto a small figure in a blue gown
+    lighting: darkness closing in from every side
+    text:
+      - {type: narration, text: "Then three knights hit her at once.", pos: bottom-right}
+
+  # ── Scene 3: the Sun Altar ───────────────────────────────────────────────
+  - id: p24
+    frame: tall
+    scene_break: true
+    location: sun_altar
+    characters: [cassian]
+    extras: tens of thousands of people packing the square, more pouring in from the streets
+    blocking: Cassian is a small chained figure at the white pillar on top of the platform, in the centre of the frame
+    shot: extreme wide establishing shot, high angle
+    action: the great square is packed solid around the white stepped platform; at its top a man is chained to the central pillar inside a ring of stacked firewood; leave empty sky at the top of the frame
+    lighting: cold low dawn light, long shadows across the square
+    props: [church_chains]
+    text:
+      - {type: narration, text: "I woke to the sound of a crowd."}
+  - id: p25
+    frame: full
+    location: sun_altar
+    characters: [cassian]
+    shot: medium shot
+    action: Cassian hangs by his wrists, chained above his head around the white pillar in pale grey salt-crusted manacles, waist-high firewood stacked around him, straining against the chains
+    lighting: cold dawn light from the side
+    props: [church_chains]
+    text:
+      - {type: narration, text: "Church iron, forged with prayer-salt to bind cultivators. I tried to reach my mana anyway.", pos: top-left}
+      - {type: narration, text: "Nothing came.", pos: bottom-right}
+  - id: p26
+    frame: wide
+    location: sun_altar
+    characters: []
+    extras: a sea of ordinary faces in the crowd, farmers, tanners, washerwomen, children on their fathers' shoulders, all staring up
+    shot: wide shot from the top of the steps looking down at the crowd
+    action: thousands of upturned faces fill the square below the steps
+    lighting: cold dawn light
+    text:
+      - {type: narration, text: "The same faces that had lined the King's Road, throwing paper flowers."}
+  - id: p27
+    frame: full
+    location: sun_altar
+    characters: [luminant_crane, king_osric, halden]
+    blocking: the Luminant stands at the front edge of the platform in the foreground with his arms raised; behind him on the canopied dais, the king sits and Halden stands beside the king's chair
+    shot: medium-wide shot from the side
+    action: the High Luminant addresses the crowd with raised arms, his white robes blinding in the dawn; on the dais behind, the king watches and Halden stands in a new white-and-gold cloak
+    lighting: low dawn sun striking the white robes
+    text:
+      - {type: shout, speaker: luminant_crane, text: "Citizens of Solmere!", pos: top-left, to: [0.3, 0.4]}
+      - {type: speech, speaker: luminant_crane, text: "For twelve years we asked how one man could do what armies could not.", pos: mid-left, to: [0.3, 0.42]}
+  - id: p28
+    frame: full
+    location: sun_altar
+    characters: [luminant_crane]
+    shot: medium close-up, low angle
+    action: the Luminant lowers his voice and smiles, letting the silence stretch
+    lighting: dawn light, the gold wheel on his chest glinting
+    text:
+      - {type: speech, speaker: luminant_crane, text: "We thanked the Dawn for him. We prayed for him.", pos: top-left, to: [0.5, 0.35]}
+      - {type: speech, speaker: luminant_crane, text: "We should have asked who *else* was answering his prayers.", pos: bottom-right, to: [0.5, 0.37]}
+  - id: p29
+    frame: wide
+    tilt: -3
+    location: sun_altar
+    characters: [cassian]
+    extras: two young acolytes in plain white robes gripping his shirt
+    shot: medium shot
+    action: two acolytes rip Cassian's torn shirt open to the waist as he hangs in the chains
+    lighting: cold dawn light
+    props: [church_chains]
+    text:
+      - {type: sfx, text: "RRRIP", pos: top-right, angle: -6}
+  - id: p30
+    frame: tall
+    gap: pause
+    location: sun_altar
+    characters: [cassian]
+    shot: close-up of his bare chest
+    action: the dragon-scale mark lies over Cassian's heart, bare to the crowd, glowing red-orange in the dawn light as if alive
+    lighting: low dawn sun, the mark glowing like a coal
+  - id: p31
+    frame: wide
+    location: sun_altar
+    characters: []
+    extras: the packed crowd recoiling in one shocked motion, mouths open, mothers pulling children close
+    shot: wide shot of the crowd
+    action: ten thousand people gasp and recoil together
+    lighting: cold dawn light
+    text:
+      - {type: sfx, text: "HHHH-", pos: top, angle: -4}
+  - id: p32
+    frame: full
+    location: sun_altar
+    characters: [luminant_crane]
+    shot: close-up
+    action: the Luminant speaks softly with relish, one gloved hand pointing at the chained man off-panel
+    lighting: dawn light, half his face in shadow
+    text:
+      - {type: whisper, speaker: luminant_crane, text: "Dragon-tainted.", pos: top-left, to: [0.5, 0.4]}
+      - {type: speech, speaker: luminant_crane, text: "The beast did not fall to a man. The beast *chose* its heir. It marked him with its own heart.", pos: bottom-right, to: [0.5, 0.42]}
+  - id: p33
+    frame: full
+    location: sun_altar
+    characters: [luminant_crane]
+    extras: the crowd below, shaking fists
+    shot: medium shot from behind the crowd, low angle
+    action: the Luminant spreads his arms wide over the crowd like a preacher at the height of a sermon
+    lighting: dawn light behind him
+    text:
+      - {type: speech, speaker: luminant_crane, text: "Who will stop him tomorrow, when the beast inside him wakes?", pos: top-left, to: [0.5, 0.3]}
+      - {type: shout, speaker: luminant_crane, text: "Who will stop him when he turns on *us*?", pos: bottom-right, to: [0.5, 0.32]}
+  - id: p34
+    frame: full
+    location: sun_altar
+    characters: [cassian]
+    props: [church_chains]
+    shot: medium close-up
+    action: Cassian strains against the chains toward the crowd, his voice cracked, desperate
+    lighting: cold dawn light
+    text:
+      - {type: speech, speaker: cassian, text: "That's a lie. I killed it. I *killed* it. I was there.", pos: top-left, to: [0.5, 0.35]}
+      - {type: speech, speaker: cassian, text: "I did it for *you*-", pos: bottom-right, to: [0.5, 0.37]}
+  - id: p35
+    frame: inset
+    overlap: 0.15
+    location: sun_altar
+    characters: [cassian]
+    shot: close-up
+    action: a thrown stone strikes Cassian across the mouth, snapping his head to the side, a spray of blood
+    lighting: cold dawn light
+    text:
+      - {type: sfx, text: "THOK", pos: top-right, angle: 8}
+  - id: p36
+    frame: wide
+    tilt: 4
+    location: sun_altar
+    characters: []
+    extras: the crowd gone mad, howling and hurling stones up the steps, faces twisted with hate
+    shot: wide shot of the crowd from the platform
+    action: the whole square howls and hurls stones
+    lighting: cold dawn light
+    text:
+      - {type: sfx, text: "BURN HIM!", pos: top-left, angle: -6}
+      - {type: sfx, text: "TAINTED!", pos: bottom-right, angle: 5}
+  - id: p37
+    frame: full
+    location: sun_altar
+    characters: [granary_woman, granary_children]
+    extras: the howling crowd packed around her
+    shot: medium close-up in the crowd
+    action: the thin woman from the granary screams up at the altar, her face twisted with hate, her two children beside her screaming too
+    lighting: cold dawn light
+    text:
+      - {type: narration, text: "The woman from the granary. The one who kissed my stirrup. She had her children with her.", pos: top-left}
+  - id: p38
+    frame: inset
+    gap: pause
+    location: sun_altar
+    characters: [cassian]
+    shot: extreme close-up of his eyes
+    action: Cassian's eyes go flat and empty, the light quietly leaving them
+    lighting: cold, grey dawn light
+    text:
+      - {type: narration, text: "Something I had carried for twelve years went out. Like a candle in a room where no one is watching."}
+
+  # ── Scene 4: Halden ──────────────────────────────────────────────────────
+  - id: p39
+    frame: full
+    location: sun_altar
+    characters: [halden, cassian]
+    blocking: Halden stands on the platform on the left, just outside the ring of firewood; Cassian hangs chained at the pillar on the right
+    shot: medium-wide two-shot
+    action: Halden has come down from the dais and stands just outside the woodpile, freshly shaved, looking tired and almost sorry
+    lighting: cold dawn light
+    props: [church_chains]
+    text:
+      - {type: speech, speaker: cassian, text: "Halden.", pos: top-right, to: [0.75, 0.3]}
+      - {type: narration, text: "He looked tired. He looked, I thought, almost sorry.", pos: bottom-left}
+  - id: p40
+    frame: full
+    location: sun_altar
+    characters: [halden]
+    shot: medium close-up
+    action: Halden answers quietly, glancing at the roaring crowd below
+    lighting: cold dawn light
+    text:
+      - {type: speech, speaker: offpanel, text: "Why.", pos: top-right}
+      - {type: speech, speaker: halden, text: "You know why. Look at it from his side, Cass. The war is over. The dragon is dead.", pos: mid-left, to: [0.5, 0.4]}
+  - id: p41
+    frame: full
+    location: sun_altar
+    characters: [halden, king_osric]
+    blocking: Halden in the foreground on the right; the king small and watchful on the dais in the left background
+    shot: medium shot over Halden's shoulder toward the dais
+    action: Halden gestures back toward the king on the dais
+    lighting: cold dawn light
+    text:
+      - {type: speech, speaker: halden, text: "And there's one man left who could walk into the Hall of the Dawn and take the crown off his head.", pos: top-left, to: [0.7, 0.35]}
+      - {type: speech, speaker: halden, text: "Not the knights. Not the Church. Not me.", pos: bottom-right, to: [0.7, 0.37]}
+  - id: p42
+    frame: inset
+    overlap: 0.15
+    location: sun_altar
+    characters: [halden]
+    shot: close-up
+    action: Halden's face, almost gentle
+    lighting: cold dawn light
+    text:
+      - {type: speech, speaker: halden, text: "A king can't sleep next to a dragon, Cass. Not even a tame one.", pos: top, to: [0.5, 0.6]}
+  - id: p43
+    frame: full
+    location: sun_altar
+    characters: [halden]
+    shot: medium shot
+    action: Halden touches the gold brooch of his new white cloak
+    lighting: dawn light on the gold
+    text:
+      - {type: speech, speaker: offpanel, text: "And you?", pos: top-right}
+      - {type: speech, speaker: halden, text: "Lord Commander of the Dawn Guard, as of this morning.", pos: mid-left, to: [0.5, 0.3]}
+      - {type: speech, speaker: halden, text: "The kingdom still needs a hero. It just needs one who kneels.", pos: bottom-left, to: [0.5, 0.32]}
+  - id: p44
+    frame: full
+    location: sun_altar
+    characters: [cassian, halden]
+    blocking: Cassian chained on the left; Halden on the right
+    shot: medium close two-shot
+    action: Cassian stares at Halden with cold fury; a flicker of something crosses Halden's face
+    lighting: cold dawn light
+    props: [church_chains]
+    text:
+      - {type: speech, speaker: cassian, text: "You held the pass with four hundred knights while forty-one of my people died on that mountain.", pos: top-left, to: [0.25, 0.3]}
+      - {type: speech, speaker: halden, text: "Someone had to survive to tell the story.", pos: bottom-right, to: [0.75, 0.35]}
+  - id: p45
+    frame: half
+    location: sun_altar
+    characters: [cassian]
+    props: [church_chains]
+    shot: close-up
+    action: Cassian, bloody-mouthed, staring
+    lighting: cold dawn light
+    text:
+      - {type: speech, speaker: cassian, text: "Was this always the plan?", pos: top, to: [0.5, 0.45]}
+  - id: p46
+    frame: half
+    location: sun_altar
+    characters: [halden]
+    shot: close-up
+    action: Halden looks away and says nothing
+    lighting: cold dawn light
+  - id: p47
+    frame: full
+    location: sun_altar
+    characters: [halden]
+    facing: {halden: back}
+    extras: armoured guards at the top of the steps
+    shot: medium shot from behind Halden
+    action: Halden turns away and nods to the guards waiting at the top of the steps
+    lighting: cold dawn light
+    text:
+      - {type: speech, speaker: halden, text: "There's one more thing. I'm sorry, Cass. I argued against it.", pos: top-left}
+
+  # ── Scene 5: Rook ────────────────────────────────────────────────────────
+  - id: p48
+    frame: tall
+    gap: pause
+    location: sun_altar
+    characters: [rook]
+    extras: four armoured knights dragging her by chains, holding her like a wild animal
+    shot: low-angle shot up the steps
+    action: four knights drag Rook up the last steps in chains; she is beaten and bloodied but her head is up
+    lighting: cold dawn light
+    props: [church_chains]
+    text:
+      - {type: narration, text: "They brought out Rook.", pos: top-left}
+  - id: p49
+    frame: full
+    location: sun_altar
+    characters: [luminant_crane]
+    shot: medium shot
+    action: the Luminant points at the captive girl, crying out to the crowd
+    lighting: dawn light
+    text:
+      - {type: shout, speaker: luminant_crane, text: "The *dragon's child!* Found unburnt in the ashes of Lessing!", pos: top-left, to: [0.5, 0.35]}
+      - {type: speech, speaker: luminant_crane, text: "Raised by the tainted one! We cleanse them both, so that nothing of the beast survives!", pos: bottom-right, to: [0.5, 0.37]}
+  - id: p50
+    frame: wide
+    tilt: -5
+    location: sun_altar
+    characters: [cassian]
+    props: [church_chains]
+    shot: dynamic medium shot
+    action: Cassian throws himself against the chains like an animal, his wrists split and bleeding, roaring
+    lighting: cold dawn light
+    text:
+      - {type: shout, speaker: cassian, text: "She's SIXTEEN! Take me! Burn me! Let her *go!*", pos: top-left, to: [0.5, 0.4]}
+  - id: p51
+    frame: full
+    location: sun_altar
+    characters: [rook]
+    extras: knights' armoured hands gripping her shoulders
+    shot: close-up
+    action: Rook looks across the platform at him, her ruined face very calm
+    lighting: cold dawn light, a little warmth from the rising sun on her face
+    props: [church_chains]
+    text:
+      - {type: speech, speaker: rook, text: "Hey, old man.", pos: top-left, to: [0.5, 0.55]}
+      - {type: speech, speaker: rook, text: "Don't look away. Okay?", pos: top-right, to: [0.5, 0.56]}
+  - id: p52
+    frame: full
+    location: sun_altar
+    characters: [rook]
+    extras: knights' armoured hands gripping her shoulders
+    shot: extreme close-up
+    action: Rook tries to smile, and her split lip bleeds
+    lighting: the rising sun warm on her face
+    props: [church_chains]
+    text:
+      - {type: speech, speaker: rook, text: "It's not your fault.", pos: top-left, to: [0.5, 0.6]}
+      - {type: speech, speaker: rook, text: "You told me home was wherever I was. So it's fine. I'm home.", pos: bottom-right, to: [0.5, 0.62]}
+  - id: p53
+    frame: wide
+    location: sun_altar
+    characters: [halden]
+    shot: close-up insert
+    action: Halden's gauntleted hand draws his longsword from its white scabbard
+    lighting: the rising sun flashing along the blade
+    text:
+      - {type: sfx, text: "SHING", pos: top-right, angle: -6}
+  - id: p54
+    frame: inset
+    overlap: 0.15
+    location: sun_altar
+    characters: [cassian]
+    shot: extreme close-up of his eyes
+    action: Cassian's eyes, wide open and wet, refusing to look away
+    lighting: the red-gold light of the rising sun
+    text:
+      - {type: narration, text: "I didn't look away. It was the last order she ever gave me. The only one I ever obeyed."}
+  - id: p55
+    frame: bleed
+    location: sun_altar
+    characters: []
+    extras: two black silhouettes on the platform against the rising sun, a kneeling small figure and a tall knight with his sword at the end of a downward arc
+    shot: wide shot from far below the platform, the sun directly behind it
+    action: two dark silhouettes stand against the huge rising sun, the knight's sword finishing its stroke; nothing is shown but outlines
+    lighting: a blinding red-gold sun behind, everything else in black silhouette
+    text:
+      - {type: narration, text: "It was quick. He was a good swordsman. That was the worst part.", pos: top-left}
+      - {type: narration, text: "I had taught him that cut myself.", pos: bottom-right}
+
+  # ── Scene 6: the pyre and the rebirth ────────────────────────────────────
+  - id: p56
+    frame: tall
+    gap: scene
+    location: sun_altar
+    characters: [cassian]
+    extras: the roaring crowd, a blur through the heat
+    shot: wide shot from the front of the platform
+    action: the ring of firewood blazes up around the white pillar; flames climb around the chained man as the crowd roars below
+    lighting: towering orange fire against the morning sky
+    props: [church_chains]
+    text:
+      - {type: narration, text: "They lit the pyre a little after sunrise.", pos: top-left}
+  - id: p57
+    frame: full
+    location: sun_altar
+    characters: [cassian]
+    shot: medium close-up through the flames
+    action: Cassian's dark silhouette inside a wall of fire, head bowed, the square beyond a shimmering blur
+    lighting: blinding orange fire, the figure in silhouette
+    text:
+      - {type: narration, text: "I should have let the dragon have you all.", pos: top-left}
+  - id: p58
+    frame: inset
+    overlap: 0.15
+    location: sun_altar
+    characters: [cassian]
+    shot: extreme close-up of the mark on his chest
+    action: in the middle of the fire, the dragon-scale mark over his heart glows brighter than the flames and begins to beat like a second heart
+    lighting: the red pulse of the mark, the only thing in the fire that is not burning
+    text:
+      - {type: sfx, text: "THUM.", pos: top-left, angle: -4}
+      - {type: sfx, text: "THUM.", pos: bottom-right, angle: 4}
+  - id: p59
+    frame: tall
+    location: sun_altar
+    characters: [cassian]
+    shot: medium shot, the fire all around
+    action: the flames bend inward like grass in the wind and pour into the glowing mark on Cassian's chest in a spiralling vortex, the fire, the light and the dawn all draining into one red point
+    lighting: a swirling vortex of fire collapsing into a single blazing red point
+  - id: p60
+    frame: bleed
+    gap: pause
+    location: void
+    style_ref: false
+    characters: []
+    shot: wide shot
+    action: total darkness with one tiny burning red point of light in the centre
+    lighting: pitch black, a single red ember
+    text:
+      - {type: speech, speaker: offpanel, text: "Not yet, little king.", pos: mid}
+  - id: p61
+    frame: bleed
+    scene_break: true
+    location: birth_chamber
+    characters: []
+    extras: huge blurred hands reaching in from the edges
+    shot: blurred point-of-view shot of a newborn baby
+    action: a blinding, overexposed blur of candlelight and white linen with huge, soft, out-of-focus hands reaching in from the edges
+    lighting: overwhelming soft white-gold candlelight
+    text:
+      - {type: narration, text: "Cold. Then light, too bright.", pos: top-left}
+      - {type: narration, text: "My whole body was wrong. Small. Soft. Weak.", pos: bottom-right}
+  - id: p62
+    frame: wide
+    location: birth_chamber
+    characters: [midwife, baby_wren]
+    shot: medium close-up
+    action: the stout midwife holds up the tiny newborn, who is screaming furiously, red-faced, fists clenched
+    lighting: warm candlelight and firelight
+    text:
+      - {type: narration, text: "I tried to scream Rook's name.", pos: top-left}
+      - {type: sfx, text: "WAAAAAHH", pos: bottom-right, angle: -6}
+  - id: p63
+    frame: full
+    location: birth_chamber
+    characters: [lady_isolde, midwife, baby_wren]
+    pose: {lady_isolde: lying back against the pillows in the four-poster bed, exhausted and smiling}
+    blocking: Lady Isolde lies in the bed on the left; the midwife stands at the bedside on the right, holding out the swaddled baby to her
+    shot: medium-wide shot
+    action: the midwife lays the swaddled newborn into the exhausted mother's arms; the mother laughs weakly with relief
+    lighting: warm candlelight and the low glow of the fireplace
+    text:
+      - {type: speech, speaker: lady_isolde, text: "There. There. Listen to those lungs.", pos: top-left, to: [0.25, 0.4]}
+      - {type: speech, speaker: midwife, text: "It's a girl, my lady. A healthy little girl.", pos: top-right, to: [0.72, 0.3]}
+  - id: p64
+    frame: inset
+    gap: pause
+    location: birth_chamber
+    characters: [baby_wren]
+    shot: extreme close-up of the baby's tiny chest
+    action: on the newborn's chest, just above the edge of the swaddling cloth, a faint ember-red glow pulses beneath the skin
+    lighting: dim candlelight, the faint red pulse
+    text:
+      - {type: narration, text: "Under my breastbone, very small, very warm, something began to beat."}

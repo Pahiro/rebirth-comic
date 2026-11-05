@@ -1,3 +1,125 @@
 # Continuity ledger. Each change applies from its panel onwards, through every later part.
-initial: {}
-events: []
+# An empty string clears an attribute (e.g. an injury that has healed, a mark hidden by clothes).
+initial:
+  time: midday, but dark as dusk beneath the ash clouds
+  weather: ashfall
+  cassian.holding: cassian_sword
+  rook.holding: rook_spear
+  rook.injury: her left shin is broken and bent at a wrong angle below the knee, the trouser leg torn and bloodied; she leans her weight on her spear
+events:
+  # ── Part 1 / chapter 1: the Throat ──────────────────────────────────────────
+  - at: 1/p29
+    set:
+      cassian.injury: the left pauldron and the armour of his left shoulder melted away, exposing a burned, blistered left shoulder; a trickle of blood from the corner of his mouth
+    note: Thrown by the dragon; armour melting off his shoulder (prose).
+  - at: 1/p44
+    set:
+      time: an hour after the battle, the light dim and grey
+      weather: thinning ashfall, the edges of the ash clouds faintly visible for the first time
+      cassian.holding: ""
+    note: The sword is left lying in the ash beside him (panel props from here).
+  - at: 1/p47
+    set:
+      cassian.outfit:
+        base: >-
+          battered field plate armour of dark blackened steel with the dented breastplate unbuckled
+          and pulled open at the chest, a soot-grey quilted gambeson underneath also pulled open to
+          bare the chest, steel vambraces and greaves, scorched dark-brown leather gauntlets and boots,
+          a tattered knee-length charcoal-grey cloak hanging from the right shoulder; everything
+          heavily scorched and caked with grey ash
+        back: plain tattered charcoal-grey cloak over the back, no emblem
+      cassian.mark: a palm-sized scar shaped like a single dragon scale on the skin over his heart, the deep red-orange colour of a banked coal, glowing faintly
+    note: He pulls the breastplate open; the dragon's mark is seen for the first time.
+
+  # ── Part 2 / chapter 2: the triumph, the feast, the altar ──────────────────
+  - at: 2/p01
+    set:
+      time: late morning, eleven days later
+      weather: overcast, with the first thin breaks of watery sunlight
+      cassian.outfit:
+        base: >-
+          a clean knee-length coat of dark charcoal wool, buttoned to the throat, over a black linen
+          shirt; dark-brown leather trousers; black leather riding boots; a plain dark-brown leather sword belt
+        back: plain back of the charcoal coat, no emblem
+      cassian.injury: a healing scabbed cut at the left corner of his mouth
+      cassian.mark: ""
+      cassian.carrying: cassian_sword
+      rook.outfit:
+        base: >-
+          a clean dark-red padded leather jerkin over a grey linen shirt, black leather bracers, a
+          wide black belt, dark-grey wool trousers, one scuffed black knee boot on the right foot
+        back: plain back of the dark-red jerkin, no emblem
+      rook.injury: her left leg bound in a wooden splint from knee to ankle with linen strips, no boot on that foot
+      rook.holding: ""
+    note: The ride into Solmere. Nobody is armoured but Halden; Cassian's mark is hidden under the coat.
+  - at: 2/p08
+    set:
+      time: night
+      cassian.carrying: ""
+      rook.outfit:
+        base: >-
+          a borrowed, slightly too-large floor-length gown of pale cornflower-blue silk with long
+          sleeves and a square neckline, a narrow silver sash at the waist; she wears it stiffly and
+          the hem is hitched up over the splinted leg
+        back: plain back of the blue gown, laced with silver ribbon
+    note: The feast. No weapons in the Hall.
+  - at: 2/p16
+    set: {halden.holding: golden_cup}
+  - at: 2/p17
+    set: {halden.holding: "", cassian.holding: golden_cup}
+  - at: 2/p21
+    set: {cassian.holding: ""}
+  - at: 2/p22
+    set: {rook.holding: carving_knife}
+  - at: 2/p24
+    set:
+      time: dawn, the low sun just above the rooftops
+      weather: a clear, cold morning
+      rook.holding: ""
+      cassian.outfit:
+        base: >-
+          a torn and filthy black linen shirt, dark-brown leather trousers, bare feet; no coat, no
+          belt, no boots
+        back: plain back of the torn black shirt
+      cassian.injury: a bruised, swollen face and a split lower lip from his arrest; raw red chafing at both wrists
+      cassian.holding: ""
+    note: Chained at the Sun Altar (church_chains go in each panel's props).
+  - at: 2/p27
+    set:
+      halden.outfit:
+        base: >-
+          polished, spotless silver-white full plate armour with gold trim along every edge, a white
+          surcoat over it, a white leather sword belt, a longsword at the left hip in a white scabbard
+          with a gold-capped hilt, and a new floor-length cloak of white wool lined with gold silk,
+          pinned at the right shoulder with a large round gold brooch
+        front: a gold embroidered sunburst on the chest of the white surcoat
+        back: the long white cloak hanging down the back, a gold sunburst embroidered across its centre
+    note: Lord Commander of the Dawn Guard as of this morning.
+  - at: 2/p29
+    set:
+      cassian.outfit:
+        base: >-
+          a torn and filthy black linen shirt ripped open down to the waist, baring his chest,
+          dark-brown leather trousers, bare feet; no coat, no belt, no boots
+        back: plain back of the torn black shirt
+      cassian.mark: a palm-sized scar shaped like a single dragon scale on the skin over his heart, the deep red-orange colour of a banked coal, glowing faintly
+    note: The acolytes rip the shirt open; the mark is shown to the crowd.
+  - at: 2/p48
+    set:
+      rook.outfit:
+        base: >-
+          the pale cornflower-blue silk gown torn to rags and stiff with dried blood, one sleeve
+          ripped away, the hem shredded above the knees; barefoot
+        back: back of the same ragged blue gown, torn open across the shoulders
+      rook.injury: >-
+        badly beaten: both eyes swollen almost shut and bruised purple, her lower lip split to the
+        chin, bloody knuckles; her left leg has no splint and hangs bent and useless
+    note: She fought for a night and a day. Re-broken leg (prose).
+  - at: 2/p56
+    set:
+      time: just after sunrise
+  - at: 2/p61
+    set:
+      time: night
+      weather: a still, clear night
+    note: The rebirth. Ashgrove manor, the night Wren is born.

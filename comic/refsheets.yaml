@@ -1,1 +1,391 @@
-{}
+loc:throat_slope:
+- version: 1
+  look_hash: 823c100394
+  first_needed: 1/p01
+  image: refsheets/loc-throat_slope-v1.png
+  approved: false
+  look:
+    place: 'the outer slope of a vast volcanic caldera in a burnt wasteland: steep
+      slopes of cracked black volcanic glass and grey ash, veined with glowing rivers
+      of molten orange slag; broken lances, shields and fallen soldiers half buried
+      in ash; a dark sky of churning ash clouds lit orange from below; grey ash falling
+      steadily like snow'
+    layout: the slope climbs steeply from the bottom left up to the jagged caldera
+      rim at the top right; two glowing slag rivers run down the slope; the burnt
+      wasteland stretches away flat to the horizon below, with a narrow pass between
+      two black ridges in the far distance
+cassian:
+- version: 1
+  look_hash: 51adb04b66
+  first_needed: 1/p03
+  image: refsheets/cassian-v1.png
+  approved: false
+  look:
+    heritage: northern European-looking, fair skin weathered to a ruddy tan by years
+      of sun and fire
+    identity: 'Cassian Vale: man, 33, tall (190 cm) and broad-shouldered with a heavy,
+      battle-hardened swordsman''s build, square jaw with dark stubble, deep-set steel-grey
+      eyes with tired lines at the corners, a pale old scar running diagonally across
+      the bridge of his nose, a notch missing from the top of his left ear'
+    outfit: &id001
+      base: 'battered field plate armour of dark blackened steel: a dented breastplate
+        over a soot-grey quilted gambeson, steel pauldrons, vambraces and greaves,
+        scorched dark-brown leather gauntlets and boots; a tattered, knee-length charcoal-grey
+        cloak hanging from the left shoulder; everything heavily scorched and caked
+        with grey ash'
+      front: plain breastplate, no crest, no emblem; a long scorched gouge across
+        its left side
+      back: plain tattered charcoal-grey cloak over the back, no emblem
+    hair: short, roughly cropped dark-brown hair with a single streak of grey above
+      the right temple
+- version: 2
+  look_hash: e78e8ea6a1
+  first_needed: 1/p29
+  image: refsheets/cassian-v2.png
+  approved: false
+  look:
+    heritage: northern European-looking, fair skin weathered to a ruddy tan by years
+      of sun and fire
+    identity: 'Cassian Vale: man, 33, tall (190 cm) and broad-shouldered with a heavy,
+      battle-hardened swordsman''s build, square jaw with dark stubble, deep-set steel-grey
+      eyes with tired lines at the corners, a pale old scar running diagonally across
+      the bridge of his nose, a notch missing from the top of his left ear'
+    outfit: *id001
+    hair: short, roughly cropped dark-brown hair with a single streak of grey above
+      the right temple
+    injury: the left pauldron and the armour of his left shoulder melted away, exposing
+      a burned, blistered left shoulder; a trickle of blood from the corner of his
+      mouth
+- version: 3
+  look_hash: a96f0542b9
+  first_needed: 1/p47
+  image: refsheets/cassian-v3.png
+  approved: false
+  look:
+    heritage: northern European-looking, fair skin weathered to a ruddy tan by years
+      of sun and fire
+    identity: 'Cassian Vale: man, 33, tall (190 cm) and broad-shouldered with a heavy,
+      battle-hardened swordsman''s build, square jaw with dark stubble, deep-set steel-grey
+      eyes with tired lines at the corners, a pale old scar running diagonally across
+      the bridge of his nose, a notch missing from the top of his left ear'
+    outfit:
+      base: battered field plate armour of dark blackened steel with the dented breastplate
+        unbuckled and pulled open at the chest, a soot-grey quilted gambeson underneath
+        also pulled open to bare the chest, steel vambraces and greaves, scorched
+        dark-brown leather gauntlets and boots, a tattered knee-length charcoal-grey
+        cloak hanging from the right shoulder; everything heavily scorched and caked
+        with grey ash
+      back: plain tattered charcoal-grey cloak over the back, no emblem
+    hair: short, roughly cropped dark-brown hair with a single streak of grey above
+      the right temple
+    injury: the left pauldron and the armour of his left shoulder melted away, exposing
+      a burned, blistered left shoulder; a trickle of blood from the corner of his
+      mouth
+    mark: a palm-sized scar shaped like a single dragon scale on the skin over his
+      heart, the deep red-orange colour of a banked coal, glowing faintly
+- version: 4
+  look_hash: 73b62a958e
+  first_needed: 2/p03
+  image: refsheets/cassian-v4.png
+  approved: false
+  look:
+    heritage: northern European-looking, fair skin weathered to a ruddy tan by years
+      of sun and fire
+    identity: 'Cassian Vale: man, 33, tall (190 cm) and broad-shouldered with a heavy,
+      battle-hardened swordsman''s build, square jaw with dark stubble, deep-set steel-grey
+      eyes with tired lines at the corners, a pale old scar running diagonally across
+      the bridge of his nose, a notch missing from the top of his left ear'
+    outfit:
+      base: a clean knee-length coat of dark charcoal wool, buttoned to the throat,
+        over a black linen shirt; dark-brown leather trousers; black leather riding
+        boots; a plain dark-brown leather sword belt
+      back: plain back of the charcoal coat, no emblem
+    hair: short, roughly cropped dark-brown hair with a single streak of grey above
+      the right temple
+    injury: a healing scabbed cut at the left corner of his mouth
+- version: 5
+  look_hash: 903edc6e89
+  first_needed: 2/p24
+  image: refsheets/cassian-v5.png
+  approved: false
+  look:
+    heritage: northern European-looking, fair skin weathered to a ruddy tan by years
+      of sun and fire
+    identity: 'Cassian Vale: man, 33, tall (190 cm) and broad-shouldered with a heavy,
+      battle-hardened swordsman''s build, square jaw with dark stubble, deep-set steel-grey
+      eyes with tired lines at the corners, a pale old scar running diagonally across
+      the bridge of his nose, a notch missing from the top of his left ear'
+    outfit:
+      base: a torn and filthy black linen shirt, dark-brown leather trousers, bare
+        feet; no coat, no belt, no boots
+      back: plain back of the torn black shirt
+    hair: short, roughly cropped dark-brown hair with a single streak of grey above
+      the right temple
+    injury: a bruised, swollen face and a split lower lip from his arrest; raw red
+      chafing at both wrists
+- version: 6
+  look_hash: c0d5f2486b
+  first_needed: 2/p29
+  image: refsheets/cassian-v6.png
+  approved: false
+  look:
+    heritage: northern European-looking, fair skin weathered to a ruddy tan by years
+      of sun and fire
+    identity: 'Cassian Vale: man, 33, tall (190 cm) and broad-shouldered with a heavy,
+      battle-hardened swordsman''s build, square jaw with dark stubble, deep-set steel-grey
+      eyes with tired lines at the corners, a pale old scar running diagonally across
+      the bridge of his nose, a notch missing from the top of his left ear'
+    outfit:
+      base: a torn and filthy black linen shirt ripped open down to the waist, baring
+        his chest, dark-brown leather trousers, bare feet; no coat, no belt, no boots
+      back: plain back of the torn black shirt
+    hair: short, roughly cropped dark-brown hair with a single streak of grey above
+      the right temple
+    injury: a bruised, swollen face and a split lower lip from his arrest; raw red
+      chafing at both wrists
+    mark: a palm-sized scar shaped like a single dragon scale on the skin over his
+      heart, the deep red-orange colour of a banked coal, glowing faintly
+prop:cassian_sword:
+- version: 1
+  look_hash: f784af471f
+  first_needed: 1/p03
+  image: refsheets/prop-cassian_sword-v1.png
+  approved: false
+  look:
+    object: 'a plain, unadorned soldier''s longsword about 110 cm long: a straight
+      double-edged blade of dark, mottled grey steel showing faint lines where it
+      has been reforged many times, a simple straight iron crossguard, a grip wrapped
+      in worn brown leather and a round iron pommel'
+rook:
+- version: 1
+  look_hash: a8f6585959
+  first_needed: 1/p06
+  image: refsheets/rook-v1.png
+  approved: false
+  look:
+    heritage: East Asian-looking, pale ivory skin
+    identity: 'Rook: girl, 16, small (158 cm), wiry and lean with a fighter''s build,
+      sharp narrow face, striking pale silver-grey eyes with no colour in the irises,
+      a thin white scar through her right eyebrow, faint burn-scar mottling on both
+      forearms'
+    outfit:
+      base: a dark-red padded leather jerkin over a grey linen shirt, black leather
+        bracers, a wide black belt, dark-grey wool trousers tucked into scuffed black
+        knee boots, no armour plates; everything grey with ash and soot
+      back: plain back of the dark-red jerkin, no emblem
+    hair: short, ragged, self-cut black hair just above the jaw, with a heavy fringe
+    injury: her left shin is broken and bent at a wrong angle below the knee, the
+      trouser leg torn and bloodied; she leans her weight on her spear
+- version: 2
+  look_hash: 134f1b4b4e
+  first_needed: 2/p03
+  image: refsheets/rook-v2.png
+  approved: false
+  look:
+    heritage: East Asian-looking, pale ivory skin
+    identity: 'Rook: girl, 16, small (158 cm), wiry and lean with a fighter''s build,
+      sharp narrow face, striking pale silver-grey eyes with no colour in the irises,
+      a thin white scar through her right eyebrow, faint burn-scar mottling on both
+      forearms'
+    outfit:
+      base: a clean dark-red padded leather jerkin over a grey linen shirt, black
+        leather bracers, a wide black belt, dark-grey wool trousers, one scuffed black
+        knee boot on the right foot
+      back: plain back of the dark-red jerkin, no emblem
+    hair: short, ragged, self-cut black hair just above the jaw, with a heavy fringe
+    injury: her left leg bound in a wooden splint from knee to ankle with linen strips,
+      no boot on that foot
+- version: 3
+  look_hash: 0ecc7d311a
+  first_needed: 2/p09
+  image: refsheets/rook-v3.png
+  approved: false
+  look:
+    heritage: East Asian-looking, pale ivory skin
+    identity: 'Rook: girl, 16, small (158 cm), wiry and lean with a fighter''s build,
+      sharp narrow face, striking pale silver-grey eyes with no colour in the irises,
+      a thin white scar through her right eyebrow, faint burn-scar mottling on both
+      forearms'
+    outfit:
+      base: a borrowed, slightly too-large floor-length gown of pale cornflower-blue
+        silk with long sleeves and a square neckline, a narrow silver sash at the
+        waist; she wears it stiffly and the hem is hitched up over the splinted leg
+      back: plain back of the blue gown, laced with silver ribbon
+    hair: short, ragged, self-cut black hair just above the jaw, with a heavy fringe
+    injury: her left leg bound in a wooden splint from knee to ankle with linen strips,
+      no boot on that foot
+- version: 4
+  look_hash: 809b435868
+  first_needed: 2/p48
+  image: refsheets/rook-v4.png
+  approved: false
+  look:
+    heritage: East Asian-looking, pale ivory skin
+    identity: 'Rook: girl, 16, small (158 cm), wiry and lean with a fighter''s build,
+      sharp narrow face, striking pale silver-grey eyes with no colour in the irises,
+      a thin white scar through her right eyebrow, faint burn-scar mottling on both
+      forearms'
+    outfit:
+      base: the pale cornflower-blue silk gown torn to rags and stiff with dried blood,
+        one sleeve ripped away, the hem shredded above the knees; barefoot
+      back: back of the same ragged blue gown, torn open across the shoulders
+    hair: short, ragged, self-cut black hair just above the jaw, with a heavy fringe
+    injury: 'badly beaten: both eyes swollen almost shut and bruised purple, her lower
+      lip split to the chin, bloody knuckles; her left leg has no splint and hangs
+      bent and useless'
+prop:rook_spear:
+- version: 1
+  look_hash: 8036ceef30
+  first_needed: 1/p06
+  image: refsheets/prop-rook_spear-v1.png
+  approved: false
+  look:
+    object: 'a long fighting spear about 2 m long: a straight ash-wood shaft darkened
+      by handling, a narrow leaf-shaped steel spearhead, and a strip of faded dark-red
+      cloth tied just below the head'
+loc:throat_caldera:
+- version: 1
+  look_hash: 201eb27e2d
+  first_needed: 1/p17
+  image: refsheets/loc-throat_caldera-v1.png
+  approved: false
+  look:
+    place: 'inside a vast volcanic caldera: a broad lake of churning molten fire in
+      the centre, ringed by a wide shore of black volcanic glass; sheer black cliff
+      walls all around rising to a jagged rim; a dark sky of churning ash clouds lit
+      orange from below; grey ash falling like snow; heat haze everywhere'
+    layout: a round crater; the fire lake fills the centre; a wide flat shore of black
+      glass runs all the way round between the lake and the cliff walls; the climb
+      in from the outer slope comes over the rim on the south side
+vharoth:
+- version: 1
+  look_hash: c04a95f3dc
+  first_needed: 1/p18
+  image: refsheets/vharoth-v1.png
+  approved: false
+  look:
+    identity: 'Vharoth the Unending: an ancient elder dragon, colossal (larger than
+      a cathedral), long and serpentine with four powerful legs and two vast leathery
+      wings; scales like old embers, charcoal-black at the edges and glowing dull
+      red beneath; a crown of six backswept black horns; molten-gold eyes with slit
+      pupils; a jaw full of black teeth; a long pale-grey scar running down the centre
+      of his chest through the scales'
+halden:
+- version: 1
+  look_hash: 70e3638266
+  first_needed: 1/p50
+  image: refsheets/halden-v1.png
+  approved: false
+  look:
+    heritage: northern European-looking, fair pale skin
+    identity: 'Halden Brask: man, 33, tall (185 cm), athletic and handsome, an open,
+      charming, clean-shaven face with a strong chin, warm bright-blue eyes, an easy
+      smile'
+    outfit:
+      base: polished, spotless silver-white full plate armour with gold trim along
+        every edge, a white surcoat over it, a white leather sword belt, a longsword
+        at the left hip in a white scabbard with a gold-capped hilt
+      front: a gold embroidered sunburst on the chest of the white surcoat
+      back: plain white back of the surcoat, no emblem
+    hair: wavy golden-blond hair swept back to the collar
+- version: 2
+  look_hash: ae9ba44b5d
+  first_needed: 2/p27
+  image: refsheets/halden-v2.png
+  approved: false
+  look:
+    heritage: northern European-looking, fair pale skin
+    identity: 'Halden Brask: man, 33, tall (185 cm), athletic and handsome, an open,
+      charming, clean-shaven face with a strong chin, warm bright-blue eyes, an easy
+      smile'
+    outfit:
+      base: polished, spotless silver-white full plate armour with gold trim along
+        every edge, a white surcoat over it, a white leather sword belt, a longsword
+        at the left hip in a white scabbard with a gold-capped hilt, and a new floor-length
+        cloak of white wool lined with gold silk, pinned at the right shoulder with
+        a large round gold brooch
+      front: a gold embroidered sunburst on the chest of the white surcoat
+      back: the long white cloak hanging down the back, a gold sunburst embroidered
+        across its centre
+    hair: wavy golden-blond hair swept back to the collar
+loc:kings_road:
+- version: 1
+  look_hash: 73981e361c
+  first_needed: 2/p01
+  image: refsheets/loc-kings_road-v1.png
+  approved: false
+  look:
+    place: the last stretch of a wide paved royal road leading to the white walls
+      and gold-roofed towers of the capital city of Solmere; dense crowds of common
+      folk lining both sides; paper flowers in many colours drifting through the air;
+      a pale, overcast sky with the first thin patches of watery sunlight
+    layout: the road runs straight ahead into the distance toward the city gate; crowds
+      line both sides three and four deep behind a low stone kerb; the city walls
+      and towers rise at the end of the road
+loc:hall_of_dawn:
+- version: 1
+  look_hash: 389f381f8a
+  first_needed: 2/p08
+  image: refsheets/loc-hall_of_dawn-v1.png
+  approved: false
+  look:
+    place: 'a vast royal feasting hall: towering white marble pillars carved with
+      gold sunbursts, a gilded vaulted ceiling with a painted sun at its centre, long
+      banquet tables with white cloths and gold plates, golden braziers burning on
+      tall stands, noble guests in rich gowns and doublets; at the far end a raised
+      dais with a tall golden throne whose back is a fan of gold rays'
+    layout: the hall runs long and straight from the entrance to the throne dais at
+      the far end; two rows of white pillars run down its length; two long banquet
+      tables stand between the pillars, one on each side; a wide open aisle of polished
+      white marble runs down the centre to the dais steps
+king_osric:
+- version: 1
+  look_hash: e5d5d980ca
+  first_needed: 2/p12
+  image: refsheets/king_osric-v1.png
+  approved: false
+  look:
+    heritage: northern European-looking, pale sallow skin
+    identity: 'King Osric the Third: man, about 60, tall and thin with a slight stoop,
+      long narrow face, sunken cheeks, a narrow, neatly trimmed grey beard, pale watery-blue
+      eyes that are always watching'
+    outfit:
+      base: a long robe of deep crimson velvet with gold-embroidered cuffs and hem,
+        a heavy white ermine mantle over the shoulders, many gold rings, a crown of
+        gold spikes shaped like the rays of the sun
+      back: the plain white ermine mantle hanging down the back
+    hair: thin grey hair combed straight back
+luminant_crane:
+- version: 1
+  look_hash: 4fc5002fea
+  first_needed: 2/p12
+  image: refsheets/luminant_crane-v1.png
+  approved: false
+  look:
+    heritage: southern European-looking, olive skin
+    identity: 'High Luminant Aldous Crane: man, about 55, average height, soft and
+      well fed, round clean-shaven face, heavy-lidded dark-brown eyes, a thin practised
+      smile'
+    outfit:
+      base: layered floor-length robes of brilliant white silk, a gold stole hanging
+        from both shoulders, white gloves, a heavy gold pendant of an eight-spoked
+        sun wheel on a chain
+      front: a large gold embroidered eight-spoked wheel on the chest of the robe
+      back: plain white back of the robes, the gold stole hanging behind the neck
+    hair: shaven head with a neat grey fringe of hair at the back
+loc:sun_altar:
+- version: 1
+  look_hash: cfdee72244
+  first_needed: 2/p24
+  image: refsheets/loc-sun_altar-v1.png
+  approved: false
+  look:
+    place: a huge city square paved in pale stone, packed with thousands of people;
+      in its centre a tall round platform of white stone at the top of a hundred white
+      steps; a single white stone pillar stands at the centre of the platform; on
+      the platform's far side a canopied wooden dais of white and gold; tall white-and-gold
+      buildings with gold domes surround the square
+    layout: the hundred steps rise on all sides to the round white platform; the white
+      pillar stands exactly in the centre of the platform, ringed by waist-high firewood;
+      the canopied dais stands at the platform's north edge facing the pillar; the
+      crowd fills the square all around the base of the steps

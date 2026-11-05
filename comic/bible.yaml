@@ -1,26 +1,235 @@
 # bible.yaml: the fixed facts every prompt is built from. Amend it, don't fork it.
-# See .claude/skills/webtoon-comic/references/bible-template.yaml for every field.
+# The story is original, so nearly every visual detail here is derived (rule 11) and is now
+# canon for the comic. See .claude/skills/webtoon-comic/references/bible-template.yaml.
 title: Untitled Rebirth   # working title
 source: original          # our own story; the prose lives in source/ch-NN.md
 author: Bennet
 # Drive handoff folder: Comic Handoff/<this>. Keep it fixed even when the title changes.
 handoff_folder: Rebirth Comic
-mapping: {}               # part -> [chapters], filled in as parts are planned
+mapping:
+  1: [1]
+  2: [2]
 
-# DRAFT style: dark, gritty manhwa. Lock it before the first reference sheet.
 style: >-
   Korean manhwa style digital illustration for a dark fantasy webtoon; sharp confident black
   ink linework with heavy spotted blacks; dramatic chiaroscuro cel shading with two hard
   shadow tones and a thin rim light; desaturated palette of ash grey, bone white, iron black
-  and dried-blood crimson, with ember-orange as the only warm accent; realistic adult
+  and dried-blood crimson, with ember-orange and gold as the only warm accents; realistic adult
   proportions (8 heads tall), sharp angular faces, intense narrow eyes; textured painterly
   backgrounds of grime, smoke, soot and weathered stone behind crisp characters
 refsheets: true
+# The lead's first sheet sets the look for everything else; it is drawn alone, first.
+style_reference: refsheets/cassian-v1.png
 negative: no text, no letters, no numbers, no runes or writing, no speech bubbles, no captions, no watermark, no signature
 
-families: {}
-characters: {}
-props: {}
-locations: {}
+# Fantasy kingdom, but heritage is still pinned in real-world terms so faces don't drift.
+families:
+  ashgrove:
+    heritage: northern European-looking, fair skin with cool undertones   # derived; Wren's family
+
+characters:
+  cassian:
+    heritage: northern European-looking, fair skin weathered to a ruddy tan by years of sun and fire   # derived
+    identity: >-
+      Cassian Vale: man, 33, tall (190 cm) and broad-shouldered with a heavy, battle-hardened
+      swordsman's build, square jaw with dark stubble, deep-set steel-grey eyes with tired lines
+      at the corners, a pale old scar running diagonally across the bridge of his nose, a notch
+      missing from the top of his left ear
+    hair: short, roughly cropped dark-brown hair with a single streak of grey above the right temple
+    outfit:
+      base: >-
+        battered field plate armour of dark blackened steel: a dented breastplate over a soot-grey
+        quilted gambeson, steel pauldrons, vambraces and greaves, scorched dark-brown leather
+        gauntlets and boots; a tattered, knee-length charcoal-grey cloak hanging from the left
+        shoulder; everything heavily scorched and caked with grey ash
+      front: plain breastplate, no crest, no emblem; a long scorched gouge across its left side
+      back: plain tattered charcoal-grey cloak over the back, no emblem
+  rook:
+    heritage: East Asian-looking, pale ivory skin   # derived: a foundling, parents unknown
+    identity: >-
+      Rook: girl, 16, small (158 cm), wiry and lean with a fighter's build, sharp narrow face,
+      striking pale silver-grey eyes with no colour in the irises, a thin white scar through her
+      right eyebrow, faint burn-scar mottling on both forearms
+    hair: short, ragged, self-cut black hair just above the jaw, with a heavy fringe
+    outfit:
+      base: >-
+        a dark-red padded leather jerkin over a grey linen shirt, black leather bracers, a wide
+        black belt, dark-grey wool trousers tucked into scuffed black knee boots, no armour plates;
+        everything grey with ash and soot
+      back: plain back of the dark-red jerkin, no emblem
+  halden:
+    heritage: northern European-looking, fair pale skin   # derived
+    identity: >-
+      Halden Brask: man, 33, tall (185 cm), athletic and handsome, an open, charming, clean-shaven
+      face with a strong chin, warm bright-blue eyes, an easy smile
+    hair: wavy golden-blond hair swept back to the collar
+    outfit:
+      base: >-
+        polished, spotless silver-white full plate armour with gold trim along every edge, a white
+        surcoat over it, a white leather sword belt, a longsword at the left hip in a white scabbard
+        with a gold-capped hilt
+      front: a gold embroidered sunburst on the chest of the white surcoat
+      back: plain white back of the surcoat, no emblem
+  vharoth:
+    # Not human: no heritage. A creature lock string instead.
+    identity: >-
+      Vharoth the Unending: an ancient elder dragon, colossal (larger than a cathedral), long and
+      serpentine with four powerful legs and two vast leathery wings; scales like old embers,
+      charcoal-black at the edges and glowing dull red beneath; a crown of six backswept black
+      horns; molten-gold eyes with slit pupils; a jaw full of black teeth; a long pale-grey scar
+      running down the centre of his chest through the scales
+  king_osric:
+    heritage: northern European-looking, pale sallow skin   # derived
+    identity: >-
+      King Osric the Third: man, about 60, tall and thin with a slight stoop, long narrow face,
+      sunken cheeks, a narrow, neatly trimmed grey beard, pale watery-blue eyes that are always
+      watching
+    hair: thin grey hair combed straight back
+    outfit:
+      base: >-
+        a long robe of deep crimson velvet with gold-embroidered cuffs and hem, a heavy white ermine
+        mantle over the shoulders, many gold rings, a crown of gold spikes shaped like the rays of the sun
+      back: the plain white ermine mantle hanging down the back
+  luminant_crane:
+    heritage: southern European-looking, olive skin   # derived
+    identity: >-
+      High Luminant Aldous Crane: man, about 55, average height, soft and well fed, round
+      clean-shaven face, heavy-lidded dark-brown eyes, a thin practised smile
+    hair: shaven head with a neat grey fringe of hair at the back
+    outfit:
+      base: >-
+        layered floor-length robes of brilliant white silk, a gold stole hanging from both
+        shoulders, white gloves, a heavy gold pendant of an eight-spoked sun wheel on a chain
+      front: a large gold embroidered eight-spoked wheel on the chest of the robe
+      back: plain white back of the robes, the gold stole hanging behind the neck
+  granary_woman:
+    sheet: false
+    heritage: northern European-looking, fair skin reddened by work   # derived
+    identity: "the granary woman: woman, about 30, thin and careworn, hollow cheeks, light-brown hair tied up in a faded headscarf"
+    outfit: a patched brown wool dress with a stained cream apron, a grey shawl, worn wooden clogs
+  granary_children:
+    sheet: false
+    heritage: northern European-looking, fair skin   # derived; her children
+    identity: "the granary woman's two children: a boy of about 8 and a girl of about 6, thin, light-brown hair, smudged faces"
+    outfit: patched, faded brown and grey wool tunics and trousers, bare feet
+  lady_isolde:
+    sheet: false
+    family: ashgrove
+    identity: "Lady Isolde Ashgrove: woman, 30, slender and elegant, oval face, high cheekbones, soft green eyes"
+    hair: long chestnut-brown hair, loose and damp with sweat
+    outfit: a plain white linen nightgown, the bedclothes pulled up to her waist
+  midwife:
+    sheet: false
+    heritage: northern European-looking, fair ruddy skin   # derived
+    identity: "the midwife: woman, about 50, stout and strong, round kindly face, deep laugh lines"
+    hair: grey hair under a white linen cap
+    outfit: a plain grey wool dress with the sleeves rolled to the elbow and a white linen apron
+  baby_wren:
+    sheet: false
+    family: ashgrove
+    identity: "baby Wren: a newborn baby girl, red-faced and crying, a few wisps of dark hair"
+    outfit: wrapped in a cream linen swaddling cloth
+
+props:
+  cassian_sword:
+    sheet: true
+    description: >-
+      a plain, unadorned soldier's longsword about 110 cm long: a straight double-edged blade of
+      dark, mottled grey steel showing faint lines where it has been reforged many times, a
+      simple straight iron crossguard, a grip wrapped in worn brown leather and a round iron pommel
+  rook_spear:
+    sheet: true
+    description: >-
+      a long fighting spear about 2 m long: a straight ash-wood shaft darkened by handling, a
+      narrow leaf-shaped steel spearhead, and a strip of faded dark-red cloth tied just below the head
+  golden_cup:
+    description: a tall goblet of polished gold on a slender stem, engraved with sun rays around the bowl
+  carving_knife:
+    description: a long silver carving knife with a narrow blade and a pale bone handle
+  church_chains:
+    description: >-
+      thick manacles and chains of a pale, greasy grey iron, crusted with white salt crystals
+  dawn_banners:
+    description: >-
+      tall white and gold banners on poles, some bearing a gold sunburst and others a gold
+      eight-spoked wheel, no writing
+
+locations:
+  throat_slope:
+    setting: exterior
+    sheet: true
+    description: >-
+      the outer slope of a vast volcanic caldera in a burnt wasteland: steep slopes of cracked
+      black volcanic glass and grey ash, veined with glowing rivers of molten orange slag; broken
+      lances, shields and fallen soldiers half buried in ash; a dark sky of churning ash clouds
+      lit orange from below; grey ash falling steadily like snow
+    layout: >-
+      the slope climbs steeply from the bottom left up to the jagged caldera rim at the top right;
+      two glowing slag rivers run down the slope; the burnt wasteland stretches away flat to the
+      horizon below, with a narrow pass between two black ridges in the far distance
+  throat_caldera:
+    setting: exterior
+    sheet: true
+    description: >-
+      inside a vast volcanic caldera: a broad lake of churning molten fire in the centre, ringed by
+      a wide shore of black volcanic glass; sheer black cliff walls all around rising to a jagged
+      rim; a dark sky of churning ash clouds lit orange from below; grey ash falling like snow;
+      heat haze everywhere
+    layout: >-
+      a round crater; the fire lake fills the centre; a wide flat shore of black glass runs all the
+      way round between the lake and the cliff walls; the climb in from the outer slope comes over
+      the rim on the south side
+  kings_road:
+    setting: exterior
+    sheet: true
+    description: >-
+      the last stretch of a wide paved royal road leading to the white walls and gold-roofed towers
+      of the capital city of Solmere; dense crowds of common folk lining both sides; paper
+      flowers in many colours drifting through the air; a pale, overcast sky with the first thin
+      patches of watery sunlight
+    layout: >-
+      the road runs straight ahead into the distance toward the city gate; crowds line both sides
+      three and four deep behind a low stone kerb; the city walls and towers rise at the end of the road
+  hall_of_dawn:
+    setting: interior
+    sheet: true
+    description: >-
+      a vast royal feasting hall: towering white marble pillars carved with gold sunbursts, a
+      gilded vaulted ceiling with a painted sun at its centre, long banquet tables with white cloths
+      and gold plates, golden braziers burning on tall stands, noble guests in rich gowns and
+      doublets; at the far end a raised dais with a tall golden throne whose back is a fan of gold rays
+    layout: >-
+      the hall runs long and straight from the entrance to the throne dais at the far end; two rows
+      of white pillars run down its length; two long banquet tables stand between the pillars, one
+      on each side; a wide open aisle of polished white marble runs down the centre to the dais steps
+  sun_altar:
+    setting: exterior
+    sheet: true
+    description: >-
+      a huge city square paved in pale stone, packed with thousands of people; in its centre a
+      tall round platform of white stone at the top of a hundred white steps; a single white stone
+      pillar stands at the centre of the platform; on the platform's far side a canopied wooden
+      dais of white and gold; tall white-and-gold buildings with gold domes surround the square
+    layout: >-
+      the hundred steps rise on all sides to the round white platform; the white pillar stands
+      exactly in the centre of the platform, ringed by waist-high firewood; the canopied dais stands
+      at the platform's north edge facing the pillar; the crowd fills the square all around the
+      base of the steps
+  birth_chamber:
+    setting: interior
+    description: >-
+      a noblewoman's bedchamber in an old manor house: a large curtained four-poster bed with
+      white linen, dark wood panelling, a stone fireplace with a low fire, several candles on
+      iron stands, a basin of water and folded linen cloths on a side table
+
+  void:
+    setting: exterior
+    description: an endless black void with no ground, no horizon and no light except what is described
+
 prompt_state_keys: [time, weather]
-constraints: []
+
+constraints:
+  weather:
+    ashfall:
+      forbid: [blue sky, sunshine, sunny, clear sky, rain]
+      append: "Grey ash falls steadily from a dark sky of ash clouds lit orange from below"
