@@ -42,3 +42,8 @@ Save each one as results/<request_id>_<name>.png at the original resolution.
 
 ## Redo requests
 A request with a non-empty `change` is a redo. Your previous attempt is attached from references/ (named <name>.<old request id>.png). Keep what is right in it, change what `change` says, and save the result under the NEW request id.
+
+## Panels queued before their sheets
+Some panel requests list attachments under `results/` instead of `references/`: those are your own
+reference-sheet results (e.g. `results/r-0005_rook-v1.png`). Finish the sheet requests they name first,
+then attach those files to the panel. If you saved a sheet as .jpg, use the .jpg.

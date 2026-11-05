@@ -274,13 +274,17 @@ def build_prompt(bible, panel, state, refs=(), style_ref=None):
                  for c in bible["characters"]}
         pieces += cam.camera_text(cam.analyse(loc["map"], panel["camera"], panel.get("positions")), names)
     if chars:
-        n = len(chars)
-        people = "one person" if n == 1 else f"exactly {n} people"
+        # creatures (bible `creature: true`: a dragon, a horse with a name) are counted apart from people
+        beasts = [c for c in chars if bible["characters"][c].get("creature")]
+        n, nb = len(chars) - len(beasts), len(beasts)
+        counts = ([("one person" if n == 1 else f"exactly {n} people")] if n else []) + \
+                 ([("one creature" if nb == 1 else f"exactly {nb} creatures")] if nb else [])
+        people = " and ".join(counts)
         facing = panel.get("facing") or {}
         poses = panel.get("pose") or {}
         lines = [character_string(c, bible["characters"][c], state, bible, facing.get(c, "front"))
                  + (f"; POSE: {poses[c]}" if poses.get(c) else "") for c in chars]
-        still = [c for c in chars if re.search(r"motionless|lying|limp|dead|unconscious", str(poses.get(c, "")), re.I)]
+        still = [c for c in chars if re.search(r"motionless|limp|\bdead\b|unconscious|lifeless|corpse", str(poses.get(c, "")), re.I)]
         if still:   # "exactly 2 people" alone gets a body drawn as a second active person
             people += (f", of whom {len(still)} {'is a body' if len(still) == 1 else 'are bodies'} "
                        f"lying motionless and taking no part in the action")
