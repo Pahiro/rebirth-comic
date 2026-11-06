@@ -98,15 +98,28 @@ def part_state(comic, part):
 
 
 def push(remote, files, requests, dry):
-    for f, name in files:
-        if not dry:
-            rclone("copyto", str(f), f"{remote}/references/{name}")
-    for rid, body in requests:
-        path = Path("/tmp") / f"{rid}.json"
-        path.write_text(json.dumps(body, indent=1, ensure_ascii=False), encoding="utf-8")
-        if not dry:
-            rclone("copy", str(path), f"{remote}/requests/")
-        path.unlink()
+    """Stage the batch locally and send it in two rclone runs (references, then requests), with
+    parallel transfers. One rclone call per file costs seconds of start-up and Drive lookups each;
+    --checksum skips references already on Drive with the same content."""
+    import shutil
+    import tempfile
+    if dry:
+        return
+    stage = Path(tempfile.mkdtemp(prefix="handoff-"))
+    try:
+        refs, reqs = stage / "references", stage / "requests"
+        refs.mkdir(); reqs.mkdir()
+        for f, name in files:
+            shutil.copy2(f, refs / name)
+        for rid, body in requests:
+            (reqs / f"{rid}.json").write_text(json.dumps(body, indent=1, ensure_ascii=False), encoding="utf-8")
+        fast = ["--transfers", "8", "--checkers", "16", "--drive-chunk-size", "32M"]
+        if files:   # references first, so no request is visible before its attachments
+            rclone("copy", str(refs), f"{remote}/references/", "--checksum", *fast)
+        if requests:
+            rclone("copy", str(reqs), f"{remote}/requests/", *fast)
+    finally:
+        shutil.rmtree(stage, ignore_errors=True)
 
 
 def cmd_sheets(a, comic):
