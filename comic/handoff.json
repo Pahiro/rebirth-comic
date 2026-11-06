@@ -1,5 +1,5 @@
 {
- "next": 281,
+ "next": 283,
  "requests": {
   "r-0001": {
    "kind": "sheet",
@@ -1914,30 +1914,47 @@
    "kind": "sheet",
    "key": "maribel",
    "target": "refsheets/maribel-v5.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0276_maribel-v5.png"
   },
   "r-0277": {
    "kind": "sheet",
    "key": "maribel",
    "target": "refsheets/maribel-v6.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0277_maribel-v6.png"
   },
   "r-0278": {
    "kind": "sheet",
    "key": "loc:ashgrove_chapel",
    "target": "refsheets/loc-ashgrove_chapel-v2.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0278_loc-ashgrove_chapel-v2.png"
   },
   "r-0279": {
    "kind": "sheet",
    "key": "loc:nursery",
    "target": "refsheets/loc-nursery-v1.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0279_loc-nursery-v1.png"
   },
   "r-0280": {
    "kind": "sheet",
    "key": "loc:nursery",
    "target": "refsheets/loc-nursery-v2.png",
+   "state": "received",
+   "file": "r-0280_loc-nursery-v2.png"
+  },
+  "r-0281": {
+   "kind": "sheet",
+   "key": "loc:ashgrove_chapel",
+   "target": "refsheets/loc-ashgrove_chapel-v1.png",
+   "state": "requested"
+  },
+  "r-0282": {
+   "kind": "sheet",
+   "key": "prop:small_bed",
+   "target": "refsheets/prop-small_bed-v1.png",
    "state": "requested"
   }
  }

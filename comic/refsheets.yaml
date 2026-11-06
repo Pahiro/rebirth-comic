@@ -541,7 +541,7 @@ loc:nursery:
   look_hash: 2a19278cd6
   first_needed: 3/p14
   image: refsheets/loc-nursery-v1.png
-  approved: false
+  approved: true
   look:
     place: 'a children''s nursery in an old, slightly shabby manor house: whitewashed
       walls with faded painted flowers, worn dark floorboards with a round rag rug,
@@ -552,24 +552,6 @@ loc:nursery:
       fireplace is in the left wall with the rocking chair beside it; the door is
       in the right wall. Facing the window, the fireplace is always on the left and
       the door always on the right, in every view; the room is never mirrored
-- version: 2
-  look_hash: 97f72ac20d
-  first_needed: 3/p42
-  image: refsheets/loc-nursery-v2.png
-  approved: false
-  look:
-    place: 'a children''s nursery in an old, slightly shabby manor house: whitewashed
-      walls with faded painted flowers, worn dark floorboards with a round rag rug,
-      a small stone fireplace with a brass fireguard, a low wooden stool, a rocking
-      chair with a patched cushion, a tall narrow mullioned window with faded blue
-      curtains, toys on a shelf'
-    layout: the window is in the far wall and opens onto the roof ledge outside; the
-      fireplace is in the left wall with the rocking chair beside it; the door is
-      in the right wall. Facing the window, the fireplace is always on the left and
-      the door always on the right, in every view; the room is never mirrored
-    now: the cradle is gone; a small child's bed of dark wood with a white quilt and
-      one pillow stands under the window, its head against the far wall, with a little
-      bedside stool beside it
 chaplain:
 - version: 1
   look_hash: ad3493b46d
@@ -586,57 +568,6 @@ chaplain:
       back: plain white cassock, the gold stole hanging behind the neck
     hair: bald on top with a fringe of wispy white hair
 maribel:
-- version: 1
-  look_hash: db6f645b19
-  first_needed: 3/p23
-  image: refsheets/maribel-v1.png
-  approved: false
-  look:
-    heritage: northern European-looking, fair skin with cool undertones
-    identity: 'Maribel Ashgrove: girl, a soft round face with a determined little
-      chin, large serious grey eyes under straight dark brows, a dusting of freckles
-      across the nose, rosy cheeks'
-    outfit:
-      base: a dark-green wool pinafore dress over a cream linen blouse with puffed
-        short sleeves, white knee socks, scuffed brown leather shoes
-      back: the dark-green pinafore's crossed straps over the cream blouse
-    hair: thick, wavy dark chestnut-brown hair to the shoulders, tied in two short
-      bunches with dark-green ribbons
-    age: about 3 years old
-- version: 2
-  look_hash: 09c64994cb
-  first_needed: 3/p43
-  image: refsheets/maribel-v2.png
-  approved: false
-  look:
-    heritage: northern European-looking, fair skin with cool undertones
-    identity: 'Maribel Ashgrove: girl, a soft round face with a determined little
-      chin, large serious grey eyes under straight dark brows, a dusting of freckles
-      across the nose, rosy cheeks'
-    outfit:
-      base: a plain long-sleeved cream flannel nightdress to the ankles, bare feet
-      back: plain back of the cream nightdress
-    hair: thick, wavy dark chestnut-brown hair to the shoulders, tied in two short
-      bunches with dark-green ribbons
-    age: about 8 years old
-- version: 3
-  look_hash: cd346515fc
-  first_needed: 3/p45
-  image: refsheets/maribel-v3.png
-  approved: false
-  look:
-    heritage: northern European-looking, fair skin with cool undertones
-    identity: 'Maribel Ashgrove: girl, a soft round face with a determined little
-      chin, large serious grey eyes under straight dark brows, a dusting of freckles
-      across the nose, rosy cheeks'
-    outfit:
-      base: a matching good double-breasted wool coat of deep royal blue, knee-length,
-        with brass buttons and a small round collar, white knee socks, brown leather
-        shoes
-      back: plain back of the royal-blue coat with a half belt
-    hair: thick, wavy dark chestnut-brown hair to the shoulders, tied in two short
-      bunches with dark-green ribbons
-    age: about 8 years old
 - version: 4
   look_hash: 9a508c458a
   first_needed: 3/p23
@@ -659,7 +590,7 @@ maribel:
   look_hash: bc77d18303
   first_needed: 3/p43
   image: refsheets/maribel-v5.png
-  approved: false
+  approved: true
   look:
     heritage: northern European-looking, fair skin with cool undertones
     identity: 'Maribel Ashgrove: girl, a soft round face with a determined little
@@ -677,7 +608,7 @@ maribel:
   look_hash: d24581a6de
   first_needed: 3/p45
   image: refsheets/maribel-v6.png
-  approved: false
+  approved: true
   look:
     heritage: northern European-looking, fair skin with cool undertones
     identity: 'Maribel Ashgrove: girl, a soft round face with a determined little
@@ -705,22 +636,9 @@ prop:captain:
       painted saddle, one ear chipped off, no wheels and no stand
 loc:ashgrove_chapel:
 - version: 1
-  look_hash: 34dc6644f0
-  first_needed: 3/p31
-  image: refsheets/loc-ashgrove_chapel-v1.png
-  approved: false
-  look:
-    place: 'a small private chapel of pale grey stone in an old manor: a single narrow
-      nave, a low ribbed vaulted ceiling, rows of dark wooden pews, a plain stone
-      altar under a round window of gold-and-white glass shaped like an eight-spoked
-      sun wheel, a waist-high round stone font, tall candles on iron stands'
-    layout: the nave runs straight from the double doors at the back to the altar
-      at the front; the pews stand in rows on both sides of a central aisle; the font
-      stands in front of the altar steps, to the left of the aisle
-- version: 2
   look_hash: 2a036c7665
   first_needed: 3/p31
-  image: refsheets/loc-ashgrove_chapel-v2.png
+  image: refsheets/loc-ashgrove_chapel-v1.png
   approved: false
   look:
     place: 'a small private chapel of pale grey stone in an old manor: a single narrow
@@ -866,3 +784,14 @@ prop:resonance_stone:
       of a man''s fist, without facets or markings, resting on a small square cushion
       of deep-crimson velvet with gold tassels at the corners. Unlit it is dull grey;
       it glows from inside when it is lit'
+prop:small_bed:
+- version: 1
+  look_hash: 14ebb90437
+  first_needed: 3/p42
+  image: refsheets/prop-small_bed-v1.png
+  approved: false
+  look:
+    object: a small child's bed of dark-stained wood about 150 cm long, a plain low
+      headboard and a lower footboard, each with two round knobbed posts; a thick
+      white quilt with a faint stitched diamond pattern, one plain white pillow. In
+      the nursery it stands under the window with its head against the far wall

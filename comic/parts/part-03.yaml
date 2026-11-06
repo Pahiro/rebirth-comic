@@ -496,6 +496,7 @@ panels:
   - id: p42
     frame: full
     location: nursery
+    props: [small_bed]
     characters: [wren]
     pose: {wren: curled on her side in her small bed under the quilt, knees drawn up}
     shot: close-up of the girl in bed in the dark
@@ -507,11 +508,12 @@ panels:
   - id: p43
     frame: full
     location: nursery
+    props: [small_bed]
     characters: [maribel, wren]
     pose: {maribel: climbing under the quilt behind her little sister, wren: curled on her side in the bed}
     blocking: the younger girl lies curled facing the camera; the older girl slides in behind her, putting her cold bare feet against her sister's legs
     shot: medium close-up of the bed
-    action: the older sister climbs into the bed without asking and snuggles in behind the crying little girl, pressing her cold feet against her legs
+    action: the older sister climbs into the bed without asking and snuggles in behind the crying little girl, pressing her cold feet against her legs; the older sister is clearly the bigger child, about 8, a head taller than her 5-year-old little sister
     lighting: dim blue moonlight
     text:
       - {type: narration, text: "Maribel found me. She didn't ask.", pos: top-left}
@@ -520,6 +522,7 @@ panels:
     frame: inset
     overlap: 0.15
     location: nursery
+    props: [small_bed]
     characters: [wren]
     pose: {wren: lying on her side on the pillow}
     shot: extreme close-up of the little girl's wet eyes
@@ -538,7 +541,7 @@ panels:
     facing: {lord_edric: back, lady_isolde: back, maribel: back, wren: back, nurse: back}
     blocking: the family walks away from the camera into the fair, the tall lord and the lady in front, the two little girls in blue coats between them, the nurse behind
     shot: wide shot from behind
-    action: a small noble family walks into the busy autumn fair, the two little girls in matching blue coats
+    action: a small noble family walks into the busy autumn fair, the two little girls in matching blue coats; the older sister is clearly the bigger child, about 8, a head taller than her 5-year-old little sister
     lighting: crisp bright autumn sunlight
     text:
       - {type: narration, text: "When I was five, my father took us to the autumn fair at Ember Cross.", pos: top-left}
@@ -550,7 +553,7 @@ panels:
     pose: {lady_isolde: kneeling, buttoning the younger girl's coat}
     blocking: the lady kneels in the centre doing up the younger girl's top button; the older girl stands on the right, already buttoned, chin high
     shot: medium shot
-    action: the lady kneels and briskly buttons the younger girl's good blue coat up to the collar, her own smile tight; the older girl stands proudly in her matching coat
+    action: the lady kneels and briskly buttons the younger girl's good blue coat up to the collar, her own smile tight; the older girl stands proudly in her matching coat; the older sister is clearly the bigger child, about 8, a head taller than her 5-year-old little sister
     lighting: crisp autumn sunlight
     text:
       - {type: narration, text: "Mother made Maribel and me wear our good blue coats so we'd look like a house that could still afford them.", pos: top-left}
@@ -702,7 +705,7 @@ panels:
     pose: {maribel: holding her little sister's hand tight, wren: walking beside her sister}
     blocking: the two little girls in blue coats walk hand in hand on the left; the tall lord looms on the right, shouting down at them
     shot: medium-wide shot
-    action: the older girl grips her little sister's hand and walks her along, glaring up at their father as he shouts
+    action: the older girl grips her little sister's hand and walks her along, glaring up at their father as he shouts; the older sister is clearly the bigger child, about 8, a head taller than her 5-year-old little sister
     lighting: low evening light
     text:
       - {type: shout, speaker: lord_edric, text: "Do you have ANY idea how that looked?", pos: top-right, to: [0.75, 0.3]}
@@ -714,7 +717,7 @@ panels:
     characters: [wren, maribel]
     pose: {wren: lying on her back in the wide bed, eyes open, maribel: asleep on her side beside her sister}
     shot: high-angle shot down at the bed
-    action: in the moonlit inn room the little girl lies awake staring at the ceiling beams while her sister sleeps beside her
+    action: in the moonlit inn room the little girl lies awake staring at the ceiling beams while her sister sleeps beside her; the older sister is clearly the bigger child, about 8, a head taller than her 5-year-old little sister
     lighting: cold moonlight from the small window
     text:
       - {type: narration, text: "That night I lay awake and made myself say it, the way you make yourself look at a wound.", pos: top-left}
@@ -903,20 +906,22 @@ panels:
     frame: wide
     scene_break: true
     location: nursery
+    props: [small_bed]
     characters: [maribel, wren]
     pose: {maribel: climbing under the quilt into the bed, wren: lying on her back in the small bed}
     shot: medium-wide shot of the bed in the dark nursery
-    action: the older sister in her nightdress climbs into her little sister's bed in the dark
+    action: the older sister in her nightdress climbs into her little sister's bed in the dark; the older sister is clearly the bigger child, about 8, a head taller than her 5-year-old little sister
     lighting: dim blue moonlight from the window
     text:
       - {type: narration, text: "That night Maribel climbed into my bed with her cold feet.", pos: top-left}
   - id: p78
     frame: full
     location: nursery
+    props: [small_bed]
     characters: [maribel, wren]
     pose: {maribel: lying on her side facing her sister, propped on one elbow, wren: lying on her back}
     shot: close-up of the two girls' faces on the pillow
-    action: the older girl glares fiercely at the dark ceiling, jaw set, furious on her sister's behalf
+    action: the older girl glares fiercely at the dark ceiling, jaw set, furious on her sister's behalf; the older sister is clearly the bigger child, about 8, a head taller than her 5-year-old little sister
     lighting: dim blue moonlight
     text:
       - {type: speech, speaker: maribel, text: "I don't care what the stupid stone says. I don't.", pos: top-left, to: [0.35, 0.45]}
@@ -924,6 +929,7 @@ panels:
   - id: p79
     frame: half
     location: nursery
+    props: [small_bed]
     characters: [wren]
     pose: {wren: lying on her back on the pillow}
     shot: close-up of the little girl's face
@@ -934,20 +940,22 @@ panels:
   - id: p80
     frame: half
     location: nursery
+    props: [small_bed]
     characters: [maribel, wren]
     pose: {maribel: hugging her sister tight, wren: squashed in the hug}
     shot: close-up of the two girls
-    action: the older sister bursts out laughing in surprise and hugs her little sister so hard it squashes her
+    action: the older sister bursts out laughing in surprise and hugs her little sister so hard it squashes her; the older sister is clearly the bigger child, about 8, a head taller than her 5-year-old little sister
     lighting: dim blue moonlight
     text:
       - {type: sfx, text: "squeeze", pos: top, angle: -6}
   - id: p81
     frame: full
     location: nursery
+    props: [small_bed]
     characters: [maribel, wren]
     pose: {maribel: asleep with her head on her sister's shoulder, wren: lying on her back, awake}
     shot: high-angle shot down at the bed
-    action: the older sister sleeps with her head on the little girl's shoulder; the little girl lies awake, and under her nightdress, behind her breastbone, a faint ember-red glow beats slowly
+    action: the older sister sleeps with her head on the little girl's shoulder; the little girl lies awake, and under her nightdress, behind her breastbone, a faint ember-red glow beats slowly; the older sister is clearly the bigger child, about 8, a head taller than her 5-year-old little sister
     lighting: dim blue moonlight, the faint red pulse
     text:
       - {type: narration, text: "I lay there with my sister asleep on my shoulder and the shard beating slowly under my breastbone, and I thought about the stone.", pos: top-left}
@@ -967,6 +975,7 @@ panels:
     frame: inset
     overlap: 0.15
     location: nursery
+    props: [small_bed]
     characters: [wren]
     pose: {wren: lying on her back on the pillow}
     shot: extreme close-up of the little girl's eyes open in the dark
@@ -977,6 +986,7 @@ panels:
   - id: p84
     frame: full
     location: nursery
+    props: [small_bed]
     characters: [wren]
     pose: {wren: lying on her back on the pillow}
     shot: close-up of the little girl's face in the dark
@@ -989,6 +999,7 @@ panels:
     frame: bleed
     gap: pause
     location: nursery
+    props: [small_bed]
     characters: [wren]
     pose: {wren: lying on her back on the pillow}
     shot: extreme close-up of the lower half of the little girl's face
