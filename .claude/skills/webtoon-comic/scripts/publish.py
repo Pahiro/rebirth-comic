@@ -20,6 +20,8 @@ Optional settings, all with fallbacks:
 --deploy TARGET copies the site with tar over ssh. TARGET is either user@host:/path, or
 host:CTID:/path to push into a Proxmox container through the host (pct exec), e.g.
   --deploy root@192.168.1.199:119:/var/www/rebirth
+The new site is unpacked beside the old one and swapped in, so a shell that was cd'd into the
+folder is left in the deleted old copy and sees it empty: cd into it again.
 """
 import argparse
 import html
@@ -271,12 +273,12 @@ def main():
         tar = subprocess.Popen(["tar", "-C", str(site), "-cf", "-", "."], stdout=subprocess.PIPE)
         if len(bits) == 3:      # host:CTID:/path through Proxmox
             host, ct, path = bits
-            remote = (f"pct exec {ct} -- sh -c 'mkdir -p {path}.new && tar -C {path}.new -xf - && "
+            remote = (f"pct exec {ct} -- sh -c 'mkdir -p {path}.new && tar --no-same-owner -C {path}.new -xf - && "
                       f"rm -rf {path}.old && (mv {path} {path}.old 2>/dev/null || true) && mv {path}.new {path} && "
                       f"rm -rf {path}.old && chmod -R a+rX {path}'")
         else:
             host, path = bits
-            remote = f"mkdir -p {path} && tar -C {path} -xf - && chmod -R a+rX {path}"
+            remote = f"mkdir -p {path} && tar --no-same-owner -C {path} -xf - && chmod -R a+rX {path}"
         subprocess.run(["ssh", "-o", "BatchMode=yes", host, remote], stdin=tar.stdout, check=True)
         tar.wait()
         print(f"deployed to {a.deploy}")
