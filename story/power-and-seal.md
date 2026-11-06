@@ -77,8 +77,18 @@ Champion) could still kill her outright, which is why being found out is the rea
 - **Elder hearts:** a dominion, and **the Elder's will comes with it.** The Elders aren't destroyed
   when she takes their hearts. Their wills live on inside her, quiet at first. That's why each heart
   makes her colder, and it's also the key to the ending.
-- **Rook never takes a heart.** She has the same draconic affinity and could. Wren forbids it, and
-  it's the one order Rook argues with for years: "One of us is enough."
+- **Rook doesn't know about the hearts** (Bennet, 2026-11-06). Wren hides them from her like everything
+  else. The marks get cover stories: a burn, a sickness from the plague city, "the war". Rook grows
+  up believing Wren is simply the best fighter alive.
+  - **She finds out at the end of Season 2** (arc 6). In the capital, after Hesk, Rook walks in on
+    Wren alone and sees her shadow move when Wren doesn't, and then sees what Wren is hiding. She
+    steps back from her for the first time. That gives the Season 2 ending a concrete discovery.
+  - **Arc 7 is the rebuilding.** Rook knows what Wren is carrying, and that's why she can be the one
+    who stops her at the near-break: she's the only person who has seen all of it and stayed.
+  - Rook never takes a heart herself. The question only comes up once, after she knows: "Could I…?"
+    "No." Nothing more.
+  - The world learns at the Sun Altar in arc 9, when the Church shows Wren's marks. By then Rook
+    already knows, and she's the first to stand with her.
 
 ## Blackmilk: how she can be powerless in arc 9
 
@@ -160,11 +170,11 @@ Champion) could still kill her outright, which is why being found out is the rea
 | 8 | Ythril tells the dragons' oldest dream: "a sky with no humans in it" | What the dragons would want |
 | 10 | Auren: all seven, a fold outside time, and someone has to stay | The full plan, and its price |
 
-## Decisions needed
+## Decisions (all accepted by Bennet, 2026-11-06; Rook's knowledge revised as above)
 
 1. Is the two-kinds-of-power split (stage plus dominion) right?
 2. Wren reaches Ascendant at 23 in arc 7. Too fast, too slow?
-3. Rook never takes a heart ("One of us is enough")?
+3. Rook doesn't know about the hearts until the end of Season 2?
 4. Blackmilk as the arc 9 lock, developed on the dragon-touched children?
 5. The Elders' wills live on inside her and are freed in the new realm, so the willing Elders get
    their rest. Yes?

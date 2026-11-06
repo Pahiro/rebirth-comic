@@ -26,7 +26,8 @@ A proposal to argue with. The target is about 150 chapters in three seasons, wit
     whose it is (arc 2). Wren writes to her anonymously every winter of the war, and is never late.
   - **Isolde's truth and Edric's "I was" move to the start of arc 10,** as the family reaching her
     too late. Arc 9 stays about the altar.
-  - **Season 2 ends on Rook stepping back from Wren** when she sees Wren's shadow move wrong.
+  - **Season 2 ends on Rook stepping back from Wren** when she sees Wren's shadow move wrong and finds
+    out about the hearts, which Wren has hidden from her all along (see `power-and-seal.md`).
   - The other plants in the review's callback ledger (Rusk's salute, the ribbon on Rook's spear, the
     carved animals, the Vharoth cutaways, Dagny's braids and the rest) are part of the plan too.
 - **She consumes all seven Elders, in order, before the rematch with Vharoth.** Some give their
@@ -199,7 +200,7 @@ LoRA matters. Later chapters could be leaner, at 40–60 panels like most webtoo
 | | 3. The Marriage Market | 29–42 | 17–18 | Ashgrove's debts; Baron Voss. She fixes the finances with future knowledge, catches Voss in the act, and is **cast out**. She takes Rook (7) and **founds her own company, the Ninth.** *Season 1 ends.* | — |
 | **2** | 4. The Drowned Queen | 43–58 | 18–19 | The Saltreach sea war and the Church hatchery. **Rook is lost at sea** (see below). Sarneth dies in Wren's grief. | **Sarneth** (battle) |
 | | 5. The Living Mountain | 59–74 | 19–21 | The tribal war. Halden's village order; **Joren is branded** and drifts into the Ninth. Rook (8–10) takes up the spear. | **Ostrakar** (willing) |
-| | 6. The Ghost of Solmere | 75–88 | 21–22 | Capital intrigue and honeypots. Hesk in the undercity. **Midpoint reveal:** the earlier regressors and what the Elders are. *Season 2 ends* on Rook seeing Wren's shadow move wrong and stepping back from her for the first time. | **Hesk** (willing) |
+| | 6. The Ghost of Solmere | 75–88 | 21–22 | Capital intrigue and honeypots. Hesk in the undercity. **Midpoint reveal:** the earlier regressors and what the Elders are. *Season 2 ends* on Rook seeing Wren's shadow move wrong, discovering the hearts Wren has hidden from her, and stepping back from her for the first time. | **Hesk** (willing) |
 | **3** | 7. The Rot-Mother | 89–104 | 22–24 | Morvaine's plague and the Ardent Empire invasion. She nearly breaks her rule; Rook (11–13) stops her. Joren in the sick-houses. | **Morvaine** (battle) |
 | | 8. The Storm-Wing | 105–116 | 24–25 | Ythril's storm and the sky duel. Rook's own arc: a fighter in her own right, and her first command. | **Ythril** (battle, joy) |
 | | 9. The Sun Altar | 117–132 | 25–26 | History rhymes. **Wren is powerless on the altar** while Rook is condemned (see below). Dagny dies holding the line. The crowd turns. Halden is caught in the act; the villagers testify; the king and Church fall. | — |
