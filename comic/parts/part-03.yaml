@@ -185,8 +185,8 @@ panels:
     location: nursery
     characters: [baby_wren]
     pose: {baby_wren: lying on her back in the cradle}
-    shot: extreme close-up of the baby's chest, seen as if through the skin
-    action: two glowing hearts beat side by side inside the tiny chest, a small quick pink one and a slow, dark ember-red one with a black splinter at its centre
+    shot: close-up of the front of the baby's thick cream swaddling blanket, which covers her completely
+    action: two soft points of light shine through the thick wool from beneath the blanket, side by side like two lanterns behind a curtain, a small quick pale-pink glow and a slow, deep ember-red glow with a tiny dark fleck at its centre; no anatomy visible, only light through cloth
     lighting: dark, two pulses of light
     text:
       - {type: sfx, text: "thmpthmpthmp", pos: top-left, angle: -6}
@@ -258,9 +258,9 @@ panels:
     location: nursery
     props: [cradle]
     characters: [baby_wren]
-    pose: {baby_wren: lying on her back in the cradle, sleeping peacefully}
-    shot: close-up of the sleeping baby's chest, the inside glowing through
-    action: the fever has broken and the baby sleeps peacefully; behind her breastbone a small dense knot of red-gold heat glows, wrapped around a black splinter like a hand closed around a coal
+    pose: {baby_wren: "lying on her back in the cradle, sleeping peacefully"}
+    shot: close-up of the sleeping baby in the cradle, swaddled to the chin in a thick cream wool blanket
+    action: the fever has broken and the baby sleeps peacefully, her face calm; through the thick blanket over her chest a single small, warm red-gold glow shines softly, like a coal banked under ash; no anatomy visible, only light through cloth
     lighting: quiet blue night, the warm red-gold knot glowing
     text:
       - {type: narration, text: "I stayed.", pos: top-left}

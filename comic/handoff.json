@@ -1,5 +1,5 @@
 {
- "next": 370,
+ "next": 372,
  "requests": {
   "r-0001": {
    "kind": "sheet",
@@ -2066,7 +2066,8 @@
    "kind": "panel",
    "key": "p16",
    "target": "panels/03-p16.png",
-   "state": "requested"
+   "state": "failed",
+   "reason": "moderation_blocked (violence/sexual): baby chest x-ray; restaged as light through blanket, resent"
   },
   "r-0299": {
    "kind": "panel",
@@ -2102,7 +2103,8 @@
    "kind": "panel",
    "key": "p22",
    "target": "panels/03-p22.png",
-   "state": "requested"
+   "state": "failed",
+   "reason": "moderation_blocked (violence/sexual): baby chest x-ray; restaged as light through blanket, resent"
   },
   "r-0305": {
    "kind": "panel",
@@ -2492,6 +2494,18 @@
    "kind": "panel",
    "key": "p13",
    "target": "panels/03-p13.png",
+   "state": "requested"
+  },
+  "r-0370": {
+   "kind": "panel",
+   "key": "p16",
+   "target": "panels/03-p16.png",
+   "state": "requested"
+  },
+  "r-0371": {
+   "kind": "panel",
+   "key": "p22",
+   "target": "panels/03-p22.png",
    "state": "requested"
   }
  }
