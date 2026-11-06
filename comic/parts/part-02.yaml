@@ -168,8 +168,10 @@ panels:
   - id: p15
     frame: full
     location: hall_of_dawn
-    characters: [king_osric, luminant_crane]
-    blocking: the king in the centre, spreading his hands; the Luminant at the left watching Cassian
+    characters: [cassian, king_osric, luminant_crane]
+    facing: {cassian: back}
+    pose: {cassian: kneeling on one knee in the foreground, head bowed}
+    blocking: Cassian kneels in the foreground, seen from behind; the king in the centre, spreading his hands; the Luminant at the left watching Cassian
     shot: medium-wide shot
     action: the king spreads his hands generously; the Luminant's eyes slide toward the kneeling hero
     lighting: gold light
@@ -255,10 +257,11 @@ panels:
     frame: wide
     gap: pause
     location: hall_of_dawn
-    characters: []
-    extras: armoured knights piling onto a small figure in blue, blurred and sideways as if seen by someone falling
+    characters: [rook]
+    pose: {rook: pinned under the knights, struggling, her short black hair and torn blue gown visible}
+    extras: three armoured knights piling onto Rook, blurred and sideways as if seen by someone falling
     shot: blurred, tilted view from the floor
-    action: the edges of the frame are going black; in the narrowing blur in the middle, knights pile onto a small figure in a blue gown
+    action: the edges of the frame are going black; in the narrowing blur in the middle, three knights pile onto Rook in her torn blue gown
     lighting: darkness closing in from every side
     text:
       - {type: narration, text: "Then three knights hit her at once.", pos: bottom-right}

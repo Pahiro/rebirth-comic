@@ -1,5 +1,5 @@
 {
- "next": 143,
+ "next": 152,
  "requests": {
   "r-0001": {
    "kind": "sheet",
@@ -1077,24 +1077,86 @@
    "kind": "panel",
    "key": "p03",
    "target": "panels/01-p03.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0139_p03.png",
+   "fresh": true
   },
   "r-0140": {
    "kind": "panel",
    "key": "p14",
    "target": "panels/01-p14.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0140_p14.png",
+   "fresh": true
   },
   "r-0141": {
    "kind": "panel",
    "key": "p35",
    "target": "panels/01-p35.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0141_p35.png",
+   "fresh": true
   },
   "r-0142": {
    "kind": "panel",
    "key": "p11",
    "target": "panels/02-p11.png",
+   "state": "received",
+   "file": "r-0142_p11.png",
+   "fresh": true
+  },
+  "r-0143": {
+   "kind": "panel",
+   "key": "p15",
+   "target": "panels/02-p15.png",
+   "state": "requested"
+  },
+  "r-0144": {
+   "kind": "panel",
+   "key": "p23",
+   "target": "panels/02-p23.png",
+   "state": "requested"
+  },
+  "r-0145": {
+   "kind": "panel",
+   "key": "p16",
+   "target": "panels/01-p16.png",
+   "state": "requested"
+  },
+  "r-0146": {
+   "kind": "panel",
+   "key": "p20",
+   "target": "panels/01-p20.png",
+   "state": "requested"
+  },
+  "r-0147": {
+   "kind": "panel",
+   "key": "p23",
+   "target": "panels/01-p23.png",
+   "state": "requested"
+  },
+  "r-0148": {
+   "kind": "panel",
+   "key": "p29",
+   "target": "panels/01-p29.png",
+   "state": "requested"
+  },
+  "r-0149": {
+   "kind": "panel",
+   "key": "p31",
+   "target": "panels/01-p31.png",
+   "state": "requested"
+  },
+  "r-0150": {
+   "kind": "panel",
+   "key": "p34",
+   "target": "panels/01-p34.png",
+   "state": "requested"
+  },
+  "r-0151": {
+   "kind": "panel",
+   "key": "p14",
+   "target": "panels/01-p14.png",
    "state": "requested"
   }
  }
