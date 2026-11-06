@@ -607,13 +607,13 @@ panels:
     location: sun_altar
     props: [pyre]
     characters: [luminant_crane, rook, cassian]
-    facing: {cassian: back}
+    facing: {cassian: side}
     pose: {cassian: 'standing upright with his back pressed against the white stone pillar, both arms raised straight up above his head, the wrists crossed and locked together in one pale grey manacle chained to an iron ring set high in the pillar; his bare feet on the platform floor inside the pyre, a solid ring of upright banded logs that rises exactly to his hips and hides his legs completely, so only his body from the hips up shows above the wood', rook: 'forced down onto her knees on the bare white platform floor, facing the chained man, her wrists chained together in front of her, armoured knights gripping her shoulders and the chain; she is not tied to anything'}
     positions: {cassian: pillar, rook: [50, 45], luminant_crane: [48, 41.5]}
-    camera: {at: on_dais, look_at: [50, 42], lens: normal, height: high}
+    camera: {at: [45, 50], look_at: [52, 44], lens: wide, height: high}
     extras: two armoured knights holding Rook; the crowd beyond the platform's edge
-    blocking: 'in the foreground the chained man''s back pressed against the full-height white stone pillar, a tall column that rises out of the top of the frame; Rook kneeling a few steps in front of him, facing him; the Luminant beyond her at the platform''s front edge, turned to the crowd'
-    shot: 'medium-wide shot from the dais, past the chained man'
+    blocking: 'on the left the chained man in profile, his back pressed against the full-height white stone pillar, a tall column that rises out of the top of the frame, his face and chest turned toward Rook; Rook kneeling a few steps in front of him, facing him; the Luminant beyond her at the platform''s front edge, turned to the crowd'
+    shot: medium-wide side-on shot across the platform, past the chained man
     action: 'the Luminant points at the kneeling girl, crying out to the crowd'
     lighting: dawn light
     text:
