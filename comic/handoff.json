@@ -1,5 +1,5 @@
 {
- "next": 283,
+ "next": 284,
  "requests": {
   "r-0001": {
    "kind": "sheet",
@@ -1955,6 +1955,12 @@
    "kind": "sheet",
    "key": "prop:small_bed",
    "target": "refsheets/prop-small_bed-v1.png",
+   "state": "requested"
+  },
+  "r-0283": {
+   "kind": "sheet",
+   "key": "baby_wren",
+   "target": "refsheets/baby_wren-v2.png",
    "state": "requested"
   }
  }

@@ -2,6 +2,13 @@
 
 Generate these before any panel. For each one, attach the listed images, paste the prompt, and save the result at the path shown. Claude checks each sheet before it is approved.
 
+## baby_wren v2  →  refsheets/baby_wren-v2.png
+Attach: refsheets/baby_wren-v1.png, refsheets/cassian-v1.png
+
+```
+Korean manhwa style digital illustration for a dark fantasy webtoon; sharp confident black ink linework with heavy spotted blacks; dramatic chiaroscuro cel shading with two hard shadow tones and a thin rim light; desaturated palette of ash grey, bone white, iron black and dried-blood crimson, with ember-orange and gold as the only warm accents; adults have realistic proportions (8 heads tall), sharp angular faces and intense narrow eyes; children are drawn softer, with rounder faces, larger expressive eyes and gentle features, so they look small and delicate against the hard world; textured painterly backgrounds of grime, smoke, soot and weathered stone behind crisp characters. Character reference sheet (model sheet) of ONE newborn baby on a plain light-grey background with soft studio lighting, fully rendered and painted with realistic shading, not flat line art. Exactly three views of the same baby at the same scale, with wide empty space between them: lying on her back seen from directly above on the left, a close-up of her face in the middle, and lying on her side seen from the side on the right. Calm awake expression. This is the same person as the attached reference sheet: identical face, skin tone, build and proportions. Only these things change: identity. The attached cassian-v1.png is a STYLE reference only: match its painting technique, rendering, lighting and palette exactly, but copy none of its content. Draw only the character described here. Character: baby Wren: northern European-looking, fair skin with cool undertones, a newborn baby girl, tiny and round-cheeked, red-faced, with big dark-grey newborn eyes, a tiny pale mole just under her left eye, a few soft wisps of very dark brown hair. Outfit: wrapped snugly in a soft cream linen swaddling cloth with a plain folded edge, one tiny fist free. no text, no letters, no numbers, no runes or writing, no speech bubbles, no captions, no watermark, no signature, no labels, no arrows, no colour swatches.
+```
+
 ## loc:ashgrove_chapel v1  →  refsheets/loc-ashgrove_chapel-v1.png
 Attach: refsheets/cassian-v1.png
 
