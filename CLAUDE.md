@@ -6,7 +6,7 @@ An original dark-fantasy webtoon. The story plan is in `story/`; the comic pipel
 ## Before writing a new chapter's prose (`comic/source/ch-NN.md`)
 
 1. Read the whole plan: `story/concept.md`, `story/ending-and-arcs.md`, `story/pacing-review.md`,
-   `story/power-and-seal.md` (stages and fight scale per arc)
+   `story/power-and-seal.md` (stages and fight scale per arc), `story/antagonists.md`
    and the outline for the current arc (`story/outline-arcN.md`). If the arc has no
    chapter-by-chapter outline yet, write one first and get Bennet's sign-off.
 2. Reread the previous chapter's prose, and any earlier chapter the outline calls back to, so

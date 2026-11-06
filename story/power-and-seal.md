@@ -31,7 +31,7 @@ Use this table to keep fights consistent.
 | **Cored** | A core stores mana | A mana-edged blade cuts steel; beats ten soldiers | Most knights; Master Rusk |
 | **Tempered** | The body is rebuilt by mana | Shrugs off arrows, leaps walls, fights fifty; leads companies | Elite knights; Gage, Dagny |
 | **Radiant** | Mana leaves the body | Strikes reach across a field as arcs of light; mana shields. A company with a Radiant can kill a true dragon. | A few dozen in the kingdom; Halden; Church templars (the Dawn's Lances) |
-| **Sovereign** | The body commands the mana around it | Holds a battlefield alone; kills a true dragon alone | A handful in the world: the Church's Hierarch, the King's Champion, the Ardent Empire's war-marshal |
+| **Sovereign** | The body commands the mana around it | Holds a battlefield alone; kills a true dragon alone | A handful in the world: the King's Champion (Ser Corwin Holm), the Ardent war-marshal (Isaura Venn), the Commander of the Dawn's Lances |
 | **Ascendant** | The body becomes a channel for the world's mana | Can stand against an Elder | Cassian at 32, the only one in living memory |
 | *(the eighth)* | *What the Church erased: an Ascendant who holds too many dominions becomes an Elder* | — | Every Elder, once. Wren, at the end. |
 
@@ -66,8 +66,8 @@ open, draconic mana, and the hearts.
 | 26–27 | arc 10 | Ascendant + time, then fire, then **the eighth** | Auren's heart, then Vharoth's | She becomes what the Elders were, and chooses what to do with it |
 
 **Why she isn't simply unstoppable in Season 1:** until arc 4 she's never more than Radiant, and she
-must look Cored or less. A true dragon still nearly kills her. A Sovereign (the Hierarch, the King's
-Champion) could still kill her outright, which is why being found out is the real danger.
+must look Cored or less. A true dragon still nearly kills her. A Sovereign (the King's Champion, the
+Lance-Commander) could still kill her outright, which is why being found out is the real danger.
 
 ## Heart rules
 
@@ -111,7 +111,7 @@ Champion) could still kill her outright, which is why being found out is the rea
 | Halden | Radiant | Strong enough to be a real champion, which is why his cowardice is a choice |
 | Rook | Channelled at 6, Cored at 9, Tempered at 12, **Radiant at 15** | Matches the old life, where she was Radiant and "terrifying" at 16 |
 | Joren | Channelled | An archer; never a power-fighter |
-| The Hierarch | Sovereign | The Church's leader and the arc 9 threat |
+| Ser Corwin Holm, the King's Champion | Sovereign | Kills Dagny at the Sun Altar (arc 9); see `antagonists.md` |
 | The King's Champion | Sovereign | |
 
 ## The rules of the seal
