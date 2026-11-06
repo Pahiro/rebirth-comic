@@ -173,6 +173,15 @@ props:
   church_chains:
     description: >-
       thick manacles and chains of a pale, greasy grey iron, crusted with white salt crystals
+  pyre:
+    sheet: true
+    description: >-
+      a round pyre about 3 m across built tight around the base of a white stone pillar: rough split
+      firewood logs, each about 1 m tall, standing upright on end and packed shoulder to shoulder in
+      a solid, unbroken ring with no gaps, the tops cut level so the ring has a flat top exactly at a
+      grown man's hip height; two plain dark iron hoops run round the outside of the ring, one near the
+      top and one near the bottom; dark weathered bark, pale split faces, splashes of black pitch.
+      Never a cone, never leaning logs, never horizontal stacked logs, never a loose heap
   dawn_banners:
     description: >-
       tall white and gold banners on poles, some bearing a gold sunburst and others a gold
@@ -236,7 +245,7 @@ locations:
       dais of white and gold; tall white-and-gold buildings with gold domes surround the square
     layout: >-
       the hundred steps rise on all sides to the round white platform; the white pillar stands
-      exactly in the centre of the platform, ringed by waist-high firewood; the canopied dais stands
+      exactly in the centre of the platform, ringed by the pyre, a solid ring of upright split logs bound with two iron hoops, its flat top hip-high on a grown man; the canopied dais stands
       at the platform's north edge facing the pillar; the crowd fills the square all around the
       base of the steps
     # Top-down plan in metres (x east, y north). The platform is centred on (50, 50).
@@ -247,7 +256,7 @@ locations:
       size: [100, 100]
       landmarks:
         pillar: {at: [50, 50], desc: "the white stone pillar at the centre of the platform, with the chained man bound to it"}
-        pyre: {at: [50, 50], size: [4, 4], desc: "the solid ring of stacked firewood around the pillar, exactly hip-high on the chained man, hiding his legs"}
+        pyre: {at: [50, 50], size: [4, 4], desc: "the pyre round the foot of the pillar, a solid ring of upright banded logs exactly hip-high on the chained man, hiding his legs"}
         platform: {at: [50, 50], size: [20, 20], desc: "the round white stone platform"}
         dais: {at: [50, 58], size: [6, 3], desc: "the canopied white-and-gold royal dais at the back edge of the platform"}
         main_stair: {at: [50, 33], size: [10, 14], desc: "the wide main flight of white steps running down from the platform to the crowd"}
@@ -259,7 +268,7 @@ locations:
         stair_top: {at: [50, 40], desc: "camera at the top of the main stair, on the platform's front edge, facing the pillar"}
         before_pillar: {at: [50, 46.5], desc: "camera on the platform a few steps in front of the chained man"}
         pillar_left: {at: [45, 46], desc: "camera on the platform, in front of and to the left of the pillar"}
-        over_cassian: {at: [52, 52.5], desc: "camera beside and just behind the chained man at the pillar, looking out past his raised chained arm", frame: "the chained man's raised arm, shoulder and the stacked firewood at the edge of the frame"}
+        over_cassian: {at: [52, 52.5], desc: "camera beside and just behind the chained man at the pillar, looking out past his raised chained arm", frame: "the chained man's raised arm, shoulder and the top of the pyre at the edge of the frame"}
         behind_luminant: {at: [50, 38], desc: "camera just behind the preacher at the platform's front edge, looking out over the square"}
         on_dais: {at: [50, 57], inside: dais, desc: "camera on the royal dais behind the pillar, looking forward past it toward the main stair"}
         square_west: {at: [26, 44], desc: "camera in the crowd on the west side of the square, among the people"}

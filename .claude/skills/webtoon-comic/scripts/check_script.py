@@ -453,6 +453,19 @@ def check(comic, part_no):
                 and "close-up" not in str(panel.get("shot", "")):
             warns.append(f"{tag}: '{panel['location']}' has a map; set camera: so left/right and what's "
                          f"in frame stay consistent")
+        # Everyone the action or blocking names must be in characters, or the generator invents a stranger.
+        named_text = " ".join(str(panel.get(f, "")) for f in ("action", "blocking", "pose", "shot"))
+        for cid, ch in (bible.get("characters") or {}).items():
+            if cid in (panel.get("characters") or []):
+                continue
+            ident = str((ch or {}).get("identity") or "")
+            label = ident.split(":")[0] if ":" in ident[:40] else ""
+            first = label.split()[0] if label.split() else ""
+            # only real names ("Cassian Vale: ..."), not descriptions ("the woman from the granary: ...")
+            if not first[:1].isupper() or first in ("The", "A", "An", "His", "Her", "Their"):
+                continue
+            if re.search(rf"\b{re.escape(first)}\b", named_text):
+                warns.append(f"{tag}: '{first}' is named in action/blocking but '{cid}' isn't in characters")
         for i in panel.get("props") or []:
             if i not in props:
                 errors.append(f"{tag}: prop '{i}' isn't defined under props: in bible.yaml")

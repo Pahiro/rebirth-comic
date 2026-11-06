@@ -10,6 +10,7 @@ The user triggers each batch with one message to the generator. See the folder's
   handoff.py COMIC PART sheets [--only alex,loc:yard_a | --image refsheets/alex-v4.png] [--change "..."]
                                 [--note "..."] [--dry-run]
   handoff.py COMIC PART panels [--only p30,p45] [--change "..."]      (needs sheets in refsheets/)
+  handoff.py COMIC PART cancel --only r-0188,r-0190                 (withdraw requests still waiting)
   handoff.py COMIC PART pull        # fetch results, file them under refsheets/ or panels/
   handoff.py COMIC PART status
 
@@ -137,9 +138,10 @@ def cmd_sheets(a, comic):
         if prev:
             prompt += (f" This is a later look of the same {('person' if ':' not in key else 'thing')} as request "
                        f"{prev}: keep everything identical to that sheet except what the description changes.")
-        elif earlier and earlier.get("approved") and made_here(led, earlier["image"]):
+        elif earlier and (comic / earlier["image"]).exists() and made_here(led, earlier["image"]):
+            # Attach the earlier version even before it is approved: it is a reference, not an approval.
             attach.append((comic / earlier["image"], f"{Path(earlier['image']).stem}.png"))
-            prompt += (f" The attached {Path(earlier['image']).stem}.png is your approved earlier sheet of the "
+            prompt += (f" The attached {Path(earlier['image']).stem}.png is your earlier sheet of the "
                        f"same {('person' if ':' not in key else 'thing')}: keep everything identical to it except "
                        f"what the description changes.")
         last = made_here(led, img)
@@ -251,6 +253,22 @@ def cmd_pull(a, comic):
     print(f"\n{got} new result(s); {len(waiting)} still waiting.")
 
 
+def cmd_cancel(a, comic):
+    """Withdraw requests that are still waiting (e.g. sent with the wrong staging): --only r-0188,r-0190."""
+    led = load_ledger(comic)
+    for rid in (a.only or "").split(","):
+        q = led["requests"].get(rid)
+        if not q or q["state"] != "requested":
+            print(f"{rid}  not waiting, left alone")
+            continue
+        if not a.dry_run:
+            rclone("deletefile", f"{a.remote}/requests/{rid}.json")
+            q["state"] = "cancelled"
+        print(f"{rid}  cancelled ({q['key']})")
+    if not a.dry_run:
+        save_ledger(comic, led)
+
+
 def cmd_status(a, comic):
     led = load_ledger(comic)
     for rid, q in led["requests"].items():
@@ -261,7 +279,7 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("comic_dir", type=Path)
     ap.add_argument("part", type=int)
-    ap.add_argument("what", choices=["sheets", "panels", "pull", "status"])
+    ap.add_argument("what", choices=["sheets", "panels", "pull", "status", "cancel"])
     ap.add_argument("--only")
     ap.add_argument("--image", action="append", help="sheets: just this sheet image (repeatable)")
     ap.add_argument("--note", help="sheets: extra instruction appended to every sheet prompt")
@@ -270,7 +288,7 @@ def main():
     ap.add_argument("--dry-run", action="store_true")
     a = ap.parse_args()
     a.remote = a.remote or default_remote(a.comic_dir)
-    {"sheets": cmd_sheets, "panels": cmd_panels, "pull": cmd_pull, "status": cmd_status}[a.what](a, a.comic_dir)
+    {"sheets": cmd_sheets, "panels": cmd_panels, "pull": cmd_pull, "status": cmd_status, "cancel": cmd_cancel}[a.what](a, a.comic_dir)
 
 
 if __name__ == "__main__":
