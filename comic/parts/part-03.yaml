@@ -140,6 +140,21 @@ panels:
     lighting: grey daylight, the corridor beyond darker
     text:
       - {type: narration, text: "Then he went to talk to the steward about money, and I heard them through the door for an hour.", pos: top-left}
+  # TODO (2026-11-06): new panel, inserted after Instinct's batch was requested. After pulling
+  # r-0284..r-0368, renumber p13..p85 -> p14..p86 (files, handoff targets, ledger 'at' keys) and
+  # make this p13. Until then don't request it: as "p86" it would get end-of-part world state.
+  - id: p86
+    frame: wide
+    location: birth_chamber
+    characters: [lady_isolde, midwife, lord_edric]
+    pose: {lady_isolde: lying back against the pillows in the four-poster bed, eyes half closed}
+    blocking: the pale mother lies in the curtained bed in the foreground on the left; beyond the foot of the bed the chamber door stands half open, and on the dim landing outside the stout midwife speaks quietly to the lord, one hand on his sleeve, while he stares down at the floorboards
+    shot: wide shot from beside the bed toward the half-open door
+    action: the exhausted mother rests, too weak to sit up; out on the landing, small and far off, the midwife delivers hard news in a low voice and the lord does not look up
+    lighting: grey daylight in the chamber, the landing beyond in shadow
+    text:
+      - {type: narration, text: "My mother stayed in that bed for most of a month.", pos: top-left}
+      - {type: narration, text: "The midwife came back twice. Each time she and my father talked on the stairs, too low for even an old soldier to catch.", pos: bottom-right}
   - id: p13
     frame: inset
     location: birth_chamber
