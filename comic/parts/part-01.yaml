@@ -394,7 +394,7 @@ panels:
     action: the dragon's golden eye, half lidded, almost sad
     lighting: dim, faint gold glow
     text:
-      - {type: speech, speaker: vharoth, text: "No. You will need them to fear you less. And they will not.", to: [0.5, 0.6], at: [0.224, 0.87]}
+      - {type: speech, speaker: vharoth, text: "No. You will need them to fear you less. And they will not.", to: [0.458, 0.639], at: [0.088, 0.878]}
   - id: p39
     frame: tall
     location: throat_caldera
@@ -403,7 +403,7 @@ panels:
     action: a small, slow-pulsing red light crawls up the buried sword blade from the wound, into Cassian's hands and up his arms like a fever, toward his chest; he strains to let go of the hilt and cannot
     lighting: dim grey light, the red glow of the light running up the steel and his arms
     text:
-      - {type: speech, speaker: vharoth, text: "Nothing, in a thousand years, has been as good as this.", at: [0.275, 0.039], to: [0.059, 0.047]}
+      - {type: speech, speaker: vharoth, text: "Nothing, in a thousand years, has been as good as this.", at: [0.301, -0.005], to: [0.083, -0.006]}
       - {type: speech, speaker: vharoth, text: "I would like it again.", pos: mid-right, to: [0.829, 0.494]}
   - id: p40
     frame: full
@@ -425,7 +425,7 @@ panels:
     lighting: dim grey light, fading gold
     text:
       - {type: speech, speaker: vharoth, text: "Find me again, little king.", to: [0.5, 0.6], at: [0.212, 0.208]}
-      - {type: speech, speaker: offpanel, text: "I'm not a king.", at: [0.798, 0.888]}
+      - {type: speech, speaker: offpanel, text: "I'm not a king.", at: [0.787, 0.852]}
   - id: p42
     frame: inset
     overlap: 0.15
@@ -488,7 +488,7 @@ panels:
     text:
       - {type: speech, speaker: rook, text: "What do we do now?", pos: top-right, to: [0.695, 0.284]}
       - {type: speech, speaker: cassian, text: "I don't know. Go home, I suppose.", pos: mid-left, to: [0.289, 0.399]}
-      - {type: speech, speaker: rook, text: "You still haven't told me where that is.", pos: bottom-right, to: [0.68, 0.47]}
+      - {type: speech, speaker: rook, text: "You still haven't told me where that is.", to: [0.68, 0.47], at: [0.703, 0.887]}
   - id: p47
     frame: inset
     overlap: 0.15
@@ -519,7 +519,7 @@ panels:
     action: Cassian pulls the breastplate closed again, frowning
     lighting: dim grey light
     text:
-      - {type: speech, speaker: cassian, text: "He said I'd need it.", to: [0.426, 0.258], at: [0.057, 0.144]}
+      - {type: speech, speaker: cassian, text: "He said I'd need it.", to: [0.426, 0.258], at: [0.064, 0.387]}
       - {type: speech, speaker: offpanel, text: "For what?", pos: bottom}
   - id: p50
     frame: tall
@@ -552,4 +552,4 @@ panels:
     action: through the gap in his breastplate the edge of the dragon-scale mark glows faintly, brighter, dimmer, brighter, like a slow heartbeat
     lighting: darkness, the red pulse of the mark
     text:
-      - {type: narration, text: "The mark on my chest was beating, very softly. Like something counting down.", at: [0.027, 0.092]}
+      - {type: narration, text: "The mark on my chest was beating, very softly. Like something counting down.", at: [0.001, 0.014]}
