@@ -430,13 +430,14 @@ panels:
     tilt: 4
     location: sun_altar
     characters: [cassian]
-    facing: {cassian: back}
+    facing: {cassian: side}
     pose: {cassian: 'standing upright with his back pressed against the white stone pillar, both arms raised straight up above his head, the wrists crossed and locked together in one pale grey manacle chained to an iron ring set high in the pillar; his bare feet on the platform floor inside a solid ring of stacked firewood that rises exactly to his hips and hides his legs completely, so only his body from the hips up shows above the wood'}
     positions: {cassian: pillar}
-    camera: {at: over_cassian, look_at: [47, 15], lens: wide, height: high}
+    camera: {at: [41, 48], look_at: [60, 38], lens: wide, height: eye}
     extras: 'the crowd gone mad, faces twisted with hate, every one of them facing the altar and hurling stones up the steps toward the camera'
-    shot: 'wide shot over the chained man''s shoulder, down at the crowd'
-    action: the whole square howls; a hail of stones flies up the steps toward the altar
+    shot: wide side-on shot across the platform
+    blocking: 'the chained man in profile on the left, standing in front of the full-height white pillar with his back pressed against it and the pillar rising behind him out of the top of the frame; the platform edge and the crowd below on the right'
+    action: the whole square howls; a hail of stones flies up the steps at the chained man
     lighting: cold dawn light
     text:
       - {type: sfx, text: "BURN HIM!", pos: top-left, angle: -6}
