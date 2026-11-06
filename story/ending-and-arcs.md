@@ -41,14 +41,15 @@ many hearts, until there was nothing human left and they became part of the worl
 why they can't truly die: an elder is fire, the tide or the forest, and killing one only sickens
 the world until it rises again. Vharoth was a hero betrayed by his king a thousand years ago, and
 when he gave Cassian the shard he was looking at himself. Wren carries six Elder hearts by the time
-she faces him, and is nearly an Elder herself. She beats him in the rematch he wanted and gives him
-the end he asked for. Then, holding all seven dominions, she opens a **world of their own** for the
+she faces him, and is nearly an Elder herself. **Before the rematch she breaks the thread inside
+Auren's heart**, so there will be no more regressions, ever, and no safety net: if Vharoth wins, no
+one goes back. This life counts. She beats him in the rematch he wanted and gives him the end he
+asked for. Then, holding all seven dominions, she opens a **world of their own** for the
 dragons: a realm built from their dominions where the Elders and the true dragons can live and
 fight worthy foes forever, and where their young are safe from the Church's knives. She leads them
 through and seals it. The seal needs someone to hold it, so **Wren becomes the Warden at the
-threshold**, a god in power but not a ruler, belonging to neither world. Her last act is to break
-the time-thread inside Auren's heart, so **there will be no more regressions**, ever. This life
-counts. Rook's last words to her at the seal are the ones Rook said on the Sun Altar in the old
+threshold**, a god in power but not a ruler, belonging to neither world (the rules are in
+`power-and-seal.md`: the seal isn't a door, it's her). Rook's last words to her at the seal are the ones Rook said on the Sun Altar in the old
 life: "Hey, old man. Don't look away. Okay?" The epilogue jumps ten years: Rook marries, and her
 first daughter is named Wren. Wren watches it from the threshold, which lies outside space and
 time, outside the world she can never be part of again. She is not seen. The final narration:
@@ -161,8 +162,8 @@ mirror, death against life.
 - **Fight.** None. He is the source of every regression and has watched every loop: Cassian's,
   Hesk's and the ones before.
 - **Why he gives it.** He is tired of watching heroes burn. He gives Wren his heart so she can be
-  the one who breaks the thread. She keeps the thread unbroken until the end, because she needs it
-  to build the dragons' realm.
+  the one who breaks the thread. She breaks it before the rematch with Vharoth, so the final fight
+  has no safety net. She keeps Auren's time dominion, which she needs to fold the dragons' realm.
 - **Wren gains:** glimpses of moments, and brief stillness. **Mark:** her ember eyes now carry a
   faint golden afterimage.
 
@@ -204,7 +205,7 @@ LoRA matters. Later chapters could be leaner, at 40–60 panels like most webtoo
 | **3** | 7. The Rot-Mother | 89–104 | 22–24 | Morvaine's plague and the Ardent Empire invasion. She nearly breaks her rule; Rook (11–13) stops her. Joren in the sick-houses. | **Morvaine** (battle) |
 | | 8. The Storm-Wing | 105–116 | 24–25 | Ythril's storm and the sky duel. Rook's own arc: a fighter in her own right, and her first command. | **Ythril** (battle, joy) |
 | | 9. The Sun Altar | 117–132 | 25–26 | History rhymes. **Wren is powerless on the altar** while Rook is condemned (see below). Dagny dies holding the line. The crowd turns. Halden is caught in the act; the villagers testify; the king and Church fall. | — |
-| | 10. A Heart for a Heart | 133–150 | 26–27 | Opens with the family too late: Isolde learns the truth, and Edric's "If you had been a son…" / "I was." Auren's observatory. A last ordinary day with Rook, Maribel, Joren and the Ninth (only Wren knows it's goodbye). The rematch at the Throat. The realm, the seal, the broken thread. Epilogue: Rook's wedding and her daughter. | **Auren** (willing), **Vharoth** (rematch) |
+| | 10. A Heart for a Heart | 133–150 | 26–27 | Opens with the family too late: Isolde learns the truth, and Edric's "If you had been a son…" / "I was." Auren's observatory. A last ordinary day with Rook, Maribel, Joren and the Ninth (only Wren knows it's goodbye). She breaks the thread: no more second chances. The rematch at the Throat. The realm and the seal. Epilogue: Rook's wedding and her daughter. | **Auren** (willing), **Vharoth** (rematch) |
 
 ## Rook's two lives
 
