@@ -301,13 +301,14 @@ panels:
     location: sun_altar
     props: [pyre]
     characters: [cassian]
-    facing: {cassian: back}
+    facing: {cassian: side}
     pose: {cassian: 'standing upright with his back pressed against the white stone pillar, both arms raised straight up above his head, the wrists crossed and locked together in one pale grey manacle chained to an iron ring set high in the pillar; his bare feet on the platform floor inside the pyre, a solid ring of upright banded logs that rises exactly to his hips and hides his legs completely, so only his body from the hips up shows above the wood'}
     positions: {cassian: pillar}
-    camera: {at: over_cassian, look_at: [47, 15], lens: wide, height: high}
+    camera: {at: [59, 48], look_at: [40, 38], lens: wide, height: eye}
     extras: 'a sea of ordinary faces in the crowd, farmers, tanners, washerwomen, children on their fathers'' shoulders, every one of them staring up at the chained man'
-    shot: 'wide shot over the chained man''s shoulder, down the steps at the crowd'
-    action: 'thousands of upturned faces fill the square below the steps, all looking up toward the camera'
+    shot: wide side-on shot across the platform
+    blocking: 'the chained man in profile on the right, standing in front of the full-height white pillar with his back pressed against it and the pillar rising behind him out of the top of the frame; the platform edge, the steps and the crowd below on the left'
+    action: 'thousands of upturned faces fill the square below the steps, all staring up at the chained man'
     lighting: cold dawn light
     text:
       - {type: narration, text: "The same faces that had lined the King's Road, throwing paper flowers."}
