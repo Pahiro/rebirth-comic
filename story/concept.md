@@ -68,16 +68,15 @@ her stronger and a little less human.
 
 - **Drakes** are animal-level threats: wyverns, ash-drakes, mire-serpents. Hunters harvest their hearts.
 - **True dragons** are intelligent and territorial, and rare.
-- **The Seven Elders** are ancient, each with a dominion. Their hearts are the big power-ups, one
-  or two per arc:
-  1. **Vharoth the Unending**: ash and fire. The gift-giver, and the one who starts the war.
-  2. **Sarneth, the Drowned Queen**: tides and crushing pressure.
-  3. **Ostrakar, the Stone Throne**: earth, weight and gravity.
-  4. **Ythril, the Pale Wind**: storm, lightning and speed.
-  5. **Morvaine, the Rot-Mother**: plague and decay. The darkest power.
-  6. **Hesk the Silent**: shadow, silence and unseen movement. Perfect for honeypots.
-  7. **Auren, the Last Light**: time. Never seen; possibly a myth. Possibly the source of
-     Vharoth's ability to send a soul back.
+- **The Seven Elders** are ancient, each with a dominion. Wren consumes all seven in order. Full
+  designs, how she gets each heart, and the arc each falls in are in `ending-and-arcs.md`:
+  1. **Sarneth, the Drowned Queen**: the deep sea (tides, pressure, black ice). Leviathan. Battle.
+  2. **Ostrakar, the Living Mountain**: nature (earth, root, growth). A forest on its back. Willing.
+  3. **Hesk the Silent**: shadow and silence. Panther-like; a former regressor. Willing.
+  4. **Morvaine, the Rot-Mother**: plague and decay. The darkest power. Battle.
+  5. **Ythril, the Storm-Wing**: storm, lightning and speed. Six wings. Battle, for joy.
+  6. **Auren, the Last Light**: time, and the source of the regressions. Willing.
+  7. **Vharoth the Unending**: ash and fire. The gift-giver; the final rematch.
 - **Why Vharoth goes to war (a late reveal):** the Church's cultivation elixirs are made from
   dragon young. His war is revenge for stolen and butchered children. He and Wren are mirrors.
 
@@ -89,7 +88,8 @@ her stronger and a little less human.
   (Cassian joined at 21 and died at 33). Without Cassian it goes **worse**: battles he won are now
   lost. She has to cover for the missing hero without anyone knowing it's her.
 - **Halden Brask fills the empty hero slot.** With no Cassian, the shield-brother who betrayed him
-  becomes the kingdom's rising champion.
+  becomes the kingdom's rising champion. He never earns it in person: he climbs by spending other
+  people's lives and claiming what their deaths win, and he is never the one who faces a dragon.
 
 ## Past life (the prologue: the hellscape)
 

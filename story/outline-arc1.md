@@ -1,7 +1,9 @@
-# Arc 1 outline (DRAFT)
+# Arc 1 outline: Ninth Grade (DRAFT v0.2, 12 chapters)
 
 Narration is first person, past tense, from Cassian, who becomes Wren. The prologue (chapters 1
 and 2) is pure Cassian. From chapter 3 the "I" is a man in a girl's life, and it softens as she grows.
+Arc 1 is chapters 1–12 of Season 1 (see `ending-and-arcs.md`). Chapters 1–3 are written
+(`comic/source/ch-01.md` to `ch-03.md`).
 
 ## Decisions (resolving the concept's open questions)
 
@@ -19,33 +21,61 @@ and 2) is pure Cassian. From chapter 3 the "I" is a man in a girl's life, and it
 - **The shard leaves a scar:** an ember-coloured, scale-shaped scar over Cassian's heart. At his
   trial the Church holds it up as the proof that he's "dragon-tainted". The gift becomes the excuse
   to kill him.
+- **Rook was in Merrow's cage in the old timeline too.** The charity secretly buys dragon-touched
+  children for the Church. In the old life she was sold on to a farming family at 4 and was in
+  their village when it burned at 9. She never told Cassian. Wren finds the cage he never saw.
+- **Wren can't find Rook early.** Rook never said where she was born, so when Rook's birth year
+  comes round, Wren has nothing to go on. She searches and fails. The first time she sees Rook in
+  this life is in the cage.
 
 ## Chapters
 
-1. **A Heart for a Heart.** The Throat, Vharoth's caldera, at the end of the Ashfall War. The
-   company is dead. Rook is wounded and ordered to stay behind. Halden "holds the pass". The duel
-   at Ascendant. Vharoth, dying, gives the shard and its words. Cassian and Rook in the ash; the
-   king's banners arrive.
-2. **The Sun Altar.** The triumph in Solmere and the feast. Halden pours the wine. Cassian wakes
-   chained at the Sun Altar; the scar is shown as evidence; the crowd he saved turns on him. Halden
-   executes Rook. The pyre. Cassian dies and the shard wakes. A newborn's cry: "It's a girl, my lady."
-3. **Ninth Grade.** Ages 0 to 6 as a montage: the cradle, cultivating before she can walk, learning
-   the year and that Cassian Vale was never born, Maribel. The Kindling Rite: the stone barely
-   flickers. Her father's face. She realises the stone can't see her.
-4. **The Bargain.** Wren's obsession with the sword; Lady Isolde is horrified. The deal: a proper
-   lady first. Etiquette and dance, done perfectly and with gritted teeth. Master Tobin Rusk arrives
-   and his first lesson goes wrong for him. He keeps her secret.
+1. **A Heart for a Heart.** *(Written.)* The Throat, Vharoth's caldera, at the end of the Ashfall
+   War. The company is dead. Rook is wounded and ordered to stay behind. Halden "holds the pass".
+   The duel at Ascendant. Vharoth, dying, gives the shard and its words. Cassian and Rook in the
+   ash; the king's banners arrive.
+2. **The Sun Altar.** *(Written.)* The triumph in Solmere and the feast. Halden pours the wine.
+   Cassian wakes chained at the Sun Altar; the scar is shown as evidence; the crowd he saved turns
+   on him. Halden executes Rook. The pyre. Cassian dies and the shard wakes. A newborn's cry: "It's
+   a girl, my lady."
+3. **Ninth Grade.** *(Written.)* Ages 0 to 6 as a montage: the cradle, cultivating before she can
+   walk, learning the year and that Cassian Vale was never born, Maribel. The Kindling Rite: the
+   stone barely flickers. Her father's face. She realises the stone can't see her.
+4. **The Bargain.** Ages 6–7. A quiet opening beat: Wren overhears the old midwife tell her father
+   that Isolde can bear no more children, so there will be no son, and the lands go to cousin
+   Roderic. Now she knows what she is to him. Wren's obsession with the sword; Lady Isolde is horrified. The deal:
+   a proper lady first. Etiquette and dance, done perfectly and with gritted teeth. Master Tobin
+   Rusk arrives, and his first lesson goes wrong for him. He keeps her secret.
 5. **First Blood.** Age 8. A drake raids the estate's hunting grounds (or she slips away during a
    hunt). She kills it alone, cuts out the heart, and the shard drinks it. The Wyrmheart awakens.
    Far to the east, Vharoth opens one eye.
-6. **Nobody Knows.** Ages 9 to 13 as a montage: secret cultivation, information networks, Maribel
-   covering for her. She is far above any soldier and hides all of it. Maribel's betrothal to Merrow
-   is announced.
-7. **The Trials.** Age 14. The royal trials. She holds back to win first place by a fraction. The
-   Church examiner is puzzled; Halden is fascinated. His proposal.
-8. **The Charity.** Age 15. Merrow's "refugee charity" and Rook, aged 4, in a cage. Wren builds the
-   honeypot.
-9. **Caught in the Act.** The trap is sprung. She lets them choose, and they choose wrong. Her first
-   real cruelty. Rumours begin of a ghost in the slums. Maribel's betrothal collapses with Merrow.
-10. **Ashfall.** Vharoth's first attack: the war begins. She rides to save Gage. Rusk dies at the
-    Ashgrove gate. Wren buries her teacher and stops chasing ghosts.
+6. **Nobody Knows.** Ages 9–11 as a montage. Secret cultivation, drake hunts at night and the
+   hearts that start to change her. Rusk covers for her training; Maribel covers for her
+   disappearances. She builds an information network of servants, stable boys and a fence in the
+   market town. Then Rook's birth year comes, and Wren realises she doesn't know where her daughter
+   was born. She searches the border villages and finds nothing. The chapter ends on the failure.
+7. **The Missing Hero.** Ages 12–13. The kingdom without Cassian: a battle he once won, in a border
+   skirmish, is lost, and she reads the casualty lists. She sees Halden for the first time in this
+   life, a charming young knight being groomed as a champion, and has to smile at him at a feast.
+   The question is set: do you punish a man for a crime he hasn't committed yet? Maribel's
+   betrothal to Duke Merrow is announced; Maribel pretends to be happy for the house.
+8. **The Trials.** Age 14. The royal trials. She holds back to win first place by a fraction. The
+   Church examiner is puzzled, and Halden is fascinated. His proposal to Lord Edric, who is
+   delighted.
+9. **The Charity.** Age 15. Wren digs into Merrow to free Maribel, and finds his "refugee charity":
+   the cages, the ledger, the Church buyer's seal. Then, in a cage, a 4-year-old with Rook's eyes.
+   The realisation that Cassian never knew. She builds the honeypot, using herself as bait.
+10. **Caught in the Act.** The trap is sprung. She lets them choose, and they choose wrong. Her first
+    real cruelty. Rook and the other children are freed. Wren hides Rook with a foster family on a
+    farm she pays for in secret, as "the soldier"; Rook never learns her name. Rumours begin of a
+    ghost in the slums. Merrow's ruin ends Maribel's betrothal.
+11. **Ashfall.** Vharoth's first attack: the war begins, a year early in places, because the world is
+    already different. News comes that the Iron Company is cut off at the place where, in the old
+    life, Captain Gage died. Ashgrove is on the dragon's path too. Wren chooses: she rides for Gage
+    and leaves Rusk to hold the estate. She reaches the Iron Company and saves Gage, a grizzled
+    sellsword who has no idea who she is.
+12. **The Gate.** She rides home through the ash and finds the Ashgrove gate held, and Rusk dead in
+    it. The house survived because he stayed. She buries her teacher. Gage's company moves on,
+    and he tells her that if she ever wants work, she knows where to find them. Wren stops chasing
+    Cassian's ghosts and starts choosing as Wren. *Arc 1 ends; Arc 2 opens with her joining the Iron
+    Company in disguise.*

@@ -1,0 +1,378 @@
+# Ending, the Seven Elders and series arcs (DRAFT v0.3)
+
+A proposal to argue with. The target is about 150 chapters in three seasons, with a planned ending. It builds on
+`concept.md` and `outline-arc1.md`. Names marked (placeholder) are new.
+
+## Decisions so far
+
+- **The Warden ending** (Bennet, 2026-11-06). The hero gives up her own happiness for the people she
+  loves: a dark, sad choice made for good reasons.
+- **No way back.** The seal doesn't let her visit. At Rook's wedding she watches from the threshold
+  and no one sees her. (Change this if a final meeting is wanted.)
+- **Halden makes the same choice twice.** He climbs by sacrificing other people. He is never the
+  hero who faces the dragons: he knows his limits and would rather throw others into the fire than
+  jump in himself. He takes the credit for what their deaths win.
+- **Rook's husband is Joren Fenwick** (placeholder name), the deserter. See "Rook" below.
+- **Ythril is female**, sleek and fast.
+- **Auren is Father Time:** an elderly male dragon with a long white beard.
+- **She consumes all seven Elders, in order, before the rematch with Vharoth.** Some give their
+  hearts willingly so she can carry their burden; some fight because battle is their joy; some
+  fight because they hate.
+
+## The ending in one paragraph
+
+Wren learns that **the Elder Dragons were people once.** Each was an Ascendant who devoured too
+many hearts, until there was nothing human left and they became part of the world itself. That's
+why they can't truly die: an elder is fire, the tide or the forest, and killing one only sickens
+the world until it rises again. Vharoth was a hero betrayed by his king a thousand years ago, and
+when he gave Cassian the shard he was looking at himself. Wren carries six Elder hearts by the time
+she faces him, and is nearly an Elder herself. She beats him in the rematch he wanted and gives him
+the end he asked for. Then, holding all seven dominions, she opens a **world of their own** for the
+dragons: a realm built from their dominions where the Elders and the true dragons can live and
+fight worthy foes forever, and where their young are safe from the Church's knives. She leads them
+through and seals it. The seal needs someone to hold it, so **Wren becomes the Warden at the
+threshold**, a god in power but not a ruler, belonging to neither world. Her last act is to break
+the time-thread inside Auren's heart, so **there will be no more regressions**, ever. This life
+counts. The epilogue jumps ten years: Rook marries, and her first daughter is named Wren. Wren
+watches from the threshold and is not seen.
+
+## The Seven Elders
+
+The set is built so that every Elder looks, moves and fights differently. Each has a different
+silhouette, setting, combat problem and reason for giving up their heart. Lightning stays, but as
+**storm and speed**, not as damage. That keeps it far from fire: Vharoth is raw heat and
+destruction on the ground, while Ythril is an aerial duel you can barely see. Earth becomes
+**nature**: a living mountain with a forest on its back, slow and almost unbreakable. Rot is its
+mirror, death against life.
+
+| # | Elder | Dominion | Shape | How Wren gets the heart | Arc |
+|---|---|---|---|---|---|
+| 1 | **Sarneth, the Drowned Queen** | The deep sea: tides, crushing pressure, black ice | Leviathan, wingless and legless | Battle, from grief and rage | 4 |
+| 2 | **Ostrakar, the Living Mountain** | Nature: earth, root and growth | Colossal, slow, tortoise-like, a forest on its back | **Willing**: the oldest, and tired | 5 |
+| 3 | **Hesk the Silent** | Shadow, silence, unseen movement | Small for an Elder, panther-like, eyeless | **Willing**: a former regressor who wants the loop to end | 6 |
+| 4 | **Morvaine, the Rot-Mother** | Decay, plague, swarms | Skeletal, with moth-like wings | Battle, from hatred of humans | 7 |
+| 5 | **Ythril, the Storm-Wing** | Storm, lightning, wind, speed | Lean, six-winged, built for the sky | Battle, for joy: she wants a race | 8 |
+| 6 | **Auren, the Last Light** | Time | Father Time: ancient, white-bearded, translucent gold | **Willing**: has watched every loop | 10 |
+| 7 | **Vharoth the Unending** | Fire and ash | The classic dragon: four legs, two wings, crown of horns | The rematch, battle for joy | 10 |
+
+### 1. Sarneth, the Drowned Queen: the deep sea
+- **Design.** A leviathan longer than a fleet, wingless and legless, an eel's body with a flat
+  crocodilian head. Scales are deep blue-black, with pale bioluminescent spots along her flanks
+  like drowned stars. Translucent fin-crests run from crown to tail, ragged like torn sails. Her
+  milky white eyes are blind; she hunts by pressure. Black ice forms where she surfaces.
+- **Fight.** She never leaves the water, so Wren has to go to her: a naval battle above and a
+  drowning battle below. Pressure crushes ships. Her ice locks the sea around a fleet.
+- **Why she fights.** The Church's coastal hatchery is full of her young. Wren frees them, and
+  Sarneth fights her anyway: a human's hands are a human's hands. This is the first Elder Wren
+  kills in rage. The seas go still for a season, the first hint that Elders are the world.
+- **Wren gains:** water and pressure (breathing underwater, crushing force, black ice).
+  **Mark:** pale scales along her throat, faint like gill-lines.
+
+### 2. Ostrakar, the Living Mountain: nature
+- **Design.** A dragon the size of a hill, so slow that villages have been built on his shell
+  without knowing. He has a tortoise-like dome of grey stone overgrown with an ancient forest,
+  four legs like weathered pillars, a long stony neck, and a blunt head bearded with moss and
+  roots. His eyes are green and very old. When he moves, it is an earthquake.
+- **Fight.** No fight with him; his trial is endurance. The mountain tribes worship him and live
+  on his slopes. Wren must win their trust in their war (duels, a pass held, a betrayal by
+  mercenaries) before she's allowed to climb him.
+- **Why he gives it.** He is the oldest and has carried the world's growing things for four
+  thousand years. He wants to rest, and he wants someone to carry the burden who still remembers
+  being human. His forest dies and seeds itself again in the valley below.
+- **Wren gains:** a body like stone (her defence), roots and growth, and slow healing.
+  **Mark:** grey, bark-like scarring that spreads up one forearm.
+
+### 3. Hesk the Silent: shadow
+- **Design.** Small for an Elder, the size of a warhorse, built like a panther: low, wingless and
+  long-tailed. His scales absorb light so completely that he looks like a hole in the world. He
+  has no eyes, only a smooth black head with a single thin silver scar. He makes no sound, ever;
+  even his footsteps are silent.
+- **Fight.** None. She finds him in the capital's undercity, where he has been listening for two
+  hundred years.
+- **Why he gives it.** He is the midpoint reveal: **Hesk was a regressor.** He was a human hero
+  who went back, again and again, until he became a dragon. He tells her the truth about Auren and
+  the Elders, and gives his heart so that someone will finally end the loop.
+- **Wren gains:** shadow-walking, silence, being unseen. It's perfect for the honeypots of the
+  capital arc. **Mark:** her shadow no longer matches her movements.
+
+### 4. Morvaine, the Rot-Mother: decay
+- **Design.** A skeletal dragon with grey-white bone showing through rotting hide, and vast
+  moth-like wings dusted with pale spores. Fungus grows in shelves along her spine. She has six
+  pale yellow eyes, and her presence is a buzzing cloud of flies and drifting seeds. Everywhere
+  she has lain, the ground is grey.
+- **Fight.** A plague war. Morvaine sickens the kingdom while the Ardent Empire invades through
+  the weakened borders. The battle is in a dying city and is as much about saving the sick as
+  about the dragon.
+- **Why she fights.** Pure hatred: she was the first Elder the Church hunted, a thousand years
+  ago, and she remembers all of it.
+- **Wren gains:** decay, the darkest power. Its pull is what nearly breaks her honour rule;
+  Rook stops her. **Mark:** her left hand turns grey to the wrist, and nothing grows where she
+  sleeps.
+
+### 5. Ythril, the Storm-Wing: storm and speed
+- **Design.** Long, lean and light, with six narrow wings that crackle with lightning at the
+  edges. Scales are pale silver-white with blue-violet veins. Her horns sweep back like antennae
+  and spark. She is the most beautiful of the Elders and moves too fast for the panels to follow.
+- **Fight.** An aerial duel in a living storm, above the clouds. Ythril is like Vharoth, but
+  lighter: she fights for the thrill and laughs the whole way through.
+- **Why she gives it.** She loses, and she's delighted. The best race in a thousand years is a
+  good way to end.
+- **Wren gains:** lightning and speed. **Mark:** a streak of white through her hair, and a crackle
+  of static when she's angry.
+
+### 6. Auren, the Last Light: time
+- **Design.** Father Time as a dragon. He is ancient and gaunt, his long body thin as an old man's,
+  and his scales are pale gold gone almost translucent, so you can see stars through him. He has a
+  long, flowing white beard and heavy white brows, and slow, kind, tired eyes of pale gold. His
+  horns curl like the ram's horns of an old sage. He trails faint afterimages of every position he
+  has ever held, so his outline always looks like a long exposure. He sits in a ruined observatory
+  at the edge of the world, where he has always been and will always be.
+- **Fight.** None. He is the source of every regression and has watched every loop: Cassian's,
+  Hesk's and the ones before.
+- **Why he gives it.** He is tired of watching heroes burn. He gives Wren his heart so she can be
+  the one who breaks the thread. She keeps the thread unbroken until the end, because she needs it
+  to build the dragons' realm.
+- **Wren gains:** glimpses of moments, and brief stillness. **Mark:** her ember eyes now carry a
+  faint golden afterimage.
+
+### 7. Vharoth the Unending: fire and ash
+- **Design.** As in the bible. A colossal four-legged, two-winged dragon with ember scales,
+  charcoal edges glowing red beneath, a crown of six backswept horns, molten-gold eyes, and a pale
+  scar down the centre of his chest.
+- **Fight.** The rematch. Six hearts against one, at the Throat, where chapter 1 began. He fights
+  for joy, the way he always wanted to.
+- **Why he gives it.** He loses, and asks for the end. She gives it to him, and keeps his fire.
+- **Wren gains:** all seven dominions, which is enough to open the dragons' realm and seal it.
+
+### The visible change
+
+Each heart leaves a mark, so the art shows her becoming less human arc by arc: pale throat-scales,
+a bark-scarred forearm, a shadow that doesn't match, a grey hand, white-streaked hair and golden
+afterimages in her eyes. By the end she is visibly half-Elder. Rook is the only one who still looks
+at her the same way.
+
+## Length: about 150 chapters
+
+100 chapters was too tight once Rook's two lives, the Ninth's company story, Joren and the "lost her
+again" beat were added. At 150, every Elder gets room and the human story doesn't get squeezed
+between boss fights. The series is planned in **three seasons**, each ending on a strong turn, so
+there are natural places to pause production.
+
+**Production reality check.** Parts 1–3 averaged about 67 panels a chapter (52, 64, 85). At that
+rate, 150 chapters is roughly 10,000 panels. That is the real reason a local pipeline with our own
+LoRA matters. Later chapters could be leaner, at 40–60 panels like most webtoons.
+
+| Season | Arc | Chapters | Wren's age | Core | Elder |
+|---|---|---|---|---|---|
+| **1** | 1. Ninth Grade | 1–12 | 0–15 | Rebirth, the bargain, the first drake, the trials, Merrow's charity and **finding Rook (4)**, Rusk's death. | Vharoth wakes |
+| | 2. The Iron Company | 13–28 | 15–17 | Mercenary in disguise in the war's first campaigns. Gage and the brothers who don't know her. Rook (4–6) is hidden with a foster family; Wren visits as "the soldier". Her first true dragon. | — |
+| | 3. The Marriage Market | 29–42 | 17–18 | Ashgrove's debts; Baron Voss. She fixes the finances with future knowledge, catches Voss in the act, and is **cast out**. She takes Rook (7) and **founds her own company, the Ninth.** *Season 1 ends.* | — |
+| **2** | 4. The Drowned Queen | 43–58 | 18–19 | The Saltreach sea war and the Church hatchery. **Rook is lost at sea** (see below). Sarneth dies in Wren's grief. | **Sarneth** (battle) |
+| | 5. The Living Mountain | 59–74 | 19–21 | The tribal war. Halden's village order; **Joren is branded** and drifts into the Ninth. Rook (8–10) takes up the spear. | **Ostrakar** (willing) |
+| | 6. The Ghost of Solmere | 75–88 | 21–22 | Capital intrigue and honeypots. Hesk in the undercity. **Midpoint reveal:** the earlier regressors and what the Elders are. *Season 2 ends.* | **Hesk** (willing) |
+| **3** | 7. The Rot-Mother | 89–104 | 22–24 | Morvaine's plague and the Ardent Empire invasion. She nearly breaks her rule; Rook (11–13) stops her. Joren in the sick-houses. | **Morvaine** (battle) |
+| | 8. The Storm-Wing | 105–116 | 24–25 | Ythril's storm and the sky duel. Rook's own arc: a fighter in her own right, and her first command. | **Ythril** (battle, joy) |
+| | 9. The Sun Altar | 117–132 | 25–26 | History rhymes. **Wren is powerless on the altar** while Rook is condemned (see below). Halden is caught in the act; the villagers testify; the king and Church fall. | — |
+| | 10. A Heart for a Heart | 133–150 | 26–27 | Auren's observatory. The rematch at the Throat. The realm, the seal, the broken thread. Epilogue: Rook's wedding and her daughter. | **Auren** (willing), **Vharoth** (rematch) |
+
+## Rook's two lives
+
+### The old timeline (what Cassian knew)
+- In the war's fifth year, Cassian (26) found a starving 9-year-old standing untouched in the ash
+  of a burned village. Dragonfire had passed over her. She never said where she came from, and
+  he never pushed.
+- She followed the Iron Company and wouldn't leave. He saw that she drew mana faster than any
+  knight, though the Church would have graded her Ninth, so he invented a spear style for her. She
+  became terrifying. She was his student first, then she made him her father: he never asked her
+  to, and she never asked permission.
+- She was 16 at the Throat, and 16 when the Church executed her as "dragon-tainted".
+
+### What Wren learns when she finds her (arc 1)
+- **Rook had been in Merrow's charity before, in the old timeline too.** Merrow's "refugee charity"
+  isn't just a slave trade. It quietly buys up dragon-touched children for the Church, the ones the
+  Kindling Rite would grade Ninth, and the Church keeps them as a cover-up. In the old timeline,
+  4-year-old Rook was sold on to a farming family as a field hand, and she was in their village
+  when it burned at 9. She was in a cage at 4 and never told him.
+- That's the twist that makes the first honeypot personal: Cassian never knew the worst part of his
+  daughter's life. Wren finds the cage he never saw.
+
+### Together in this timeline
+- **Arc 1–2:** Rook (4–6) is hidden with a foster family on a farm Wren pays for in secret. Wren
+  visits as "the soldier". Rook doesn't know her real name.
+- **Arc 3:** when Wren is disowned, she takes Rook (7) with her and founds **the Ninth**, a mercenary
+  company of outcasts named for her own grade and Rook's. It's the Iron Company's mirror: a family
+  of people the world has written off.
+- **The relationship.** Wren is 11 years older, and she refuses to be called mother or father. She
+  wants Rook to have a childhood, not a war, and she's afraid of what happened last time. Rook
+  chooses her anyway. In arc 8, Rook calls her what she called Cassian, without knowing why it
+  breaks Wren's heart.
+
+### Rook in danger
+- **Lost again (arc 4).** In the sea battle against Sarneth, Rook (8) is swept overboard and
+  dragged under. Wren searches for days and finds nothing. She is powerless: she can't swim
+  deep enough or sense her. She believes she has failed Rook twice. Her grief turns into the rage
+  that kills Sarneth, her first Elder. Then Rook is found alive on a reef: **Sarneth's freed young
+  saved her**, drawn by her draconic affinity. Wren killed a mother in grief for a child that
+  mother's children saved. It's the seed of everything she later learns about what dragons are.
+- **Powerless (arc 9).** Framed on the same Sun Altar, with her channels locked by dawnmilk again,
+  Wren is chained while Rook (15) is condemned beside her. Everything from the old life is
+  repeating, and for once she can do nothing. This time other people save Rook: Joren, the Ninth,
+  Maribel and the villagers. The people Wren saved come back for her. It's the payoff of choosing
+  to live as Wren and not as Cassian.
+
+## How Wren gets away, gets sold and gets disowned
+
+The rule throughout: **she always needs a cover story, and every cover story costs her something.**
+Nobody gives her permission to fight until she no longer has a family to ask.
+
+### Her father: the son he wanted
+Already seeded in chapter 3: Edric looks at the newborn "the way a man looks at a bill", and at the
+Kindling Rite "as a sum that wouldn't come out right".
+- **The entail.** Ashgrove's lands and title pass only to a male heir. Without a son, everything
+  goes on Edric's death to his nephew, **cousin Roderic Ashgrove** (placeholder), and his daughters
+  get nothing. Edric needed a son more than he needed anything.
+- **Wren's birth was the end of that hope.** It was hard, and the midwife tells Edric that Isolde
+  can bear no more children (a quiet beat in chapter 4). So Wren is both the girl instead of the
+  son, and the reason there will never be one. He never says it. He doesn't have to.
+- **Two daughters, two dowries,** in a house going under. Maribel (Third Grade) is at least
+  marketable, and the Merrow match came with a royal petition to let Maribel's son inherit
+  Ashgrove, which is why Edric wanted it so badly. Wren (Ninth Grade) is pure cost: a dowry nobody
+  will pay for, or a Church novitiate fee.
+- **That's why he's delighted by Halden** (a champion who asks no dowry) and why **Voss is a dream
+  to him**: a man who pays for her. The burden becomes an asset, so he sells it.
+- **The irony only Wren can see.** She's exactly the heir he wanted: a swordsman, a strategist,
+  the trials champion. Had she been born a son, the trials alone would have made her his pride.
+  She was a man for 33 years, and he looks right through it.
+- **Roderic** circles the house, waiting. He pushes the Voss match and is loudest for the
+  disowning, because the fewer Ashgrove daughters with friends at court, the safer his
+  inheritance. He's a later target for a honeypot.
+- **The last word (arc 9).** When the truth comes out that Wren saved the house, Edric finally
+  looks at her properly and says, "If you had been a son…" She answers: "I was." He'll never know
+  what she means.
+
+### Arc 1 (to 15): sneaking out
+- Night drills with Rusk, night drake hunts, a day "out riding". Absences of hours, or a night at
+  most. Rusk and Maribel cover for her.
+- **Ashfall (ch 11–12):** the attack throws the region into chaos. The household flees to the
+  keep, and in the confusion she is "lost in the evacuation" for three days. Maribel swears she
+  saw her sheltering at the chapel. She comes back filthy and silent, and everyone believes she
+  hid. Rusk is dead, so the lie never has to hold up for long.
+
+### Arc 2 (15–17): the hospice cover
+- In wartime, noble daughters are sent away from the front. Ashgrove can't afford to protect a
+  Ninth Grade girl, so Wren volunteers for something respectable: **novice service with the Dawn
+  Sisters**, the Church's field hospitals that follow the army. It's pious and cheap, and it
+  delays Halden's wedding ("she serves the Dawn for the war, then marries"). Halden agrees; a
+  devout bride looks good on him.
+- **The honeypot.** The hospice abbess, **Mother Hild** (placeholder), is selling stolen Church
+  elixirs and dawnmilk to the highest bidder. Wren catches her in the act. Her price for silence:
+  Hild signs her duty rolls, forwards her letters home through the Church post, and swears she's
+  on the wards. Meanwhile Wren rides with the Iron Company as **"Ash"**, a cropped-haired boy in a
+  half-helm. The hospice really does follow the army, so she is never far from it.
+- Gage suspects within a month and says nothing as long as "Ash" keeps saving his men. She knows
+  every man's stories before he tells them, and has to pretend to laugh for the first time.
+
+### Arc 3 (17–18): sold
+- **Halden drops her.** His star has risen on other men's deaths, and he gets a better offer: a
+  great house's daughter. He breaks the betrothal politely and publicly. Ashgrove is humiliated,
+  and its lands were burned in the Ashfall, so the debts have doubled.
+- **Lord Edric sells her.** Wren is recalled from the hospice and betrothed to **Baron Aldric
+  Voss**, a mine-lord in his fifties with two dead wives and Church backing. Voss pays the house's
+  debts as a bride price. It's not a marriage; it's a sale, and everyone at court knows it.
+- **She fixes the money anyway.** Using future knowledge (a silver claim that strikes, war grain
+  contracts, the mana spring under the worthless marsh), she sets up through her network a way
+  for the house to pay its own debts. Her father won't hear it from a Ninth Grade girl, and the
+  contract with Voss is already sealed by the Church. So she does it anyway, in secret, through
+  the fence and Maribel. The money will arrive after she's gone.
+- **Caught in the act.** Voss's mines are worked by dragon-touched children bought through the
+  same Church pipeline as Merrow's charity, and his dead wives found out. Wren baits him on the
+  eve of the wedding, catches him, and punishes him. For the first time she does it in front of
+  witnesses: a Ninth Grade bride cut down a baron and his guards.
+
+### The disowning
+- The Church demands blood for its patron. To save the house, **Lord Edric strikes her name from
+  the rolls of House Ashgrove** in front of the Church, and declares her no daughter of his. It's
+  politics more than hatred. He chooses the house over his child, and that's what makes it hurt.
+- Lady Isolde doesn't stop him. Maribel does the only thing she can: she gets Wren's sword and
+  horse out of the stables that night.
+- **Wren leaves with nothing,** takes Rook (7) from the foster farm, and founds **the Ninth**.
+  Some of the Iron Company and a few others the world has written off follow her. From here on,
+  she needs nobody's permission.
+- **Payoff (arc 9).** The house is saved by the money Wren set up, and the family never knew it
+  was her. When the truth comes out, Lady Isolde learns it far too late to take back what they did.
+
+## The secret history, revealed slowly
+
+1. **The First Age.** Humans learned to devour dragon hearts. The first Ascendants became gods,
+   then monsters, then the Elders. The Church of the Dawn was founded to stop that happening again.
+   It forgot why, and now it farms dragon young for elixirs, creating the next monsters.
+2. **Auren is the source of the regressions.** Every time an Elder dies by a hero's hand, the shard
+   throws someone back. **Cassian is not the first.** Hesk was one; there were others.
+3. **Vharoth's war is grief.** The Church butchered his clutch. He gave the shard because he wanted
+   to be beaten by someone who would understand.
+4. **The Kindling Rite measures human mana only,** so dragon-touched children like Rook are graded
+   Ninth and kept from power. The cover-up is older than the kingdom.
+
+## Beats to hit (by theme)
+
+**Politics and House Ashgrove**
+- Maribel's betrothal to Merrow collapses (arc 1); later she makes a match she chooses (arc 3).
+- Lord Edric sells Wren's hand to Baron Voss. Wren fixes the debts with future knowledge: a silver
+  claim that strikes, grain contracts that pay out when the war comes, a mana spring under the
+  family's worthless marsh.
+- Cast out (arc 3), she lives as a mercenary under another name. Lady Isolde learns the truth late
+  (arc 9).
+- Halden's proposal, rejection and slow rivalry. He rises as the kingdom's champion on other
+  people's deaths: he sends companies into hopeless fights, then claims their victories, and he is
+  never on the front line when a dragon comes. "Do you punish a man for a crime he hasn't
+  committed yet?" No. She gives him every chance, and in arc 9 he makes the same choice again and is
+  caught in the act.
+
+**Wars**
+- The Ashfall War is the backbone, from arc 1 to arc 10.
+- The Saltreach raiders (arc 4), the mountain tribes (arc 5) and the Ardent Empire (arc 7).
+  Mercenary companies are everywhere: rivals, allies and traitors.
+- Set pieces: a siege, a naval battle, a mountain pass, a plague city, a sky duel, the capital.
+
+**Rook**
+- Rescued at 4, hidden at 4–6, an apprentice at 10, her spear style re-invented at 12, a fighter in
+  her own right at 14+. Her draconic affinity is never a curse in this timeline.
+- She gets to be a child, then a person with her own wants. Wren protects that even from her own
+  war.
+- **Her future husband: Joren Fenwick** (placeholder name), the deserter.
+  - **Who he is.** A common-born farm boy who joined Halden's army at 16 for the pay. He's quiet,
+    unremarkable and a middling spearman, and he says very little about himself.
+  - **The order (arc 5).** In the tribal war, Halden orders a tribal village burned with its
+    people inside, so the slaughter can be blamed on the tribes and the war escalated. Joren, 17,
+    refuses. In the night he leads the villagers out through a gully, then comes back and lets
+    himself be caught. He says nothing in his own defence, because the truth would send soldiers
+    after the survivors. Halden has him flogged and **branded a coward**: a burned mark of a broken
+    spear on the back of his right hand. He's driven out of the army.
+  - **How we underrate him.** He drifts into Wren's mercenary company as the man nobody wants: a
+    branded coward, given the cook-fire and the latrines. Rook, now 9–12, despises him openly,
+    because cowards are what she hates most. Even Wren thinks little of him at first. The reader
+    should too.
+  - **How it turns (arc 7).** In Morvaine's plague city he goes into the sick-houses no one else
+    will enter and carries people out, unarmed and saying nothing. Rook follows him in and sees
+    who he is. Wren learns the story of the village from a survivor, not from him.
+  - **How it pays off (arc 9).** At Halden's fall, the villagers Joren saved come down from the
+    mountains to testify. The brand Halden gave him becomes the proof of Halden's crime. Joren
+    still doesn't make a speech.
+  - **Why he fits Wren's story.** His honour is hers: you don't do the evil thing even when it
+    costs you everything and no one will ever know. Wren lives by the rule of punishing only those
+    caught in the act; Joren is the man who wouldn't act. She sees in him the one person she can
+    trust Rook to.
+  - **Rook and Joren.** Friendship and respect first, nothing more, while Rook is young. He's about
+    8 years older. The romance belongs to after the war, when both are adults, and it's only
+    glimpsed in the epilogue. The wedding is about ten years after the seal: Rook is about 27 and
+    Joren about 35.
+- Epilogue: her wedding, and a daughter named Wren.
+
+**Identity**
+- The narration's "I" drifts from Cassian to Wren. Key turns: Rusk's death (arc 1), being disowned
+  (arc 3), Hesk's story (arc 6) and Rook stopping her (arc 7). The final line echoes chapter 1: "A
+  heart for a heart."
+
+## Still open
+
+- Joren needs a final name, a look, and a bible entry when he first appears (arc 5).
