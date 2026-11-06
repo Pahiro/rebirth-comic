@@ -22,7 +22,7 @@ panels:
     action: grey ash flakes settle softly on a dented steel helmet and a motionless gauntleted hand sticking up out of the ash
     lighting: dim, cold grey light with a faint orange glow from behind
     text:
-      - {type: narration, text: "It fell like snow in the north. Soft, endless, quiet. By the end of the war, nobody brushed it away any more."}
+      - {type: narration, text: "It fell like snow in the north. Soft, endless, quiet. By the end of the war, nobody brushed it away any more.", at: [0.299, 0.229], size: 1.002}
   - id: p03
     frame: full
     location: throat_slope
@@ -54,7 +54,7 @@ panels:
     action: Cassian's grim, ash-streaked face, jaw clenched, eyes fixed up the slope
     lighting: orange underglow on one side of the face, deep shadow on the other
     text:
-      - {type: narration, text: "Forty-one of us started up the slope at dawn. I didn't count how many were still breathing."}
+      - {type: narration, text: "Forty-one of us started up the slope at dawn. I didn't count how many were still breathing.", at: [0.498, 0.864]}
   - id: p06
     frame: full
     location: throat_slope

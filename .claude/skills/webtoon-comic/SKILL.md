@@ -130,6 +130,8 @@ Open `out/part-NN/strip.png` with Read and check:
 - no balloon covering a face
 - NOTE lines about overflow
 
+**Publish a reader site:** `python3 scripts/publish.py <comic> [--deploy root@pve:CTID:/var/www/<name>]` builds `site/` from the lettered slices: a contents page plus one vertical-scroll page per part, phone-width, noindex. Parts that aren't lettered yet show as "coming soon". It's plain static files, so any web server can serve it.
+
 Panels are cropped into their `frame` (`focus` moves the crop), and insets overlap earlier panels. To adjust, change `pos`/`to`/`frame`/`gap` in the script and run it again. Panels with no art yet render as grey placeholders, so lay out the whole part before any art exists. Deliver the slices (≤1280px tall, cut in gutters) for reading on a phone.
 
 ## Fonts
