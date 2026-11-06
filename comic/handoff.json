@@ -1,5 +1,5 @@
 {
- "next": 177,
+ "next": 178,
  "requests": {
   "r-0001": {
    "kind": "sheet",
@@ -1109,55 +1109,73 @@
    "kind": "panel",
    "key": "p15",
    "target": "panels/02-p15.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0143_p15.png",
+   "fresh": true
   },
   "r-0144": {
    "kind": "panel",
    "key": "p23",
    "target": "panels/02-p23.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0144_p23.png",
+   "fresh": true
   },
   "r-0145": {
    "kind": "panel",
    "key": "p16",
    "target": "panels/01-p16.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0145_p16.png",
+   "fresh": true
   },
   "r-0146": {
    "kind": "panel",
    "key": "p20",
    "target": "panels/01-p20.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0146_p20.png",
+   "fresh": true
   },
   "r-0147": {
    "kind": "panel",
    "key": "p23",
    "target": "panels/01-p23.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0147_p23.png",
+   "fresh": true
   },
   "r-0148": {
    "kind": "panel",
    "key": "p29",
    "target": "panels/01-p29.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0148_p29.png",
+   "fresh": true
   },
   "r-0149": {
    "kind": "panel",
    "key": "p31",
    "target": "panels/01-p31.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0149_p31.png",
+   "fresh": true
   },
   "r-0150": {
    "kind": "panel",
    "key": "p34",
    "target": "panels/01-p34.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0150_p34.png",
+   "fresh": true
   },
   "r-0151": {
    "kind": "panel",
    "key": "p14",
    "target": "panels/01-p14.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0151_p14.png",
+   "fresh": true
   },
   "r-0152": {
    "kind": "panel",
@@ -1307,6 +1325,12 @@
    "kind": "panel",
    "key": "p59",
    "target": "panels/02-p59.png",
+   "state": "requested"
+  },
+  "r-0177": {
+   "kind": "panel",
+   "key": "p14",
+   "target": "panels/01-p14.png",
    "state": "requested"
   }
  }
