@@ -152,22 +152,47 @@ def fonts():
     return FONTS
 
 
+CONTEXT = 420      # px of the neighbouring panels shown above and below the edited one
+
+
 def render_panel(part, panel):
-    script = {"panels": [dict(panel, skip=False)]}
-    strip, placed, items, height, notes = letter.render(COMIC, part, script, fonts())
-    y, img, x = placed[0]
-    rect = [x, y, x + img.width, y + img.height]
+    """Render the edited panel between its neighbours, as it sits in the strip, so overlaps with
+    the next panel (or an inset pulled up over the previous one) show while editing. Only the
+    edited panel's balloons are editable; the neighbours' come back as 'ghosts' for collision checks."""
+    try:
+        panels = [p for p in load_part(part).get("panels") or [] if not p.get("skip")]
+        i = next(n for n, p in enumerate(panels) if p["id"] == panel["id"])
+        context = panels[max(0, i - 1):i] + [dict(panel, skip=False)] + panels[i + 1:i + 2]
+    except (StopIteration, OSError, TypeError):
+        context = [dict(panel, skip=False)]
+    strip, placed, items, height, notes = letter.render(COMIC, part, {"panels": context}, fonts())
+    y, img, x = next((p for p in placed if getattr(p[1], "pid", None) == panel["id"]), placed[0])
+    top = max(0, int(y) - CONTEXT)
+    bottom = min(strip.height, int(y + img.height) + CONTEXT)
+    for it in items:      # balloons of this panel may reach past the crop: keep them in view
+        if getattr(it, "owner", None) == panel["id"]:
+            top = min(top, max(0, int(it.rect[1]) - 20))
+            bottom = max(bottom, min(strip.height, int(it.rect[3]) + 20))
+    strip = strip.crop((0, top, strip.width, bottom))
+    shift = lambda r: [r[0], r[1] - top, r[2], r[3] - top]
+    rect = shift([x, y, x + img.width, y + img.height])
     texts = panel.get("text") or []
-    out = []
+    out, ghosts = [], []
     for it in items:
         i = next((n for n, t in enumerate(texts) if t is it.spec), None)
         if i is not None:
-            out.append({"i": i, "kind": it.kind, "rect": list(it.rect), "tw": it.tw, "base": it.base, "target": list(it.target) if it.target else None,
+            out.append({"i": i, "kind": it.kind, "rect": shift(it.rect), "tw": it.tw, "base": it.base,
+                        "target": [it.target[0], it.target[1] - top] if it.target else None,
                         "outside": not it.spec.get("at") and it.pos.startswith(("above", "below"))})
+        elif it.kind != "sfx":
+            ghosts.append({"rect": shift(it.rect), "owner": getattr(it, "owner", None)})
+    pid = panel["id"]
+    notes = [n for n in notes if n.startswith((f"{pid}:", f"{pid}/")) or f"/{pid}:" in n]
     buf = io.BytesIO()
     strip.save(buf, "JPEG", quality=88)
     return {"image": "data:image/jpeg;base64," + base64.b64encode(buf.getvalue()).decode(),
-            "w": strip.width, "h": strip.height, "rect": rect, "items": out, "notes": notes}
+            "w": strip.width, "h": strip.height, "rect": rect, "items": out, "ghosts": ghosts,
+            "margin": letter.MARGIN, "notes": notes}
 
 
 # ── jobs: handoff.py runs, one at a time ─────────────────────────────────────

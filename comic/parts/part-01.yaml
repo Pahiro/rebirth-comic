@@ -219,7 +219,7 @@ panels:
     action: the dragon's head lowers, studying the man with something like hunger and delight, smoke curling from his nostrils
     lighting: orange underglow, gold glow from the eyes
     text:
-      - {type: speech, speaker: vharoth, text: "Yes. I killed them. They were brave. They were not enough.", pos: top-left, to: [0.5, 0.6]}
+      - {type: speech, speaker: vharoth, text: "Yes. I killed them. They were brave. They were not enough.", pos: top-left, to: [0.379, 0.323]}
       - {type: speech, speaker: vharoth, text: "You have been enough for a very long time. I have been waiting for you, Cassian Vale.", pos: bottom-right, to: [0.5, 0.62]}
   - id: p22
     frame: wide
@@ -229,7 +229,7 @@ panels:
     action: Cassian raises his sword into a guard, eyes narrowed, ash streaming past him in the hot wind
     lighting: orange underglow, hard shadows
     text:
-      - {type: speech, speaker: cassian, text: "Then let's not keep you waiting.", pos: top-right, to: [0.4, 0.4]}
+      - {type: speech, speaker: cassian, text: "Then let's not keep you waiting.", pos: top-right, to: [0.527, 0.324]}
   - id: p23
     frame: tall
     gap: pause
@@ -239,7 +239,7 @@ panels:
     action: streams of glowing embers and light pour into Cassian from the fire, the rock and the air, swirling around him; a pale burning aura flares around his body and his sword; his eyes blaze white
     lighting: Cassian himself is the brightest thing in the frame, glowing white-gold against the orange caldera
     text:
-      - {type: narration, text: "I drew mana. Seven months ago I had broken through to a stage that existed only in old songs.", pos: top-left}
+      - {type: narration, text: "I drew mana. Seven months ago I had broken through to a stage that existed only in old songs.", at: [0.323, 0.029]}
       - {type: narration, text: "Ascendant.", pos: bottom-right}
   - id: p24
     frame: inset
@@ -310,7 +310,7 @@ panels:
     action: the dragon roars with laughter, glowing blood running down his torn wing, his jaws wide
     lighting: orange fire glow, gold eyes blazing
     text:
-      - {type: shout, speaker: vharoth, text: "Again, little smith!", pos: top-left, to: [0.5, 0.45]}
+      - {type: shout, speaker: vharoth, text: "Again, little smith!", pos: top-left, to: [0.511, 0.182]}
       - {type: shout, speaker: vharoth, text: "A thousand years I have waited for a fight like this! *Again!*", pos: bottom-right, to: [0.5, 0.48]}
   - id: p31
     frame: inset
@@ -321,7 +321,7 @@ panels:
     action: Cassian pushes himself up on one arm, wiping blood from his mouth, staring at the laughing dragon with dawning understanding
     lighting: orange glow on one side of his face
     text:
-      - {type: narration, text: "He wasn't fighting to win. It was the only thing that still made him feel alive. And he knew it was the last time."}
+      - {type: narration, text: "He wasn't fighting to win. It was the only thing that still made him feel alive. And he knew it was the last time.", at: [0.492, 0.911]}
   - id: p32
     frame: tall
     gap: pause
@@ -331,7 +331,7 @@ panels:
     action: the dragon rears to full height for a final breath; his chest glows from inside like a forge, and through the pale scar down his chest the shape of a burning heart shows through the scales; the fire lake behind him has dimmed as its light is drawn into his throat
     lighting: the dragon's chest is a blazing furnace glow; everything else darkens
     text:
-      - {type: narration, text: "It ended the way the old songs say these things end. With one strike.", pos: top-left}
+      - {type: narration, text: "It ended the way the old songs say these things end. With one strike.", at: [0.347, 0.982]}
   - id: p33
     frame: full
     location: throat_caldera
@@ -376,25 +376,25 @@ panels:
     frame: full
     location: throat_caldera
     characters: [cassian, vharoth]
-    pose: {vharoth: lying on his side, dying}
+    pose: {vharoth: lying on his side, dying: null}
     blocking: the dragon's huge eye fills the left of the frame; Cassian is a small figure at the right, looking down at it
     shot: close shot over the dragon's eye toward Cassian
     action: the dragon's dimming golden eye looks up at the man who killed him
     lighting: dim grey light, faint gold glow from the eye
     text:
-      - {type: speech, speaker: vharoth, text: "These people you fight for. Their kings. Their priests. Do you think they will love you for this?", pos: top-left, to: [0.2, 0.6]}
+      - {type: speech, speaker: vharoth, text: "These people you fight for. Their kings. Their priests. Do you think they will love you for this?", pos: top-left, to: [0.231, 0.402]}
       - {type: speech, speaker: cassian, text: "I don't need them to love me.", pos: bottom-right, to: [0.78, 0.45]}
   - id: p38
     frame: inset
     overlap: 0.15
     location: throat_caldera
     characters: [vharoth]
-    pose: {vharoth: lying on his side, dying}
+    pose: {vharoth: lying on his side, dying: null}
     shot: extreme close-up of the eye
     action: the dragon's golden eye, half lidded, almost sad
     lighting: dim, faint gold glow
     text:
-      - {type: speech, speaker: vharoth, text: "No. You will need them to fear you less. And they will not.", pos: top, to: [0.5, 0.6]}
+      - {type: speech, speaker: vharoth, text: "No. You will need them to fear you less. And they will not.", to: [0.5, 0.6], at: [0.224, 0.87]}
   - id: p39
     frame: tall
     location: throat_caldera
@@ -403,8 +403,8 @@ panels:
     action: a small, slow-pulsing red light crawls up the buried sword blade from the wound, into Cassian's hands and up his arms like a fever, toward his chest; he strains to let go of the hilt and cannot
     lighting: dim grey light, the red glow of the light running up the steel and his arms
     text:
-      - {type: speech, speaker: offpanel, text: "Nothing, in a thousand years, has been as good as this.", pos: top-left}
-      - {type: speech, speaker: offpanel, text: "I would like it again.", pos: mid-right}
+      - {type: speech, speaker: vharoth, text: "Nothing, in a thousand years, has been as good as this.", at: [0.275, 0.039], to: [0.059, 0.047]}
+      - {type: speech, speaker: vharoth, text: "I would like it again.", pos: mid-right, to: [0.829, 0.494]}
   - id: p40
     frame: full
     location: throat_caldera
@@ -413,30 +413,30 @@ panels:
     action: Cassian staggers back from the sword, clutching his chest over his heart, a faint red glow seeping out between his gauntleted fingers
     lighting: dim grey light, the red glow at his chest
     text:
-      - {type: speech, speaker: cassian, text: "What did you do to me?", pos: top-left, to: [0.5, 0.3]}
-      - {type: speech, speaker: offpanel, text: "A heart for a heart. It will sleep. It will wait. When you need it most, it will wake.", pos: bottom-right}
+      - {type: speech, speaker: cassian, text: "What did you do to me?", pos: top-left, to: [0.307, 0.16]}
+      - {type: speech, speaker: vharoth, text: "A heart for a heart. It will sleep. It will wait. When you need it most, it will wake.", to: [0.829, 0.88], at: [0.726, 0.884], style: smoulder}
   - id: p41
     frame: wide
     location: throat_caldera
     characters: [vharoth]
-    pose: {vharoth: lying on his side, dying}
+    pose: {vharoth: lying on his side, dying: null}
     shot: extreme close-up of the dragon's head on the glass
     action: the dragon's great head rests on the black glass, his golden eye dimming, a last thread of smoke from his nostrils
     lighting: dim grey light, fading gold
     text:
-      - {type: speech, speaker: vharoth, text: "Find me again, little king.", pos: top-left, to: [0.5, 0.6]}
-      - {type: speech, speaker: offpanel, text: "I'm not a king.", pos: bottom-right}
+      - {type: speech, speaker: vharoth, text: "Find me again, little king.", to: [0.5, 0.6], at: [0.212, 0.208]}
+      - {type: speech, speaker: offpanel, text: "I'm not a king.", at: [0.798, 0.888]}
   - id: p42
     frame: inset
     overlap: 0.15
     location: throat_caldera
     characters: [vharoth]
-    pose: {vharoth: lying on his side, dying}
+    pose: {vharoth: lying on his side, dying: null}
     shot: extreme close-up of the eye
     action: the dragon's eye, almost closed, with a gleam of amusement in it
     lighting: the last faint gold light
     text:
-      - {type: speech, speaker: vharoth, text: "No. That is your whole problem.", pos: top, to: [0.5, 0.6]}
+      - {type: speech, speaker: vharoth, text: "No. That is your whole problem.", to: [0.497, 0.368], at: [0.307, 0.192]}
   - id: p43
     frame: wide
     gap: pause
@@ -466,7 +466,7 @@ panels:
     frame: full
     location: throat_caldera
     characters: [cassian, rook]
-    pose: {cassian: sitting in the ash with his back against the dead dragon's jaw, rook: sitting beside him with her bad leg stretched out, her head leaning on his shoulder}
+    pose: {cassian: sitting in the ash with his back against the dead dragon's jaw, rook: sitting beside him with her bad leg stretched out, her head leaning on his shoulder: null}
     blocking: Cassian sits on the left, Rook on the right, the dragon's black-toothed jaw behind them
     shot: medium two-shot
     action: Rook sits beside Cassian in the ash and leans her head on his shoulder; both are exhausted and filthy; the falling ash has thinned
@@ -474,7 +474,7 @@ panels:
     props: [cassian_sword]
     text:
       - {type: narration, text: "The ash kept falling. But for the first time in twelve years, I could see the edges of the clouds.", pos: top-left}
-      - {type: speech, speaker: rook, text: "Is it over?", pos: mid-right, to: [0.65, 0.5]}
+      - {type: speech, speaker: rook, text: "Is it over?", pos: mid-right, to: [0.682, 0.446]}
       - {type: speech, speaker: cassian, text: "It's over.", pos: bottom-left, to: [0.35, 0.45]}
   - id: p46
     frame: full
@@ -486,8 +486,8 @@ panels:
     action: Rook looks up at him; Cassian stares ahead at nothing, thinking, for the first time without a next battle
     lighting: dim grey light
     text:
-      - {type: speech, speaker: rook, text: "What do we do now?", pos: top-right, to: [0.68, 0.45]}
-      - {type: speech, speaker: cassian, text: "I don't know. Go home, I suppose.", pos: mid-left, to: [0.32, 0.4]}
+      - {type: speech, speaker: rook, text: "What do we do now?", pos: top-right, to: [0.695, 0.284]}
+      - {type: speech, speaker: cassian, text: "I don't know. Go home, I suppose.", pos: mid-left, to: [0.289, 0.399]}
       - {type: speech, speaker: rook, text: "You still haven't told me where that is.", pos: bottom-right, to: [0.68, 0.47]}
   - id: p47
     frame: inset
@@ -498,7 +498,7 @@ panels:
     action: Cassian's fingers hold open his unbuckled breastplate; on the soot-streaked skin over his heart is a palm-sized scar shaped like a dragon scale, glowing faintly like a banked coal
     lighting: dim grey light, the faint warm glow of the mark
     text:
-      - {type: speech, speaker: offpanel, text: "What's *that*?", pos: top-left}
+      - {type: speech, speaker: offpanel, text: "What's *that*?", at: [0.053, 0.072]}
       - {type: speech, speaker: cassian, text: "A gift. I think.", pos: bottom-right}
   - id: p48
     frame: half
@@ -509,7 +509,7 @@ panels:
     action: Rook stares at the mark, wide-eyed and suspicious
     lighting: dim grey light, warm glow on her face
     text:
-      - {type: speech, speaker: rook, text: "From the *dragon*?", pos: top, to: [0.5, 0.5]}
+      - {type: speech, speaker: rook, text: "From the *dragon*?", to: [0.5, 0.5], at: [0.791, 0.147]}
   - id: p49
     frame: half
     location: throat_caldera
@@ -519,7 +519,7 @@ panels:
     action: Cassian pulls the breastplate closed again, frowning
     lighting: dim grey light
     text:
-      - {type: speech, speaker: cassian, text: "He said I'd need it.", pos: top, to: [0.5, 0.4]}
+      - {type: speech, speaker: cassian, text: "He said I'd need it.", to: [0.426, 0.258], at: [0.057, 0.144]}
       - {type: speech, speaker: offpanel, text: "For what?", pos: bottom}
   - id: p50
     frame: tall
@@ -552,4 +552,4 @@ panels:
     action: through the gap in his breastplate the edge of the dragon-scale mark glows faintly, brighter, dimmer, brighter, like a slow heartbeat
     lighting: darkness, the red pulse of the mark
     text:
-      - {type: narration, text: "The mark on my chest was beating, very softly. Like something counting down."}
+      - {type: narration, text: "The mark on my chest was beating, very softly. Like something counting down.", at: [0.027, 0.092]}

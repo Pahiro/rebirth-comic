@@ -217,12 +217,41 @@ function drawHandles() {
   const k = $('#stage').clientWidth / r.w;
   $('#stage').style.aspectRatio = `${r.w} / ${r.h}`;
   const [x0, y0, x1, y1] = r.rect, pw = x1 - x0, ph = y1 - y0;
-  box.replaceChildren(h('div', { class: 'h-rect', style: `left:${x0 * k}px;top:${y0 * k}px;width:${pw * k}px;height:${ph * k}px` }));
+  const m = r.margin ?? 18;
+  box.replaceChildren(h('div', { class: 'h-rect', style: `left:${x0 * k}px;top:${y0 * k}px;width:${pw * k}px;height:${ph * k}px` }),
+    h('div', { class: 'h-edge', style: `left:${m * k}px` }), h('div', { class: 'h-edge', style: `left:${(r.w - m) * k}px` }));
+  // neighbours' balloons (and the other balloons of this panel) are obstacles to check against
+  const ghostEls = (r.ghosts || []).map(g => {
+    const [a, b, c, d] = g.rect;
+    const el = h('div', { class: 'h-ghost', title: `balloon of ${g.owner || 'a neighbouring panel'}`,
+      style: `left:${a * k}px;top:${b * k}px;width:${(c - a) * k}px;height:${(d - b) * k}px` });
+    box.append(el);
+    return [g.rect, el];
+  });
+  const hit = (p, q) => !(p[2] <= q[0] || q[2] <= p[0] || p[3] <= q[1] || q[3] <= p[1]);
+  // why a balloon at rect q is a problem: [level, reason] or null
+  const verdict = (q, self) => {
+    if (q[0] < m - 1 || q[2] > r.w - m + 1) return ['bad', 'cut off at the strip edge'];
+    const mine = r.items.filter(o => o !== self && o.kind !== 'sfx').map(o => o.rect);
+    if (mine.some(o => hit(q, o))) return ['bad', 'overlaps a balloon'];
+    if (ghostEls.some(([g]) => hit(q, g))) return ['bad', "overlaps the next panel's balloon"];
+    if (!self.outside && (q[0] < x0 - 8 || q[2] > x1 + 8 || q[1] < y0 - 8 || q[3] > y1 + 8)) return ['meh', 'outside its panel'];
+    return null;
+  };
+  const mark = (el, v) => {
+    el.classList.toggle('bad', v?.[0] === 'bad'); el.classList.toggle('meh', v?.[0] === 'meh');
+    el.querySelector('.h-why')?.remove();
+    if (v) el.append(h('div', { class: 'h-why' }, v[1]));
+  };
   for (const it of r.items) {
     const [a, b, c, d] = it.rect;
     const el = h('div', { class: `h-item${it.i === S.sel ? ' on' : ''}`, title: 'drag to move · click to edit',
       style: `left:${a * k}px;top:${b * k}px;width:${(c - a) * k}px;height:${(d - b) * k}px` });
-    drag(el, (dx, dy) => { el.style.transform = `translate(${dx}px,${dy}px)`; },
+    if (it.kind !== 'sfx') mark(el, verdict(it.rect, it));
+    drag(el, (dx, dy) => {
+        el.style.transform = `translate(${dx}px,${dy}px)`;
+        if (it.kind !== 'sfx') mark(el, verdict([a + dx / k, b + dy / k, c + dx / k, d + dy / k], it));
+      },
       (dx, dy, moved) => {
         if (!moved) { S.sel = it.i; drawInspector(); drawHandles(); return; }
         const cx = (a + c) / 2 + dx / k, cy = (b + d) / 2 + dy / k;

@@ -143,6 +143,7 @@ Lettering presets are bundled in `fonts/` with their licence files: `animeace` (
   - **Sheets**: approve, request or redraw reference sheets.
   - **Instinct**: requests, jobs, and the WhatsApp message to paste.
   - **Preview & PDF**: phone-width strip, the PDF, and `part-NN.png` (the whole part as one long image, cover on top). letter.py's `--pdf` / `--png` do the same from the command line.
+  - The Panels view renders the edited panel between its neighbours, as it sits in the strip. The neighbours' balloons show as blue dashed outlines. While you drag, a balloon turns **red** if it overlaps another balloon or would be cut off at the strip edge (the red dashed lines), and **amber** if it has left its own panel. letter.py also pulls a dragged balloon back inside the strip and lists every overlapping pair as a NOTE.
 - Saving rewrites only that panel's block in part-NN.yaml and keeps a `.yaml.bak`.
 - `scripts/handoff.py` is the transport: request JSON goes to Drive via rclone, and results come back into refsheets/ and panels/. It records state in COMIC/handoff.json.
 - The Drive folder defaults to `comics:Comic Handoff/<handoff_folder>` (from `bible.yaml`, falling back to `title`); set `COMIC_HANDOFF_REMOTE` (or pass `--remote`) to use another rclone remote or folder.

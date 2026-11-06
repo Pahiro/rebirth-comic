@@ -530,7 +530,7 @@ def aim_tail(it, rect, side, vert):
                      it.cy - it.h if vert == "bottom" else it.cy + it.h)   # tails point into the panel
 
 
-def place_inner(items, rect, panel, notes):
+def place_inner(items, rect, panel, notes, strip_w=None):
     """Balloons inside one panel, in reading order, strictly top to bottom. Elements pinned
     with at: go exactly there first; the rest stack around them."""
     taken, last_top = [], None
@@ -538,6 +538,11 @@ def place_inner(items, rect, panel, notes):
     pinned = [it for it in items if it.spec.get("at")]
     for it in pinned:
         it.cx, it.cy = rect[0] + it.spec["at"][0] * w, rect[1] + it.spec["at"][1] * h
+        if strip_w:     # a dragged balloon may leave its panel, but never the strip (it would be cut off)
+            lo, hi = MARGIN + it.w / 2, strip_w - MARGIN - it.w / 2
+            if not lo <= it.cx <= hi:
+                it.cx = min(max(it.cx, lo), max(lo, hi))
+                notes.append(f"{panel['id']}: a balloon was dragged past the strip edge; it was pulled back in")
         aim_tail(it, rect, "left" if it.spec["at"][0] < 0.5 else "right",
                  "bottom" if it.spec["at"][1] > 0.6 else "top")
         taken.append(it)
@@ -624,6 +629,7 @@ def layout(comic, part, script, fonts, W):
                 # the speaker's default balloon style; t itself stays untouched (the editor matches by identity)
                 it.voice = t.get("style") or VOICES.get(str(comic), {}).get(t.get("speaker"))
                 it.pos = "mid" if t.get("at") else t.get("pos") or default_pos(it, i)
+                it.owner = panel["id"]
                 its.append(it)
             items_by_panel[panel["id"]] = its
             above += [(it, None) for it in its if it.pos.startswith("above")]
@@ -647,6 +653,7 @@ def layout(comic, part, script, fonts, W):
             img = frame_panel(art, w, h, panel, f) if art else placeholder(w, h, panel["id"])
             if not art and f != "bleed":
                 ImageDraw.Draw(img).rectangle((0, 0, img.width - 1, img.height - 1), outline=INK, width=BORDER)
+            img.pid = panel["id"]          # lets the editor find this panel in a context render
             placed.append((yy, img, int(x)))
             rects[panel["id"]] = (x, yy, x + w, yy + h)
         for it, owner in gutter:
@@ -655,7 +662,7 @@ def layout(comic, part, script, fonts, W):
                 it.target = (o[0] + it.spec["to"][0] * (o[2] - o[0]), o[1] + it.spec["to"][1] * (o[3] - o[1]))
         for panel, *_ in boxes:
             inner = [it for it in items_by_panel[panel["id"]] if not it.pos.startswith(("above", "below"))]
-            place_inner(inner, rects[panel["id"]], panel, notes)
+            place_inner(inner, rects[panel["id"]], panel, notes, W)
             all_items += inner
         all_items += [it for it, _ in gutter]
         prev_below = [(it, rects[p["id"]]) for p, *_ in boxes for it in items_by_panel[p["id"]]
@@ -675,6 +682,12 @@ def layout(comic, part, script, fonts, W):
             it.target = (owner[0] + it.spec["to"][0] * (owner[2] - owner[0]),
                          owner[1] + it.spec["to"][1] * (owner[3] - owner[1]))
         all_items.append(it)
+    bal = [it for it in all_items if it.kind != "sfx"]
+    for i, a in enumerate(bal):
+        for b in bal[i + 1:]:
+            if overlaps(a.rect, b.rect, gap=0):
+                notes.append(f"{getattr(a, 'owner', '?')}/{getattr(b, 'owner', '?')}: two balloons overlap "
+                             f"(\"{a.spec.get('text', '')[:24]}\" and \"{b.spec.get('text', '')[:24]}\")")
     return placed, all_items, int(y + g), None, notes
 
 
