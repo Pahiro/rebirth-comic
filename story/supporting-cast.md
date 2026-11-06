@@ -1,0 +1,118 @@
+# Supporting cast (DRAFT v0.1)
+
+Each entry gives the character's role, what they want, a habit or ritual the art can repeat, their
+stage (see `power-and-seal.md`), and their path through the series. Names marked (placeholder) are
+new.
+
+## Canon this has to respect
+- **Chapter 1:** Old Tam, the Hessel twins, Brother Odo, Dagny and Pell all died at the Throat in the
+  war's twelfth year. Odo "had prayed over every one of our dead for twelve years and had nobody left
+  to pray over him".
+- **Chapter 3:** Wren's list of people to save: "Brannoc Gage. Dagny. Pell. Old Tam. Brother Odo. Rook."
+- **Concept:** Gage died in the war's first year in the old life. Cassian joined the Iron Company
+  before the war, learned under Gage, and later led it.
+
+### A conflict to fix: Old Tam
+The pacing review has Old Tam die "on schedule" in arc 2. But in the old life he died at the Throat,
+ten years later, so there's no early death to repeat. **Fix:** Old Tam dies in arc 2 **because of
+Wren's change.** Saving Gage reshuffles the company, and Tam is standing where Gage would have been.
+The lesson is sharper than "fate is fixed": *every change she makes costs someone, and she can't see
+who until it's paid.* It's the same lesson as Rusk at the gate, so arc 2 deepens it rather than
+repeating it: this time it's one of the people she was trying to save.
+
+## The Iron Company
+
+| Name | Role | Stage | Old life | This life |
+|---|---|---|---|---|
+| **Captain Brannoc Gage** | Founder and captain. Gruff, patient, a pipe he never lights. Calls everyone "lad", including Wren. | Tempered | Died in the war's first year; Cassian's mentor | Saved in ch 11. Works out "Ash" within a month and says nothing. When she's disowned, he stays with his company but sends Dagny and the twins with her. **Arc 9:** he brings the Iron Company to the rescue: "We knew where to find you." Lives to Rook's wedding, old and grey; he's the one who walks her to Joren. |
+| **Dagny** | Axewoman, loud, red braids | Tempered | Died at the Throat | See `ending-and-arcs.md`: the Ninth's sergeant, dies at the Sun Altar. |
+| **Old Tam** | The oldest sellsword, cook and storyteller; knows a song for everything and remembers none of the words | Channelled | Died at the Throat | **Dies in arc 2**, ten years early, because of Wren's change (above). His pot and ladle go with the Ninth; Joren ends up at that cook-fire in arc 5. |
+| **Bram and Corin Hessel** | Twin crossbowmen and sappers. Finish each other's insults; nobody can tell them apart except by which one is lying. | Channelled | Both died at the Throat | Follow Wren into the Ninth. **Corin dies in Morvaine's plague city (arc 7)**; Joren carries him out of the sick-house too late. Bram, alone for the first time, stays. |
+| **Brother Odo** | The company's priest of the Dawn. Gentle, stubborn, believes every word of the scripture that Crane uses as a business. | Awakened | Died at the Throat, with nobody left to pray over him | Proof that not all of the Church is rotten. Stays with the Iron Company, then joins the Ninth in arc 6. **Arc 9:** chooses Wren over the Church in front of the crowd. **Epilogue:** he marries Rook and Joren. The man who prayed over everyone's dead finally gets a wedding. |
+
+## The Ninth (from arc 3)
+
+| Name | Joins | Who | Why they matter |
+|---|---|---|---|
+| Wren, Rook, Dagny, Bram and Corin Hessel | arc 3 | Founders | — |
+| **Quill** (placeholder) | arc 3 (known since arc 1) | The market-town fence from Wren's information network (ch 6). Sharp, greedy, more loyal than he'll admit. | Quartermaster and spymaster. He arranges the Vales' rescue (ch 10–11) and the Ashgrove money (arc 3), so he's how the family's truth is proven in arc 10. |
+| **Wick** (placeholder) | arc 4 | One of the children freed from Merrow's cages alongside Rook (ch 10). Finds Wren at 12 and won't leave. | A runner and scout, and Rook's age-mate and friend. The living proof that the first honeypot mattered. |
+| **Kesh** (placeholder) | arc 5 | A tribal girl from the village Halden ordered burned. She was led out in the dark and never saw her rescuer's face. | **She's the survivor who tells Wren Joren's story in arc 7**, when she recognises his voice in the sick-house. |
+| **Joren** | arc 5 | The branded "coward", secretly Pell | See `ending-and-arcs.md` |
+| **Brother Odo** | arc 6 | — | — |
+
+The Ninth stays small, about thirty at its largest. It's a family the world wrote off, not an army.
+
+## Family
+
+### Lady Isolde Ashgrove
+- **What she wants:** her daughters safe, in a world that hurts girls. Etiquette is the only armour she
+  knows how to give them, so she gives it fiercely.
+- **The ritual (new plant, ch 4):** every morning before lessons, she braids Wren's hair, without
+  speaking. It's the only time she touches her.
+- **Her failure:** she doesn't stop the disowning (arc 3).
+- **Arc 10:** after the truth comes out, she asks to braid Wren's hair once more. Wren lets her. Neither
+  says anything.
+
+### Maribel Ashgrove
+- **Arcs 1–2:** she covers for Wren. Her betrothal to Merrow collapses in ch 10.
+- **Arc 3: her own choice.** She marries **Tomas Reyne** (placeholder), a merchant's son with honest
+  money and no title. It's a scandal Edric tolerates because the house needs the money. It's the first
+  thing Maribel ever chooses for herself, and Wren is the one who tells her to.
+- **Her weapon is the court, not a sword.** She runs the secret money rescue with Quill (arc 3). In arc
+  6, she's at court with her husband's trade connections, and she's how Wren gets into the capital's
+  salons.
+- **Arc 9:** she gets the ledgers from Merrow, Voss and the hatcheries read aloud to the crowd at the
+  Sun Altar. That's why the crowd turns.
+- **Arc 10:** the one person Wren tells everything, on the last ordinary day. "The one person Wren
+  can't fool" gets the truth at last.
+- **Epilogue:** an aunt at Rook's wedding, with children of her own.
+
+### Lord Edric Ashgrove and cousin Roderic
+See `ending-and-arcs.md` (the son he wanted) and `antagonists.md` (Roderic).
+
+## Arc 1 mentors
+
+### Master Tobin Rusk
+- **Who:** a retired common-born knight who was promised a lordship for thirty years of service and
+  never got one. Dry, kind, two fingers missing from his left hand. He sings badly on purpose.
+- **What he wants:** one student worth all of it, before he dies.
+- **The ritual:** the salute that starts every lesson (see `pacing-review.md`).
+- **He needs one funny scene:** the first lesson that goes wrong for him (ch 4) is the obvious place.
+- **Stage:** Cored. He holds the gate on courage, not power.
+
+### Rook's foster family (arcs 1–3)
+- **The Fenns** (placeholder): Widow Marta Fenn and her teenage son on a hill farm, paid by "the
+  soldier". Marta is warm, practical and asks no questions.
+- **Arc 3:** taking Rook away from Marta is a real goodbye, and Rook's first lost home.
+
+## Rook: what she wants for herself
+
+Rook is the series' heart, so she needs wants that aren't just about Wren.
+
+- **Her wound: being left behind.** Chapter 1 already shows it: "I'm not sitting at the bottom of a
+  mountain waiting to find out if you're dead too." In the old life she was ordered to stay behind,
+  and then everyone died. In this life she fights every attempt to leave her somewhere safe: the
+  farm, the camp, the ship. **The ending is the one time she has to let it happen.** That's why "Don't
+  look away" costs her so much: she lets Wren go and doesn't follow.
+- **What she wants as a child: a home that doesn't move.** After the cage, she wants a room with a door
+  that locks from the inside. She says so once, at about 6.
+  - **Epilogue payoff:** her and Joren's house has a door, and she's the one who locks it at night.
+    One panel, no comment.
+- **What she wants as a teenager: to be Wren's equal.** To be needed, not protected. Her first command
+  is in arc 8.
+- **What she wants for herself: where she came from.** Wren never found Rook's birth village (ch 6),
+  but Merrow's ledger (ch 9) names the place she was bought. In arc 8, Rook goes looking on her own:
+  a burned-out village, and a grave. Or a mother who sold her. That's Rook's own arc in arc 8, and
+  it's where she decides that the Ninth is the family she chooses.
+- **What she becomes:** a spear teacher. By the epilogue she teaches dragon-touched children at a
+  school she founded, with the faded red ribbon still on her spear.
+
+## Decisions needed
+1. Old Tam dies in arc 2 because of Wren's change (fixing the canon conflict)?
+2. Gage lives to the end and walks Rook to Joren at the wedding?
+3. Corin Hessel dies in the plague city?
+4. Brother Odo marries Rook and Joren?
+5. Kesh as the survivor who tells Joren's story?
+6. Maribel marries the merchant's son, and reads the ledgers to the crowd?
+7. Rook's wound is being left behind, and the ending is the one time she accepts it?
