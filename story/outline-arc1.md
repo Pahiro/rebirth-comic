@@ -44,8 +44,11 @@ Arc 1 is chapters 1–12 of Season 1 (see `ending-and-arcs.md`). Chapters 1–3 
 4. **The Bargain.** Ages 6–7. A quiet opening beat: Wren overhears the old midwife tell her father
    that Isolde can bear no more children, so there will be no son, and the lands go to cousin
    Roderic. Now she knows what she is to him. Wren's obsession with the sword; Lady Isolde is horrified. The deal:
-   a proper lady first. Etiquette and dance, done perfectly and with gritted teeth. Master Tobin
-   Rusk arrives, and his first lesson goes wrong for him. He keeps her secret.
+   a proper lady first. Etiquette and dance, done perfectly and with gritted teeth. She's given a red silk
+   hair ribbon for the dance lessons and hates it (plant: it becomes the cloth on Rook's spear in
+   arc 5). Master Tobin Rusk arrives, and his first lesson goes wrong for him. He keeps her secret.
+   Every lesson starts with **his salute**, an old knight's habit she finds ridiculous (plant: she
+   gives it at his grave). Give Rusk at least one funny scene: he has to be loved before ch 12.
 5. **First Blood.** Age 8. A drake raids the estate's hunting grounds (or she slips away during a
    hunt). She kills it alone, cuts out the heart, and the shard drinks it. The Wyrmheart awakens.
    Far to the east, Vharoth opens one eye.
@@ -60,14 +63,17 @@ Arc 1 is chapters 1–12 of Season 1 (see `ending-and-arcs.md`). Chapters 1–3 
    The question is set: do you punish a man for a crime he hasn't committed yet? Maribel's
    betrothal to Duke Merrow is announced; Maribel pretends to be happy for the house.
 8. **The Trials.** Age 14. The royal trials. She holds back to win first place by a fraction. The
-   Church examiner is puzzled, and Halden is fascinated. His proposal to Lord Edric, who is
-   delighted.
+   Church examiner is puzzled, and Halden is fascinated. At the victors' feast **Halden pours her
+   wine** with the same easy smile as chapter 2; she drinks from a different cup (mirror the ch 2
+   panel, no narration). His proposal to Lord Edric, who is delighted.
 9. **The Charity.** Age 15. Wren digs into Merrow to free Maribel, and finds his "refugee charity":
    the cages, the ledger, the Church buyer's seal. Then, in a cage, a 4-year-old with Rook's eyes.
    The realisation that Cassian never knew. She builds the honeypot, using herself as bait.
 10. **Caught in the Act.** The trap is sprung. She lets them choose, and they choose wrong. Her first
     real cruelty. Rook and the other children are freed. Wren hides Rook with a foster family on a
-    farm she pays for in secret, as "the soldier"; Rook never learns her name. Rumours begin of a
+    farm she pays for in secret, as "the soldier"; Rook never learns her name. On the first visit
+    she brings a crudely carved wooden animal, and every visit after brings another (plant: the
+    animals lined up in Rook's bunk in arc 4). Rumours begin of a
     ghost in the slums. Merrow's ruin ends Maribel's betrothal.
 11. **Ashfall.** Vharoth's first attack: the war begins, a year early in places, because the world is
     already different. News comes that the Iron Company is cut off at the place where, in the old
@@ -75,7 +81,8 @@ Arc 1 is chapters 1–12 of Season 1 (see `ending-and-arcs.md`). Chapters 1–3 
     and leaves Rusk to hold the estate. She reaches the Iron Company and saves Gage, a grizzled
     sellsword who has no idea who she is.
 12. **The Gate.** She rides home through the ash and finds the Ashgrove gate held, and Rusk dead in
-    it. The house survived because he stayed. She buries her teacher. Gage's company moves on,
+    it. The house survived because he stayed. She buries her teacher and gives his salute over the grave,
+    properly this time. Gage's company moves on,
     and he tells her that if she ever wants work, she knows where to find them. Wren stops chasing
     Cassian's ghosts and starts choosing as Wren. *Arc 1 ends; Arc 2 opens with her joining the Iron
     Company in disguise.*

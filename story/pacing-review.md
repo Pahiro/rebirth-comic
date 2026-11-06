@@ -1,4 +1,4 @@
-# Pacing, emotional beats and callbacks (REVIEW v0.1)
+# Pacing, emotional beats and callbacks (REVIEW v0.1, accepted)
 
 A review of `ending-and-arcs.md` and `outline-arc1.md` against chapters 1–3 as written. Proposals are
 marked **(new)**. Nothing here is decided until Bennet says so.
@@ -111,7 +111,7 @@ reader recognises it: an echoed line, an object, or a mirrored panel.
 4. **Callbacks must stay unexplained.** If a panel mirrors chapter 1, no narration should point
    it out. The payoff is the reader noticing.
 
-## Decisions needed
+## Decisions (all five accepted by Bennet, 2026-11-06; folded into `ending-and-arcs.md`)
 
 1. Old Tam's death in arc 2 as the arc's peak?
 2. "Don't look away" as the series' last line, with Rook saying it at the seal?

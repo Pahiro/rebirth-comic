@@ -1,4 +1,4 @@
-# Ending, the Seven Elders and series arcs (DRAFT v0.3)
+# Ending, the Seven Elders and series arcs (DRAFT v0.4)
 
 A proposal to argue with. The target is about 150 chapters in three seasons, with a planned ending. It builds on
 `concept.md` and `outline-arc1.md`. Names marked (placeholder) are new.
@@ -16,6 +16,19 @@ A proposal to argue with. The target is about 150 chapters in three seasons, wit
   at the Throat in chapter 1. In this timeline he lives, under his real name. See "Rook" below.
 - **Ythril is female**, sleek and fast.
 - **Auren is Father Time:** an elderly male dragon with a long white beard.
+- **From the pacing review** (`pacing-review.md`, accepted 2026-11-06):
+  - **Old Tam dies in arc 2, on schedule,** despite everything Wren knows. Knowing the future doesn't
+    give her control over it. Rook's Kindling Rite is arc 2's tender peak.
+  - **"Don't look away" is the series' last line.** Rook says it to Wren at the seal. The final
+    narration is Wren watching Rook's wedding from the threshold: "It was the last order she ever
+    gave me, and the only one I ever obeyed."
+  - **Brenna**, Cassian's sister, forges Wren's sword at the Ember Cross smithy without knowing
+    whose it is (arc 2). Wren writes to her anonymously every winter of the war, and is never late.
+  - **Isolde's truth and Edric's "I was" move to the start of arc 10,** as the family reaching her
+    too late. Arc 9 stays about the altar.
+  - **Season 2 ends on Rook stepping back from Wren** when she sees Wren's shadow move wrong.
+  - The other plants in the review's callback ledger (Rusk's salute, the ribbon on Rook's spear, the
+    carved animals, the Vharoth cutaways, Dagny's braids and the rest) are part of the plan too.
 - **She consumes all seven Elders, in order, before the rematch with Vharoth.** Some give their
   hearts willingly so she can carry their burden; some fight because battle is their joy; some
   fight because they hate.
@@ -34,8 +47,10 @@ fight worthy foes forever, and where their young are safe from the Church's kniv
 through and seals it. The seal needs someone to hold it, so **Wren becomes the Warden at the
 threshold**, a god in power but not a ruler, belonging to neither world. Her last act is to break
 the time-thread inside Auren's heart, so **there will be no more regressions**, ever. This life
-counts. The epilogue jumps ten years: Rook marries, and her first daughter is named Wren. Wren
-watches from the threshold and is not seen.
+counts. Rook's last words to her at the seal are the ones Rook said on the Sun Altar in the old
+life: "Hey, old man. Don't look away. Okay?" The epilogue jumps ten years: Rook marries, and her
+first daughter is named Wren. Wren watches from the threshold and is not seen. The final narration:
+"It was the last order she ever gave me, and the only one I ever obeyed."
 
 ## The Seven Elders
 
@@ -166,15 +181,15 @@ LoRA matters. Later chapters could be leaner, at 40–60 panels like most webtoo
 | Season | Arc | Chapters | Wren's age | Core | Elder |
 |---|---|---|---|---|---|
 | **1** | 1. Ninth Grade | 1–12 | 0–15 | Rebirth, the bargain, the first drake, the trials, Merrow's charity and **finding Rook (4)**, Rusk's death. | Vharoth wakes |
-| | 2. The Iron Company | 13–28 | 15–17 | Mercenary in disguise in the war's first campaigns. Gage and the brothers who don't know her. Rook (4–6) is hidden with a foster family; Wren visits as "the soldier". Her first true dragon. | — |
+| | 2. The Iron Company | 13–28 | 15–17 | Mercenary in disguise in the war's first campaigns. Gage and the brothers who don't know her. Rook (4–6) is hidden with a foster family; Wren visits as "the soldier", with a carved animal each time. Brenna forges her sword. Her first true dragon. **Old Tam dies on schedule**: she can't stop it. Ends on **Rook's Kindling Rite** (6), Wren holding her hand at the stone. | — |
 | | 3. The Marriage Market | 29–42 | 17–18 | Ashgrove's debts; Baron Voss. She fixes the finances with future knowledge, catches Voss in the act, and is **cast out**. She takes Rook (7) and **founds her own company, the Ninth.** *Season 1 ends.* | — |
 | **2** | 4. The Drowned Queen | 43–58 | 18–19 | The Saltreach sea war and the Church hatchery. **Rook is lost at sea** (see below). Sarneth dies in Wren's grief. | **Sarneth** (battle) |
 | | 5. The Living Mountain | 59–74 | 19–21 | The tribal war. Halden's village order; **Joren is branded** and drifts into the Ninth. Rook (8–10) takes up the spear. | **Ostrakar** (willing) |
-| | 6. The Ghost of Solmere | 75–88 | 21–22 | Capital intrigue and honeypots. Hesk in the undercity. **Midpoint reveal:** the earlier regressors and what the Elders are. *Season 2 ends.* | **Hesk** (willing) |
+| | 6. The Ghost of Solmere | 75–88 | 21–22 | Capital intrigue and honeypots. Hesk in the undercity. **Midpoint reveal:** the earlier regressors and what the Elders are. *Season 2 ends* on Rook seeing Wren's shadow move wrong and stepping back from her for the first time. | **Hesk** (willing) |
 | **3** | 7. The Rot-Mother | 89–104 | 22–24 | Morvaine's plague and the Ardent Empire invasion. She nearly breaks her rule; Rook (11–13) stops her. Joren in the sick-houses. | **Morvaine** (battle) |
 | | 8. The Storm-Wing | 105–116 | 24–25 | Ythril's storm and the sky duel. Rook's own arc: a fighter in her own right, and her first command. | **Ythril** (battle, joy) |
-| | 9. The Sun Altar | 117–132 | 25–26 | History rhymes. **Wren is powerless on the altar** while Rook is condemned (see below). Halden is caught in the act; the villagers testify; the king and Church fall. | — |
-| | 10. A Heart for a Heart | 133–150 | 26–27 | Auren's observatory. The rematch at the Throat. The realm, the seal, the broken thread. Epilogue: Rook's wedding and her daughter. | **Auren** (willing), **Vharoth** (rematch) |
+| | 9. The Sun Altar | 117–132 | 25–26 | History rhymes. **Wren is powerless on the altar** while Rook is condemned (see below). Dagny dies holding the line. The crowd turns. Halden is caught in the act; the villagers testify; the king and Church fall. | — |
+| | 10. A Heart for a Heart | 133–150 | 26–27 | Opens with the family too late: Isolde learns the truth, and Edric's "If you had been a son…" / "I was." Auren's observatory. A last ordinary day with Rook, Maribel, Joren and the Ninth (only Wren knows it's goodbye). The rematch at the Throat. The realm, the seal, the broken thread. Epilogue: Rook's wedding and her daughter. | **Auren** (willing), **Vharoth** (rematch) |
 
 ## Rook's two lives
 
@@ -248,7 +263,7 @@ Kindling Rite "as a sum that wouldn't come out right".
 - **Roderic** circles the house, waiting. He pushes the Voss match and is loudest for the
   disowning, because the fewer Ashgrove daughters with friends at court, the safer his
   inheritance. He's a later target for a honeypot.
-- **The last word (arc 9).** When the truth comes out that Wren saved the house, Edric finally
+- **The last word (start of arc 10).** When the truth comes out that Wren saved the house, Edric finally
   looks at her properly and says, "If you had been a son…" She answers: "I was." He'll never know
   what she means.
 
@@ -300,7 +315,7 @@ Kindling Rite "as a sum that wouldn't come out right".
 - **Wren leaves with nothing,** takes Rook (7) from the foster farm, and founds **the Ninth**.
   Some of the Iron Company and a few others the world has written off follow her. From here on,
   she needs nobody's permission.
-- **Payoff (arc 9).** The house is saved by the money Wren set up, and the family never knew it
+- **Payoff (start of arc 10).** The house is saved by the money Wren set up, and the family never knew it
   was her. When the truth comes out, Lady Isolde learns it far too late to take back what they did.
 
 ## The secret history, revealed slowly
@@ -323,7 +338,7 @@ Kindling Rite "as a sum that wouldn't come out right".
   claim that strikes, grain contracts that pay out when the war comes, a mana spring under the
   family's worthless marsh.
 - Cast out (arc 3), she lives as a mercenary under another name. Lady Isolde learns the truth late
-  (arc 9).
+  (start of arc 10).
 - Halden's proposal, rejection and slow rivalry. He rises as the kingdom's champion on other
   people's deaths: he sends companies into hopeless fights, then claims their victories, and he is
   never on the front line when a dragon comes. "Do you punish a man for a crime he hasn't
