@@ -6,6 +6,13 @@ source: original          # our own story; the prose lives in source/ch-NN.md
 author: Bennet
 # Drive handoff folder: Comic Handoff/<this>. Keep it fixed even when the title changes.
 handoff_folder: Rebirth Comic
+# publish.py: the reader site (rebirth.vdgryp.co.za)
+site:
+  hero: 01-p23                      # panel behind the title
+  epigraph: Not yet, little king.
+  blurb: >-
+    Cassian Vale slew the dragon Vharoth and was burned at the stake for it. He woke as a newborn
+    girl, fifteen years before the war that killed everyone he loved.
 mapping:
   1: [1]
   2: [2]
