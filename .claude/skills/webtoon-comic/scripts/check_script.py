@@ -162,6 +162,8 @@ def look_of(cid, char, state, bible):
         attr = k.split(".", 1)[1] if k.startswith(cid + ".") else None
         if attr and attr not in LOOK_KEYS + PROP_KEYS and v:
             look[attr] = v
+    if char.get("sheet_layout"):    # a sheet that can't be three standing views (a baby, a beast)
+        look["sheet_layout"] = str(char["sheet_layout"]).strip()
     return {k: v for k, v in look.items() if v}
 
 
@@ -188,7 +190,7 @@ def character_string(cid, char, state, bible, facing="front"):
     if facing == "back":
         parts.append("facing away from the viewer")
     for k, v in look.items():
-        if k not in ("heritage", "identity") + LOOK_KEYS:
+        if k not in ("heritage", "identity", "sheet_layout") + LOOK_KEYS:
             parts.append(f"{k}: {v}")
     for k in PROP_KEYS:
         ids = prop_ids(state.get(f"{cid}.{k}"))
@@ -579,7 +581,7 @@ def sheet_prompt(bible, look, prev, style_ref):
         return location_sheet_prompt(bible, look, prev, style_ref)
     if "object" in look:
         return prop_sheet_prompt(bible, look, prev, style_ref)
-    pieces = [bible["style"].strip(), SHEET_LAYOUT]
+    pieces = [bible["style"].strip(), look.get("sheet_layout") or SHEET_LAYOUT]
     if prev:
         changed = [k for k in look if look.get(k) != prev["look"].get(k)]
         removed = [k for k in prev["look"] if k not in look]
@@ -606,7 +608,7 @@ def sheet_prompt(bible, look, prev, style_ref):
     elif outfit:
         pieces.append(f"Outfit: {outfit}")
     for k, v in look.items():
-        if k not in ("heritage", "identity") + LOOK_KEYS:
+        if k not in ("heritage", "identity", "sheet_layout") + LOOK_KEYS:
             pieces.append(f"{k.capitalize()}, shown in every view where it would be visible: {v}")
     pieces.append(bible.get("negative", "no text").strip() + ", no labels, no arrows, no colour swatches")
     return ". ".join(p.rstrip(".") for p in pieces) + "."

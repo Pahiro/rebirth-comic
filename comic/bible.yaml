@@ -9,6 +9,7 @@ handoff_folder: Rebirth Comic
 mapping:
   1: [1]
   2: [2]
+  3: [3]
 
 style: >-
   Korean manhwa style digital illustration for a dark fantasy webtoon; sharp confident black
@@ -30,6 +31,8 @@ negative: no text, no letters, no numbers, no runes or writing, no speech bubble
 families:
   ashgrove:
     heritage: northern European-looking, fair skin with cool undertones   # derived; Wren's family
+  vale:
+    heritage: northern European-looking, fair skin   # derived; Cassian's family at Ember Cross (matches his heritage)
 
 characters:
   cassian:
@@ -119,11 +122,17 @@ characters:
     identity: "the granary woman's two children: a boy of about 8 and a girl of about 6, thin, light-brown hair, smudged faces"
     outfit: patched, faded brown and grey wool tunics and trousers, bare feet
   lady_isolde:
-    sheet: false
+    # Day look. The birth-night nightgown is a ledger change at 2/p61 (reset at 3/p14).
     family: ashgrove
     identity: "Lady Isolde Ashgrove: woman, 30, slender and elegant, oval face, high cheekbones, soft green eyes"
-    hair: long chestnut-brown hair, loose and damp with sweat
-    outfit: a plain white linen nightgown, the bedclothes pulled up to her waist
+    hair: long dark chestnut-brown hair pinned up neatly at the back of the head, a few loose strands at the temples
+    outfit:
+      # derived: a lady keeping up appearances; good cloth, a few years out of fashion
+      base: >-
+        a long, high-waisted gown of dark moss-green wool with long fitted sleeves and a square
+        neckline edged in plain cream lace, a narrow dark-brown leather belt, a small silver locket on
+        a fine chain, plain dark-brown leather shoes
+      back: plain back of the moss-green gown, laced closed down the spine with dark-green cord
   midwife:
     sheet: false
     heritage: northern European-looking, fair ruddy skin   # derived
@@ -131,8 +140,14 @@ characters:
     hair: grey hair under a white linen cap
     outfit: a plain grey wool dress with the sleeves rolled to the elbow and a white linen apron
   baby_wren:
-    sheet: false
+    # sheet from Part 3: she is in some twenty panels there
     family: ashgrove
+    sheet_layout: >-
+      Character reference sheet (model sheet) of ONE newborn baby on a plain light-grey background with
+      soft studio lighting, fully rendered and painted with realistic shading, not flat line art.
+      Exactly three views of the same baby at the same scale, with wide empty space between them: lying
+      on her back seen from directly above on the left, a close-up of her face in the middle, and lying
+      on her side seen from the side on the right. Calm awake expression
     identity: "baby Wren: a newborn baby girl, tiny and round-cheeked, red-faced, with big dark-grey newborn eyes, a few soft wisps of very dark brown hair"
     outfit: wrapped snugly in a soft cream linen swaddling cloth with a plain folded edge, one tiny fist free
   wren:
@@ -153,7 +168,102 @@ characters:
         skirt, a small white linen collar, a pale grey linen pinafore apron over it, black wool
         stockings and black leather buckle shoes
       back: plain back of the slate-blue dress, the pinafore tied in a neat bow at the small of her back
-  # Wren's family still to design in Part 3: Lord Edric Ashgrove (father), Maribel (sister, 3 years older).
+  toddler_wren:
+    sheet: false   # two panels at one year old
+    family: ashgrove
+    identity: "the toddler: a baby girl of one year, small and chubby-cheeked, large grey-green eyes with long dark lashes, a tiny pale mole under her left eye, soft very dark brown baby hair"
+    outfit: a loose, ankle-length cream linen smock dress with long sleeves and a plain round collar, bare feet
+  lord_edric:
+    family: ashgrove
+    identity: >-
+      Lord Edric Ashgrove: man, about 36, tall (188 cm) and lean, a long narrow face with a straight
+      nose and a clean-shaven, firmly closed mouth, cool grey eyes with heavy tired shadows beneath
+      them, two deep lines between the brows
+    hair: straight dark-blond hair cut short and combed back from a high forehead, receding a little at the temples
+    outfit:
+      # "an expensive coat that had been mended at the cuffs" (prose)
+      base: >-
+        a long, fitted dark-burgundy wool frock coat of fine cloth, worn shiny at the elbows, both cuffs
+        visibly darned with slightly mismatched thread; a high-collared ivory linen shirt, a dark-grey
+        waistcoat with plain pewter buttons, charcoal breeches, tall black riding boots, a plain silver
+        signet ring on the right hand
+      back: plain back of the long burgundy coat with a single vent
+  maribel:
+    # Wren's sister, 3 years older. "Our mother's dark hair and our father's grey eyes" (prose).
+    # Age through the ledger (maribel.age).
+    family: ashgrove
+    identity: >-
+      Maribel Ashgrove: girl, a soft round face with a determined little chin, large serious grey
+      eyes under straight dark brows, a dusting of freckles across the nose, rosy cheeks
+    hair: thick, wavy dark chestnut-brown hair to the shoulders, tied in two short bunches with dark-green ribbons
+    outfit:
+      base: >-
+        a dark-green wool pinafore dress over a cream linen blouse with puffed short sleeves, white
+        knee socks, scuffed brown leather shoes
+      back: the dark-green pinafore's crossed straps over the cream blouse
+  nurse:
+    # the household's wet nurse and nursemaid for both girls, all six years
+    heritage: northern European-looking, fair skin with pink cheeks   # derived
+    identity: >-
+      the nurse: woman, about 28, plump and soft, a broad freckled face, kind worried
+      pale-blue eyes, a wide mouth
+    hair: frizzy ginger hair pinned up under a white linen cap
+    outfit:
+      base: >-
+        a plain dove-grey wool dress with the sleeves pushed to the elbow, a long white linen apron,
+        a small white kerchief at the neck, black shoes
+      back: the long white apron tied in a bow at the back of the grey dress
+  chaplain:
+    heritage: northern European-looking, pale papery skin   # derived
+    identity: >-
+      the chaplain: man, about 70, small and frail with a stoop, a gentle wrinkled face, watery pale
+      eyes, a wispy white beard
+    hair: bald on top with a fringe of wispy white hair
+    outfit:
+      base: >-
+        a plain white wool cassock, a narrow faded gold stole, a small brass eight-spoked sun-wheel
+        pendant on a cord
+      back: plain white cassock, the gold stole hanging behind the neck
+  acolyte:
+    heritage: southern European-looking, olive skin   # derived
+    identity: >-
+      the acolyte: young man, about 20, slim, a smooth clean-shaven earnest face, large dark-brown
+      eyes, a fixed polite smile
+    hair: head shaved completely bald
+    outfit:
+      # "a white robe stitched with the wheel of the dawn" (prose)
+      base: >-
+        a long plain white linen robe with wide sleeves and a white rope belt, sandals
+      front: a gold eight-spoked sun wheel stitched on the chest of the robe
+      back: plain white back of the robe
+  steward:
+    sheet: false
+    heritage: northern European-looking, sallow skin   # derived
+    identity: "the steward: man, about 55, thin and stooped, a long anxious face, small round spectacles"
+    hair: thin grey hair
+    outfit: a plain black wool coat, a ledger book under his arm
+  vale_smith:
+    sheet: false   # seen across the yard
+    family: vale
+    identity: "the smith: man, about 35, big and broad with heavy forearms, a square jaw with dark stubble, steel-grey eyes"
+    hair: short dark-brown hair
+    outfit: a sooty brown leather apron over a sweat-dark linen shirt with the sleeves rolled up past the elbows, dark trousers, heavy boots
+  vale_mother:
+    family: vale
+    identity: >-
+      the smith's wife: woman, about 33, sturdy and warm, a broad open face with laugh
+      lines, steel-grey eyes, a strong chin
+    hair: thick dark-brown hair in a single long plait over one shoulder
+    outfit:
+      base: >-
+        a faded brick-red wool dress, a stained cream apron, a brown knitted shawl, wooden clogs
+      back: back of the faded red dress, the apron strings tied at the waist
+  brenna:
+    sheet: false   # seen in the yard
+    family: vale
+    identity: "Brenna Vale: girl, 9, thin and quick, a narrow face with freckles across the nose, steel-grey eyes, a gap-toothed grin"
+    hair: messy dark-brown hair in a fraying plait
+    outfit: a knee-length patched smock dress of faded brown linen with rolled-up sleeves, a frayed rope belt, mud-spattered bare feet and shins
 
 props:
   cassian_sword:
@@ -189,6 +299,23 @@ props:
       every view, with its back against the pillar, and the top of the logs is exactly at its hips.
       Never a cone, never leaning logs, never horizontal stacked logs, never a loose heap, never a
       solid drum filled to the pillar
+  cradle:
+    sheet: true
+    description: >-
+      a baby's cradle of dark polished oak on two curved rockers, a carved hood at the head end with
+      a small carved wren on its crest, white linen bedding inside, waist-high on a grown woman
+  captain:
+    sheet: true
+    description: >-
+      a child's toy horse carved from pale wood about 20 cm long, standing on four straight legs, a
+      painted black mane and tail worn half away, a tiny red painted saddle, one ear chipped off, no
+      wheels and no stand
+  resonance_stone:
+    sheet: true
+    description: >-
+      the resonance stone: a smooth egg of cloudy pale-grey crystal the size of a man's fist, without
+      facets or markings, resting on a small square cushion of deep-crimson velvet with gold tassels at
+      the corners. Unlit it is dull grey; it glows from inside when it is lit
   dawn_banners:
     description: >-
       tall white and gold banners on poles, some bearing a gold sunburst and others a gold
@@ -283,11 +410,72 @@ locations:
         rooftop_east: {at: [86, 30], desc: "camera high on a rooftop at the south-east corner of the square"}
   birth_chamber:
     setting: interior
+    sheet: true
+    layout: >-
+      the four-poster bed stands against the left wall; the fireplace is in the right wall; the door
+      is in the far wall beside the bed's foot; the cradle stands at the foot of the bed
     description: >-
       a noblewoman's bedchamber in an old manor house: a large curtained four-poster bed with
       white linen, dark wood panelling, a stone fireplace with a low fire, several candles on
       iron stands, a basin of water and folded linen cloths on a side table
 
+  nursery:
+    setting: interior
+    sheet: true
+    description: >-
+      a children's nursery in an old, slightly shabby manor house: whitewashed walls with faded painted
+      flowers, worn dark floorboards with a round rag rug, a small stone fireplace with a brass fireguard,
+      a low wooden stool, a rocking chair with a patched cushion, a tall narrow mullioned window with
+      faded blue curtains, toys on a shelf
+    layout: >-
+      the window is in the far wall and opens onto the roof ledge outside; the fireplace is in the
+      left wall with the rocking chair beside it; the door is in the right wall
+  ashgrove_manor:
+    setting: exterior
+    sheet: true
+    description: >-
+      an old grey-stone manor house in the northern countryside, a little neglected: steep slate roofs
+      with missing tiles, tall chimneys, ivy over the walls, a narrow stone ledge running along the
+      eaves below the upper windows; at the east end a squat, square old bell tower with an open
+      belfry under a pointed slate cap, a single bronze bell hanging inside on a long frayed rope
+    layout: >-
+      the main house runs left to right; the bell tower stands at its right-hand (east) end, joined to
+      it by the roof; the eaves ledge runs along the upper floor from the nursery window to the tower
+  ashgrove_chapel:
+    setting: interior
+    sheet: true
+    description: >-
+      a small private chapel of pale grey stone in an old manor: a single narrow nave, a low ribbed
+      vaulted ceiling, rows of dark wooden pews, a plain stone altar under a round window of
+      gold-and-white glass shaped like an eight-spoked sun wheel, a waist-high round stone font, tall
+      candles on iron stands
+    layout: >-
+      the nave runs straight from the double doors at the back to the altar at the front; the pews
+      stand in rows on both sides of a central aisle; the font stands in front of the altar steps, to
+      the left of the aisle
+  ember_cross_fair:
+    setting: exterior
+    description: >-
+      the market square of Ember Cross, a small timber-and-stone town, during its autumn fair:
+      striped stall awnings, bunting, barrels of apples, ribbon and cloth stalls, a horse pen, busy
+      crowds of country folk; autumn trees with orange and red leaves around the square
+  kiln_lane:
+    setting: exterior
+    sheet: true
+    description: >-
+      a narrow cobbled lane running downhill out of a small town, between low stone cottages, to a
+      village smithy at its bottom beside a shallow stream: a low stone forge with a thatched roof and a
+      tall soot-blackened stone chimney, an open front showing a glowing forge and a black anvil, a
+      wooden bench by the door, a small muddy yard with chickens, a hand-cut wooden sign hanging over
+      the door carved with a hammer and a horseshoe; autumn leaves on the cobbles
+    layout: >-
+      the lane runs straight downhill from the town at the top to the smithy at the bottom; the smithy
+      faces up the lane; the stream runs past on its right-hand side; the yard is on its left
+  inn_room:
+    setting: interior
+    description: >-
+      a small upstairs room in a country inn: a low beamed ceiling, a wide wooden bed with a patchwork
+      quilt, a small window with moonlight, a washstand with a jug
   void:
     setting: exterior
     description: an endless black void with no ground, no horizon and no light except what is described

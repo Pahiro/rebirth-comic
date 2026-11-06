@@ -132,4 +132,100 @@ events:
     set:
       time: night
       weather: a still, clear night
+      lady_isolde.hair: long dark chestnut-brown hair, loose and damp with sweat
+      lady_isolde.outfit: a plain white linen nightgown, the bedclothes pulled up to her waist
     note: The rebirth. Ashgrove manor, the night Wren is born.
+  # ---- Part 3: Ninth Grade. Wren from birth to six; Maribel is three years older. ----
+  - at: 3/p01
+    set:
+      maribel.age: about 3 years old
+    note: Maribel's age while Wren is a baby (she is 3 in the prose; 4 by the first word, same look).
+  - at: 3/p08
+    set:
+      time: day
+      weather: a grey, quiet morning
+    note: The third day.
+  - at: 3/p14
+    set:
+      time: night
+      lady_isolde.hair: long dark chestnut-brown hair pinned up neatly at the back of the head, a few loose strands at the temples
+      lady_isolde.outfit:
+        base: >-
+          a long, high-waisted gown of dark moss-green wool with long fitted sleeves and a square
+          neckline edged in plain cream lace, a narrow dark-brown leather belt, a small silver locket on
+          a fine chain, plain dark-brown leather shoes
+        back: plain back of the moss-green gown, laced closed down the spine with dark-green cord
+    note: Isolde back in her day look (the bible's). The baby is now in the nursery.
+  - at: 3/p20
+    set: {time: day}
+    note: The fever.
+  - at: 3/p21
+    set: {time: night}
+  - at: 3/p23
+    set: {time: early morning}
+  - at: 3/p31
+    set: {time: day}
+    note: The naming.
+  - at: 3/p35
+    set: {time: day}
+    note: Wren at one year old (toddler_wren).
+  - at: 3/p37
+    set: {time: night}
+  - at: 3/p39
+    set:
+      time: night
+      wren.age: about 5 years old
+      wren.outfit:
+        base: a plain long-sleeved white cotton nightdress to the ankles with a small frilled collar, bare feet
+        back: plain back of the white nightdress
+      maribel.age: about 8 years old
+      maribel.outfit:
+        base: a plain long-sleeved cream flannel nightdress to the ankles, bare feet
+        back: plain back of the cream nightdress
+    note: >-
+      Wren is 4 here, 5 at the fair and 6 at the Rite; one age, "about 5", covers all three so her
+      face stays one sheet (a generator can't draw 4 vs 6 reliably). Maribel 7 to 9 likewise.
+  - at: 3/p45
+    set:
+      time: day
+      weather: a crisp, bright autumn day
+      wren.outfit:
+        base: >-
+          a good double-breasted wool coat of deep royal blue, knee-length, with brass buttons and a
+          small round collar, over the slate-blue dress; black wool stockings and black leather
+          buckle shoes
+        back: plain back of the royal-blue coat with a half belt
+      maribel.outfit:
+        base: >-
+          a matching good double-breasted wool coat of deep royal blue, knee-length, with brass buttons
+          and a small round collar, white knee socks, brown leather shoes
+        back: plain back of the royal-blue coat with a half belt
+    note: '"Our good blue coats so we''d look like a house that could still afford them."'
+  - at: 3/p61
+    set:
+      time: night
+      maribel.outfit:
+        base: a plain long-sleeved cream flannel nightdress to the ankles, bare feet
+        back: plain back of the cream nightdress
+      wren.outfit:
+        base: a plain long-sleeved white cotton nightdress to the ankles with a small frilled collar, bare feet
+        back: plain back of the white nightdress
+    note: The inn, that night.
+  - at: 3/p64
+    set:
+      time: day
+      weather: a grey, quiet morning
+      wren.outfit:
+        base: >-
+          a high-necked dark slate-blue wool dress with long fitted sleeves and a knee-length full
+          skirt, a small white linen collar, a pale grey linen pinafore apron over it, black wool
+          stockings and black leather buckle shoes
+        back: plain back of the slate-blue dress, the pinafore tied in a neat bow at the small of her back
+    note: The Kindling Rite, the year she turns six. Her bible outfit.
+  - at: 3/p77
+    set:
+      time: night
+      wren.outfit:
+        base: a plain long-sleeved white cotton nightdress to the ankles with a small frilled collar, bare feet
+        back: plain back of the white nightdress
+    note: That night.
