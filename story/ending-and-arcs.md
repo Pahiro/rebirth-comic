@@ -17,8 +17,10 @@ A proposal to argue with. The target is about 150 chapters in three seasons, wit
 - **Ythril is female**, sleek and fast.
 - **Auren is Father Time:** an elderly male dragon with a long white beard.
 - **From the pacing review** (`pacing-review.md`, accepted 2026-11-06):
-  - **Old Tam dies in arc 2, on schedule,** despite everything Wren knows. Knowing the future doesn't
-    give her control over it. Rook's Kindling Rite is arc 2's tender peak.
+  - **Old Tam dies in arc 2, ten years early, because of Wren's change.** Saving Gage reshuffles the
+    company, and Tam stands where Gage would have stood. Every change costs someone, and she can't
+    see who until it's paid. (In the old life he died at the Throat.) Rook's Kindling Rite is arc 2's
+    tender peak.
   - **"Don't look away" is the series' last line.** Rook says it to Wren at the seal. The final
     narration is Wren watching Rook's wedding from outside space and time: "It was the last order she ever
     gave me, and the only one I ever obeyed."
@@ -197,7 +199,7 @@ LoRA matters. Later chapters could be leaner, at 40–60 panels like most webtoo
 | Season | Arc | Chapters | Wren's age | Core | Elder |
 |---|---|---|---|---|---|
 | **1** | 1. Ninth Grade | 1–12 | 0–15 | Rebirth, the bargain, the first drake, the trials, Merrow's charity and **finding Rook (4)**, Rusk's death. | Vharoth wakes |
-| | 2. The Iron Company | 13–28 | 15–17 | Mercenary in disguise in the war's first campaigns. Gage and the brothers who don't know her. Rook (4–6) is hidden with a foster family; Wren visits as "the soldier", with a carved animal each time. Brenna forges her sword. Her first true dragon. **Old Tam dies on schedule**: she can't stop it. Ends on **Rook's Kindling Rite** (6), Wren holding her hand at the stone. | — |
+| | 2. The Iron Company | 13–28 | 15–17 | Mercenary in disguise in the war's first campaigns. Gage and the brothers who don't know her. Rook (4–6) is hidden with a foster family; Wren visits as "the soldier", with a carved animal each time. Brenna forges her sword. Her first true dragon. **Old Tam dies, ten years early, because she saved Gage.** Ends on **Rook's Kindling Rite** (6), Wren holding her hand at the stone. | — |
 | | 3. The Marriage Market | 29–42 | 17–18 | Ashgrove's debts; Baron Voss. She fixes the finances with future knowledge, catches Voss in the act, and is **cast out**. She takes Rook (7) and **founds her own company, the Ninth.** *Season 1 ends.* | — |
 | **2** | 4. The Drowned Queen | 43–58 | 18–19 | The Saltreach sea war and the Church hatchery. **Rook is lost at sea** (see below). Sarneth dies in Wren's grief. | **Sarneth** (battle) |
 | | 5. The Living Mountain | 59–74 | 19–21 | The tribal war. Halden's village order; **Joren is branded** and drifts into the Ninth. Rook (8–10) takes up the spear. | **Ostrakar** (willing) |

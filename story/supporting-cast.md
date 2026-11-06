@@ -1,4 +1,4 @@
-# Supporting cast (DRAFT v0.1)
+# Supporting cast (DRAFT v0.2)
 
 Each entry gives the character's role, what they want, a habit or ritual the art can repeat, their
 stage (see `power-and-seal.md`), and their path through the series. Names marked (placeholder) are
@@ -108,11 +108,6 @@ Rook is the series' heart, so she needs wants that aren't just about Wren.
 - **What she becomes:** a spear teacher. By the epilogue she teaches dragon-touched children at a
   school she founded, with the faded red ribbon still on her spear.
 
-## Decisions needed
-1. Old Tam dies in arc 2 because of Wren's change (fixing the canon conflict)?
-2. Gage lives to the end and walks Rook to Joren at the wedding?
-3. Corin Hessel dies in the plague city?
-4. Brother Odo marries Rook and Joren?
-5. Kesh as the survivor who tells Joren's story?
-6. Maribel marries the merchant's son, and reads the ledgers to the crowd?
-7. Rook's wound is being left behind, and the ending is the one time she accepts it?
+## Decisions
+
+All seven accepted by Bennet (2026-11-06).

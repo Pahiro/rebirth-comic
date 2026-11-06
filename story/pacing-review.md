@@ -89,7 +89,7 @@ reader recognises it: an echoed line, an object, or a mirrored panel.
 | Arc | Peaks | Setup it needs | Gap or risk | Fix |
 |---|---|---|---|---|
 | 1. Ninth Grade | Prologue ★★★, Maribel ★★, the cage ★★★, Rusk ★★★ | Rusk needs chapters 4–8 on the page: lessons, his secret, his warmth | Rusk could feel like a plot device | The salute ritual; one chapter where Rusk is funny |
-| 2. The Iron Company | Saving Gage ★, Dagny alive ★★ | — | **No peak in 16 chapters** | **(new)** An Iron Company death she can't stop: Old Tam dies on schedule despite everything she knows. Knowledge isn't power over fate. Plus Rook's Kindling Rite as the arc's tender peak. |
+| 2. The Iron Company | Saving Gage ★, Dagny alive ★★ | — | **No peak in 16 chapters** | **(new)** An Iron Company death she can't stop: Old Tam dies ten years early because her saving Gage reshuffled the company (revised in `supporting-cast.md`: in the old life he died at the Throat). Plus Rook's Kindling Rite as the arc's tender peak. |
 | 3. The Marriage Market | Halden's jilting ★, the disowning ★★★, founding the Ninth ★★ | Edric's coldness (planted), Maribel's bed ritual | — | Keep |
 | 4. The Drowned Queen | Rook lost ★★★, Sarneth's death ★★, the young saved her ★★ | The carved animals | The reader knows Rook won't die, so suspense is weak | Make it about Wren's grief, not suspense. Spend two chapters on the search. |
 | 5. The Living Mountain | Ostrakar's gift ★★, Rook takes up the spear ★★ | — | Joren's branding shown openly would spoil arc 7 | Show it only as a faceless figure in the dark |
