@@ -12,7 +12,8 @@ A proposal to argue with. The target is about 150 chapters in three seasons, wit
 - **Halden makes the same choice twice.** He climbs by sacrificing other people. He is never the
   hero who faces the dragons: he knows his limits and would rather throw others into the fire than
   jump in himself. He takes the credit for what their deaths win.
-- **Rook's husband is Joren Fenwick** (placeholder name), the deserter. See "Rook" below.
+- **Rook's husband is Joren**, the deserter, who is secretly Pell, the Iron Company bowman who died
+  at the Throat in chapter 1. In this timeline he lives, under his real name. See "Rook" below.
 - **Ythril is female**, sleek and fast.
 - **Auren is Father Time:** an elderly male dragon with a long white beard.
 - **She consumes all seven Elders, in order, before the rematch with Vharoth.** Some give their
@@ -339,29 +340,47 @@ Kindling Rite "as a sum that wouldn't come out right".
   her own right at 14+. Her draconic affinity is never a curse in this timeline.
 - She gets to be a child, then a person with her own wants. Wren protects that even from her own
   war.
-- **Her future husband: Joren Fenwick** (placeholder name), the deserter.
-  - **Who he is.** A common-born farm boy who joined Halden's army at 16 for the pay. He's quiet,
-    unremarkable and a middling spearman, and he says very little about himself.
+- **Her future husband: Joren**, the deserter. He is secretly Pell, the bowman from chapter 1.
+  - **The old life.** Cassian pulled a half-starved boy out of a gutter in Varn when he was twelve.
+    The boy wouldn't give his name, so Cassian called him **Pell**, and it stuck. He became the
+    Iron Company's bowman and died at the Throat at about 24, curled around his bow "as if he were
+    sleeping". He and Rook were comrades in the company; there was never time for anything else.
+    Cassian knew him for twelve years and **never learned his real name.**
+  - **This life.** Nobody pulled him out of the gutter, and nobody called him Pell. He is **Joren**,
+    the name his dead mother gave him and never told anyone. He grew up on the streets of Varn and
+    at 16 was swept into Halden's army as a levy archer. The gutter and the levy have marked him:
+    gaunt, a badly set nose, his head shaved like every levy's. He's also seven years younger
+    than the last face Cassian remembers, a 17-year-old boy rather than the 24-year-old man who died at
+    the Throat, so there's nothing to recognise. He's quiet, and he says very little about himself.
   - **The order (arc 5).** In the tribal war, Halden orders a tribal village burned with its
     people inside, so the slaughter can be blamed on the tribes and the war escalated. Joren, 17,
     refuses. In the night he leads the villagers out through a gully, then comes back and lets
     himself be caught. He says nothing in his own defence, because the truth would send soldiers
     after the survivors. Halden has him flogged and **branded a coward**: a burned mark of a broken
     spear on the back of his right hand. He's driven out of the army.
-  - **How we underrate him.** He drifts into Wren's mercenary company as the man nobody wants: a
-    branded coward, given the cook-fire and the latrines. Rook, now 9–12, despises him openly,
-    because cowards are what she hates most. Even Wren thinks little of him at first. The reader
-    should too.
+  - **Why Wren takes him in.** Not recognition but her own rule. She judges people by what she
+    catches them doing, not by a brand, least of all one of Halden's. She doesn't know what he did,
+    only that Halden marked him. The Ninth resents it: why does the captain keep the coward? Rook,
+    now 9–12, despises him openly, because cowards are what she hates most. The reader should
+    underrate him too.
   - **How it turns (arc 7).** In Morvaine's plague city he goes into the sick-houses no one else
-    will enter and carries people out, unarmed and saying nothing. Rook follows him in and sees
-    who he is. Wren learns the story of the village from a survivor, not from him.
+    will enter and carries people out, unarmed and saying nothing. Rook follows him in and sees who
+    he is. Wren learns the story of the village from a survivor, not from him.
+  - **The recognition.** After the plague city, Wren finds him asleep by the fire, **curled around
+    his bow as if he were sleeping**, exactly as she last saw him in the ash. She knows him then. It
+    should be one of the series' quietest gut-punches, drawn as a mirror of the chapter 1 panel. She
+    asks his name, and he tells her: Joren. She'd known him twelve years and never knew it. Like
+    Rook and the cage, it's another thing Cassian never knew about the people he loved. And his
+    goodness was always his own: Cassian never made him, he only found him.
   - **How it pays off (arc 9).** At Halden's fall, the villagers Joren saved come down from the
-    mountains to testify. The brand Halden gave him becomes the proof of Halden's crime. Joren
-    still doesn't make a speech.
+    mountains to testify. The brand Halden gave him becomes the proof of Halden's crime. He still
+    doesn't make a speech.
+  - **The last time she says it (arc 10).** Before the seal, Wren gives Rook into his keeping:
+    "Look after her, Pell." He has no idea why she calls him that.
   - **Why he fits Wren's story.** His honour is hers: you don't do the evil thing even when it
     costs you everything and no one will ever know. Wren lives by the rule of punishing only those
-    caught in the act; Joren is the man who wouldn't act. She sees in him the one person she can
-    trust Rook to.
+    caught in the act; Joren is the man who wouldn't act. He's also the clearest proof that the new
+    timeline can be kinder: one of the 41 who died at the Throat gets to grow old.
   - **Rook and Joren.** Friendship and respect first, nothing more, while Rook is young. He's about
     8 years older. The romance belongs to after the war, when both are adults, and it's only
     glimpsed in the epilogue. The wedding is about ten years after the seal: Rook is about 27 and
@@ -375,4 +394,5 @@ Kindling Rite "as a sum that wouldn't come out right".
 
 ## Still open
 
-- Joren needs a final name, a look, and a bible entry when he first appears (arc 5).
+- Joren (Pell) needs an adult look and a bible entry when he first appears (arc 5). Part 1 only shows him
+  dead from a distance, so we're free to design him.
