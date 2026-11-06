@@ -1,4 +1,4 @@
-# Geography (DRAFT v0.1)
+# Geography (DRAFT v0.2)
 
 ## Canon this has to respect
 - **The Throat is in the east,** beyond a pass between two black ridges, in a burnt wasteland. "Nothing
@@ -12,7 +12,7 @@
 - **Ember Cross is a day's ride from Ashgrove** (ch 3).
 - The kingdom's people are northern European-looking (the bible). Rook is East Asian-looking, a
   foundling (the bible). Crane is southern European-looking with olive skin.
-- The kingdom has no name yet. Proposal: **Aurelan** (placeholder), the Sun Kingdom, under House
+- The kingdom has no name yet. **Aurelan** (accepted as the working name), the Sun Kingdom, under House
   Osric's sunburst.
 
 ## The map
@@ -86,10 +86,6 @@
   levy boys marches out. One carries a bow. No panel points at him. **(New plant:** readers who go
   back will find Joren a year before he's branded.)
 
-## Decisions needed
-1. The kingdom's name, Aurelan (placeholder)?
-2. The overall layout: the war in the east, the sea in the west, the clans in the north, the Empire
-   in the south?
-3. The borderfolk as Rook's people, with dragon-touched children more common among them?
-4. The Church's southern, Ardent roots (which explains Crane's look)?
-5. The Varn levy column with Joren in it, as a hidden plant in arc 4?
+## Decisions
+
+All five accepted by Bennet (2026-11-06).
