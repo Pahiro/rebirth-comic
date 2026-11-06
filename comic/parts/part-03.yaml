@@ -140,10 +140,7 @@ panels:
     lighting: grey daylight, the corridor beyond darker
     text:
       - {type: narration, text: "Then he went to talk to the steward about money, and I heard them through the door for an hour.", pos: top-left}
-  # TODO (2026-11-06): new panel, inserted after Instinct's batch was requested. After pulling
-  # r-0284..r-0368, renumber p13..p85 -> p14..p86 (files, handoff targets, ledger 'at' keys) and
-  # make this p13. Until then don't request it: as "p86" it would get end-of-part world state.
-  - id: p86
+  - id: p13
     frame: wide
     location: birth_chamber
     characters: [lady_isolde, midwife, lord_edric]
@@ -155,7 +152,7 @@ panels:
     text:
       - {type: narration, text: "My mother stayed in that bed for most of a month.", pos: top-left}
       - {type: narration, text: "The midwife came back twice. Each time she and my father talked on the stairs, too low for even an old soldier to catch.", pos: bottom-right}
-  - id: p13
+  - id: p14
     frame: inset
     location: birth_chamber
     props: [cradle]
@@ -169,7 +166,7 @@ panels:
       - {type: narration, text: "I knew what a house sounded like when it was going under.", pos: below}
 
   # ---- The mark, the mana, the Ninefold Draw ----
-  - id: p14
+  - id: p15
     frame: full
     scene_break: true
     location: nursery
@@ -182,7 +179,7 @@ panels:
     text:
       - {type: narration, text: "The mark came with me.", pos: top-left}
       - {type: narration, text: "It wasn't on my skin any more. It was under it, behind the breastbone, where the shard of Vharoth's heart had gone in.", pos: bottom}
-  - id: p15
+  - id: p16
     frame: inset
     overlap: 0.15
     location: nursery
@@ -195,7 +192,7 @@ panels:
       - {type: sfx, text: "thmpthmpthmp", pos: top-left, angle: -6}
       - {type: sfx, text: "THUM.", pos: bottom-right, angle: 4}
       - {type: narration, text: "Two hearts. One fast and frightened, like any baby's. One slow.", pos: below}
-  - id: p16
+  - id: p17
     frame: bleed
     location: nursery
     props: [cradle]
@@ -208,7 +205,7 @@ panels:
       - {type: narration, text: "And around it, the world was full of mana.", pos: top-left}
       - {type: narration, text: "This body had never been told anything. Its channels were as fine as hairs and completely open,", pos: mid-right}
       - {type: narration, text: "and mana poured into it the way light pours into a room when you pull the curtain.", pos: bottom-left}
-  - id: p17
+  - id: p18
     frame: full
     location: nursery
     props: [cradle]
@@ -221,7 +218,7 @@ panels:
       - {type: narration, text: "So I did what I knew how to do. I breathed.", pos: top-left}
       - {type: narration, text: "There's a form called the Ninefold Draw. The Church teaches a version with seven breaths, which is wrong.", pos: mid-right}
       - {type: narration, text: "It costs every knight in the kingdom about a third of his strength. I knew the real one.", pos: bottom}
-  - id: p18
+  - id: p19
     frame: inset
     location: nursery
     characters: [baby_wren]
@@ -231,7 +228,7 @@ panels:
     lighting: silver-gold mana light
     text:
       - {type: narration, text: "In, and hold, and turn the breath down into the belly, and hold, and press.", pos: below}
-  - id: p19
+  - id: p20
     frame: full
     location: nursery
     props: [cradle]
@@ -243,7 +240,7 @@ panels:
     lighting: harsh flickering silver-gold and red light
     text:
       - {type: narration, text: "It hurt. It hurt the way it hurts a grown man to tear a muscle, except my whole body was the muscle.", pos: top-left}
-  - id: p20
+  - id: p21
     frame: full
     location: nursery
     props: [cradle]
@@ -256,7 +253,7 @@ panels:
     text:
       - {type: narration, text: "I ran a fever for three days. The wet nurse wept and sent for a priest.", pos: top-left}
       - {type: speech, speaker: chaplain, text: "Some babies are simply not meant to stay, my dear. The Dawn keeps them.", pos: top-right, to: [0.75, 0.3]}
-  - id: p21
+  - id: p22
     frame: full
     location: nursery
     props: [cradle]
@@ -269,7 +266,7 @@ panels:
       - {type: narration, text: "I stayed.", pos: top-left}
       - {type: narration, text: "When the fever broke there was a knot of heat under my breastbone,", pos: mid-right}
       - {type: narration, text: "a seed of a core, wrapped around the shard like a hand around a coal.", pos: bottom}
-  - id: p22
+  - id: p23
     frame: inset
     location: nursery
     characters: [baby_wren]
@@ -281,7 +278,7 @@ panels:
       - {type: narration, text: "I was five weeks old.", pos: below}
 
   # ---- Maribel ----
-  - id: p23
+  - id: p24
     frame: wide
     scene_break: true
     location: nursery
@@ -294,7 +291,7 @@ panels:
     lighting: soft pale early-morning sunlight through the window
     text:
       - {type: narration, text: "The first person to suspect me was three.", pos: top-left}
-  - id: p24
+  - id: p25
     frame: full
     location: nursery
     props: [cradle]
@@ -305,7 +302,7 @@ panels:
     text:
       - {type: narration, text: "Maribel Ashgrove climbed onto a stool to look into my cradle every morning, before her nurse could stop her.", pos: top-left}
       - {type: speech, speaker: maribel, text: "She's looking at me.", pos: bottom-right, to: [0.5, 0.55]}
-  - id: p25
+  - id: p26
     frame: half
     location: nursery
     characters: [nurse]
@@ -314,7 +311,7 @@ panels:
     lighting: soft morning light
     text:
       - {type: speech, speaker: nurse, text: "Babies look at everything.", pos: top, to: [0.5, 0.4]}
-  - id: p26
+  - id: p27
     frame: half
     location: nursery
     characters: [maribel]
@@ -324,7 +321,7 @@ panels:
     lighting: soft morning light
     text:
       - {type: speech, speaker: maribel, text: "No. She's looking at me. Like Papa looks at the steward.", pos: top, to: [0.5, 0.5]}
-  - id: p27
+  - id: p28
     frame: inset
     overlap: 0.15
     location: nursery
@@ -336,7 +333,7 @@ panels:
     lighting: soft morning light
     text:
       - {type: narration, text: "I stopped looking at her. Maribel narrowed her eyes.", pos: below}
-  - id: p28
+  - id: p29
     frame: full
     location: nursery
     props: [cradle, captain]
@@ -348,7 +345,7 @@ panels:
     text:
       - {type: narration, text: "The next morning she brought me her wooden horse.", pos: top-left}
       - {type: speech, speaker: maribel, text: "That's Captain. He's brave. You can have him until you can talk.", pos: top-right, to: [0.4, 0.4]}
-  - id: p29
+  - id: p30
     frame: full
     location: nursery
     props: [cradle, captain]
@@ -361,7 +358,7 @@ panels:
     text:
       - {type: speech, speaker: maribel, text: "Cap-tain is a BRAVE horse... he's braver than a bear... and he eats... um... all the apples...", pos: top-left, to: [0.3, 0.35]}
       - {type: narration, text: "She sang badly and she didn't know all the words, so she made them up, and they were mostly about Captain.", pos: bottom-right}
-  - id: p30
+  - id: p31
     frame: inset
     location: nursery
     props: [captain]
@@ -374,7 +371,7 @@ panels:
       - {type: narration, text: "Something in my chest that wasn't the shard hurt in a way I didn't have a name for.", pos: below}
 
   # ---- The naming ----
-  - id: p31
+  - id: p32
     frame: wide
     scene_break: true
     location: ashgrove_chapel
@@ -386,7 +383,7 @@ panels:
     lighting: pale gold daylight through the round sun-wheel window
     text:
       - {type: narration, text: "I learned the year from a prayer.", pos: top-left}
-  - id: p32
+  - id: p33
     frame: full
     location: ashgrove_chapel
     characters: [chaplain, baby_wren]
@@ -396,7 +393,7 @@ panels:
     lighting: soft gold window light
     text:
       - {type: speech, speaker: chaplain, text: "...blessed in the second year of the reign of our King Osric, third of that name, may the Dawn keep him.", pos: top, to: [0.45, 0.35]}
-  - id: p33
+  - id: p34
     frame: inset
     overlap: 0.15
     location: ashgrove_chapel
@@ -408,7 +405,7 @@ panels:
     text:
       - {type: sfx, text: "splsh", pos: top-left, angle: -6}
       - {type: narration, text: "The cold water ran into my ears and I did the sums.", pos: below}
-  - id: p34
+  - id: p35
     frame: full
     location: sun_altar
     characters: [king_osric]
@@ -423,7 +420,7 @@ panels:
       - {type: narration, text: "Cassian Vale, the smith's son from Ember Cross, should have been six.", pos: below}
 
   # ---- Growing up ----
-  - id: p35
+  - id: p36
     frame: wide
     scene_break: true
     location: nursery
@@ -436,7 +433,7 @@ panels:
     text:
       - {type: narration, text: "I didn't walk early. I could have. I made myself wait until I was a year old, like the other babies in the books,", pos: top-left}
       - {type: narration, text: "and I fell over the right number of times.", pos: bottom-right}
-  - id: p36
+  - id: p37
     frame: full
     location: nursery
     characters: [toddler_wren, maribel, nurse]
@@ -449,7 +446,7 @@ panels:
       - {type: speech, speaker: toddler_wren, text: "Mari.", pos: top-left, to: [0.25, 0.4]}
       - {type: shout, speaker: maribel, text: "SHE SAID MARI! SHE SAID MY NAME!", pos: top-right, to: [0.65, 0.45]}
       - {type: narration, text: "My first word was \"Mari,\" because she had been working on me for months. She shrieked so loudly that the whole house came running.", pos: bottom}
-  - id: p37
+  - id: p38
     frame: wide
     location: nursery
     props: [cradle]
@@ -462,7 +459,7 @@ panels:
     text:
       - {type: narration, text: "At night, when the nurse was asleep, I breathed.", pos: top-left}
       - {type: sfx, text: "snrrk", pos: mid-left, angle: -4}
-  - id: p38
+  - id: p39
     frame: full
     location: void
     style_ref: false
@@ -475,7 +472,7 @@ panels:
       - {type: narration, text: "Three: I could feel the core turning in me like a mill wheel, slow and heavy and patient.", pos: mid-right}
       - {type: narration, text: "It wasn't growing the way a human core grows.", pos: mid-left}
       - {type: narration, text: "It was denser. Darker. It ran hot.", pos: bottom-left}
-  - id: p39
+  - id: p40
     frame: tall
     scene_break: true
     location: ashgrove_manor
@@ -486,7 +483,7 @@ panels:
     lighting: cold blue moonlight, the window dark behind her
     text:
       - {type: narration, text: "Four.", pos: top-left}
-  - id: p40
+  - id: p41
     frame: wide
     location: ashgrove_manor
     characters: [wren]
@@ -496,7 +493,7 @@ panels:
     lighting: cold blue moonlight
     text:
       - {type: narration, text: "I climbed out of the nursery window in my nightdress and walked along the roof ledge to the old bell tower.", pos: top-left}
-  - id: p41
+  - id: p42
     frame: tall
     location: ashgrove_manor
     characters: [wren]
@@ -508,7 +505,7 @@ panels:
       - {type: narration, text: "And I hung from the bell rope by one hand for a count of two hundred to see if I could.", pos: top-left}
       - {type: thought, speaker: wren, text: "...one ninety-nine. Two hundred.", pos: mid-right, to: [0.45, 0.55]}
       - {type: narration, text: "I could.", pos: bottom-left}
-  - id: p42
+  - id: p43
     frame: full
     location: nursery
     props: [small_bed]
@@ -520,7 +517,7 @@ panels:
     text:
       - {type: narration, text: "I climbed back in, got into bed, and cried quietly for a while,", pos: top-left}
       - {type: narration, text: "because I was four and I was a grown man and I was very tired, and there was nobody in the world I could tell.", pos: bottom}
-  - id: p43
+  - id: p44
     frame: full
     location: nursery
     props: [small_bed]
@@ -533,7 +530,7 @@ panels:
     text:
       - {type: narration, text: "Maribel found me. She didn't ask.", pos: top-left}
       - {type: speech, speaker: maribel, text: "You had a bad dream.", pos: top-right, to: [0.6, 0.4]}
-  - id: p44
+  - id: p45
     frame: inset
     overlap: 0.15
     location: nursery
@@ -548,7 +545,7 @@ panels:
       - {type: narration, text: "It was true enough.", pos: below}
 
   # ---- Ember Cross ----
-  - id: p45
+  - id: p46
     frame: wide
     scene_break: true
     location: ember_cross_fair
@@ -561,7 +558,7 @@ panels:
     text:
       - {type: narration, text: "When I was five, my father took us to the autumn fair at Ember Cross.", pos: top-left}
       - {type: narration, text: "It was a day's ride from Ashgrove. I had known that for two years and had said nothing.", pos: bottom-right}
-  - id: p46
+  - id: p47
     frame: full
     location: ember_cross_fair
     characters: [lady_isolde, wren, maribel]
@@ -572,7 +569,7 @@ panels:
     lighting: crisp autumn sunlight
     text:
       - {type: narration, text: "Mother made Maribel and me wear our good blue coats so we'd look like a house that could still afford them.", pos: top-left}
-  - id: p47
+  - id: p48
     frame: inset
     location: ember_cross_fair
     characters: [lord_edric]
@@ -582,7 +579,7 @@ panels:
     lighting: crisp autumn sunlight
     text:
       - {type: narration, text: "Father sold three horses and a field, and came back with his face like a closed door.", pos: below}
-  - id: p48
+  - id: p49
     frame: half
     location: ember_cross_fair
     characters: [nurse]
@@ -592,7 +589,7 @@ panels:
     lighting: crisp autumn sunlight
     text:
       - {type: narration, text: "I slipped away while the nurse was buying ribbons.", pos: top}
-  - id: p49
+  - id: p50
     frame: half
     location: ember_cross_fair
     characters: [wren]
@@ -601,7 +598,7 @@ panels:
     shot: low shot at child height through the crowd
     action: the small girl in the blue coat slips away between the legs and skirts of the crowd
     lighting: crisp autumn sunlight
-  - id: p50
+  - id: p51
     frame: bleed
     location: kiln_lane
     characters: [wren]
@@ -613,7 +610,7 @@ panels:
     text:
       - {type: narration, text: "The smithy was where it had always been, at the bottom of Kiln Lane, by the stream.", pos: top-left}
       - {type: narration, text: "The same blackened chimney.", pos: bottom-right}
-  - id: p51
+  - id: p52
     frame: inset
     overlap: 0.15
     location: kiln_lane
@@ -625,7 +622,7 @@ panels:
       - {type: sfx, text: "VALE", pos: bottom, angle: 0}
       - {type: narration, text: "The same sign: a hammer and a horseshoe,", pos: top-left}
       - {type: narration, text: "and the letters VALE burned into the wood by a man who had never learned to spell anything else.", pos: below}
-  - id: p52
+  - id: p53
     frame: full
     location: kiln_lane
     characters: [wren]
@@ -637,7 +634,7 @@ panels:
       - {type: sfx, text: "CLANG", pos: top-right, angle: 8}
       - {type: sfx, text: "CLANG", pos: mid-left, angle: -6}
       - {type: narration, text: "I stood in the lane and listened to the hammer ring, and I couldn't breathe.", pos: bottom}
-  - id: p53
+  - id: p54
     frame: wide
     location: kiln_lane
     characters: [vale_smith, vale_mother, brenna]
@@ -649,7 +646,7 @@ panels:
     text:
       - {type: narration, text: "He was younger than I remembered. They both were.", pos: top-left}
       - {type: sfx, text: "BAWK", pos: bottom-right, angle: 6}
-  - id: p54
+  - id: p55
     frame: inset
     location: kiln_lane
     characters: [brenna]
@@ -660,7 +657,7 @@ panels:
     text:
       - {type: narration, text: "Brenna. My little sister. She would grow up to marry a miller and have four sons and name the eldest after me,", pos: top-left}
       - {type: narration, text: "and she would write to me every winter of the war, and I would never once write back in time.", pos: below}
-  - id: p55
+  - id: p56
     frame: full
     location: kiln_lane
     characters: [wren]
@@ -670,7 +667,7 @@ panels:
     text:
       - {type: narration, text: "Except she was nine. And I wasn't eleven.", pos: top-left}
       - {type: narration, text: "I wasn't anything.", pos: bottom-right}
-  - id: p56
+  - id: p57
     frame: full
     location: kiln_lane
     characters: [vale_mother, wren]
@@ -682,7 +679,7 @@ panels:
     text:
       - {type: speech, speaker: vale_mother, text: "Lost, love?", pos: top-left, to: [0.3, 0.35]}
       - {type: speech, speaker: wren, text: "Is that your daughter?", pos: top-right, to: [0.72, 0.45]}
-  - id: p57
+  - id: p58
     frame: full
     location: kiln_lane
     characters: [vale_mother]
@@ -693,7 +690,7 @@ panels:
     text:
       - {type: speech, speaker: vale_mother, text: "That's my Bren. My only one.", pos: top-left, to: [0.5, 0.4]}
       - {type: speech, speaker: vale_mother, text: "We'd hoped for a boy to take the forge, but the Dawn didn't send one.", pos: bottom-right, to: [0.5, 0.4]}
-  - id: p58
+  - id: p59
     frame: inset
     overlap: 0.15
     location: kiln_lane
@@ -703,7 +700,7 @@ panels:
     lighting: golden autumn light, gone pale
     text:
       - {type: speech, speaker: offpanel, text: "Where's your nurse, sweetheart? You've gone white as milk.", pos: below}
-  - id: p59
+  - id: p60
     frame: full
     location: ember_cross_fair
     characters: [nurse, wren]
@@ -713,7 +710,7 @@ panels:
     lighting: late golden afternoon light
     text:
       - {type: narration, text: "I don't remember walking back up the lane. I remember the nurse shaking me by the shoulders,", pos: top-left}
-  - id: p60
+  - id: p61
     frame: wide
     location: ember_cross_fair
     characters: [maribel, wren, lord_edric]
@@ -725,7 +722,7 @@ panels:
     text:
       - {type: shout, speaker: lord_edric, text: "Do you have ANY idea how that looked?", pos: top-right, to: [0.75, 0.3]}
       - {type: narration, text: "and Maribel holding my hand all the way back to the inn, and not letting go even when Father shouted.", pos: bottom-left}
-  - id: p61
+  - id: p62
     frame: full
     scene_break: true
     location: inn_room
@@ -737,7 +734,7 @@ panels:
     text:
       - {type: narration, text: "That night I lay awake and made myself say it, the way you make yourself look at a wound.", pos: top-left}
       - {type: thought, speaker: wren, text: "There is no Cassian Vale. There never was. Nobody is waiting for him. Nobody will ever know.", pos: bottom-right, to: [0.45, 0.45]}
-  - id: p62
+  - id: p63
     frame: tall
     location: void
     style_ref: false
@@ -751,7 +748,7 @@ panels:
       - {type: thought, speaker: wren, text: "Brannoc Gage. Dagny. Pell. Old Tam. Brother Odo. Rook.", pos: mid}
       - {type: narration, text: "They were all still out there. Some of them weren't born yet.", pos: bottom-left}
       - {type: narration, text: "All of them were going to die in the same war, in the same places, unless somebody stopped it.", pos: below}
-  - id: p63
+  - id: p64
     frame: inset
     location: inn_room
     characters: [wren]
@@ -763,7 +760,7 @@ panels:
       - {type: narration, text: "And nobody knew that but me.", pos: below}
 
   # ---- The Kindling Rite ----
-  - id: p64
+  - id: p65
     frame: wide
     scene_break: true
     location: ashgrove_chapel
@@ -778,7 +775,7 @@ panels:
       - {type: narration, text: "Every child in the kingdom is tested in the year they turn six.", pos: top-left}
       - {type: narration, text: "The Kindling Rite was held in the chapel at Ashgrove, because we were a noble house,", pos: bottom-right}
       - {type: narration, text: "even a poor one, and the Church came to us.", pos: below-right}
-  - id: p65
+  - id: p66
     frame: inset
     overlap: 0.15
     location: ashgrove_chapel
@@ -791,7 +788,7 @@ panels:
     text:
       - {type: narration, text: "Three years earlier Maribel had made the stone glow a clear, steady gold. \"Third Grade.\"", pos: top-left}
       - {type: narration, text: "Father had smiled. It was the last time I'd seen him smile like that.", pos: below}
-  - id: p66
+  - id: p67
     frame: full
     location: ashgrove_chapel
     props: [resonance_stone]
@@ -802,7 +799,7 @@ panels:
     lighting: soft gold window light
     text:
       - {type: speech, speaker: acolyte, text: "Hold it in both hands, my lady. Breathe. Don't be afraid. It only listens.", pos: top-left, to: [0.3, 0.3]}
-  - id: p67
+  - id: p68
     frame: inset
     location: ashgrove_chapel
     props: [resonance_stone]
@@ -813,7 +810,7 @@ panels:
     lighting: weak amber glow, faded memory tones
     text:
       - {type: narration, text: "Cassian had made it glow a weak, ordinary amber. Fifth Grade. A smith's son, the examiner had said, would make a decent sergeant.", pos: below}
-  - id: p68
+  - id: p69
     frame: full
     location: ashgrove_chapel
     props: [resonance_stone]
@@ -824,7 +821,7 @@ panels:
     text:
       - {type: narration, text: "I put my hands on it. It was cold.", pos: top-left}
       - {type: narration, text: "I breathed.", pos: bottom-right}
-  - id: p69
+  - id: p70
     frame: bleed
     location: void
     style_ref: false
@@ -835,7 +832,7 @@ panels:
     text:
       - {type: narration, text: "And I felt it look for me.", pos: top-left}
       - {type: narration, text: "The stone reached into me the way a hand feels for a latch in a dark room, along the channels, toward the core.", pos: bottom-right}
-  - id: p70
+  - id: p71
     frame: full
     location: void
     style_ref: false
@@ -846,7 +843,7 @@ panels:
     text:
       - {type: narration, text: "It found the core. It found what was wrapped in the heart of it: the shard, slow and hot and patient.", pos: top-left}
       - {type: narration, text: "And it slid straight past.", pos: bottom-right}
-  - id: p71
+  - id: p72
     frame: inset
     overlap: 0.15
     location: void
@@ -858,7 +855,7 @@ panels:
     text:
       - {type: sfx, text: "THUM.", pos: top-right, angle: 4}
       - {type: narration, text: "It was made to hear a human heart, and what was beating in me was something else.", pos: below}
-  - id: p72
+  - id: p73
     frame: full
     location: ashgrove_chapel
     props: [resonance_stone]
@@ -869,7 +866,7 @@ panels:
     text:
       - {type: narration, text: "The stone flickered once. A thin grey light, like a candle at the far end of a hall.", pos: top-left}
       - {type: narration, text: "Then nothing.", pos: bottom-right}
-  - id: p73
+  - id: p74
     frame: full
     location: ashgrove_chapel
     characters: [acolyte]
@@ -879,7 +876,7 @@ panels:
     text:
       - {type: narration, text: "The acolyte's smile stayed exactly where it was, which was how I knew it was bad.", pos: top-left}
       - {type: speech, speaker: acolyte, text: "Ninth Grade. That's... perfectly common, my lady. Many fine ladies are Ninth Grade.", pos: bottom-right, to: [0.5, 0.55]}
-  - id: p74
+  - id: p75
     frame: wide
     location: ashgrove_chapel
     characters: [lady_isolde]
@@ -892,7 +889,7 @@ panels:
     text:
       - {type: sfx, text: "hehe", pos: top-left, angle: -4}
       - {type: narration, text: "Behind me, very quietly, somebody laughed. One of the visiting families. I heard my mother's skirts move as she turned to look at them.", pos: bottom}
-  - id: p75
+  - id: p76
     frame: full
     location: ashgrove_chapel
     characters: [lord_edric]
@@ -904,7 +901,7 @@ panels:
       - {type: narration, text: "I looked at my father. He wasn't angry. I could have stood angry.", pos: top-left}
       - {type: narration, text: "He simply looked at me the way he had on the third day, over the edge of the cradle:", pos: bottom-left}
       - {type: narration, text: "a sum that wouldn't come out right.", pos: bottom-right}
-  - id: p76
+  - id: p77
     frame: wide
     location: ashgrove_chapel
     characters: [lord_edric, steward, wren]
@@ -917,7 +914,7 @@ panels:
       - {type: narration, text: "Then he nodded to the acolyte, and thanked him, and walked out of the chapel to talk to the steward.", pos: top-left}
 
   # ---- Good ----
-  - id: p77
+  - id: p78
     frame: wide
     scene_break: true
     location: nursery
@@ -929,7 +926,7 @@ panels:
     lighting: dim blue moonlight from the window
     text:
       - {type: narration, text: "That night Maribel climbed into my bed with her cold feet.", pos: top-left}
-  - id: p78
+  - id: p79
     frame: full
     location: nursery
     props: [small_bed]
@@ -941,7 +938,7 @@ panels:
     text:
       - {type: speech, speaker: maribel, text: "I don't care what the stupid stone says. I don't.", pos: top-left, to: [0.35, 0.45]}
       - {type: speech, speaker: maribel, text: "You're the cleverest person in this whole house. You ARE.", pos: bottom-left, to: [0.35, 0.5]}
-  - id: p79
+  - id: p80
     frame: half
     location: nursery
     props: [small_bed]
@@ -952,7 +949,7 @@ panels:
     lighting: dim blue moonlight
     text:
       - {type: speech, speaker: wren, text: "I know.", pos: top, to: [0.5, 0.6]}
-  - id: p80
+  - id: p81
     frame: half
     location: nursery
     props: [small_bed]
@@ -963,7 +960,7 @@ panels:
     lighting: dim blue moonlight
     text:
       - {type: sfx, text: "squeeze", pos: top, angle: -6}
-  - id: p81
+  - id: p82
     frame: full
     location: nursery
     props: [small_bed]
@@ -974,7 +971,7 @@ panels:
     lighting: dim blue moonlight, the faint red pulse
     text:
       - {type: narration, text: "I lay there with my sister asleep on my shoulder and the shard beating slowly under my breastbone, and I thought about the stone.", pos: top-left}
-  - id: p82
+  - id: p83
     frame: full
     location: sun_altar
     characters: [luminant_crane]
@@ -986,7 +983,7 @@ panels:
     text:
       - {type: narration, text: "The Church tested every child in the kingdom. The Church decided who was worth training and who was worth watching.", pos: top-left}
       - {type: narration, text: "The Church had stood on the Sun Altar and told ten thousand people that Cassian Vale was a monster.", pos: bottom-right}
-  - id: p83
+  - id: p84
     frame: inset
     overlap: 0.15
     location: nursery
@@ -998,7 +995,7 @@ panels:
     lighting: a thin line of moonlight
     text:
       - {type: narration, text: "And the Church's stone had looked straight into me, and seen nothing.", pos: below}
-  - id: p84
+  - id: p85
     frame: full
     location: nursery
     props: [small_bed]
@@ -1010,7 +1007,7 @@ panels:
     text:
       - {type: narration, text: "Ninth Grade. Nobody watches a Ninth Grade girl. Nobody guards against her. Nobody wonders where she goes at night.", pos: top-left}
       - {type: narration, text: "For the first time in two lives, I smiled in the dark.", pos: bottom-right}
-  - id: p85
+  - id: p86
     frame: bleed
     gap: pause
     location: nursery
