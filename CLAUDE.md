@@ -1,0 +1,36 @@
+# Untitled Rebirth: working notes for Claude
+
+An original dark-fantasy webtoon. The story plan is in `story/`; the comic pipeline is the
+`webtoon-comic` skill in `.claude/skills/` (also rsynced to `~/.claude/skills/`).
+
+## Before writing a new chapter's prose (`comic/source/ch-NN.md`)
+
+1. Read the whole plan: `story/concept.md`, `story/ending-and-arcs.md`, `story/pacing-review.md`
+   and the outline for the current arc (`story/outline-arcN.md`). If the arc has no
+   chapter-by-chapter outline yet, write one first and get Bennet's sign-off.
+2. Reread the previous chapter's prose, and any earlier chapter the outline calls back to, so
+   echoed lines are quoted exactly.
+3. From the callback ledger in `pacing-review.md`, list every plant and payoff that falls in this
+   chapter and every plant whose payoff is coming soon. Each one must appear in the prose.
+4. Check the comic rules in `pacing-review.md`: setup on the page, a ritual where one is planned, a
+   quiet panel before each hit, silent beats, an aftermath chapter after a major peak, and mirror
+   compositions instead of flashbacks. Callbacks are never explained by narration.
+5. Check ages against the timeline (Wren and Rook are 11 years apart; see `ending-and-arcs.md`) and
+   that anyone erased with Cassian doesn't remember him.
+
+## After writing it
+
+- Mark the ledger in `pacing-review.md`: append `(planted ch NN)` or `(paid ch NN)` to each row the
+  chapter delivered. Add any new plant the chapter created, with its intended payoff.
+- If the prose changed the plan (a new character, a moved beat, a different fate), update
+  `ending-and-arcs.md` and the arc outline in the same commit.
+- Tell Bennet which plants and payoffs the chapter carries, and anything derived that he might want
+  to override.
+
+## Decisions that are easy to get wrong
+
+- Brenna is Cassian's **older** sister.
+- Joren is secretly Pell. "Pell" was the name Cassian gave him, and Wren never tells him.
+- Halden never faces a dragon himself.
+- Wren's mole is on her right cheek, the viewer's left.
+- The threshold at the end lies outside space and time. Wren never returns.
