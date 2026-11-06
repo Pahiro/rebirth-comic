@@ -30,6 +30,8 @@ text[] item fields:
   wrap:  line width as a fraction of the panel's lettering width (default 0.40, narration 0.62):
          smaller makes a taller, narrower balloon, larger a wider, flatter one.
   angle: (sfx only) rotation in degrees.  color: (sfx only) fill colour.
+  style: dragon | ember | smoulder | scales: a special-voice balloon (black, with a jagged, charred or
+         scaled edge). Defaults to the speaker's `balloon:` in bible.yaml, so set it there once.
   break: true puts a top/bottom balloon or caption across the panel border.
 
 Panel framing (manhwa layout, composed per scene):
@@ -44,13 +46,14 @@ Panel framing (manhwa layout, composed per scene):
 """
 import argparse
 import math
+import re
 import shutil
 import subprocess
 import sys
 from pathlib import Path
 
 import yaml
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 SS = 3                 # supersampling factor for balloon layers (anti-aliasing)
 STROKE = 3             # balloon outline width at 1x
@@ -61,6 +64,22 @@ MARGIN = 18            # keep balloons this far from the strip edges
 INK = (20, 20, 20, 255)
 PAPER = (255, 255, 255, 255)
 NARRATION_FILL = (255, 247, 220, 255)
+
+# Balloon styles for special voices (a dragon, a god, a radio). Set per item with style:, or per
+# speaker with `balloon: <style>` on the character in bible.yaml. Applies to speech/shout/whisper.
+#   edge:   jagged | charred | scales      fill/border/text: RGBA     glow: outer glow colour or None
+BALLOON_STYLES = {
+    "ember":    {"edge": "jagged",  "fill": (12, 10, 10, 255), "border": (190, 30, 24, 255),
+                 "text": (242, 232, 214, 255), "glow": None, "border_w": 1.4},
+    "smoulder": {"edge": "charred", "fill": (14, 11, 10, 250), "border": (120, 22, 14, 255),
+                 "text": (255, 205, 120, 255), "glow": (255, 96, 20, 210), "border_w": 0.6},
+    "scales":   {"edge": "scales",  "fill": (12, 10, 10, 255), "border": (150, 24, 20, 255),
+                 "text": (242, 232, 214, 255), "glow": None, "border_w": 1.2},
+    # a dragon's voice: charred and glowing when it speaks, jagged teeth when it roars
+    "dragon":   {"edge": "charred", "shout_edge": "jagged", "fill": (14, 11, 10, 250),
+                 "border": (150, 26, 16, 255), "text": (255, 205, 120, 255), "glow": (255, 96, 20, 210),
+                 "border_w": 0.8},
+}
 
 FONT_CANDIDATES = {
     "regular": ["/usr/share/fonts/noto/NotoSans-Regular.ttf",
@@ -120,7 +139,9 @@ class Fonts:
         self._cmaps = {}
 
     def safe(self, text, style):
-        """Swap characters the font can't draw for plain stand-ins instead of tofu boxes."""
+        """Swap characters the font can't draw for plain stand-ins instead of tofu boxes.
+        Markdown emphasis (*word*) from the prose is dropped: lettering is all caps anyway."""
+        text = re.sub(r"\*+([^*]+)\*+", r"\1", text)
         if style not in self._cmaps:
             try:
                 from fontTools.ttLib import TTFont
@@ -221,6 +242,8 @@ class Item:
         if self.target and self.kind != "narration" and self.spec.get("speaker") != "offpanel":
             tail = (self.target[0] - self.cx, self.target[1] - self.cy)
         pad = 20 + (0.45 * min(self.rx, self.ry) if self.kind == "thought" else 0)   # cloud puffs stick out
+        if self.spec.get("style") in BALLOON_STYLES:
+            pad += 26                                                                  # spikes and glow
         ext_x = [-self.w / 2 - pad, self.w / 2 + pad]
         ext_y = [-self.h / 2 - pad, self.h / 2 + pad]
         tip = None
@@ -236,6 +259,13 @@ class Item:
         s = STROKE * SS
         font = fonts.get(self.style, self.fsize, SS)
 
+        style = BALLOON_STYLES.get(self.spec.get("style") or "") if self.kind in ("speech", "shout", "whisper") else None
+        if style:
+            self._styled(layer, ox, oy, s, tip, style)
+            draw_lines(d, self.lines, font, ox, oy, self.lh * SS, fill=style["text"])
+            small = layer.resize((max(1, lw // SS), max(1, lh // SS)), Image.LANCZOS)
+            canvas.alpha_composite(small, (int(self.cx + x0), int(self.cy + y0)))
+            return
         if self.kind == "narration":
             box = (ox - self.w / 2 * SS, oy - self.h / 2 * SS, ox + self.w / 2 * SS, oy + self.h / 2 * SS)
             d.rectangle(box, fill=NARRATION_FILL, outline=INK, width=int(s * 0.8))
@@ -316,6 +346,60 @@ class Item:
                 x, y = ox + tx * f, oy + ty * f
                 r *= SS
                 d.ellipse((x - r, y - r, x + r, y + r), fill=PAPER, outline=INK, width=int(s * 0.8))
+
+    def _outline_pts(self, ox, oy, edge):
+        """Closed outline of a special-voice balloon around (ox, oy), in layer pixels."""
+        import random
+        rng = random.Random(hash(self.spec.get("text", "")) & 0xFFFF)     # stable per line
+        shout = self.kind == "shout"
+        rx, ry = self.rx * SS * (1.06 if shout else 1.0), self.ry * SS * (1.1 if shout else 1.0)
+        pts = []
+        if edge == "jagged":          # sharp irregular teeth; deeper for a shout
+            n = 30 if shout else 24
+            for i in range(n * 2):
+                a = math.pi * i / n + rng.uniform(-0.04, 0.04)
+                k = 1.0 + rng.uniform(0.02, 0.10) if i % 2 == 0 else (0.80 if shout else 0.90) + rng.uniform(-0.02, 0.02)
+                pts.append((ox + rx * k * math.cos(a), oy + ry * k * math.sin(a)))
+        elif edge == "charred":       # ragged, burnt-paper edge
+            n = 90
+            for i in range(n):
+                a = 2 * math.pi * i / n
+                k = 1.0 + 0.035 * math.sin(7 * a + 1.3) + 0.025 * math.sin(13 * a) + rng.uniform(-0.03, 0.03)
+                if shout:
+                    k += 0.08 if i % 6 == 0 else 0
+                pts.append((ox + rx * k * math.cos(a), oy + ry * k * math.sin(a)))
+        else:                         # scales: a ring of pointed scallops, points outward
+            n = 14 if shout else 11
+            for i in range(n):
+                for j in range(8):
+                    f = j / 8
+                    a = 2 * math.pi * (i + f) / n
+                    k = 0.92 + 0.12 * math.sin(math.pi * f) ** 0.6 + (0.06 if f == 0 else 0)
+                    pts.append((ox + rx * k * math.cos(a), oy + ry * k * math.sin(a)))
+        return pts
+
+    def _styled(self, layer, ox, oy, s, tip, st):
+        mask = Image.new("L", layer.size, 0)
+        md = ImageDraw.Draw(mask)
+        edge = st.get("shout_edge", st["edge"]) if self.kind == "shout" else st["edge"]
+        md.polygon(self._outline_pts(ox, oy, edge), fill=255)
+        if tip:
+            poly = self._tail_poly(ox, oy, tip)
+            if edge == "jagged":           # a crooked, lightning-like tail
+                (bx0, by0), (tx, ty), (bx1, by1) = poly
+                mx, my = (bx0 + bx1) / 2, (by0 + by1) / 2
+                kx, ky = mx + (tx - mx) * 0.55 + (ty - my) * 0.12, my + (ty - my) * 0.55 - (tx - mx) * 0.12
+                poly = [(bx0, by0), (kx, ky), (tx, ty), (kx + (bx1 - bx0) * 0.15, ky + (by1 - by0) * 0.15), (bx1, by1)]
+            md.polygon(poly, fill=255)
+        bw = max(3, int(s * st["border_w"])) | 1
+        rim = mask.filter(ImageFilter.MaxFilter(bw * 2 + 1))
+        if st.get("glow"):
+            halo = rim.filter(ImageFilter.MaxFilter(7 * SS | 1)).filter(ImageFilter.GaussianBlur(9 * SS))
+            g = Image.new("RGBA", layer.size, st["glow"])
+            g.putalpha(halo.point(lambda v: int(v * st["glow"][3] / 255)))
+            layer.alpha_composite(g)
+        layer.paste(Image.new("RGBA", layer.size, st["border"]), (0, 0), rim)
+        layer.paste(Image.new("RGBA", layer.size, st["fill"]), (0, 0), mask)
 
     def _render_sfx(self, canvas, fonts):
         font = fonts.get("sfx", self.fsize, SS)
@@ -481,7 +565,20 @@ def place_inner(items, rect, panel, notes):
         last_top = it.rect[1]
 
 
+VOICES = {}     # comic dir -> {character id: balloon style}, from bible.yaml
+
+
+def load_voices(comic):
+    key = str(comic)
+    if key not in VOICES:
+        f = Path(comic) / "bible.yaml"
+        chars = (yaml.safe_load(f.read_text(encoding="utf-8")) or {}).get("characters") or {} if f.exists() else {}
+        VOICES[key] = {cid: c["balloon"] for cid, c in chars.items() if isinstance(c, dict) and c.get("balloon")}
+    return VOICES[key]
+
+
 def layout(comic, part, script, fonts, W):
+    load_voices(comic)
     notes, placed, all_items = [], [], []
     panels = [p for p in script.get("panels") or [] if not p.get("skip")]
     y = 0
@@ -522,6 +619,8 @@ def layout(comic, part, script, fonts, W):
             its = []
             for i, t in enumerate(panel.get("text") or []):
                 inner = t.get("at") or not (t.get("pos") or "").startswith(("above", "below"))
+                if not t.get("style") and t.get("speaker") in VOICES.get(str(comic), {}):
+                    t = {**t, "style": VOICES[str(comic)][t["speaker"]]}
                 it = Item(t, fonts, min(W, w * 1.6) if inner else W)   # balloons fit their panel
                 it.pos = "mid" if t.get("at") else t.get("pos") or default_pos(it, i)
                 its.append(it)

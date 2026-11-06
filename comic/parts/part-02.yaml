@@ -761,7 +761,7 @@ panels:
     action: total darkness with one tiny burning red point of light in the centre
     lighting: pitch black, a single red ember
     text:
-      - {type: speech, speaker: offpanel, text: "Not yet, little king.", pos: mid}
+      - {type: speech, speaker: offpanel, style: dragon, text: "Not yet, little king.", pos: mid}
   - id: p61
     frame: bleed
     scene_break: true

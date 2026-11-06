@@ -64,8 +64,8 @@ panels:
     action: a small figure limps out of drifting smoke behind Cassian, leaning on a spear like a crutch; Cassian half turns his head without stopping
     lighting: smoky grey light, orange glow from below
     text:
-      - {type: speech, speaker: rook, text: "You're limping.", pos: top-left, to: [0.3, 0.45]}
-      - {type: speech, speaker: cassian, text: "You're the one with a broken leg.", pos: top-right, to: [0.72, 0.3]}
+      - {type: speech, speaker: rook, text: "You're limping.", to: [0.222, 0.174], at: [0.212, 0.094]}
+      - {type: speech, speaker: cassian, text: "You're the one with a broken leg.", to: [0.749, 0.234], at: [0.766, 0.334]}
   - id: p07
     frame: full
     location: throat_slope
@@ -74,9 +74,9 @@ panels:
     action: Rook scowls, leaning her weight on her spear, her bent left leg held off the ground, ash in her hair
     lighting: grey smoky light, orange rim light from below
     text:
-      - {type: speech, speaker: rook, text: "It's not *broken*.", pos: top-left, to: [0.45, 0.4]}
-      - {type: speech, speaker: rook, text: "...It's a little bit broken.", pos: mid-right, to: [0.5, 0.42]}
-      - {type: speech, speaker: offpanel, text: "Go back down.", pos: bottom-left}
+      - {type: speech, speaker: rook, text: "It's not *broken*.", pos: top-left, to: [0.316, 0.125]}
+      - {type: speech, speaker: rook, text: "...It's a little bit broken.", pos: mid-right, to: [0.627, 0.407]}
+      - {type: speech, speaker: offpanel, text: "Go back down.", at: [0.203, 0.956]}
   - id: p08
     frame: half
     location: throat_slope
@@ -85,7 +85,7 @@ panels:
     action: Cassian looks down at her, stern and tired
     lighting: grey light, orange underglow
     text:
-      - {type: speech, speaker: cassian, text: "Rook.", pos: top-right, to: [0.5, 0.45]}
+      - {type: speech, speaker: cassian, text: "Rook.", to: [0.709, 0.148], at: [0.881, 0.064]}
   - id: p09
     frame: half
     location: throat_slope
@@ -94,7 +94,7 @@ panels:
     action: Rook glares straight up at him, teeth bared
     lighting: grey light, orange underglow
     text:
-      - {type: shout, speaker: rook, text: "*No.*", pos: top-left, to: [0.5, 0.5]}
+      - {type: shout, speaker: rook, text: "*No.*", pos: top-left, to: [0.33, 0.245]}
   - id: p10
     frame: full
     location: throat_slope
@@ -103,7 +103,7 @@ panels:
     action: Rook plants the butt of her spear in the black glass and glares up, her strange pale eyes wet but furious
     lighting: grey light, orange rim light
     text:
-      - {type: speech, speaker: rook, text: "Everyone's dead, Cassian. Dagny's dead. Pell's dead.", pos: top-left, to: [0.5, 0.4]}
+      - {type: speech, speaker: rook, text: "Everyone's dead, Cassian. Dagny's dead. Pell's dead.", pos: top-left, to: [0.361, 0.188]}
       - {type: speech, speaker: rook, text: "I'm not sitting at the bottom of a mountain waiting to find out if you're dead too.", pos: mid-right, to: [0.5, 0.42]}
   - id: p11
     frame: wide
@@ -125,8 +125,8 @@ panels:
     action: Cassian kneels in the ash in front of Rook, his sword resting point-down beside him, speaking to her face to face
     lighting: grey light, warm sparks drifting between them
     text:
-      - {type: speech, speaker: cassian, text: "Listen to me. Halden's holding the pass with the King's knights.", pos: top-left, to: [0.3, 0.35]}
-      - {type: speech, speaker: cassian, text: "If I don't come back down, you find him. He'll get you home.", pos: top-right, to: [0.32, 0.36]}
+      - {type: speech, speaker: cassian, text: "Listen to me. Halden's holding the pass with the King's knights.", pos: top-left, to: [0.331, 0.222]}
+      - {type: speech, speaker: cassian, text: "If I don't come back down, you find him. He'll get you home.", to: [0.511, 0.455], at: [0.721, 0.572]}
   - id: p13
     frame: inset
     overlap: 0.15
@@ -136,19 +136,19 @@ panels:
     action: Rook's face, her chin trembling, trying to look angry
     lighting: grey light, warm sparks
     text:
-      - {type: speech, speaker: rook, text: "You never told me where home is.", pos: top, to: [0.5, 0.55]}
+      - {type: speech, speaker: rook, text: "You never told me where home is.", to: [0.287, 0.282], at: [0.053, 0.127]}
   - id: p14
     frame: full
     location: throat_slope
     characters: [cassian, rook]
-    pose: {rook: head bowed, her spear resting against her shoulder so only its upper shaft and blade show behind her}
+    pose: {rook: head bowed, her spear resting against her shoulder so only its upper shaft and blade show behind her: null}
     blocking: Cassian on the left, Rook on the right; his big gauntleted hand rests on top of her head
     shot: close two-shot from the chest up, cropped just below Rook's shoulders so none of her arms or hands are in frame
     action: Cassian puts his hand on Rook's head and gently pushes it down so she cannot see his face; his own expression is soft for the first time
     lighting: grey light, warm sparks drifting
     text:
-      - {type: speech, speaker: cassian, text: "Wherever you are, brat.", pos: top-left, to: [0.3, 0.3]}
-      - {type: speech, speaker: cassian, text: "Stay alive. That's an order.", pos: mid-left, to: [0.3, 0.32]}
+      - {type: speech, speaker: cassian, text: "Wherever you are, brat.", pos: top-left, to: [0.25, 0.177]}
+      - {type: speech, speaker: cassian, text: "Stay alive. That's an order.", pos: mid-left, to: [0.284, 0.392]}
   - id: p15
     frame: half
     location: throat_slope
@@ -157,7 +157,7 @@ panels:
     action: Rook's head is bowed under the hand, tears cutting clean lines through the ash on her cheeks
     lighting: grey light
     text:
-      - {type: speech, speaker: rook, text: "You don't give me orders, old man.", pos: top, to: [0.5, 0.6]}
+      - {type: speech, speaker: rook, text: "You don't give me orders, old man.", to: [0.266, 0.367], at: [-0.018, 0.134]}
   - id: p16
     frame: half
     location: throat_slope
@@ -167,7 +167,7 @@ panels:
     action: Cassian stands and walks away up the slope into the smoke, sword in hand
     lighting: orange glow ahead of him
     text:
-      - {type: speech, speaker: cassian, text: "Today I do.", pos: top-right}
+      - {type: speech, speaker: cassian, text: "Today I do.", at: [0.702, 0.088]}
 
   # ── Scene 2: the caldera ─────────────────────────────────────────────────
   - id: p17
@@ -209,8 +209,8 @@ panels:
     action: the dragon's vast horned head rises from the fire lake, molten slag pouring off its jaw like water, looking down at the lone man
     lighting: orange-white glow from the lake below, the dragon's eyes burning gold
     text:
-      - {type: speech, speaker: vharoth, text: "Ah. The little smith. You came alone.", pos: top-right, to: [0.7, 0.35]}
-      - {type: speech, speaker: cassian, text: "Everyone else is dead.", pos: bottom-left, to: [0.2, 0.8]}
+      - {type: speech, speaker: vharoth, text: "Ah. The little smith. You came alone.", pos: top-right, to: [0.712, 0.147]}
+      - {type: speech, speaker: cassian, text: "Everyone else is dead.", pos: bottom-left, to: [0.265, 0.878]}
   - id: p21
     frame: full
     location: throat_caldera

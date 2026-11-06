@@ -23,6 +23,8 @@ const clone = o => JSON.parse(JSON.stringify(o));
 const round = x => Math.round(x * 1000) / 1000;
 
 const TYPES = ['speech', 'thought', 'narration', 'shout', 'whisper', 'sfx'];
+// special-voice balloons from letter.py BALLOON_STYLES; a character's default is `balloon:` in bible.yaml
+const BALLOON_STYLES = ['dragon', 'ember', 'smoulder', 'scales'];
 const POSITIONS = ['top-left', 'top', 'top-right', 'mid-left', 'mid', 'mid-right', 'bottom-left', 'bottom',
   'bottom-right', 'above-left', 'above', 'above-right', 'below-left', 'below', 'below-right'];
 const STORY_KEYS = ['shot', 'action', 'lighting', 'blocking', 'extras'];
@@ -318,7 +320,8 @@ function drawInspector() {
     itemBox = h('div', { class: 'box' },
       h('div', { class: 'row' },
         field('Type', sel(TYPES, t.type, v => setItem(i, 'type', v))),
-        t.type !== 'narration' && t.type !== 'sfx' ? field('Speaker', sel(speakers, t.speaker, v => setItem(i, 'speaker', v), '—')) : null),
+        t.type !== 'narration' && t.type !== 'sfx' ? field('Speaker', sel(speakers, t.speaker, v => setItem(i, 'speaker', v), '—')) : null,
+        ['speech', 'shout', 'whisper'].includes(t.type) ? field('Style', sel(BALLOON_STYLES, t.style || '', v => { if (v) setItem(i, 'style', v); else { delete t.style; afterEdit(); } }, "speaker's default")) : null),
       field('Text', txt(t.text, (v, done) => { t.text = v; if (done) afterEdit(); else { $('#dirty').hidden = !isDirty(); scheduleRender(500); } }, 3, { id: 'it-text' })),
       h('div', { class: 'row' },
         field('Text size', h('div', { class: 'btns', style: 'margin:0' },
