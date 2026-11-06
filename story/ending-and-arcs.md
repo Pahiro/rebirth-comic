@@ -219,7 +219,8 @@ LoRA matters. Later chapters could be leaner, at 40–60 panels like most webtoo
   Wren is chained while Rook (15) is condemned beside her. Everything from the old life is
   repeating, and for once she can do nothing. This time other people save Rook: Joren, the Ninth,
   Maribel and the villagers. The people Wren saved come back for her. It's the payoff of choosing
-  to live as Wren and not as Cassian.
+  to live as Wren and not as Cassian. The price is Dagny, who dies holding the line so they can get
+  out.
 
 ## How Wren gets away, gets sold and gets disowned
 
@@ -397,9 +398,10 @@ Kindling Rite "as a sum that wouldn't come out right".
 - When Wren is disowned (arc 3), Dagny is one of the Iron Company who walk out with her. She becomes
   the Ninth's sergeant, and something like an aunt to Rook (she was Rook's favourite in the old life
   too).
-- **Her fate is open.** Either she lives to dance at Rook's wedding, a second Throat death undone,
-  or she dies holding the line at the Sun Altar rescue (arc 9): the one death from the Throat the new
-  timeline can't take back, this time chosen and not wasted. The darker option fits the series' tone.
+- **She dies in arc 9** (Bennet, 2026-11-06), holding the line at the Sun Altar rescue while the
+  others get Rook and Wren out. It's the one death from the Throat the new timeline can't take back,
+  but this time it's chosen and not wasted. Wren, chained and powerless, watches it happen, the way
+  Cassian watched Rook die on the same stone.
 
 **Identity**
 - The narration's "I" drifts from Cassian to Wren. Key turns: Rusk's death (arc 1), being disowned
@@ -408,7 +410,6 @@ Kindling Rite "as a sum that wouldn't come out right".
 
 ## Still open
 
-- Dagny: does she live to the wedding, or die at the Sun Altar rescue?
 - **Production:** before Joren and Dagny appear, redraw Part 1's p04 (the two bodies on the slope) from
   proper character sheets, so the later panels can mirror it. The current panel gets two things wrong:
   Dagny's braids are intact (the prose burns them off), and Pell lies beside his bow rather than
