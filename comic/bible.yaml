@@ -176,12 +176,18 @@ props:
   pyre:
     sheet: true
     description: >-
-      a round pyre about 3 m across built tight around the base of a white stone pillar: rough split
-      firewood logs, each about 1 m tall, standing upright on end and packed shoulder to shoulder in
-      a solid, unbroken ring with no gaps, the tops cut level so the ring has a flat top exactly at a
-      grown man's hip height; two plain dark iron hoops run round the outside of the ring, one near the
-      top and one near the bottom; dark weathered bark, pale split faces, splashes of black pitch.
-      Never a cone, never leaning logs, never horizontal stacked logs, never a loose heap
+      a round pyre built as a hollow ring around the base of a tall white stone pillar: rough split
+      firewood logs, each about 1 m tall, standing upright on end and packed shoulder to shoulder in a
+      solid, unbroken outer wall with no gaps, the tops cut level so the ring has a flat top exactly at
+      a grown man's hip height. The ring is hollow: between the pillar and the inner face of the logs
+      there is an open gap of bare stone floor about 70 cm wide all the way round, just room for a
+      man to stand with his back against the pillar, and the logs come up to his hips on every side.
+      Exactly two plain dark iron hoops run round the outside of the ring, one near the top and one
+      near the bottom; dark weathered bark, pale split faces, splashes of black pitch. For scale, a
+      plain featureless light-grey wooden artist's mannequin of a tall man stands inside the gap in
+      every view, with its back against the pillar, and the top of the logs is exactly at its hips.
+      Never a cone, never leaning logs, never horizontal stacked logs, never a loose heap, never a
+      solid drum filled to the pillar
   dawn_banners:
     description: >-
       tall white and gold banners on poles, some bearing a gold sunburst and others a gold
@@ -245,7 +251,7 @@ locations:
       dais of white and gold; tall white-and-gold buildings with gold domes surround the square
     layout: >-
       the hundred steps rise on all sides to the round white platform; the white pillar stands
-      exactly in the centre of the platform, ringed by the pyre, a solid ring of upright split logs bound with two iron hoops, its flat top hip-high on a grown man; the canopied dais stands
+      exactly in the centre of the platform, ringed by the pyre: a hollow ring of upright split logs bound with exactly two iron hoops (one near the top, one near the bottom), its flat top hip-high on a grown man, with an open gap of bare floor about 70 cm wide between the logs and the pillar where the condemned man stands; the canopied dais stands
       at the platform's north edge facing the pillar; the crowd fills the square all around the
       base of the steps
     # Top-down plan in metres (x east, y north). The platform is centred on (50, 50).
@@ -255,7 +261,7 @@ locations:
     map:
       size: [100, 100]
       landmarks:
-        pillar: {at: [50, 50], desc: "the white stone pillar at the centre of the platform, with the chained man bound to it"}
+        pillar: {at: [50, 50], desc: "the tall white stone pillar at the centre of the platform, about 5 m high, a full column rising far above the chained man's raised hands, with the chained man bound to it"}
         pyre: {at: [50, 50], size: [4, 4], desc: "the pyre round the foot of the pillar, a solid ring of upright banded logs exactly hip-high on the chained man, hiding his legs"}
         platform: {at: [50, 50], size: [20, 20], desc: "the round white stone platform"}
         dais: {at: [50, 58], size: [6, 3], desc: "the canopied white-and-gold royal dais at the back edge of the platform"}

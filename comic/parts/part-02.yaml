@@ -702,11 +702,12 @@ panels:
     gap: scene
     location: sun_altar
     characters: [cassian]
+    pose: {cassian: 'standing upright with his back pressed against the white stone pillar, both arms raised straight up above his head, the wrists crossed and locked together in one pale grey manacle chained to an iron ring set high in the pillar; his bare feet on the platform floor inside the pyre, a solid ring of upright banded logs that rises exactly to his hips and hides his legs completely, so only his body from the hips up shows above the wood, head bowed'}
     positions: {cassian: pillar}
     camera: {at: square_south, look_at: pillar, lens: normal, height: low}
     extras: 'the roaring crowd, a blur through the heat'
     shot: wide shot from the front of the platform
-    action: the ring of firewood blazes up around the white pillar; flames climb around the chained man as the crowd roars below
+    action: the ring of firewood blazes up around the white pillar; flames climb around the chained man, his arms still chained high above his head against the tall pillar, as the crowd roars below
     lighting: towering orange fire against the morning sky
     props: [church_chains, pyre]
     text:

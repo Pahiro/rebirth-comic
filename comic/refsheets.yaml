@@ -389,3 +389,43 @@ loc:sun_altar:
       pillar stands exactly in the centre of the platform, ringed by waist-high firewood;
       the canopied dais stands at the platform's north edge facing the pillar; the
       crowd fills the square all around the base of the steps
+- version: 2
+  look_hash: 2f8d6a11c4
+  first_needed: 2/p24
+  image: refsheets/loc-sun_altar-v2.png
+  approved: false
+  look:
+    place: a huge city square paved in pale stone, packed with thousands of people;
+      in its centre a tall round platform of white stone at the top of a hundred white
+      steps; a single white stone pillar stands at the centre of the platform; on
+      the platform's far side a canopied wooden dais of white and gold; tall white-and-gold
+      buildings with gold domes surround the square
+    layout: 'the hundred steps rise on all sides to the round white platform; the
+      white pillar stands exactly in the centre of the platform, ringed by the pyre:
+      a hollow ring of upright split logs bound with exactly two iron hoops (one near
+      the top, one near the bottom), its flat top hip-high on a grown man, with an
+      open gap of bare floor about 70 cm wide between the logs and the pillar where
+      the condemned man stands; the canopied dais stands at the platform''s north
+      edge facing the pillar; the crowd fills the square all around the base of the
+      steps'
+prop:pyre:
+- version: 1
+  look_hash: 5792d40320
+  first_needed: 2/p24
+  image: refsheets/prop-pyre-v1.png
+  approved: false
+  look:
+    object: 'a round pyre built as a hollow ring around the base of a tall white stone
+      pillar: rough split firewood logs, each about 1 m tall, standing upright on
+      end and packed shoulder to shoulder in a solid, unbroken outer wall with no
+      gaps, the tops cut level so the ring has a flat top exactly at a grown man''s
+      hip height. The ring is hollow: between the pillar and the inner face of the
+      logs there is an open gap of bare stone floor about 70 cm wide all the way round,
+      just room for a man to stand with his back against the pillar, and the logs
+      come up to his hips on every side. Exactly two plain dark iron hoops run round
+      the outside of the ring, one near the top and one near the bottom; dark weathered
+      bark, pale split faces, splashes of black pitch. For scale, a plain featureless
+      light-grey wooden artist''s mannequin of a tall man stands inside the gap in
+      every view, with its back against the pillar, and the top of the logs is exactly
+      at its hips. Never a cone, never leaning logs, never horizontal stacked logs,
+      never a loose heap, never a solid drum filled to the pillar'
