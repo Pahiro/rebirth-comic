@@ -54,6 +54,9 @@ Scripts are in this skill's `scripts/` directory; run them with `python3` (they 
    - **Hands and arms in contact** (a hand on a head, arms round a spear) are where the generator breaks. When a pose keeps failing, frame the hands out of the shot rather than describing them better.
    - **Some framings come back as multi-panel pages** (a wide aftermath shot, a reaction beat). Re-request them as one tight, single-subject shot with a `pose`.
    - **Sweep the whole scene, not the worst panels.** A rule fixed in the prompts only helps panels drawn after it. After each pull run `scripts/contact.py COMIC PART p24-p59` and look at every panel side by side before choosing what to redraw. Look at the location and prop sheets in the same pass.
+   - **A prop that someone stands in or on needs scale and room in its sheet.** Say where the person goes ("a 70 cm gap of bare floor between the logs and the pillar") and add "a plain featureless grey artist's mannequin" in every view; tell the panels not to draw the mannequin. Without it the pyre came back as a solid drum with nowhere to stand. Pin heights in metres on the map landmark ("about 5 m high") so a pillar doesn't shrink to a stump.
+   - **A held state needs a `pose` in every panel that shows it**, including wide shots. One wide shot without the chained pose had his arms at his sides. Before sending a scene, list the panels where the character has no `pose`.
+   - **Run `check_script.py --write` after a sheet is requested or rejected**, so `refsheets.yaml` records the version. Otherwise an edit to that look reuses the old image file as if it were current. Move a rejected sheet into `refsheets/rejected/` before requesting its replacement.
    - **`--change` attaches the previous attempt**, which anchors its composition. Use it to fix a detail, not to re-stage a shot: for a new camera or blocking use `--note`, and withdraw a stale request with `handoff.py COMIC PART cancel --only r-NNNN`.
 
 ## Workflow
