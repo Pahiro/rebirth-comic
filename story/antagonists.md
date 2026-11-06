@@ -1,4 +1,4 @@
-# Antagonists (DRAFT v0.1)
+# Antagonists (DRAFT v0.2)
 
 **Rule for every villain:** Wren only punishes people she catches in the act, so every antagonist
 needs (a) a crime the reader sees coming, (b) a trap or a moment where they're caught committing it,
@@ -30,7 +30,7 @@ Each antagonist also mirrors something about Wren or her people, so they're more
   in front of a crowd that has finally seen the ledgers from Merrow, Voss and the hatcheries.
 - **Fate.** Wren doesn't kill him. She makes him live to see it: the dragons leave, the hatcheries are
   empty, and the Church's thousand-year purpose ends without it. He's proved right about everything
-  and it saves him nothing. **(Proposal.)**
+  and it saves him nothing.
 
 ### King Osric the Third, the Crown
 *Already in ch 2 and 3: about 60 at the end of the old life, young (about 28) when Wren is born,
@@ -49,7 +49,7 @@ Each antagonist also mirrors something about Wren or her people, so they're more
 - **Caught in the act (arc 9).** He orders Rook's execution himself, from the same canopied dais.
 - **Fate.** The hatcheries are freed and the elixirs stop. Within months, the strength they gave him
   drains away and the years they hid come due. Wren doesn't touch him: his own crime takes it all
-  back. **(Proposal.)**
+  back.
 
 ### Halden Brask, the hero who isn't
 *Already designed: charming, handsome, warm blue eyes, an easy smile.*
@@ -63,7 +63,7 @@ Each antagonist also mirrors something about Wren or her people, so they're more
   in front of the whole crowd.
 - **Fate.** Wren gives him **the coward's brand he gave Joren**, the broken spear on the back of his
   hand, and sends him out into the world with it. He doesn't die. He becomes nothing, which is the
-  one thing he can't survive. **(Proposal.)**
+  one thing he can't survive.
 
 ## Arc antagonists
 
@@ -100,10 +100,8 @@ Each antagonist also mirrors something about Wren or her people, so they're more
   fighter. The Sovereigns are the King's Champion (Holm), the Ardent war-marshal (Venn), and the
   Commander of the Dawn's Lances (still unnamed).
 
-## Decisions needed
-1. The ch 3 acolyte is young Aldous Crane?
-2. Crane's fate: he lives to see the Church's purpose end?
-3. Osric's fate: the elixirs stop, and his own crime takes back what they gave him?
-4. Halden's fate: Joren's brand, and exile?
-5. Roderic's fate: he walks into the accident he arranged for Edric?
-6. Ser Holm kills Dagny?
+## Decisions
+
+All six accepted by Bennet (2026-11-06): the ch 3 acolyte is young Crane, and the fates of Crane,
+Osric, Halden and Roderic stand as written. Holm kills Dagny. **Claude decides the remaining fates
+and details as the arcs are outlined; Bennet adapts them if they don't fit.**

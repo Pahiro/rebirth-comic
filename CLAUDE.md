@@ -33,5 +33,7 @@ An original dark-fantasy webtoon. The story plan is in `story/`; the comic pipel
 - Brenna is Cassian's **older** sister.
 - Joren is secretly Pell. "Pell" was the name Cassian gave him, and Wren never tells him.
 - Halden never faces a dragon himself.
+- The acolyte at Wren's Kindling (ch 3) is young Aldous Crane. Nobody says so until arc 9.
+- Villain fates not yet set are Claude's call when outlining an arc; flag them for Bennet.
 - Wren's mole is on her right cheek, the viewer's left.
 - The threshold at the end lies outside space and time. Wren never returns.
