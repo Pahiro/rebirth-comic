@@ -538,10 +538,10 @@ prop:cradle:
       waist-high on a grown woman
 loc:nursery:
 - version: 1
-  look_hash: 5ed85469fd
+  look_hash: 2a19278cd6
   first_needed: 3/p14
   image: refsheets/loc-nursery-v1.png
-  approved: true
+  approved: false
   look:
     place: 'a children''s nursery in an old, slightly shabby manor house: whitewashed
       walls with faded painted flowers, worn dark floorboards with a round rag rug,
@@ -550,9 +550,10 @@ loc:nursery:
       curtains, toys on a shelf'
     layout: the window is in the far wall and opens onto the roof ledge outside; the
       fireplace is in the left wall with the rocking chair beside it; the door is
-      in the right wall
+      in the right wall. Facing the window, the fireplace is always on the left and
+      the door always on the right, in every view; the room is never mirrored
 - version: 2
-  look_hash: a192aa0370
+  look_hash: 97f72ac20d
   first_needed: 3/p42
   image: refsheets/loc-nursery-v2.png
   approved: false
@@ -564,7 +565,8 @@ loc:nursery:
       curtains, toys on a shelf'
     layout: the window is in the far wall and opens onto the roof ledge outside; the
       fireplace is in the left wall with the rocking chair beside it; the door is
-      in the right wall
+      in the right wall. Facing the window, the fireplace is always on the left and
+      the door always on the right, in every view; the room is never mirrored
     now: the cradle is gone; a small child's bed of dark wood with a white quilt and
       one pillow stands under the window, its head against the far wall, with a little
       bedside stool beside it
@@ -639,7 +641,7 @@ maribel:
   look_hash: 9a508c458a
   first_needed: 3/p23
   image: refsheets/maribel-v4.png
-  approved: false
+  approved: true
   look:
     heritage: northern European-looking, fair skin with cool undertones
     identity: 'Maribel Ashgrove: girl, a soft round face with a determined little
@@ -716,7 +718,7 @@ loc:ashgrove_chapel:
       at the front; the pews stand in rows on both sides of a central aisle; the font
       stands in front of the altar steps, to the left of the aisle
 - version: 2
-  look_hash: ceeaf3913c
+  look_hash: 2a036c7665
   first_needed: 3/p31
   image: refsheets/loc-ashgrove_chapel-v2.png
   approved: false
@@ -729,8 +731,10 @@ loc:ashgrove_chapel:
       crosses and no statues: never a cross or crucifix anywhere, never a statue or
       saint'
     layout: the nave runs straight from the double doors at the back to the altar
-      at the front; the pews stand in rows on both sides of a central aisle; the font
-      stands in front of the altar steps, to the left of the aisle
+      at the front; the pews stand in rows on both sides of a central aisle, every
+      pew facing the altar, so in a view from the altar toward the doors the seats
+      of the pews face the viewer with their backrests on the far side; the font stands
+      in front of the altar steps, to the left of the aisle
 wren:
 - version: 1
   look_hash: 15fce0f290

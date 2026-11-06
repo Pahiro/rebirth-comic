@@ -551,9 +551,10 @@ def prop_sheet_prompt(bible, look, prev, style_ref):
 LOCATION_LAYOUT = (
     "Environment reference sheet of ONE location with no people or animals in it, on a single "
     "page: three views of the same place, separated by clear gutters: a wide establishing view, "
-    "the reverse angle from the opposite side, and a closer view of its most important feature. "
-    "No floor plan, no diagrams. Every structure, window, door and piece of furniture is identical "
-    "and in the same position in every view")
+    "a second wide view from another spot further to one side, and a closer view of its most "
+    "important feature. No floor plan, no diagrams. Every structure, window, door and piece of "
+    "furniture is identical and in the same position in every view, and keeps the same side: never "
+    "mirror or flip a view, never swap left and right")
 
 
 def location_sheet_prompt(bible, look, prev, style_ref):
