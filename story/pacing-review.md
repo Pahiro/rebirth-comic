@@ -57,7 +57,7 @@ reader recognises it: an echoed line, an object, or a mirrored panel.
 | The crowd cheering the pyre | ch 2 | The crowd at the Sun Altar in arc 9 turns the other way, led by the villagers Joren saved | Mirrored panel, reversed |
 | "Hey, old man." | ch 2 | Rook (13) starts calling Wren "old man" because she "talks like a grizzled sergeant" (arc 8). Wren has to leave the room. | Echoed line |
 | "You told me home was wherever I was." | ch 2 | Wren says the same words to Rook (7) the night they found the Ninth (arc 3). The reader knows where Rook first heard them. | Echoed line |
-| "Don't look away. Okay?" … "the only order I ever obeyed" | ch 2, ch 3 | **(new)** At the seal, Rook says it to Wren (arc 10). The last narration of the series: Wren watching Rook's wedding from the threshold, never looking away, "the only order I ever obeyed". | Echoed line; bookend |
+| "Don't look away. Okay?" … "the only order I ever obeyed" | ch 2, ch 3 | **(new)** At the seal, Rook says it to Wren (arc 10). The last narration of the series: Wren watching Rook's wedding from outside space and time, never looking away, "the only order I ever obeyed". | Echoed line; bookend |
 | Edric looks at her "like a bill", "a sum that wouldn't come out right" | ch 3 | "If you had been a son…" / "I was." (arc 9) | Echoed line |
 | Wren watches Cassian's family at Ember Cross; they can't know her | ch 3 | **(new)** The epilogue mirrors it exactly: Wren watching Rook's family, who can't see her | Mirrored panel; bookend |
 | Brenna would name her eldest son after Cassian | ch 3 | Rook names her daughter Wren (epilogue). And **(new)** Brenna, now grown, forges Wren's sword at the Ember Cross smithy without knowing whose it is (arc 2) | Parallel |

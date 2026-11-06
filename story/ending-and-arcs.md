@@ -7,8 +7,8 @@ A proposal to argue with. The target is about 150 chapters in three seasons, wit
 
 - **The Warden ending** (Bennet, 2026-11-06). The hero gives up her own happiness for the people she
   loves: a dark, sad choice made for good reasons.
-- **No way back.** The seal doesn't let her visit. At Rook's wedding she watches from the threshold
-  and no one sees her. (Change this if a final meeting is wanted.)
+- **No way back.** The threshold lies **outside space and time**, beyond the world she can never be
+  part of again. She can't visit, and no one can see her. She watches Rook's wedding from out there.
 - **Halden makes the same choice twice.** He climbs by sacrificing other people. He is never the
   hero who faces the dragons: he knows his limits and would rather throw others into the fire than
   jump in himself. He takes the credit for what their deaths win.
@@ -20,7 +20,7 @@ A proposal to argue with. The target is about 150 chapters in three seasons, wit
   - **Old Tam dies in arc 2, on schedule,** despite everything Wren knows. Knowing the future doesn't
     give her control over it. Rook's Kindling Rite is arc 2's tender peak.
   - **"Don't look away" is the series' last line.** Rook says it to Wren at the seal. The final
-    narration is Wren watching Rook's wedding from the threshold: "It was the last order she ever
+    narration is Wren watching Rook's wedding from outside space and time: "It was the last order she ever
     gave me, and the only one I ever obeyed."
   - **Brenna**, Cassian's sister, forges Wren's sword at the Ember Cross smithy without knowing
     whose it is (arc 2). Wren writes to her anonymously every winter of the war, and is never late.
@@ -49,8 +49,22 @@ threshold**, a god in power but not a ruler, belonging to neither world. Her las
 the time-thread inside Auren's heart, so **there will be no more regressions**, ever. This life
 counts. Rook's last words to her at the seal are the ones Rook said on the Sun Altar in the old
 life: "Hey, old man. Don't look away. Okay?" The epilogue jumps ten years: Rook marries, and her
-first daughter is named Wren. Wren watches from the threshold and is not seen. The final narration:
+first daughter is named Wren. Wren watches it from the threshold, which lies outside space and
+time, outside the world she can never be part of again. She is not seen. The final narration:
 "It was the last order she ever gave me, and the only one I ever obeyed."
+
+### How the last pages look
+- **The threshold** is outside the world: no ground, no horizon, no up. Wren, half-Elder, stands in
+  a dark scattered with the faint drifting afterimages that Auren left behind. The world is in
+  front of her, small and bright and complete, like a lit window seen from a winter night.
+- **The wedding is drawn in full colour and warmth**, inside that window. The threshold around it is
+  cold and nearly colourless. The longer the scroll stays on the wedding, the larger the window
+  grows, until the last full panel is only the wedding, as if she has leaned in as close as she can.
+- **The mirror of chapter 3:** at Ember Cross she watched Cassian's family from a lane, close enough
+  to touch, and they couldn't know her. Here she's further away than any distance, and they can't
+  see her at all.
+- **The last panel** pulls back to the threshold: Wren small against the dark, still facing the
+  light, not looking away.
 
 ## The Seven Elders
 
