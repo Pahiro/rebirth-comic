@@ -247,7 +247,7 @@ locations:
       size: [100, 100]
       landmarks:
         pillar: {at: [50, 50], desc: "the white stone pillar at the centre of the platform, with the chained man bound to it"}
-        pyre: {at: [50, 50], size: [4, 4], desc: "the waist-high ring of stacked firewood around the pillar"}
+        pyre: {at: [50, 50], size: [4, 4], desc: "the solid ring of stacked firewood around the pillar, exactly hip-high on the chained man, hiding his legs"}
         platform: {at: [50, 50], size: [20, 20], desc: "the round white stone platform"}
         dais: {at: [50, 58], size: [6, 3], desc: "the canopied white-and-gold royal dais at the back edge of the platform"}
         main_stair: {at: [50, 33], size: [10, 14], desc: "the wide main flight of white steps running down from the platform to the crowd"}
