@@ -387,12 +387,33 @@ Kindling Rite "as a sum that wouldn't come out right".
     Joren about 35.
 - Epilogue: her wedding, and a daughter named Wren.
 
+**Dagny, the other body on the slope**
+- In chapter 1 she lies a few strides from Pell, "her axe still in her fist, her braids burned down to
+  the scalp". Unlike Pell, she joined the Iron Company before Cassian did, so **she's already there in
+  this timeline** when Wren rides with Gage as "Ash" (arc 2).
+- She's a big, loud, red-braided axewoman, and alive. Wren knows her instantly and has to act as if
+  they've never met. Dagny is the first to say out loud that "Ash" is a girl, and the first to decide
+  she doesn't care.
+- When Wren is disowned (arc 3), Dagny is one of the Iron Company who walk out with her. She becomes
+  the Ninth's sergeant, and something like an aunt to Rook (she was Rook's favourite in the old life
+  too).
+- **Her fate is open.** Either she lives to dance at Rook's wedding, a second Throat death undone,
+  or she dies holding the line at the Sun Altar rescue (arc 9): the one death from the Throat the new
+  timeline can't take back, this time chosen and not wasted. The darker option fits the series' tone.
+
 **Identity**
 - The narration's "I" drifts from Cassian to Wren. Key turns: Rusk's death (arc 1), being disowned
   (arc 3), Hesk's story (arc 6) and Rook stopping her (arc 7). The final line echoes chapter 1: "A
   heart for a heart."
 
 ## Still open
+
+- Dagny: does she live to the wedding, or die at the Sun Altar rescue?
+- **Production:** before Joren and Dagny appear, redraw Part 1's p04 (the two bodies on the slope) from
+  proper character sheets, so the later panels can mirror it. The current panel gets two things wrong:
+  Dagny's braids are intact (the prose burns them off), and Pell lies beside his bow rather than
+  curled around it. Both need bible entries as they were at the Throat (Pell about 24, Dagny about
+  35); their younger, living looks come from the same sheets.
 
 - Joren (Pell) needs an adult look and a bible entry when he first appears (arc 5). Part 1 only shows him
   dead from a distance, so we're free to design him.
