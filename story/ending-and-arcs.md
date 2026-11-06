@@ -417,6 +417,32 @@ Kindling Rite "as a sum that wouldn't come out right".
     Joren about 35.
 - Epilogue: her wedding, and a daughter named Wren.
 
+**The Vale family (Cassian's parents and Brenna)**
+- **What's canon (ch 1, ch 3).** Cassian forged his sword at his father's smithy at 19. Brenna is
+  three years older than him. She married a miller, had four sons, named the eldest after him, and
+  wrote to him every winter of the war, and he "never once wrote back in time". His mother wanted
+  "a boy to take the forge".
+- **The old timeline.** Ember Cross lay on Vharoth's path in the Ashfall's first year. The smithy
+  burned with his parents in it while Cassian (21) was far away with the Iron Company: four years
+  before he found Rook. Brenna survived because she'd married into a mill two valleys over. Her
+  letters were the only home he had left, and he always answered too late. The last one arrived
+  the winter before the Throat, and he never answered it at all. In chapter 2 she was in the crowd
+  at the Sun Altar, or she wasn't. He never found out, and neither do we.
+- **The new timeline (ch 10–11).** Wren knows the date. Before the Ashfall, she gets the Vales out
+  without them ever knowing why: a stranger's generous offer for the smithy's stock and a contract
+  in a town to the south, arranged through her fence. They take it grumbling. The smithy burns
+  empty. They'll never know who saved them, and it's the first time a Cassian ghost is saved
+  without costing Wren her own people. (Rusk is the one who pays, in a different way, the same
+  night.)
+- **Brenna takes the forge.** With no son, Brenna becomes the smith herself, against everyone's
+  advice: a daughter doing a son's work, like Wren. She rebuilds the Ember Cross smithy after the
+  war's first year. In arc 2 she forges Wren's sword without knowing whose it is, the same plain
+  soldier's longsword Cassian forged at 19. Wren writes to her anonymously every winter after,
+  and is never late.
+- **Brenna in the ending.** She's one of the few people outside the Ninth whom Wren lets herself
+  see in arc 10's last ordinary day, as a customer collecting a repaired blade. Brenna says,
+  "Funny, you remind me of someone," and can't think who. There is no one.
+
 **Dagny, the other body on the slope**
 - In chapter 1 she lies a few strides from Pell, "her axe still in her fist, her braids burned down to
   the scalp". Unlike Pell, she joined the Iron Company before Cassian did, so **she's already there in

@@ -20,13 +20,13 @@ panels:
     overlap: 0.15
     location: birth_chamber
     characters: [baby_wren]
-    pose: {baby_wren: held in her mother's arms, only the baby's face and swaddling in frame}
+    pose: {baby_wren: held in her mother's arms, only the baby's face and swaddling in frame: null}
     shot: extreme close-up of the newborn's face
     action: the newborn baby frowns up out of the swaddling with a furious, offended scowl, far too grown-up an expression for a baby
     lighting: warm candlelight
     text:
       - {type: narration, text: "I didn't get a say in it.", pos: top-left}
-      - {type: narration, text: "I had been alive for an hour, and I had spent all of it screaming a name nobody understood.", pos: bottom}
+      - {type: narration, text: "I had been alive for an hour, and I had spent all of it screaming a name nobody understood.", wrap: 0.657, at: [0.198, 0.911]}
   - id: p03
     frame: half
     location: birth_chamber
@@ -643,7 +643,7 @@ panels:
     action: the thin gap-toothed girl laughs as she runs, plait flying
     lighting: golden autumn light
     text:
-      - {type: narration, text: "Brenna. My little sister. She would grow up to marry a miller and have four sons and name the eldest after me,", pos: top-left}
+      - {type: narration, text: "Brenna. My big sister. She would grow up to marry a miller and have four sons and name the eldest after me,", pos: top-left}
       - {type: narration, text: "and she would write to me every winter of the war, and I would never once write back in time.", pos: below}
   - id: p55
     frame: full

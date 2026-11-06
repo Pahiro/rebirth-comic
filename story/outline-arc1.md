@@ -77,7 +77,9 @@ Arc 1 is chapters 1–12 of Season 1 (see `ending-and-arcs.md`). Chapters 1–3 
     ghost in the slums. Merrow's ruin ends Maribel's betrothal.
 11. **Ashfall.** Vharoth's first attack: the war begins, a year early in places, because the world is
     already different. News comes that the Iron Company is cut off at the place where, in the old
-    life, Captain Gage died. Ashgrove is on the dragon's path too. Wren chooses: she rides for Gage
+    life, Captain Gage died. Ashgrove is on the dragon's path too, and so is Ember Cross, where Cassian's parents died in
+    the old life. She has already got the Vales out, weeks earlier, through her fence, and they never
+    know why. Wren chooses: she rides for Gage
     and leaves Rusk to hold the estate. She reaches the Iron Company and saves Gage, a grizzled
     sellsword who has no idea who she is.
 12. **The Gate.** She rides home through the ash and finds the Ashgrove gate held, and Rusk dead in
