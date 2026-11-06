@@ -434,7 +434,7 @@ lady_isolde:
   look_hash: aa2a3f3c7d
   first_needed: 3/p01
   image: refsheets/lady_isolde-v1.png
-  approved: false
+  approved: true
   look:
     heritage: northern European-looking, fair skin with cool undertones
     identity: 'Lady Isolde Ashgrove: woman, 30, slender and elegant, oval face, high
@@ -445,7 +445,7 @@ lady_isolde:
   look_hash: ef75356a23
   first_needed: 3/p31
   image: refsheets/lady_isolde-v2.png
-  approved: false
+  approved: true
   look:
     heritage: northern European-looking, fair skin with cool undertones
     identity: 'Lady Isolde Ashgrove: woman, 30, slender and elegant, oval face, high
@@ -463,7 +463,7 @@ baby_wren:
   look_hash: c0f6b5d89b
   first_needed: 3/p01
   image: refsheets/baby_wren-v1.png
-  approved: false
+  approved: true
   look:
     heritage: northern European-looking, fair skin with cool undertones
     identity: 'baby Wren: a newborn baby girl, tiny and round-cheeked, red-faced,
@@ -481,7 +481,7 @@ loc:birth_chamber:
   look_hash: 658f7622fc
   first_needed: 3/p01
   image: refsheets/loc-birth_chamber-v1.png
-  approved: false
+  approved: true
   look:
     place: 'a noblewoman''s bedchamber in an old manor house: a large curtained four-poster
       bed with white linen, dark wood panelling, a stone fireplace with a low fire,
@@ -495,7 +495,7 @@ nurse:
   look_hash: e041ad589a
   first_needed: 3/p05
   image: refsheets/nurse-v1.png
-  approved: false
+  approved: true
   look:
     heritage: northern European-looking, fair skin with pink cheeks
     identity: 'the nurse: woman, about 28, plump and soft, a broad freckled face,
@@ -510,7 +510,7 @@ lord_edric:
   look_hash: 0807884c15
   first_needed: 3/p08
   image: refsheets/lord_edric-v1.png
-  approved: false
+  approved: true
   look:
     heritage: northern European-looking, fair skin with cool undertones
     identity: 'Lord Edric Ashgrove: man, about 36, tall (188 cm) and lean, a long
@@ -531,7 +531,7 @@ prop:cradle:
   look_hash: 9b6530e0f0
   first_needed: 3/p08
   image: refsheets/prop-cradle-v1.png
-  approved: false
+  approved: true
   look:
     object: a baby's cradle of dark polished oak on two curved rockers, a carved hood
       at the head end with a small carved wren on its crest, white linen bedding inside,
@@ -541,6 +541,20 @@ loc:nursery:
   look_hash: 5ed85469fd
   first_needed: 3/p14
   image: refsheets/loc-nursery-v1.png
+  approved: true
+  look:
+    place: 'a children''s nursery in an old, slightly shabby manor house: whitewashed
+      walls with faded painted flowers, worn dark floorboards with a round rag rug,
+      a small stone fireplace with a brass fireguard, a low wooden stool, a rocking
+      chair with a patched cushion, a tall narrow mullioned window with faded blue
+      curtains, toys on a shelf'
+    layout: the window is in the far wall and opens onto the roof ledge outside; the
+      fireplace is in the left wall with the rocking chair beside it; the door is
+      in the right wall
+- version: 2
+  look_hash: a192aa0370
+  first_needed: 3/p42
+  image: refsheets/loc-nursery-v2.png
   approved: false
   look:
     place: 'a children''s nursery in an old, slightly shabby manor house: whitewashed
@@ -551,12 +565,15 @@ loc:nursery:
     layout: the window is in the far wall and opens onto the roof ledge outside; the
       fireplace is in the left wall with the rocking chair beside it; the door is
       in the right wall
+    now: the cradle is gone; a small child's bed of dark wood with a white quilt and
+      one pillow stands under the window, its head against the far wall, with a little
+      bedside stool beside it
 chaplain:
 - version: 1
   look_hash: ad3493b46d
   first_needed: 3/p20
   image: refsheets/chaplain-v1.png
-  approved: false
+  approved: true
   look:
     heritage: northern European-looking, pale papery skin
     identity: 'the chaplain: man, about 70, small and frail with a stoop, a gentle
@@ -618,12 +635,68 @@ maribel:
     hair: thick, wavy dark chestnut-brown hair to the shoulders, tied in two short
       bunches with dark-green ribbons
     age: about 8 years old
+- version: 4
+  look_hash: 9a508c458a
+  first_needed: 3/p23
+  image: refsheets/maribel-v4.png
+  approved: false
+  look:
+    heritage: northern European-looking, fair skin with cool undertones
+    identity: 'Maribel Ashgrove: girl, a soft round face with a determined little
+      chin, large serious grey eyes under straight dark brows, a dusting of freckles
+      across the nose, rosy cheeks'
+    outfit:
+      base: a dark-green wool pinafore dress over a cream linen blouse with puffed
+        short sleeves, white knee socks, scuffed brown leather shoes
+      back: the dark-green pinafore's crossed straps over the cream blouse
+    hair: thick, wavy dark chestnut-brown hair to the shoulders, tied in two short
+      bunches with dark-green ribbons
+    age: a toddler of about 3 years old, short and chubby, with a round baby face,
+      plump cheeks and short little arms and legs
+- version: 5
+  look_hash: bc77d18303
+  first_needed: 3/p43
+  image: refsheets/maribel-v5.png
+  approved: false
+  look:
+    heritage: northern European-looking, fair skin with cool undertones
+    identity: 'Maribel Ashgrove: girl, a soft round face with a determined little
+      chin, large serious grey eyes under straight dark brows, a dusting of freckles
+      across the nose, rosy cheeks'
+    outfit:
+      base: a plain long-sleeved cream flannel nightdress to the ankles, bare feet
+      back: plain back of the cream nightdress
+    hair: thick, wavy dark chestnut-brown hair to the shoulders, tied in two short
+      bunches with dark-green ribbons
+    age: 'about 8 or 9 years old, clearly older than her 5-year-old sister: taller
+      and longer-limbed, a head taller than her, with a slimmer face that has lost
+      its baby roundness'
+- version: 6
+  look_hash: d24581a6de
+  first_needed: 3/p45
+  image: refsheets/maribel-v6.png
+  approved: false
+  look:
+    heritage: northern European-looking, fair skin with cool undertones
+    identity: 'Maribel Ashgrove: girl, a soft round face with a determined little
+      chin, large serious grey eyes under straight dark brows, a dusting of freckles
+      across the nose, rosy cheeks'
+    outfit:
+      base: a matching good double-breasted wool coat of deep royal blue, knee-length,
+        with brass buttons and a small round collar, white knee socks, brown leather
+        shoes
+      back: plain back of the royal-blue coat with a half belt
+    hair: thick, wavy dark chestnut-brown hair to the shoulders, tied in two short
+      bunches with dark-green ribbons
+    age: 'about 8 or 9 years old, clearly older than her 5-year-old sister: taller
+      and longer-limbed, a head taller than her, with a slimmer face that has lost
+      its baby roundness'
 prop:captain:
 - version: 1
   look_hash: fa109ea4c6
   first_needed: 3/p28
   image: refsheets/prop-captain-v1.png
-  approved: false
+  approved: true
   look:
     object: a child's toy horse carved from pale wood about 20 cm long, standing on
       four straight legs, a painted black mane and tail worn half away, a tiny red
@@ -642,12 +715,28 @@ loc:ashgrove_chapel:
     layout: the nave runs straight from the double doors at the back to the altar
       at the front; the pews stand in rows on both sides of a central aisle; the font
       stands in front of the altar steps, to the left of the aisle
+- version: 2
+  look_hash: ceeaf3913c
+  first_needed: 3/p31
+  image: refsheets/loc-ashgrove_chapel-v2.png
+  approved: false
+  look:
+    place: 'a small private chapel of pale grey stone in an old manor: a single narrow
+      nave, a low ribbed vaulted ceiling, rows of dark wooden pews, a plain stone
+      altar under a round window of gold-and-white glass shaped like an eight-spoked
+      sun wheel, a large gold eight-spoked sun wheel standing on the altar, a waist-high
+      round stone font, tall candles on iron stands. The Church of the Dawn has no
+      crosses and no statues: never a cross or crucifix anywhere, never a statue or
+      saint'
+    layout: the nave runs straight from the double doors at the back to the altar
+      at the front; the pews stand in rows on both sides of a central aisle; the font
+      stands in front of the altar steps, to the left of the aisle
 wren:
 - version: 1
   look_hash: 15fce0f290
   first_needed: 3/p39
   image: refsheets/wren-v1.png
-  approved: false
+  approved: true
   look:
     heritage: northern European-looking, fair skin with cool undertones
     identity: 'Wren Ashgrove: girl, small and slight for her age, a soft round face
@@ -665,7 +754,7 @@ wren:
   look_hash: 4f1a72f349
   first_needed: 3/p45
   image: refsheets/wren-v2.png
-  approved: false
+  approved: true
   look:
     heritage: northern European-looking, fair skin with cool undertones
     identity: 'Wren Ashgrove: girl, small and slight for her age, a soft round face
@@ -684,7 +773,7 @@ wren:
   look_hash: ec1f8f3e15
   first_needed: 3/p64
   image: refsheets/wren-v3.png
-  approved: false
+  approved: true
   look:
     heritage: northern European-looking, fair skin with cool undertones
     identity: 'Wren Ashgrove: girl, small and slight for her age, a soft round face
@@ -705,7 +794,7 @@ loc:ashgrove_manor:
   look_hash: 56bd2fc326
   first_needed: 3/p39
   image: refsheets/loc-ashgrove_manor-v1.png
-  approved: false
+  approved: true
   look:
     place: 'an old grey-stone manor house in the northern countryside, a little neglected:
       steep slate roofs with missing tiles, tall chimneys, ivy over the walls, a narrow
@@ -720,7 +809,7 @@ loc:kiln_lane:
   look_hash: 08f7ecae2b
   first_needed: 3/p50
   image: refsheets/loc-kiln_lane-v1.png
-  approved: false
+  approved: true
   look:
     place: 'a narrow cobbled lane running downhill out of a small town, between low
       stone cottages, to a village smithy at its bottom beside a shallow stream: a
@@ -736,7 +825,7 @@ vale_mother:
   look_hash: 24e5d8c20e
   first_needed: 3/p53
   image: refsheets/vale_mother-v1.png
-  approved: false
+  approved: true
   look:
     heritage: northern European-looking, fair skin
     identity: 'the smith''s wife: woman, about 33, sturdy and warm, a broad open face
@@ -751,7 +840,7 @@ acolyte:
   look_hash: da3a2f4888
   first_needed: 3/p64
   image: refsheets/acolyte-v1.png
-  approved: false
+  approved: true
   look:
     heritage: southern European-looking, olive skin
     identity: 'the acolyte: young man, about 20, slim, a smooth clean-shaven earnest
@@ -767,7 +856,7 @@ prop:resonance_stone:
   look_hash: 807db44430
   first_needed: 3/p64
   image: refsheets/prop-resonance_stone-v1.png
-  approved: false
+  approved: true
   look:
     object: 'the resonance stone: a smooth egg of cloudy pale-grey crystal the size
       of a man''s fist, without facets or markings, resting on a small square cushion

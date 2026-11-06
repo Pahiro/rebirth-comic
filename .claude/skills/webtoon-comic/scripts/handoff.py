@@ -128,6 +128,8 @@ def cmd_sheets(a, comic):
             continue
         if images and img not in images:
             continue
+        if (comic / img).exists() and not a.change and not images:
+            continue    # already drawn (approved or awaiting review): redo it only with --change or --image
         rid = new_id(led)
         prompt = cs.sheet_prompt(bible, e["look"], None, None) + original_note(bible)
         attach = []

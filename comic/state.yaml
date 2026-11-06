@@ -138,7 +138,7 @@ events:
   # ---- Part 3: Ninth Grade. Wren from birth to six; Maribel is three years older. ----
   - at: 3/p01
     set:
-      maribel.age: about 3 years old
+      maribel.age: a toddler of about 3 years old, short and chubby, with a round baby face, plump cheeks and short little arms and legs
     note: Maribel's age while Wren is a baby (she is 3 in the prose; 4 by the first word, same look).
   - at: 3/p08
     set:
@@ -178,7 +178,12 @@ events:
       wren.outfit:
         base: a plain long-sleeved white cotton nightdress to the ankles with a small frilled collar, bare feet
         back: plain back of the white nightdress
-      maribel.age: about 8 years old
+      maribel.age: >-
+        about 8 or 9 years old, clearly older than her 5-year-old sister: taller and longer-limbed, a
+        head taller than her, with a slimmer face that has lost its baby roundness
+      nursery.now: >-
+        the cradle is gone; a small child's bed of dark wood with a white quilt and one pillow stands
+        under the window, its head against the far wall, with a little bedside stool beside it
       maribel.outfit:
         base: a plain long-sleeved cream flannel nightdress to the ankles, bare feet
         back: plain back of the cream nightdress
