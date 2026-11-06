@@ -272,11 +272,13 @@ panels:
     scene_break: true
     location: sun_altar
     characters: [cassian]
-    extras: tens of thousands of people packing the square, more pouring in from the streets
-    blocking: Cassian is a small chained figure at the white pillar on top of the platform, in the centre of the frame
-    shot: extreme wide establishing shot, high angle
-    action: the great square is packed solid around the white stepped platform; at its top a man is chained to the central pillar inside a ring of stacked firewood; leave empty sky at the top of the frame
-    lighting: cold low dawn light, long shadows across the square
+    pose: {cassian: 'standing upright with his back pressed against the white stone pillar, both arms raised straight up above his head, the wrists crossed and locked together in one pale grey manacle chained to an iron ring set high in the pillar; his bare feet on the platform floor inside the waist-high ring of stacked firewood, the wood reaching his hips'}
+    positions: {cassian: pillar}
+    camera: {at: rooftop_east, look_at: pillar, lens: wide, height: high}
+    extras: 'tens of thousands of people packing the square, every face turned up toward the altar'
+    shot: extreme wide establishing shot
+    action: the great square is packed solid around the white stepped platform; at its top a small figure of a man is chained to the central pillar; leave empty sky at the top of the frame
+    lighting: 'cold low dawn light, long shadows across the square'
     props: [church_chains]
     text:
       - {type: narration, text: "I woke to the sound of a crowd."}
@@ -284,8 +286,11 @@ panels:
     frame: full
     location: sun_altar
     characters: [cassian]
+    pose: {cassian: 'standing upright with his back pressed against the white stone pillar, both arms raised straight up above his head, the wrists crossed and locked together in one pale grey manacle chained to an iron ring set high in the pillar; his bare feet on the platform floor inside the waist-high ring of stacked firewood, the wood reaching his hips, straining against the chain'}
+    positions: {cassian: pillar}
+    camera: {at: before_pillar, look_at: pillar, lens: normal, height: eye}
     shot: medium shot
-    action: Cassian hangs by his wrists, chained above his head around the white pillar in pale grey salt-crusted manacles, waist-high firewood stacked around him, straining against the chains
+    action: 'Cassian hangs from the chain at the pillar, straining against the pale grey salt-crusted manacle above his head'
     lighting: cold dawn light from the side
     props: [church_chains]
     text:
@@ -294,20 +299,27 @@ panels:
   - id: p26
     frame: wide
     location: sun_altar
-    characters: []
-    extras: a sea of ordinary faces in the crowd, farmers, tanners, washerwomen, children on their fathers' shoulders, all staring up
-    shot: wide shot from the top of the steps looking down at the crowd
-    action: thousands of upturned faces fill the square below the steps
+    characters: [cassian]
+    facing: {cassian: back}
+    pose: {cassian: 'standing upright with his back pressed against the white stone pillar, both arms raised straight up above his head, the wrists crossed and locked together in one pale grey manacle chained to an iron ring set high in the pillar; his bare feet on the platform floor inside the waist-high ring of stacked firewood, the wood reaching his hips'}
+    positions: {cassian: pillar}
+    camera: {at: over_cassian, look_at: [47, 15], lens: wide, height: high}
+    extras: 'a sea of ordinary faces in the crowd, farmers, tanners, washerwomen, children on their fathers'' shoulders, every one of them staring up at the chained man'
+    shot: 'wide shot over the chained man''s shoulder, down the steps at the crowd'
+    action: 'thousands of upturned faces fill the square below the steps, all looking up toward the camera'
     lighting: cold dawn light
     text:
       - {type: narration, text: "The same faces that had lined the King's Road, throwing paper flowers."}
   - id: p27
     frame: full
     location: sun_altar
-    characters: [luminant_crane, king_osric, halden]
-    blocking: the Luminant stands at the front edge of the platform in the foreground with his arms raised; behind him on the canopied dais, the king sits and Halden stands beside the king's chair
+    characters: [luminant_crane, king_osric, halden, cassian]
+    pose: {cassian: 'standing upright with his back pressed against the white stone pillar, both arms raised straight up above his head, the wrists crossed and locked together in one pale grey manacle chained to an iron ring set high in the pillar; his bare feet on the platform floor inside the waist-high ring of stacked firewood, the wood reaching his hips'}
+    positions: {luminant_crane: [50, 41.5], cassian: pillar, king_osric: dais, halden: [52.5, 58]}
+    camera: {at: [41, 40], look_at: [52, 48], lens: wide, height: eye}
+    blocking: 'the Luminant at the front edge of the platform in the foreground with his arms raised; behind him the chained man at the pillar; beyond that, on the canopied dais, the king sits and Halden stands beside the king''s chair'
     shot: medium-wide shot from the side
-    action: the High Luminant addresses the crowd with raised arms, his white robes blinding in the dawn; on the dais behind, the king watches and Halden stands in a new white-and-gold cloak
+    action: 'the High Luminant addresses the crowd with raised arms, his white robes blinding in the dawn; on the dais behind, the king watches and Halden stands in a new white-and-gold cloak'
     lighting: low dawn sun striking the white robes
     text:
       - {type: shout, speaker: luminant_crane, text: "Citizens of Solmere!", pos: top-left, to: [0.3, 0.4]}
@@ -327,9 +339,12 @@ panels:
     tilt: -3
     location: sun_altar
     characters: [cassian]
-    extras: two young acolytes in plain white robes gripping his shirt
+    pose: {cassian: 'standing upright with his back pressed against the white stone pillar, both arms raised straight up above his head, the wrists crossed and locked together in one pale grey manacle chained to an iron ring set high in the pillar; his bare feet on the platform floor inside the waist-high ring of stacked firewood, the wood reaching his hips'}
+    positions: {cassian: pillar}
+    camera: {at: before_pillar, look_at: pillar, lens: normal, height: eye}
+    extras: 'two young acolytes in plain white robes, one on each side of him, gripping his shirt'
     shot: medium shot
-    action: two acolytes rip Cassian's torn shirt open to the waist as he hangs in the chains
+    action: the two acolytes rip Cassian's torn shirt open to the waist as he hangs from the chain at the pillar
     lighting: cold dawn light
     props: [church_chains]
     text:
@@ -339,16 +354,22 @@ panels:
     gap: pause
     location: sun_altar
     characters: [cassian]
-    shot: close-up of his bare chest
-    action: the dragon-scale mark lies over Cassian's heart, bare to the crowd, glowing red-orange in the dawn light as if alive
-    lighting: low dawn sun, the mark glowing like a coal
+    pose: {cassian: 'standing upright with his back pressed against the white stone pillar, both arms raised straight up above his head, the wrists crossed and locked together in one pale grey manacle chained to an iron ring set high in the pillar; his bare feet on the platform floor inside the waist-high ring of stacked firewood, the wood reaching his hips'}
+    positions: {cassian: pillar}
+    camera: {at: before_pillar, look_at: pillar, lens: tele, height: eye}
+    shot: 'close-up of his bare chest, the white pillar directly behind him'
+    action: 'the dragon-scale mark lies over Cassian''s heart, bare to the crowd, glowing red-orange in the dawn light as if alive; his raised chained arms run up out of the top of the frame'
+    lighting: 'low dawn sun, the mark glowing like a coal'
   - id: p31
     frame: wide
     location: sun_altar
-    characters: []
-    extras: the packed crowd recoiling in one shocked motion, mouths open, mothers pulling children close
-    shot: wide shot of the crowd
-    action: ten thousand people gasp and recoil together
+    characters: [cassian]
+    pose: {cassian: 'standing upright with his back pressed against the white stone pillar, both arms raised straight up above his head, the wrists crossed and locked together in one pale grey manacle chained to an iron ring set high in the pillar; his bare feet on the platform floor inside the waist-high ring of stacked firewood, the wood reaching his hips'}
+    positions: {cassian: pillar}
+    camera: {at: square_west, look_at: pillar, lens: normal, height: low}
+    extras: 'the packed crowd in the foreground recoiling in one shocked motion away from the altar, mouths open, mothers pulling children close, every face toward the altar'
+    shot: wide shot from inside the crowd
+    action: ten thousand people gasp and recoil together; above them on the platform the small chained figure is bound to the pillar
     lighting: cold dawn light
     text:
       - {type: sfx, text: "HHHH-", pos: top, angle: -4}
@@ -365,9 +386,13 @@ panels:
   - id: p33
     frame: full
     location: sun_altar
-    characters: [luminant_crane]
-    extras: the crowd below, shaking fists
-    shot: medium shot from behind the crowd, low angle
+    characters: [luminant_crane, cassian]
+    pose: {cassian: 'standing upright with his back pressed against the white stone pillar, both arms raised straight up above his head, the wrists crossed and locked together in one pale grey manacle chained to an iron ring set high in the pillar; his bare feet on the platform floor inside the waist-high ring of stacked firewood, the wood reaching his hips'}
+    positions: {luminant_crane: [50, 41], cassian: pillar}
+    camera: {at: square_south, look_at: [50, 43], lens: normal, height: low}
+    extras: 'the backs of the crowd''s heads and their raised fists in the foreground, all facing the altar'
+    blocking: the Luminant at the front edge of the platform; behind him the chained man at the pillar
+    shot: 'medium-wide shot from behind the crowd, low angle'
     action: the Luminant spreads his arms wide over the crowd like a preacher at the height of a sermon
     lighting: dawn light behind him
     text:
@@ -377,10 +402,13 @@ panels:
     frame: full
     location: sun_altar
     characters: [cassian]
-    props: [church_chains]
+    pose: {cassian: 'standing upright with his back pressed against the white stone pillar, both arms raised straight up above his head, the wrists crossed and locked together in one pale grey manacle chained to an iron ring set high in the pillar; his bare feet on the platform floor inside the waist-high ring of stacked firewood, the wood reaching his hips, leaning forward as far as the chain lets him'}
+    positions: {cassian: pillar}
+    camera: {at: before_pillar, look_at: pillar, lens: normal, height: eye}
     shot: medium close-up
-    action: Cassian strains against the chains toward the crowd, his voice cracked, desperate
+    action: 'Cassian strains against the chain toward the crowd, his voice cracked, desperate'
     lighting: cold dawn light
+    props: [church_chains]
     text:
       - {type: speech, speaker: cassian, text: "That's a lie. I killed it. I *killed* it. I was there.", pos: top-left, to: [0.5, 0.35]}
       - {type: speech, speaker: cassian, text: "I did it for *you*-", pos: bottom-right, to: [0.5, 0.37]}
@@ -389,8 +417,11 @@ panels:
     overlap: 0.15
     location: sun_altar
     characters: [cassian]
+    pose: {cassian: 'standing upright with his back pressed against the white stone pillar, both arms raised straight up above his head, the wrists crossed and locked together in one pale grey manacle chained to an iron ring set high in the pillar; his bare feet on the platform floor inside the waist-high ring of stacked firewood, the wood reaching his hips'}
+    positions: {cassian: pillar}
+    camera: {at: pillar_left, look_at: pillar, lens: tele, height: eye}
     shot: close-up
-    action: a thrown stone strikes Cassian across the mouth, snapping his head to the side, a spray of blood
+    action: 'a thrown stone strikes Cassian across the mouth, snapping his head to the side against the white pillar, a spray of blood; his chained arms above him'
     lighting: cold dawn light
     text:
       - {type: sfx, text: "THOK", pos: top-right, angle: 8}
@@ -398,10 +429,14 @@ panels:
     frame: wide
     tilt: 4
     location: sun_altar
-    characters: []
-    extras: the crowd gone mad, howling and hurling stones up the steps, faces twisted with hate
-    shot: wide shot of the crowd from the platform
-    action: the whole square howls and hurls stones
+    characters: [cassian]
+    facing: {cassian: back}
+    pose: {cassian: 'standing upright with his back pressed against the white stone pillar, both arms raised straight up above his head, the wrists crossed and locked together in one pale grey manacle chained to an iron ring set high in the pillar; his bare feet on the platform floor inside the waist-high ring of stacked firewood, the wood reaching his hips'}
+    positions: {cassian: pillar}
+    camera: {at: over_cassian, look_at: [47, 15], lens: wide, height: high}
+    extras: 'the crowd gone mad, faces twisted with hate, every one of them facing the altar and hurling stones up the steps toward the camera'
+    shot: 'wide shot over the chained man''s shoulder, down at the crowd'
+    action: the whole square howls; a hail of stones flies up the steps toward the altar
     lighting: cold dawn light
     text:
       - {type: sfx, text: "BURN HIM!", pos: top-left, angle: -6}
@@ -432,9 +467,12 @@ panels:
     frame: full
     location: sun_altar
     characters: [halden, cassian]
-    blocking: Halden stands on the platform on the left, just outside the ring of firewood; Cassian hangs chained at the pillar on the right
+    pose: {cassian: 'standing upright with his back pressed against the white stone pillar, both arms raised straight up above his head, the wrists crossed and locked together in one pale grey manacle chained to an iron ring set high in the pillar; his bare feet on the platform floor inside the waist-high ring of stacked firewood, the wood reaching his hips'}
+    positions: {cassian: pillar, halden: [52.5, 46.5]}
+    camera: {at: [44, 44], look_at: [51, 48], lens: normal, height: eye}
+    blocking: 'Halden stands on the platform just outside the ring of firewood, a step in front of the chained man'
     shot: medium-wide two-shot
-    action: Halden has come down from the dais and stands just outside the woodpile, freshly shaved, looking tired and almost sorry
+    action: 'Halden has come down from the dais and stands just outside the woodpile, freshly shaved, looking tired and almost sorry; Cassian hangs from the chain at the pillar'
     lighting: cold dawn light
     props: [church_chains]
     text:
@@ -453,8 +491,12 @@ panels:
   - id: p41
     frame: full
     location: sun_altar
-    characters: [halden, king_osric]
-    blocking: Halden in the foreground on the right; the king small and watchful on the dais in the left background
+    characters: [halden, king_osric, cassian]
+    facing: {halden: back}
+    pose: {cassian: 'standing upright with his back pressed against the white stone pillar, both arms raised straight up above his head, the wrists crossed and locked together in one pale grey manacle chained to an iron ring set high in the pillar; his bare feet on the platform floor inside the waist-high ring of stacked firewood, the wood reaching his hips', halden: his right arm extended back toward the dais with an open palm; his left hand resting on his sword hilt; exactly two arms}
+    positions: {halden: [53.5, 45.5], cassian: pillar, king_osric: dais}
+    camera: {at: [54.5, 44], look_at: dais, lens: normal, height: eye}
+    blocking: Halden in the foreground seen from behind; the chained man at the pillar in the middle ground; the king small and watchful on the dais beyond
     shot: medium shot over Halden's shoulder toward the dais
     action: Halden gestures back toward the king on the dais
     lighting: cold dawn light
@@ -475,8 +517,10 @@ panels:
     frame: full
     location: sun_altar
     characters: [halden]
-    shot: medium shot
-    action: Halden touches the gold brooch of his new white cloak
+    positions: {halden: [52.5, 46.5]}
+    camera: {at: [50, 48.5], look_at: [52.5, 46.5], lens: normal, height: eye}
+    shot: medium shot from the chained man's point of view
+    action: 'Halden touches the gold brooch of his new white cloak, looking up at the camera'
     lighting: dawn light on the gold
     text:
       - {type: speech, speaker: offpanel, text: "And you?", pos: top-right}
@@ -486,7 +530,10 @@ panels:
     frame: full
     location: sun_altar
     characters: [cassian, halden]
-    blocking: Cassian chained on the left; Halden on the right
+    pose: {cassian: 'standing upright with his back pressed against the white stone pillar, both arms raised straight up above his head, the wrists crossed and locked together in one pale grey manacle chained to an iron ring set high in the pillar; his bare feet on the platform floor inside the waist-high ring of stacked firewood, the wood reaching his hips'}
+    positions: {cassian: pillar, halden: [52.5, 46.5]}
+    camera: {at: [47, 42.5], look_at: [51, 48.5], lens: normal, height: eye}
+    blocking: Cassian chained at the pillar; Halden standing just outside the firewood in front of him
     shot: medium close two-shot
     action: Cassian stares at Halden with cold fury; a flicker of something crosses Halden's face
     lighting: cold dawn light
@@ -498,10 +545,13 @@ panels:
     frame: half
     location: sun_altar
     characters: [cassian]
-    props: [church_chains]
-    shot: close-up
-    action: Cassian, bloody-mouthed, staring
+    pose: {cassian: 'standing upright with his back pressed against the white stone pillar, both arms raised straight up above his head, the wrists crossed and locked together in one pale grey manacle chained to an iron ring set high in the pillar; his bare feet on the platform floor inside the waist-high ring of stacked firewood, the wood reaching his hips'}
+    positions: {cassian: pillar}
+    camera: {at: pillar_left, look_at: pillar, lens: tele, height: eye}
+    shot: 'close-up, the white pillar right behind his head and his chained arms rising above it'
+    action: 'Cassian, bloody-mouthed, staring'
     lighting: cold dawn light
+    props: [church_chains]
     text:
       - {type: speech, speaker: cassian, text: "Was this always the plan?", pos: top, to: [0.5, 0.45]}
   - id: p46
@@ -516,7 +566,9 @@ panels:
     location: sun_altar
     characters: [halden]
     facing: {halden: back}
-    extras: armoured guards at the top of the steps
+    positions: {halden: [52.5, 46.5]}
+    camera: {at: [53.5, 49], look_at: [50, 40], lens: normal, height: eye}
+    extras: four armoured guards waiting at the top of the main stair
     shot: medium shot from behind Halden
     action: Halden turns away and nods to the guards waiting at the top of the steps
     lighting: cold dawn light
@@ -528,9 +580,13 @@ panels:
     frame: tall
     gap: pause
     location: sun_altar
-    characters: [rook]
-    extras: four armoured knights dragging her by chains, holding her like a wild animal
-    shot: low-angle shot up the steps
+    characters: [rook, cassian]
+    pose: {cassian: 'standing upright with his back pressed against the white stone pillar, both arms raised straight up above his head, the wrists crossed and locked together in one pale grey manacle chained to an iron ring set high in the pillar; his bare feet on the platform floor inside the waist-high ring of stacked firewood, the wood reaching his hips', rook: 'being dragged up the steps by the chain on her wrists, limping, head up'}
+    positions: {rook: [50, 37], cassian: pillar}
+    camera: {at: square_south, look_at: [50, 42], lens: normal, height: low}
+    extras: 'four armoured knights dragging her by chains, holding her like a wild animal; the backs of the crowd''s heads at the bottom of the frame'
+    blocking: one straight wide flight of white steps runs from the bottom of the frame up to the platform; Rook and the knights near the top of it; the chained man at the pillar on the platform above them
+    shot: 'low-angle shot from the foot of the main stair, straight up the steps'
     action: four knights drag Rook up the last steps in chains; she is beaten and bloodied but her head is up
     lighting: cold dawn light
     props: [church_chains]
@@ -539,9 +595,15 @@ panels:
   - id: p49
     frame: full
     location: sun_altar
-    characters: [luminant_crane]
-    shot: medium shot
-    action: the Luminant points at the captive girl, crying out to the crowd
+    characters: [luminant_crane, rook, cassian]
+    facing: {cassian: back}
+    pose: {cassian: 'standing upright with his back pressed against the white stone pillar, both arms raised straight up above his head, the wrists crossed and locked together in one pale grey manacle chained to an iron ring set high in the pillar; his bare feet on the platform floor inside the waist-high ring of stacked firewood, the wood reaching his hips', rook: 'forced down onto her knees on the bare white platform floor, facing the chained man, her wrists chained together in front of her, armoured knights gripping her shoulders and the chain; she is not tied to anything'}
+    positions: {cassian: pillar, rook: [50, 45], luminant_crane: [48, 41.5]}
+    camera: {at: on_dais, look_at: [50, 42], lens: normal, height: high}
+    extras: two armoured knights holding Rook; the crowd beyond the platform's edge
+    blocking: 'the chained man''s back at the pillar in the foreground; Rook kneeling a few steps in front of him, facing him; the Luminant beyond her at the platform''s front edge, turned to the crowd'
+    shot: 'medium-wide shot from the dais, past the chained man'
+    action: 'the Luminant points at the kneeling girl, crying out to the crowd'
     lighting: dawn light
     text:
       - {type: shout, speaker: luminant_crane, text: "The *dragon's child!* Found unburnt in the ashes of Lessing!", pos: top-left, to: [0.5, 0.35]}
@@ -551,20 +613,27 @@ panels:
     tilt: -5
     location: sun_altar
     characters: [cassian]
-    props: [church_chains]
+    pose: {cassian: 'standing upright with his back pressed against the white stone pillar, both arms raised straight up above his head, the wrists crossed and locked together in one pale grey manacle chained to an iron ring set high in the pillar; his bare feet on the platform floor inside the waist-high ring of stacked firewood, the wood reaching his hips, thrashing against the chain'}
+    positions: {cassian: pillar}
+    camera: {at: pillar_left, look_at: pillar, lens: normal, height: eye}
     shot: dynamic medium shot
-    action: Cassian throws himself against the chains like an animal, his wrists split and bleeding, roaring
+    action: 'Cassian throws himself against the chain like an animal, his wrists split and bleeding inside the manacle above his head, roaring'
     lighting: cold dawn light
+    props: [church_chains]
     text:
       - {type: shout, speaker: cassian, text: "She's SIXTEEN! Take me! Burn me! Let her *go!*", pos: top-left, to: [0.5, 0.4]}
   - id: p51
     frame: full
     location: sun_altar
-    characters: [rook]
+    characters: [rook, cassian]
+    facing: {cassian: back}
+    pose: {cassian: 'standing upright with his back pressed against the white stone pillar, both arms raised straight up above his head, the wrists crossed and locked together in one pale grey manacle chained to an iron ring set high in the pillar; his bare feet on the platform floor inside the waist-high ring of stacked firewood, the wood reaching his hips', rook: 'forced down onto her knees on the bare white platform floor, facing the chained man, her wrists chained together in front of her, armoured knights gripping her shoulders and the chain; she is not tied to anything'}
+    positions: {rook: [50, 45], cassian: pillar}
+    camera: {at: over_cassian, look_at: [50, 45], lens: normal, height: eye}
     extras: knights' armoured hands gripping her shoulders
-    shot: close-up
-    action: Rook looks across the platform at him, her ruined face very calm
-    lighting: cold dawn light, a little warmth from the rising sun on her face
+    shot: medium close-up of Rook over the chained man's shoulder
+    action: 'Rook looks across the platform at him, her ruined face very calm'
+    lighting: 'cold dawn light, a little warmth from the rising sun on her face'
     props: [church_chains]
     text:
       - {type: speech, speaker: rook, text: "Hey, old man.", pos: top-left, to: [0.5, 0.55]}
@@ -603,11 +672,14 @@ panels:
   - id: p55
     frame: bleed
     location: sun_altar
-    characters: []
-    extras: two black silhouettes on the platform against the rising sun, a kneeling small figure and a tall knight with his sword at the end of a downward arc
-    shot: wide shot from far below the platform, the sun directly behind it
-    action: two dark silhouettes stand against the huge rising sun, the knight's sword finishing its stroke; nothing is shown but outlines
-    lighting: a blinding red-gold sun behind, everything else in black silhouette
+    characters: [cassian, rook, halden]
+    pose: {cassian: 'standing upright with his back pressed against the white stone pillar, both arms raised straight up above his head, the wrists crossed and locked together in one pale grey manacle chained to an iron ring set high in the pillar; his bare feet on the platform floor inside the waist-high ring of stacked firewood, the wood reaching his hips', rook: 'kneeling, head bowed', halden: 'standing beside her, his sword at the end of a downward stroke'}
+    positions: {cassian: pillar, rook: [50, 45], halden: [52.5, 46.5]}
+    camera: {at: sunrise_west, look_at: [50, 47.5], lens: normal, height: low}
+    blocking: 'all three figures are on the platform together: the chained man at the pillar, the kneeling girl a few steps in front of him, the knight beside her'
+    shot: 'wide shot from far below the platform, the sun directly behind it'
+    action: 'three black silhouettes on the platform against the huge rising sun: the man bound to the pillar, the kneeling girl, and the knight finishing his stroke; nothing is shown but outlines'
+    lighting: 'a blinding red-gold sun behind, everything else in black silhouette'
     text:
       - {type: narration, text: "It was quick. He was a good swordsman. That was the worst part.", pos: top-left}
       - {type: narration, text: "I had taught him that cut myself.", pos: bottom-right}
@@ -618,7 +690,9 @@ panels:
     gap: scene
     location: sun_altar
     characters: [cassian]
-    extras: the roaring crowd, a blur through the heat
+    positions: {cassian: pillar}
+    camera: {at: square_south, look_at: pillar, lens: normal, height: low}
+    extras: 'the roaring crowd, a blur through the heat'
     shot: wide shot from the front of the platform
     action: the ring of firewood blazes up around the white pillar; flames climb around the chained man as the crowd roars below
     lighting: towering orange fire against the morning sky
@@ -629,9 +703,12 @@ panels:
     frame: full
     location: sun_altar
     characters: [cassian]
+    pose: {cassian: 'standing upright with his back pressed against the white stone pillar, both arms raised straight up above his head, the wrists crossed and locked together in one pale grey manacle chained to an iron ring set high in the pillar; his bare feet on the platform floor inside the waist-high ring of stacked firewood, the wood reaching his hips, head bowed'}
+    positions: {cassian: pillar}
+    camera: {at: before_pillar, look_at: pillar, lens: normal, height: eye}
     shot: medium close-up through the flames
-    action: Cassian's dark silhouette inside a wall of fire, head bowed, the square beyond a shimmering blur
-    lighting: blinding orange fire, the figure in silhouette
+    action: 'Cassian''s dark silhouette bound to the pillar inside a wall of fire, his chained arms raised above his head, the square beyond a shimmering blur'
+    lighting: 'blinding orange fire, the figure in silhouette'
     text:
       - {type: narration, text: "I should have let the dragon have you all.", pos: top-left}
   - id: p58
@@ -639,9 +716,12 @@ panels:
     overlap: 0.15
     location: sun_altar
     characters: [cassian]
-    shot: extreme close-up of the mark on his chest
-    action: in the middle of the fire, the dragon-scale mark over his heart glows brighter than the flames and begins to beat like a second heart
-    lighting: the red pulse of the mark, the only thing in the fire that is not burning
+    pose: {cassian: 'standing upright with his back pressed against the white stone pillar, both arms raised straight up above his head, the wrists crossed and locked together in one pale grey manacle chained to an iron ring set high in the pillar; his bare feet on the platform floor inside the waist-high ring of stacked firewood, the wood reaching his hips'}
+    positions: {cassian: pillar}
+    camera: {at: before_pillar, look_at: pillar, lens: tele, height: eye}
+    shot: 'extreme close-up of the mark on his chest, the pillar behind him'
+    action: 'in the middle of the fire, the dragon-scale mark over his heart glows brighter than the flames and begins to beat like a second heart'
+    lighting: 'the red pulse of the mark, the only thing in the fire that is not burning'
     text:
       - {type: sfx, text: "THUM.", pos: top-left, angle: -4}
       - {type: sfx, text: "THUM.", pos: bottom-right, angle: 4}
@@ -649,8 +729,11 @@ panels:
     frame: tall
     location: sun_altar
     characters: [cassian]
-    shot: medium shot, the fire all around
-    action: the flames bend inward like grass in the wind and pour into the glowing mark on Cassian's chest in a spiralling vortex, the fire, the light and the dawn all draining into one red point
+    pose: {cassian: 'standing upright with his back pressed against the white stone pillar, both arms raised straight up above his head, the wrists crossed and locked together in one pale grey manacle chained to an iron ring set high in the pillar; his bare feet on the platform floor inside the waist-high ring of stacked firewood, the wood reaching his hips'}
+    positions: {cassian: pillar}
+    camera: {at: stair_top, look_at: pillar, lens: normal, height: eye}
+    shot: 'medium-wide shot, the fire all around'
+    action: 'the flames bend inward like grass in the wind and pour into the glowing mark on the chest of the man chained to the pillar in a spiralling vortex, the fire, the light and the dawn all draining into one red point'
     lighting: a swirling vortex of fire collapsing into a single blazing red point
   - id: p60
     frame: bleed
