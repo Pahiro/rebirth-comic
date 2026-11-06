@@ -58,7 +58,7 @@ reader recognises it: an echoed line, an object, or a mirrored panel.
 | "Hey, old man." | ch 2 | Rook (13) starts calling Wren "old man" because she "talks like a grizzled sergeant" (arc 8). Wren has to leave the room. | Echoed line |
 | "You told me home was wherever I was." | ch 2 | Wren says the same words to Rook (7) the night they found the Ninth (arc 3). The reader knows where Rook first heard them. | Echoed line |
 | "Don't look away. Okay?" … "the only order I ever obeyed" | ch 2, ch 3 | **(new)** At the seal, Rook says it to Wren (arc 10). The last narration of the series: Wren watching Rook's wedding from outside space and time, never looking away, "the only order I ever obeyed". | Echoed line; bookend |
-| Edric looks at her "like a bill", "a sum that wouldn't come out right" | ch 3 | "If you had been a son…" / "I was." (arc 9) | Echoed line |
+| Edric looks at her "like a bill", "a sum that wouldn't come out right" | ch 3; ch 4 ("I'm adding it up", the entail, "I had just never been the sum") | "If you had been a son…" / "I was." (arc 9) | Echoed line |
 | Wren watches Cassian's family at Ember Cross; they can't know her | ch 3 | **(new)** The epilogue mirrors it exactly: Wren watching Rook's family, who can't see her | Mirrored panel; bookend |
 | Brenna would name her eldest son after Cassian | ch 3 | Rook names her daughter Wren (epilogue). And **(new)** Brenna, now grown, forges Wren's sword at the Ember Cross smithy without knowing whose it is (arc 2) | Parallel |
 | Brenna's letters every winter; he never wrote back in time | ch 3 | **(new)** Wren writes to Brenna, anonymously, every winter of the war, and always on time | Parallel |
@@ -70,9 +70,14 @@ reader recognises it: an echoed line, an object, or a mirrored panel.
 
 | Plant | Where | Payoff | How |
 |---|---|---|---|
-| **(new)** Rook's spear has a strip of faded red cloth (it's in the bible) | Wren ties her etiquette-lesson ribbon from ch 4 on Rook's first spear (arc 5) | The reader who remembers ch 1's spear realises where the cloth came from in the old life too | Object |
+| **(new)** Rook's spear has a strip of faded red cloth (it's in the bible) | (planted ch 4) Wren ties her etiquette-lesson ribbon from ch 4 on Rook's first spear (arc 5) | The reader who remembers ch 1's spear realises where the cloth came from in the old life too | Object |
 | **(new)** "The soldier" brings Rook a carved wooden animal on every visit | arc 1–2 visits | When Rook is lost at sea (arc 4), Wren finds the carved animals lined up in Rook's bunk | Ritual and object |
-| **(new)** Rusk's sword lessons start with the same salute | ch 4 onward | Wren gives Rusk's salute over his grave (ch 12), and later teaches it to Rook (arc 5) | Ritual |
+| **(new)** Rusk's sword lessons start with the same salute | ch 4 onward (planted ch 4) | Wren gives Rusk's salute over his grave (ch 12), and later teaches it to Rook (arc 5) | Ritual |
+| Isolde braids Wren's hair every morning, silently, the only time she touches her (planted ch 4) | ch 4 onward | She asks to braid it once more after the truth comes out (arc 10) | Ritual |
+| The Dawnday hymn: "Seven held the world… till the Dawn set them down" (planted ch 4) | ch 4 | Auren explains the seven anchors (arc 10); the reader realises Wren sang the truth as a child | Echoed line |
+| The midwife on the stairs (ch 3) → "After Wren, nothing" overheard from the third stair (paid ch 4) | ch 3–4 | Feeds "If you had been a son…" / "I was." | Setup |
+| Roderic walks the house as his inheritance and pats her head (planted ch 4) | ch 4 | Arc 6: he walks into the accident he arranged for Edric | Character |
+| Rusk sings badly to cover the sparring (planted ch 4) | ch 4 onward | The silence where his singing should be after ch 11 | Ritual |
 | Vharoth opens one eye | ch 5 | **(new)** A one-panel cutaway of Vharoth every time she takes an Elder heart. He reacts more each time (both eyes open; he lifts his head; he laughs; he stands). No narration. | Recurring motif |
 | Gage: "you know where to find us" | ch 12 | Gage's men walk out with her when she's disowned (arc 3) | Echoed line |
 | **(new)** Halden's levy archer in the dark leading villagers out, face unseen | arc 5 | Revealed as Joren in arc 7. Readers who noticed the bow feel clever. | Hidden in plain sight |
