@@ -28,6 +28,12 @@ An original dark-fantasy webtoon. The story plan is in `story/`; the comic pipel
 - Tell Bennet which plants and payoffs the chapter carries, and anything derived that he might want
   to override.
 
+## Flashback / memory panels
+A panel that shows something the reader has already seen is **the earlier panel itself, faded**, not
+a redraw: `python3 .claude/skills/webtoon-comic/scripts/memory_panel.py comic/panels/02-pNN.png
+comic/panels/03-pNN.png [--crop x0,y0,x1,y1]`. Don't send it to Instinct (a redraw never matches).
+Only a memory that was never on the page gets generated, with the earlier panel attached as reference.
+
 ## Decisions that are easy to get wrong
 
 - Brenna is Cassian's **younger** sister, two years younger (ch 3: she's 9 when he would have been 11).

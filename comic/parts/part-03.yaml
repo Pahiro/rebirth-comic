@@ -405,6 +405,7 @@ panels:
     text:
       - {type: sfx, text: "splsh", pos: top-left, angle: -6}
       - {type: narration, text: "The cold water ran into my ears and I did the sums.", pos: below}
+  # Image made locally: memory_panel.py from 02-p27.png cropped to the king under the canopy (--crop 0,90,450,690). Instinct's attempt (r-0317/r-0365) cancelled.
   - id: p35
     frame: full
     location: sun_altar
@@ -971,6 +972,7 @@ panels:
     lighting: dim blue moonlight, the faint red pulse
     text:
       - {type: narration, text: "I lay there with my sister asleep on my shoulder and the shard beating slowly under my breastbone, and I thought about the stone.", pos: top-left}
+  # Image made locally: memory_panel.py from 02-p33.png (whole panel). Instinct's attempt (r-0317/r-0365) cancelled.
   - id: p83
     frame: full
     location: sun_altar

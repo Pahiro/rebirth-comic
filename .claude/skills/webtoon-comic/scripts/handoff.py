@@ -232,7 +232,7 @@ def cmd_pull(a, comic):
     for f in sorted(inbox.iterdir()):
         rid = f.name.split("_", 1)[0]
         req = led["requests"].get(rid)
-        if not req or req["state"] == "received":
+        if not req or req["state"] in ("received", "cancelled"):   # a cancelled result is never filed
             continue
         if f.suffix == ".txt":
             req["state"] = "failed"
