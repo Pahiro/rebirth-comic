@@ -128,8 +128,8 @@ panels:
     frame: half
     location: hall_of_dawn
     characters: [rook]
-    shot: close-up
-    action: Rook looks up innocently, then sly
+    shot: single close-up
+    action: Rook glances sideways with a sly half-smile, trying and failing to look innocent
     lighting: warm gold light
     text:
       - {type: speech, speaker: rook, text: "I *wasn't* going to stab her.", pos: top, to: [0.5, 0.5]}

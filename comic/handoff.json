@@ -1,5 +1,5 @@
 {
- "next": 141,
+ "next": 143,
  "requests": {
   "r-0001": {
    "kind": "sheet",
@@ -311,577 +311,767 @@
    "kind": "panel",
    "key": "p21",
    "target": "panels/01-p21.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0043_01-p21.png",
+   "fresh": true
   },
   "r-0044": {
    "kind": "panel",
    "key": "p22",
    "target": "panels/01-p22.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0044_01-p22.png",
+   "fresh": true
   },
   "r-0045": {
    "kind": "panel",
    "key": "p23",
    "target": "panels/01-p23.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0045_01-p23.png",
+   "fresh": true
   },
   "r-0046": {
    "kind": "panel",
    "key": "p24",
    "target": "panels/01-p24.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0046_01-p24.png",
+   "fresh": true
   },
   "r-0047": {
    "kind": "panel",
    "key": "p25",
    "target": "panels/01-p25.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0047_01-p25.png",
+   "fresh": true
   },
   "r-0048": {
    "kind": "panel",
    "key": "p26",
    "target": "panels/01-p26.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0048_01-p26.png",
+   "fresh": true
   },
   "r-0049": {
    "kind": "panel",
    "key": "p27",
    "target": "panels/01-p27.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0049_01-p27.png",
+   "fresh": true
   },
   "r-0050": {
    "kind": "panel",
    "key": "p28",
    "target": "panels/01-p28.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0050_01-p28.png",
+   "fresh": true
   },
   "r-0051": {
    "kind": "panel",
    "key": "p29",
    "target": "panels/01-p29.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0051_01-p29.png",
+   "fresh": true
   },
   "r-0052": {
    "kind": "panel",
    "key": "p30",
    "target": "panels/01-p30.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0052_01-p30.png",
+   "fresh": true
   },
   "r-0053": {
    "kind": "panel",
    "key": "p31",
    "target": "panels/01-p31.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0053_01-p31.png",
+   "fresh": true
   },
   "r-0054": {
    "kind": "panel",
    "key": "p32",
    "target": "panels/01-p32.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0054_01-p32.png",
+   "fresh": true
   },
   "r-0055": {
    "kind": "panel",
    "key": "p33",
    "target": "panels/01-p33.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0055_01-p33.png",
+   "fresh": true
   },
   "r-0056": {
    "kind": "panel",
    "key": "p34",
    "target": "panels/01-p34.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0056_01-p34.png",
+   "fresh": true
   },
   "r-0057": {
    "kind": "panel",
    "key": "p35",
    "target": "panels/01-p35.png",
-   "state": "requested"
+   "state": "failed",
+   "reason": "r-0057 (01-p35, wide caldera aftermath): image model returned a 3-panel page layout with white panel gutters instead of a single wide shot on both the initial generation and the one permitted regeneration (verbatim prompt, caldera ref attached). No compliant single-frame result could be produced. The top sub-panel of attempt 2 is a correct composition; a reworded prompt (e.g. explicit \"single full-frame image, no panel borders\") or a crop of that strip would yield the panel, but README requires "
   },
   "r-0058": {
    "kind": "panel",
    "key": "p36",
    "target": "panels/01-p36.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0058_01-p36.png",
+   "fresh": true
   },
   "r-0059": {
    "kind": "panel",
    "key": "p37",
    "target": "panels/01-p37.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0059_01-p37.png",
+   "fresh": true
   },
   "r-0060": {
    "kind": "panel",
    "key": "p38",
    "target": "panels/01-p38.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0060_01-p38.png",
+   "fresh": true
   },
   "r-0061": {
    "kind": "panel",
    "key": "p39",
    "target": "panels/01-p39.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0061_01-p39.png",
+   "fresh": true
   },
   "r-0062": {
    "kind": "panel",
    "key": "p40",
    "target": "panels/01-p40.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0062_01-p40.png",
+   "fresh": true
   },
   "r-0063": {
    "kind": "panel",
    "key": "p41",
    "target": "panels/01-p41.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0063_01-p41.png",
+   "fresh": true
   },
   "r-0064": {
    "kind": "panel",
    "key": "p42",
    "target": "panels/01-p42.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0064_01-p42.png",
+   "fresh": true
   },
   "r-0065": {
    "kind": "panel",
    "key": "p43",
    "target": "panels/01-p43.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0065_01-p43.png",
+   "fresh": true
   },
   "r-0066": {
    "kind": "panel",
    "key": "p44",
    "target": "panels/01-p44.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0066_01-p44.png",
+   "fresh": true
   },
   "r-0067": {
    "kind": "panel",
    "key": "p45",
    "target": "panels/01-p45.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0067_01-p45.png",
+   "fresh": true
   },
   "r-0068": {
    "kind": "panel",
    "key": "p46",
    "target": "panels/01-p46.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0068_01-p46.png",
+   "fresh": true
   },
   "r-0069": {
    "kind": "panel",
    "key": "p47",
    "target": "panels/01-p47.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0069_01-p47.png",
+   "fresh": true
   },
   "r-0070": {
    "kind": "panel",
    "key": "p48",
    "target": "panels/01-p48.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0070_01-p48.png",
+   "fresh": true
   },
   "r-0071": {
    "kind": "panel",
    "key": "p49",
    "target": "panels/01-p49.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0071_01-p49.png",
+   "fresh": true
   },
   "r-0072": {
    "kind": "panel",
    "key": "p50",
    "target": "panels/01-p50.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0072_01-p50.png",
+   "fresh": true
   },
   "r-0073": {
    "kind": "panel",
    "key": "p51",
    "target": "panels/01-p51.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0073_01-p51.png",
+   "fresh": true
   },
   "r-0074": {
    "kind": "panel",
    "key": "p52",
    "target": "panels/01-p52.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0074_01-p52.png",
+   "fresh": true
   },
   "r-0075": {
    "kind": "panel",
    "key": "p01",
    "target": "panels/02-p01.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0075_02-p01.png",
+   "fresh": true
   },
   "r-0076": {
    "kind": "panel",
    "key": "p02",
    "target": "panels/02-p02.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0076_02-p02.png",
+   "fresh": true
   },
   "r-0077": {
    "kind": "panel",
    "key": "p03",
    "target": "panels/02-p03.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0077_02-p03.png",
+   "fresh": true
   },
   "r-0078": {
    "kind": "panel",
    "key": "p04",
    "target": "panels/02-p04.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0078_02-p04.png",
+   "fresh": true
   },
   "r-0079": {
    "kind": "panel",
    "key": "p05",
    "target": "panels/02-p05.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0079_02-p05.png",
+   "fresh": true
   },
   "r-0080": {
    "kind": "panel",
    "key": "p06",
    "target": "panels/02-p06.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0080_02-p06.png",
+   "fresh": true
   },
   "r-0081": {
    "kind": "panel",
    "key": "p07",
    "target": "panels/02-p07.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0081_02-p07.png",
+   "fresh": true
   },
   "r-0082": {
    "kind": "panel",
    "key": "p08",
    "target": "panels/02-p08.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0082_02-p08.png",
+   "fresh": true
   },
   "r-0083": {
    "kind": "panel",
    "key": "p09",
    "target": "panels/02-p09.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0083_02-p09.png",
+   "fresh": true
   },
   "r-0084": {
    "kind": "panel",
    "key": "p10",
    "target": "panels/02-p10.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0084_02-p10.png",
+   "fresh": true
   },
   "r-0085": {
    "kind": "panel",
    "key": "p11",
    "target": "panels/02-p11.png",
-   "state": "requested"
+   "state": "failed",
+   "reason": "r-0085 (02-p11, portrait, Rook reaction beat at court): image model returned a two-panel stacked layout with a white gutter on both the initial generation and the one permitted regeneration (verbatim prompt, rook-v3 ref attached). The prompt describes a two-beat reaction, which the model keeps rendering as two panels. No compliant single-frame result produced within README rules (verbatim prompts, full-size originals)."
   },
   "r-0086": {
    "kind": "panel",
    "key": "p12",
    "target": "panels/02-p12.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0086_02-p12.png",
+   "fresh": true
   },
   "r-0087": {
    "kind": "panel",
    "key": "p13",
    "target": "panels/02-p13.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0087_02-p13.png",
+   "fresh": true
   },
   "r-0088": {
    "kind": "panel",
    "key": "p14",
    "target": "panels/02-p14.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0088_02-p14.png",
+   "fresh": true
   },
   "r-0089": {
    "kind": "panel",
    "key": "p15",
    "target": "panels/02-p15.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0089_02-p15.png",
+   "fresh": true
   },
   "r-0090": {
    "kind": "panel",
    "key": "p16",
    "target": "panels/02-p16.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0090_02-p16.png",
+   "fresh": true
   },
   "r-0091": {
    "kind": "panel",
    "key": "p17",
    "target": "panels/02-p17.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0091_02-p17.png",
+   "fresh": true
   },
   "r-0092": {
    "kind": "panel",
    "key": "p18",
    "target": "panels/02-p18.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0092_02-p18.png",
+   "fresh": true
   },
   "r-0093": {
    "kind": "panel",
    "key": "p19",
    "target": "panels/02-p19.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0093_02-p19.png",
+   "fresh": true
   },
   "r-0094": {
    "kind": "panel",
    "key": "p20",
    "target": "panels/02-p20.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0094_02-p20.png",
+   "fresh": true
   },
   "r-0095": {
    "kind": "panel",
    "key": "p21",
    "target": "panels/02-p21.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0095_02-p21.png",
+   "fresh": true
   },
   "r-0096": {
    "kind": "panel",
    "key": "p22",
    "target": "panels/02-p22.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0096_02-p22.png",
+   "fresh": true
   },
   "r-0097": {
    "kind": "panel",
    "key": "p23",
    "target": "panels/02-p23.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0097_02-p23.png",
+   "fresh": true
   },
   "r-0098": {
    "kind": "panel",
    "key": "p24",
    "target": "panels/02-p24.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0098_02-p24.png",
+   "fresh": true
   },
   "r-0099": {
    "kind": "panel",
    "key": "p25",
    "target": "panels/02-p25.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0099_02-p25.png",
+   "fresh": true
   },
   "r-0100": {
    "kind": "panel",
    "key": "p26",
    "target": "panels/02-p26.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0100_02-p26.png",
+   "fresh": true
   },
   "r-0101": {
    "kind": "panel",
    "key": "p27",
    "target": "panels/02-p27.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0101_02-p27.png",
+   "fresh": true
   },
   "r-0102": {
    "kind": "panel",
    "key": "p28",
    "target": "panels/02-p28.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0102_02-p28.png",
+   "fresh": true
   },
   "r-0103": {
    "kind": "panel",
    "key": "p29",
    "target": "panels/02-p29.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0103_02-p29.png",
+   "fresh": true
   },
   "r-0104": {
    "kind": "panel",
    "key": "p30",
    "target": "panels/02-p30.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0104_02-p30.png",
+   "fresh": true
   },
   "r-0105": {
    "kind": "panel",
    "key": "p31",
    "target": "panels/02-p31.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0105_02-p31.png",
+   "fresh": true
   },
   "r-0106": {
    "kind": "panel",
    "key": "p32",
    "target": "panels/02-p32.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0106_02-p32.png",
+   "fresh": true
   },
   "r-0107": {
    "kind": "panel",
    "key": "p33",
    "target": "panels/02-p33.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0107_02-p33.png",
+   "fresh": true
   },
   "r-0108": {
    "kind": "panel",
    "key": "p34",
    "target": "panels/02-p34.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0108_02-p34.png",
+   "fresh": true
   },
   "r-0109": {
    "kind": "panel",
    "key": "p35",
    "target": "panels/02-p35.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0109_02-p35.png",
+   "fresh": true
   },
   "r-0110": {
    "kind": "panel",
    "key": "p36",
    "target": "panels/02-p36.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0110_02-p36.png",
+   "fresh": true
   },
   "r-0111": {
    "kind": "panel",
    "key": "p37",
    "target": "panels/02-p37.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0111_02-p37.png",
+   "fresh": true
   },
   "r-0112": {
    "kind": "panel",
    "key": "p38",
    "target": "panels/02-p38.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0112_02-p38.png",
+   "fresh": true
   },
   "r-0113": {
    "kind": "panel",
    "key": "p39",
    "target": "panels/02-p39.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0113_02-p39.png",
+   "fresh": true
   },
   "r-0114": {
    "kind": "panel",
    "key": "p40",
    "target": "panels/02-p40.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0114_02-p40.png",
+   "fresh": true
   },
   "r-0115": {
    "kind": "panel",
    "key": "p41",
    "target": "panels/02-p41.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0115_02-p41.png",
+   "fresh": true
   },
   "r-0116": {
    "kind": "panel",
    "key": "p42",
    "target": "panels/02-p42.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0116_02-p42.png",
+   "fresh": true
   },
   "r-0117": {
    "kind": "panel",
    "key": "p43",
    "target": "panels/02-p43.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0117_02-p43.png",
+   "fresh": true
   },
   "r-0118": {
    "kind": "panel",
    "key": "p44",
    "target": "panels/02-p44.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0118_02-p44.png",
+   "fresh": true
   },
   "r-0119": {
    "kind": "panel",
    "key": "p45",
    "target": "panels/02-p45.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0119_02-p45.png",
+   "fresh": true
   },
   "r-0120": {
    "kind": "panel",
    "key": "p46",
    "target": "panels/02-p46.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0120_02-p46.png",
+   "fresh": true
   },
   "r-0121": {
    "kind": "panel",
    "key": "p47",
    "target": "panels/02-p47.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0121_02-p47.png",
+   "fresh": true
   },
   "r-0122": {
    "kind": "panel",
    "key": "p48",
    "target": "panels/02-p48.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0122_02-p48.png",
+   "fresh": true
   },
   "r-0123": {
    "kind": "panel",
    "key": "p49",
    "target": "panels/02-p49.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0123_02-p49.png",
+   "fresh": true
   },
   "r-0124": {
    "kind": "panel",
    "key": "p50",
    "target": "panels/02-p50.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0124_02-p50.png",
+   "fresh": true
   },
   "r-0125": {
    "kind": "panel",
    "key": "p51",
    "target": "panels/02-p51.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0125_02-p51.png",
+   "fresh": true
   },
   "r-0126": {
    "kind": "panel",
    "key": "p52",
    "target": "panels/02-p52.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0126_02-p52.png",
+   "fresh": true
   },
   "r-0127": {
    "kind": "panel",
    "key": "p53",
    "target": "panels/02-p53.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0127_02-p53.png",
+   "fresh": true
   },
   "r-0128": {
    "kind": "panel",
    "key": "p54",
    "target": "panels/02-p54.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0128_02-p54.png",
+   "fresh": true
   },
   "r-0129": {
    "kind": "panel",
    "key": "p55",
    "target": "panels/02-p55.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0129_02-p55.png",
+   "fresh": true
   },
   "r-0130": {
    "kind": "panel",
    "key": "p56",
    "target": "panels/02-p56.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0130_02-p56.png",
+   "fresh": true
   },
   "r-0131": {
    "kind": "panel",
    "key": "p57",
    "target": "panels/02-p57.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0131_02-p57.png",
+   "fresh": true
   },
   "r-0132": {
    "kind": "panel",
    "key": "p58",
    "target": "panels/02-p58.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0132_02-p58.png",
+   "fresh": true
   },
   "r-0133": {
    "kind": "panel",
    "key": "p59",
    "target": "panels/02-p59.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0133_02-p59.png",
+   "fresh": true
   },
   "r-0134": {
    "kind": "panel",
    "key": "p60",
    "target": "panels/02-p60.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0134_02-p60.png",
+   "fresh": true
   },
   "r-0135": {
    "kind": "panel",
    "key": "p61",
    "target": "panels/02-p61.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0135_02-p61.png",
+   "fresh": true
   },
   "r-0136": {
    "kind": "panel",
    "key": "p62",
    "target": "panels/02-p62.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0136_02-p62.png",
+   "fresh": true
   },
   "r-0137": {
    "kind": "panel",
    "key": "p63",
    "target": "panels/02-p63.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0137_02-p63.png",
+   "fresh": true
   },
   "r-0138": {
    "kind": "panel",
    "key": "p64",
    "target": "panels/02-p64.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0138_02-p64.png",
+   "fresh": true
   },
   "r-0139": {
    "kind": "panel",
@@ -893,6 +1083,18 @@
    "kind": "panel",
    "key": "p14",
    "target": "panels/01-p14.png",
+   "state": "requested"
+  },
+  "r-0141": {
+   "kind": "panel",
+   "key": "p35",
+   "target": "panels/01-p35.png",
+   "state": "requested"
+  },
+  "r-0142": {
+   "kind": "panel",
+   "key": "p11",
+   "target": "panels/02-p11.png",
    "state": "requested"
   }
  }
