@@ -209,6 +209,7 @@ class Item:
         self.spec = spec
         self.kind = spec.get("type", "speech")
         self.target = None          # absolute tail target, set at layout time
+        self.voice = spec.get("style")   # balloon style; layout() fills in the speaker's default
         style = {"shout": "bold", "sfx": "sfx", "narration": "italic"}.get(self.kind, "regular")
         size = fonts.size * (2.1 if self.kind == "sfx" else 1.08 if self.kind == "shout" else 1) * float(spec.get("size", 1))
         self.style, self.fsize = style, size
@@ -242,7 +243,7 @@ class Item:
         if self.target and self.kind != "narration" and self.spec.get("speaker") != "offpanel":
             tail = (self.target[0] - self.cx, self.target[1] - self.cy)
         pad = 20 + (0.45 * min(self.rx, self.ry) if self.kind == "thought" else 0)   # cloud puffs stick out
-        if self.spec.get("style") in BALLOON_STYLES:
+        if self.voice in BALLOON_STYLES:
             pad += 26                                                                  # spikes and glow
         ext_x = [-self.w / 2 - pad, self.w / 2 + pad]
         ext_y = [-self.h / 2 - pad, self.h / 2 + pad]
@@ -259,7 +260,7 @@ class Item:
         s = STROKE * SS
         font = fonts.get(self.style, self.fsize, SS)
 
-        style = BALLOON_STYLES.get(self.spec.get("style") or "") if self.kind in ("speech", "shout", "whisper") else None
+        style = BALLOON_STYLES.get(self.voice or "") if self.kind in ("speech", "shout", "whisper") else None
         if style:
             self._styled(layer, ox, oy, s, tip, style)
             draw_lines(d, self.lines, font, ox, oy, self.lh * SS, fill=style["text"])
@@ -619,9 +620,9 @@ def layout(comic, part, script, fonts, W):
             its = []
             for i, t in enumerate(panel.get("text") or []):
                 inner = t.get("at") or not (t.get("pos") or "").startswith(("above", "below"))
-                if not t.get("style") and t.get("speaker") in VOICES.get(str(comic), {}):
-                    t = {**t, "style": VOICES[str(comic)][t["speaker"]]}
                 it = Item(t, fonts, min(W, w * 1.6) if inner else W)   # balloons fit their panel
+                # the speaker's default balloon style; t itself stays untouched (the editor matches by identity)
+                it.voice = t.get("style") or VOICES.get(str(comic), {}).get(t.get("speaker"))
                 it.pos = "mid" if t.get("at") else t.get("pos") or default_pos(it, i)
                 its.append(it)
             items_by_panel[panel["id"]] = its
