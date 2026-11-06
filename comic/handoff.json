@@ -1,5 +1,5 @@
 {
- "next": 247,
+ "next": 269,
  "requests": {
   "r-0001": {
    "kind": "sheet",
@@ -1710,6 +1710,138 @@
    "state": "received",
    "file": "r-0246_p49.png",
    "fresh": true
+  },
+  "r-0247": {
+   "kind": "sheet",
+   "key": "acolyte",
+   "target": "refsheets/acolyte-v1.png",
+   "state": "requested"
+  },
+  "r-0248": {
+   "kind": "sheet",
+   "key": "baby_wren",
+   "target": "refsheets/baby_wren-v1.png",
+   "state": "requested"
+  },
+  "r-0249": {
+   "kind": "sheet",
+   "key": "chaplain",
+   "target": "refsheets/chaplain-v1.png",
+   "state": "requested"
+  },
+  "r-0250": {
+   "kind": "sheet",
+   "key": "lady_isolde",
+   "target": "refsheets/lady_isolde-v1.png",
+   "state": "requested"
+  },
+  "r-0251": {
+   "kind": "sheet",
+   "key": "lady_isolde",
+   "target": "refsheets/lady_isolde-v2.png",
+   "state": "requested"
+  },
+  "r-0252": {
+   "kind": "sheet",
+   "key": "lord_edric",
+   "target": "refsheets/lord_edric-v1.png",
+   "state": "requested"
+  },
+  "r-0253": {
+   "kind": "sheet",
+   "key": "maribel",
+   "target": "refsheets/maribel-v1.png",
+   "state": "requested"
+  },
+  "r-0254": {
+   "kind": "sheet",
+   "key": "maribel",
+   "target": "refsheets/maribel-v2.png",
+   "state": "requested"
+  },
+  "r-0255": {
+   "kind": "sheet",
+   "key": "maribel",
+   "target": "refsheets/maribel-v3.png",
+   "state": "requested"
+  },
+  "r-0256": {
+   "kind": "sheet",
+   "key": "nurse",
+   "target": "refsheets/nurse-v1.png",
+   "state": "requested"
+  },
+  "r-0257": {
+   "kind": "sheet",
+   "key": "vale_mother",
+   "target": "refsheets/vale_mother-v1.png",
+   "state": "requested"
+  },
+  "r-0258": {
+   "kind": "sheet",
+   "key": "wren",
+   "target": "refsheets/wren-v1.png",
+   "state": "requested"
+  },
+  "r-0259": {
+   "kind": "sheet",
+   "key": "wren",
+   "target": "refsheets/wren-v2.png",
+   "state": "requested"
+  },
+  "r-0260": {
+   "kind": "sheet",
+   "key": "wren",
+   "target": "refsheets/wren-v3.png",
+   "state": "requested"
+  },
+  "r-0261": {
+   "kind": "sheet",
+   "key": "loc:ashgrove_chapel",
+   "target": "refsheets/loc-ashgrove_chapel-v1.png",
+   "state": "requested"
+  },
+  "r-0262": {
+   "kind": "sheet",
+   "key": "loc:ashgrove_manor",
+   "target": "refsheets/loc-ashgrove_manor-v1.png",
+   "state": "requested"
+  },
+  "r-0263": {
+   "kind": "sheet",
+   "key": "loc:birth_chamber",
+   "target": "refsheets/loc-birth_chamber-v1.png",
+   "state": "requested"
+  },
+  "r-0264": {
+   "kind": "sheet",
+   "key": "loc:kiln_lane",
+   "target": "refsheets/loc-kiln_lane-v1.png",
+   "state": "requested"
+  },
+  "r-0265": {
+   "kind": "sheet",
+   "key": "loc:nursery",
+   "target": "refsheets/loc-nursery-v1.png",
+   "state": "requested"
+  },
+  "r-0266": {
+   "kind": "sheet",
+   "key": "prop:captain",
+   "target": "refsheets/prop-captain-v1.png",
+   "state": "requested"
+  },
+  "r-0267": {
+   "kind": "sheet",
+   "key": "prop:cradle",
+   "target": "refsheets/prop-cradle-v1.png",
+   "state": "requested"
+  },
+  "r-0268": {
+   "kind": "sheet",
+   "key": "prop:resonance_stone",
+   "target": "refsheets/prop-resonance_stone-v1.png",
+   "state": "requested"
   }
  }
 }
