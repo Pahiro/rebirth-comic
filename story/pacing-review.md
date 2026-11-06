@@ -1,0 +1,120 @@
+# Pacing, emotional beats and callbacks (REVIEW v0.1)
+
+A review of `ending-and-arcs.md` and `outline-arc1.md` against chapters 1–3 as written. Proposals are
+marked **(new)**. Nothing here is decided until Bennet says so.
+
+## Verdict
+
+- **The big peaks are strong and well spaced.** The prologue, finding Rook in the cage, Rusk at
+  the gate, the disowning, Rook lost at sea, the near-break, the recognition, the Sun Altar and
+  Dagny, and the seal.
+- **Three weak spots:**
+  - **Arc 2 has no emotional peak.** Sixteen chapters of mercenary work and no loss.
+  - **The midpoint (arc 6) is mostly information.** A reveal needs a feeling attached.
+  - **Arc 9 is overloaded.** Seven major beats in one arc means none of them lands.
+- **Some peaks don't have enough setup on the page yet.** Rusk's death needs chapters of Rusk
+  first. Dagny's death needs a light chapter with her just before it. The "lost at sea" beat needs
+  an object to grieve over.
+- **Chapters 1–3 already plant more than the plan uses.** Rook's last words, "old man", "home is
+  wherever I am", the lily taste of dawnmilk and Brenna's letters are all paid off below. That's
+  the cheapest way to make the series feel planned.
+
+## Comic rules for emotional beats
+
+Prose can tell you what a character feels. A webtoon has to make the reader feel it with the
+scroll. Each major beat should get the following:
+
+1. **Setup on the page, not in narration.** The reader must have watched the relationship in at
+   least two or three scenes before it's tested. A death we're told matters doesn't.
+2. **A ritual that repeats.** A small gesture seen several times (a gift on each visit, a phrase, a
+   habit) so that when it breaks, or happens for the last time, nobody needs to explain it.
+3. **A quiet panel before the hit.** Webtoons control time with white space and scroll length. Slow
+   down (a silent panel, a held moment, a long gap) right before the beat, never during the action.
+4. **The beat itself is silent or nearly so.** No narration boxes explaining the feeling. One line
+   of dialogue at most.
+5. **Aftermath gets a chapter.** The chapter after a big beat is quiet: burial, silence, the empty
+   bunk. That's where readers cry, not during the fight.
+6. **Mirror compositions instead of flashbacks.** To recall an earlier moment, redraw the same
+   framing, angle and pose with the new people in it. Readers who remember feel it; readers who
+   don't still get a good panel. No inset flashbacks, no "remember when" narration.
+7. **Light before dark.** Give a character a warm or funny chapter just before they're hurt.
+
+## Callback ledger
+
+Each plant is set early and paid off later without flashback. The *how* column says how the
+reader recognises it: an echoed line, an object, or a mirrored panel.
+
+### Already planted in chapters 1–3
+
+| Plant | Where | Payoff | How |
+|---|---|---|---|
+| "Find me again, little king." / "Not yet, little king." | ch 1, ch 2 | Vharoth's first words at the rematch (arc 10): "You found me." | Echoed line |
+| Pell curled around his bow, dead | ch 1 | Joren asleep the same way, and Wren knows him (arc 7) | Mirrored panel |
+| Dagny's braids burned to the scalp | ch 1 | Dagny dies at the Sun Altar and the fire takes her braids again (arc 9) | Mirrored panel |
+| Dawnmilk "tastes like the lilies they put on graves" | ch 2 | Wren smells lilies in Mother Hild's stolen stock (arc 2); tastes it again on the altar and knows (arc 9) | Echoed line |
+| Halden pours the wine: "To my brother." | ch 2 | Halden pours for her at the trials feast (arc 1, ch 8) and she drinks from a different cup; in arc 9 he pours again | Mirrored panel |
+| The scar shown to the crowd as proof of "dragon-tainted" | ch 2 | In arc 9 the Church shows Wren's marks (throat scales, the grey hand). This time it's true, and the crowd still chooses her. | Mirrored panel, reversed |
+| The crowd cheering the pyre | ch 2 | The crowd at the Sun Altar in arc 9 turns the other way, led by the villagers Joren saved | Mirrored panel, reversed |
+| "Hey, old man." | ch 2 | Rook (13) starts calling Wren "old man" because she "talks like a grizzled sergeant" (arc 8). Wren has to leave the room. | Echoed line |
+| "You told me home was wherever I was." | ch 2 | Wren says the same words to Rook (7) the night they found the Ninth (arc 3). The reader knows where Rook first heard them. | Echoed line |
+| "Don't look away. Okay?" … "the only order I ever obeyed" | ch 2, ch 3 | **(new)** At the seal, Rook says it to Wren (arc 10). The last narration of the series: Wren watching Rook's wedding from the threshold, never looking away, "the only order I ever obeyed". | Echoed line; bookend |
+| Edric looks at her "like a bill", "a sum that wouldn't come out right" | ch 3 | "If you had been a son…" / "I was." (arc 9) | Echoed line |
+| Wren watches Cassian's family at Ember Cross; they can't know her | ch 3 | **(new)** The epilogue mirrors it exactly: Wren watching Rook's family, who can't see her | Mirrored panel; bookend |
+| Brenna would name her eldest son after Cassian | ch 3 | Rook names her daughter Wren (epilogue). And **(new)** Brenna, now grown, forges Wren's sword at the Ember Cross smithy without knowing whose it is (arc 2) | Parallel |
+| Brenna's letters every winter; he never wrote back in time | ch 3 | **(new)** Wren writes to Brenna, anonymously, every winter of the war, and always on time | Parallel |
+| The Kindling stone can't see her | ch 3 | **(new)** Rook's own Kindling Rite at 6 (arc 2/3): Wren holds her hand at the stone, knowing it will grade her Ninth | Mirrored scene |
+| Maribel's cold feet in Wren's bed: "You're the cleverest person in this whole house." | ch 3 | The night of the disowning, Maribel climbs into Wren's bed one last time, then gets her sword and horse out (arc 3) | Ritual |
+| The mole under her right eye | ch 3 | **(new)** By arc 10 she's half-Elder; Rook touches the mole, the one mark that was always hers | Visual |
+
+### To plant in the chapters still to write
+
+| Plant | Where | Payoff | How |
+|---|---|---|---|
+| **(new)** Rook's spear has a strip of faded red cloth (it's in the bible) | Wren ties her etiquette-lesson ribbon from ch 4 on Rook's first spear (arc 5) | The reader who remembers ch 1's spear realises where the cloth came from in the old life too | Object |
+| **(new)** "The soldier" brings Rook a carved wooden animal on every visit | arc 1–2 visits | When Rook is lost at sea (arc 4), Wren finds the carved animals lined up in Rook's bunk | Ritual and object |
+| **(new)** Rusk's sword lessons start with the same salute | ch 4 onward | Wren gives Rusk's salute over his grave (ch 12), and later teaches it to Rook (arc 5) | Ritual |
+| Vharoth opens one eye | ch 5 | **(new)** A one-panel cutaway of Vharoth every time she takes an Elder heart. He reacts more each time (both eyes open; he lifts his head; he laughs; he stands). No narration. | Recurring motif |
+| Gage: "you know where to find us" | ch 12 | Gage's men walk out with her when she's disowned (arc 3) | Echoed line |
+| **(new)** Halden's levy archer in the dark leading villagers out, face unseen | arc 5 | Revealed as Joren in arc 7. Readers who noticed the bow feel clever. | Hidden in plain sight |
+| Mother Hild's elixir racket | arc 2 | She's a witness against the Church in arc 9 | Character returns |
+| Sarneth's young save Rook | arc 4 | The freed young recognise Rook in the dragons' realm (arc 10) | Character returns |
+| Each heart's visible mark | arcs 4–10 | Becomes evidence at the Sun Altar (arc 9) | Visual |
+| **(new)** Dagny promises to teach Rook to braid "when you've hair worth braiding" | arc 3–8 | Rook's hair is in Dagny's braids at her wedding (epilogue) | Object |
+| "Look after her, Pell." | arc 10 | Joren never learns why | Echoed name |
+
+## Emotional beat map by arc
+
+★★★ = major peak, ★★ = strong beat, ★ = small beat.
+
+| Arc | Peaks | Setup it needs | Gap or risk | Fix |
+|---|---|---|---|---|
+| 1. Ninth Grade | Prologue ★★★, Maribel ★★, the cage ★★★, Rusk ★★★ | Rusk needs chapters 4–8 on the page: lessons, his secret, his warmth | Rusk could feel like a plot device | The salute ritual; one chapter where Rusk is funny |
+| 2. The Iron Company | Saving Gage ★, Dagny alive ★★ | — | **No peak in 16 chapters** | **(new)** An Iron Company death she can't stop: Old Tam dies on schedule despite everything she knows. Knowledge isn't power over fate. Plus Rook's Kindling Rite as the arc's tender peak. |
+| 3. The Marriage Market | Halden's jilting ★, the disowning ★★★, founding the Ninth ★★ | Edric's coldness (planted), Maribel's bed ritual | — | Keep |
+| 4. The Drowned Queen | Rook lost ★★★, Sarneth's death ★★, the young saved her ★★ | The carved animals | The reader knows Rook won't die, so suspense is weak | Make it about Wren's grief, not suspense. Spend two chapters on the search. |
+| 5. The Living Mountain | Ostrakar's gift ★★, Rook takes up the spear ★★ | — | Joren's branding shown openly would spoil arc 7 | Show it only as a faceless figure in the dark |
+| 6. The Ghost of Solmere | Hesk's story ★★ | — | **The midpoint is information, not feeling** | **(new)** End Season 2 on Rook seeing Wren's shadow move wrong, and stepping back from her for the first time |
+| 7. The Rot-Mother | The near-break ★★★, Rook stops her ★★★, the recognition ★★★ | Joren despised for an arc; Wren's slide | Three big beats close together | Space them out: near-break mid-arc, recognition in the arc's last chapter |
+| 8. The Storm-Wing | Ythril's joy ★★, "old man" ★★★, Rook's first command ★★ | — | Low stakes on purpose | Good as the breather before 9–10. **(new)** Seed Halden's trap in the background. Give Dagny her warmest chapter here. |
+| 9. The Sun Altar | Powerless ★★★, Dagny ★★★, the crowd turns ★★, Halden caught ★★ | Dagny's warm chapter in arc 8 | **Overloaded**: the king and Church fall, Isolde's truth and the Edric line all compete | Move Isolde's truth and the Edric line to the start of arc 10, as the family coming to her too late |
+| 10. A Heart for a Heart | Isolde and Edric ★★, Auren ★★, the rematch ★★★, the seal ★★★, the epilogue ★★★ | — | Goodbyes rushed into the final chapter | **(new)** A "last ordinary day" chapter before the Throat: Wren with Rook, Maribel, Joren and the Ninth. The reader knows it's goodbye; only Wren does. |
+
+## Pacing issues
+
+1. **42 chapters before the first Elder.** Keep the dragon threat present in Season 1: drakes, the
+   true dragon in arc 2, and the Vharoth cutaways. Season 1's real engine is the family drama and
+   Rook, and that's fine as long as every arc has a peak.
+2. **Rook is offstage for most of arc 2.** Make "the soldier" visits a ritual: short, recurring,
+   and each one shows her a little older and a little more attached. That's what makes arc 4 hurt.
+3. **Information arcs (6 and 10) need a heart attached to every reveal.** Hesk's history should be
+   told as his grief, not as lore.
+4. **Callbacks must stay unexplained.** If a panel mirrors chapter 1, no narration should point
+   it out. The payoff is the reader noticing.
+
+## Decisions needed
+
+1. Old Tam's death in arc 2 as the arc's peak?
+2. "Don't look away" as the series' last line, with Rook saying it at the seal?
+3. Brenna forging Wren's sword, and Wren writing to her every winter?
+4. Move Isolde's truth and the Edric line from arc 9 to the start of arc 10?
+5. End Season 2 on Rook stepping back from Wren?
