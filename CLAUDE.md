@@ -30,7 +30,7 @@ An original dark-fantasy webtoon. The story plan is in `story/`; the comic pipel
 
 ## Decisions that are easy to get wrong
 
-- Brenna is Cassian's **older** sister.
+- Brenna is Cassian's **younger** sister, two years younger (ch 3: she's 9 when he would have been 11).
 - Joren is secretly Pell. "Pell" was the name Cassian gave him, and Wren never tells him.
 - Halden never faces a dragon himself.
 - The acolyte at Wren's Kindling (ch 3) is young Aldous Crane. Nobody says so until arc 9.

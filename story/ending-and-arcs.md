@@ -423,7 +423,7 @@ Kindling Rite "as a sum that wouldn't come out right".
 
 **The Vale family (Cassian's parents and Brenna)**
 - **What's canon (ch 1, ch 3).** Cassian forged his sword at his father's smithy at 19. Brenna is
-  three years older than him. She married a miller, had four sons, named the eldest after him, and
+  two years younger than him. She married a miller, had four sons, named the eldest after him, and
   wrote to him every winter of the war, and he "never once wrote back in time". His mother wanted
   "a boy to take the forge".
 - **The old timeline.** Ember Cross lay on Vharoth's path in the Ashfall's first year. The smithy
