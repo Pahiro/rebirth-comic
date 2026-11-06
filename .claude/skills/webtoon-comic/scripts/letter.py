@@ -541,8 +541,10 @@ def place_inner(items, rect, panel, notes, strip_w=None):
         if strip_w:     # a dragged balloon may leave its panel, but never the strip (it would be cut off)
             lo, hi = MARGIN + it.w / 2, strip_w - MARGIN - it.w / 2
             if not lo <= it.cx <= hi:
+                cut = it.cx - it.w / 2 < 0 or it.cx + it.w / 2 > strip_w     # really off the strip
                 it.cx = min(max(it.cx, lo), max(lo, hi))
-                notes.append(f"{panel['id']}: a balloon was dragged past the strip edge; it was pulled back in")
+                if cut:
+                    notes.append(f"{panel['id']}: a balloon was dragged past the strip edge; it was pulled back in")
         aim_tail(it, rect, "left" if it.spec["at"][0] < 0.5 else "right",
                  "bottom" if it.spec["at"][1] > 0.6 else "top")
         taken.append(it)
