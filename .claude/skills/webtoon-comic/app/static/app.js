@@ -27,7 +27,7 @@ const TYPES = ['speech', 'thought', 'narration', 'shout', 'whisper', 'sfx'];
 // SFX looks from letter.py SFX_STYLES; 'automatic' picks one from the word
 const SFX_STYLES = ['impact', 'roar', 'metal', 'fire', 'pulse', 'soft', 'crowd', 'breath', 'laugh', 'wood', 'whoosh', 'classic'];
 const BALLOON_STYLES = ['dragon', 'storm', 'grove', 'tide', 'rot', 'shade', 'dawn'];
-const POSITIONS = ['top-left', 'top', 'top-right', 'mid-left', 'mid', 'mid-right', 'bottom-left', 'bottom',
+const POSITIONS = ['auto', 'top-left', 'top', 'top-right', 'mid-left', 'mid', 'mid-right', 'bottom-left', 'bottom',
   'bottom-right', 'above-left', 'above', 'above-right', 'below-left', 'below', 'below-right'];
 const STORY_KEYS = ['shot', 'action', 'lighting', 'blocking', 'extras'];
 
@@ -50,6 +50,14 @@ async function boot() {
   $$('nav button').forEach(b => b.onclick = () => showTab(b.dataset.tab));
   $('#pull').onclick = async () => trackJob(await api('/api/pull', { part: S.part }));
   $('#save').onclick = save;
+  $('#auto-place').onclick = () => {
+    for (const t of items()) if (['speech', 'shout', 'whisper', 'thought', 'narration'].includes(t.type)
+        && !String(t.pos || '').match(/^(above|below)/)) { delete t.at; t.pos = 'auto'; }
+    afterEdit();
+  };
+  $('#clear-view').onclick = () => { S.clearView = !S.clearView; $('#clear-view').classList.toggle('primary', S.clearView); scheduleRender(0); };
+  $('#clear-reset').onclick = () => { delete S.edit.clear; afterEdit(); };
+  stageBoxDraw();
   $('#revert').onclick = () => { if (S.saved) { S.edit = clone(S.saved); afterEdit(false); } };
   $('#prev-panel').onclick = () => step(-1);
   $('#next-panel').onclick = () => step(1);
@@ -135,6 +143,9 @@ function openPanel(pid, keepEdits = false) {
 function afterEdit(rerender = true) {
   $('#stage-title').textContent = `${S.cur} · ${S.edit.frame || 'full'}`;
   $('#dirty').hidden = !isDirty();
+  const nb = (S.edit.clear || []).length;
+  $('#clear-reset').hidden = !nb;
+  $('#clear-reset').textContent = `× ${nb} box${nb === 1 ? '' : 'es'}`;
   drawInspector();
   scheduleRender(rerender ? 250 : 0);
 }
@@ -201,7 +212,7 @@ async function doRender() {
   const seq = ++S.renderSeq, pid = S.cur;
   $('#stage').classList.add('busy');
   try {
-    const r = await api(`/api/render/${S.part}/${pid}`, S.edit);
+    const r = await api(`/api/render/${S.part}/${pid}${S.clearView ? '?clear=1' : ''}`, S.edit);
     if (seq !== S.renderSeq) return;
     S.render = r;
     $('#stage-img').src = r.image;
@@ -293,6 +304,40 @@ function drawHandles() {
       box.append(dot);
     }
   }
+}
+
+// Keep clear view: drag on the art (not on a balloon) to add a keep-clear box; Shift-drag marks it free.
+function stageBoxDraw() {
+  const box = $('#handles');
+  box.addEventListener('pointerdown', e => {
+    if (!S.clearView || e.target !== box || !S.render) return;
+    e.preventDefault();
+    const st = $('#stage').getBoundingClientRect(), k = st.width / S.render.w;
+    const sx = (e.clientX - st.left) / k, sy = (e.clientY - st.top) / k;
+    const free = e.shiftKey;
+    const ghost = h('div', { class: `h-clear ${free ? 'free' : ''}` });
+    box.append(ghost);
+    box.setPointerCapture(e.pointerId);
+    let ex = sx, ey = sy;
+    const move = ev => {
+      ex = (ev.clientX - st.left) / k; ey = (ev.clientY - st.top) / k;
+      Object.assign(ghost.style, { left: `${Math.min(sx, ex) * k}px`, top: `${Math.min(sy, ey) * k}px`,
+        width: `${Math.abs(ex - sx) * k}px`, height: `${Math.abs(ey - sy) * k}px` });
+    };
+    const up = () => {
+      box.removeEventListener('pointermove', move); box.removeEventListener('pointerup', up);
+      ghost.remove();
+      const [x0, y0, x1, y1] = S.render.rect, w = x1 - x0, hh = y1 - y0;
+      const f = (v, a, d) => round(Math.min(1, Math.max(0, (v - a) / d)));
+      const b = [f(Math.min(sx, ex), x0, w), f(Math.min(sy, ey), y0, hh), f(Math.max(sx, ex), x0, w), f(Math.max(sy, ey), y0, hh)];
+      if (b[2] - b[0] > 0.02 && b[3] - b[1] > 0.02) {
+        (S.edit.clear || (S.edit.clear = [])).push(free ? { box: b, weight: 'free' } : { box: b });
+        afterEdit();
+      }
+    };
+    box.addEventListener('pointermove', move);
+    box.addEventListener('pointerup', up);
+  });
 }
 
 function drag(el, onMove, onUp) {

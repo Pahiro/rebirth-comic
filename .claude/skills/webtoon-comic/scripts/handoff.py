@@ -283,6 +283,12 @@ def cmd_pull(a, comic):
         save_ledger(comic, led)
     waiting = [r for r, q in led["requests"].items() if q["state"] == "requested"]
     print(f"\n{got} new result(s); {len(waiting)} still waiting.")
+    import shutil
+    if got and shutil.which("keepclear"):      # keep-clear maps for automatic balloon placement
+        r = subprocess.run(["keepclear", str(comic), str(a.part)], capture_output=True, text=True)
+        n = sum(1 for l in r.stdout.splitlines() if "face(s)" in l)
+        print(f"keep-clear maps: {n} panel(s) updated" if r.returncode == 0 else
+              f"keepclear failed: {(r.stderr or r.stdout).strip().splitlines()[-1:]}")
 
 
 def cmd_cancel(a, comic):

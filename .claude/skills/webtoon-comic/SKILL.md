@@ -138,6 +138,13 @@ Open `out/part-NN/strip.png` with Read and check:
 
 Panels are cropped into their `frame` (`focus` moves the crop), and insets overlap earlier panels. To adjust, change `pos`/`to`/`frame`/`gap` in the script and run it again. Panels with no art yet render as grey placeholders, so lay out the whole part before any art exists. Deliver the slices (≤1280px tall, cut in gutters) for reading on a phone.
 
+### Automatic balloon placement
+Balloons can place themselves where they cover the least that matters, inside the frame or spilling into the gutter, with the tail aimed at the speaker's face.
+- **Keep-clear maps:** `keepclear COMIC PART` (wrapper in `~/.local/bin`; `scripts/keepclear.py` under ComfyUI's GPU Python, with ultralytics in `~/.local/share/webtoon-detect/lib` and the Bingsu/adetailer face, hand and person-seg models) writes `panels/clear/NN-pXX.{png,json}`. `handoff.py pull` runs it after new results. `--sheet out.png` tints every panel to check the detector.
+- **Which balloons:** a line with `pos: auto`, or with no `pos` in a part that sets `auto_place: true` (use this for new parts; write no `pos:` for dialogue, only for captions or balloons that must sit in a gutter). Dragged balloons (`at:`) are never moved. `letter.py --auto` places every undragged balloon; `--auto all` re-places dragged ones too, for comparing (the script isn't changed).
+- **Scoring** (`scripts/autoplace.py`): covering a face is worst, then hands, then figures; other panels' art and blank gutter cost a little; the tail's distance to the speaker counts, as does sitting nearer another face or a tail crossing another balloon. The speaker's face comes from `to:` when set, else the panel's `blocking` ("the old knight stands on the left") matched to characters by name and girl/boy/man/woman words (add `aka: [old knight]` to a character in the bible when blocking names them another way). A note says when a tail had to be guessed.
+- **Fixing the detector:** the editor's **Keep clear** view tints the map; drag on the art to add a keep-clear box, Shift-drag to mark an area free (saved as the panel's `clear:` list). **Auto-place** hands every balloon in the panel to the solver.
+
 ## Fonts
 Lettering presets are bundled in `fonts/` with their licence files: `animeace` (default, Anime Ace 2.0 BB, the classic manga/manhwa translation face; free for independent and non-profit comics only), `komika` (Komika Text, free even commercially), `comicneue` (Comic Neue, OFL). All three use Bangers (OFL) for SFX. Switch to `komika` or `comicneue` if the comic is ever sold. Anime Ace lacks some symbols (·, curly quotes in some cases), so keep cover and caption text to plain ASCII punctuation.
 

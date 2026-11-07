@@ -38,6 +38,9 @@ text[] item fields:
   sfx:   impact | roar | metal | fire | pulse | soft | crowd | breath | laugh | wood | whoosh | classic:
          the SFX look. Picked from the word when left out (SFX_RULES); color: overrides its fill.
   break: true puts a top/bottom balloon or caption across the panel border.
+  pos: auto (or no pos in a part with auto_place: true): the balloon is placed automatically where it covers the least that matters
+         (faces, hands, figures from keepclear.py), inside the frame or spilling out of it, with its tail
+         aimed at the speaker's face. --auto does this for every balloon that isn't dragged (at:).
 
 Panel framing (manhwa layout, composed per scene):
   frame:  full (default, art's own ratio) | wide (short strip, action) | tall (reveal)
@@ -152,6 +155,12 @@ def find_font(style, override):
 # Stand-ins for characters a lettering font may lack (Anime Ace has no em dash).
 GLYPH_FALLBACK = {"\u2014": "--", "\u2013": "-", "\u00b7": "-", "\u2026": "...", "\u2018": "'",
                   "\u2019": "'", "\u201c": '"', "\u201d": '"'}
+
+
+def stable_seed(text):
+    """The same number for the same text in every run (Python's hash() changes per process)."""
+    import zlib
+    return zlib.crc32(str(text).encode("utf-8"))
 
 
 class Fonts:
@@ -377,7 +386,7 @@ class Item:
     def _outline_pts(self, ox, oy, edge):
         """Closed outline of a special-voice balloon around (ox, oy), in layer pixels."""
         import random
-        rng = random.Random(hash(self.spec.get("text", "")) & 0xFFFF)     # stable per line
+        rng = random.Random(stable_seed(self.spec.get("text", "")) & 0xFFFF)     # stable per line
         shout = self.kind == "shout"
         rx, ry = self.rx * SS * (1.06 if shout else 1.0), self.ry * SS * (1.1 if shout else 1.0)
         pts = []
@@ -443,7 +452,10 @@ class Item:
             ImageDraw.Draw(core).ellipse((ox - rx * 0.62, oy - ry * 0.55, ox + rx * 0.62, oy + ry * 0.55), fill=170)
             core = ImageChops.multiply(core.filter(ImageFilter.GaussianBlur(min(rx, ry) * 0.45)), mask)
             layer.paste(Image.new("RGBA", layer.size, st["fill_hi"]), (0, 0), core)
+            import random as _r
+            _st = _r.getstate(); _r.seed(stable_seed(self.spec.get("text", "")))
             grain = Image.effect_noise(layer.size, 40).point(lambda v: max(0, v - 128) // 6)
+            _r.setstate(_st)
             layer.paste(Image.new("RGBA", layer.size, (255, 255, 255, 255)), (0, 0), ImageChops.multiply(grain, mask))
         if orn:
             ORNAMENTS[orn](self, layer, ox, oy, tip)
@@ -460,7 +472,7 @@ class Item:
 
     def _rng(self, salt=0):
         import random
-        return random.Random((hash(self.spec.get("text", "")) + salt) & 0xFFFFFF)
+        return random.Random((stable_seed(self.spec.get("text", "")) + salt) & 0xFFFFFF)
 
     def _free_angles(self, tip, n, rng, avoid=0.45):
         """n roughly even angles round the rim, jittered, skipping the tail's root."""
@@ -756,7 +768,7 @@ def sfx_layer(item, fonts):
     st = dict(SFX_STYLES[sfx_style_for(spec)])
     if spec.get("color"):
         st["fill"] = spec["color"]
-    rng = random.Random(hash(spec.get("text", "")) & 0xFFFFFF)
+    rng = random.Random(stable_seed(spec.get("text", "")) & 0xFFFFFF)
     fname = SFX_FONT_FILES.get(st["font"])
     path = str(FONT_DIR / fname) if fname and (FONT_DIR / fname).exists() else fonts.paths["sfx"]
     base = item.fsize * st.get("size", 1.0) * SS
@@ -998,12 +1010,15 @@ def aim_tail(it, rect, side, vert):
                      it.cy - it.h if vert == "bottom" else it.cy + it.h)   # tails point into the panel
 
 
-def place_inner(items, rect, panel, notes, strip_w=None):
+def place_inner(items, rect, panel, notes, strip_w=None, info=None, others=(), placed_items=(),
+                bible=None, script_auto=False):
     """Balloons inside one panel, in reading order, strictly top to bottom. Elements pinned
-    with at: go exactly there first; the rest stack around them."""
-    taken, last_top = [], None
+    with at: go exactly there first; automatic ones (autoplace) and fixed pos: ones follow in order.
+    Returns how far automatic balloons spill below the panel (the next gap grows by that much)."""
+    import autoplace
+    taken, last_top, prev, spill = [], None, None, 0.0
     w, h = rect[2] - rect[0], rect[3] - rect[1]
-    pinned = [it for it in items if it.spec.get("at")]
+    pinned = [it for it in items if it.spec.get("at") and not (AUTO == "all" and is_auto(it))]
     for it in pinned:
         it.cx, it.cy = rect[0] + it.spec["at"][0] * w, rect[1] + it.spec["at"][1] * h
         if strip_w:     # a dragged balloon may leave its panel, but never the strip (it would be cut off)
@@ -1019,6 +1034,32 @@ def place_inner(items, rect, panel, notes, strip_w=None):
     for it in items:
         if it in pinned:
             continue
+        if strip_w and info is not None and is_auto(it, script_auto):
+            if info.wmap is None and not info.boxes and not getattr(place_inner, "_warned", {}).get(panel["id"]):
+                place_inner.__dict__.setdefault("_warned", {})[panel["id"]] = True
+                notes.append(f"{panel['id']}: no keep-clear map yet (run keepclear COMIC PART); placed by reading order only")
+            face = None if it.spec.get("to") else autoplace.speaker_face(panel, it.spec.get("speaker"), info, bible or {})
+            it.auto_target = autoplace.mouth(info, face) if face else None
+            it.other_mouths = [autoplace.mouth(info, f) for f in (info.faces or []) if f is not face] if face else []
+            if it.spec.get("to"):     # a tail target set by hand: score distance to it, keep away from other faces
+                w_, h_ = rect[2] - rect[0], rect[3] - rect[1]
+                tx, ty = rect[0] + it.spec["to"][0] * w_, rect[1] + it.spec["to"][1] * h_
+                it.auto_target = (tx, ty)
+                it.other_mouths = [m for f in (info.faces or []) for m in [autoplace.mouth(info, f)]
+                                   if math.hypot(m[0] - tx, m[1] - ty) > 0.12 * w_]
+            if it.kind in ("speech", "shout", "whisper") and not face and not it.spec.get("to") \
+                    and it.spec.get("speaker") not in (None, "offpanel") and info.faces:
+                notes.append(f"{panel['id']}: couldn't tell which face is {it.spec.get('speaker')}'s; "
+                             f"tail guessed (drag its tip to set to:)")
+            if autoplace.place(it, info, others, taken + list(placed_items), prev, strip_w, MARGIN, 1e9) is not None:
+                side = "left" if it.cx < (rect[0] + rect[2]) / 2 else "right"
+                vert = "bottom" if it.cy > rect[1] + 0.6 * (rect[3] - rect[1]) else "top"
+                if it.spec.get("to") or not getattr(it, "auto_target", None):
+                    aim_tail(it, rect, side, vert)
+                spill = max(spill, it.rect[3] - rect[3])
+                taken.append(it)
+                last_top, prev = it.rect[1], it
+                continue
         vert, _, side = it.pos.partition("-")
         if vert not in ("top", "mid", "bottom"):
             vert, side = "mid", vert
@@ -1038,7 +1079,30 @@ def place_inner(items, rect, panel, notes, strip_w=None):
                          f"frame, or move some to pos: above/below")
         aim_tail(it, rect, side, vert)
         taken.append(it)
-        last_top = it.rect[1]
+        last_top, prev = it.rect[1], it
+    return max(0.0, spill)
+
+
+AUTO = False    # letter.py --auto: place every unpinned balloon automatically, ignoring pos:
+BIBLES = {}
+
+def load_bible(comic):
+    key = str(comic)
+    if key not in BIBLES:
+        f = Path(comic) / "bible.yaml"
+        BIBLES[key] = (yaml.safe_load(f.read_text(encoding="utf-8")) or {}) if f.exists() else {}
+    return BIBLES[key]
+
+
+def is_auto(it, script_auto=False):
+    if it.kind not in ("speech", "shout", "whisper", "thought", "narration"):
+        return False
+    if it.spec.get("at"):
+        return AUTO == "all"
+    pos = it.spec.get("pos")
+    if pos and str(pos).startswith(("above", "below")):
+        return False
+    return pos == "auto" or AUTO or (pos is None and script_auto)
 
 
 VOICES = {}     # comic dir -> {character id: balloon style}, from bible.yaml
@@ -1054,8 +1118,12 @@ def load_voices(comic):
 
 
 def layout(comic, part, script, fonts, W):
+    import autoplace
     load_voices(comic)
+    bible = load_bible(comic)
+    script_auto = bool(script.get("auto_place"))
     notes, placed, all_items = [], [], []
+    all_rects = []
     panels = [p for p in script.get("panels") or [] if not p.get("skip")]
     y = 0
     prev_below = []            # (item, owner rect) waiting for the next gutter
@@ -1130,15 +1198,22 @@ def layout(comic, part, script, fonts, W):
             if it.spec.get("to"):
                 o = owner or rects[row[0]["id"]]
                 it.target = (o[0] + it.spec["to"][0] * (o[2] - o[0]), o[1] + it.spec["to"][1] * (o[3] - o[1]))
-        for panel, *_ in boxes:
+        all_rects += list(rects.values())
+        spill = 0.0
+        for panel, f, art, *_ in boxes:
             inner = [it for it in items_by_panel[panel["id"]] if not it.pos.startswith(("above", "below"))]
-            place_inner(inner, rects[panel["id"]], panel, notes, W)
+            rect = rects[panel["id"]]
+            info = autoplace.PanelInfo(comic, getattr(art, "filename", None), art.size if art else (1, 1),
+                                       rect, panel.get("focus", (0.5, 0.5)), panel.get("clear")) if art else \
+                autoplace.PanelInfo(comic, None, (1, 1), rect, (0.5, 0.5), panel.get("clear"))
+            others = [r for r in all_rects if r != rect]
+            spill = max(spill, place_inner(inner, rect, panel, notes, W, info, others, all_items, bible, script_auto))
             all_items += inner
         all_items += [it for it, _ in gutter]
         prev_below = [(it, rects[p["id"]]) for p, *_ in boxes for it in items_by_panel[p["id"]]
                       if it.pos.startswith("below")]
         last_bottom = top + row_h
-        y = max(y + g, last_bottom)
+        y = max(y + g, last_bottom + (spill + GAP if spill > 0 else 0))
 
     need = sum(it.h for it, _ in prev_below) + GAP * (len(prev_below) + 1)
     g = max(GAPS["normal"], need)
@@ -1297,7 +1372,12 @@ def main():
     ap.add_argument("--credit", help="cover credit line, e.g. 'Story by ColdCypher'")
     ap.add_argument("--out", type=Path, help="write the strip here instead of out/part-NN/")
     ap.add_argument("--bg", default="#ffffff")
+    ap.add_argument("--auto", nargs="?", const="free", choices=["free", "all"],
+                    help="place balloons automatically, ignoring pos: (every undragged one); "
+                         "'--auto all' also re-places dragged (at:) ones, for comparing; the script isn't changed")
     a = ap.parse_args()
+    global AUTO
+    AUTO = a.auto
 
     script = yaml.safe_load((a.comic_dir / "parts" / f"part-{a.part:02d}.yaml").read_text(encoding="utf-8"))
     fonts = make_fonts(a.fonts, a.size, a.width,

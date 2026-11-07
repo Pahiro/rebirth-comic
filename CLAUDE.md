@@ -53,3 +53,9 @@ found pale fills too cartoonish, 2026-11-07). Ordinary lines are just the colour
 (a shout, or `ornate: true` on a line) add the ornament border: lightning, bramble roses, bubbles,
 rot drips, smoke, a clock dial. Keep ornate lines rare. Ostrakar's flowers are stand-in shapes until
 real blossom PNGs go in `.claude/skills/webtoon-comic/ornaments/flowers/`.
+
+## Automatic balloon placement (from part 5)
+New part scripts set `auto_place: true` and leave `pos:` off dialogue, so balloons avoid faces,
+hands and figures and aim their tails at the speaker (letter.py + autoplace.py, keep-clear maps from
+`keepclear comic N`, run automatically by `handoff.py pull`). Parts 1-4 keep Bennet's dragged
+positions. Give blocking a clear left/right for each speaker so tails find the right face.

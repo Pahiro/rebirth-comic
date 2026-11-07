@@ -27,6 +27,7 @@ from flask import Flask, abort, jsonify, request, send_file, send_from_directory
 SCRIPTS = Path(__file__).resolve().parent.parent / "scripts"
 sys.path.insert(0, str(SCRIPTS))
 import check_script as cs  # noqa: E402
+import autoplace  # noqa: E402
 import letter  # noqa: E402
 
 STATIC = Path(__file__).resolve().parent / "static"
@@ -155,7 +156,33 @@ def fonts():
 CONTEXT = 420      # px of the neighbouring panels shown above and below the edited one
 
 
-def render_panel(part, panel):
+def clear_overlay(strip, panel, part, rect):
+    """Tint what automatic placement keeps clear: red faces / hand-drawn boxes, amber hands, blue figures."""
+    from PIL import Image as _I
+    art_path = letter.find_art(COMIC, part, panel)
+    if not art_path:
+        return
+    with _I.open(art_path) as art:
+        size = art.size
+    info = autoplace.PanelInfo(COMIC, str(art_path), size, rect, panel.get("focus", (0.5, 0.5)), panel.get("clear"))
+    x0, y0, x1, y1 = (int(v) for v in rect)
+    over = _I.new("RGBA", (x1 - x0, y1 - y0), (0, 0, 0, 0))
+    px, step = over.load(), 4
+    for yy in range(0, y1 - y0, step):
+        for xx in range(0, x1 - x0, step):
+            w = info.weight(x0 + xx, y0 + yy)
+            c = (255, 40, 40, 110) if w > 0.9 else (255, 190, 0, 110) if w > 0.6 else (60, 140, 255, 90) if w > 0.2 else None
+            if c:
+                for dy in range(step):
+                    for dx in range(step):
+                        if xx + dx < over.width and yy + dy < over.height:
+                            px[xx + dx, yy + dy] = c
+    base = strip.crop((x0, y0, x1, y1)).convert("RGBA")
+    base.alpha_composite(over)
+    strip.paste(base.convert(strip.mode), (x0, y0))
+
+
+def render_panel(part, panel, clear=False):
     """Render the edited panel between its neighbours, as it sits in the strip, so overlaps with
     the next panel (or an inset pulled up over the previous one) show while editing. Only the
     edited panel's balloons are editable; the neighbours' come back as 'ghosts' for collision checks."""
@@ -170,6 +197,8 @@ def render_panel(part, panel):
         context = [dict(panel, skip=False)]
     strip, placed, items, height, notes = letter.render(COMIC, part, {"panels": context}, fonts())
     y, img, x = next((p for p in placed if getattr(p[1], "pid", None) == panel["id"]), placed[0])
+    if clear:
+        clear_overlay(strip, panel, part, (x, y, x + img.width, y + img.height))
     top = max(0, int(y) - CONTEXT)
     bottom = min(strip.height, int(y + img.height) + CONTEXT)
     for it in items:      # balloons of this panel may reach past the crop: keep them in view
@@ -291,7 +320,7 @@ def state(part):
 def render_one(part, pid):
     panel = request.get_json()
     try:
-        return jsonify(render_panel(part, panel))
+        return jsonify(render_panel(part, panel, clear=request.args.get("clear") == "1"))
     except SystemExit as e:        # letter.py exits on a bad frame name etc.
         return jsonify({"error": str(e)}), 400
     except Exception as e:         # noqa: BLE001
