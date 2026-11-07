@@ -47,7 +47,9 @@ Only a memory that was never on the page gets generated, with the earlier panel 
 ## Dragon balloon styles
 Each Elder dragon speaks in its own balloon (letter.py `BALLOON_STYLES`). Set `balloon:` on the
 dragon when it enters bible.yaml: Vharoth `dragon` (set), Ythril `storm` (yellow), Ostrakar `grove`
-(green), Sarneth `tide` (blue), Morvaine `rot`, Hesk `shade`, Auren `dawn`. Ordinary lines are just
-the colours; impact moments (a shout, or `ornate: true` on a line) add the ornament border
-(lightning, flowers, bubbles). Keep ornate lines rare. Ostrakar's flowers are stand-in shapes until
+(green), Sarneth `tide` (blue), Morvaine `rot` (olive), Hesk `shade` (grey), Auren `dawn` (gold).
+All are near-black painted balloons like Vharoth's, with the colour in the rim, text and glow (Bennet
+found pale fills too cartoonish, 2026-11-07). Ordinary lines are just the colours; impact moments
+(a shout, or `ornate: true` on a line) add the ornament border: lightning, bramble roses, bubbles,
+rot drips, smoke, a clock dial. Keep ornate lines rare. Ostrakar's flowers are stand-in shapes until
 real blossom PNGs go in `.claude/skills/webtoon-comic/ornaments/flowers/`.

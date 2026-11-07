@@ -415,7 +415,7 @@ panels:
     lighting: dim grey light, the red glow at his chest
     text:
       - {type: speech, speaker: cassian, text: "What did you do to me?", pos: top-left, to: [0.307, 0.16]}
-      - {type: speech, speaker: vharoth, text: "A heart for a heart. It will sleep. It will wait. When you need it most, it will wake.", to: [0.829, 0.88], at: [0.726, 0.884], style: smoulder}
+      - {type: speech, speaker: vharoth, text: "A heart for a heart. It will sleep. It will wait. When you need it most, it will wake.", to: [0.829, 0.88], at: [0.726, 0.884]}
   - id: p41
     frame: wide
     location: throat_caldera

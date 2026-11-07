@@ -24,7 +24,7 @@ const round = x => Math.round(x * 1000) / 1000;
 
 const TYPES = ['speech', 'thought', 'narration', 'shout', 'whisper', 'sfx'];
 // special-voice balloons from letter.py BALLOON_STYLES; a character's default is `balloon:` in bible.yaml
-const BALLOON_STYLES = ['dragon', 'ember', 'smoulder', 'scales', 'storm', 'grove', 'tide', 'rot', 'shade', 'dawn'];
+const BALLOON_STYLES = ['dragon', 'storm', 'grove', 'tide', 'rot', 'shade', 'dawn'];
 const POSITIONS = ['top-left', 'top', 'top-right', 'mid-left', 'mid', 'mid-right', 'bottom-left', 'bottom',
   'bottom-right', 'above-left', 'above', 'above-right', 'below-left', 'below', 'below-right'];
 const STORY_KEYS = ['shot', 'action', 'lighting', 'blocking', 'extras'];
