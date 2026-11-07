@@ -334,6 +334,16 @@ characters:
       wedge-shaped head with small deep-set glossy black eyes and a lipless mouth of short black teeth; the
       throat and the underside of the neck glow a dull ember-red from inside, like a forge seen through
       slate; no wings, no horns, no frills
+  rusk_horse:
+    aka: [grey horse, horse]   # names the blocking may use (autoplace matches tails to faces by them)
+    # Rusk's "old one" (ch 5): rides out with him, carries Wren home. Derived (rule 11).
+    creature: true
+    identity: >-
+      Master Rusk's old horse: a big, heavy-boned old gelding of about 20, 16 hands at the shoulder, a pale
+      flea-bitten grey coat speckled all over with small dark-grey flecks, a darker grey mane and tail worn
+      short and a little ragged, a long patient head with a dished-in hollow above each eye, white hairs
+      around the muzzle, a calm drooping lower lip; an old, plain, dark-brown leather saddle worn pale at
+      the edges and a plain brown leather bridle
   hunter:
     aka: [hunter]   # names the blocking may use (autoplace matches tails to faces by them)
     sheet: false
@@ -447,6 +457,7 @@ props:
   whetstone:
     description: a small grey kitchen whetstone, a worn flat bar of stone
   drake_heart:
+    sheet: true
     description: >-
       a drake's heart the size of a loaf of bread, dark red and heavy, with a dull ember-orange glow deep
       inside it like the last coal in a grate

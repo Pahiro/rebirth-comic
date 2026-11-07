@@ -39,6 +39,13 @@ Wait: generate this after maribel v8 is approved, because it is drawn from that 
 ## wren v11  →  refsheets/wren-v11.png
 Wait: generate this after wren v10 is approved, because it is drawn from that sheet. Run --write again to get its prompt.
 
+## rusk_horse v1  →  refsheets/rusk_horse-v1.png
+Attach: refsheets/cassian-v1.png
+
+```
+Korean manhwa style digital illustration for a dark fantasy webtoon; sharp confident black ink linework with heavy spotted blacks; dramatic chiaroscuro cel shading with two hard shadow tones and a thin rim light; desaturated palette of ash grey, bone white, iron black and dried-blood crimson, with ember-orange and gold as the only warm accents; adults have realistic proportions (8 heads tall), sharp angular faces and intense narrow eyes; children are drawn softer, with rounder faces, larger expressive eyes and gentle features, so they look small and delicate against the hard world; textured painterly backgrounds of grime, smoke, soot and weathered stone behind crisp characters. Character reference sheet (model sheet) of ONE character on a plain light-grey background with soft studio lighting, every figure fully rendered and painted with realistic shading, not flat line art. Exactly three full-body views of the same person at the same scale, standing side by side with wide empty space between them so they never overlap: front view on the left, side profile in the middle, back view on the right. Neutral expression, relaxed standing pose, arms slightly away from the body so the whole outfit is visible. The attached cassian-v1.png is a STYLE reference only: match its painting technique, rendering, lighting and palette exactly, but copy none of its content. Draw only the character described here. Character: Master Rusk's old horse: a big, heavy-boned old gelding of about 20, 16 hands at the shoulder, a pale flea-bitten grey coat speckled all over with small dark-grey flecks, a darker grey mane and tail worn short and a little ragged, a long patient head with a dished-in hollow above each eye, white hairs around the muzzle, a calm drooping lower lip; an old, plain, dark-brown leather saddle worn pale at the edges and a plain brown leather bridle. no text, no letters, no numbers, no runes or writing, no speech bubbles, no captions, no watermark, no signature, no labels, no arrows, no colour swatches.
+```
+
 ## loc:greywood_ravine v1  →  refsheets/loc-greywood_ravine-v1.png
 Attach: refsheets/cassian-v1.png
 
@@ -58,3 +65,10 @@ Wait: generate this after wren v11 is approved, because it is drawn from that sh
 
 ## wren v13  →  refsheets/wren-v13.png
 Wait: generate this after wren v12 is approved, because it is drawn from that sheet. Run --write again to get its prompt.
+
+## prop:drake_heart v1  →  refsheets/prop-drake_heart-v1.png
+Attach: refsheets/cassian-v1.png
+
+```
+Korean manhwa style digital illustration for a dark fantasy webtoon; sharp confident black ink linework with heavy spotted blacks; dramatic chiaroscuro cel shading with two hard shadow tones and a thin rim light; desaturated palette of ash grey, bone white, iron black and dried-blood crimson, with ember-orange and gold as the only warm accents; adults have realistic proportions (8 heads tall), sharp angular faces and intense narrow eyes; children are drawn softer, with rounder faces, larger expressive eyes and gentle features, so they look small and delicate against the hard world; textured painterly backgrounds of grime, smoke, soot and weathered stone behind crisp characters. Object reference sheet of ONE prop on a plain light-grey background with soft studio lighting, fully rendered and painted with realistic shading, not flat line art: the same object shown from the front, the side, the back and from above, plus a close-up of its most distinctive detail, all at a consistent scale. No people, no hands. The attached cassian-v1.png is a STYLE reference only: match its painting technique, rendering, lighting and palette, but draw only the object described here. Object: a drake's heart the size of a loaf of bread, dark red and heavy, with a dull ember-orange glow deep inside it like the last coal in a grate. no text, no letters, no numbers, no runes or writing, no speech bubbles, no captions, no watermark, no signature, no labels, no arrows, no colour swatches.
+```

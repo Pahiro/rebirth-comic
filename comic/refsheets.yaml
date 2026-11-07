@@ -1296,3 +1296,25 @@ prop:arming_sword:
       double-edged steel blade polished back to bright steel but pitted near the hilt,
       a simple straight iron crossguard, a short grip wound with worn dark-brown leather,
       a plain round iron pommel; no scabbard, no decoration'
+rusk_horse:
+- version: 1
+  look_hash: 7d578974cc
+  first_needed: 5/p29
+  image: refsheets/rusk_horse-v1.png
+  approved: false
+  look:
+    identity: 'Master Rusk''s old horse: a big, heavy-boned old gelding of about 20,
+      16 hands at the shoulder, a pale flea-bitten grey coat speckled all over with
+      small dark-grey flecks, a darker grey mane and tail worn short and a little
+      ragged, a long patient head with a dished-in hollow above each eye, white hairs
+      around the muzzle, a calm drooping lower lip; an old, plain, dark-brown leather
+      saddle worn pale at the edges and a plain brown leather bridle'
+prop:drake_heart:
+- version: 1
+  look_hash: 9bd93463da
+  first_needed: 5/p69
+  image: refsheets/prop-drake_heart-v1.png
+  approved: false
+  look:
+    object: a drake's heart the size of a loaf of bread, dark red and heavy, with
+      a dull ember-orange glow deep inside it like the last coal in a grate

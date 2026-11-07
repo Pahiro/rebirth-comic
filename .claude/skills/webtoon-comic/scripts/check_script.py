@@ -347,7 +347,7 @@ def check(comic, part_no):
         if fam and char.get("heritage") and not char.get("heritage_reason"):
             errors.append(f"character '{cid}': overrides family '{fam}' heritage without "
                           f"'heritage_reason' (adopted? mixed parentage?) — relatives must match")
-        if not fam and not char.get("heritage"):
+        if not fam and not char.get("heritage") and not char.get("creature"):
             warns.append(f"character '{cid}': no heritage/family — ethnicity and skin tone "
                          f"will drift unless they're in the identity string")
         outfit = char.get("outfit")

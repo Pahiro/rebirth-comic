@@ -327,9 +327,9 @@ panels:
     frame: wide
     scene_break: true
     location: ashgrove_manor
-    characters: [roderic, rusk, groom]
+    characters: [roderic, rusk, groom, rusk_horse]
     extras: two grooms on horseback, a boy leading three hounds on leashes, a packhorse loaded with long spears
-    pose: {roderic: "on a grey horse, waving his hat at the house", rusk: "riding an old grey horse, not waving", groom: "on foot, leading a packhorse loaded with spears"}
+    pose: {roderic: "on a sleek young dapple-grey horse, waving his hat at the house", rusk: "riding his old grey horse, not waving", rusk_horse: "walking steadily, Rusk in the saddle", groom: "on foot, leading a packhorse loaded with spears"}
     blocking: the young man rides at the front on the left waving his hat; the old knight rides behind him; the groom leads the packhorse on the right
     shot: wide shot of the party riding out across the gravel
     action: a small hunting party rides out from the manor at dawn, the young man in front waving his hat at the house, hounds straining at their leashes
@@ -385,8 +385,8 @@ panels:
   - id: p34
     frame: full
     location: ashgrove_manor
-    characters: [rusk]
-    pose: {rusk: "walking slowly, leading his old grey horse by the bridle"}
+    characters: [rusk, rusk_horse]
+    pose: {rusk: "walking slowly, leading his old horse by the bridle", rusk_horse: "plodding behind him, head low"}
     shot: medium shot of the old knight walking toward the house
     action: the old knight comes last, on foot, leading his horse, his face grey and drawn under the dirt
     lighting: last red light of sunset
@@ -886,9 +886,8 @@ panels:
     frame: wide
     scene_break: true
     location: greywood_ravine
-    characters: [rusk, wren]
-    extras: an old grey horse standing on the top of the bank
-    pose: {rusk: "climbing slowly down off the grey horse on the top of the right bank", wren: "sitting small by the pool on the stones below"}
+    characters: [rusk, wren, rusk_horse]
+    pose: {rusk_horse: "standing on the top of the right bank", rusk: "climbing slowly down off the grey horse on the top of the right bank", wren: "sitting small by the pool on the stones below"}
     blocking: the old knight gets down off his horse on the top of the right bank; the little girl sits far below by the pool on the left
     shot: wide shot down the ravine in grey light
     action: a grey horse stands on the bank above the ravine and an old man gets down off it slowly; below, the little girl sits by the pool next to the dead drake
@@ -961,9 +960,8 @@ panels:
     frame: tall
     gap: pause
     location: greywood
-    characters: [rusk, wren]
-    extras: an old grey horse
-    pose: {rusk: "riding the grey horse, holding the little girl in front of him", wren: "asleep against his chest, wrapped in a brown wool cloak so only her face shows"}
+    characters: [rusk, wren, rusk_horse]
+    pose: {rusk_horse: "walking slowly toward the viewer", rusk: "riding the old horse, holding the little girl in front of him", wren: "asleep against his chest, wrapped in a brown wool cloak so only her face shows"}
     shot: tall shot of the horse walking through the wood toward the viewer
     action: the old knight rides home slowly through the wood with the little girl asleep against his chest, bundled in his brown cloak so only her face shows; he is singing quietly
     lighting: golden sunrise behind them through the trees
