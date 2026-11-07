@@ -620,7 +620,9 @@ def _sheet_entry(comic, manifest, key, stem, look, at, pending):
     versions = manifest.setdefault(key, [])
     entry = next((v for v in versions if v["look_hash"] == h), None)
     if not entry:
-        n = len(versions) + 1
+        n = max([int(v["version"]) for v in versions] + [0]) + 1   # never reuse a number: old versions may have been dropped
+        while (comic / f"refsheets/{stem}-v{n}.png").exists():
+            n += 1
         entry = {"version": n, "look_hash": h, "first_needed": at,
                  "image": f"refsheets/{stem}-v{n}.png", "approved": False, "look": look}
         versions.append(entry)
@@ -638,8 +640,10 @@ def _prune_stale(comic, manifest, part_no, used):
     for key, versions in manifest.items():
         keep = [v for v in versions if id(v) in used or v.get("approved")
                 or (comic / v["image"]).exists() or not str(v["first_needed"]).startswith(f"{part_no}/")]
-        for i, v in enumerate(keep, 1):
-            if v["version"] != i and not v.get("approved") and not (comic / v["image"]).exists():
+        drawn = [int(v["version"]) for v in keep if v.get("approved") or (comic / v["image"]).exists()]
+        floor = max(drawn + [0])
+        for i, v in enumerate([v for v in keep if not (v.get("approved") or (comic / v["image"]).exists())], floor + 1):
+            if v["version"] != i:
                 stem = v.get("_stem") or Path(v["image"]).stem.rsplit("-v", 1)[0]
                 v["version"], v["image"] = i, f"refsheets/{stem}-v{i}.png"
         versions[:] = keep

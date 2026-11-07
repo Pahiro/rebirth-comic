@@ -1,5 +1,5 @@
 {
- "next": 372,
+ "next": 385,
  "requests": {
   "r-0001": {
    "kind": "sheet",
@@ -2663,6 +2663,84 @@
    "state": "received",
    "file": "r-0371_p22.png",
    "fresh": true
+  },
+  "r-0372": {
+   "kind": "sheet",
+   "key": "maribel",
+   "target": "refsheets/maribel-v7.png",
+   "state": "requested"
+  },
+  "r-0373": {
+   "kind": "sheet",
+   "key": "mistress_hollin",
+   "target": "refsheets/mistress_hollin-v1.png",
+   "state": "requested"
+  },
+  "r-0374": {
+   "kind": "sheet",
+   "key": "roderic",
+   "target": "refsheets/roderic-v1.png",
+   "state": "requested"
+  },
+  "r-0375": {
+   "kind": "sheet",
+   "key": "rusk",
+   "target": "refsheets/rusk-v1.png",
+   "state": "requested"
+  },
+  "r-0376": {
+   "kind": "sheet",
+   "key": "wren",
+   "target": "refsheets/wren-v4.png",
+   "state": "requested"
+  },
+  "r-0377": {
+   "kind": "sheet",
+   "key": "wren",
+   "target": "refsheets/wren-v5.png",
+   "state": "requested"
+  },
+  "r-0378": {
+   "kind": "sheet",
+   "key": "loc:armoury",
+   "target": "refsheets/loc-armoury-v1.png",
+   "state": "requested"
+  },
+  "r-0379": {
+   "kind": "sheet",
+   "key": "loc:great_hall",
+   "target": "refsheets/loc-great_hall-v1.png",
+   "state": "requested"
+  },
+  "r-0380": {
+   "kind": "sheet",
+   "key": "loc:long_gallery",
+   "target": "refsheets/loc-long_gallery-v1.png",
+   "state": "requested"
+  },
+  "r-0381": {
+   "kind": "sheet",
+   "key": "loc:manor_stairs",
+   "target": "refsheets/loc-manor_stairs-v1.png",
+   "state": "requested"
+  },
+  "r-0382": {
+   "kind": "sheet",
+   "key": "loc:practice_yard",
+   "target": "refsheets/loc-practice_yard-v1.png",
+   "state": "requested"
+  },
+  "r-0383": {
+   "kind": "sheet",
+   "key": "prop:oak_sword",
+   "target": "refsheets/prop-oak_sword-v1.png",
+   "state": "requested"
+  },
+  "r-0384": {
+   "kind": "sheet",
+   "key": "prop:rusk_waster",
+   "target": "refsheets/prop-rusk_waster-v1.png",
+   "state": "requested"
   }
  }
 }

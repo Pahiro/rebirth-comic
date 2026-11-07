@@ -231,3 +231,79 @@ events:
         base: a plain long-sleeved white cotton nightdress to the ankles with a small frilled collar, bare feet
         back: plain back of the white nightdress
     note: That night.
+
+  # ---- Part 4: The Bargain. Wren 6 to 7, Maribel 9 to 10: one age each covers the chapter. ----
+  - at: 4/p01
+    set:
+      time: a summer afternoon
+      weather: a warm, hazy summer day
+      wren.outfit:
+        base: >-
+          a high-necked dark slate-blue wool dress with long fitted sleeves and a knee-length full
+          skirt, a small white linen collar, a pale grey linen pinafore apron over it, black wool
+          stockings and black leather buckle shoes
+        back: plain back of the slate-blue dress, the pinafore tied in a neat bow at the small of her back
+    note: Roderic's summer, Wren 6. Her bible day dress (wren-v3).
+  - at: 4/p08
+    set:
+      time: night
+      wren.outfit:
+        base: a plain long-sleeved white cotton nightdress to the ankles with a small frilled collar, bare feet
+        back: plain back of the white nightdress
+    note: The third stair, that night.
+  - at: 4/p15
+    set:
+      time: morning
+      wren.outfit:
+        base: >-
+          a high-necked dark slate-blue wool dress with long fitted sleeves and a knee-length full
+          skirt, a small white linen collar, a pale grey linen pinafore apron over it, black wool
+          stockings and black leather buckle shoes
+        back: plain back of the slate-blue dress, the pinafore tied in a neat bow at the small of her back
+  - at: 4/p19
+    set: {time: day}
+    note: The armoury.
+  - at: 4/p34
+    set: {time: evening}
+  - at: 4/p35
+    set: {time: day}
+    note: Mistress Hollin's eleven months.
+  - at: 4/p40
+    set:
+      wren.hair: long, straight, very dark brown hair, almost black, with a blunt fringe, tied back at the nape with a narrow bright cardinal-red silk ribbon in a small bow
+    note: '"For the dancing lessons my mother tied a ribbon in my hair" - she wears it every lesson from here.'
+  - at: 4/p41
+    set:
+      time: evening
+      maribel.outfit:
+        base: a dark-green wool pinafore dress over a cream linen blouse with puffed short sleeves, white knee socks, scuffed brown leather shoes
+        back: the dark-green pinafore's crossed straps over the cream blouse
+    note: Maribel back in her bible day dress (at 8 to 9).
+  - at: 4/p43
+    set: {time: day}
+  - at: 4/p45
+    set: {time: morning}
+    note: Dawnday.
+  - at: 4/p48
+    set: {time: day}
+  - at: 4/p52
+    set:
+      time: day
+      weather: a cold, grey late-autumn day, bare trees, a low pale sky
+      wren.outfit:
+        base: >-
+          a plain dark-brown wool riding dress with long sleeves, a calf-length full skirt and a small
+          cream linen collar, brown leather ankle boots
+        back: plain back of the brown riding dress
+    note: Rusk arrives a month after her seventh birthday, before winter. Riding dress for the yard (derived).
+  - at: 4/p73
+    set:
+      time: night
+      wren.hair: long, straight, very dark brown hair, almost black, with a blunt fringe, tied back at the nape with a narrow black ribbon
+      wren.outfit:
+        base: a plain long-sleeved white cotton nightdress to the ankles with a small frilled collar, bare feet
+        back: plain back of the white nightdress
+      maribel.outfit:
+        base: a plain long-sleeved cream flannel nightdress to the ankles, bare feet
+        back: plain back of the cream nightdress
+    note: That night; the ribbon comes out for bed.

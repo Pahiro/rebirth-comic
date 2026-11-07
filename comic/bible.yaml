@@ -272,6 +272,43 @@ characters:
     hair: messy dark-brown hair in a fraying plait
     outfit: a knee-length patched smock dress of faded brown linen with rolled-up sleeves, a frayed rope belt, mud-spattered bare feet and shins
 
+  # ── Part 4: The Bargain ────────────────────────────────────────────────────
+  roderic:
+    family: ashgrove
+    identity: "Roderic Ashgrove: youth, 16, tall and slim, handsome, a smooth, confident oval face, cool grey eyes like his uncle's, a straight nose and a pleasant, practised smile that never reaches the eyes"   # derived
+    hair: wavy dark-blond hair worn to the collar and swept back
+    outfit:   # derived: the heir dressing like one
+      base: >-
+        a fashionable fitted doublet of sky-blue silk with a row of small silver buttons, a white linen
+        shirt with lace at the cuffs and a falling lace collar, dove-grey breeches, polished black knee
+        boots, a short dark-blue half-cape slung over his left shoulder
+      back: the short dark-blue half-cape over the left shoulder of the sky-blue doublet
+  mistress_hollin:
+    heritage: northern European-looking, pale skin
+    identity: "Mistress Agathe Hollin: woman, about 60, tall, thin and very upright, a long severe face with a high-bridged nose, sharp pale-blue eyes, thin pursed lips, fine wrinkles"   # derived
+    hair: iron-grey hair scraped into a tight bun under a small black lace cap
+    outfit:   # derived: a governess who has finished earls' daughters
+      base: >-
+        a high-necked gown of plain black silk with long tight sleeves and a full floor-length skirt, a
+        small starched white lace collar, a round black jet brooch at the throat, black leather shoes
+      back: plain back of the black silk gown, buttoned closed down the spine
+  rusk:
+    heritage: northern European-looking, weathered ruddy skin
+    identity: "Master Tobin Rusk: man, about 60, big and broad (186 cm) and a little heavy, slow-moving, a weathered square face with a broken, crooked nose, deep crow's feet, small sharp grey eyes, a short grizzled grey beard; his left hand is missing its ring finger and little finger, healed to old stumps"   # derived (missing fingers: supporting-cast.md)
+    hair: iron-grey hair cropped short, thinning on top
+    outfit:   # derived: a common-born knight with nothing left but his kit
+      base: >-
+        a worn, scuffed dark-brown leather jerkin laced over an undyed linen shirt with the sleeves rolled
+        to the elbow, faded dark-blue wool breeches, old tall brown riding boots cracked at the ankles, a
+        plain wide brown leather belt
+      back: plain back of the worn brown leather jerkin
+  groom:
+    sheet: false
+    heritage: northern European-looking, fair freckled skin
+    identity: "the groom: young man, about 20, lanky, a long freckled face"
+    hair: untidy straw-blond hair
+    outfit: a brown wool smock with rolled sleeves, a leather apron, muddy boots
+
 props:
   cassian_sword:
     sheet: true
@@ -334,6 +371,29 @@ props:
     description: >-
       tall white and gold banners on poles, some bearing a gold sunburst and others a gold
       eight-spoked wheel, no writing
+
+  # ── Part 4 ──
+  oak_sword:
+    sheet: true
+    description: >-
+      a boy's practice sword about 70 cm long, carved from one piece of very old, dark oak worn smooth and
+      almost black with age: a flat, blunt wooden blade with a band of black iron wrapped round its base
+      for weight, a short square wooden crossguard and a grip bound in cracked dark leather
+  rusk_waster:
+    sheet: true
+    description: >-
+      a man's wooden practice sword (a waster) about 100 cm long of pale ash wood, a flat blunt blade
+      nicked and scuffed along both edges, a plain wooden crossguard, a grip wound with faded red cord
+  red_ribbon:
+    description: a narrow ribbon of bright cardinal-red silk, about a finger wide
+  hollin_fan:
+    description: a folded black lace fan on thin ebony sticks
+  sampler:
+    description: a small embroidery sampler of cream linen stretched in a round wooden hoop, rows of tiny, perfectly even red and blue cross-stitch
+  small_book:
+    description: a small brown leather-bound book
+  accounts_book:
+    description: a large open account book with long columns of handwritten figures
 
 locations:
   throat_slope:
@@ -497,6 +557,71 @@ locations:
   void:
     setting: exterior
     description: an endless black void with no ground, no horizon and no light except what is described
+
+  # ── Part 4 ──
+  long_gallery:
+    setting: interior
+    sheet: true
+    description: >-
+      the long gallery on the upper floor of an old manor house: a long narrow room with dark oak
+      floorboards and a faded red runner carpet down its middle, a row of tall mullioned windows with deep
+      cushioned window seats along one side, a row of family portraits in heavy, tarnished gilt frames
+      along the other, a carved oak banister at the far end where the stairs come up
+    layout: >-
+      looking down the gallery from the near end, the windows and window seats are always on the right
+      and the portraits always on the left; the banister and stair head are at the far end
+  manor_stairs:
+    setting: interior
+    sheet: true
+    description: >-
+      the main staircase of an old manor house: a wide straight flight of dark oak stairs with carved
+      balusters, rising along a panelled wall from the entrance hall to a landing; at the foot of the
+      stairs, across the flagstone hall, the door of the lord's study
+    layout: >-
+      seen from the landing looking down, the stairs run straight down away from the viewer; the
+      panelled wall is on the left and the banister on the right; the study door is in the far wall of
+      the hall, straight ahead at the bottom of the stairs
+  edric_study:
+    setting: interior
+    description: >-
+      a lord's small study in an old manor house: dark wood panelling, a heavy oak desk piled with
+      account books and papers, a single candle in a brass holder, shelves of ledgers, a narrow window
+      with heavy curtains
+  armoury:
+    setting: interior
+    sheet: true
+    description: >-
+      a long, cold, disused armoury in an old manor: rough grey stone walls, a stone-flagged floor thick
+      with dust, wooden racks of rusted old spears and pikes along both long walls, dented helmets on
+      pegs, cobwebs, one high narrow window throwing a shaft of dusty light; a broken halberd leaning in
+      the far corner
+    layout: >-
+      the door is at the near end; the one high window is in the far wall; the racks run along both long
+      walls; the broken halberd leans in the far left-hand corner
+  great_hall:
+    setting: interior
+    sheet: true
+    description: >-
+      the great hall of an old manor house: a long, high room with a flagstone floor, a steep timber roof
+      of dark beams with a brown water stain on the plaster between two beams where the roof leaks, a huge
+      stone fireplace, faded tapestries, a long oak table, and at the far end a low wooden dais with one
+      tall carved chair
+    layout: >-
+      looking from the doors at the near end, the dais and its carved chair are at the far end, the
+      fireplace is in the left wall and the tall windows are in the right wall; the long table stands along
+      the left wall near the fireplace
+  practice_yard:
+    setting: exterior
+    sheet: true
+    description: >-
+      a small walled practice yard behind a manor's stables: a square of packed bare earth, a low wall of
+      grey fieldstone, a wooden rack of wooden practice swords, a straw-stuffed training dummy on a post,
+      a stone water trough, the open stable doors along one side, and above the far wall the slate roofs
+      and the squat old bell tower of the manor
+    layout: >-
+      the stables with their open doors run along the left side; the low wall is at the far side with the
+      manor roofs and the bell tower rising beyond it; the sword rack and the water trough stand against
+      the right-hand wall; the training dummy is in the near right corner
 
 prompt_state_keys: [time, weather]
 
