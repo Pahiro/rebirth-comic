@@ -18,7 +18,8 @@ Arc 1 is chapters 1–12 of Season 1 (see `ending-and-arcs.md`). Chapters 1–3 
   asks for her hand.** The man who poisoned her wants to marry her.
 - **The poison** is *dawnmilk*, a Church draught that locks a cultivator's channels shut for hours.
   Only the Church brews it.
-- **The shard leaves a scar:** an ember-coloured, scale-shaped scar over Cassian's heart. At his
+- **The shard leaves a scar:** an ember-coloured, scale-shaped scar over Cassian's heart, because it was
+  forced on him (forced power scars, chosen power doesn't: see `power-and-seal.md`). At his
   trial the Church holds it up as the proof that he's "dragon-tainted". The gift becomes the excuse
   to kill him.
 - **Rook was in Merrow's cage in the old timeline too.** The charity secretly buys dragon-touched

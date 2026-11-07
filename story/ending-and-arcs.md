@@ -183,7 +183,8 @@ mirror, death against life.
 
 ### Tells, not marks (Bennet, 2026-11-07)
 
-**No heart leaves a mark on her body.** Wren stays beautiful throughout. Scars come only from ordinary
+**No heart leaves a mark on her body,** because she chooses every one (forced power scars, chosen
+power doesn't: see `power-and-seal.md`). Wren stays beautiful throughout. Scars come only from ordinary
 wounds in battle, never strange scales or growths she has to hide in everyday life. In every ordinary
 panel she is simply Wren.
 

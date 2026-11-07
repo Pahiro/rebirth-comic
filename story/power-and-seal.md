@@ -79,6 +79,21 @@ Lance-Commander) could still kill her outright, which is why being found out is 
   when she takes their hearts. Their wills live on inside her, quiet at first: a hunger she feels and
   voices she has to argue with (Morvaine's pull in arc 7). They never change what she feels for
   anyone; that is always her own. They're also the key to the ending.
+- **Forced power scars; chosen power doesn't** (Bennet, 2026-11-07). Draconic power pushed into a body
+  against its will leaves a mark. Power taken by choice leaves none.
+  - **Cassian:** Vharoth forced the shard into him ("My hands wouldn't open." / "What did you do to
+    me?", ch 1), so it left the ember-coloured, scale-shaped scar over his heart that the Church held up
+    at his trial (ch 2).
+  - **The dragon-touched children** never chose it either: their mark is their pale eyes (Rook's
+    "strange pale eyes" that the priests make the sign at, ch 1). It's how the Church and Merrow's buyers
+    find them, and why the borderfolk hide those babies (ch 6). Keep it to the eyes, drawn as striking,
+    not ugly.
+  - **The Church's experiments force it** (blackmilk testing in Voss's mine, arc 3; the hatcheries):
+    the children it was forced into carry scars like Cassian's. That's evidence in arc 9, and a horror
+    Wren recognises because she remembers the scar on her old chest.
+  - **Wren** takes every heart by choice (ch 5: "The shard said no… I did it anyway"), so none of them
+    scar her. The irony is the series' own: the Church calls the scarred "dragon-tainted", but the scars
+    are the mark of what was done to them, and the one who chose the dragons' power carries no mark at all.
 - **No heart changes who she is** (Bennet, 2026-11-07). Hearts change her power and her body. Her
   coldness is Cassian's soldier's mask, not the hearts (see "Wren's mask" in `concept.md`).
 - **Rook doesn't know about the hearts** (Bennet, 2026-11-06). Wren hides them from her like everything
