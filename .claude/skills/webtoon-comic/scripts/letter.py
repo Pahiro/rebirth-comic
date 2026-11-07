@@ -422,6 +422,9 @@ class Item:
             md.polygon(poly, fill=255)
         bw = max(3, int(s * st["border_w"])) | 1
         rim = mask.filter(ImageFilter.MaxFilter(bw * 2 + 1))
+        orn = self._ornament(st)
+        if orn in ORNAMENTS_BEHIND:   # the parts of an ornament that sit behind the balloon
+            ORNAMENTS_BEHIND[orn](self, layer, ox, oy, tip)
         if st.get("glow"):
             halo = rim.filter(ImageFilter.MaxFilter(7 * SS | 1)).filter(ImageFilter.GaussianBlur(9 * SS))
             g = Image.new("RGBA", layer.size, st["glow"])
@@ -437,7 +440,6 @@ class Item:
             layer.paste(Image.new("RGBA", layer.size, st["fill_hi"]), (0, 0), core)
             grain = Image.effect_noise(layer.size, 40).point(lambda v: max(0, v - 128) // 6)
             layer.paste(Image.new("RGBA", layer.size, (255, 255, 255, 255)), (0, 0), ImageChops.multiply(grain, mask))
-        orn = self._ornament(st)
         if orn:
             ORNAMENTS[orn](self, layer, ox, oy, tip)
 
@@ -574,7 +576,7 @@ class Item:
                   width=max(1, int(1.2 * SS)))
 
     def _orn_drips(self, layer, ox, oy, tip):
-        """Rot: thick drips sagging off the lower rim, mould blooms and drifting spores round the top."""
+        """Rot, behind the balloon: thick drips seeping out from under the lower rim."""
         st = BALLOON_STYLES[self.voice]
         rng = self._rng(4)
         d = ImageDraw.Draw(layer)
@@ -582,16 +584,22 @@ class Item:
         for a in self._free_angles(tip, 11, rng, 0.35):
             if math.sin(a) < 0.25:
                 continue   # drips hang only from the lower part
-            x, y = self._ring(ox, oy, a, 0.97)
-            L = rng.uniform(0.18, 0.42) * ry
+            x, y = self._ring(ox, oy, a, 0.88)   # starts under the rim, so it seeps out from behind
+            L = rng.uniform(0.32, 0.62) * ry
             w = rng.uniform(4, 7) * SS
             body = [(x - w, y), (x + w, y), (x + w * 0.55, y + L * 0.7), (x, y + L), (x - w * 0.55, y + L * 0.7)]
             d.polygon(body, fill=st["border"])
             b = w * 1.05
             d.ellipse((x - b, y + L - b * 1.2, x + b, y + L + b * 0.9), fill=st["border"])
             d.ellipse((x - b * 0.35, y + L - b * 0.6, x, y + L - b * 0.2), fill=st["orn2"])
+
+    def _orn_drips_back(self, layer, ox, oy, tip):
+        """Rot, behind the balloon: mould blooms creeping out from under the rim, spores drifting up."""
+        st = BALLOON_STYLES[self.voice]
+        rng = self._rng(41)
+        d = ImageDraw.Draw(layer)
         for a in self._free_angles(None, 9, rng, 0):    # mould blooms on the rim
-            x, y = self._ring(ox, oy, a, 1.0)
+            x, y = self._ring(ox, oy, a, 1.03)
             for _ in range(5):
                 rr = rng.uniform(2, 5) * SS
                 jx, jy = rng.uniform(-6, 6) * SS, rng.uniform(-6, 6) * SS
@@ -672,6 +680,8 @@ class Item:
 
 ORNAMENTS = {"lightning": Item._orn_lightning, "flowers": Item._orn_flowers, "bubbles": Item._orn_bubbles,
              "drips": Item._orn_drips, "smoke": Item._orn_smoke, "dial": Item._orn_dial}
+ORNAMENTS_BEHIND = {"drips": lambda *a: (Item._orn_drips_back(*a), Item._orn_drips(*a))}
+ORNAMENTS["drips"] = lambda *a: None   # rot draws everything behind the balloon
 
 
 def overlaps(a, b, gap=8):
