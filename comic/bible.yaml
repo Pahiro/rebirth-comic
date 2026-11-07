@@ -1,7 +1,7 @@
 # bible.yaml: the fixed facts every prompt is built from. Amend it, don't fork it.
 # The story is original, so nearly every visual detail here is derived (rule 11) and is now
 # canon for the comic. See .claude/skills/webtoon-comic/references/bible-template.yaml.
-title: Untitled Rebirth   # working title
+title: Seven Held the World   # chosen 2026-11-07 (was "Untitled Rebirth")
 source: original          # our own story; the prose lives in source/ch-NN.md
 author: Bennet
 # Drive handoff folder: Comic Handoff/<this>. Keep it fixed even when the title changes.
@@ -11,8 +11,9 @@ site:
   hero: 01-p23                      # panel behind the title
   epigraph: Not yet, little king.
   blurb: >-
-    Cassian Vale slew the dragon Vharoth and was burned at the stake for it. He woke as a newborn
-    girl, fifteen years before the war that killed everyone he loved.
+    Cassian Vale killed the dragon Vharoth, and the king he saved burned him for it. Now he is Wren
+    Ashgrove, a lord's unwanted ninth-grade daughter, fifteen years before the war that killed
+    everyone he loved. This time, he knows what is coming.
 mapping:
   1: [1]
   2: [2]

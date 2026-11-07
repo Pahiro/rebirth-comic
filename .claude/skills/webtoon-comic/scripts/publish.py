@@ -13,7 +13,7 @@ The site is plain static files, so any web server can host it. Parts without sli
 remembers each visitor's place (localStorage) and the title page offers to continue from it.
 
 Optional settings, all with fallbacks:
-  bible.yaml   site: {hero: 01-p23, epigraph: "...", blurb: "..."}   hero = panel behind the title
+  bible.yaml   site: {hero: 01-p23, tagline: "...", epigraph: "...", blurb: "..."}   hero = panel behind the title
   part-NN.yaml cover: p34          the panel used for the part's card (default: first slice)
                part_title: "..."   default: the "# Chapter N: Title" heading of its source chapter
 
@@ -24,6 +24,7 @@ The new site is unpacked beside the old one and swapped in, so a shell that was 
 folder is left in the deleted old copy and sees it empty: cd into it again.
 """
 import argparse
+import hashlib
 import html
 import json
 import re
@@ -68,6 +69,7 @@ img{display:block;max-width:100%}
   animation:beat 2.6s ease-in-out infinite}
 @keyframes beat{0%,100%{transform:scale(.8);opacity:.75}14%{transform:scale(1.15);opacity:1}
   26%{transform:scale(.9);opacity:.85}40%{transform:scale(1.05);opacity:1}64%{transform:scale(.8);opacity:.75}}
+.tagline{max-width:30em;margin:24px 0 0;font:500 clamp(17px,4.2vw,21px)/1.4 var(--display);color:var(--bone);letter-spacing:.01em}
 .blurb{max-width:34em;margin:18px 0 0;color:#cfc7b8}
 .go{display:inline-flex;align-items:center;gap:10px;margin-top:30px;padding:14px 22px;border-radius:999px;
   background:var(--ember);color:#1c1a18;font:500 17px/1 var(--text);text-decoration:none}
@@ -137,12 +139,13 @@ INDEX_JS = r"""
 
 
 def page(title, body, cls="", data=""):
+    CSS_V = hashlib.md5(CSS.encode()).hexdigest()[:8]   # a CDN caches /style.css for hours: bust it when it changes
     return ("<!doctype html><html lang=en><head><meta charset=utf-8>"
             "<meta name=viewport content='width=device-width,initial-scale=1,viewport-fit=cover'>"
             "<meta name=robots content='noindex,nofollow'><meta name=theme-color content='#1c1a18'>"
             f"<title>{html.escape(title)}</title>"
             "<link rel=preconnect href='https://fonts.gstatic.com' crossorigin>"
-            f"<link rel=stylesheet href='{FONTS}'><link rel=stylesheet href='/style.css'></head>"
+            f"<link rel=stylesheet href='{FONTS}'><link rel=stylesheet href='/style.css?v={CSS_V}'></head>"
             f"<body class='{cls}' {data}>{body}</body></html>")
 
 
@@ -255,7 +258,12 @@ def main():
         web_image(comic / "panels" / f"{hero}.png", site / "img" / "hero.jpg", 1400)
         hero_img = f"<img src='/img/hero.jpg?v={stamp}' alt='' fetchpriority=high>"
     words = title.split()
-    h1 = "".join(f"<span>{html.escape(w)}</span>" for w in words) if len(words) == 2 else html.escape(title)
+    if len(words) >= 2:   # two lines: "Seven Held / the World"
+        half = (len(words) + 1) // 2
+        h1 = "".join(f"<span>{html.escape(' '.join(ws))}</span>" for ws in (words[:half], words[half:]))
+    else:
+        h1 = html.escape(title)
+    tag = f"<p class=tagline>{html.escape(' '.join(str(cfg['tagline']).split()))}</p>" if cfg.get("tagline") else ""
     epi = (f"<p class=epigraph><span class=ember aria-hidden=true></span>{html.escape(cfg['epigraph'])}</p>"
            if cfg.get("epigraph") else "")
     blurb = f"<p class=blurb>{html.escape(' '.join(str(cfg['blurb']).split()))}</p>" if cfg.get("blurb") else ""
@@ -268,7 +276,7 @@ def main():
             cards.append(f"<div class='part soon'><span class=cap><span class=n>Part {p['n']}</span>"
                          f"<b>{html.escape(p['name'])}</b><span class=meta>Coming soon</span></span></div>")
     names = json.dumps({f"{p['n']:02d}": f"Part {p['n']}" for p in ready})
-    body = (f"<section class=hero>{hero_img}<div class=hero-in><h1>{h1}</h1>{epi}{blurb}{start}</div></section>"
+    body = (f"<section class=hero>{hero_img}<div class=hero-in><h1>{h1}</h1>{tag}{epi}{blurb}{start}</div></section>"
             f"<section class=parts id=parts><h2>Parts</h2>{''.join(cards)}</section>"
             f"<footer>Updated {time.strftime('%-d %B %Y')}</footer><script src='/index.js?v={stamp}'></script>")
     (site / "index.html").write_text(page(title, body, "", f"data-parts='{html.escape(names)}'"), encoding="utf-8")
