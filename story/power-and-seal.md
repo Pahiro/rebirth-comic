@@ -174,6 +174,22 @@ with every Elder heart from arc 4 on (Season 1's drake hearts carry almost none 
      receiving end, and stayed.
    - Rook (and Maribel) answer back. Neither of them is a doormat.
 
+4. **Frightening the people she loves** (Bennet, 2026-11-07). When her temper slips, her eyes can burn
+   ember without her calling it, and sometimes the person she's snapping at sees it. Their fear stops her
+   cold. The anger collapses into guilt, and then into self-doubt: *the Church called me dragon-tainted.
+   Maybe they were right.* It hurts so much because the last faces she saw turned toward her in fear were
+   the crowd at the pyre.
+   - **The sequence:** anger, the eyes, their flinch, her anger gone at once, then her own retreat. She
+     leaves the room, keeps her distance, rebuilds the mask. The repair has to come from them as often as
+     from her.
+   - **Escalation:** Maribel first, once, in Season 1 (the night of the disowning, arc 3, is the natural
+     place: Maribel sees her eyes and stays anyway). Rook glimpses it in arcs 4–5 without understanding,
+     which builds to the Season 2 ending, when she sees every tell at once and steps back. That's the
+     moment Wren has dreaded since the pyre.
+   - **The payoff is the Sun Altar (arc 9):** her eyes burn in front of the whole crowd, the thing they
+     were taught to fear, and this time they choose her anyway. The self-doubt this thread built ends there.
+   - Ration it with the outbursts; it's the same beat seen from the other side.
+
 **Arc 7, the near-break without a mindscape:** Morvaine's pull is the burden at its heaviest. Wren is
 exhausted and short-tempered for chapters, and the grey bloom keeps creeping out of her fingers when she
 doesn't call it. When she finally has the guilty in front of her, before they've acted, she nearly
