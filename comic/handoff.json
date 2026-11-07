@@ -1,5 +1,5 @@
 {
- "next": 526,
+ "next": 530,
  "requests": {
   "r-0001": {
    "kind": "sheet",
@@ -3679,7 +3679,6 @@
    "target": "panels/04-p04.png",
    "state": "received",
    "file": "r-0466_p04.png",
-   "fresh": true,
    "bytes": 2744655
   },
   "r-0467": {
@@ -3688,14 +3687,15 @@
    "target": "panels/04-p06.png",
    "state": "received",
    "file": "r-0467_p06.png",
-   "fresh": true,
    "bytes": 3010320
   },
   "r-0468": {
    "kind": "panel",
    "key": "p15",
    "target": "panels/04-p15.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0468_p15.png",
+   "bytes": 2565489
   },
   "r-0469": {
    "kind": "panel",
@@ -3703,7 +3703,6 @@
    "target": "panels/04-p19.png",
    "state": "received",
    "file": "r-0469_p19.png",
-   "fresh": true,
    "bytes": 2755408
   },
   "r-0470": {
@@ -3712,7 +3711,6 @@
    "target": "panels/04-p21.png",
    "state": "received",
    "file": "r-0470_p21.png",
-   "fresh": true,
    "bytes": 2639429
   },
   "r-0471": {
@@ -3721,7 +3719,6 @@
    "target": "panels/04-p22.png",
    "state": "received",
    "file": "r-0471_p22.png",
-   "fresh": true,
    "bytes": 2760341
   },
   "r-0472": {
@@ -3730,7 +3727,6 @@
    "target": "panels/04-p25.png",
    "state": "received",
    "file": "r-0472_p25.png",
-   "fresh": true,
    "bytes": 2771033
   },
   "r-0473": {
@@ -3739,7 +3735,6 @@
    "target": "panels/04-p26.png",
    "state": "received",
    "file": "r-0473_p26.png",
-   "fresh": true,
    "bytes": 2853532
   },
   "r-0474": {
@@ -3748,7 +3743,6 @@
    "target": "panels/04-p27.png",
    "state": "received",
    "file": "r-0474_p27.png",
-   "fresh": true,
    "bytes": 2701294
   },
   "r-0475": {
@@ -3757,7 +3751,6 @@
    "target": "panels/04-p28.png",
    "state": "received",
    "file": "r-0475_p28.png",
-   "fresh": true,
    "bytes": 2592171
   },
   "r-0476": {
@@ -3766,7 +3759,6 @@
    "target": "panels/04-p29.png",
    "state": "received",
    "file": "r-0476_p29.png",
-   "fresh": true,
    "bytes": 2704120
   },
   "r-0477": {
@@ -3775,7 +3767,6 @@
    "target": "panels/04-p32.png",
    "state": "received",
    "file": "r-0477_p32.png",
-   "fresh": true,
    "bytes": 2667161
   },
   "r-0478": {
@@ -3784,7 +3775,6 @@
    "target": "panels/04-p35.png",
    "state": "received",
    "file": "r-0478_p35.png",
-   "fresh": true,
    "bytes": 2629876
   },
   "r-0479": {
@@ -3793,7 +3783,6 @@
    "target": "panels/04-p36.png",
    "state": "received",
    "file": "r-0479_p36.png",
-   "fresh": true,
    "bytes": 2829390
   },
   "r-0480": {
@@ -3802,7 +3791,6 @@
    "target": "panels/04-p37.png",
    "state": "received",
    "file": "r-0480_p37.png",
-   "fresh": true,
    "bytes": 2938048
   },
   "r-0481": {
@@ -3811,7 +3799,6 @@
    "target": "panels/04-p40.png",
    "state": "received",
    "file": "r-0481_p40.png",
-   "fresh": true,
    "bytes": 2567019
   },
   "r-0482": {
@@ -3820,7 +3807,6 @@
    "target": "panels/04-p41.png",
    "state": "received",
    "file": "r-0482_p41.png",
-   "fresh": true,
    "bytes": 2743512
   },
   "r-0483": {
@@ -3829,7 +3815,6 @@
    "target": "panels/04-p42.png",
    "state": "received",
    "file": "r-0483_p42.png",
-   "fresh": true,
    "bytes": 2475972
   },
   "r-0484": {
@@ -3838,7 +3823,6 @@
    "target": "panels/04-p43.png",
    "state": "received",
    "file": "r-0484_p43.png",
-   "fresh": true,
    "bytes": 2799200
   },
   "r-0485": {
@@ -3847,7 +3831,6 @@
    "target": "panels/04-p45.png",
    "state": "received",
    "file": "r-0485_p45.png",
-   "fresh": true,
    "bytes": 2499371
   },
   "r-0486": {
@@ -3856,14 +3839,15 @@
    "target": "panels/04-p47.png",
    "state": "received",
    "file": "r-0486_p47.png",
-   "fresh": true,
    "bytes": 2511723
   },
   "r-0487": {
    "kind": "panel",
    "key": "p48",
    "target": "panels/04-p48.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0487_p48.png",
+   "bytes": 3012196
   },
   "r-0488": {
    "kind": "panel",
@@ -3871,7 +3855,6 @@
    "target": "panels/04-p49.png",
    "state": "received",
    "file": "r-0488_p49.png",
-   "fresh": true,
    "bytes": 2533853
   },
   "r-0489": {
@@ -3880,38 +3863,47 @@
    "target": "panels/04-p54.png",
    "state": "received",
    "file": "r-0489_p54.png",
-   "fresh": true,
    "bytes": 3162529
   },
   "r-0490": {
    "kind": "panel",
    "key": "p56",
    "target": "panels/04-p56.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0490_p56.png",
+   "bytes": 2841624
   },
   "r-0491": {
    "kind": "panel",
    "key": "p58",
    "target": "panels/04-p58.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0491_p58.png",
+   "bytes": 3493715
   },
   "r-0492": {
    "kind": "panel",
    "key": "p59",
    "target": "panels/04-p59.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0492_p59.png",
+   "bytes": 2692574
   },
   "r-0493": {
    "kind": "panel",
    "key": "p60",
    "target": "panels/04-p60.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0493_p60.png",
+   "bytes": 3263311
   },
   "r-0494": {
    "kind": "panel",
    "key": "p62",
    "target": "panels/04-p62.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0494_p62.png",
+   "bytes": 3446047
   },
   "r-0495": {
    "kind": "panel",
@@ -3923,19 +3915,25 @@
    "kind": "panel",
    "key": "p66",
    "target": "panels/04-p66.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0496_p66.png",
+   "bytes": 3547880
   },
   "r-0497": {
    "kind": "panel",
    "key": "p68",
    "target": "panels/04-p68.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0497_p68.png",
+   "bytes": 2663616
   },
   "r-0498": {
    "kind": "panel",
    "key": "p71",
    "target": "panels/04-p71.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0498_p71.png",
+   "bytes": 3358174
   },
   "r-0499": {
    "kind": "panel",
@@ -3965,31 +3963,41 @@
    "kind": "sheet",
    "key": "rusk",
    "target": "refsheets/rusk-v1.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0503_rusk-v1.png",
+   "bytes": 2291166
   },
   "r-0504": {
    "kind": "sheet",
    "key": "ash_drake",
    "target": "refsheets/ash_drake-v1.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0504_ash_drake-v1.png",
+   "bytes": 1826744
   },
   "r-0505": {
    "kind": "sheet",
    "key": "roderic",
    "target": "refsheets/roderic-v2.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0505_roderic-v2.png",
+   "bytes": 1934123
   },
   "r-0506": {
    "kind": "sheet",
    "key": "loc:greywood_ravine",
    "target": "refsheets/loc-greywood_ravine-v1.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0506_loc-greywood_ravine-v1.png",
+   "bytes": 3702195
   },
   "r-0507": {
    "kind": "sheet",
    "key": "prop:arming_sword",
    "target": "refsheets/prop-arming_sword-v1.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0507_prop-arming_sword-v1.png",
+   "bytes": 1740720
   },
   "r-0508": {
    "kind": "sheet",
@@ -4037,43 +4045,57 @@
    "kind": "sheet",
    "key": "wren",
    "target": "refsheets/wren-v9.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0515_wren-v9.png",
+   "bytes": 1907952
   },
   "r-0516": {
    "kind": "sheet",
    "key": "wren",
    "target": "refsheets/wren-v10.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0516_wren-v10.png",
+   "bytes": 1851245
   },
   "r-0517": {
    "kind": "sheet",
    "key": "wren",
    "target": "refsheets/wren-v11.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0517_wren-v11.png",
+   "bytes": 1925007
   },
   "r-0518": {
    "kind": "sheet",
    "key": "wren",
    "target": "refsheets/wren-v12.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0518_wren-v12.png",
+   "bytes": 1963823
   },
   "r-0519": {
    "kind": "sheet",
    "key": "wren",
    "target": "refsheets/wren-v13.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0519_wren-v13.png",
+   "bytes": 2053251
   },
   "r-0520": {
    "kind": "sheet",
    "key": "maribel",
    "target": "refsheets/maribel-v8.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0520_maribel-v8.png",
+   "bytes": 1932135
   },
   "r-0521": {
    "kind": "sheet",
    "key": "maribel",
    "target": "refsheets/maribel-v9.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0521_maribel-v9.png",
+   "bytes": 1948458
   },
   "r-0522": {
    "kind": "sheet",
@@ -4085,7 +4107,9 @@
    "kind": "sheet",
    "key": "prop:drake_heart",
    "target": "refsheets/prop-drake_heart-v1.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0523_prop-drake_heart-v1.png",
+   "bytes": 2476689
   },
   "r-0524": {
    "kind": "sheet",
@@ -4097,6 +4121,32 @@
    "kind": "sheet",
    "key": "rusk_horse",
    "target": "refsheets/rusk_horse-v1.png",
+   "state": "received",
+   "file": "r-0525_rusk_horse-v1.png",
+   "bytes": 2417758
+  },
+  "r-0526": {
+   "kind": "sheet",
+   "key": "roderic",
+   "target": "refsheets/roderic-v2.png",
+   "state": "requested"
+  },
+  "r-0527": {
+   "kind": "sheet",
+   "key": "ash_drake",
+   "target": "refsheets/ash_drake-v1.png",
+   "state": "requested"
+  },
+  "r-0528": {
+   "kind": "sheet",
+   "key": "maribel",
+   "target": "refsheets/maribel-v8.png",
+   "state": "requested"
+  },
+  "r-0529": {
+   "kind": "sheet",
+   "key": "maribel",
+   "target": "refsheets/maribel-v9.png",
    "state": "requested"
   }
  }
