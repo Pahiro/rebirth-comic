@@ -28,6 +28,8 @@ keeps that face on to be a blade of revenge: calm, precise, unreadable.
   first lets her cry for everything Cassian couldn't. Use it: moments alone, with Maribel, with Rook.
 - **Leading puts the mask back on.** When she has the Ninth behind her, she can't let them see it again.
   The mask gets heavier as her command grows, and the moments when it slips get rarer and bigger.
+- **Ration the tears** (Bennet, 2026-11-07). A couple of times an arc at most, and only when it costs
+  something. If she cries often, it stops meaning anything. The mask holds far more often than it breaks.
 - **She sacrifices everything for the people she loves.** That only means something because she feels
   all of it. Never write her as numb.
 

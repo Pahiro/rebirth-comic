@@ -79,21 +79,33 @@ Lance-Commander) could still kill her outright, which is why being found out is 
   when she takes their hearts. Their wills live on inside her, quiet at first: a hunger she feels and
   voices she has to argue with (Morvaine's pull in arc 7). They never change what she feels for
   anyone; that is always her own. They're also the key to the ending.
-- **Forced power scars; chosen power doesn't** (Bennet, 2026-11-07). Draconic power pushed into a body
-  against its will leaves a mark. Power taken by choice leaves none.
-  - **Cassian:** Vharoth forced the shard into him ("My hands wouldn't open." / "What did you do to
-    me?", ch 1), so it left the ember-coloured, scale-shaped scar over his heart that the Church held up
-    at his trial (ch 2).
-  - **The dragon-touched children** never chose it either: their mark is their pale eyes (Rook's
-    "strange pale eyes" that the priests make the sign at, ch 1). It's how the Church and Merrow's buyers
-    find them, and why the borderfolk hide those babies (ch 6). Keep it to the eyes, drawn as striking,
-    not ugly.
-  - **The Church's experiments force it** (blackmilk testing in Voss's mine, arc 3; the hatcheries):
-    the children it was forced into carry scars like Cassian's. That's evidence in arc 9, and a horror
-    Wren recognises because she remembers the scar on her old chest.
-  - **Wren** takes every heart by choice (ch 5: "The shard said no… I did it anyway"), so none of them
-    scar her. The irony is the series' own: the Church calls the scarred "dragon-tainted", but the scars
-    are the mark of what was done to them, and the one who chose the dragons' power carries no mark at all.
+- **Only Wren can take a heart willingly** (Bennet, 2026-11-07). She was born with the shard at the
+  centre of her core: her body grew around a piece of Vharoth's heart, so draconic mana is native to her
+  in a way it has never been for any other human. That's why she can consume a heart by choice and stay
+  whole. It may be a side effect even Vharoth didn't intend. Nobody else can choose it, because for
+  anybody else it can only be forced.
+- **Forced power scars** (Bennet, 2026-11-07). Draconic power pushed into a body leaves a mark.
+  - **Cassian:** Vharoth forced the shard into a grown man ("My hands wouldn't open." / "What did you do
+    to me?", ch 1), so it left the ember-coloured, scale-shaped scar over his heart that the Church held
+    up at his trial (ch 2).
+  - **The dragon-touched children** are born near the dragons' power (above all among the borderfolk, on
+    the edge of the Cinderlands), and it soaks into them before they're born. That gives them a natural
+    compatibility with draconic mana: they draw mana faster than anyone (as Rook does), and the Kindling
+    stone grades them Ninth because it can't read it. **Their only mark is their pale eyes,** a trait,
+    not a scar (Rook's "strange pale eyes", ch 1). The eyes are how the Church and Merrow's buyers find
+    them, and why the borderfolk hide those babies (ch 6). Draw them as striking, not ugly.
+  - **The Church's experiments try to make another Wren.** Because the dragon-touched are compatible,
+    the Church buys them (Merrow's charity) and tries to force more draconic power into them: dragon
+    blood, heart-matter, blackmilk testing in Voss's mine (arc 3) and the hatcheries. What Wren does
+    naturally, they try to manufacture. It fails: the children it's forced into carry scars like
+    Cassian's, and many die. Those scars are evidence in arc 9, and a horror Wren recognises from her
+    old chest. Once the Church learns what she is (arc 6, Crane), she stops being a heretic to them and
+    becomes the thing they've been trying to make, which raises the stakes for arc 9: they want her alive.
+  - **Rook is compatible, and that's exactly why she must never take a heart.** "Could I…?" "No." Wren
+    knows it would be forced on her, and what that does.
+  - **Wren** chooses every heart (ch 5: "The shard said no… I did it anyway"), so none of them scar her.
+    The irony is the series' own: the Church calls the scarred "dragon-tainted", but the scars are the
+    mark of what was done to them, and the one who chose the dragons' power carries no mark at all.
 - **No heart changes who she is** (Bennet, 2026-11-07). Hearts change her power and her body. Her
   coldness is Cassian's soldier's mask, not the hearts (see "Wren's mask" in `concept.md`).
 - **Rook doesn't know about the hearts** (Bennet, 2026-11-06). Wren hides them from her like everything
@@ -111,6 +123,53 @@ Lance-Commander) could still kill her outright, which is why being found out is 
     nothing on her body to show. But when they condemn Rook, the mask breaks and her grief forces
     her eyes to burn ember in front of the whole crowd. The proof is true, and it's her love that shows
     it. By then Rook already knows, and she's the first to stand with her.
+
+## What the hearts cost
+
+The hearts leave no scars and don't change who she is, so their price has to be real somewhere else.
+Four costs, all rising with every heart:
+
+1. **The wills inside her.** Each Elder's will comes with its heart. The willing ones (Ostrakar, Hesk,
+   Auren) are company she didn't ask for: grief, memory, a thousand years of feeling every root. The
+   hostile ones (Sarneth, Morvaine, Ythril) fight her. Their hunger becomes hers to refuse: Sarneth's
+   rage as a mother, Morvaine's urge to let everything rot, Ythril's wildness. Every heart adds a voice,
+   and keeping herself in charge gets harder (see "The war inside", below).
+2. **Breakthroughs.** Every stage tears her channels and rebuilds them: fevers, bleeding, weeks of pain
+   she has to hide behind a cover story. Forcing one too early (the Ashfall at 15) leaves her bleeding
+   inside for weeks.
+3. **Exposure.** Her tells give her away. A tell that lingers after a hard fight, or flares when the mask
+   cracks, can get her found out by the Church, or killed by a Sovereign who now knows what she is. The
+   more hearts, the more tells she has to hold down at once.
+4. **The weight of holding the world.** Each Elder heart makes her the anchor of a dominion. If she isn't
+   strong enough, it goes slack (the seas go still after Sarneth), and people suffer for it. The weight
+   only grows, and it's the reason she can never come back at the end.
+
+**The hunger is the shard's, and it never lets up.** From ch 5 on she wants the next heart, and part of
+her isn't afraid of that. She never stops taking them, so the question is never whether she's hooked.
+It's whether she's still the one choosing.
+
+## The war inside (proposal)
+
+Bennet wants a part where she faces the demons in her own mind and makes them yield to her will.
+**Recommendation: yes, but the demons are the Elders, not abstract demons.** The wills inside her are
+characters we've met, which makes the fight personal rather than a generic mindscape battle, and it pays
+off the ending, where she frees the same wills she once had to master.
+
+- **The inner place looks like the Throat**: the ash plain and the dead lake where Cassian killed
+  Vharoth. It's where her two lives meet. The wills appear there in the dragons' own forms, scaled to
+  her. Ash falls; she is Wren, in whatever she was wearing.
+- **Small moments first.** A voice in arc 4 after Sarneth: a mother's grief she mistakes for her own.
+  The willing Elders (arcs 5–6) talk to her there rather than fight: Ostrakar's tiredness, Hesk's
+  silence. That teaches the reader the place before it matters.
+- **The big one is arc 7, the near-break.** Morvaine's will, with Sarneth's rage behind it, offers her
+  exactly what she wants: stop holding back, punish the guilty before they act, let it all rot. It speaks
+  in her own grief. She can't win by strength, because they're stronger than she is. She wins by
+  choosing her rule, and the thing that brings her back to herself is Rook's voice from outside (the
+  near-break scene). Then she turns on them, and they yield. From then on she rules the voices inside
+  her, and the mask she wears for the world has a mirror inside.
+- **Keep it rare.** One major inner battle (arc 7), two or three short visits before it, and the last
+  visit at the end, when she releases them in the new realm. Every visit costs her: time passes outside
+  and she's helpless while it does.
 
 ## Blackmilk: how she can be powerless in arc 9
 
