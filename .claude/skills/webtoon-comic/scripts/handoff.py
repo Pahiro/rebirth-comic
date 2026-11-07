@@ -234,6 +234,8 @@ def cmd_pull(a, comic):
         req = led["requests"].get(rid)
         if not req or req["state"] in ("received", "cancelled"):   # a cancelled result is never filed
             continue
+        if req["state"] == "failed" and f.suffix == ".txt":       # already reported
+            continue
         if f.suffix == ".txt":
             req["state"] = "failed"
             req["reason"] = f.read_text(encoding="utf-8", errors="replace")[:500]
