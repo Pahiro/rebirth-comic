@@ -35,6 +35,8 @@ text[] item fields:
          The elder-dragon styles (storm, grove, tide...) are plain themed colours on ordinary lines and
          get their ornament border (lightning, flowers, bubbles...) on a shout or with ornate: true.
   ornate: true gives a speech line its style's ornament border without making it a shout.
+  sfx:   impact | roar | metal | fire | pulse | soft | crowd | breath | laugh | wood | whoosh | classic:
+         the SFX look. Picked from the word when left out (SFX_RULES); color: overrides its fill.
   break: true puts a top/bottom balloon or caption across the panel border.
 
 Panel framing (manhwa layout, composed per scene):
@@ -56,7 +58,7 @@ import sys
 from pathlib import Path
 
 import yaml
-from PIL import Image, ImageDraw, ImageFilter, ImageFont, ImageChops
+from PIL import Image, ImageChops, ImageColor, ImageDraw, ImageFilter, ImageFont
 
 SS = 3                 # supersampling factor for balloon layers (anti-aliasing)
 STROKE = 3             # balloon outline width at 1x
@@ -241,7 +243,10 @@ class Item:
         if self.kind == "narration":
             self.w, self.h = tw + 36, th + 26
         elif self.kind == "sfx":
-            self.w, self.h = tw + 20, th + 10
+            self._sfx = sfx_layer(self, fonts)
+            if spec.get("angle"):
+                self._sfx = self._sfx.rotate(spec["angle"], expand=True, resample=Image.BICUBIC)
+            self.w, self.h = self._sfx.width / SS, self._sfx.height / SS
         else:
             # ellipse that circumscribes the text box, with breathing room
             k = 1.18 if self.kind == "thought" else 1.0
@@ -664,16 +669,7 @@ class Item:
             d.polygon(star, fill=st["orn2"])
 
     def _render_sfx(self, canvas, fonts):
-        font = fonts.get("sfx", self.fsize, SS)
-        text = "\n".join(self.lines)
-        tmp = ImageDraw.Draw(Image.new("RGBA", (1, 1)))
-        bb = tmp.multiline_textbbox((0, 0), text, font=font, stroke_width=5 * SS, align="center")
-        layer = Image.new("RGBA", (int(bb[2] - bb[0]) + 8 * SS, int(bb[3] - bb[1]) + 8 * SS), (0, 0, 0, 0))
-        ImageDraw.Draw(layer).multiline_text(
-            (4 * SS - bb[0], 4 * SS - bb[1]), text, font=font, align="center",
-            fill=self.spec.get("color", "#e53935"), stroke_width=5 * SS, stroke_fill="white")
-        if self.spec.get("angle"):
-            layer = layer.rotate(self.spec["angle"], expand=True, resample=Image.BICUBIC)
+        layer = self._sfx
         small = layer.resize((max(1, layer.width // SS), max(1, layer.height // SS)), Image.LANCZOS)
         canvas.alpha_composite(small, (int(self.cx - small.width / 2), int(self.cy - small.height / 2)))
 
@@ -682,6 +678,198 @@ ORNAMENTS = {"lightning": Item._orn_lightning, "flowers": Item._orn_flowers, "bu
              "drips": Item._orn_drips, "smoke": Item._orn_smoke, "dial": Item._orn_dial}
 ORNAMENTS_BEHIND = {"drips": Item._orn_drips}       # the drips seep out from under the rim
 ORNAMENTS["drips"] = Item._orn_mould                  # the mould and spores sit on top
+
+
+# ── SFX styles ────────────────────────────────────────────────────────────────────────────────
+# Each SFX is drawn letter by letter so a style can grow, shake, bounce or echo the word.
+# Picked from the word itself (sfx_style_for), or set per item with sfx: <style>; color: overrides the fill.
+#   font: bangers | bowlby | marker     size: scale     ramp: (first, last) letter scale
+#   rot / jy: per-letter random tilt (deg) / vertical jitter (x size)   bounce: sine baseline (x size)
+#   fill: colour or (top, bottom) gradient   stroke / halo: (colour, px at 1x)   shadow: (dx, dy, colour)
+#   echo: (copies, kind 'ring'|'offset', alpha)   glow: colour   lines: speed lines   glints: star count
+SFX_STYLES = {
+    "classic": {"font": "bangers", "fill": (229, 57, 53), "stroke": ((255, 255, 255), 5)},
+    "impact":  {"font": "bowlby", "size": 1.1, "ramp": (0.8, 1.25), "rot": 9, "jy": 0.05,
+                "fill": ((250, 246, 236), (206, 196, 180)), "stroke": ((14, 12, 12), 5), "halo": ((250, 246, 236), 3),
+                "shadow": (5, 6, (150, 22, 16))},
+    "metal":   {"font": "bangers", "size": 1.05, "skew": -0.18, "spacing": 0.06,
+                "fill": ((255, 255, 255), (118, 132, 150)), "stroke": ((18, 22, 30), 4), "halo": ((235, 242, 250), 2),
+                "glints": 3},
+    "fire":    {"font": "bangers", "size": 1.15, "ramp": (0.85, 1.2), "skew": -0.12, "jy": 0.03,
+                "fill": ((255, 236, 120), (232, 70, 18)), "stroke": ((90, 14, 6), 4), "glow": (255, 120, 20),
+                "lines": (255, 170, 60)},
+    "roar":    {"font": "bowlby", "size": 1.15, "ramp": (0.9, 1.35), "rot": 7, "jy": 0.09,
+                "fill": ((176, 26, 18), (92, 10, 8)), "stroke": ((10, 8, 8), 5), "halo": ((240, 228, 212), 3),
+                "echo": (2, "offset", 70)},
+    "pulse":   {"font": "bowlby", "size": 0.95, "fill": ((255, 214, 120), (214, 70, 24)), "stroke": ((60, 8, 4), 4),
+                "glow": (255, 110, 30), "echo": (2, "ring", 90)},
+    "soft":    {"font": "marker", "size": 0.62, "bounce": 0.06, "rot": 4, "fill": (44, 40, 38),
+                "stroke": ((255, 255, 255), 3)},
+    "crowd":   {"font": "marker", "size": 0.95, "rot": 5, "jy": 0.05, "fill": (178, 30, 22),
+                "stroke": ((12, 10, 10), 3), "halo": ((240, 230, 214), 2), "echo": (2, "offset", 60)},
+    "laugh":   {"font": "bangers", "size": 0.95, "bounce": 0.16, "rot": 10, "ramp": (1.05, 0.85),
+                "fill": (250, 240, 214), "stroke": ((24, 20, 18), 5)},
+    "wood":    {"font": "bangers", "size": 1.0, "rot": 6, "jy": 0.04, "fill": ((236, 204, 150), (176, 124, 70)),
+                "stroke": ((52, 30, 14), 5)},
+    "breath":  {"font": "marker", "size": 1.0, "ramp": (1.0, 0.8), "spacing": 0.08, "jy": 0.03,
+                "fill": (236, 232, 226), "stroke": ((40, 38, 36), 2), "echo": (3, "offset", 80)},
+    "whoosh":  {"font": "bangers", "size": 1.0, "skew": -0.35, "ramp": (0.75, 1.1), "fill": (236, 238, 242),
+                "stroke": ((40, 44, 52), 3), "lines": (220, 224, 232)},
+}
+SFX_FONT_FILES = {"bowlby": "BowlbyOneSC-Regular.ttf", "marker": "PermanentMarker-Regular.ttf"}
+SFX_RULES = [   # (regex on the word, style); the first match wins
+    (r"^thum", "pulse"), (r"[a-z]", "soft"),
+    (r"RIP$|RRIP", "impact"), (r"BAWK|SQUAWK|CLUCK|HONK", "laugh"),
+    (r"SHING|CLANG|KLAN|TING|SCHING", "metal"),
+    (r"FWOO|FOOM|WHOOM", "fire"),
+    (r"^WH[FI]|SWISH|FWIP|WHOOSH|^SHF", "whoosh"),
+    (r"^HH+|GASP|^HUH", "breath"),
+    (r"GRA+|RRR|WAA|HOOO|ROAR", "roar"),
+    (r"^(HA|HAH|HEH)\b", "laugh"),
+    (r"KRA|BOOM|KOOM|CRASH|BANG|THUD|RIP", "impact"),
+    (r"TAK|THOK|TOK|KNOCK|CLACK", "wood"),
+    (r"!", "crowd"),
+]
+
+
+def sfx_style_for(spec):
+    import re
+    if spec.get("sfx") in SFX_STYLES:
+        return spec["sfx"]
+    text = spec.get("text", "")
+    for pat, style in SFX_RULES:
+        if re.search(pat, text if pat in (r"[a-z]", r"^thum") else text.upper(), re.I if pat == r"^thum" else 0):
+            return style
+    return "classic"
+
+
+def _rgba(c, a=255):
+    if isinstance(c, str):
+        c = ImageColor.getrgb(c)
+    return tuple(c[:3]) + (a,)
+
+
+def sfx_layer(item, fonts):
+    """Draw an SFX word letter by letter at SS scale; returns the RGBA layer (unrotated by angle)."""
+    import random
+    spec = item.spec
+    st = dict(SFX_STYLES[sfx_style_for(spec)])
+    if spec.get("color"):
+        st["fill"] = spec["color"]
+    rng = random.Random(hash(spec.get("text", "")) & 0xFFFFFF)
+    fname = SFX_FONT_FILES.get(st["font"])
+    path = str(FONT_DIR / fname) if fname and (FONT_DIR / fname).exists() else fonts.paths["sfx"]
+    base = item.fsize * st.get("size", 1.0) * SS
+    if spec.get("text", "").islower() and st["font"] != "marker":
+        base *= 0.65          # a lowercase word in a loud style is the quiet version of it (thum. vs THUM.)
+    sw = int(st["stroke"][1] * SS) if st.get("stroke") else 0
+    hw = int(st["halo"][1] * SS) if st.get("halo") else 0
+    pad = sw + hw + int(base * 0.25)
+    lines = item.lines
+    n_total = max(1, sum(len(l) for l in lines) - 1)
+    glyphs, k = [], 0      # (img, x_center, baseline_y)
+    y = 0
+    widths = []
+    for line in lines:
+        x, row = 0.0, []
+        for c in line:
+            r0, r1 = st.get("ramp", (1, 1))
+            sc = r0 + (r1 - r0) * (k / n_total)
+            k += 1
+            font = ImageFont.truetype(path, max(8, int(base * sc)))
+            adv = font.getlength(c)
+            if c == " ":
+                x += adv
+                continue
+            asc, desc = font.getmetrics()
+            W, H = int(adv + 2 * pad), int(asc + desc + 2 * pad)
+            g = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+            gd = ImageDraw.Draw(g)
+            org = (W / 2, pad + asc)
+            if hw:
+                gd.text(org, c, font=font, anchor="ms", fill=_rgba(st["halo"][0]), stroke_width=sw + hw,
+                        stroke_fill=_rgba(st["halo"][0]))
+            if sw:
+                gd.text(org, c, font=font, anchor="ms", fill=_rgba(st["stroke"][0]), stroke_width=sw,
+                        stroke_fill=_rgba(st["stroke"][0]))
+            m = Image.new("L", (W, H), 0)
+            ImageDraw.Draw(m).text(org, c, font=font, anchor="ms", fill=255)
+            f = st["fill"]
+            if isinstance(f, tuple) and len(f) == 2 and isinstance(f[0], tuple):    # vertical gradient
+                top, bot = f
+                grad = Image.new("RGBA", (1, H))
+                for yy in range(H):
+                    t = min(1, max(0, (yy - pad) / max(1, asc + desc * 0.3)))
+                    grad.putpixel((0, yy), tuple(int(top[i] + (bot[i] - top[i]) * t) for i in range(3)) + (255,))
+                g.paste(grad.resize((W, H)), (0, 0), m)
+            else:
+                g.paste(Image.new("RGBA", (W, H), _rgba(f)), (0, 0), m)
+            if st.get("rot"):
+                g = g.rotate(rng.uniform(-st["rot"], st["rot"]), expand=True, resample=Image.BICUBIC)
+            jy = rng.uniform(-1, 1) * st.get("jy", 0) * base + math.sin(k * 1.3) * st.get("bounce", 0) * base
+            row.append((g, x + adv / 2, jy, asc))
+            x += adv + st.get("spacing", 0) * base
+        widths.append(x)
+        glyphs.append((row, y))
+        y += base * 1.05
+    Wt = int(max(widths or [1]) + 2 * pad + base * 0.6)
+    Ht = int(y + 2 * pad + base * 0.4)
+    word = Image.new("RGBA", (Wt, Ht), (0, 0, 0, 0))
+    for (row, ly), lw in zip(glyphs, widths):
+        off = (Wt - lw) / 2
+        for g, xc, jy, asc in row:
+            bx = off + xc
+            by = pad + base * 0.2 + ly + base * 0.85 + jy
+            word.alpha_composite(g, (int(bx - g.width / 2), int(by - g.height / 2 - base * 0.3)))
+    # effects behind the word
+    out = Image.new("RGBA", (int(Wt * 1.5), int(Ht * 1.6)), (0, 0, 0, 0))
+    cx0, cy0 = (out.width - Wt) // 2, (out.height - Ht) // 2
+    alpha = word.getchannel("A")
+    if st.get("lines"):          # speed lines trailing from the left
+        ld = ImageDraw.Draw(out)
+        for i in range(9):
+            yy = cy0 + Ht * rng.uniform(0.25, 0.8)
+            x1 = cx0 + Wt * rng.uniform(0.05, 0.3)
+            x0 = x1 - Wt * rng.uniform(0.25, 0.5)
+            ld.line([(x0, yy), (x1, yy)], fill=_rgba(st["lines"], 200), width=max(2, int(rng.uniform(1.5, 4) * SS)))
+    if st.get("glow"):
+        gl = Image.new("RGBA", out.size, (0, 0, 0, 0))
+        gl.paste(Image.new("RGBA", word.size, _rgba(st["glow"], 220)), (cx0, cy0), alpha)
+        out.alpha_composite(gl.filter(ImageFilter.GaussianBlur(base * 0.18)))
+    if st.get("echo"):
+        n, kind, a = st["echo"]
+        for i in range(n, 0, -1):
+            if kind == "ring":       # the word repeated larger and fainter, like a beat spreading out
+                s = 1 + 0.14 * i
+                e = word.resize((int(Wt * s), int(Ht * s)), Image.LANCZOS)
+                ex, ey = (out.width - e.width) // 2, (out.height - e.height) // 2
+            else:                    # the word repeated offset, like many voices
+                e = word.rotate(rng.uniform(-4, 4), resample=Image.BICUBIC)
+                ex, ey = cx0 + int(rng.uniform(-0.08, 0.08) * Wt), cy0 + int(rng.uniform(-0.25, 0.25) * Ht)
+            ea = e.getchannel("A").point(lambda v: v * a // 255 // i)
+            e.putalpha(ea)
+            out.alpha_composite(e, (ex, ey))
+    if st.get("shadow"):
+        dx, dy, col = st["shadow"]
+        sh = Image.new("RGBA", word.size, _rgba(col))
+        sh.putalpha(alpha)
+        out.alpha_composite(sh, (cx0 + int(dx * SS), cy0 + int(dy * SS)))
+    out.alpha_composite(word, (cx0, cy0))
+    if st.get("glints"):         # little four-point stars catching the light
+        gd = ImageDraw.Draw(out)
+        for _ in range(st["glints"]):
+            gx, gy = cx0 + Wt * rng.uniform(0.15, 0.85), cy0 + Ht * rng.uniform(0.2, 0.45)
+            R, r = base * 0.22, base * 0.035
+            gd.polygon([(gx + (R if q % 2 == 0 else r) * math.cos(math.pi / 4 * q),
+                         gy + (R if q % 2 == 0 else r) * math.sin(math.pi / 4 * q)) for q in range(8)],
+                       fill=(255, 255, 255, 255))
+    if st.get("skew"):
+        sk = st["skew"]
+        w2 = int(out.width + abs(sk) * out.height)
+        out = out.transform((w2, out.height), Image.AFFINE,
+                            (1, sk, -abs(sk) * out.height if sk < 0 else 0, 0, 1, 0), resample=Image.BICUBIC)
+    bbox = out.getbbox()
+    return out.crop(bbox) if bbox else out
 
 
 def overlaps(a, b, gap=8):

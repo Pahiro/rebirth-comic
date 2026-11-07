@@ -24,6 +24,8 @@ const round = x => Math.round(x * 1000) / 1000;
 
 const TYPES = ['speech', 'thought', 'narration', 'shout', 'whisper', 'sfx'];
 // special-voice balloons from letter.py BALLOON_STYLES; a character's default is `balloon:` in bible.yaml
+// SFX looks from letter.py SFX_STYLES; 'automatic' picks one from the word
+const SFX_STYLES = ['impact', 'roar', 'metal', 'fire', 'pulse', 'soft', 'crowd', 'breath', 'laugh', 'wood', 'whoosh', 'classic'];
 const BALLOON_STYLES = ['dragon', 'storm', 'grove', 'tide', 'rot', 'shade', 'dawn'];
 const POSITIONS = ['top-left', 'top', 'top-right', 'mid-left', 'mid', 'mid-right', 'bottom-left', 'bottom',
   'bottom-right', 'above-left', 'above', 'above-right', 'below-left', 'below', 'below-right'];
@@ -365,8 +367,9 @@ function drawInspector() {
       t.size || t.wrap ? h('button', { onclick: () => { delete t.size; delete t.wrap; afterEdit(); } }, 'Reset size') : null,
       field('Position', sel(POSITIONS, t.at ? '' : t.pos, v => setItem(i, 'pos', v), t.at ? `pinned at ${t.at.join(', ')} (dragged)` : 'automatic')),
       t.type === 'sfx' ? h('div', { class: 'row' },
+        field('Look', sel(SFX_STYLES, t.sfx || '', v => { if (v) setItem(i, 'sfx', v); else { delete t.sfx; afterEdit(); } }, 'automatic')),
         field('Angle°', num(t.angle, v => setItem(i, 'angle', v), { step: 1 })),
-        field('Colour', txt(t.color, v => setItem(i, 'color', v), 0, { placeholder: '#e53935' }))) : null,
+        field('Colour', txt(t.color, v => setItem(i, 'color', v), 0, { placeholder: 'style colour' }))) : null,
       h('label', { class: 'check' }, h('input', { type: 'checkbox', checked: !!t.break, onchange: ev => setItem(i, 'break', ev.target.checked) }),
         'Straddle the panel border (top/bottom)'),
       h('div', { class: 'btns' },
