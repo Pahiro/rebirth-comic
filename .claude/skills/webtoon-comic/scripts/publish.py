@@ -138,15 +138,32 @@ INDEX_JS = r"""
 """
 
 
-def page(title, body, cls="", data=""):
+def page(title, body, cls="", data="", meta=""):
     CSS_V = hashlib.md5(CSS.encode()).hexdigest()[:8]   # a CDN caches /style.css for hours: bust it when it changes
     return ("<!doctype html><html lang=en><head><meta charset=utf-8>"
             "<meta name=viewport content='width=device-width,initial-scale=1,viewport-fit=cover'>"
             "<meta name=robots content='noindex,nofollow'><meta name=theme-color content='#1c1a18'>"
-            f"<title>{html.escape(title)}</title>"
+            f"<title>{html.escape(title)}</title>{meta}"
             "<link rel=preconnect href='https://fonts.gstatic.com' crossorigin>"
             f"<link rel=stylesheet href='{FONTS}'><link rel=stylesheet href='/style.css?v={CSS_V}'></head>"
             f"<body class='{cls}' {data}>{body}</body></html>")
+
+
+def og_meta(cfg, title, desc, image, path):
+    """Open Graph tags, which link previews (WhatsApp, Signal, Discord) read instead of <title>.
+    Needs site: {url: https://...} in bible.yaml, since previews require absolute URLs."""
+    base = str(cfg.get("url") or "").rstrip("/")
+    tags = [("og:type", "website"), ("og:title", title), ("og:site_name", cfg.get("_title", title))]
+    if desc:
+        tags.append(("og:description", " ".join(str(desc).split())))
+    if base:
+        tags.append(("og:url", base + path))
+        if image:
+            tags.append(("og:image", base + image))
+    out = "".join(f"<meta property='{k}' content='{html.escape(str(v), quote=True)}'>" for k, v in tags)
+    if desc:
+        out += f"<meta name=description content='{html.escape(' '.join(str(desc).split()), quote=True)}'>"
+    return out + "<meta name=twitter:card content=summary_large_image>"
 
 
 def chapter_title(comic, bible, n):
@@ -184,6 +201,7 @@ def main():
     comic = a.comic
     bible = yaml.safe_load((comic / "bible.yaml").read_text(encoding="utf-8")) or {}
     cfg = bible.get("site") or {}
+    cfg["_title"] = a.title or bible.get("title") or "Comic"
     title = a.title or bible.get("title") or "Comic"
     site = a.site or comic / "site"
     if site.exists():
@@ -250,7 +268,9 @@ def main():
                 f"<section class=end>{nxt}<a class=home href='/'>Back to all parts</a></section>"
                 f"<script src='/reader.js?v={stamp}'></script>")
         (d / "index.html").write_text(
-            page(f"Part {p['n']}: {p['name']} · {title}", body, "reader", f"data-part='{nn}'"), encoding="utf-8")
+            page(f"Part {p['n']}: {p['name']} · {title}", body, "reader", f"data-part='{nn}'",
+                 og_meta(cfg, f"{title}, Part {p['n']}: {p['name']}", cfg.get("blurb"), f"/img/cover-{nn}.jpg", f"/part-{nn}/")),
+            encoding="utf-8")
 
     hero = cfg.get("hero")
     hero_img = ""
@@ -279,7 +299,8 @@ def main():
     body = (f"<section class=hero>{hero_img}<div class=hero-in><h1>{h1}</h1>{tag}{epi}{blurb}{start}</div></section>"
             f"<section class=parts id=parts><h2>Parts</h2>{''.join(cards)}</section>"
             f"<footer>Updated {time.strftime('%-d %B %Y')}</footer><script src='/index.js?v={stamp}'></script>")
-    (site / "index.html").write_text(page(title, body, "", f"data-parts='{html.escape(names)}'"), encoding="utf-8")
+    (site / "index.html").write_text(page(title, body, "", f"data-parts='{html.escape(names)}'",
+                                          og_meta(cfg, title, cfg.get("blurb"), "/img/hero.jpg", "/")), encoding="utf-8")
     print(f"built {site}: {len(ready)} part(s) ready of {len(parts)}")
 
     if a.deploy:
