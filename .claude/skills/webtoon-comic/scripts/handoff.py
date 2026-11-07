@@ -170,6 +170,12 @@ def cmd_sheets(a, comic):
                     prompt += (f" The attached {Path(d['image']).name} is a close-up of this character's {d['note']}: "
                                f"draw it exactly like that close-up in every view where it shows, and add one "
                                f"close-up view of it on the sheet.")
+        style = bible.get("style_reference")
+        if style and style != img and (comic / style).exists() and made_here(led, style):
+            # the README promises it: every sheet after the first is drawn with the style sheet attached
+            attach.append((comic / style, Path(style).name))
+            prompt += (f" The attached {Path(style).name} is the style reference: match its art style exactly "
+                       f"(linework, shading, palette, rendering), not its subject.")
         last = made_here(led, img)
         if a.change and last and (comic / img).exists():
             attach.append((comic / img, f"{Path(img).stem}.{last}.png"))

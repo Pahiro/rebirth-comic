@@ -1,5 +1,5 @@
 {
- "next": 530,
+ "next": 531,
  "requests": {
   "r-0001": {
    "kind": "sheet",
@@ -4135,7 +4135,7 @@
    "kind": "sheet",
    "key": "ash_drake",
    "target": "refsheets/ash_drake-v1.png",
-   "state": "requested"
+   "state": "cancelled"
   },
   "r-0528": {
    "kind": "sheet",
@@ -4147,6 +4147,12 @@
    "kind": "sheet",
    "key": "maribel",
    "target": "refsheets/maribel-v9.png",
+   "state": "requested"
+  },
+  "r-0530": {
+   "kind": "sheet",
+   "key": "ash_drake",
+   "target": "refsheets/ash_drake-v1.png",
    "state": "requested"
   }
  }
