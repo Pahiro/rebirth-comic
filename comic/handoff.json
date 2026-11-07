@@ -1,5 +1,5 @@
 {
- "next": 524,
+ "next": 525,
  "requests": {
   "r-0001": {
    "kind": "sheet",
@@ -4079,12 +4079,18 @@
    "kind": "sheet",
    "key": "rusk_horse",
    "target": "refsheets/rusk_horse-v1.png",
-   "state": "requested"
+   "state": "cancelled"
   },
   "r-0523": {
    "kind": "sheet",
    "key": "prop:drake_heart",
    "target": "refsheets/prop-drake_heart-v1.png",
+   "state": "requested"
+  },
+  "r-0524": {
+   "kind": "sheet",
+   "key": "rusk_horse",
+   "target": "refsheets/rusk_horse-v1.png",
    "state": "requested"
   }
  }

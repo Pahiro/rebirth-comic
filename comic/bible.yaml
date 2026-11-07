@@ -336,14 +336,20 @@ characters:
       slate; no wings, no horns, no frills
   rusk_horse:
     aka: [grey horse, horse]   # names the blocking may use (autoplace matches tails to faces by them)
-    # Rusk's "old one" (ch 5): rides out with him, carries Wren home. Derived (rule 11).
+    # Rusk's "grey horse older than I was" (ch 4) and "his old one" (ch 5); matched to 04-p52/p53.
     creature: true
     identity: >-
-      Master Rusk's old horse: a big, heavy-boned old gelding of about 20, 16 hands at the shoulder, a pale
-      flea-bitten grey coat speckled all over with small dark-grey flecks, a darker grey mane and tail worn
-      short and a little ragged, a long patient head with a dished-in hollow above each eye, white hairs
-      around the muzzle, a calm drooping lower lip; an old, plain, dark-brown leather saddle worn pale at
-      the edges and a plain brown leather bridle
+      Master Rusk's old horse: an old grey gelding, about 20 years old, of medium build with a slightly
+      sagging, swayed back; a pale silvery-grey coat densely mottled and flecked all over with darker
+      charcoal-grey dapples, the legs shading darker grey toward the hooves, with light feathering at the
+      fetlocks; a long, full, wavy silvery-grey mane and a long, full, silvery-grey tail reaching nearly to
+      the ground; a long patient head with dark eyes; an old plain dark-brown leather saddle and a plain
+      brown leather bridle with a short chain on the reins
+    details:   # crops of approved art
+      - image: refsheets/details/rusk-horse-04p52.png   # 04-p52, Rusk riding up to the manor
+        note: "the same horse from behind, under the rider: its mottled grey coat, darker legs and long silvery tail (ignore the saddlebags and the rider)"
+      - image: refsheets/details/rusk-horse-04p53.png   # 04-p53
+        note: "the same horse from the side: its dappled coat, mane and bridle (ignore the saddlebag and the man beside it)"
   hunter:
     aka: [hunter]   # names the blocking may use (autoplace matches tails to faces by them)
     sheet: false
