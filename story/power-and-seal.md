@@ -133,7 +133,7 @@ Four costs, all rising with every heart:
    Auren) are company she didn't ask for: grief, memory, a thousand years of feeling every root. The
    hostile ones (Sarneth, Morvaine, Ythril) fight her. Their hunger becomes hers to refuse: Sarneth's
    rage as a mother, Morvaine's urge to let everything rot, Ythril's wildness. Every heart adds a voice,
-   and keeping herself in charge gets harder (see "The war inside", below).
+   and keeping herself in charge gets harder (see "Showing the burden", below).
 2. **Breakthroughs.** Every stage tears her channels and rebuilds them: fevers, bleeding, weeks of pain
    she has to hide behind a cover story. Forcing one too early (the Ashfall at 15) leaves her bleeding
    inside for weeks.
@@ -148,28 +148,36 @@ Four costs, all rising with every heart:
 her isn't afraid of that. She never stops taking them, so the question is never whether she's hooked.
 It's whether she's still the one choosing.
 
-## The war inside (proposal)
+## Showing the burden (decided, Bennet 2026-11-07)
 
-Bennet wants a part where she faces the demons in her own mind and makes them yield to her will.
-**Recommendation: yes, but the demons are the Elders, not abstract demons.** The wills inside her are
-characters we've met, which makes the fight personal rather than a generic mindscape battle, and it pays
-off the ending, where she frees the same wills she once had to master.
+No mindscape battles: that's an over-used trope. The wills inside her are shown as **struggle and
+weariness**, from the outside, in the real world. The burden shows in three ways, and all three grow
+with every Elder heart from arc 4 on (Season 1's drake hearts carry almost none of it).
 
-- **The inner place looks like the Throat**: the ash plain and the dead lake where Cassian killed
-  Vharoth. It's where her two lives meet. The wills appear there in the dragons' own forms, scaled to
-  her. Ash falls; she is Wren, in whatever she was wearing.
-- **Small moments first.** A voice in arc 4 after Sarneth: a mother's grief she mistakes for her own.
-  The willing Elders (arcs 5–6) talk to her there rather than fight: Ostrakar's tiredness, Hesk's
-  silence. That teaches the reader the place before it matters.
-- **The big one is arc 7, the near-break.** Morvaine's will, with Sarneth's rage behind it, offers her
-  exactly what she wants: stop holding back, punish the guilty before they act, let it all rot. It speaks
-  in her own grief. She can't win by strength, because they're stronger than she is. She wins by
-  choosing her rule, and the thing that brings her back to herself is Rook's voice from outside (the
-  near-break scene). Then she turns on them, and they yield. From then on she rules the voices inside
-  her, and the mask she wears for the world has a mirror inside.
-- **Keep it rare.** One major inner battle (arc 7), two or three short visits before it, and the last
-  visit at the end, when she releases them in the new realm. Every visit costs her: time passes outside
-  and she's helpless while it does.
+1. **Weariness.** She sleeps badly and wakes before everyone. She can't sit in silence for long. Her
+   hands shake after holding a dominion all day; her nose bleeds when she pushes it. She looks older
+   than her years around the eyes. The others notice before she admits it. The voices stay mostly off
+   the page: at most a rare unattributed italic line in narration, never a conversation.
+2. **Losing control.** When she's exhausted, grieving or furious, a tell slips out that she didn't
+   call: a cup frosts in her hand, moss creeps across the floorboards where she sits by a sickbed, her
+   shadow lags, static snaps when someone touches her. Usually small and private; sometimes in the wrong
+   place, in front of the wrong people (it ties into the exposure cost above).
+3. **A short temper.** When her control slips, the mask doesn't only crack into tears. It cracks into
+   anger. She snaps at the people closest to her, **with words, never her hands**: Maribel, and later
+   Rook. It comes out in Cassian's captain's voice, cold and exact, and it lands where it hurts most.
+   - **The repair matters more than the outburst.** Apologising is hard for Cassian, and she's bad at
+     it, but she does it. Those scenes build the relationships.
+   - **Ration it like the tears:** one real outburst an arc at most, escalating.
+   - **The worst is arc 7, just before the near-break.** Worn down by Morvaine's pull, she says something
+     unforgivable to Rook about being left behind, which is Rook's own wound. Rook stays anyway. That's
+     why Rook is the one who can stop her at the near-break: she's seen the worst of Wren, been on the
+     receiving end, and stayed.
+   - Rook (and Maribel) answer back. Neither of them is a doormat.
+
+**Arc 7, the near-break without a mindscape:** Morvaine's pull is the burden at its heaviest. Wren is
+exhausted and short-tempered for chapters, and the grey bloom keeps creeping out of her fingers when she
+doesn't call it. When she finally has the guilty in front of her, before they've acted, she nearly
+breaks her rule, and Rook steps between them. It's played out in the real world, between two people.
 
 ## Blackmilk: how she can be powerless in arc 9
 
