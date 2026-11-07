@@ -791,42 +791,42 @@ panels:
     action: the little girl looks down at him, wary and surprised
     lighting: grey light
     text:
-      - {type: speech, speaker: wren, text: "Why?", pos: bottom-right, to: [0.5, 0.55]}
+      - {type: speech, speaker: wren, text: "Why?", to: [0.617, 0.315], at: [0.857, 0.228]}
   - id: p69
     frame: full
     location: practice_yard
     characters: [rusk]
-    pose: {rusk: "sitting up in the dirt with his forearms on his knees"}
+    pose: {rusk: sitting up in the dirt with his forearms on his knees}
     shot: medium close-up of the old knight
     action: the old knight sits up in the dirt and looks at her, his face suddenly serious and old
     lighting: grey light
     text:
-      - {type: speech, speaker: rusk, text: "Because if I tell anyone what you actually are, my lady, they'll take you somewhere and find out how it works.", pos: top-left, to: [0.5, 0.35]}
-      - {type: speech, speaker: rusk, text: "And I've seen what that looks like.", pos: bottom-right, to: [0.5, 0.35]}
+      - {type: speech, speaker: rusk, text: "Because if I tell anyone what you actually are, my lady, they'll take you somewhere and find out how it works.", to: [0.473, 0.355], at: [0.298, 0.525]}
+      - {type: speech, speaker: rusk, text: "And I've seen what that looks like.", to: [0.526, 0.341], at: [0.649, 0.919]}
   - id: p70
     frame: full
     location: practice_yard
     characters: [rusk]
-    pose: {rusk: "standing, dusting off his breeches"}
+    pose: {rusk: 'standing, dusting off his breeches'}
     shot: medium shot of the old knight
     action: the old knight gets to his feet and dusts off his breeches with a slow, crooked smile
     lighting: grey light
     text:
-      - {type: speech, speaker: rusk, text: "Besides. I've been waiting forty years for one student worth all of it.", pos: top-left, to: [0.5, 0.25]}
-      - {type: speech, speaker: rusk, text: "I'm not handing you over to a lot of priests.", pos: bottom-right, to: [0.5, 0.25]}
+      - {type: speech, speaker: rusk, text: "Besides. I've been waiting forty years for one student worth all of it.", to: [0.503, 0.203], at: [0.273, 0.325]}
+      - {type: speech, speaker: rusk, text: "I'm not handing you over to a lot of priests.", pos: bottom-right, to: [0.485, 0.203]}
   - id: p71
     frame: wide
     tilt: 4
     location: practice_yard
     characters: [rusk, wren]
     props: [rusk_waster, oak_sword]
-    pose: {rusk: "sparring with his mouth wide open, singing", wren: "a blur of movement, attacking"}
+    pose: {rusk: 'sparring with his mouth wide open, singing', wren: 'a blur of movement, attacking'}
     blocking: the old knight on the left parries; the girl on the right attacks
     shot: wide side-on action shot
     action: the old knight bellows a song at the top of his voice, mouth wide open, while he parries; the little girl attacks so fast she is a blur
     lighting: grey daylight, motion streaks
     text:
-      - {type: shout, speaker: rusk, text: "OHHH the BOLD LANCER of OSTMEEERE...", pos: top-left, to: [0.28, 0.35]}
+      - {type: shout, speaker: rusk, text: "OHHH the BOLD LANCER of OSTMEEERE...", to: [0.27, 0.393], at: [0.239, 0.739]}
       - {type: sfx, text: "TAK TAK TAKTAK", pos: bottom-right, angle: 6}
   - id: p72
     frame: wide
@@ -837,8 +837,8 @@ panels:
     lighting: flat grey late-autumn light
     text:
       - {type: narration, text: "He had a terrible voice, and he sang the whole time we sparred.", pos: top-left}
-      - {type: narration, text: "From the house, all anyone could hear was an old knight bellowing off-key.", pos: mid-right}
-      - {type: narration, text: "Nobody could hear wood hitting wood at a speed no seven-year-old should manage.", pos: bottom-left}
+      - {type: narration, text: "From the house, all anyone could hear was an old knight bellowing off-key.", at: [0.715, 0.629]}
+      - {type: narration, text: "Nobody could hear wood hitting wood at a speed no seven-year-old should manage.", at: [0.323, 1.049]}
 
   # ---- That night ----
   - id: p73
@@ -847,14 +847,14 @@ panels:
     location: nursery
     characters: [maribel, wren]
     props: [small_bed]
-    pose: {wren: "lying in the small bed", maribel: "climbing in under the quilt beside her"}
+    pose: {wren: lying in the small bed, maribel: climbing in under the quilt beside her}
     blocking: the little girl lies in the small bed under the window; her older sister climbs in beside her on the near side
     shot: medium shot of the bed
     action: the older girl climbs into her little sister's bed under the quilt, whispering eagerly; the little one makes room
     lighting: dark blue night, faint moonlight from the window
     text:
-      - {type: speech, speaker: maribel, text: "Mother says you've got a sword master. A real knight.", pos: top-left, to: [0.4, 0.5]}
-      - {type: speech, speaker: wren, text: "An old one.", pos: mid-right, to: [0.6, 0.45]}
+      - {type: speech, speaker: maribel, text: "Mother says you've got a sword master. A real knight.", pos: top-left, to: [0.524, 0.434]}
+      - {type: speech, speaker: wren, text: "An old one.", to: [0.498, 0.456], at: [0.262, 0.548]}
   - id: p74
     frame: full
     location: nursery
@@ -884,26 +884,26 @@ panels:
     location: nursery
     characters: [maribel, wren]
     props: [small_bed]
-    pose: {maribel: "lying curled against her sister's shoulder, yawning", wren: "lying on her back"}
+    pose: {maribel: 'lying curled against her sister''s shoulder, yawning', wren: lying on her back}
     shot: close two-shot of the sisters in bed
     action: the older girl yawns against her little sister's shoulder, eyes half closed; the little one looks indignant
     lighting: dark blue moonlight
     text:
-      - {type: speech, speaker: maribel, text: "Mistress Hollin says you're the worst lady she ever finished.", pos: top-left, to: [0.35, 0.5]}
-      - {type: speech, speaker: wren, text: "She said I was a lady.", pos: mid-right, to: [0.62, 0.5]}
-      - {type: speech, speaker: maribel, text: "She said it despairingly.", pos: bottom-left, to: [0.35, 0.5]}
+      - {type: speech, speaker: maribel, text: "Mistress Hollin says you're the worst lady she ever finished.", pos: top-left, to: [0.387, 0.337]}
+      - {type: speech, speaker: wren, text: "She said I was a lady.", to: [0.655, 0.573], at: [0.7, 0.64]}
+      - {type: speech, speaker: maribel, text: "She said it despairingly.", pos: bottom-left, to: [0.389, 0.336]}
   - id: p77
     frame: full
     location: nursery
     characters: [maribel, wren]
     props: [small_bed]
-    pose: {maribel: "asleep against her sister's shoulder, eyes closed", wren: "lying on her back, awake"}
+    pose: {maribel: 'asleep against her sister''s shoulder, eyes closed', wren: 'lying on her back, awake'}
     shot: close two-shot from above
     action: the older girl has almost fallen asleep against her little sister's shoulder; the little one lies awake, looking up into the dark
     lighting: dark blue moonlight
     text:
-      - {type: speech, speaker: maribel, text: "You'll be careful, won't you? With the swords.", pos: top-left, to: [0.35, 0.5]}
-      - {type: speech, speaker: wren, text: "I'm always careful.", pos: bottom-right, to: [0.6, 0.5]}
+      - {type: speech, speaker: maribel, text: "You'll be careful, won't you? With the swords.", pos: top-left, to: [0.369, 0.452]}
+      - {type: speech, speaker: wren, text: "I'm always careful.", pos: bottom-right, to: [0.731, 0.486]}
   - id: p78
     frame: bleed
     gap: pause
