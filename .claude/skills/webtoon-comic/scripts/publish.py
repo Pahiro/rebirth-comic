@@ -206,11 +206,17 @@ def main():
     def card(p, tag="a"):
         nn = f"{p['n']:02d}"
         cover = p["script"].get("cover")
+        if not cover:   # no cover: set, so use the first big panel's bare art (a slice has gutters and balloons)
+            cover = next((x["id"] for x in p["script"].get("panels") or []
+                          if x.get("frame", "full") in ("full", "bleed", "tall")
+                          and (comic / "panels" / f"{nn}-{x['id']}.png").exists()), None)
         src = comic / "panels" / f"{nn}-{cover}.png" if cover else p["slices"][0]
         if not src.exists():
             src = p["slices"][0]
         dst = site / "img" / f"cover-{nn}.jpg"
-        if not dst.exists():
+        stale = dst.exists() and dst.with_suffix(".src").exists() and dst.with_suffix(".src").read_text() != str(src)
+        if not dst.exists() or stale:
+            dst.with_suffix(".src").write_text(str(src))
             web_image(src, dst, 1200, crop=2.0)
         panels = len(p["script"].get("panels") or [])
         return (f"<a class=part href='/part-{nn}/'><img src='/img/cover-{nn}.jpg?v={stamp}' alt='' loading=lazy>"
