@@ -310,3 +310,148 @@ events:
         base: a plain long-sleeved cream flannel nightdress to the ankles, bare feet
         back: plain back of the cream nightdress
     note: That night; the ribbon comes out for bed.
+  # ---- Part 5: First Blood. Wren 8, Maribel 11, Roderic 18. A drought summer into early autumn. ----
+  - at: 5/p01
+    set:
+      time: a hot late-summer afternoon
+      weather: a parched late-summer drought, the grass burnt brown, the ground dusty and cracked, a hazy white sky
+      wren.age: about 8 years old
+      maribel.age: >-
+        about 11 years old, clearly older than her 8-year-old sister: a head taller than her and
+        long-limbed, with a slimmer face that has lost its childish roundness
+      roderic.identity: "Roderic Ashgrove: young man, 18, tall and slim, handsome, a smooth, confident oval face, cool grey eyes like his uncle's, a straight nose, a thin, carefully groomed new blond moustache, and a pleasant, practised smile that never reaches the eyes"
+      wren.outfit:
+        base: >-
+          a high-necked dark slate-blue wool dress with long fitted sleeves and a knee-length full
+          skirt, a small white linen collar, a pale grey linen pinafore apron over it, black wool
+          stockings and black leather buckle shoes
+        back: plain back of the slate-blue dress, the pinafore tied in a neat bow at the small of her back
+      wren.hair: "long, straight, very dark brown hair, almost black, with a blunt fringe; the rest plaited into one neat, tight braid that hangs down her back to between the shoulder blades, a small bow of narrow black ribbon tied at the top of the braid at the nape and another binding its end"
+      maribel.outfit:
+        base: a dark-green wool pinafore dress over a cream linen blouse with puffed short sleeves, white knee socks, scuffed brown leather shoes
+        back: the dark-green pinafore's crossed straps over the cream blouse
+    note: The summer she turns eight. Day look as in part 4; the ages and Roderic's moustache are new (derived).
+  - at: 5/p04
+    set: {time: night}
+    note: The ridges of the Cinderlands, where drakes come from in dry years.
+  - at: 5/p06
+    set: {time: day}
+  - at: 5/p08
+    set:
+      time: night
+      wren.outfit:
+        base: a plain long-sleeved white cotton nightdress to the ankles with a small frilled collar, bare feet
+        back: plain back of the white nightdress
+      wren.hair: long, straight, very dark brown hair, almost black, with a blunt fringe, tied back at the nape with a narrow black ribbon
+      maribel.outfit:
+        base: a plain long-sleeved cream flannel nightdress to the ankles, bare feet
+        back: plain back of the cream nightdress
+  - at: 5/p11
+    set:
+      time: evening, candlelight
+      wren.outfit:
+        base: >-
+          a high-necked dark slate-blue wool dress with long fitted sleeves and a knee-length full
+          skirt, a small white linen collar, a pale grey linen pinafore apron over it, black wool
+          stockings and black leather buckle shoes
+        back: plain back of the slate-blue dress, the pinafore tied in a neat bow at the small of her back
+      wren.hair: "long, straight, very dark brown hair, almost black, with a blunt fringe; the rest plaited into one neat, tight braid that hangs down her back to between the shoulder blades, a small bow of narrow black ribbon tied at the top of the braid at the nape and another binding its end"
+      maribel.outfit:
+        base: a dark-green wool pinafore dress over a cream linen blouse with puffed short sleeves, white knee socks, scuffed brown leather shoes
+        back: the dark-green pinafore's crossed straps over the cream blouse
+    note: Dinner in the great hall.
+  - at: 5/p20
+    set:
+      time: morning
+      wren.outfit:
+        base: >-
+          a plain dark-brown wool riding dress with long sleeves, a calf-length full skirt and a small
+          cream linen collar, brown leather ankle boots
+        back: plain back of the brown riding dress
+      wren.hair: "long, straight, very dark brown hair, almost black, with a blunt fringe; the rest plaited into one neat, tight braid that hangs down her back to between the shoulder blades, a small bow of narrow bright cardinal-red silk ribbon tied at the top of the braid at the nape and a plain black ribbon binding its end"
+    note: A lesson with Rusk; riding dress and the red ribbon, as in part 4's yard scenes.
+  - at: 5/p29
+    set:
+      time: dawn
+      wren.outfit:
+        base: >-
+          a high-necked dark slate-blue wool dress with long fitted sleeves and a knee-length full
+          skirt, a small white linen collar, a pale grey linen pinafore apron over it, black wool
+          stockings and black leather buckle shoes
+        back: plain back of the slate-blue dress, the pinafore tied in a neat bow at the small of her back
+      wren.hair: "long, straight, very dark brown hair, almost black, with a blunt fringe; the rest plaited into one neat, tight braid that hangs down her back to between the shoulder blades, a small bow of narrow black ribbon tied at the top of the braid at the nape and another binding its end"
+    note: The hunt rides out; the girls watch from the nursery window.
+  - at: 5/p33
+    set: {time: sunset}
+  - at: 5/p36
+    set: {time: a hot, bright afternoon}
+    note: The hunt in the ravine, as told on the stairs (drawn straight, not as a memory).
+  - at: 5/p38
+    set: {time: evening, candlelight}
+  - at: 5/p40
+    set:
+      time: night, a three-quarter moon
+      wren.outfit:
+        base: a plain long-sleeved white cotton nightdress to the ankles with a small frilled collar, bare feet
+        back: plain back of the white nightdress
+      wren.hair: long, straight, very dark brown hair, almost black, with a blunt fringe, tied back at the nape with a narrow black ribbon
+      maribel.outfit:
+        base: a plain long-sleeved cream flannel nightdress to the ankles, bare feet
+        back: plain back of the cream nightdress
+  - at: 5/p45
+    set:
+      wren.outfit:
+        base: >-
+          a plain dark-brown wool riding dress with long sleeves and a calf-length full skirt, pulled on over
+          a white nightdress whose frilled white hem shows below the brown skirt, brown leather ankle boots
+        back: plain back of the brown riding dress, the white nightdress hem showing below it
+      wren.hair: "long, straight, very dark brown hair, almost black, with a blunt fringe; the rest plaited into one braid that is looped up and tied tight at the back of her head with a narrow bright cardinal-red silk ribbon, out of the way"
+      wren.holding: arming_sword
+    note: '"I put my riding dress on over my nightdress, and my boots, and I tied my braid up out of the way with the red ribbon."'
+  - at: 5/p58
+    set:
+      wren.injury: her face, hands and dress smeared with dust, soot and grime from the streambed, a little blood at the corner of her mouth
+    note: After the tail. Holds through the rest of the night (the arm and nosebleed go in the panels' action).
+  - at: 5/p68
+    set: {wren.holding: kitchen_knife}
+  - at: 5/p69
+    set: {wren.holding: drake_heart}
+  - at: 5/p71
+    set: {wren.holding: ""}
+  - at: 5/p78
+    set: {wren.holding: arming_sword}
+  - at: 5/p79
+    set: {time: dawn, grey first light}
+  - at: 5/p87
+    set:
+      time: day, the curtains drawn
+      wren.injury: ""
+      wren.holding: ""
+      wren.outfit:
+        base: a plain long-sleeved white cotton nightdress to the ankles with a small frilled collar, bare feet
+        back: plain back of the white nightdress
+      wren.hair: long, straight, very dark brown hair, almost black, with a blunt fringe, tied back at the nape with a narrow black ribbon
+    note: Four days of fever in bed; same look as her night sheet.
+  - at: 5/p89
+    set:
+      time: night
+      maribel.outfit:
+        base: a plain long-sleeved cream flannel nightdress to the ankles, bare feet
+        back: plain back of the cream nightdress
+  - at: 5/p92
+    set:
+      time: evening, candlelight
+      maribel.outfit:
+        base: a dark-green wool pinafore dress over a cream linen blouse with puffed short sleeves, white knee socks, scuffed brown leather shoes
+        back: the dark-green pinafore's crossed straps over the cream blouse
+    note: The household drinks Rusk's health; Wren is still in bed.
+  - at: 5/p94
+    set: {time: day}
+  - at: 5/p101
+    set:
+      time: night
+      weather: ashfall
+      throat_caldera.now: ""
+    note: >-
+      The cutaway: Vharoth alive and asleep under the fire in this timeline, so the lake is molten again
+      (clears part 1's dead-lake state; back to the base description and its v1 sheet).

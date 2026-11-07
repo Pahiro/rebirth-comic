@@ -126,7 +126,6 @@ def aliases(bible, cid):
     words = {w.lower() for w in re.findall(r"[A-Za-z]+", name) if len(w) > 2}
     words |= {w for w in re.findall(r"\b(girl|boy|man|woman|baby|toddler|child|knight|nurse|priest|"
                                     r"lady|lord|maid|groom|dragon)\b", rest.lower())}
-    words |= {w.lower() for w in c.get("aka", [])}
     words.add(cid.lower())
     return words
 
@@ -150,7 +149,12 @@ def speaker_face(panel, speaker, info, bible):
         side = next((SIDE_WORDS[w] for w in SIDE_WORDS if re.search(rf"\b{w}\b", cl)), None)
         if not side:
             continue
-        who = [c for c in chars if aliases(bible, c) & set(re.findall(r"[a-z]+", cl))]
+        toks = set(re.findall(r"[a-z]+", cl))
+        # an aka phrase ("the older sister") names one character more surely than a word ("girl")
+        who = [c for c in chars if any(re.search(rf"\b{re.escape(str(a).lower())}\b", cl) for a in
+                                       ((bible.get("characters") or {}).get(c) or {}).get("aka", []))]
+        if len(who) != 1:
+            who = [c for c in chars if aliases(bible, c) & toks]
         if len(who) == 1:
             side_of[who[0]] = side
         else:

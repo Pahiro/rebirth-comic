@@ -153,14 +153,16 @@ def prop_desc(bible, pid):
 def look_of(cid, char, state, bible):
     """Everything that defines how a character looks right now. A reference sheet is
     drawn for each distinct look; any change here needs a new sheet version."""
-    look = {"heritage": heritage_of(bible, char), "identity": char.get("identity", "").strip()}
+    # the ledger can replace the identity from a panel on (<char>.identity), e.g. a youth grown into a man
+    look = {"heritage": heritage_of(bible, char),
+            "identity": str(state.get(f"{cid}.identity") or char.get("identity", "")).strip()}
     for k in LOOK_KEYS:
         v = state.get(f"{cid}.{k}", char.get(k))
         if v:
             look[k] = v
     for k, v in sorted(state.items()):
         attr = k.split(".", 1)[1] if k.startswith(cid + ".") else None
-        if attr and attr not in LOOK_KEYS + PROP_KEYS and v:
+        if attr and attr not in LOOK_KEYS + PROP_KEYS + ("identity",) and v:
             look[attr] = v
     if char.get("sheet_layout"):    # a sheet that can't be three standing views (a baby, a beast)
         look["sheet_layout"] = str(char["sheet_layout"]).strip()

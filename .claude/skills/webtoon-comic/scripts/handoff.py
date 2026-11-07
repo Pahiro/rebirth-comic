@@ -22,6 +22,7 @@ a later look of a character attaches the approved earlier sheet, a panel attache
 import argparse
 import os
 import json
+import re
 import subprocess
 import sys
 from pathlib import Path
@@ -134,8 +135,11 @@ def cmd_sheets(a, comic):
     led = load_ledger(comic)
     # one request per sheet; a later look of the same character points at the earlier request
     by_key, reqs, files = {}, [], set()
-    for img, e in sorted(used.items(), key=lambda kv: (not kv[0].startswith("refsheets/") or "loc-" in kv[0]
-                                                      or "prop-" in kv[0], kv[0])):
+    def order(kv):   # characters first; a character's looks in version order (v9 before v10, not by string)
+        m = re.match(r"(.*)-v(\d+)\.png$", kv[0])
+        return (not kv[0].startswith("refsheets/") or "loc-" in kv[0] or "prop-" in kv[0],
+                m.group(1) if m else kv[0], int(m.group(2)) if m else 0)
+    for img, e in sorted(used.items(), key=order):
         key = keys[img]
         if only and key not in only and key.split(":")[-1] not in only:
             continue
