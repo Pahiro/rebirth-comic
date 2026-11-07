@@ -754,7 +754,7 @@ panels:
     action: the old knight wipes tears of laughter from his eyes while the little girl gets up off the ground, dusting her skirt
     lighting: grey light
     text:
-      - {type: speech, speaker: rusk, text: "Fell over. FELL OVER. Get up, my lady.", to: [0.3, 0.25], at: [0.29, 0.322]}
+      - {type: speech, speaker: rusk, text: "Fell over. FELL OVER. Get up, my lady.", to: [0.3, 0.25], at: [0.292, 0.356]}
       - {type: speech, speaker: rusk, text: "Again. And this time, don't fall over.", pos: bottom-left, to: [0.3, 0.25]}
 
   # ---- The seventh day ----
@@ -803,7 +803,7 @@ panels:
     lighting: grey light
     text:
       - {type: speech, speaker: rusk, text: "Because if I tell anyone what you actually are, my lady, they'll take you somewhere and find out how it works.", to: [0.473, 0.355], at: [0.298, 0.525]}
-      - {type: speech, speaker: rusk, text: "And I've seen what that looks like.", to: [0.526, 0.341], at: [0.649, 0.919]}
+      - {type: speech, speaker: rusk, text: "And I've seen what that looks like.", to: [0.526, 0.341], at: [0.433, 0.935]}
   - id: p70
     frame: full
     location: practice_yard
@@ -813,7 +813,7 @@ panels:
     action: the old knight gets to his feet and dusts off his breeches with a slow, crooked smile
     lighting: grey light
     text:
-      - {type: speech, speaker: rusk, text: "Besides. I've been waiting forty years for one student worth all of it.", to: [0.503, 0.203], at: [0.273, 0.325]}
+      - {type: speech, speaker: rusk, text: "Besides. I've been waiting forty years for one student worth all of it.", to: [0.503, 0.203], at: [0.268, 0.447]}
       - {type: speech, speaker: rusk, text: "I'm not handing you over to a lot of priests.", pos: bottom-right, to: [0.485, 0.203]}
   - id: p71
     frame: wide
@@ -827,7 +827,7 @@ panels:
     action: the old knight bellows a song at the top of his voice, mouth wide open, while he parries; the little girl attacks so fast she is a blur
     lighting: grey daylight, motion streaks
     text:
-      - {type: shout, speaker: rusk, text: "OHHH the BOLD LANCER of OSTMEEERE...", to: [0.27, 0.393], at: [0.239, 0.739]}
+      - {type: shout, speaker: rusk, text: "OHHH the BOLD LANCER of OSTMEEERE...", to: [0.27, 0.393], at: [0.249, 0.567]}
       - {type: sfx, text: "TAK TAK TAKTAK", pos: bottom-right, angle: 6}
   - id: p72
     frame: wide
