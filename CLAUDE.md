@@ -43,3 +43,11 @@ Only a memory that was never on the page gets generated, with the earlier panel 
 - Villain fates not yet set are Claude's call when outlining an arc; flag them for Bennet.
 - Wren's mole is on her right cheek, the viewer's left.
 - The threshold at the end lies outside space and time. Wren never returns.
+
+## Dragon balloon styles
+Each Elder dragon speaks in its own balloon (letter.py `BALLOON_STYLES`). Set `balloon:` on the
+dragon when it enters bible.yaml: Vharoth `dragon` (set), Ythril `storm` (yellow), Ostrakar `grove`
+(green), Sarneth `tide` (blue), Morvaine `rot`, Hesk `shade`, Auren `dawn`. Ordinary lines are just
+the colours; impact moments (a shout, or `ornate: true` on a line) add the ornament border
+(lightning, flowers, bubbles). Keep ornate lines rare. Ostrakar's flowers are stand-in shapes until
+real blossom PNGs go in `.claude/skills/webtoon-comic/ornaments/flowers/`.

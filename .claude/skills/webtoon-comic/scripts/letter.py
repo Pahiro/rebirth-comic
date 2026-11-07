@@ -30,8 +30,11 @@ text[] item fields:
   wrap:  line width as a fraction of the panel's lettering width (default 0.40, narration 0.62):
          smaller makes a taller, narrower balloon, larger a wider, flatter one.
   angle: (sfx only) rotation in degrees.  color: (sfx only) fill colour.
-  style: dragon | ember | smoulder | scales: a special-voice balloon (black, with a jagged, charred or
-         scaled edge). Defaults to the speaker's `balloon:` in bible.yaml, so set it there once.
+  style: dragon | ember | smoulder | scales | storm | grove | tide | rot | shade | dawn: a special-voice
+         balloon. Defaults to the speaker's `balloon:` in bible.yaml, so set it there once.
+         The elder-dragon styles (storm, grove, tide...) are plain themed colours on ordinary lines and
+         get their ornament border (lightning, flowers, bubbles...) on a shout or with ornate: true.
+  ornate: true gives a speech line its style's ornament border without making it a shout.
   break: true puts a top/bottom balloon or caption across the panel border.
 
 Panel framing (manhwa layout, composed per scene):
@@ -79,6 +82,20 @@ BALLOON_STYLES = {
     "dragon":   {"edge": "charred", "shout_edge": "jagged", "fill": (14, 11, 10, 250),
                  "border": (150, 26, 16, 255), "text": (255, 205, 120, 255), "glow": (255, 96, 20, 210),
                  "border_w": 0.8},
+    # The other Elder dragons. Ordinary lines: a smooth balloon in the dragon's colours. Impact moments
+    # (a shout, or ornate: true): the same colours plus an ornament border drawn round the rim.
+    "storm":    {"edge": "smooth", "fill": (255, 245, 196, 255), "border": (196, 146, 18, 255),
+                 "text": (46, 34, 8, 255), "glow": None, "border_w": 1.0, "ornament": "lightning"},   # Ythril
+    "grove":    {"edge": "smooth", "fill": (226, 242, 214, 255), "border": (66, 116, 48, 255),
+                 "text": (24, 44, 18, 255), "glow": None, "border_w": 1.0, "ornament": "flowers"},    # Ostrakar
+    "tide":     {"edge": "smooth", "fill": (214, 230, 246, 255), "border": (28, 70, 132, 255),
+                 "text": (12, 30, 64, 255), "glow": None, "border_w": 1.0, "ornament": "bubbles"},    # Sarneth
+    "rot":      {"edge": "charred", "fill": (214, 214, 170, 255), "border": (92, 96, 40, 255),
+                 "text": (40, 40, 16, 255), "glow": None, "border_w": 1.0},                           # Morvaine
+    "shade":    {"edge": "smooth", "fill": (40, 40, 46, 235), "border": (90, 90, 100, 255),
+                 "text": (200, 200, 208, 255), "glow": None, "border_w": 0.6},                        # Hesk
+    "dawn":     {"edge": "smooth", "fill": (255, 250, 232, 255), "border": (190, 150, 60, 255),
+                 "text": (60, 44, 14, 255), "glow": None, "border_w": 0.8},                           # Auren
 }
 
 FONT_CANDIDATES = {
@@ -245,6 +262,8 @@ class Item:
         pad = 20 + (0.45 * min(self.rx, self.ry) if self.kind == "thought" else 0)   # cloud puffs stick out
         if self.voice in BALLOON_STYLES:
             pad += 26                                                                  # spikes and glow
+            if self._ornament(BALLOON_STYLES[self.voice]):
+                pad += 30                                                              # the ornament ring
         ext_x = [-self.w / 2 - pad, self.w / 2 + pad]
         ext_y = [-self.h / 2 - pad, self.h / 2 + pad]
         tip = None
@@ -369,6 +388,11 @@ class Item:
                 if shout:
                     k += 0.08 if i % 6 == 0 else 0
                 pts.append((ox + rx * k * math.cos(a), oy + ry * k * math.sin(a)))
+        elif edge == "smooth":        # a plain ellipse (the colours carry the voice)
+            n = 120
+            for i in range(n):
+                a = 2 * math.pi * i / n
+                pts.append((ox + rx * math.cos(a), oy + ry * math.sin(a)))
         else:                         # scales: a ring of pointed scallops, points outward
             n = 14 if shout else 11
             for i in range(n):
@@ -401,6 +425,140 @@ class Item:
             layer.alpha_composite(g)
         layer.paste(Image.new("RGBA", layer.size, st["border"]), (0, 0), rim)
         layer.paste(Image.new("RGBA", layer.size, st["fill"]), (0, 0), mask)
+        orn = self._ornament(st)
+        if orn:
+            ORNAMENTS[orn](self, layer, ox, oy, tip)
+
+    def _ornament(self, st):
+        if self.kind not in ("speech", "shout", "whisper"):
+            return None
+        return st.get("ornament") if (self.kind == "shout" or self.spec.get("ornate")) else None
+
+    def _ring(self, ox, oy, a, k):
+        """A point at angle a on the balloon ellipse scaled by k (1 = on the rim), in layer pixels."""
+        rx, ry = self.rx * SS * (1.06 if self.kind == "shout" else 1.0), self.ry * SS * (1.1 if self.kind == "shout" else 1.0)
+        return ox + rx * k * math.cos(a), oy + ry * k * math.sin(a)
+
+    def _rng(self, salt=0):
+        import random
+        return random.Random((hash(self.spec.get("text", "")) + salt) & 0xFFFFFF)
+
+    def _free_angles(self, tip, n, rng, avoid=0.45):
+        """n roughly even angles round the rim, jittered, skipping the tail's root."""
+        ta = math.atan2(tip[1] / (self.ry or 1), tip[0] / (self.rx or 1)) if tip else None
+        out, start = [], rng.uniform(0, 2 * math.pi)
+        for i in range(n):
+            a = start + 2 * math.pi * i / n + rng.uniform(-0.12, 0.12)
+            if ta is not None and abs((a - ta + math.pi) % (2 * math.pi) - math.pi) < avoid:
+                continue
+            out.append(a)
+        return out
+
+    def _orn_lightning(self, layer, ox, oy, tip):
+        """Crackling forked lightning running round the rim, in broken arcs."""
+        rng = self._rng(1)
+        fx = Image.new("RGBA", layer.size, (0, 0, 0, 0))
+        glow = Image.new("RGBA", layer.size, (0, 0, 0, 0))
+        fd, gd = ImageDraw.Draw(fx), ImageDraw.Draw(glow)
+        bolts = []
+        n = 96
+        a0 = rng.uniform(0, 2 * math.pi)
+        i = 0
+        while i < n:   # arcs of 10-22 steps with short gaps between them
+            run = rng.randint(10, 22)
+            pts = []
+            for j in range(run + 1):
+                a = a0 + 2 * math.pi * (i + j) / n
+                pts.append(self._ring(ox, oy, a + rng.uniform(-0.012, 0.012), 1.06 + rng.uniform(-0.05, 0.10)))
+            bolts.append((pts, 1.0))
+            for _ in range(rng.randint(2, 3)):       # forks shooting outward
+                j = rng.randint(1, run - 1)
+                a = a0 + 2 * math.pi * (i + j) / n
+                k, fork = 1.05, [pts[j]]
+                da = rng.choice((-1, 1)) * 0.05
+                for _ in range(rng.randint(2, 4)):
+                    k += rng.uniform(0.07, 0.13)
+                    a += da + rng.uniform(-0.05, 0.05)
+                    fork.append(self._ring(ox, oy, a, k))
+                bolts.append((fork, 0.6))
+            i += run + rng.randint(2, 6)
+        for pts, w in bolts:
+            gd.line(pts, fill=(255, 210, 30, 230), width=int(18 * SS * w), joint="curve")
+            fd.line(pts, fill=(226, 156, 8, 255), width=max(2, int(7 * SS * w)), joint="curve")
+            fd.line(pts, fill=(255, 253, 236, 255), width=max(1, int(3 * SS * w)), joint="curve")
+        layer.alpha_composite(glow.filter(ImageFilter.GaussianBlur(6 * SS)))
+        layer.alpha_composite(glow.filter(ImageFilter.GaussianBlur(2 * SS)))
+        layer.alpha_composite(fx)
+
+    def _orn_flowers(self, layer, ox, oy, tip):
+        """A vine round the rim with leaves and small five-petal flowers.
+        Stand-in shapes; drop transparent PNGs into ../ornaments/flowers/ to stamp real art instead."""
+        rng = self._rng(2)
+        d = ImageDraw.Draw(layer)
+        vine = [self._ring(ox, oy, 2 * math.pi * i / 160, 1.04 + 0.025 * math.sin(2 * math.pi * i / 160 * 11))
+                for i in range(161)]
+        d.line(vine, fill=(52, 92, 36, 255), width=int(4 * SS), joint="curve")
+        art = sorted((Path(__file__).resolve().parent.parent / "ornaments" / "flowers").glob("*.png"))
+        leaf_c = [(70, 128, 52, 255), (98, 156, 64, 255), (54, 104, 40, 255)]
+        for a in self._free_angles(None, 30, rng, 0):
+            cx, cy = self._ring(ox, oy, a, 1.05)
+            L, W = rng.uniform(20, 27) * SS, rng.uniform(7, 10) * SS
+            t = a + math.pi / 2 + rng.choice((-1, 1)) * rng.uniform(0.5, 1.0)   # leaf points along the vine, tilted out
+            pts = []
+            for j in range(13):
+                f = j / 12
+                u, v = L * (f - 0.2), W * math.sin(math.pi * f) * (1 if j < 13 else -1)
+                pts.append((cx + u * math.cos(t) - v * math.sin(t), cy + u * math.sin(t) + v * math.cos(t)))
+            for j in range(12, -1, -1):
+                f = j / 12
+                u, v = L * (f - 0.2), -W * math.sin(math.pi * f)
+                pts.append((cx + u * math.cos(t) - v * math.sin(t), cy + u * math.sin(t) + v * math.cos(t)))
+            d.polygon(pts, fill=rng.choice(leaf_c), outline=(36, 70, 26, 255))
+        petals = [((252, 236, 242, 255), (200, 120, 150, 255)), ((255, 250, 236, 255), (190, 160, 100, 255)),
+                  ((246, 200, 214, 255), (176, 92, 120, 255))]
+        for a in self._free_angles(tip, max(7, int((self.rx + self.ry) / 18)), rng):
+            r = rng.uniform(17, 23) * SS
+            cx, cy = self._ring(ox, oy, a, 1.04)
+            cx += math.cos(a) * r * 0.35
+            cy += math.sin(a) * r * 0.35
+            if art:
+                im = Image.open(rng.choice(art)).convert("RGBA")
+                im = im.resize((int(r * 2.4), int(r * 2.4 * im.height / im.width)), Image.LANCZOS)
+                im = im.rotate(rng.uniform(0, 360), expand=True, resample=Image.BICUBIC)
+                layer.alpha_composite(im, (int(cx - im.width / 2), int(cy - im.height / 2)))
+                continue
+            fill, line = rng.choice(petals)
+            rot = rng.uniform(0, 2 * math.pi)
+            for p in range(5):
+                t = rot + 2 * math.pi * p / 5
+                pts = []
+                for j in range(16):
+                    q = 2 * math.pi * j / 16
+                    u, v = r * 0.5 + r * 0.5 * math.cos(q), r * 0.32 * math.sin(q)
+                    pts.append((cx + u * math.cos(t) - v * math.sin(t), cy + u * math.sin(t) + v * math.cos(t)))
+                d.polygon(pts, fill=fill, outline=line, width=max(1, int(1.2 * SS)))
+            c = r * 0.28
+            d.ellipse((cx - c, cy - c, cx + c, cy + c), fill=(244, 190, 40, 255), outline=(170, 110, 20, 255))
+
+    def _orn_bubbles(self, layer, ox, oy, tip):
+        """Rising bubbles of every size clinging round the rim, with a foam line."""
+        rng = self._rng(3)
+        d = ImageDraw.Draw(layer)
+        foam = [self._ring(ox, oy, 2 * math.pi * i / 140, 1.03 + 0.02 * math.sin(2 * math.pi * i / 140 * 14))
+                for i in range(141)]
+        d.line(foam, fill=(250, 253, 255, 255), width=int(4 * SS), joint="curve")
+        d.line(foam, fill=(120, 170, 220, 255), width=max(1, int(1.2 * SS)), joint="curve")
+        for a in self._free_angles(tip, 34, rng, 0.25):
+            r = rng.choice((3, 4, 5, 6, 8, 10, 13)) * SS * rng.uniform(0.85, 1.15)
+            k = 1.05 + rng.uniform(0, 0.10) + (0.06 if math.sin(a) < 0 else 0) * rng.random()   # drift upward
+            cx, cy = self._ring(ox, oy, a, k)
+            cx += math.cos(a) * r * 0.6
+            cy += math.sin(a) * r * 0.6
+            d.ellipse((cx - r, cy - r, cx + r, cy + r), fill=(226, 240, 252, 220), outline=(28, 70, 132, 255),
+                      width=max(1, int(1.6 * SS)))
+            h = r * 0.45
+            d.arc((cx - r + h * 0.5, cy - r + h * 0.5, cx + r - h * 0.5, cy + r - h * 0.5), 200, 260,
+                  fill=(255, 255, 255, 255), width=max(1, int(1.6 * SS)))
 
     def _render_sfx(self, canvas, fonts):
         font = fonts.get("sfx", self.fsize, SS)
@@ -415,6 +573,9 @@ class Item:
             layer = layer.rotate(self.spec["angle"], expand=True, resample=Image.BICUBIC)
         small = layer.resize((max(1, layer.width // SS), max(1, layer.height // SS)), Image.LANCZOS)
         canvas.alpha_composite(small, (int(self.cx - small.width / 2), int(self.cy - small.height / 2)))
+
+
+ORNAMENTS = {"lightning": Item._orn_lightning, "flowers": Item._orn_flowers, "bubbles": Item._orn_bubbles}
 
 
 def overlaps(a, b, gap=8):
