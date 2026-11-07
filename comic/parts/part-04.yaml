@@ -41,14 +41,14 @@ panels:
     location: long_gallery
     characters: [roderic, wren]
     props: [small_book]
-    pose: {wren: "sitting curled on a cushioned window seat with a small book open on her knees", roderic: "standing beside the window seat, leaning down toward her with one hand on his knee"}
+    pose: {wren: sitting curled on a cushioned window seat with a small book open on her knees, roderic: 'standing beside the window seat, leaning down toward her with one hand on his knee'}
     blocking: the little girl sits on the window seat on the right; the young man stands to the left of the seat and bends down to her
     shot: medium two-shot at the window seat
     action: the young man bends down to the little girl on the window seat with a friendly smile; she looks up at him from her book, polite and blank
     lighting: bright daylight from the window behind the girl
     text:
-      - {type: speech, speaker: roderic, text: "You're the little one. The Ninth.", pos: top-left, to: [0.38, 0.3]}
-      - {type: speech, speaker: wren, text: "Yes, cousin.", pos: mid-right, to: [0.7, 0.45]}
+      - {type: speech, speaker: roderic, text: "You're the little one. The Ninth.", pos: top-left, to: [0.385, 0.146]}
+      - {type: speech, speaker: wren, text: "Yes, cousin.", pos: mid-right, to: [0.755, 0.441]}
   - id: p05
     frame: inset
     overlap: 0.15
@@ -65,13 +65,13 @@ panels:
     location: long_gallery
     characters: [roderic, wren]
     facing: {roderic: back}
-    pose: {wren: "sitting on the window seat in the foreground with the book in her lap", roderic: "walking away down the gallery"}
+    pose: {wren: sitting on the window seat in the foreground with the book in her lap, roderic: walking away down the gallery}
     blocking: the little girl sits small on the window seat in the right foreground; the young man walks away from her down the middle of the gallery toward the stair head at the far end
     shot: medium-wide shot from behind the window seat, down the gallery
     action: the young man strolls away down the gallery with his half-cape swinging; the little girl watches him go
     lighting: long bars of summer light across the floor
     text:
-      - {type: speech, speaker: roderic, text: "You'll be wherever they send you.", pos: top-left, to: [0.45, 0.4]}
+      - {type: speech, speaker: roderic, text: "You'll be wherever they send you.", pos: top-left, to: [0.273, 0.21]}
   - id: p07
     frame: inset
     location: long_gallery
@@ -104,7 +104,7 @@ panels:
     action: the study door at the bottom of the stairs stands a hand's width ajar; warm candlelight spills through the gap; the long shadows of a man and a woman move inside
     lighting: dark hall, warm candlelight through the gap
     text:
-      - {type: speech, speaker: offpanel, text: "...can't keep him out of the gallery, Edric. He measured the dining room.", pos: top-left, to: [0.5, 0.6]}
+      - {type: speech, speaker: offpanel, text: "...can't keep him out of the gallery, Edric. He measured the dining room.", to: [0.5, 0.6], at: [0.267, 0.36]}
       - {type: speech, speaker: offpanel, text: "Let him measure. He'll have it soon enough.", pos: bottom-right, to: [0.55, 0.6]}
   - id: p10
     frame: inset
@@ -122,14 +122,14 @@ panels:
     location: edric_study
     characters: [lord_edric, lady_isolde]
     props: [accounts_book]
-    pose: {lord_edric: "sitting at the desk with one hand flat on an open account book", lady_isolde: "standing by the curtained window with her back half turned"}
+    pose: {lord_edric: sitting at the desk with one hand flat on an open account book, lady_isolde: standing by the curtained window with her back half turned}
     blocking: the lord sits at the desk on the left; his wife stands at the window on the right, half turned away from him
     shot: medium shot through the narrow gap of a door left ajar, the dark edge of the door framing the left side
     action: the tired lord sits at a desk piled with account books, one hand flat on an open page; his wife stands at the window, half turned away, arms folded
     lighting: a single candle on the desk, deep shadows
     text:
-      - {type: speech, speaker: lord_edric, text: "No son. The entail goes to my brother's boy, and our girls go to whoever will take them.", pos: top-left, to: [0.33, 0.4]}
-      - {type: speech, speaker: lord_edric, text: "One of them, at least, the stone says somebody will want.", pos: bottom-left, to: [0.33, 0.4]}
+      - {type: speech, speaker: lord_edric, text: "No son. The entail goes to my brother's boy, and our girls go to whoever will take them.", pos: top-left, to: [0.419, 0.382]}
+      - {type: speech, speaker: lord_edric, text: "One of them, at least, the stone says somebody will want.", pos: bottom-left, to: [0.411, 0.401]}
   - id: p12
     frame: wide
     location: manor_stairs
@@ -216,12 +216,12 @@ panels:
     scene_break: true
     location: armoury
     characters: [wren]
-    pose: {wren: "slipping in through the door at the near end"}
+    pose: {wren: slipping in through the door at the near end}
     shot: wide shot down the length of the armoury
     action: a small girl slips into the long, cold, dusty armoury; a single shaft of light from the high window falls across racks of rusted spears
     lighting: dim, one dusty shaft of daylight
     text:
-      - {type: narration, text: "Ashgrove had an armoury, the way every old house has one. Nobody went in there.", pos: top-left}
+      - {type: narration, text: "Ashgrove had an armoury, the way every old house has one. Nobody went in there.", at: [0.703, 0.159]}
       - {type: narration, text: "I went in there every day.", pos: bottom-right}
   - id: p20
     frame: inset
@@ -274,44 +274,44 @@ panels:
     action: the elegant woman's face is pale and her green eyes are wide with naked fear
     lighting: grey light from the doorway
     text:
-      - {type: narration, text: "For a moment I saw something on her face I'd never seen there before.", pos: top-left}
+      - {type: narration, text: "For a moment I saw something on her face I'd never seen there before.", at: [0.121, 0.069]}
       - {type: narration, text: "Fear.", pos: below}
   - id: p25
     frame: full
     location: armoury
     characters: [lady_isolde, wren]
     props: [oak_sword]
-    pose: {wren: "frozen mid-guard, the practice sword still raised", lady_isolde: "standing in the doorway"}
+    pose: {wren: 'frozen mid-guard, the practice sword still raised', lady_isolde: standing in the doorway}
     blocking: the mother stands in the doorway at the near end, on the left; the girl stands in the shaft of light further down the room, on the right
     shot: medium-wide shot across the armoury
     action: the mother and her small daughter face each other down the dusty armoury; the girl is caught with the oak sword still raised
     lighting: dusty shaft of light, grey light at the door
     text:
-      - {type: speech, speaker: lady_isolde, text: "Put it down.", pos: top-left, to: [0.25, 0.3]}
+      - {type: speech, speaker: lady_isolde, text: "Put it down.", to: [0.266, 0.121], at: [0.192, -0.014]}
   - id: p26
     frame: wide
     location: armoury
     characters: [wren]
     props: [oak_sword]
-    pose: {wren: "crouching to lay the practice sword down on the stone floor"}
+    pose: {wren: crouching to lay the practice sword down on the stone floor}
     shot: medium shot, side-on
     action: the little girl crouches and lays the oak sword down on the dusty flagstones
     lighting: dusty light
     text:
-      - {type: speech, speaker: offpanel, text: "Noble daughters do not fight, Wren.", pos: top-left, to: [0.0, 0.2]}
+      - {type: speech, speaker: offpanel, text: "Noble daughters do not fight, Wren.", to: [0, 0.2], at: [0.261, 0.064]}
   - id: p27
     frame: full
     location: armoury
     characters: [lady_isolde, wren]
-    pose: {lady_isolde: "standing tall over her daughter, hands clasped at her waist", wren: "standing small in front of her mother, looking up"}
+    pose: {lady_isolde: 'standing tall over her daughter, hands clasped at her waist', wren: 'standing small in front of her mother, looking up'}
     blocking: the mother stands on the left, the girl on the right, the oak sword on the floor between them
     props: [oak_sword]
     shot: medium two-shot, slightly low angle on the mother
     action: the mother stands over her small daughter, quiet and very steady; the girl looks up at her without flinching
     lighting: grey daylight and dust
     text:
-      - {type: speech, speaker: lady_isolde, text: "Common women may. A miller's girl can go for a sellsword. But you are an Ashgrove.", pos: top-left, to: [0.3, 0.25]}
-      - {type: speech, speaker: lady_isolde, text: "A lady's weapons are her manners, her name and her marriage. That is all the world will ever let her carry.", pos: mid-left, to: [0.3, 0.25]}
+      - {type: speech, speaker: lady_isolde, text: "Common women may. A miller's girl can go for a sellsword. But you are an Ashgrove.", to: [0.331, 0.156], at: [0.707, 0.049]}
+      - {type: speech, speaker: lady_isolde, text: "A lady's weapons are her manners, her name and her marriage. That is all the world will ever let her carry.", pos: mid-left, to: [0.344, 0.151]}
   - id: p28
     frame: inset
     location: armoury
@@ -326,14 +326,14 @@ panels:
     frame: full
     location: armoury
     characters: [lady_isolde, wren]
-    pose: {wren: "standing with her chin up and her hands behind her back", lady_isolde: "standing very still, staring down at her daughter"}
+    pose: {wren: standing with her chin up and her hands behind her back, lady_isolde: 'standing very still, staring down at her daughter'}
     blocking: the girl stands on the right looking up; the mother on the left looking down
     shot: medium two-shot from the girl's side
     action: the little girl lifts her chin and speaks up at her mother like a soldier making a report; the mother stares down at her, taken aback
     lighting: grey daylight
     text:
       - {type: speech, speaker: wren, text: "What would it take?", pos: top-right, to: [0.7, 0.45]}
-      - {type: speech, speaker: wren, text: "For me to have a sword master. A real one. What would I have to do?", pos: mid-right, to: [0.7, 0.45]}
+      - {type: speech, speaker: wren, text: "For me to have a sword master. A real one. What would I have to do?", to: [0.7, 0.45], at: [0.479, 0.733]}
   - id: p30
     frame: inset
     overlap: 0.15
@@ -343,20 +343,20 @@ panels:
     action: the mother's green eyes narrow, weighing her daughter
     lighting: grey daylight
     text:
-      - {type: narration, text: "I had haggled with a hundred captains. You find out what the other side wants most, and you give them exactly that.", pos: top-left}
+      - {type: narration, text: "I had haggled with a hundred captains. You find out what the other side wants most, and you give them exactly that.", at: [0.064, 0.039], wrap: 0.885}
       - {type: narration, text: "What my mother wanted most was a daughter who would survive.", pos: below}
   - id: p31
     frame: full
     location: armoury
     characters: [lady_isolde]
-    pose: {lady_isolde: "standing very straight, chin lifted"}
+    pose: {lady_isolde: 'standing very straight, chin lifted'}
     shot: medium shot of the mother, low angle
     action: the mother lifts her chin and lays down her terms, cool and exact
     lighting: grey daylight
     text:
-      - {type: speech, speaker: lady_isolde, text: "Be a lady. A proper one. Mistress Hollin will teach you, the way she taught Maribel.", pos: top-left, to: [0.5, 0.25]}
-      - {type: speech, speaker: lady_isolde, text: "When Mistress Hollin tells me you are a lady, then we shall speak about a sword master.", pos: mid-right, to: [0.5, 0.25]}
-      - {type: speech, speaker: lady_isolde, text: "Not one day before.", pos: bottom-left, to: [0.5, 0.25]}
+      - {type: speech, speaker: lady_isolde, text: "Be a lady. A proper one. Mistress Hollin will teach you, the way she taught Maribel.", to: [0.487, 0.171], at: [0.266, 0.269]}
+      - {type: speech, speaker: lady_isolde, text: "When Mistress Hollin tells me you are a lady, then we shall speak about a sword master.", pos: mid-right, to: [0.577, 0.196]}
+      - {type: speech, speaker: lady_isolde, text: "Not one day before.", pos: bottom-left, to: [0.476, 0.176]}
   - id: p32
     frame: full
     location: armoury
@@ -376,21 +376,21 @@ panels:
     action: the corner of the woman's mouth twitches toward a smile she is trying hard to suppress
     lighting: grey daylight
     text:
-      - {type: narration, text: "Something happened at the corner of her mouth that she quickly put away.", pos: top-left}
+      - {type: narration, text: "Something happened at the corner of her mouth that she quickly put away.", at: [0.378, -0.002]}
       - {type: narration, text: "She shook it.", pos: below}
   - id: p34
     frame: wide
     location: edric_study
     characters: [lord_edric, lady_isolde]
     props: [accounts_book]
-    pose: {lord_edric: "sitting at the desk, writing in an account book without looking up", lady_isolde: "standing in front of the desk"}
+    pose: {lord_edric: 'sitting at the desk, writing in an account book without looking up', lady_isolde: standing in front of the desk}
     blocking: the lord sits behind the desk on the left; his wife stands in front of it on the right
     shot: medium-wide shot of the study
     action: the lord writes figures in his account book without looking up while his wife stands waiting at the desk
     lighting: evening candlelight
     text:
-      - {type: narration, text: "My father agreed that evening, in less than a minute.", pos: top-left}
-      - {type: speech, speaker: lord_edric, text: "Let her have her toy, Isolde. An old knight costs less than a governess.", pos: top-right, to: [0.3, 0.35]}
+      - {type: narration, text: "My father agreed that evening, in less than a minute.", at: [0.31, 0.096]}
+      - {type: speech, speaker: lord_edric, text: "Let her have her toy, Isolde. An old knight costs less than a governess.", to: [0.3, 0.35], at: [0.703, 0.979]}
 
   # ---- Mistress Hollin's year ----
   - id: p35
@@ -399,27 +399,27 @@ panels:
     location: great_hall
     characters: [mistress_hollin, wren]
     props: [hollin_fan]
-    pose: {mistress_hollin: "standing very upright with the folded fan held in both hands", wren: "standing to attention in front of her"}
+    pose: {mistress_hollin: standing very upright with the folded fan held in both hands, wren: standing to attention in front of her}
     blocking: the tall governess stands on the left; the little girl stands in front of her on the right, coming up to her waist
     shot: medium-wide shot, low angle, the governess towering
     action: a tall, severe old governess in black looks down her nose at a very small girl standing to attention before her
     lighting: cool daylight from the tall windows
     text:
-      - {type: narration, text: "Mistress Agathe Hollin was sixty, upright as a pike, and had finished the daughters of three earls.", pos: top-left}
+      - {type: narration, text: "Mistress Agathe Hollin was sixty, upright as a pike, and had finished the daughters of three earls.", at: [0.345, 0.002]}
       - {type: narration, text: "She looked at me the way a sergeant looks at a recruit who has arrived with the wrong boots.", pos: bottom-right}
   - id: p36
     frame: wide
     location: long_gallery
     characters: [mistress_hollin, wren]
     props: [small_book, hollin_fan]
-    pose: {wren: "walking stiffly down the runner carpet with a small book balanced on her head", mistress_hollin: "walking beside her, tapping the girl's shoulder with her folded fan"}
+    pose: {wren: walking stiffly down the runner carpet with a small book balanced on her head, mistress_hollin: 'walking beside her, tapping the girl''s shoulder with her folded fan'}
     blocking: the girl walks down the middle of the gallery; the governess walks beside her on the left
     shot: wide side-on tracking shot down the gallery
     action: the little girl walks down the long gallery with a book balanced on her head, arms rigid; the governess walks beside her and raps her shoulder with a folded fan
     lighting: cool daylight through the windows
     text:
-      - {type: narration, text: "Deportment. I had walked for thirty-three years, and it turned out I'd been doing it wrong the entire time.", pos: top-left}
-      - {type: sfx, text: "tap", pos: mid-right, angle: 6}
+      - {type: narration, text: "Deportment. I had walked for thirty-three years, and it turned out I'd been doing it wrong the entire time.", at: [0.396, 0.856], wrap: 0.811}
+      - {type: sfx, text: "tap", angle: 6, at: [0.479, 0.091]}
   - id: p37
     frame: half
     location: great_hall
@@ -467,14 +467,14 @@ panels:
     frame: full
     location: great_hall
     characters: [maribel, wren]
-    pose: {maribel: "leading a dance step, laughing", wren: "being led through the step, grim and concentrating"}
+    pose: {maribel: 'leading a dance step, laughing', wren: 'being led through the step, grim and concentrating'}
     blocking: the older sister on the left leads, holding the little one's hands at arm's length; the little one on the right follows
     shot: medium two-shot in the empty hall
     action: the older girl leads her small sister through a formal dance step, laughing out loud; the little one dances with grim concentration, the red ribbon in her hair
     lighting: warm evening candlelight in the empty hall
     text:
       - {type: narration, text: "Maribel taught me the steps in the evenings, leading,", pos: top-left}
-      - {type: narration, text: "because she was nine and thought it was the funniest thing that had ever happened in the house.", pos: top-right}
+      - {type: narration, text: "because she was nine and thought it was the funniest thing that had ever happened in the house.", at: [0.665, 0.57]}
       - {type: speech, speaker: maribel, text: "And turn! And SMILE!", pos: bottom-left, to: [0.3, 0.35]}
   - id: p42
     frame: inset
@@ -491,13 +491,13 @@ panels:
     location: nursery
     characters: [mistress_hollin, wren]
     props: [sampler]
-    pose: {mistress_hollin: "standing at the window, holding an embroidery hoop up to the light", wren: "sitting on the low stool, hands folded in her lap"}
+    pose: {mistress_hollin: 'standing at the window, holding an embroidery hoop up to the light', wren: 'sitting on the low stool, hands folded in her lap'}
     blocking: the governess stands at the window on the left holding up the hoop; the girl sits on the stool on the right
     shot: medium shot by the window
     action: the governess holds a small embroidery sampler up to the window light and peers at it with astonishment; the girl sits waiting, hands folded, expressionless
     lighting: bright daylight through the window
     text:
-      - {type: speech, speaker: mistress_hollin, text: "How on earth did you learn to pull a seam so tight?", pos: top-left, to: [0.3, 0.3]}
+      - {type: speech, speaker: mistress_hollin, text: "How on earth did you learn to pull a seam so tight?", to: [0.3, 0.3], at: [0.746, 0.079]}
   - id: p44
     frame: inset
     location: nursery
@@ -573,12 +573,12 @@ panels:
     location: great_hall
     characters: [mistress_hollin]
     props: [hollin_fan]
-    pose: {mistress_hollin: "snapping her fan closed"}
+    pose: {mistress_hollin: snapping her fan closed}
     shot: medium shot of the governess
     action: the severe old governess snaps her fan shut, mouth pinched, faintly baffled
     lighting: soft daylight
     text:
-      - {type: speech, speaker: mistress_hollin, text: "She is a lady, my lady. Heaven knows how.", pos: top-left, to: [0.5, 0.3]}
+      - {type: speech, speaker: mistress_hollin, text: "She is a lady, my lady. Heaven knows how.", to: [0.5, 0.3], at: [0.699, 0.054]}
       - {type: speech, speaker: mistress_hollin, text: "I have never seen a child work so hard at anything she so obviously despised.", pos: bottom-right, to: [0.5, 0.3]}
   - id: p51
     frame: inset
@@ -598,12 +598,12 @@ panels:
     location: ashgrove_manor
     characters: [rusk]
     extras: an old, swaybacked grey horse with two worn saddlebags
-    pose: {rusk: "riding slowly up the drive on an old grey horse"}
+    pose: {rusk: riding slowly up the drive on an old grey horse}
     shot: wide shot of the manor drive
     action: a big old knight rides slowly up the drive toward the grey manor on a swaybacked old grey horse, two worn saddlebags behind him; the trees are bare
     lighting: flat grey late-autumn light
     text:
-      - {type: narration, text: "Master Tobin Rusk arrived a month after my seventh birthday, on a grey horse older than I was, with everything he owned in two saddlebags.", pos: top-left}
+      - {type: narration, text: "Master Tobin Rusk arrived a month after my seventh birthday, on a grey horse older than I was, with everything he owned in two saddlebags.", at: [0.475, -0.048], wrap: 0.885}
   - id: p53
     frame: full
     location: ashgrove_manor
@@ -621,13 +621,13 @@ panels:
     location: practice_yard
     characters: [rusk, wren]
     props: [oak_sword]
-    pose: {rusk: "standing looking down at the girl", wren: "standing holding the oak practice sword at her side"}
+    pose: {rusk: standing looking down at the girl, wren: standing holding the oak practice sword at her side}
     blocking: the big old knight stands on the left, the little girl on the right comes up to his belt
     shot: medium-wide two-shot in the yard, the old knight towering over the girl
     action: the huge old knight looks down at a seven-year-old girl in a brown riding dress with a red ribbon in her hair, holding an old oak sword; his face is kind and resigned
     lighting: flat grey daylight
     text:
-      - {type: narration, text: "My father hired him because he was cheap. He'd come because he wanted a roof for the winter.", pos: top-left}
+      - {type: narration, text: "My father hired him because he was cheap. He'd come because he wanted a roof for the winter.", at: [0.333, 0.026], wrap: 0.855}
       - {type: speech, speaker: rusk, text: "Well, my lady. Shall we begin?", pos: mid-left, to: [0.3, 0.25]}
   - id: p55
     frame: full
@@ -656,25 +656,25 @@ panels:
     location: practice_yard
     characters: [rusk]
     props: [rusk_waster]
-    pose: {rusk: "lowering the wooden sword, nodding gravely"}
+    pose: {rusk: 'lowering the wooden sword, nodding gravely'}
     shot: medium shot of the old knight
     action: the old knight lowers his wooden sword and nods gravely, as if the child has done something important
     lighting: grey light
     text:
-      - {type: speech, speaker: rusk, text: "Every lesson. Never forget it. You salute the person who's about to try to hurt you.", pos: top-left, to: [0.5, 0.3]}
-      - {type: speech, speaker: rusk, text: "It reminds you both what you are.", pos: bottom-right, to: [0.5, 0.3]}
+      - {type: speech, speaker: rusk, text: "Every lesson. Never forget it. You salute the person who's about to try to hurt you.", to: [0.499, 0.219], at: [0.726, 0.312]}
+      - {type: speech, speaker: rusk, text: "It reminds you both what you are.", pos: bottom-right, to: [0.49, 0.212]}
   - id: p58
     frame: wide
     location: practice_yard
     characters: [rusk, wren]
     props: [rusk_waster, oak_sword]
-    pose: {rusk: "stepping forward in a slow, lazy one-handed thrust", wren: "standing in a childish guard"}
+    pose: {rusk: 'stepping forward in a slow, lazy one-handed thrust', wren: standing in a childish guard}
     blocking: the old knight on the left thrusts toward the girl on the right
     shot: wide side-on shot of the yard
     action: the old knight comes forward in a slow, easy demonstration thrust with his wooden sword toward the little girl's chest
     lighting: grey daylight
     text:
-      - {type: narration, text: "I had a plan. I would be clumsy, and improve slowly over a believable number of years.", pos: top-left}
+      - {type: narration, text: "I had a plan. I would be clumsy, and improve slowly over a believable number of years.", at: [0.462, 0.09], wrap: 0.85}
       - {type: narration, text: "What I hadn't planned for was that Master Rusk was very, very good.", pos: bottom-right}
   - id: p59
     frame: wide
@@ -696,13 +696,13 @@ panels:
     location: practice_yard
     characters: [rusk, wren]
     props: [rusk_waster, oak_sword]
-    pose: {rusk: "frozen mid-step, chin lifted, the oak blade under his chin", wren: "standing close in front of him, arm extended, holding the edge of the oak sword against his throat"}
+    pose: {rusk: 'frozen mid-step, chin lifted, the oak blade under his chin', wren: 'standing close in front of him, arm extended, holding the edge of the oak sword against his throat'}
     blocking: the little girl stands inside the big man's reach on the right, her oak blade laid against his throat; he stands frozen on the left
     shot: medium two-shot, still
     action: everything is still; the tiny girl holds the edge of her oak sword against the throat of the huge old knight, who stands frozen with his own sword out past her
     lighting: flat grey light
     text:
-      - {type: narration, text: "The practice yard was very quiet.", pos: top-left}
+      - {type: narration, text: "The practice yard was very quiet.", at: [0.33, 0.004]}
   - id: p61
     frame: inset
     location: practice_yard
@@ -763,25 +763,25 @@ panels:
     location: practice_yard
     characters: [rusk, wren]
     props: [rusk_waster, oak_sword]
-    pose: {rusk: "lying flat on his back in the dirt, arms spread, the wooden sword beside him", wren: "standing over him with the oak sword lowered"}
+    pose: {rusk: 'lying flat on his back in the dirt, arms spread, the wooden sword beside him', wren: standing over him with the oak sword lowered}
     blocking: the old knight lies on his back across the middle of the yard; the girl stands by his shoulder on the right
     shot: wide high-angle shot of the yard
     action: the big old knight lies flat on his back in the dirt with his arms spread; the little girl stands beside him with her oak sword lowered
     lighting: grey daylight
     text:
-      - {type: narration, text: "He worked it out within a week. I knew he would.", pos: top-left}
-      - {type: narration, text: "On the seventh day I put him on the ground for the first time.", pos: bottom-left}
+      - {type: narration, text: "He worked it out within a week. I knew he would.", at: [0.256, 0.031]}
+      - {type: narration, text: "On the seventh day I put him on the ground for the first time.", at: [0.682, 0.961]}
   - id: p67
     frame: full
     location: practice_yard
     characters: [rusk]
-    pose: {rusk: "lying on his back in the dirt, looking straight up"}
+    pose: {rusk: 'lying on his back in the dirt, looking straight up'}
     shot: overhead close shot of the old knight lying on his back
     action: the old knight lies in the dirt looking up at the grey sky, talking to the clouds, perfectly calm
     lighting: flat grey sky light on his face
     text:
-      - {type: speech, speaker: rusk, text: "Your lady mother is paying me to teach you to hold a sword like a lady. Something pretty, for a summer fair.", pos: top-left, to: [0.5, 0.5]}
-      - {type: speech, speaker: rusk, text: "So that's what I'll tell her I'm doing.", pos: bottom-right, to: [0.5, 0.5]}
+      - {type: speech, speaker: rusk, text: "Your lady mother is paying me to teach you to hold a sword like a lady. Something pretty, for a summer fair.", to: [0.482, 0.388], at: [0.323, 0.537]}
+      - {type: speech, speaker: rusk, text: "So that's what I'll tell her I'm doing.", pos: bottom-right, to: [0.495, 0.429]}
   - id: p68
     frame: inset
     overlap: 0.15
@@ -791,7 +791,7 @@ panels:
     action: the little girl looks down at him, wary and surprised
     lighting: grey light
     text:
-      - {type: speech, speaker: wren, text: "Why?", pos: top-right, to: [0.5, 0.5]}
+      - {type: speech, speaker: wren, text: "Why?", pos: bottom-right, to: [0.5, 0.55]}
   - id: p69
     frame: full
     location: practice_yard
