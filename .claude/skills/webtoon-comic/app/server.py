@@ -186,8 +186,11 @@ def render_panel(part, panel, clear=False):
     """Render the edited panel between its neighbours, as it sits in the strip, so overlaps with
     the next panel (or an inset pulled up over the previous one) show while editing. Only the
     edited panel's balloons are editable; the neighbours' come back as 'ghosts' for collision checks."""
+    auto_place = False
     try:
-        panels = [p for p in load_part(part).get("panels") or [] if not p.get("skip")]
+        script = load_part(part)
+        auto_place = bool(script.get("auto_place"))
+        panels = [p for p in script.get("panels") or [] if not p.get("skip")]
         i = next(n for n, p in enumerate(panels) if p["id"] == panel["id"])
         context = panels[max(0, i - 1):i] + [dict(panel, skip=False)] + panels[i + 1:i + 2]
         # an inset's side alternates through the whole part, so pin the sides it really gets
@@ -195,7 +198,7 @@ def render_panel(part, panel, clear=False):
         context = [dict(p, align=sides[p["id"]]) if p["id"] in sides else p for p in context]
     except (StopIteration, OSError, TypeError):
         context = [dict(panel, skip=False)]
-    strip, placed, items, height, notes = letter.render(COMIC, part, {"panels": context}, fonts())
+    strip, placed, items, height, notes = letter.render(COMIC, part, {"panels": context, "auto_place": auto_place}, fonts())
     y, img, x = next((p for p in placed if getattr(p[1], "pid", None) == panel["id"]), placed[0])
     if clear:
         clear_overlay(strip, panel, part, (x, y, x + img.width, y + img.height))
@@ -313,6 +316,7 @@ def state(part):
     return jsonify({"panels": panels, "sheets": sheets, "requests": reqs,
                     "characters": sorted((bible.get("characters") or {}).keys()),
                     "frames": list(letter.FRAMES), "gaps": list(letter.GAPS),
+                    "auto_place": bool(script.get("auto_place")),
                     "jobs": [public(j) for j in JOBS]})
 
 

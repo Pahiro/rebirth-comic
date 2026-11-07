@@ -27,7 +27,7 @@ const TYPES = ['speech', 'thought', 'narration', 'shout', 'whisper', 'sfx'];
 // SFX looks from letter.py SFX_STYLES; 'automatic' picks one from the word
 const SFX_STYLES = ['impact', 'roar', 'metal', 'fire', 'pulse', 'soft', 'crowd', 'breath', 'laugh', 'wood', 'whoosh', 'classic'];
 const BALLOON_STYLES = ['dragon', 'storm', 'grove', 'tide', 'rot', 'shade', 'dawn'];
-const POSITIONS = ['auto', 'top-left', 'top', 'top-right', 'mid-left', 'mid', 'mid-right', 'bottom-left', 'bottom',
+const POSITIONS = [['auto', 'auto: avoid faces'], 'top-left', 'top', 'top-right', 'mid-left', 'mid', 'mid-right', 'bottom-left', 'bottom',
   'bottom-right', 'above-left', 'above', 'above-right', 'below-left', 'below', 'below-right'];
 const STORY_KEYS = ['shot', 'action', 'lighting', 'blocking', 'extras'];
 
@@ -362,7 +362,7 @@ function field(label, input) { return h('div', {}, h('label', {}, label), input)
 function sel(options, value, onchange, blank) {
   const s = h('select', { onchange: e => onchange(e.target.value) },
     blank != null ? h('option', { value: '' }, blank) : null,
-    ...options.map(o => h('option', { value: o }, o)));
+    ...options.map(o => Array.isArray(o) ? h('option', { value: o[0] }, o[1]) : h('option', { value: o }, o)));
   s.value = value ?? '';
   return s;
 }
@@ -410,7 +410,8 @@ function drawInspector() {
           h('button', { onclick: () => setItem(i, 'wrap', round(Math.max(0.1, (t.wrap || (t.type === 'narration' ? 0.62 : 0.4)) / 1.2))) }, 'Narrower'),
           h('button', { onclick: () => setItem(i, 'wrap', round(Math.min(0.95, (t.wrap || (t.type === 'narration' ? 0.62 : 0.4)) * 1.2))) }, 'Wider')))),
       t.size || t.wrap ? h('button', { onclick: () => { delete t.size; delete t.wrap; afterEdit(); } }, 'Reset size') : null,
-      field('Position', sel(POSITIONS, t.at ? '' : t.pos, v => setItem(i, 'pos', v), t.at ? `pinned at ${t.at.join(', ')} (dragged)` : 'automatic')),
+      field('Position', sel(POSITIONS, t.at ? '' : t.pos, v => setItem(i, 'pos', v), t.at ? `pinned at ${t.at.join(', ')} (dragged)`
+        : S.data.auto_place && ['speech', 'shout', 'whisper', 'thought', 'narration'].includes(t.type) ? 'auto: avoid faces (part default)' : 'default spot')),
       t.type === 'sfx' ? h('div', { class: 'row' },
         field('Look', sel(SFX_STYLES, t.sfx || '', v => { if (v) setItem(i, 'sfx', v); else { delete t.sfx; afterEdit(); } }, 'automatic')),
         field('Angle°', num(t.angle, v => setItem(i, 'angle', v), { step: 1 })),
