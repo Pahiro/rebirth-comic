@@ -33,7 +33,7 @@ Use this table to keep fights consistent.
 | **Radiant** | Mana leaves the body | Strikes reach across a field as arcs of light; mana shields. A company with a Radiant can kill a true dragon. | A few dozen in the kingdom; Halden; Church templars (the Dawn's Lances) |
 | **Sovereign** | The body commands the mana around it | Holds a battlefield alone; kills a true dragon alone | A handful in the world: the King's Champion (Ser Corwin Holm), the Ardent war-marshal (Isaura Venn), the Commander of the Dawn's Lances |
 | **Ascendant** | The body becomes a channel for the world's mana | Can stand against an Elder | Cassian at 32, the only one in living memory |
-| *(the eighth)* | *What the Church erased: an Ascendant who holds too many dominions becomes an Elder* | — | Every Elder, once. Wren, at the end. |
+| *(the eighth)* | *What the Church erased: a shard-born Ascendant who holds too many dominions becomes an Elder* | — | Every Elder who was once human (Hesk). Wren, at the end. |
 
 **Every breakthrough tears the channels and rebuilds them.** Each one is a set piece with a cost:
 fever, blood, weeks of pain she has to hide. Pushing too fast can cripple or kill. That's the
@@ -81,9 +81,13 @@ Lance-Commander) could still kill her outright, which is why being found out is 
   anyone; that is always her own. They're also the key to the ending.
 - **Only Wren can take a heart willingly** (Bennet, 2026-11-07). She was born with the shard at the
   centre of her core: her body grew around a piece of Vharoth's heart, so draconic mana is native to her
-  in a way it has never been for any other human. That's why she can consume a heart by choice and stay
-  whole. It may be a side effect even Vharoth didn't intend. Nobody else can choose it, because for
-  anybody else it can only be forced.
+  in a way it is for no other living human. That's why she can consume a heart by choice and stay whole.
+  For anybody else it can only be forced.
+  - **She's the only one alive, but not the first.** Every regressor is born the same way: the thread
+    throws a soul back into a newborn with the shard already in its core. The Elders who were once human
+    (Hesk among them) were shard-born regressors like her, who took heart after heart until they
+    reached the eighth stage. That's the true weight of Hesk's midpoint reveal (arc 6): she isn't unique,
+    she's the latest, and he is what she's becoming. It feeds her self-doubt (see "Showing the burden").
 - **Forced power scars** (Bennet, 2026-11-07). Draconic power pushed into a body leaves a mark.
   - **Cassian:** Vharoth forced the shard into a grown man ("My hands wouldn't open." / "What did you do
     to me?", ch 1), so it left the ember-coloured, scale-shaped scar over his heart that the Church held
@@ -94,13 +98,14 @@ Lance-Commander) could still kill her outright, which is why being found out is 
     stone grades them Ninth because it can't read it. **Their only mark is their pale eyes,** a trait,
     not a scar (Rook's "strange pale eyes", ch 1). The eyes are how the Church and Merrow's buyers find
     them, and why the borderfolk hide those babies (ch 6). Draw them as striking, not ugly.
-  - **The Church's experiments try to make another Wren.** Because the dragon-touched are compatible,
-    the Church buys them (Merrow's charity) and tries to force more draconic power into them: dragon
-    blood, heart-matter, blackmilk testing in Voss's mine (arc 3) and the hatcheries. What Wren does
-    naturally, they try to manufacture. It fails: the children it's forced into carry scars like
-    Cassian's, and many die. Those scars are evidence in arc 9, and a horror Wren recognises from her
-    old chest. Once the Church learns what she is (arc 6, Crane), she stops being a heretic to them and
-    becomes the thing they've been trying to make, which raises the stakes for arc 9: they want her alive.
+  - **The Church's experiments try to make a tame version of Wren.** Because the dragon-touched are
+    compatible, the Church buys them (Merrow's charity) and tries to force more draconic power into
+    them: dragon blood, heart-matter, blackmilk testing in Voss's mine (arc 3) and the hatcheries. It
+    wants draconic power on a leash, weapons that obey the Dawn, never anything that could climb to the
+    eighth stage. It fails: the children it's forced into carry scars like Cassian's, and many die.
+    Those scars are evidence in arc 9, and a horror Wren recognises from her old chest. When Crane learns
+    what she is (arc 6), he sees both things at once: what the experiments were reaching for, and what
+    the Church was founded to stop. His fear wins. The Sun Altar is meant to end her, as it ended Cassian.
   - **Rook is compatible, and that's exactly why she must never take a heart.** "Could I…?" "No." Wren
     knows it would be forced on her, and what that does.
   - **Wren** chooses every heart (ch 5: "The shard said no… I did it anyway"), so none of them scar her.
@@ -120,7 +125,8 @@ Lance-Commander) could still kill her outright, which is why being found out is 
   - Rook never takes a heart herself. The question only comes up once, after she knows: "Could I…?"
     "No." Nothing more.
   - The world learns at the Sun Altar in arc 9. Blackmilk has locked her power, and the Church has
-    nothing on her body to show. But when they condemn Rook, the mask breaks and her grief forces
+    nothing on her body to show. (Blackmilk locks her channels, not the shard itself, which sits in her
+    core. She can't use any power, but enough feeling still shows through in her eyes.) But when they condemn Rook, the mask breaks and her grief forces
     her eyes to burn ember in front of the whole crowd. The proof is true, and it's her love that shows
     it. By then Rook already knows, and she's the first to stand with her.
 
@@ -130,9 +136,9 @@ The hearts leave no scars and don't change who she is, so their price has to be 
 Four costs, all rising with every heart:
 
 1. **The wills inside her.** Each Elder's will comes with its heart. The willing ones (Ostrakar, Hesk,
-   Auren) are company she didn't ask for: grief, memory, a thousand years of feeling every root. The
-   hostile ones (Sarneth, Morvaine, Ythril) fight her. Their hunger becomes hers to refuse: Sarneth's
-   rage as a mother, Morvaine's urge to let everything rot, Ythril's wildness. Every heart adds a voice,
+   Auren) are company she didn't ask for: grief, memory, a thousand years of feeling every root. The ones
+   she killed don't rest easy. Sarneth's rage as a mother and Morvaine's urge to let everything rot
+   fight her; Ythril, who died laughing, is only restless, a wildness that wants the sky. Every heart adds a voice,
    and keeping herself in charge gets harder (see "Showing the burden", below).
 2. **Breakthroughs.** Every stage tears her channels and rebuilds them: fevers, bleeding, weeks of pain
    she has to hide behind a cover story. Forcing one too early (the Ashfall at 15) leaves her bleeding
@@ -224,7 +230,7 @@ breaks her rule, and Rook steps between them. It's played out in the real world,
 ### What an Elder is
 - A world is held together by **seven dominions**: sea, nature, shadow, rot, storm, time and fire.
   Each needs an **anchor**: a will that holds it in place. The Elders are those anchors. That's what
-  the eighth stage really is: an Ascendant who took so many hearts that they became the anchor of a
+  the eighth stage really is: a shard-born Ascendant who took so many hearts that they became the anchor of a
   dominion, and stopped being human.
 - An Elder can't truly die, because killing its body doesn't destroy its will. But a dominion
   without a holder sickens: dead seas, dying forests, storms that won't break. In time another being

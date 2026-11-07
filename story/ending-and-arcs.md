@@ -267,7 +267,7 @@ LoRA matters. Later chapters could be leaner, at 40–60 panels like most webtoo
   that kills Sarneth, her first Elder. Then Rook is found alive on a reef: **Sarneth's freed young
   saved her**, drawn by her draconic affinity. Wren killed a mother in grief for a child that
   mother's children saved. It's the seed of everything she later learns about what dragons are.
-- **Powerless (arc 9).** Framed on the same Sun Altar, with her channels locked by dawnmilk again,
+- **Powerless (arc 9).** Framed on the same Sun Altar, with her channels locked by blackmilk (dawnmilk brewed with dragon blood),
   Wren is chained while Rook (15) is condemned beside her. Everything from the old life is
   repeating, and for once she can do nothing. This time other people save Rook: Joren, the Ninth,
   Maribel and the villagers. The people Wren saved come back for her. It's the payoff of choosing
