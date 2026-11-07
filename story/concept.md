@@ -3,6 +3,25 @@
 Working notes for the story. Everything here is a proposal to argue with. Once a chapter is written,
 its prose goes in `comic/source/ch-NN.md` and the comic is planned from that. Names are placeholders.
 
+## The spine (check every chapter against this)
+
+> Dragons are purposes given flesh, and an Elder can only rest by making an heir. Vharoth chose
+> Cassian, but the Church's fire turned his rebirth into an accident: a girl who can take any dragon's
+> heart. She could free all seven, but only by carrying them herself, forever. Her revenge pulls her
+> towards becoming a dragon; the people she loves keep her human.
+
+The three themes every rule serves: **forced vs chosen** (scars, the shard, the children), **one
+purpose vs many loves** (the dragons, the loops, why she stays human), and **the mask** (her temper,
+her tears, her eyes at the Sun Altar). If a new idea serves none of them, cut it.
+
+**Lore reaches the page only through a character feeling something** (2026-11-08): Hesk's grief,
+Auren's tiredness, Morvaine's pitch, Vharoth's delight. Never through narration that explains. The
+`story/` docs are the bible and can be as detailed as they like; the comic shows a fraction of them.
+- On the page: stages and tells (the art carries them), hearts, the Church, the mask.
+- Implied, never explained: succession, the thread, the Sun Altar rite, anchors, the eighth stage.
+  Hesk tells only his own story ("I went back until I became this"); Ostrakar plants "someone to carry
+  it"; Auren completes it. The ending's mechanics come down to one line: someone has to stay.
+
 ## Pitch
 
 The hero who killed the elder dragon Vharoth is burned alive by the king he saved, because a
