@@ -53,7 +53,7 @@ reader recognises it: an echoed line, an object, or a mirrored panel.
 | Dagny's braids burned to the scalp | ch 1 | Dagny dies at the Sun Altar and the fire takes her braids again (arc 9) | Mirrored panel |
 | Dawnmilk "tastes like the lilies they put on graves" | ch 2 | Wren smells lilies in Mother Hild's stolen stock (arc 2); tastes it again on the altar and knows (arc 9) | Echoed line |
 | Halden pours the wine: "To my brother." | ch 2 | Halden pours for her at the trials feast (arc 1, ch 8) and she drinks from a different cup; in arc 9 he pours again | Mirrored panel |
-| The scar shown to the crowd as proof of "dragon-tainted" | ch 2 | In arc 9 the Church shows Wren's marks (throat scales, the grey hand). This time it's true, and the crowd still chooses her. | Mirrored panel, reversed |
+| The scar shown to the crowd as proof of "dragon-tainted" | ch 2 | In arc 9 Wren has no scar to show; when Rook is condemned, her grief forces her eyes ember in front of the crowd. This time it's true, and the crowd still chooses her. | Mirrored panel, reversed |
 | The crowd cheering the pyre | ch 2 | The crowd at the Sun Altar in arc 9 turns the other way, led by the villagers Joren saved | Mirrored panel, reversed |
 | "Hey, old man." | ch 2 | Rook (13) starts calling Wren "old man" because she "talks like a grizzled sergeant" (arc 8). Wren has to leave the room. | Echoed line |
 | "You told me home was wherever I was." | ch 2 | Wren says the same words to Rook (7) the night they found the Ninth (arc 3). The reader knows where Rook first heard them. | Echoed line |
@@ -64,7 +64,7 @@ reader recognises it: an echoed line, an object, or a mirrored panel.
 | Brenna's letters every winter; he never wrote back in time | ch 3 | **(new)** Wren writes to Brenna, anonymously, every winter of the war, and always on time | Parallel |
 | The Kindling stone can't see her | ch 3 | **(new)** Rook's own Kindling Rite at 6 (arc 2/3): Wren holds her hand at the stone, knowing it will grade her Ninth | Mirrored scene |
 | Maribel's cold feet in Wren's bed: "You're the cleverest person in this whole house." | ch 3 | The night of the disowning, Maribel climbs into Wren's bed one last time, then gets her sword and horse out (arc 3) | Ritual |
-| The mole under her right eye | ch 3 | **(new)** By arc 10 she's half-Elder; Rook touches the mole, the one mark that was always hers | Visual |
+| The mole under her right eye | ch 3 | **(new)** At the seal, in her full form, Rook touches the mole, the one thing about her face that didn't change | Visual |
 
 ### To plant in the chapters still to write
 
@@ -83,7 +83,7 @@ reader recognises it: an echoed line, an object, or a mirrored panel.
 | **(new)** Halden's levy archer in the dark leading villagers out, face unseen | arc 5 | Revealed as Joren in arc 7. Readers who noticed the bow feel clever. | Hidden in plain sight |
 | Mother Hild's elixir racket | arc 2 | She's a witness against the Church in arc 9 | Character returns |
 | Sarneth's young save Rook | arc 4 | The freed young recognise Rook in the dragons' realm (arc 10) | Character returns |
-| Each heart's visible mark | arcs 4–10 | Becomes evidence at the Sun Altar (arc 9) | Visual |
+| Each heart's tell (shown only while she uses it) | arcs 4–10 | All of them at once when Rook finds out (end of Season 2), and her ember eyes at the Sun Altar (arc 9) | Visual |
 | **(new)** Dagny promises to teach Rook to braid "when you've hair worth braiding" | arc 3–8 | Rook's hair is in Dagny's braids at her wedding (epilogue) | Object |
 | "Look after her, Pell." | arc 10 | Joren never learns why | Echoed name |
 

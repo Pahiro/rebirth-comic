@@ -73,7 +73,8 @@ Lance-Commander) could still kill her outright, which is why being found out is 
 
 - **Drake hearts:** a small surge, worth less each time. They help a child climb; they mean little to
   a Radiant.
-- **True dragon hearts:** a large surge, and the first marks on her body.
+- **True dragon hearts:** a large surge. No marks: hearts show only as tells while she uses their power
+  (see "Tells, not marks" in `ending-and-arcs.md`).
 - **Elder hearts:** a dominion, and **the Elder's will comes with it.** The Elders aren't destroyed
   when she takes their hearts. Their wills live on inside her, quiet at first: a hunger she feels and
   voices she has to argue with (Morvaine's pull in arc 7). They never change what she feels for
@@ -81,17 +82,20 @@ Lance-Commander) could still kill her outright, which is why being found out is 
 - **No heart changes who she is** (Bennet, 2026-11-07). Hearts change her power and her body. Her
   coldness is Cassian's soldier's mask, not the hearts (see "Wren's mask" in `concept.md`).
 - **Rook doesn't know about the hearts** (Bennet, 2026-11-06). Wren hides them from her like everything
-  else. The marks get cover stories: a burn, a sickness from the plague city, "the war". Rook grows
-  up believing Wren is simply the best fighter alive.
+  else: she never draws on a heart where anyone can see the tells, and in front of others she fights
+  well below her real stage. Rook grows up believing Wren is simply the best fighter alive.
   - **She finds out at the end of Season 2** (arc 6). In the capital, after Hesk, Rook walks in on
-    Wren alone and sees her shadow move when Wren doesn't, and then sees what Wren is hiding. She
+    Wren alone, struggling to master Hesk's heart, and sees her shadow move when Wren doesn't. Then every
+    tell at once, uncontrolled: ember eyes going black, sea-light, sparks, beautiful and terrifying. She
     steps back from her for the first time. That gives the Season 2 ending a concrete discovery.
   - **Arc 7 is the rebuilding.** Rook knows what Wren is carrying, and that's why she can be the one
     who stops her at the near-break: she's the only person who has seen all of it and stayed.
   - Rook never takes a heart herself. The question only comes up once, after she knows: "Could I…?"
     "No." Nothing more.
-  - The world learns at the Sun Altar in arc 9, when the Church shows Wren's marks. By then Rook
-    already knows, and she's the first to stand with her.
+  - The world learns at the Sun Altar in arc 9. Blackmilk has locked her power, and the Church has
+    nothing on her body to show. But when they condemn Rook, the mask breaks and her grief forces
+    her eyes to burn ember in front of the whole crowd. The proof is true, and it's her love that shows
+    it. By then Rook already knows, and she's the first to stand with her.
 
 ## Blackmilk: how she can be powerless in arc 9
 

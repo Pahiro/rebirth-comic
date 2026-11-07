@@ -58,7 +58,7 @@ time, outside the world she can never be part of again. She is not seen. The fin
 "It was the last order she ever gave me, and the only one I ever obeyed."
 
 ### How the last pages look
-- **The threshold** is outside the world: no ground, no horizon, no up. Wren, half-Elder, stands in
+- **The threshold** is outside the world: no ground, no horizon, no up. Wren, in her full form, stands in
   a dark scattered with the faint drifting afterimages that Auren left behind. The world is in
   front of her, small and bright and complete, like a lit window seen from a winter night.
 - **The wedding is drawn in full colour and warmth**, inside that window. The threshold around it is
@@ -100,7 +100,8 @@ mirror, death against life.
   Sarneth fights her anyway: a human's hands are a human's hands. This is the first Elder Wren
   kills in rage. The seas go still for a season, the first hint that Elders are the world.
 - **Wren gains:** water and pressure (breathing underwater, crushing force, black ice).
-  **Mark:** pale scales along her throat, faint like gill-lines.
+  **Tell:** her eyes turn deep sea-green with a pale ring, rippling light like sun through water plays
+  over her skin, and her hair drifts as if she were underwater.
 
 ### 2. Ostrakar, the Living Mountain: nature
 - **Design.** A dragon the size of a hill, so slow that villages have been built on his shell
@@ -114,7 +115,8 @@ mirror, death against life.
   thousand years. He wants to rest, and he wants someone to carry the burden who still remembers
   being human. His forest dies and seeds itself again in the valley below.
 - **Wren gains:** a body like stone (her defence), roots and growth, and slow healing.
-  **Mark:** grey, bark-like scarring that spreads up one forearm.
+  **Tell:** fine gold-green light traced like leaf veins along her arms; moss and small white flowers
+  rise where she stands and wilt when she moves on.
 
 ### 3. Hesk the Silent: shadow
 - **Design.** Small for an Elder, the size of a warhorse, built like a panther: low, wingless and
@@ -127,7 +129,8 @@ mirror, death against life.
   who went back, again and again, until he became a dragon. He tells her the truth about Auren and
   the Elders, and gives his heart so that someone will finally end the loop.
 - **Wren gains:** shadow-walking, silence, being unseen. It's perfect for the honeypots of the
-  capital arc. **Mark:** her shadow no longer matches her movements.
+  capital arc. **Tell:** her shadow moves on its own, stretching toward whatever she watches, and her eyes go
+  black to the rims.
 
 ### 4. Morvaine, the Rot-Mother: decay
 - **Design.** A skeletal dragon with grey-white bone showing through rotting hide, and vast
@@ -140,8 +143,8 @@ mirror, death against life.
 - **Why she fights.** Pure hatred: she was the first Elder the Church hunted, a thousand years
   ago, and she remembers all of it.
 - **Wren gains:** decay, the darkest power. Its pull is what nearly breaks her honour rule;
-  Rook stops her. **Mark:** her left hand turns grey to the wrist, and nothing grows where she
-  sleeps.
+  Rook stops her. **Tell:** a grey bloom creeps from her fingertips toward the wrist and grass yellows
+  around her feet; it recedes when she lets go. It's the one tell that frightens her.
 
 ### 5. Ythril, the Storm-Wing: storm and speed
 - **Design.** Long, lean and light, with six narrow wings that crackle with lightning at the
@@ -151,8 +154,8 @@ mirror, death against life.
   lighter: she fights for the thrill and laughs the whole way through.
 - **Why she gives it.** She loses, and she's delighted. The best race in a thousand years is a
   good way to end.
-- **Wren gains:** lightning and speed. **Mark:** a streak of white through her hair, and a crackle
-  of static when she's angry.
+- **Wren gains:** lightning and speed. **Tell:** her hair lifts with static, blue-white sparks crawl over
+  her, and her eyes flash lightning-white.
 
 ### 6. Auren, the Last Light: time
 - **Design.** Father Time as a dragon. He is ancient and gaunt, his long body thin as an old man's,
@@ -166,8 +169,8 @@ mirror, death against life.
 - **Why he gives it.** He is tired of watching heroes burn. He gives Wren his heart so she can be
   the one who breaks the thread. She breaks it before the rematch with Vharoth, so the final fight
   has no safety net. She keeps Auren's time dominion, which she needs to fold the dragons' realm.
-- **Wren gains:** glimpses of moments, and brief stillness. **Mark:** her ember eyes now carry a
-  faint golden afterimage.
+- **Wren gains:** glimpses of moments, and brief stillness. **Tell:** faint golden afterimages trail her
+  movements, dust hangs still in the air around her, and her eyes turn gold.
 
 ### 7. Vharoth the Unending: fire and ash
 - **Design.** As in the bible. A colossal four-legged, two-winged dragon with ember scales,
@@ -178,13 +181,27 @@ mirror, death against life.
 - **Why he gives it.** He loses, and asks for the end. She gives it to him, and keeps his fire.
 - **Wren gains:** all seven dominions, which is enough to open the dragons' realm and seal it.
 
-### The visible change
+### Tells, not marks (Bennet, 2026-11-07)
 
-Each heart leaves a mark, so the art shows her body becoming less human arc by arc (never her heart;
-see "Wren's mask" in `concept.md`): pale throat-scales,
-a bark-scarred forearm, a shadow that doesn't match, a grey hand, white-streaked hair and golden
-afterimages in her eyes. By the end she is visibly half-Elder. Rook is the only one who still looks
-at her the same way.
+**No heart leaves a mark on her body.** Wren stays beautiful throughout. Scars come only from ordinary
+wounds in battle, never strange scales or growths she has to hide in everyday life. In every ordinary
+panel she is simply Wren.
+
+A heart's power shows only **while she uses it**, as a tell (listed under each Elder above):
+- **Fire** (the shard and the drakes, from ch 5; Vharoth's fire at the end): her eyes burn
+  ember-orange; under strain, thin lines of ember light run along the veins of her arms; heat shimmer.
+- **The tells grow with how much she draws** and fade when she lets go. Push hard and they linger: in
+  ch 5 her ember eyes took a long time to fade, and she had to wait by a pool in the dark before she
+  could go home. Hiding her power means staying calm and out of sight until they fade.
+- **Strong feeling can force them out.** When the mask cracks (see "Wren's mask" in `concept.md`),
+  her tells flare whether she wants them to or not. Keeping her face still and keeping her power hidden
+  are the same discipline.
+- **The art gets a clear signal:** you can always see when she's drawing on a heart, and how hard.
+- **As the hearts add up,** she can wear several tells at once, layered.
+- **At the end (the eighth stage)** she takes her full form for the first time, all seven in balance:
+  ember, sea-light, leaf-gold, shadow, storm and time together, like an aurora around her. Draw it as
+  beautiful and otherworldly, a figure from a stained-glass window, never monstrous. The mole under her
+  right eye is the one thing about her face that doesn't change.
 
 ## Length: about 150 chapters
 

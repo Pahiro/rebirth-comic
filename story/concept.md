@@ -11,7 +11,8 @@ dragon's heart lodged in his chest. It sleeps until the moment of his death. The
 soul is thrown back to the day of his own erasure. He is born again as **Wren Ashgrove**, a noble
 daughter, into a world where Cassian Vale never existed. He knows every shortcut to the power he
 once had, and this body can go further than his ever could. Each dragon heart she devours makes
-her stronger and marks her body a little further from human, but it never changes who she is.
+her stronger. It leaves no mark on her body and never changes who she is; it only shows, briefly,
+when she uses its power.
 
 ## Wren's mask (Bennet, 2026-11-07)
 
@@ -74,9 +75,11 @@ keeps that face on to be a blade of revenge: calm, precise, unreadable.
   The price is that Cassian Vale is erased from the world.
 - **In Wren** the shard sits at the heart of her mana core and lets her **devour dragon hearts.** A
   drake's heart gives a surge of power. An elder's heart gives that dragon's dominion.
-- **The cost:** each heart changes her body, never her heart. There are physical marks (ember-coloured
-  eyes under strain, scale-like scarring), and the Elders' hearts bring their hunger and their voices
-  with them, which she has to argue with. What she feels is always her own (see "Wren's mask" below).
+- **The cost:** no heart scars her or changes who she is. Using a heart's power shows on her for a
+  while as a **tell** (ember eyes, light under the skin; see "Tells, not marks" in `ending-and-arcs.md`)
+  that fades when she lets go, so she has to stay calm and unseen until it does. The Elders' hearts
+  also bring their hunger and their voices, which she has to argue with. What she feels is always her
+  own (see "Wren's mask" above).
   The cruelty is never the hearts' doing: it's a choice, and her one rule is what holds the line.
 - **Vharoth remembers.** He is alive in this timeline and remembers everything. He gave the gift
   on purpose: he wants the rematch, with her at her full strength. He'll feel it the first time she
