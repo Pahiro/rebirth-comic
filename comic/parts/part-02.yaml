@@ -3,6 +3,7 @@
 # from faces and pacing, and it keeps every panel within what image generators will draw.
 title: Untitled Rebirth
 part: 2
+auto_place: false    # balloons placed by hand; automatic placement only for lines set to pos: auto
 cover: p55            # panel shown on the site's contents page
 panels:
   # ── Scene 1: the triumph on the King's Road ──────────────────────────────

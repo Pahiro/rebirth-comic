@@ -189,7 +189,7 @@ def render_panel(part, panel, clear=False):
     auto_place = False
     try:
         script = load_part(part)
-        auto_place = bool(script.get("auto_place"))
+        auto_place = bool(script.get("auto_place", True))
         panels = [p for p in script.get("panels") or [] if not p.get("skip")]
         i = next(n for n, p in enumerate(panels) if p["id"] == panel["id"])
         context = panels[max(0, i - 1):i] + [dict(panel, skip=False)] + panels[i + 1:i + 2]
@@ -316,7 +316,7 @@ def state(part):
     return jsonify({"panels": panels, "sheets": sheets, "requests": reqs,
                     "characters": sorted((bible.get("characters") or {}).keys()),
                     "frames": list(letter.FRAMES), "gaps": list(letter.GAPS),
-                    "auto_place": bool(script.get("auto_place")),
+                    "auto_place": bool(script.get("auto_place", True)),
                     "jobs": [public(j) for j in JOBS]})
 
 

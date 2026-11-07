@@ -1,6 +1,7 @@
 # Part 4: The Bargain (source/ch-04.md). Wren at six and seven: Roderic, the third stair, the
 # braiding, the armoury and the bargain, Mistress Hollin's year, and Master Rusk.
 part: 4
+auto_place: false    # balloons placed by hand; automatic placement only for lines set to pos: auto
 part_title: The Bargain
 cover: p21            # panel shown on the site's contents page
 panels:
@@ -10,12 +11,12 @@ panels:
     location: ashgrove_manor
     characters: [roderic]
     extras: a young stable groom holding the bridle of a glossy chestnut horse
-    pose: {roderic: "standing on the gravel before the front door, pulling off his riding gloves"}
+    pose: {roderic: 'standing on the gravel before the front door, pulling off his riding gloves'}
     shot: wide establishing shot of the manor front in summer
     action: a fashionably dressed young man has just dismounted on the gravel before the old manor's front door and looks up at the house with his gloves in one hand, appraising it; ivy green on the walls
     lighting: warm hazy summer sunlight
     text:
-      - {type: narration, text: "Cousin Roderic came for the summer when I was six.", pos: top-left}
+      - {type: narration, text: "Cousin Roderic came for the summer when I was six."}
   - id: p02
     frame: full
     location: long_gallery
@@ -498,7 +499,7 @@ panels:
     action: the governess holds a small embroidery sampler up to the window light and peers at it with astonishment; the girl sits waiting, hands folded, expressionless
     lighting: bright daylight through the window
     text:
-      - {type: speech, speaker: mistress_hollin, text: "How on earth did you learn to pull a seam so tight?", to: [0.3, 0.3], at: [0.746, 0.079]}
+      - {type: speech, speaker: mistress_hollin, text: "How on earth did you learn to pull a seam so tight?", to: [0.3, 0.3], pos: auto}
   - id: p44
     frame: inset
     location: nursery

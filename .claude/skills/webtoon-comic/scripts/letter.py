@@ -38,7 +38,7 @@ text[] item fields:
   sfx:   impact | roar | metal | fire | pulse | soft | crowd | breath | laugh | wood | whoosh | classic:
          the SFX look. Picked from the word when left out (SFX_RULES); color: overrides its fill.
   break: true puts a top/bottom balloon or caption across the panel border.
-  pos: auto (or no pos in a part with auto_place: true): the balloon is placed automatically where it covers the least that matters
+  pos: auto, or no pos (the default; a part opts out with auto_place: false): the balloon is placed automatically where it covers the least that matters
          (faces, hands, figures from keepclear.py), inside the frame or spilling out of it, with its tail
          aimed at the speaker's face. --auto does this for every balloon that isn't dragged (at:).
 
@@ -1121,7 +1121,7 @@ def layout(comic, part, script, fonts, W):
     import autoplace
     load_voices(comic)
     bible = load_bible(comic)
-    script_auto = bool(script.get("auto_place"))
+    script_auto = bool(script.get("auto_place", True))   # on unless a part opts out
     notes, placed, all_items = [], [], []
     all_rects = []
     panels = [p for p in script.get("panels") or [] if not p.get("skip")]
