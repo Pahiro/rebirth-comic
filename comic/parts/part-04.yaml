@@ -629,7 +629,7 @@ panels:
     lighting: flat grey daylight
     text:
       - {type: narration, text: "My father hired him because he was cheap. He'd come because he wanted a roof for the winter.", at: [0.333, 0.026], wrap: 0.855}
-      - {type: speech, speaker: rusk, text: "Well, my lady. Shall we begin?", pos: mid-left, to: [0.3, 0.25]}
+      - {type: speech, speaker: rusk, text: "Well, my lady. Shall we begin?", to: [0.3, 0.25], at: [0.277, 0.351]}
   - id: p55
     frame: full
     location: practice_yard
@@ -662,7 +662,7 @@ panels:
     action: the old knight lowers his wooden sword and nods gravely, as if the child has done something important
     lighting: grey light
     text:
-      - {type: speech, speaker: rusk, text: "Every lesson. Never forget it. You salute the person who's about to try to hurt you.", to: [0.499, 0.219], at: [0.726, 0.312]}
+      - {type: speech, speaker: rusk, text: "Every lesson. Never forget it. You salute the person who's about to try to hurt you.", to: [0.499, 0.219], at: [0.703, 0.555]}
       - {type: speech, speaker: rusk, text: "It reminds you both what you are.", pos: bottom-right, to: [0.49, 0.212]}
   - id: p58
     frame: wide
@@ -772,6 +772,7 @@ panels:
     text:
       - {type: narration, text: "He worked it out within a week. I knew he would.", at: [0.256, 0.031]}
       - {type: narration, text: "On the seventh day I put him on the ground for the first time.", at: [0.682, 0.961]}
+  # Image mirrored locally (2026-11-07) so the hand with the missing fingers is his left.
   - id: p67
     frame: full
     location: practice_yard
