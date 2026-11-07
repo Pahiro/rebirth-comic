@@ -150,7 +150,7 @@ prop:cassian_sword:
   look_hash: f784af471f
   first_needed: 1/p03
   image: refsheets/prop-cassian_sword-v1.png
-  approved: false
+  approved: true
   look:
     object: 'a plain, unadorned soldier''s longsword about 110 cm long: a straight
       double-edged blade of dark, mottled grey steel showing faint lines where it
@@ -238,7 +238,7 @@ prop:rook_spear:
   look_hash: 8036ceef30
   first_needed: 1/p06
   image: refsheets/prop-rook_spear-v1.png
-  approved: false
+  approved: true
   look:
     object: 'a long fighting spear about 2 m long: a straight ash-wood shaft darkened
       by handling, a narrow leaf-shaped steel spearhead, and a strip of faded dark-red
@@ -413,7 +413,7 @@ prop:pyre:
   look_hash: 5792d40320
   first_needed: 2/p24
   image: refsheets/prop-pyre-v1.png
-  approved: false
+  approved: true
   look:
     object: 'a round pyre built as a hollow ring around the base of a tall white stone
       pillar: rough split firewood logs, each about 1 m tall, standing upright on
@@ -1063,23 +1063,6 @@ rusk:
       heavy, slow-moving, a weathered square face with a broken, crooked nose, deep
       crow''s feet, small sharp grey eyes, a short grizzled grey beard; his left hand
       is missing its ring finger and little finger, healed to old stumps'
-    outfit:
-      base: a worn, scuffed dark-brown leather jerkin laced over an undyed linen shirt
-        with the sleeves rolled to the elbow, faded dark-blue wool breeches, old tall
-        brown riding boots cracked at the ankles, a plain wide brown leather belt
-      back: plain back of the worn brown leather jerkin
-    hair: iron-grey hair cropped short, thinning on top
-- version: 2
-  look_hash: a5e3752319
-  first_needed: 4/p52
-  image: refsheets/rusk-v2.png
-  approved: false
-  look:
-    heritage: northern European-looking, weathered ruddy skin
-    identity: 'Master Tobin Rusk: man, about 60, big and broad (186 cm) and a little
-      heavy, slow-moving, a weathered square face with a broken, crooked nose, deep
-      crow''s feet, small sharp grey eyes, a short grizzled grey beard; the four fingers
-      of his left hand are cut short to blunt, healed stumps (the thumb is whole)'
     outfit:
       base: a worn, scuffed dark-brown leather jerkin laced over an undyed linen shirt
         with the sleeves rolled to the elbow, faded dark-blue wool breeches, old tall

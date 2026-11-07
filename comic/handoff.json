@@ -1,5 +1,5 @@
 {
- "next": 503,
+ "next": 504,
  "requests": {
   "r-0001": {
    "kind": "sheet",
@@ -3959,6 +3959,12 @@
    "kind": "sheet",
    "key": "rusk",
    "target": "refsheets/rusk-v2.png",
+   "state": "cancelled"
+  },
+  "r-0503": {
+   "kind": "sheet",
+   "key": "rusk",
+   "target": "refsheets/rusk-v1.png",
    "state": "requested"
   }
  }
