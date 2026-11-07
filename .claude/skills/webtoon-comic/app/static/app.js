@@ -516,7 +516,17 @@ function drawRequests() {
 // ── sheets ────────────────────────────────────────────────────────────────
 function drawSheets() {
   const groups = { Characters: [], Places: [], Objects: [] };
-  for (const s of S.data.sheets) groups[s.key.startsWith('loc:') ? 'Places' : s.key.startsWith('prop:') ? 'Objects' : 'Characters'].push(s);
+  const box = $('#sheet-unapproved');
+  if (!box.dataset.wired) {
+    box.dataset.wired = 1;
+    try { box.checked = localStorage.getItem('sheetsUnapproved') === '1'; } catch {}
+    box.onchange = () => { try { localStorage.setItem('sheetsUnapproved', box.checked ? '1' : '0'); } catch {} drawSheets(); };
+  }
+  const open = S.data.sheets.filter(s => !(s.approved && s.instinct));
+  const shown = box.checked ? open : S.data.sheets;
+  $('#sheet-count').textContent = `(${open.length} of ${S.data.sheets.length})`;
+  if (box.checked && !open.length) { $('#sheet-grid').replaceChildren(h('p', { class: 'hint' }, 'Every sheet is approved.')); return; }
+  for (const s of shown) groups[s.key.startsWith('loc:') ? 'Places' : s.key.startsWith('prop:') ? 'Objects' : 'Characters'].push(s);
   $('#sheet-grid').replaceChildren(...Object.entries(groups).filter(([, v]) => v.length).map(([name, list]) =>
     h('div', { class: 'sheet-group' }, h('h2', {}, name), h('div', { class: 'sheet-row' }, list.map(sheetCard)))));
 }
