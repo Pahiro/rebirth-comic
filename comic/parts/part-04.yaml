@@ -738,7 +738,7 @@ panels:
     location: practice_yard
     characters: [rusk]
     extras: a young stable groom peering out of a stable doorway in the background
-    pose: {rusk: "bent back with his head thrown back, laughing, his right hand pressed to his belly, his left arm held behind his back so his left hand is hidden"}
+    pose: {rusk: "bent back with his head thrown back, laughing, his right hand pressed to his belly, his maimed left hand raised open beside him, clearly visible"}
     shot: medium shot, low angle
     action: the big old knight throws his head back and roars with laughter from the belly; in the background a young groom peers out of a stable door to see what's wrong
     lighting: grey light
@@ -748,10 +748,10 @@ panels:
     frame: full
     location: practice_yard
     characters: [rusk, wren]
-    pose: {rusk: 'standing, wiping his eyes with the back of his right hand, his left hand tucked behind his back out of sight', wren: getting up off the ground}
+    pose: {rusk: 'standing, wiping his eyes with the back of his maimed left hand, the shortened fingers clearly visible, his right arm at his side', wren: getting up off the ground}
     blocking: the old knight stands on the left; the girl climbs to her feet on the right
     shot: medium two-shot
-    action: the old knight wipes tears of laughter from his eyes with his right hand while the little girl gets up off the ground, dusting her skirt
+    action: the old knight wipes tears of laughter from his eyes with his maimed left hand while the little girl gets up off the ground, dusting her skirt
     lighting: grey light
     text:
       - {type: speech, speaker: rusk, text: "Fell over. FELL OVER. Get up, my lady.", to: [0.3, 0.25], at: [0.286, 0.459]}
@@ -773,6 +773,7 @@ panels:
       - {type: narration, text: "He worked it out within a week. I knew he would.", at: [0.256, 0.031]}
       - {type: narration, text: "On the seventh day I put him on the ground for the first time.", at: [0.682, 0.961]}
   # Image mirrored locally (2026-11-07) so the hand with the missing fingers is his left.
+  # Its hand is the canon look: refsheets/details/rusk-left-hand.png (attached to every Rusk panel).
   - id: p67
     frame: full
     location: practice_yard
@@ -798,7 +799,7 @@ panels:
     frame: full
     location: practice_yard
     characters: [rusk]
-    pose: {rusk: 'sitting up in the dirt, his right forearm resting on his right knee; his left arm is out of frame at the edge of the picture'}
+    pose: {rusk: 'sitting up in the dirt, his left forearm resting on his raised left knee, his maimed left hand hanging loose and clearly visible'}
     shot: medium close-up of the old knight
     action: the old knight sits up in the dirt and looks at her, his face suddenly serious and old
     lighting: grey light

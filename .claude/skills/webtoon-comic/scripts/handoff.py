@@ -159,6 +159,13 @@ def cmd_sheets(a, comic):
             prompt += (f" The attached {Path(earlier['image']).stem}.png is your earlier sheet of the "
                        f"same {('person' if ':' not in key else 'thing')}: keep everything identical to it except "
                        f"what the description changes.")
+        if ":" not in key:   # close-up crops of approved art for details a sheet can't hold (e.g. a maimed hand)
+            for d in bible["characters"].get(key, {}).get("details") or []:
+                if (comic / d["image"]).exists():
+                    attach.append((comic / d["image"], Path(d["image"]).name))
+                    prompt += (f" The attached {Path(d['image']).name} is a close-up of this character's {d['note']}: "
+                               f"draw it exactly like that close-up in every view where it shows, and add one "
+                               f"close-up view of it on the sheet.")
         last = made_here(led, img)
         if a.change and last and (comic / img).exists():
             attach.append((comic / img, f"{Path(img).stem}.{last}.png"))

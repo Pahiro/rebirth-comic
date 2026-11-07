@@ -1,5 +1,5 @@
 {
- "next": 502,
+ "next": 503,
  "requests": {
   "r-0001": {
    "kind": "sheet",
@@ -3941,18 +3941,24 @@
    "kind": "panel",
    "key": "p64",
    "target": "panels/04-p64.png",
-   "state": "requested"
+   "state": "cancelled"
   },
   "r-0500": {
    "kind": "panel",
    "key": "p69",
    "target": "panels/04-p69.png",
-   "state": "requested"
+   "state": "cancelled"
   },
   "r-0501": {
    "kind": "panel",
    "key": "p65",
    "target": "panels/04-p65.png",
+   "state": "cancelled"
+  },
+  "r-0502": {
+   "kind": "sheet",
+   "key": "rusk",
+   "target": "refsheets/rusk-v2.png",
    "state": "requested"
   }
  }
