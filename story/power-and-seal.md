@@ -54,7 +54,7 @@ open, draconic mana, and the hearts.
 | about 1 | ch 3 | Channelled | The Ninefold Draw in the cradle | — |
 | 3 | ch 3 (canon) | Cored | The core forms around the shard | It runs hot and dark |
 | 8 | ch 5 | **Tempered** | The first drake heart | The Wyrmheart wakes; Vharoth opens one eye |
-| 9–13 | ch 6–7 | Tempered | Drake hearts at night, each worth less than the last | Her first coldness; Maribel notices |
+| 9–13 | ch 6–7 | Tempered | Drake hearts at night, each worth less than the last | The soldier's mask; Maribel sees it, and then sees it crack |
 | 14 | ch 8, the trials | Tempered, **shows as high Cored** | — | The top youths are Cored, so she wins by a fraction |
 | 15 | ch 11, the Ashfall | **Radiant** | She breaks through riding to Gage, too early and by force | Her channels bleed for weeks; she hides it at Rusk's funeral |
 | 15–17 | arc 2 | Radiant | Her first true dragon's heart, at the end of the arc | As "Ash" she fights at Tempered so no one asks questions |
@@ -73,10 +73,13 @@ Lance-Commander) could still kill her outright, which is why being found out is 
 
 - **Drake hearts:** a small surge, worth less each time. They help a child climb; they mean little to
   a Radiant.
-- **True dragon hearts:** a large surge, and the first ones that change her temperament.
+- **True dragon hearts:** a large surge, and the first marks on her body.
 - **Elder hearts:** a dominion, and **the Elder's will comes with it.** The Elders aren't destroyed
-  when she takes their hearts. Their wills live on inside her, quiet at first. That's why each heart
-  makes her colder, and it's also the key to the ending.
+  when she takes their hearts. Their wills live on inside her, quiet at first: a hunger she feels and
+  voices she has to argue with (Morvaine's pull in arc 7). They never change what she feels for
+  anyone; that is always her own. They're also the key to the ending.
+- **No heart changes who she is** (Bennet, 2026-11-07). Hearts change her power and her body. Her
+  coldness is Cassian's soldier's mask, not the hearts (see "Wren's mask" in `concept.md`).
 - **Rook doesn't know about the hearts** (Bennet, 2026-11-06). Wren hides them from her like everything
   else. The marks get cover stories: a burn, a sickness from the plague city, "the war". Rook grows
   up believing Wren is simply the best fighter alive.

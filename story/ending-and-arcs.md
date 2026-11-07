@@ -180,7 +180,8 @@ mirror, death against life.
 
 ### The visible change
 
-Each heart leaves a mark, so the art shows her becoming less human arc by arc: pale throat-scales,
+Each heart leaves a mark, so the art shows her body becoming less human arc by arc (never her heart;
+see "Wren's mask" in `concept.md`): pale throat-scales,
 a bark-scarred forearm, a shadow that doesn't match, a grey hand, white-streaked hair and golden
 afterimages in her eyes. By the end she is visibly half-Elder. Rook is the only one who still looks
 at her the same way.
