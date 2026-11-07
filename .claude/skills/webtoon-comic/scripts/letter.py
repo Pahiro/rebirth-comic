@@ -509,6 +509,19 @@ def h_anchor(pos, w, x0, x1):
     return (x0 + x1) / 2
 
 
+def inset_sides(panels):
+    """Which side each inset panel sits on: its own align:, else alternating through the part
+    (starting right). The editor renders a panel with only its neighbours, so it pins these."""
+    sides, nxt = {}, "right"
+    for p in panels:
+        if p.get("skip") or frame_of(p) != "inset":
+            continue
+        side = p.get("align") or nxt
+        sides[p["id"]] = side
+        nxt = "left" if side == "right" else "right"
+    return sides
+
+
 def rows_of(panels):
     """Consecutive 'half' panels pair up side by side; everything else gets its own row."""
     rows = []

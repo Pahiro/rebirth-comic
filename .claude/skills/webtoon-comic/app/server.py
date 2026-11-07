@@ -163,6 +163,9 @@ def render_panel(part, panel):
         panels = [p for p in load_part(part).get("panels") or [] if not p.get("skip")]
         i = next(n for n, p in enumerate(panels) if p["id"] == panel["id"])
         context = panels[max(0, i - 1):i] + [dict(panel, skip=False)] + panels[i + 1:i + 2]
+        # an inset's side alternates through the whole part, so pin the sides it really gets
+        sides = letter.inset_sides(panels[:i] + [dict(panel, skip=False)] + panels[i + 1:])
+        context = [dict(p, align=sides[p["id"]]) if p["id"] in sides else p for p in context]
     except (StopIteration, OSError, TypeError):
         context = [dict(panel, skip=False)]
     strip, placed, items, height, notes = letter.render(COMIC, part, {"panels": context}, fonts())
