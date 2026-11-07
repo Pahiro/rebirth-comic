@@ -52,7 +52,7 @@ Arc 1 is chapters 1–12 of Season 1 (see `ending-and-arcs.md`). Chapters 1–3 
 5. **First Blood.** Age 8. A drake raids the estate's hunting grounds (or she slips away during a
    hunt). She kills it alone, cuts out the heart, and the shard drinks it. The Wyrmheart awakens.
    Far to the east, Vharoth opens one eye.
-6. **Nobody Knows.** Ages 9–11 as a montage. Secret cultivation, drake hunts at night and the
+6. **Nobody Knows.** *(Written.)* Ages 9–11 as a montage. Secret cultivation, drake hunts at night and the
    hearts that start to change her. Rusk covers for her training; Maribel covers for her
    disappearances. She builds an information network of servants, stable boys and a fence in the
    market town. Then Rook's birth year comes, and Wren realises she doesn't know where her daughter
