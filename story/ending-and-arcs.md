@@ -357,13 +357,16 @@ Kindling Rite "as a sum that wouldn't come out right".
 
 ## The secret history, revealed slowly
 
-1. **The First Age.** Humans learned to devour dragon hearts. The first Ascendants became gods,
-   then monsters, then the Elders. The Church of the Dawn was founded to stop that happening again.
+1. **The First Age.** Humans learned to force dragon hearts into themselves; it broke them ("gods,
+   then monsters"). Elders are made by succession: an Elder rests only by replacing itself, through a
+   shard and the loop that wears its heir down to one purpose (see `power-and-seal.md`). The Church of
+   the Dawn was founded to stop Ascendants becoming Elders; its Sun Altar rite unmakes shard-bearers.
    It forgot why, and now it farms dragon young for elixirs, creating the next monsters.
 2. **Auren is the source of the regressions.** Every time an Elder dies by a hero's hand, the shard
    throws someone back. **Cassian is not the first.** Hesk was one; there were others.
-3. **Vharoth's war is grief.** The Church butchered his clutch. He gave the shard because he wanted
-   to be beaten by someone who would understand.
+3. **Vharoth's war is grief.** The Church butchered his clutch. He gave the shard to make Cassian his
+   heir: he was tired, and wanted one last worthy fight before he rested. What happened next was an
+   accident nobody intended.
 4. **The Kindling Rite measures human mana only,** so dragon-touched children like Rook are graded
    Ninth and kept from power. The cover-up is older than the kingdom.
 

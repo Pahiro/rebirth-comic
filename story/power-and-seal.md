@@ -238,6 +238,72 @@ breaks her rule, and Rook steps between them. It's played out in the real world,
 - That is the burden the old Elders want to put down. Ostrakar feels every root in the world.
   Auren has felt every moment.
 
+### How Elders are made: one purpose, and succession (Bennet, 2026-11-08)
+- **An Elder is a single purpose taken all the way.** Holding a dominion for centuries wears away
+  everything in the holder except one purpose, and the body follows it: a single overwhelming purpose
+  in flesh takes the shape of a dragon. It scales down: true dragons are creatures of one strong drive,
+  and drakes are only hunger.
+  | Elder | Purpose |
+  |---|---|
+  | Vharoth | To fight the worthy |
+  | Sarneth | To protect her young |
+  | Ostrakar | To tend and carry growing things |
+  | Hesk | To undo what went wrong |
+  | Morvaine | To make the world safe from humans (vengeance) |
+  | Ythril | To be free; to race |
+  | Auren | To keep the world held, so no dominion is ever left empty |
+- **An Elder can only rest by replacing itself.** That is what shards are for. An Elder who wants to
+  lay its burden down waits for a hero worth having, lets itself be beaten, and forces a shard of its
+  heart into them. The thread, Auren's mechanism (below), ties the hero's soul to the shard: when the
+  hero dies, the soul goes back into its own younger self to live it again.
+- **The loop is the making of an heir.** Each time round, the regressor chases the same purpose. Living
+  one purpose over and over is the fastest way to be worn down to it. When nothing else is left, the
+  regressor becomes a dragon and takes up the dominion, and the old Elder's will is released to rest.
+  Hesk was one: he went back again and again to undo a single loss, until he was nothing but the wish to
+  undo, and became the Elder of shadow. That cycle is "the loop" the willing Elders want ended.
+- **The slow way still exists.** A dominion with no holder at all sickens until another being (usually
+  a dragon) grows into the empty place. The thread is the deliberate way.
+- **Why the Church exists:** it was founded to stop Ascendants becoming Elders, so it breaks the cycle
+  wherever it can. The Sun Altar pyre is a First Age rite that **unmakes shard-bearers**, burning them out
+  of the world so the thread has nothing to return them to. The Church believes it is saving humanity
+  from new monsters. It also leaves old Elders unable to rest.
+- **The First Age:** humans learned to force dragon hearts into themselves. It scarred and broke them
+  ("gods, then monsters"). Only the shard-born can take a heart willingly.
+
+### What happened to Cassian: an accident nobody intended
+- **Vharoth chose Cassian as his heir.** A thousand years of fighting was enough; he wanted to rest,
+  and he wanted one more great fight first. He forced his shard into Cassian expecting the usual:
+  Cassian would go back into his own younger self, loop through his wars, and one day be worn down to
+  the love of battle and take the fire. He never imagined a girl, and he never meant anyone to eat hearts.
+- **Three forces collided on the Sun Altar.** The Church's rite erased Cassian Vale from the world. But
+  Vharoth's shard is fire, and you can't burn out fire with fire: the pyre fed it. The thread pulled
+  anyway, and with no Cassian left to return to, it reached for the nearest life about to begin: a baby
+  being born at Ashgrove. (Pure chance, which is lonelier, and it means her family is truly hers.)
+- **Why no one has done what Wren is doing:**
+  1. **She's the only regressor ever born with the shard.** Her body grew around it, so she can take
+     hearts willingly. Every earlier regressor went back into a grown body with a shard forced into it.
+  2. **She can't loop on one purpose.** Every earlier regressor went back as themselves and repeated one
+     purpose until it consumed them. Cassian was forced into a new life, with people he never had before.
+     She has too many people to love to be worn down to one purpose. What keeps her human is the life
+     she never asked for (arc 1's ending: she stops chasing Cassian's ghosts and chooses as Wren).
+- **Instead of inheriting one dominion, she can replace all seven at once.** Every Elder can rest
+  through her. That's what the willing Elders see in her: Ostrakar's "someone to carry the burden who
+  still remembers being human" is exactly this.
+- **Vharoth didn't plan any of it.** When the first heart wakes the shard (ch 5) he opens one eye in
+  surprise. Something he didn't make is happening to his gift. By the rematch he's delighted: his heir
+  is better than what he asked for. He fights her for joy, then chooses to rest rather than follow her
+  into the new realm.
+
+### She never becomes a dragon (decided with Bennet's one-purpose rule)
+- **Revenge is the road to it.** A blade of revenge is a single purpose; if vengeance ever becomes all
+  she is, the change begins. **Morvaine sees her as an heir:** her pull in arc 7 is recruitment. At the
+  near-break the change actually starts, real scales crawling up Wren's arm, the only time in the series
+  her body is marked, and it recedes when Rook steps between her and the guilty. The reader sees what she
+  would become.
+- **At the end she reaches the eighth stage and keeps her human shape** (the full form under "Tells,
+  not marks" in `ending-and-arcs.md`), because she never narrows to one purpose. Her face, and the mole
+  Rook touches, stay hers.
+
 ### What Wren does when she takes a heart
 - **The shard makes her the new anchor.** She holds that dominion, and the Elder's will rests inside
   her, freed from holding anything.
@@ -253,7 +319,8 @@ breaks her rule, and Rook steps between them. It's played out in the real world,
   between them. If she leaves, both worlds lose all seven at once: every sea, forest and fire goes
   slack together. **That's why she can never come back.** The seal isn't a door she locks. It's her.
 - **In the new realm, she releases the Elders' wills,** and they take form again, free of their burden
-  for the first time in thousands of years. Ostrakar can rest. Ythril can race forever. Morvaine is
+  and their single purpose for the first time in thousands of years: the rest that replacing
+  themselves was supposed to bring. Ostrakar can rest. Ythril can race forever. Morvaine is
   safe from humans. Hesk is free of the loop. **She carries their burden so they can be free.** That's
   what "carrying it for them" meant all along.
 - **Vharoth chooses not to come back.** She offers him the new world. He says a thousand years was
@@ -264,7 +331,10 @@ breaks her rule, and Rook steps between them. It's played out in the real world,
 
 ### The thread
 - **The thread** is a knot in Auren's heart: the mechanism that throws a soul back when an Elder dies
-  by a hero's hand and a shard is waiting. It's separate from time itself.
+  by a hero's hand and a shard is waiting. It's separate from time itself. Auren tied it to serve his
+  purpose, so that no dominion is ever left without an heir: it's the machine of Elder succession.
+- **Breaking it ends succession for good.** No more heirs, ever, so whoever holds the dominions holds them
+  forever. That's part of why Wren can never come back, and why Auren giving it up is his own letting go.
 - **Proposal (a change):** Wren breaks the thread **before** the rematch, not after the seal. There's
   no safety net for the final fight: if Vharoth wins, no one goes back. "This life counts" becomes
   the stakes of the climax, not an epilogue note. She keeps Auren's time dominion, because she needs

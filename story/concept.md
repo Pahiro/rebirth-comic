@@ -83,9 +83,10 @@ keeps that face on to be a blade of revenge: calm, precise, unreadable.
   also bring their hunger and their voices, which she has to argue with. What she feels is always her
   own (see "Wren's mask" above).
   The cruelty is never the hearts' doing: it's a choice, and her one rule is what holds the line.
-- **Vharoth remembers.** He is alive in this timeline and remembers everything. He gave the gift
-  on purpose: he wants the rematch, with her at her full strength. He'll feel it the first time she
-  devours a heart.
+- **Vharoth remembers.** He is alive in this timeline and remembers everything. He gave the shard to
+  make Cassian his heir and to get one more great fight; he never meant a girl, or a heart-eater (see
+  "How Elders are made" in `power-and-seal.md`). He feels it the first time she devours a heart, and it
+  surprises him.
 
 ## Dragons
 
