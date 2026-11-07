@@ -232,8 +232,16 @@ def cmd_pull(a, comic):
     for f in sorted(inbox.iterdir()):
         rid = f.name.split("_", 1)[0]
         req = led["requests"].get(rid)
-        if not req or req["state"] in ("received", "cancelled"):   # a cancelled result is never filed
+        if not req or req["state"] == "cancelled":   # a cancelled result is never filed
             continue
+        if req["state"] == "received":
+            # the generator may redo a result in place (same file name). Refile it only when the Drive
+            # file's size differs from the one we filed; older entries just record a baseline.
+            size = f.stat().st_size
+            if req.get("bytes") in (None, size):
+                req["bytes"] = size
+                continue
+            print(f"{rid}  redone on Drive, refiling")
         if req["state"] == "failed" and f.suffix == ".txt":       # already reported
             continue
         if f.suffix == ".txt":
@@ -251,7 +259,7 @@ def cmd_pull(a, comic):
             target.rename(old / f"{target.stem}.before-{rid}{target.suffix}")
         from PIL import Image
         Image.open(f).save(target.with_suffix(".png"))
-        req["state"], req["file"], req["fresh"] = "received", f.name, True
+        req["state"], req["file"], req["fresh"], req["bytes"] = "received", f.name, True, f.stat().st_size
         got += 1
         print(f"{rid}  received {req['key']:<22} -> {req['target']}")
     save_ledger(comic, led)
