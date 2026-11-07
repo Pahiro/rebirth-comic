@@ -766,6 +766,16 @@ def write_prompts(comic, bible, part_no, entries, per_panel):
             sheets = [e for e in sheets if not e["image"].startswith("refsheets/loc-")]
         attach = list(dict.fromkeys([e["image"] for e in sheets] + ([ref] if ref else [])))
         prompt = build_prompt(bible, panel, state, refs=sheets, style_ref=ref)
+        # detail crops (a hand, a scar) cut from approved art, for features the sheet doesn't show well
+        for cid in panel.get("characters") or []:
+            for d in bible["characters"][cid].get("details") or []:
+                if (comic / d["image"]).exists():
+                    attach.append(d["image"])
+                    who = str(bible["characters"][cid]["identity"]).split(":")[0].strip()
+                    prompt = prompt.rstrip(".") + (f". The attached {Path(d['image']).name} is a close-up of {who}'s "
+                                                   f"{d['note']}: whenever it is visible in this picture, draw it exactly "
+                                                   f"like that close-up; never draw it any other way. Do not copy the "
+                                                   f"close-up's framing.")
         if "CONFIRM" in prompt:
             sys.exit(f"{pid}: prompt still contains a CONFIRM marker; settle it in bible.yaml first")
         jobs.append({"id": pid, "kind": "panel", "out": f"panels/{part_no:02d}-{pid}.png",

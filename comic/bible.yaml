@@ -304,6 +304,9 @@ characters:
         to the elbow, faded dark-blue wool breeches, old tall brown riding boots cracked at the ankles, a
         plain wide brown leather belt
       back: plain back of the worn brown leather jerkin
+    details:   # crops of approved art for what the sheet can't hold
+      - image: refsheets/details/rusk-left-hand.png   # from 04-p67 (mirrored), Bennet's pick 2026-11-07
+        note: maimed left hand, the fingers cut short to blunt, healed stumps
   groom:
     sheet: false
     heritage: northern European-looking, fair freckled skin

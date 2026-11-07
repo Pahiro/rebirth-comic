@@ -195,7 +195,7 @@ def cmd_panels(a, comic):
     for pid in only:
         j = jobs[pid]
         refs = [x for x in j["attach"] if "style-swatch" not in x]
-        local = [x for x in refs if not made_here(led, x)]
+        local = [x for x in refs if not made_here(led, x) and not x.startswith("refsheets/details/")]   # details are crops of the generator's own art
         if local:
             print(f"skip {pid}: {', '.join(local)} not made by the generator yet (request and approve the sheets first)")
             continue

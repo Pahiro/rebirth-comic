@@ -738,7 +738,7 @@ panels:
     location: practice_yard
     characters: [rusk]
     extras: a young stable groom peering out of a stable doorway in the background
-    pose: {rusk: "bent back with his head thrown back, laughing"}
+    pose: {rusk: "bent back with his head thrown back, laughing, his right hand pressed to his belly, his left arm held behind his back so his left hand is hidden"}
     shot: medium shot, low angle
     action: the big old knight throws his head back and roars with laughter from the belly; in the background a young groom peers out of a stable door to see what's wrong
     lighting: grey light
@@ -748,13 +748,13 @@ panels:
     frame: full
     location: practice_yard
     characters: [rusk, wren]
-    pose: {rusk: 'standing, wiping his eyes with the back of his left hand', wren: getting up off the ground}
+    pose: {rusk: 'standing, wiping his eyes with the back of his right hand, his left hand tucked behind his back out of sight', wren: getting up off the ground}
     blocking: the old knight stands on the left; the girl climbs to her feet on the right
     shot: medium two-shot
-    action: the old knight wipes tears of laughter from his eyes while the little girl gets up off the ground, dusting her skirt
+    action: the old knight wipes tears of laughter from his eyes with his right hand while the little girl gets up off the ground, dusting her skirt
     lighting: grey light
     text:
-      - {type: speech, speaker: rusk, text: "Fell over. FELL OVER. Get up, my lady.", to: [0.3, 0.25], at: [0.292, 0.356]}
+      - {type: speech, speaker: rusk, text: "Fell over. FELL OVER. Get up, my lady.", to: [0.3, 0.25], at: [0.286, 0.459]}
       - {type: speech, speaker: rusk, text: "Again. And this time, don't fall over.", pos: bottom-left, to: [0.3, 0.25]}
 
   # ---- The seventh day ----
@@ -798,7 +798,7 @@ panels:
     frame: full
     location: practice_yard
     characters: [rusk]
-    pose: {rusk: sitting up in the dirt with his forearms on his knees}
+    pose: {rusk: 'sitting up in the dirt, his right forearm resting on his right knee; his left arm is out of frame at the edge of the picture'}
     shot: medium close-up of the old knight
     action: the old knight sits up in the dirt and looks at her, his face suddenly serious and old
     lighting: grey light

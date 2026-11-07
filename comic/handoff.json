@@ -1,5 +1,5 @@
 {
- "next": 499,
+ "next": 502,
  "requests": {
   "r-0001": {
    "kind": "sheet",
@@ -3917,7 +3917,7 @@
    "kind": "panel",
    "key": "p65",
    "target": "panels/04-p65.png",
-   "state": "requested"
+   "state": "cancelled"
   },
   "r-0496": {
    "kind": "panel",
@@ -3935,6 +3935,24 @@
    "kind": "panel",
    "key": "p71",
    "target": "panels/04-p71.png",
+   "state": "requested"
+  },
+  "r-0499": {
+   "kind": "panel",
+   "key": "p64",
+   "target": "panels/04-p64.png",
+   "state": "requested"
+  },
+  "r-0500": {
+   "kind": "panel",
+   "key": "p69",
+   "target": "panels/04-p69.png",
+   "state": "requested"
+  },
+  "r-0501": {
+   "kind": "panel",
+   "key": "p65",
+   "target": "panels/04-p65.png",
    "state": "requested"
   }
  }
