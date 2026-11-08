@@ -87,6 +87,16 @@ From the effect tutorials, in prompt terms:
 - Keep text out of action panels; at most one SFX and one short line.
 - Use `tilt` on the frame for chaos, sparingly (not every panel).
 
+## What our A/B test showed (rebirth comic, part 5 drake fight, 2026-11-08)
+
+- **Followed well:** what is close and in front (a reaching hand, a figure filling the foreground),
+  world reactions (debris, cracked stone), and the power as the only light. p55 and p72 were clear wins.
+- **Ignored:** camera roll in degrees and extreme camera positions ("camera under its chest" stayed
+  beside her). So: put roll in the panel's `tilt:` (the letterer slants the frame) and get
+  foreshortening from `foreground:`, not from a camera position.
+- These rules are built into the panel fields `beat`, `react`, `foreground`, `blur` and `fx`
+  (panel-schema.yaml); the checker warns on vague action words and on tilts written into the shot.
+
 ## 8. Prompt checklist for an action panel
 
 1. Beat: windup / impact / aftermath, stated in the action.

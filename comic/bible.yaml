@@ -397,6 +397,17 @@ characters:
     hair: white hair under a white linen cap
     outfit: a faded blue wool dress with the sleeves pushed up, a damp white apron
 
+# How each kind of mana looks (story/mana-visuals.md). Panels use these ids in fx: [{power: ...}].
+powers:
+  human:
+    look: pale, cool white light like moonlight on steel, with small white sparks
+  church:
+    look: warm white-gold light like low morning sunlight, with a faint sunburst shape in its flare
+  wren:
+    look: >-
+      ember light: a white-hot core inside ragged orange-red flame, black ash and smoke curling off its
+      edges, orange sparks and heat shimmer around it
+
 props:
   cassian_sword:
     sheet: true

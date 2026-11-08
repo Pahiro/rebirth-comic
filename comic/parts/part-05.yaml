@@ -612,7 +612,11 @@ panels:
     location: greywood_ravine
     characters: [ash_drake]
     pose: {ash_drake: "charging straight at the viewer, head low and thrust forward, mouth open, forelegs mid-stride"}
-    shot: worm's-eye view from among the stones in its path, camera at ground level, the whole frame tilted about 15 degrees; the drake's open jaws huge in the foreground and its body sharply foreshortened behind them
+    tilt: 4
+    shot: worm's-eye view from among the stones in its path, camera at ground level
+    foreground: the drake's open jaws and blazing throat
+    beat: impact
+    react: [stones, pebbles and black water spraying out to both sides like a bow wave, its claws ploughing the streambed]
     action: the drake charges down the ravine straight at the viewer; stones, pebbles and black water spray outward to both sides of it like a bow wave, its claws ploughing the streambed; its throat blazes like a forge and lights the flying stones orange from below; the background trees streaked with directional motion blur while its teeth and eyes stay razor sharp
     lighting: night, the blazing red-orange glow of its throat
     text:

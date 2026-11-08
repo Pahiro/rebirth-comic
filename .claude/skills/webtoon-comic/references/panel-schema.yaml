@@ -61,6 +61,17 @@ panels:
 # overlap: 0.15 (inset) pulls it up over the previous panel
 # align: left|right (inset)   tilt: -6..6 degrees, slanted edges for action
 # focus: [x, y] crop centre as fractions   aspect: override the generated shape
+#
+# Action staging (see action-staging.md). All optional; use them on fight and power panels:
+# beat: windup | impact | aftermath   which instant: before the blow, the blow, just after.
+#   Never contact frozen side-on; alternate windup -> impact -> aftermath -> reaction.
+# react: [stone cracking outward, dust thrown in a ring]   what the world does (impact needs it)
+# foreground: "her sword point"   what is right at the lens, huge and foreshortened. The generator
+#   follows this far better than camera positions like "worm's-eye" or a tilt in degrees.
+# blur: "the background trees, streaking left to right"   what smears; faces and blades stay sharp
+# fx: [{power: wren, from: her chest, to: the blade, flow: gather|strike|hold, shape: "an arc across the field"}]
+#   power is an id from the bible's powers: (whose power, what colour); flow in = gathering, out = striking
+# Camera roll goes in tilt: above (the letterer slants the frame), not in the shot text.
 # camera / positions: see "Location maps" in SKILL.md
 #
 # text types: speech, shout (spiky), whisper (dashed), thought (cloud),

@@ -241,6 +241,63 @@ CLOSE_SHOT = re.compile(r"close|insert|detail|macro|point-of-view|beneath|from u
 TIGHT_SHOT = re.compile(r"close|insert|detail|macro", re.I)
 
 
+# Action staging (references/action-staging.md). A frozen moment of contact looks static, so an action
+# panel says which instant it shows; the generator follows framing, world reactions and light well, but
+# ignores camera roll in degrees (use the panel's tilt:) and vague words like "dynamic".
+BEATS = {
+    "windup": "Timing: the instant BEFORE the blow: weight loaded, everything drawn back and coiled to the "
+              "limit; nothing has been hit yet",
+    "impact": "Timing: the moment of impact, shown through what reacts to it",
+    "aftermath": "Timing: a split second AFTER the blow: the follow-through at the end of its arc, bodies still "
+                 "sliding or falling, debris and dust still hanging in the air",
+}
+FLOWS = {"gather": "drawn inward from all around into", "strike": "pouring outward from", "hold": "barely leaking from"}
+VAGUE_ACTION = re.compile(r"\b(dynamic|epic|cinematic|intense action|action-packed|dramatic pose)\b", re.I)
+DEGREE_TILT = re.compile(r"\b(tilt\w*|dutch|canted|rolled)\b[^.;]*\b\d+\s*(degrees|°)", re.I)
+
+
+def staging_lines(bible, panel):
+    """Prompt sentences from beat / foreground / react / blur (they follow the composition)."""
+    out = []
+    beat = panel.get("beat")
+    if beat in BEATS:
+        line = BEATS[beat]
+        if beat == "impact" and panel.get("react"):
+            line += ": " + ", ".join(str(r) for r in panel["react"])
+        out.append(line)
+    elif panel.get("react"):
+        out.append("The world reacts: " + ", ".join(str(r) for r in panel["react"]))
+    if panel.get("foreground"):
+        out.append(f"Foreshortening: right at the lens, filling the foreground and sharply foreshortened: "
+                   f"{str(panel['foreground']).strip()}, huge; everything else is much smaller behind it")
+    if panel.get("blur"):
+        out.append(f"Motion: directional motion blur on {str(panel['blur']).strip()}; faces, eyes, hands and "
+                   f"blades stay razor sharp")
+    return out
+
+
+def fx_lines(bible, panel):
+    """Power effects: whose power (bible powers:), from where, which way, and what it lights."""
+    out = []
+    powers = bible.get("powers") or {}
+    for fx in panel.get("fx") or []:
+        pw = powers.get(fx.get("power"), {})
+        look = str(pw.get("look", fx.get("power", "light"))).strip()
+        src = str(fx.get("from", "the body")).strip()
+        flow = FLOWS.get(fx.get("flow", "strike"), FLOWS["strike"])
+        line = f"Power: {look}, {flow} {src}"
+        if fx.get("to"):
+            line += (f", then on into {str(fx['to']).strip()}" if fx.get("flow") == "gather"
+                     else f" toward {str(fx['to']).strip()}")
+        if fx.get("shape"):
+            line += f", {str(fx['shape']).strip()}"
+        line += ("; jagged and uneven, never a smooth even halo; built in layers: a white-hot core, the coloured "
+                 "light around it, a soft glow, and sparks or particles thrown along its direction; it is the "
+                 "key light, lighting the nearest faces and bodies from its side, and it never covers a face")
+        out.append(line)
+    return out
+
+
 def is_close(panel):
     return bool(CLOSE_SHOT.search(str(panel.get("shot") or "")))
 
@@ -252,10 +309,10 @@ def build_prompt(bible, panel, state, refs=(), style_ref=None):
     # The framing goes first: the model weighs early text most, and with a location sheet
     # attached it otherwise redraws the sheet's establishing view for every panel.
     pieces = [f"Composition: {shot}, framed exactly like this: {panel['action'].strip()}",
-              bible["style"].strip()]
+              *staging_lines(bible, panel), bible["style"].strip()]
     if TIGHT_SHOT.search(shot):
         # Character strings end in footwear; without this the model widens to full body.
-        pieces.insert(1, "The camera is very close: the subject named above fills the frame edge to edge; "
+        pieces.insert(1 + len(staging_lines(bible, panel)), "The camera is very close: the subject named above fills the frame edge to edge; "
                          "legs, feet and the wider surroundings are out of frame, and any body part shown "
                          "clearly belongs to a person whose body continues out of frame")
     if refs:
@@ -309,6 +366,7 @@ def build_prompt(bible, panel, state, refs=(), style_ref=None):
     if panel.get("props"):
         pieces.append("Objects in the scene: " + "; ".join(prop_desc(bible, i) for i in panel["props"]))
     pieces.append(f"Action: {panel['action'].strip()}")
+    pieces += fx_lines(bible, panel)
     if panel.get("blocking"):
         pieces.append(f"Positions: {panel['blocking'].strip()}")
     for k in bible.get("prompt_state_keys") or []:
@@ -498,6 +556,24 @@ def check(comic, part_no):
             if find_unnegated(authored, phrase):
                 (errors if phrase in HARD_SETTING_WORDS else warns).append(f"{tag}: '{phrase}' in an {loc['setting']} location — "
                              f"is this the right location?")
+        if panel.get("beat") and panel["beat"] not in BEATS:
+            errors.append(f"{tag}: beat must be one of {', '.join(BEATS)}")
+        if panel.get("beat") == "impact" and not panel.get("react"):
+            warns.append(f"{tag}: an impact beat with no react: list — name two things the world does "
+                         f"(stone cracking, dust thrown in a ring, cloth snapping); the reaction sells the force")
+        for fx in panel.get("fx") or []:
+            if not isinstance(fx, dict) or fx.get("power") not in (bible.get("powers") or {}):
+                errors.append(f"{tag}: fx needs power: one of the bible's powers: "
+                              f"({', '.join(bible.get('powers') or {}) or 'none defined'})")
+            elif fx.get("flow", "strike") not in FLOWS:
+                errors.append(f"{tag}: fx flow must be one of {', '.join(FLOWS)}")
+        staged = " ".join(str(panel.get(k) or "") for k in ("shot", "action", "pose"))
+        if VAGUE_ACTION.search(staged):
+            warns.append(f"{tag}: '{VAGUE_ACTION.search(staged).group(0)}' — generators ignore vague action words; "
+                         f"name the camera, the instant and what reacts (references/action-staging.md)")
+        if DEGREE_TILT.search(str(panel.get("shot") or "")):
+            warns.append(f"{tag}: the shot asks for a tilt in degrees, which the generator ignores — "
+                         f"set the panel's tilt: instead (the letterer slants the frame)")
         for w in STYLE_WORDS:
             if re.search(r"\b" + re.escape(w) + r"\b", authored, re.I):
                 errors.append(f"{tag}: '{w}' in action/lighting changes the art style — "
