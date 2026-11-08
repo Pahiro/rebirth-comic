@@ -86,7 +86,7 @@ For later chapters, add new entries and never rewrite existing ones silently.
 Walk the chapter and record every state change, using the panel id where it happens (`at: 3/p12`). The format is shown in `references/panel-schema.yaml`. Add `constraints` to the bible for states that have visual consequences. A power-off rule is in the template.
 
 ### 4. Write the panel script (`parts/part-NN.yaml`)
-Follow `references/webtoon-lettering.md` for pacing and balloons, and `references/panel-schema.yaml` for the fields. Write `action` and `lighting` as plain visual description. Say what the camera sees; don't quote anyone.
+Follow `references/webtoon-lettering.md` for pacing and balloons, and `references/panel-schema.yaml` for the fields. For fights and any use of power, also follow `references/action-staging.md` (pick the beat, move the camera, make the world react, draw the power from a source in a direction). Write `action` and `lighting` as plain visual description. Say what the camera sees; don't quote anyone.
 
 **Lay the scene out as manhwa, not a slideshow.** Give each panel a `frame` (wide / tall / inset / half / full / bleed) and, where pacing needs it, a `gap`: tight wide strips for action, inset close-ups for reactions, a pause and a tall panel for reveals. The frame also sets the shape the generator draws, so pick it before writing prompts. **We compose the page; the generator never does.** Each request is one bare picture with no borders, panels or text.
 
