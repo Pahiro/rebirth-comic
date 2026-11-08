@@ -39,6 +39,25 @@ like, so a reader can read a fighter's rank.
 - Human fighters at full effort: a pale glint in the eyes, nothing more.
 - Wren: her eyes go ember only when she draws hard on draconic power (the established tell). Kept rare, so it stays frightening, and so it can give her away.
 
+## Voice: the ember balloon (decided by Bennet, 2026-11-08)
+
+The letterer has an `ember` balloon style for Wren (scorched edge, smouldering rim, sparks when
+ornate) and `dragon` for Vharoth. The ember balloon means exactly one thing:
+
+- **Her voice itself changes, and someone in the scene hears it.** Heat or a growl in it, words said
+  through ember eyes, the moment a listener goes still. It's a slip in her control that the story can
+  react to, not decoration.
+- **Never "she's powerful right now".** Everyday channelling, even in a fight, keeps her normal balloon;
+  the art carries the power.
+- **Never "the dragon is speaking through her".** The hearts change her body and power, never who she is.
+  It's still her pale balloon, just scorched.
+- **Rare by nature.** In public she shows no more than the stage people think she is, so real slips are a
+  few a season at most. `ornate: true` (sparks) is for the worst of them; the Sun Altar in arc 9 is the peak.
+- **The first use teaches the meaning.** It must be a clear moment: someone hears the change, and the next
+  panel shows the reaction. Nothing in parts 1-6 qualifies, so it isn't used yet.
+- The two styles share the sparks on purpose: at her worst, her voice echoes Vharoth's, and nobody has to
+  say it.
+
 ## Open questions
 
 1. ~~Church mana as white-gold?~~ **Decided: yes, white-gold for the Church** (Bennet, 2026-11-08).
