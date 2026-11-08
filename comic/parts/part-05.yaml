@@ -655,7 +655,7 @@ panels:
     gap: pause
     location: greywood_ravine
     characters: [wren]
-    pose: {wren: "lying on her side on the stones"}
+    pose: {wren: lying on her side on the stones}
     shot: close shot at ground level of the girl lying on the stones
     action: the little girl lies on the pale stones of the streambed, her eyes open and focused
     lighting: flickering firelight
@@ -760,7 +760,7 @@ panels:
     action: the little girl looks at the dead drake with a strange, hungry stillness, a faint glow at her chest
     lighting: moonlight, a faint ember glow from below
     text:
-      - {type: narration, text: "The shard said no."}
+      - {type: narration, text: "The shard said no.", at: [0.846, 0.963]}
   - id: p68
     frame: full
     location: greywood_ravine
@@ -921,13 +921,13 @@ panels:
     frame: full
     location: greywood_ravine
     characters: [rusk]
-    pose: {rusk: "standing, rubbing his face with his maimed left hand"}
+    pose: {rusk: 'standing, rubbing his face with his maimed left hand'}
     shot: medium close shot
     action: the old knight rubs his tired face with his three-fingered left hand
     lighting: grey dawn light
     text:
-      - {type: speech, speaker: rusk, text: "Your sister knocked on my door two hours before dawn. Barefoot. Said you were gone, and she'd told nobody but me."}
-      - {type: speech, speaker: rusk, text: "I've been riding round this wood since then thinking I was going to find you in pieces."}
+      - {type: speech, speaker: rusk, text: "Your sister knocked on my door two hours before dawn. Barefoot. Said you were gone, and she'd told nobody but me.", at: [0.298, 0.664], to: [0.354, 0.47]}
+      - {type: speech, speaker: rusk, text: "I've been riding round this wood since then thinking I was going to find you in pieces.", at: [0.69, 0.895]}
   - id: p83
     frame: inset
     overlap: 0.15
@@ -1031,7 +1031,7 @@ panels:
     action: the older sister speaks with her eyes closed; the little girl looks up at the dark ceiling
     lighting: faint moonlight
     text:
-      - {type: speech, speaker: maribel, text: "I woke up and your side was cold. I didn't know who else."}
+      - {type: speech, speaker: maribel, text: "I woke up and your side was cold. I didn't know who else.", to: [0.368, 0.329]}
       - {type: speech, speaker: maribel, text: "I don't want to know. I just want you to come back. Every time. All right?", at: [0.305, 0.643]}
       - {type: speech, speaker: wren, text: "All right.", at: [0.793, 0.73], to: [0.774, 0.659]}
 
