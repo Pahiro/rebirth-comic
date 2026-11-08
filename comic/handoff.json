@@ -1,5 +1,5 @@
 {
- "next": 693,
+ "next": 703,
  "requests": {
   "r-0001": {
    "kind": "sheet",
@@ -5464,6 +5464,66 @@
    "kind": "panel",
    "key": "p49",
    "target": "panels/02-p49.png",
+   "state": "requested"
+  },
+  "r-0693": {
+   "kind": "sheet",
+   "key": "maribel",
+   "target": "refsheets/maribel-v10.png",
+   "state": "requested"
+  },
+  "r-0694": {
+   "kind": "sheet",
+   "key": "maribel",
+   "target": "refsheets/maribel-v11.png",
+   "state": "requested"
+  },
+  "r-0695": {
+   "kind": "sheet",
+   "key": "hen_woman",
+   "target": "refsheets/hen_woman-v1.png",
+   "state": "requested"
+  },
+  "r-0696": {
+   "kind": "sheet",
+   "key": "maribel",
+   "target": "refsheets/maribel-v10.png",
+   "state": "cancelled"
+  },
+  "r-0697": {
+   "kind": "sheet",
+   "key": "maribel",
+   "target": "refsheets/maribel-v11.png",
+   "state": "cancelled"
+  },
+  "r-0698": {
+   "kind": "sheet",
+   "key": "quill",
+   "target": "refsheets/quill-v1.png",
+   "state": "requested"
+  },
+  "r-0699": {
+   "kind": "sheet",
+   "key": "wren",
+   "target": "refsheets/wren-v14.png",
+   "state": "requested"
+  },
+  "r-0700": {
+   "kind": "sheet",
+   "key": "wren",
+   "target": "refsheets/wren-v15.png",
+   "state": "requested"
+  },
+  "r-0701": {
+   "kind": "sheet",
+   "key": "loc:lantern_hill",
+   "target": "refsheets/loc-lantern_hill-v1.png",
+   "state": "requested"
+  },
+  "r-0702": {
+   "kind": "sheet",
+   "key": "loc:quill_shop",
+   "target": "refsheets/loc-quill_shop-v1.png",
    "state": "requested"
   }
  }
