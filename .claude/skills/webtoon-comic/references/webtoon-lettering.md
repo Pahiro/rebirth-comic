@@ -29,3 +29,14 @@
 
 ## What never goes in an image prompt
 Dialogue, captions, signs with words, sound effects. Image models garble text, and baked-in text can't be fixed. Describe a sign as "a hand-painted warning sign" and letter it as `sfx` if the words matter.
+
+## Special voice balloons (`style:`)
+A balloon style says *whose voice this is*, so readers take a new style as a new speaker. Use them sparingly.
+- A character's default goes in the bible (`balloon: dragon`); a single line takes `style: <name>` and
+  `ornate: true` for its impact moment (a shout always gets the ornament).
+- `dragon`: a non-human voice (Vharoth): near-black, charred edge, ember text and glow; jagged when it
+  roars; sparks on ornate lines. The other Elders have their own (`storm`, `grove`, `tide`, `rot`, `shade`, `dawn`).
+- `ember`: a *human* speaker whose control slips, so draconic power cracks through her voice (Wren).
+  Still a pale balloon, so it reads as hers, but scorched at the edge and smouldering; jagged on a shout.
+  Reserve it for the rare beats where her power shows in front of someone (two or three a season). Everyday
+  channelling keeps her normal balloon and lets the art carry the power.

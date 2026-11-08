@@ -81,7 +81,13 @@ BALLOON_STYLES = {
     # a dragon's voice: charred and glowing when it speaks, jagged teeth when it roars
     "dragon":   {"edge": "charred", "shout_edge": "jagged", "fill": (14, 11, 10, 250),
                  "border": (150, 26, 16, 255), "text": (255, 205, 120, 255), "glow": (255, 96, 20, 210),
-                 "border_w": 0.8},
+                 "border_w": 0.8, "ornament": "sparks", "orn": (255, 120, 30, 255), "orn2": (255, 226, 160, 255)},
+    # Wren when draconic power cracks through her voice (rare; set per line with style: ember). Still her own
+    # pale balloon, so it reads as HER, but the edge is scorched paper, the rim smoulders and the paper browns
+    # toward the edge. A shout cracks into teeth; a shout or ornate: true throws sparks.
+    "ember":    {"edge": "charred", "shout_edge": "jagged", "fill": (196, 146, 98, 255), "fill_hi": (255, 251, 242, 255),
+                 "border": (46, 24, 14, 255), "text": INK, "glow": (255, 104, 24, 170), "border_w": 0.9,
+                 "ornament": "sparks", "orn": (255, 128, 32, 255), "orn2": (255, 232, 170, 255)},
     # The other Elder dragons, drawn to sit in a dark painted manhwa: near-black balloons with a hand-inked
     # edge, faint grain and a lighter core; the dragon's colour is in the rim, text and glow. Ordinary lines
     # are just that; impact moments (a shout, or ornate: true) add the ornament border round the rim.
@@ -652,6 +658,41 @@ class Item:
                 d.line(pts, fill=st["orn2"][:3] + (120,), width=int(1.5 * SS))
         self._soft(layer, highlights, 1 * SS)
 
+    def _orn_sparks(self, layer, ox, oy, tip):
+        """Fire: embers lifting off the rim (glowing dots and short streaks drifting up and out), a few dark ash flecks."""
+        st = BALLOON_STYLES[self.voice]
+        rng = self._rng(6)
+        def embers(d):
+            for a in self._free_angles(tip, 34, rng, 0.35):
+                k = 1.05 + rng.uniform(0, 0.30)
+                x, y = self._ring(ox, oy, a, k)
+                dx, dy = math.cos(a), math.sin(a) - 0.6                       # outward, a little rising
+                n = math.hypot(dx, dy) or 1
+                dx, dy = dx / n, dy / n
+                ln = rng.uniform(8, 24) * SS
+                r = rng.uniform(2.2, 4.6) * SS
+                if rng.random() < 0.5:                                         # a tapering trail behind it
+                    for j in range(3):
+                        t0, t1 = j / 3, (j + 1) / 3
+                        d.line([(x - dx * ln * t0, y - dy * ln * t0), (x - dx * ln * t1, y - dy * ln * t1)],
+                               fill=st["orn"][:3] + (int(170 - 50 * j),), width=max(1, int(r * (1 - t0) * 0.9)))
+                d.ellipse((x - r, y - r, x + r, y + r), fill=st["orn"])
+        self._soft(layer, embers, 5 * SS)             # the wide glow
+        rng = self._rng(6)
+        self._soft(layer, embers, 1 * SS)             # the bright body
+        def cores(d):
+            rr = self._rng(6)
+            for a in self._free_angles(tip, 34, rr, 0.35):
+                k = 1.05 + rr.uniform(0, 0.30)
+                x, y = self._ring(ox, oy, a, k)
+                rr.uniform(8, 24); r = rr.uniform(2.2, 4.6) * SS * 0.45; rr.random()
+                d.ellipse((x - r, y - r, x + r, y + r), fill=st["orn2"])
+            for a in self._free_angles(tip, 9, rng, 0.35):                  # ash
+                x, y = self._ring(ox, oy, a, 1.06 + rng.uniform(0, 0.25))
+                r = rng.uniform(1.0, 2.4) * SS
+                d.polygon([(x - r, y), (x, y - r * 0.6), (x + r, y + r * 0.3), (x - r * 0.2, y + r * 0.7)], fill=(30, 26, 24, 200))
+        cores(ImageDraw.Draw(layer))
+
     def _orn_dial(self, layer, ox, oy, tip):
         """Time: a thin second ring like a clock face, with hour ticks and four small star points."""
         st = BALLOON_STYLES[self.voice]
@@ -687,7 +728,8 @@ class Item:
 
 
 ORNAMENTS = {"lightning": Item._orn_lightning, "flowers": Item._orn_flowers, "bubbles": Item._orn_bubbles,
-             "drips": Item._orn_drips, "smoke": Item._orn_smoke, "dial": Item._orn_dial}
+             "drips": Item._orn_drips, "smoke": Item._orn_smoke, "dial": Item._orn_dial,
+             "sparks": Item._orn_sparks}
 ORNAMENTS_BEHIND = {"drips": Item._orn_drips}       # the drips seep out from under the rim
 ORNAMENTS["drips"] = Item._orn_mould                  # the mould and spores sit on top
 
