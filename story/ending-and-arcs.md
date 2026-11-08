@@ -491,11 +491,11 @@ Kindling Rite "as a sum that wouldn't come out right".
 
 ## Still open
 
-- **Production:** before Joren and Dagny appear, redraw Part 1's p04 (the two bodies on the slope) from
+- **Production (done 2026-11-08):** ~~before Joren and Dagny appear, redraw Part 1's p04 (the two bodies on the slope) from
   proper character sheets, so the later panels can mirror it. The current panel gets two things wrong:
   Dagny's braids are intact (the prose burns them off), and Pell lies beside his bow rather than
   curled around it. Both need bible entries as they were at the Throat (Pell about 24, Dagny about
-  35); their younger, living looks come from the same sheets.
+  35); their younger, living looks come from the same sheets.~~ Redrawn from the `dagny` and `pell` sheets (bible.yaml); Dagny's living look will be chained from `dagny-v1` with only the braids restored.
 
 - Joren (Pell) needs an adult look and a bible entry when he first appears (arc 5). Part 1 only shows him
   dead from a distance, so we're free to design him.
