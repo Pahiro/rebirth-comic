@@ -1,5 +1,5 @@
 {
- "next": 643,
+ "next": 647,
  "requests": {
   "r-0001": {
    "kind": "sheet",
@@ -5164,6 +5164,30 @@
    "file": "r-0642_p62.png",
    "fresh": true,
    "bytes": 2523103
+  },
+  "r-0643": {
+   "kind": "sheet",
+   "key": "dagny",
+   "target": "refsheets/dagny-v1.png",
+   "state": "requested"
+  },
+  "r-0644": {
+   "kind": "sheet",
+   "key": "pell",
+   "target": "refsheets/pell-v1.png",
+   "state": "requested"
+  },
+  "r-0645": {
+   "kind": "sheet",
+   "key": "prop:dagny_axe",
+   "target": "refsheets/prop-dagny_axe-v1.png",
+   "state": "requested"
+  },
+  "r-0646": {
+   "kind": "sheet",
+   "key": "prop:pell_bow",
+   "target": "refsheets/prop-pell_bow-v1.png",
+   "state": "requested"
   }
  }
 }

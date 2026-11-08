@@ -257,6 +257,26 @@ loc:throat_caldera:
     layout: a round crater; the fire lake fills the centre; a wide flat shore of black
       glass runs all the way round between the lake and the cliff walls; the climb
       in from the outer slope comes over the rim on the south side
+- version: 2
+  look_hash: d84b3bbb88
+  first_needed: 1/p36
+  image: refsheets/loc-throat_caldera-v2.png
+  approved: false
+  look:
+    place: 'inside a vast volcanic caldera: a broad lake of churning molten fire in
+      the centre, ringed by a wide shore of black volcanic glass; sheer black cliff
+      walls all around rising to a jagged rim; a dark sky of churning ash clouds lit
+      orange from below; grey ash falling like snow; heat haze everywhere'
+    layout: a round crater; the fire lake fills the centre; a wide flat shore of black
+      glass runs all the way round between the lake and the cliff walls; the climb
+      in from the outer slope comes over the rim on the south side
+    now: 'the battle is over and the lake of fire has died. It is no longer molten:
+      its whole surface has cooled into a flat, dull grey crust of cracked ash-stone,
+      hissing and smoking with thin wisps of white steam. Nothing in the caldera glows
+      any more: no molten fire, no lava, no orange light on the cliff walls, no glowing
+      cracks; the cliffs are dark and unlit, the ash clouds overhead are a dull grey
+      no longer lit from below, and there is no heat haze. The only light is a cold,
+      dim grey daylight'
 vharoth:
 - version: 1
   look_hash: c04a95f3dc
@@ -1319,3 +1339,67 @@ prop:drake_heart:
   look:
     object: a drake's heart the size of a loaf of bread, dark red and heavy, with
       a dull ember-orange glow deep inside it like the last coal in a grate
+dagny:
+- version: 1
+  look_hash: 0754f83e1a
+  first_needed: 1/p04
+  image: refsheets/dagny-v1.png
+  approved: false
+  look:
+    heritage: northern European-looking, fair freckled skin weathered red by wind
+      and fire
+    identity: 'Dagny: woman, about 35, very tall (188 cm) and powerfully built, broad
+      shoulders and heavy arms, a broad, strong, weather-reddened face dusted with
+      freckles, a wide mouth made for laughing and shouting, pale blue eyes, a short
+      pale scar through the point of her chin'
+    outfit:
+      base: a battered brigandine of small riveted steel plates over a rust-red quilted
+        gambeson, steel vambraces, a wide brown leather belt with an iron axe-ring
+        at the left hip, dark-brown wool trousers, heavy scuffed black boots; everything
+        grey with ash and soot
+      back: plain back of the riveted brigandine, no emblem
+    hair: 'her copper-red braids burned away: only a short, ragged, scorched stubble
+      of red hair left close to the scalp'
+pell:
+- version: 1
+  look_hash: 8c4656255b
+  first_needed: 1/p04
+  image: refsheets/pell-v1.png
+  approved: false
+  look:
+    heritage: southern European-looking, light olive skin
+    identity: 'Pell: man, about 24, lean and wiry, medium height (175 cm), a narrow,
+      quiet face with high cheekbones, a long straight nose, dark-brown eyes under
+      heavy straight dark brows, a thin, watchful mouth, faint old pockmarks on both
+      cheeks from a childhood fever; long-fingered archer''s hands'
+    outfit:
+      base: a worn, hooded dark-green wool jerkin over a grey linen shirt, a brown
+        leather bracer on his left forearm, a brown leather shooting glove on his
+        right hand, a quiver of grey-fletched arrows at his right hip on a brown belt,
+        dark-grey wool trousers, soft brown leather boots; everything grey with ash,
+        the hood down
+      back: plain back of the green jerkin with the hood hanging down, the quiver
+        at the right hip
+    hair: shaggy black hair to the jaw, tied back at the nape in a short tail, a few
+      loose strands across his face
+prop:dagny_axe:
+- version: 1
+  look_hash: 51ec397abc
+  first_needed: 1/p04
+  image: refsheets/prop-dagny_axe-v1.png
+  approved: false
+  look:
+    object: 'a long-hafted bearded battle axe about 1 m long: a broad single steel
+      blade whose lower edge sweeps down into a hooked beard, a straight ash-wood
+      haft wrapped in dark leather at the grip, a short iron spike at the top; the
+      blade nicked and dark with use'
+prop:pell_bow:
+- version: 1
+  look_hash: 462a54ba53
+  first_needed: 1/p04
+  image: refsheets/prop-pell_bow-v1.png
+  approved: false
+  look:
+    object: 'a plain yew longbow about 1.8 m tall, strung: one piece of honey-brown
+      wood, pale sapwood on the back and darker heartwood on the belly, a grip wrapped
+      in worn brown leather, horn tips at both ends, no decoration'

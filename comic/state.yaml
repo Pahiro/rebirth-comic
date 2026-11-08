@@ -8,6 +8,12 @@ initial:
   rook.injury: her left shin is broken and bent at a wrong angle below the knee, the trouser leg torn and bloodied; she leans her weight on her spear
 events:
   # ── Part 1 / chapter 1: the Throat ──────────────────────────────────────────
+  - at: 1/p04
+    set:
+      dagny.hair: "her copper-red braids burned away: only a short, ragged, scorched stubble of red hair left close to the scalp"
+      dagny.holding: dagny_axe
+      pell.holding: pell_bow
+    note: '"Her axe still in her fist, her braids burned down to the scalp. Pell ... curled around his bow" (prose).'
   - at: 1/p29
     set:
       cassian.injury: the left pauldron and the armour of his left shoulder melted away, exposing a burned, blistered left shoulder; a trickle of blood from the corner of his mouth

@@ -38,12 +38,11 @@ panels:
   - id: p04
     frame: wide
     location: throat_slope
-    characters: []
-    extras: >-
-      two dead mercenaries lying in the ash with their eyes closed: a big woman with burned-off braids still
-      gripping a battle axe, and a young man curled on his side around a longbow as if asleep
+    characters: [dagny, pell]
+    pose: {dagny: "lying dead on her back in the ash, eyes closed, motionless, her right fist still closed round the haft of her axe", pell: "lying dead on his side, eyes closed, motionless, curled round his longbow and hugging it to his chest with both arms, knees drawn up, as if asleep"}
+    blocking: the big woman lies in the foreground on the left; the young man lies a few strides further up the slope on the right
     shot: medium shot, slightly high angle
-    action: the two fallen mercenaries lie a few strides apart on the ash slope, already lightly dusted with grey ash
+    action: the two fallen mercenaries lie a few strides apart on the ash slope, still and peaceful, already lightly dusted with grey ash
     lighting: dim grey light, faint orange glow from the slope
     text:
       - {type: narration, text: "Dagny, where the second firestorm caught her. Pell, curled around his bow like he was sleeping."}

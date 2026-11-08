@@ -73,6 +73,38 @@ characters:
         black belt, dark-grey wool trousers tucked into scuffed black knee boots, no armour plates;
         everything grey with ash and soot
       back: plain back of the dark-red jerkin, no emblem
+  # ---- The Iron Company at the Throat (old life, war's 12th year). Their younger, living looks in
+  # later arcs are drawn from these sheets. All derived unless the prose says otherwise.
+  dagny:
+    aka: [axewoman, big woman, woman]   # names the blocking may use
+    heritage: northern European-looking, fair freckled skin weathered red by wind and fire   # derived
+    identity: >-
+      Dagny: woman, about 35, very tall (188 cm) and powerfully built, broad shoulders and heavy
+      arms, a broad, strong, weather-reddened face dusted with freckles, a wide mouth made for
+      laughing and shouting, pale blue eyes, a short pale scar through the point of her chin
+    hair: thick copper-red hair in two long, tight braids hanging to the middle of her back, bound at the ends with leather thongs   # red braids: supporting-cast.md
+    outfit:   # derived: a Tempered sellsword's kit, no company emblem (like Cassian and Rook)
+      base: >-
+        a battered brigandine of small riveted steel plates over a rust-red quilted gambeson, steel
+        vambraces, a wide brown leather belt with an iron axe-ring at the left hip, dark-brown wool
+        trousers, heavy scuffed black boots; everything grey with ash and soot
+      back: plain back of the riveted brigandine, no emblem
+  pell:
+    aka: [bowman, young man, archer]   # names the blocking may use
+    heritage: southern European-looking, light olive skin   # derived: a Varn gutter child, parents unknown
+    identity: >-
+      Pell: man, about 24, lean and wiry, medium height (175 cm), a narrow, quiet face with high
+      cheekbones, a long straight nose, dark-brown eyes under heavy straight dark brows, a thin,
+      watchful mouth, faint old pockmarks on both cheeks from a childhood fever; long-fingered
+      archer's hands
+    hair: shaggy black hair to the jaw, tied back at the nape in a short tail, a few loose strands across his face
+    outfit:   # derived
+      base: >-
+        a worn, hooded dark-green wool jerkin over a grey linen shirt, a brown leather bracer on his
+        left forearm, a brown leather shooting glove on his right hand, a quiver of grey-fletched
+        arrows at his right hip on a brown belt, dark-grey wool trousers, soft brown leather boots;
+        everything grey with ash, the hood down
+      back: plain back of the green jerkin with the hood hanging down, the quiver at the right hip
   halden:
     heritage: northern European-looking, fair pale skin   # derived
     identity: >-
@@ -372,6 +404,18 @@ props:
       a plain, unadorned soldier's longsword about 110 cm long: a straight double-edged blade of
       dark, mottled grey steel showing faint lines where it has been reforged many times, a
       simple straight iron crossguard, a grip wrapped in worn brown leather and a round iron pommel
+  dagny_axe:
+    sheet: true
+    description: >-
+      a long-hafted bearded battle axe about 1 m long: a broad single steel blade whose lower edge
+      sweeps down into a hooked beard, a straight ash-wood haft wrapped in dark leather at the grip,
+      a short iron spike at the top; the blade nicked and dark with use
+  pell_bow:
+    sheet: true
+    description: >-
+      a plain yew longbow about 1.8 m tall, strung: one piece of honey-brown wood, pale sapwood on the
+      back and darker heartwood on the belly, a grip wrapped in worn brown leather, horn tips at both
+      ends, no decoration
   rook_spear:
     sheet: true
     description: >-
