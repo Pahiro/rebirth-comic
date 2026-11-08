@@ -684,13 +684,13 @@ panels:
     location: practice_yard
     characters: [rusk, wren]
     props: [rusk_waster, oak_sword]
-    pose: {rusk: "extended in the thrust", wren: "turning her shoulder and stepping inside the thrust, her oak practice sword held low in both fists, its long blade, longer than her whole arm, angled down and back past her hip"}
+    pose: {rusk: extended in the thrust, wren: 'turning her shoulder and stepping inside the thrust, her oak practice sword held low in both fists, its long blade, longer than her whole arm, angled down and back past her hip'}
     blocking: the knight's wooden blade slides past the girl's ribs as she steps inside his reach
     shot: dynamic close medium shot, motion
     action: in a blur the little girl turns her shoulder so the wooden blade slides past her ribs and steps right inside the big man's reach; her own practice sword is a full boy's sword, nearly as long as his, held in both her small fists, never a short dagger
     lighting: grey daylight, motion streaks
     text:
-      - {type: narration, text: "I didn't decide to do anything. My body did it.", pos: top-left}
+      - {type: narration, text: "I didn't decide to do anything. My body did it.", at: [0.253, 0.988]}
       - {type: sfx, text: "TAK", pos: mid-right, angle: -6}
   - id: p60
     frame: full
