@@ -127,7 +127,7 @@ panels:
     action: dinner at the long oak table by candlelight; the lord at the head of the table frowns as if reading a bill while the lady beside him eats quietly
     lighting: warm candlelight, dark hall behind
     text:
-      - {type: speech, speaker: lord_edric, text: "A drake. In the Eastmarch. In my woods."}
+      - {type: speech, speaker: lord_edric, text: "A drake. In the Eastmarch. In my woods.", at: [0.205, -0.13], to: [0.292, 0.262]}
   - id: p12
     frame: full
     location: great_hall
@@ -143,13 +143,13 @@ panels:
     frame: full
     location: great_hall
     characters: [lord_edric]
-    pose: {lord_edric: "sitting at the head of the table, not smiling, one hand flat beside his plate"}
+    pose: {lord_edric: 'sitting at the head of the table, not smiling, one hand flat beside his plate'}
     shot: medium close shot
     action: the lord sits unsmiling at the head of the table, tired and grim
     lighting: candlelight
     text:
-      - {type: speech, speaker: lord_edric, text: "Cole wants compensation. Three sheep and a calf."}
-      - {type: speech, speaker: lord_edric, text: "And the hunters in town want twelve silver a day, and the heart."}
+      - {type: speech, speaker: lord_edric, text: "Cole wants compensation. Three sheep and a calf.", at: [0.287, 0.38], to: [0.422, 0.282]}
+      - {type: speech, speaker: lord_edric, text: "And the hunters in town want twelve silver a day, and the heart.", at: [0.707, 0.639]}
   - id: p14
     frame: inset
     overlap: 0.15
@@ -164,23 +164,23 @@ panels:
     frame: full
     location: great_hall
     characters: [lady_isolde]
-    pose: {lady_isolde: "sitting very straight at the table, cutting her food, eyes on her plate"}
+    pose: {lady_isolde: 'sitting very straight at the table, cutting her food, eyes on her plate'}
     shot: medium shot
     action: the lady cuts her food neatly without looking up
     lighting: candlelight
     text:
-      - {type: speech, speaker: lady_isolde, text: "The Church pays for drake hearts. Very well. It's not a subject for the table."}
+      - {type: speech, speaker: lady_isolde, text: "The Church pays for drake hearts. Very well. It's not a subject for the table.", at: [0.687, 0.101], to: [0.55, 0.237]}
   - id: p16
     frame: full
     location: great_hall
     characters: [roderic]
-    pose: {roderic: "leaning back in his chair, one hand raised in an easy gesture, the other touching his moustache"}
+    pose: {roderic: 'leaning back in his chair, one hand raised in an easy gesture, the other touching his moustache'}
     shot: medium shot, slightly low angle
     action: the young man leans back with an easy, confident gesture, very pleased with himself
     lighting: candlelight
     text:
-      - {type: speech, speaker: roderic, text: "I'll go. With Rusk and the grooms. No need for hired men."}
-      - {type: speech, speaker: roderic, text: "It's an animal, uncle. A big lizard. How hard can it be?"}
+      - {type: speech, speaker: roderic, text: "I'll go. With Rusk and the grooms. No need for hired men.", at: [0.723, 0.087], to: [0.549, 0.177]}
+      - {type: speech, speaker: roderic, text: "It's an animal, uncle. A big lizard. How hard can it be?", at: [0.664, 0.469], to: [0.454, 0.344]}
   - id: p17
     frame: inset
     overlap: 0.15
@@ -201,7 +201,7 @@ panels:
     action: the little girl looks up, polite and serious; the lady turns her head and looks at her daughter
     lighting: candlelight
     text:
-      - {type: speech, speaker: wren, text: "May I come?"}
+      - {type: speech, speaker: wren, text: "May I come?", at: [0.711, 0.234], to: [0.763, 0.314]}
       - {type: speech, speaker: lady_isolde, text: "No."}
   - id: p19
     frame: full
@@ -212,7 +212,7 @@ panels:
     action: the little girl tries again, calm; the lady's face is hard and final
     lighting: candlelight
     text:
-      - {type: speech, speaker: wren, text: "I could hold the horses."}
+      - {type: speech, speaker: wren, text: "I could hold the horses.", at: [0.726, 0.093], to: [0.77, 0.21]}
       - {type: shout, speaker: lady_isolde, text: "No."}
 
   # ---- The lesson ----
@@ -222,60 +222,60 @@ panels:
     location: practice_yard
     characters: [rusk, wren]
     props: [rusk_waster]
-    pose: {rusk: "standing, touching the wooden sword's hilt to his lips in a salute", wren: "standing facing him, returning the salute with an empty hand raised to her lips"}
+    pose: {rusk: 'standing, touching the wooden sword''s hilt to his lips in a salute', wren: 'standing facing him, returning the salute with an empty hand raised to her lips'}
     blocking: the old knight stands on the left; the little girl stands on the right facing him
     shot: wide shot of the yard
     action: in the dusty yard the big old knight and the little girl salute each other
     lighting: bright, hot morning light
     text:
-      - {type: narration, text: "The next morning I asked him about drakes instead of picking up my sword. For once he let me."}
+      - {type: narration, text: "The next morning I asked him about drakes instead of picking up my sword. For once he let me.", at: [0.702, -0.051], wrap: 0.463}
   - id: p21
     frame: full
     location: practice_yard
     characters: [rusk, wren]
     props: [rusk_waster]
-    pose: {rusk: "sitting on the edge of the stone water trough, drawing in the dirt with the point of the wooden sword", wren: "crouching beside the drawing, watching"}
+    pose: {rusk: 'sitting on the edge of the stone water trough, drawing in the dirt with the point of the wooden sword', wren: 'crouching beside the drawing, watching'}
     blocking: the old knight sits on the trough on the left; the little girl crouches on the right
     shot: medium high-angle shot over the drawing in the dirt
     action: the old knight sits on the edge of the water trough scratching a rough drawing of a four-legged lizard into the dirt with the tip of his wooden sword, marking a spot behind its front leg; the little girl crouches and studies it
     lighting: hot morning sun
     text:
-      - {type: speech, speaker: rusk, text: "Behind the foreleg. Upward. That's the only place."}
+      - {type: speech, speaker: rusk, text: "Behind the foreleg. Upward. That's the only place.", at: [0.72, 0.09], to: [0.496, 0.191]}
   - id: p22
     frame: full
     location: practice_yard
     characters: [rusk]
     props: [rusk_waster]
-    pose: {rusk: "sitting on the edge of the trough, tapping the drawing with the wooden sword's point"}
+    pose: {rusk: 'sitting on the edge of the trough, tapping the drawing with the wooden sword''s point'}
     shot: medium shot
     action: the old knight taps the drawing in the dirt, explaining patiently
     lighting: hot morning sun
     text:
-      - {type: speech, speaker: rusk, text: "The scales are like roof slates. They overlap downward, so anything coming down skids off."}
-      - {type: speech, speaker: rusk, text: "Come in low and drive up, under the slates, and you're in the heart. Anywhere else and you're just making it angry."}
+      - {type: speech, speaker: rusk, text: "The scales are like roof slates. They overlap downward, so anything coming down skids off.", at: [0.295, 0.12], to: [0.543, 0.22]}
+      - {type: speech, speaker: rusk, text: "Come in low and drive up, under the slates, and you're in the heart. Anywhere else and you're just making it angry.", at: [0.302, 0.389], to: [0.591, 0.311]}
   - id: p23
     frame: full
     location: practice_yard
     characters: [rusk]
-    pose: {rusk: "sitting on the trough, looking up seriously"}
+    pose: {rusk: 'sitting on the trough, looking up seriously'}
     shot: medium close shot
     action: the old knight looks up with grim seriousness
     lighting: hot morning sun
     text:
-      - {type: speech, speaker: rusk, text: "And never stand in front of the throat. They don't breathe fire, whatever the songs say. They spit."}
-      - {type: speech, speaker: rusk, text: "Like being hit in the face with a ladle of hot tar."}
+      - {type: speech, speaker: rusk, text: "And never stand in front of the throat. They don't breathe fire, whatever the songs say. They spit.", at: [0.293, 0.406], to: [0.413, 0.229]}
+      - {type: speech, speaker: rusk, text: "Like being hit in the face with a ladle of hot tar.", at: [0.696, 0.687]}
   - id: p24
     frame: full
     location: practice_yard
     characters: [rusk, wren]
-    pose: {rusk: "sitting on the trough holding up his maimed left hand, palm out, the ring finger and little finger gone", wren: "crouching, looking up at the hand"}
+    pose: {rusk: 'sitting on the trough holding up his maimed left hand, palm out, the ring finger and little finger gone', wren: 'crouching, looking up at the hand'}
     blocking: the old knight sits on the left holding up his left hand; the little girl crouches on the right
     shot: medium two-shot, the hand prominent
     action: the old knight holds up his maimed left hand to show the two old healed stumps where his ring finger and little finger were; the little girl looks at it
     lighting: hot morning sun
     text:
-      - {type: speech, speaker: wren, text: "You've killed one."}
-      - {type: speech, speaker: rusk, text: "Three. And one nearly killed me back. That's where these went."}
+      - {type: speech, speaker: wren, text: "You've killed one.", at: [0.733, 0.645]}
+      - {type: speech, speaker: rusk, text: "Three. And one nearly killed me back. That's where these went.", at: [0.346, 0.801], to: [0.309, 0.656]}
   - id: p25
     frame: inset
     overlap: 0.15
@@ -285,7 +285,7 @@ panels:
     action: the old knight looks down with slow, sharp grey eyes
     lighting: hot morning sun
     text:
-      - {type: speech, speaker: rusk, text: "You're not going."}
+      - {type: speech, speaker: rusk, text: "You're not going.", to: [0.436, 0.64]}
   - id: p26
     frame: inset
     location: practice_yard
@@ -294,33 +294,33 @@ panels:
     action: the little girl looks back, calm and unblinking
     lighting: hot morning sun
     text:
-      - {type: speech, speaker: wren, text: "I know."}
+      - {type: speech, speaker: wren, text: "I know.", to: [0.651, 0.596]}
   - id: p27
     frame: full
     location: practice_yard
     characters: [rusk, wren]
-    pose: {rusk: "sitting on the trough, leaning forward with his forearms on his knees", wren: "standing small in front of him"}
+    pose: {rusk: 'sitting on the trough, leaning forward with his forearms on his knees', wren: standing small in front of him}
     blocking: the old knight sits on the left; the little girl stands on the right
     shot: medium two-shot
     action: the old knight leans toward the little girl, earnest; she stands very small before him
     lighting: hot morning sun
     text:
-      - {type: speech, speaker: rusk, text: "You're better than I've ever been. But you're eight, and you weigh about as much as a sack of flour."}
-      - {type: speech, speaker: rusk, text: "And a drake doesn't care how good your footwork is if it's lying on you."}
-      - {type: speech, speaker: wren, text: "I know."}
+      - {type: speech, speaker: rusk, text: "You're better than I've ever been. But you're eight, and you weigh about as much as a sack of flour.", at: [0.645, 0.07], to: [0.499, 0.211]}
+      - {type: speech, speaker: rusk, text: "And a drake doesn't care how good your footwork is if it's lying on you.", at: [0.351, 0.704]}
+      - {type: speech, speaker: wren, text: "I know.", at: [0.751, 0.826], to: [0.736, 0.72]}
   - id: p28
     frame: wide
     location: practice_yard
     characters: [rusk, wren]
     props: [rusk_waster, oak_sword]
-    pose: {rusk: "standing, wooden sword raised in guard", wren: "in a fighting stance with the oak sword"}
+    pose: {rusk: 'standing, wooden sword raised in guard', wren: in a fighting stance with the oak sword}
     blocking: the old knight stands on the left; the little girl faces him on the right
     shot: wide shot of the yard
     action: the old knight and the little girl square off with wooden swords in the hot dusty yard
     lighting: hot morning sun, dust in the air
     text:
-      - {type: speech, speaker: rusk, text: "Again. Footwork. Since you know so much."}
-      - {type: narration, text: "He didn't believe me. He was right not to."}
+      - {type: speech, speaker: rusk, text: "Again. Footwork. Since you know so much.", at: [0.615, 0.029], to: [0.439, 0.177]}
+      - {type: narration, text: "He didn't believe me. He was right not to.", at: [0.484, 1.082]}
 
   # ---- The hunt ----
   - id: p29
@@ -329,14 +329,14 @@ panels:
     location: ashgrove_manor
     characters: [roderic, rusk, groom, rusk_horse]
     extras: two grooms on horseback, a boy leading three hounds on leashes, a packhorse loaded with long spears
-    pose: {roderic: "on a sleek young dapple-grey horse, waving his hat at the house", rusk: "riding his old grey horse, not waving", rusk_horse: "walking steadily, Rusk in the saddle", groom: "on foot, leading a packhorse loaded with spears"}
+    pose: {roderic: 'on a sleek young dapple-grey horse, waving his hat at the house', rusk: 'riding his old grey horse, not waving', rusk_horse: 'walking steadily, Rusk in the saddle', groom: 'on foot, leading a packhorse loaded with spears'}
     blocking: the young man rides at the front on the left waving his hat; the old knight rides behind him; the groom leads the packhorse on the right
     shot: wide shot of the party riding out across the gravel
     action: a small hunting party rides out from the manor at dawn, the young man in front waving his hat at the house, hounds straining at their leashes
     lighting: pale cold dawn light
     text:
-      - {type: narration, text: "They rode out the next day at dawn: Roderic on his new grey, Master Rusk on his old one."}
-      - {type: narration, text: "Two grooms, the dog-boy with my father's hounds, and young Hob with the spears."}
+      - {type: narration, text: "They rode out the next day at dawn: Roderic on his new grey, Master Rusk on his old one.", at: [0.62, -0.055]}
+      - {type: narration, text: "Two grooms, the dog-boy with my father's hounds, and young Hob with the spears.", at: [0.299, 0.914]}
   - id: p30
     frame: full
     location: nursery
@@ -375,13 +375,13 @@ panels:
     location: ashgrove_manor
     characters: [roderic, groom]
     extras: two grooms carrying the wounded stable groom between them on a cloak; a limping hound
-    pose: {roderic: "walking on foot, dusty, no horse", groom: "carried limp on a cloak between the two grooms, his arm and chest wrapped in bandages"}
+    pose: {roderic: 'walking on foot, dusty, no horse', groom: 'carried limp on a cloak between the two grooms, his arm and chest wrapped in bandages'}
     blocking: the young man walks in front on foot on the left; the two grooms carry the wounded groom on a cloak on the right
     shot: wide shot of the return across the gravel
     action: the hunting party straggles back at sunset; the young man walks in front on foot with no horse; behind him two grooms carry a wounded young man between them on a cloak; one hound limps behind
     lighting: red sunset light, long shadows
     text:
-      - {type: narration, text: "They came back at sunset. Roderic first, on foot. His grey had bolted into the Greywood."}
+      - {type: narration, text: "They came back at sunset. Roderic first, on foot. His grey had bolted into the Greywood.", at: [0.611, 0.01]}
   - id: p34
     frame: full
     location: ashgrove_manor
@@ -409,13 +409,13 @@ panels:
     characters: [roderic, ash_drake]
     props: [hunting_spear]
     extras: three hounds leaping at the beast
-    pose: {roderic: "on horseback on the right, having just thrown a spear", ash_drake: "rising from the stones under the left bank, turning its head"}
+    pose: {roderic: 'on horseback on the right, having just thrown a spear', ash_drake: 'rising from the stones under the left bank, turning its head'}
     blocking: the drake rises from under the overhanging bank on the left; the young man is on horseback on the right, his arm still out from the throw
     shot: wide shot down the ravine in daylight
     action: in the dry ravine the grey drake heaves up out of the stones as hounds leap at it; a spear thrown by the young man glances off its slate-grey shoulder and spins away
     lighting: hot bright afternoon light, dust
     text:
-      - {type: narration, text: "Roderic had thrown his spear from a distance, the way he'd seen it done in tapestries."}
+      - {type: narration, text: "Roderic had thrown his spear from a distance, the way he'd seen it done in tapestries.", at: [0.256, -0.042], wrap: 0.413}
       - {type: sfx, text: "SKRANG"}
   - id: p37
     frame: full
@@ -439,8 +439,8 @@ panels:
     action: in the hall the dusty young man protests eagerly; the old knight stands grey-faced and quiet; the lord listens with his arms folded
     lighting: evening candlelight and firelight
     text:
-      - {type: speech, speaker: roderic, text: "It's wounded. I'm sure I wounded it. It'll die in a day or two."}
-      - {type: speech, speaker: rusk, text: "It isn't wounded. It's annoyed. Send for the hunters, my lord."}
+      - {type: speech, speaker: roderic, text: "It's wounded. I'm sure I wounded it. It'll die in a day or two.", at: [0.359, 0.042], to: [0.303, 0.143]}
+      - {type: speech, speaker: rusk, text: "It isn't wounded. It's annoyed. Send for the hunters, my lord.", at: [0.518, 0.453], to: [0.495, 0.351]}
   - id: p39
     frame: inset
     overlap: 0.15
@@ -543,12 +543,12 @@ panels:
     frame: wide
     location: orchard
     characters: [wren]
-    pose: {wren: "dropping down from the top of the orchard wall, skirt flying, the sword in one hand"}
+    pose: {wren: 'dropping down from the top of the orchard wall, skirt flying, the sword in one hand'}
     shot: wide shot of the orchard wall at night
     action: the little girl drops down from the top of the high orchard wall into the moonlit field beyond, already running
     lighting: silver moonlight
     text:
-      - {type: narration, text: "Then I was in the orchard, and over the wall, and running."}
+      - {type: narration, text: "Then I was in the orchard, and over the wall, and running.", at: [0.32, 0.978]}
 
   # ---- The Greywood ----
   - id: p49
@@ -643,10 +643,10 @@ panels:
     frame: full
     location: greywood_ravine
     characters: [wren, ash_drake]
-    pose: {wren: "knocked off her feet in mid-air", ash_drake: "swinging its heavy tail"}
-    blocking: the drake is on the right, its tail sweeping left; the little girl is struck on the left
-    shot: medium-wide action shot
-    action: the drake's heavy tail sweeps round and hits the little girl in the side, knocking her off her feet through the air
+    pose: {wren: "knocked off her feet in mid-air, flying to the left", ash_drake: "only the thick last third of its tail in frame, sweeping in from the right edge"}
+    blocking: the drake's body is off the right edge of the frame and only the end of its heavy spiked tail shows, sweeping in from the right; the little girl is struck on the left and flies left
+    shot: medium action shot of the girl and the tail tip only, the drake's body, legs and head out of frame
+    action: the thick spiked end of the drake's tail sweeps in from the right edge of the frame and hits the little girl in the side, knocking her off her feet through the air, stones and sparks flying
     lighting: firelight from the burning bank
     text:
       - {type: sfx, text: "KRAKKA", sfx: impact}
@@ -696,9 +696,10 @@ panels:
   - id: p62
     frame: full
     location: greywood_ravine
-    characters: [ash_drake]
+    characters: [ash_drake, wren]
+    pose: {wren: "seen only as a reflection curved across the drake's eye, never standing in the scene herself", ash_drake: "only its eye and the scales around it in frame"}
     shot: extreme close-up of the drake's wet black eye
-    action: the drake's glossy black eye fills the frame; reflected in it, tiny, a small girl in a muddy dress with a red ribbon in her hair
+    action: the drake's glossy black eye fills the frame; across the middle of it, large enough to read clearly, is the curved reflection of the little girl from the waist up, her face, her dark straight bangs, her braid with its red ribbon and her muddy brown dress, lit by firelight
     lighting: firelight gleaming on the wet eye
     text:
       - {type: narration, text: "Until I could see my own reflection in the wet black of its eye."}
@@ -729,13 +730,13 @@ panels:
     frame: wide
     location: greywood_ravine
     characters: [ash_drake]
-    pose: {ash_drake: "collapsing on its side among the stones, legs folding"}
+    pose: {ash_drake: 'collapsing on its side among the stones, legs folding'}
     shot: wide shot of the drake falling
     action: the drake's legs fold and it comes down heavily on its side among the stones, throat dark
     lighting: dying firelight, moonlight
     text:
       - {type: sfx, text: "hhhhhhhhh", sfx: breath}
-      - {type: narration, text: "Not a scream. A long, low sigh, like a forge going out."}
+      - {type: narration, text: "Not a scream. A long, low sigh, like a forge going out.", at: [0.298, 1.003]}
 
   # ---- The heart ----
   - id: p66
@@ -867,8 +868,8 @@ panels:
     action: the little girl's eye, the ember-orange colour fading slowly back to grey-green
     lighting: moonlight
     text:
-      - {type: narration, text: "A heart for a heart, Vharoth had said. It will sleep. It will wait."}
-      - {type: narration, text: "It hadn't been awake. It had been waiting. For this. For the first heart."}
+      - {type: narration, text: "A heart for a heart, Vharoth had said. He'd wanted his old enemy back for one more fight."}
+      - {type: narration, text: "I don't think he ever meant to give me something that could eat."}
   - id: p78
     frame: full
     location: greywood_ravine
@@ -908,14 +909,14 @@ panels:
     frame: full
     location: greywood_ravine
     characters: [rusk, wren]
-    pose: {rusk: "crouching, turned to look at her", wren: "sitting with the sword across her knees"}
+    pose: {rusk: 'crouching, turned to look at her', wren: sitting with the sword across her knees}
     blocking: the old knight crouches on the left; the little girl sits on the right
     shot: medium two-shot
     action: the old knight turns his head and looks at the filthy little girl; she looks back
     lighting: grey dawn light
     text:
-      - {type: speech, speaker: rusk, text: "Behind the foreleg. Upward."}
-      - {type: speech, speaker: wren, text: "You told me."}
+      - {type: speech, speaker: rusk, text: "Behind the foreleg. Upward.", at: [0.236, 0.061]}
+      - {type: speech, speaker: wren, text: "You told me.", at: [0.773, 0.283], to: [0.775, 0.359]}
   - id: p82
     frame: full
     location: greywood_ravine
@@ -925,7 +926,7 @@ panels:
     action: the old knight rubs his tired face with his three-fingered left hand
     lighting: grey dawn light
     text:
-      - {type: speech, speaker: rusk, text: "I checked your bed. Two hours before dawn. Couldn't sleep. Had a feeling."}
+      - {type: speech, speaker: rusk, text: "Your sister knocked on my door two hours before dawn. Barefoot. Said you were gone, and she'd told nobody but me."}
       - {type: speech, speaker: rusk, text: "I've been riding round this wood since then thinking I was going to find you in pieces."}
   - id: p83
     frame: inset
@@ -941,12 +942,12 @@ panels:
     frame: full
     location: greywood_ravine
     characters: [rusk]
-    pose: {rusk: "standing, looking down at the stones"}
+    pose: {rusk: 'standing, looking down at the stones'}
     shot: medium shot
     action: the old knight looks down at a little heap of grey ash on the stones
     lighting: grey dawn light
     text:
-      - {type: speech, speaker: rusk, text: "Where's the heart?"}
+      - {type: speech, speaker: rusk, text: "Where's the heart?", at: [0.362, 0.007]}
   - id: p85
     frame: inset
     location: greywood_ravine
@@ -955,18 +956,18 @@ panels:
     action: something old and sad crosses the old knight's face, not quite fear
     lighting: grey dawn light
     text:
-      - {type: speech, speaker: rusk, text: "Right. Can you stand?"}
+      - {type: speech, speaker: rusk, text: "Right. Can you stand?", at: [0.793, 1.048]}
   - id: p86
     frame: tall
     gap: pause
     location: greywood
     characters: [rusk, wren, rusk_horse]
-    pose: {rusk_horse: "walking slowly toward the viewer", rusk: "riding the old horse, holding the little girl in front of him", wren: "asleep against his chest, wrapped in a brown wool cloak so only her face shows"}
+    pose: {rusk_horse: walking slowly toward the viewer, rusk: 'riding the old horse, holding the little girl in front of him', wren: 'asleep against his chest, wrapped in a brown wool cloak so only her face shows'}
     shot: tall shot of the horse walking through the wood toward the viewer
     action: the old knight rides home slowly through the wood with the little girl asleep against his chest, bundled in his brown cloak so only her face shows; he is singing quietly
     lighting: golden sunrise behind them through the trees
     text:
-      - {type: narration, text: "Halfway there, I fell asleep against his chest. He was singing, very quietly, with all the wrong words."}
+      - {type: narration, text: "Halfway there, I fell asleep against his chest. He was singing, very quietly, with all the wrong words.", at: [0.704, 0.011]}
 
   # ---- The fever ----
   - id: p87
@@ -975,15 +976,15 @@ panels:
     location: nursery
     characters: [wren, lady_isolde]
     props: [small_bed]
-    pose: {wren: "lying in bed propped on pillows", lady_isolde: "sitting on the edge of the bed, the back of her hand on her daughter's forehead"}
+    pose: {wren: lying in bed propped on pillows, lady_isolde: 'sitting on the edge of the bed, the back of her hand on her daughter''s forehead'}
     blocking: the lady sits on the edge of the bed on the left; the little girl lies in bed on the right
     shot: medium two-shot
     action: in the curtained nursery the lady sits on the edge of the bed with the back of her hand on her daughter's forehead
     lighting: dim daylight through drawn curtains
     text:
-      - {type: narration, text: "I had a fever for four days. That was the story, and for once the story was true."}
+      - {type: narration, text: "I had a fever for four days. That was the story, and for once the story was true.", at: [0.292, 0.026]}
       - {type: speech, speaker: lady_isolde, text: "You're very warm."}
-      - {type: speech, speaker: wren, text: "I'm all right, Mother."}
+      - {type: speech, speaker: wren, text: "I'm all right, Mother.", at: [0.695, 0.555], to: [0.764, 0.494]}
   - id: p88
     frame: inset
     overlap: 0.15
@@ -999,13 +1000,13 @@ panels:
     location: nursery
     characters: [wren, maribel]
     props: [small_bed]
-    pose: {wren: "lying on her back in bed", maribel: "lying beside her in the dark, staring at the ceiling"}
+    pose: {wren: lying on her back in bed, maribel: 'lying beside her in the dark, staring at the ceiling'}
     blocking: the little girl lies on the near side; her older sister lies on the far side
     shot: medium high-angle shot of the girls in bed
     action: the two sisters lie in bed in the dark, both awake, not looking at each other
     lighting: night, faint moonlight
     text:
-      - {type: speech, speaker: maribel, text: "Your hair smells of smoke."}
+      - {type: speech, speaker: maribel, text: "Your hair smells of smoke.", at: [0.665, 0.252]}
   - id: p90
     frame: full
     location: nursery
@@ -1017,21 +1018,22 @@ panels:
     text:
       - {type: speech, speaker: maribel, text: "I helped Nurse wash it. And there was a burn on the back of your dress."}
       - {type: speech, speaker: maribel, text: "Nurse didn't see. I put it in the rag bag."}
-      - {type: speech, speaker: offpanel, text: "Thank you."}
+      - {type: speech, speaker: offpanel, text: "Thank you. For going to him."}
   - id: p91
     frame: full
     gap: pause
     location: nursery
     characters: [wren, maribel]
     props: [small_bed]
-    pose: {maribel: "lying turned toward her sister, eyes closed", wren: "lying on her back, looking up"}
+    pose: {maribel: 'lying turned toward her sister, eyes closed', wren: 'lying on her back, looking up'}
     blocking: the older sister lies on the left; the little girl lies on the right
     shot: close two-shot on the pillow
     action: the older sister speaks with her eyes closed; the little girl looks up at the dark ceiling
     lighting: faint moonlight
     text:
-      - {type: speech, speaker: maribel, text: "I don't want to know. I just want you to come back. Every time. All right?"}
-      - {type: speech, speaker: wren, text: "All right."}
+      - {type: speech, speaker: maribel, text: "I woke up and your side was cold. I didn't know who else."}
+      - {type: speech, speaker: maribel, text: "I don't want to know. I just want you to come back. Every time. All right?", at: [0.305, 0.643]}
+      - {type: speech, speaker: wren, text: "All right.", at: [0.793, 0.73], to: [0.774, 0.659]}
 
   # ---- The credit ----
   - id: p92
@@ -1057,8 +1059,8 @@ panels:
     action: the young man claps the old knight on the shoulder, delighted with himself; the old knight keeps a perfectly straight face
     lighting: candlelight
     text:
-      - {type: speech, speaker: roderic, text: "That was my spear, then, that weakened it!"}
-      - {type: speech, speaker: rusk, text: "Very probably, my lord."}
+      - {type: speech, speaker: roderic, text: "That was my spear, then, that weakened it!", at: [0.313, -0.021], to: [0.337, 0.086]}
+      - {type: speech, speaker: rusk, text: "Very probably, my lord.", at: [0.766, 0.148], to: [0.758, 0.252]}
   - id: p94
     frame: full
     location: practice_yard
@@ -1068,8 +1070,8 @@ panels:
     action: a lean, leathery drake-hunter in a stained oilskin coat stands in the yard turning his hat in his hands, aggrieved; the lord and the old knight listen
     lighting: daylight
     text:
-      - {type: speech, speaker: hunter, text: "Somebody's had it. That's six silver of heart, my lord, from the Church buyer in town."}
-      - {type: speech, speaker: hunter, text: "Clean cut out, it was. Somebody knew what they were doing."}
+      - {type: speech, speaker: hunter, text: "Somebody's had it. That's six silver of heart, my lord, from the Church buyer in town.", at: [0.259, 0.011], to: [0.232, 0.164]}
+      - {type: speech, speaker: hunter, text: "Clean cut out, it was. Somebody knew what they were doing.", at: [0.354, 0.423], to: [0.251, 0.309]}
   - id: p95
     frame: inset
     overlap: 0.15
@@ -1107,24 +1109,24 @@ panels:
     frame: full
     location: nursery
     characters: [rusk]
-    pose: {rusk: "standing at the foot of the bed, hands behind his back"}
+    pose: {rusk: 'standing at the foot of the bed, hands behind his back'}
     shot: medium shot
     action: the old knight stands with his hands behind his back, stern and kind
     lighting: soft daylight
     text:
-      - {type: speech, speaker: rusk, text: "When you go again, and you'll go again, my lady, don't tell me you won't. You tell me first."}
-      - {type: speech, speaker: offpanel, text: "Yes, Master Rusk."}
-      - {type: speech, speaker: rusk, text: "I'll not stop you. But I'll be there, or I'll be near enough."}
+      - {type: speech, speaker: rusk, text: "When you go again, and you'll go again, my lady, don't tell me you won't. You tell me first.", at: [0.289, 0.247], to: [0.452, 0.139]}
+      - {type: speech, speaker: offpanel, text: "Yes, Master Rusk.", at: [0.287, 0.567]}
+      - {type: speech, speaker: rusk, text: "I'll not stop you. But I'll be there, or I'll be near enough.", at: [0.662, 0.712]}
   - id: p99
     frame: full
     location: nursery
     characters: [rusk]
-    pose: {rusk: "stopped in the open doorway, looking back over his shoulder"}
+    pose: {rusk: 'stopped in the open doorway, looking back over his shoulder'}
     shot: medium shot at the door
     action: the old knight pauses in the doorway and looks back with a slight, crooked smile
     lighting: soft daylight
     text:
-      - {type: speech, speaker: rusk, text: "And you'll let me keep the credit. Old Mags has never kissed me before. I find I'm enjoying it."}
+      - {type: speech, speaker: rusk, text: "And you'll let me keep the credit. Old Mags has never kissed me before. I find I'm enjoying it.", at: [0.308, 0.274], to: [0.543, 0.174]}
   - id: p100
     frame: inset
     overlap: 0.15
