@@ -1,4 +1,4 @@
-# How mana looks (PROPOSAL, not canon until Bennet approves)
+# How mana looks (accepted by Bennet, 2026-11-08)
 
 The visual grammar of power, so every fight draws it the same way. The rule underneath it all:
 **colour says whose power it is, the amount of light says the stage, and the direction says what it's
@@ -39,8 +39,8 @@ like, so a reader can read a fighter's rank.
 - Human fighters at full effort: a pale glint in the eyes, nothing more.
 - Wren: her eyes go ember only when she draws hard on draconic power (the established tell). Kept rare, so it stays frightening, and so it can give her away.
 
-## Questions for Bennet
+## Open questions
 
-1. Church mana as white-gold, separate from ordinary white? It's useful at the Sun Altar and with Halden, but it means one more rule.
+1. ~~Church mana as white-gold?~~ **Decided: yes, white-gold for the Church** (Bennet, 2026-11-08).
 2. Should Wren ever show *white* mana: when she fights "as Ash", or channels purely as Cassian taught? A single white panel late in the story could be a strong beat ("the old light").
 3. Anything here that clashes with how you picture her fighting?

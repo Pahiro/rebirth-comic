@@ -22,6 +22,8 @@ of tool and a new burden, not just a bigger number.
 
 ## The seven stages: what each one can do
 
+What each stage *looks* like (colour per source, light per stage) is in `mana-visuals.md`.
+
 Use this table to keep fights consistent.
 
 | Stage | What it means | What it can do | Who's there |

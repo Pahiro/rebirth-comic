@@ -611,9 +611,9 @@ panels:
     frame: tall
     location: greywood_ravine
     characters: [ash_drake]
-    pose: {ash_drake: "surging up out of the stones toward the viewer, mouth open"}
-    shot: tall low-angle shot, the drake rushing at the camera
-    action: the drake surges up out of the stones and charges down the ravine straight at the viewer, stones flying, mouth open, its throat lit up like a forge
+    pose: {ash_drake: "charging straight at the viewer, head low and thrust forward, mouth open, forelegs mid-stride"}
+    shot: worm's-eye view from among the stones in its path, camera at ground level, the whole frame tilted about 15 degrees; the drake's open jaws huge in the foreground and its body sharply foreshortened behind them
+    action: the drake charges down the ravine straight at the viewer; stones, pebbles and black water spray outward to both sides of it like a bow wave, its claws ploughing the streambed; its throat blazes like a forge and lights the flying stones orange from below; the background trees streaked with directional motion blur while its teeth and eyes stay razor sharp
     lighting: night, the blazing red-orange glow of its throat
     text:
       - {type: sfx, text: "KRRSSHH", sfx: impact}
@@ -624,8 +624,8 @@ panels:
     characters: [wren, ash_drake]
     pose: {wren: "leaping up the side of the bank on the left", ash_drake: "turning after her, head swinging"}
     blocking: the little girl leaps up the bank on the left; the drake turns after her from the right
-    shot: medium-wide action shot
-    action: the little girl springs up the side of the left bank as the drake swings its head round after her
+    shot: high-angle shot from the top of the left bank looking down into the ravine, the little girl close in the foreground and the drake below her
+    action: the little girl springs up the steep side of the left bank toward the viewer, her body one long diagonal from her back foot to her reaching hand, the sword trailing low in her other hand, her braid and skirt streaming back, dry earth and roots crumbling away under her boots; below her the drake swings its head round after her, its throat swelling bright, its mouth just opening to spit, the instant before it does
     lighting: moonlight and the glow of its throat
     text:
       - {type: narration, text: "I went left, up the side of the bank, and it turned with me, and spat."}
@@ -709,8 +709,8 @@ panels:
     characters: [wren, ash_drake]
     pose: {ash_drake: "rearing its head up to bite, its weight rising onto its forelegs", wren: "darting in low beneath its throat"}
     blocking: the drake towers over the frame from the left, rearing; the little girl ducks in low under its chest on the right
-    shot: low-angle shot from the ground
-    action: the drake lifts its head to bring its jaws down; its weight comes up onto its forelegs and a gap opens behind its left foreleg; the little girl darts in under its throat
+    shot: worm's-eye view from the stones beneath the drake, looking up past the little girl at its towering chest and throat, heavily foreshortened, its forelegs rising like pillars on either side of the frame
+    action: the drake rears its head up to bring its jaws down, its weight rising onto its forelegs, and a gap opens behind its left foreleg, lit by the firelight; its head alone is bigger than she is; the little girl sprints in low beneath its throat, her body a low diagonal nearly parallel to the ground, the sword drawn back along her side with its point trailing behind her, pebbles kicking up from her heels, the instant before she strikes
     lighting: firelight
     text:
       - {type: narration, text: "And the gap behind the left foreleg opened like a door."}
@@ -810,8 +810,8 @@ panels:
     location: greywood_ravine
     characters: [wren]
     pose: {wren: "on her hands and knees on the stones, head down, body rigid"}
-    shot: tall shot from above
-    action: the little girl is on her hands and knees on the stones, rigid with agony, cracks of ember-orange light glowing along the lines of her arms and legs through her skin and clothes
+    shot: tall bird's-eye shot looking straight down on her from above
+    action: the little girl is on her hands and knees on the stones, rigid with agony, head down so her face is hidden; jagged lines of ember-orange light with white-hot cores burn along the channels of her arms and legs through her skin and clothes; around her, grey ash and orange sparks are drawn inward off the stones in a slow spiral toward her body; the pale stones under her hands are cracked in a ring around her; her hair lifts as if in a hot wind; the ember light inside her is the only light, colouring the stones around her orange and leaving the rest of the ravine black
     lighting: dark, the ember light inside her
     text:
       - {type: narration, text: "Every breakthrough tears the channels and rebuilds them. I'd done it six times in my first life."}
