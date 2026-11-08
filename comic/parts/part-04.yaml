@@ -648,9 +648,9 @@ panels:
     location: practice_yard
     characters: [wren]
     props: [oak_sword]
-    pose: {wren: "saluting: the hilt of the oak practice sword raised to her lips, the blade touching her brow"}
-    shot: close-up of the little girl
-    action: the little girl copies the salute exactly, the oak sword's hilt at her lips and its blade at her brow, eyes open and serious
+    pose: {wren: "saluting: the hilt of the oak practice sword held in both small fists at her lips, the flat of the blade against her brow, the long blade running straight up past the top of her head"}
+    shot: medium close-up of the little girl from the chest up, the sword's blade running up out of the top of the frame
+    action: the little girl copies the salute exactly, both fists round the oak sword's hilt at her lips and its blade at her brow, eyes open and serious; the practice sword is longer than her whole arm, a real boy's sword in her small hands, and its blade carries on up out of the top of the frame
     lighting: grey light
     text: []
   - id: p57
@@ -684,10 +684,10 @@ panels:
     location: practice_yard
     characters: [rusk, wren]
     props: [rusk_waster, oak_sword]
-    pose: {rusk: "extended in the thrust", wren: "turning her shoulder and stepping inside the thrust"}
+    pose: {rusk: "extended in the thrust", wren: "turning her shoulder and stepping inside the thrust, her oak practice sword held low in both fists, its long blade, longer than her whole arm, angled down and back past her hip"}
     blocking: the knight's wooden blade slides past the girl's ribs as she steps inside his reach
     shot: dynamic close medium shot, motion
-    action: in a blur the little girl turns her shoulder so the wooden blade slides past her ribs and steps right inside the big man's reach
+    action: in a blur the little girl turns her shoulder so the wooden blade slides past her ribs and steps right inside the big man's reach; her own practice sword is a full boy's sword, nearly as long as his, held in both her small fists, never a short dagger
     lighting: grey daylight, motion streaks
     text:
       - {type: narration, text: "I didn't decide to do anything. My body did it.", pos: top-left}

@@ -322,8 +322,8 @@ panels:
     pose: {cassian: 'standing upright with his back pressed against the white stone pillar, both arms raised straight up above his head, the wrists crossed and locked together in one pale grey manacle chained to an iron ring set high in the pillar; his bare feet on the platform floor inside the pyre, a solid ring of upright banded logs that rises exactly to his hips and hides his legs completely, so only his body from the hips up shows above the wood'}
     positions: {luminant_crane: [50, 41.5], cassian: pillar, king_osric: dais, halden: [52.5, 58]}
     camera: {at: [41, 40], look_at: [52, 48], lens: wide, height: eye}
-    blocking: the Luminant at the front edge of the platform in the foreground with his arms raised; behind him the chained man at the pillar; beyond that, on the canopied dais, the king sits and Halden stands beside the king's chair
-    shot: medium-wide shot from the side
+    blocking: the Luminant at the front edge of the platform in the foreground with his arms raised; behind him the chained man at the pillar; beyond that, on the canopied dais, the king sits and Halden stands beside the king's chair. The platform stands at the top of a hundred steep white steps; past its edge the steps drop away out of sight, and the crowd is a long way down and a long way off, a distant sea of heads filling the square far below, never small people standing right at his feet
+    shot: medium-wide shot from the side at platform height, the camera on the platform with the four of them, the distant crowd only in the lower background
     action: the High Luminant addresses the crowd with raised arms, his white robes blinding in the dawn; on the dais behind, the king watches and Halden stands in a new white-and-gold cloak
     lighting: low dawn sun striking the white robes
     text:
@@ -763,7 +763,7 @@ panels:
     action: total darkness with one tiny burning red point of light in the centre
     lighting: pitch black, a single red ember
     text:
-      - {type: speech, speaker: offpanel, style: dragon, text: "Not yet, little king.", pos: mid}
+      - {type: speech, speaker: offpanel, style: dragon, text: "Not yet, little king.", at: [0.504, 0.583]}
   - id: p61
     frame: bleed
     scene_break: true
