@@ -325,8 +325,8 @@ panels:
     action: the High Luminant addresses the crowd with both arms raised, his white robes blinding in the dawn
     lighting: low dawn sun striking the white robes
     text:
-      - {type: shout, speaker: luminant_crane, text: "Citizens of Solmere!", pos: top-left, to: [0.513, 0.226]}
-      - {type: speech, speaker: luminant_crane, text: "For twelve years we asked how one man could do what armies could not.", to: [0.511, 0.401], at: [0.324, 0.502]}
+      - {type: shout, speaker: luminant_crane, text: "Citizens of Solmere!", pos: top-left, to: [0.487, 0.531]}
+      - {type: speech, speaker: luminant_crane, text: "For twelve years we asked how one man could do what armies could not.", to: [0.574, 0.516], at: [0.711, 0.226]}
   - id: p28
     frame: full
     location: sun_altar
