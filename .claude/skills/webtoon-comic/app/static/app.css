@@ -89,6 +89,8 @@ main { flex: 1; min-height: 0; }
 .ver button { font-size: 10px; padding: 1px 5px; margin-top: 2px; width: 100%; }
 
 /* sheets */
+.sheet-tools { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; }
+#sheet-search { flex: 1 1 260px; max-width: 460px; padding: 6px 10px; border-radius: 8px; border: 1px solid var(--line); background: var(--panel); color: inherit; font: inherit; font-size: 13px; }
 .sheet-filter { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; cursor: pointer; user-select: none; }
 #tab-sheets { flex-direction: column; overflow-y: auto; padding: 0 18px 30px; }
 .tab-head p { color: var(--muted); max-width: 760px; }

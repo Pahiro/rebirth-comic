@@ -573,10 +573,31 @@ function drawSheets() {
     try { box.checked = localStorage.getItem('sheetsUnapproved') === '1'; } catch {}
     box.onchange = () => { try { localStorage.setItem('sheetsUnapproved', box.checked ? '1' : '0'); } catch {} drawSheets(); };
   }
+  const search = $('#sheet-search');
+  if (!search.dataset.wired) {
+    search.dataset.wired = 1;
+    search.oninput = () => drawSheets();
+    search.onkeydown = e => { if (e.key === 'Escape') { search.value = ''; drawSheets(); search.blur(); } };
+    // '/' jumps to the filter while the Sheets tab is open (not while typing in another field)
+    document.addEventListener('keydown', e => {
+      if (e.key !== '/' || e.ctrlKey || e.metaKey || e.altKey) return;
+      if ($('#tab-sheets').offsetParent === null) return;   // Sheets tab hidden
+      if (/^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement?.tagName) || document.activeElement?.isContentEditable) return;
+      e.preventDefault(); search.focus(); search.select();
+    });
+  }
+  // every word must match somewhere: key, "v3", request id/state, first panel, or the look description
+  const words = search.value.toLowerCase().split(/\s+/).filter(Boolean);
+  const hay = s => [s.key, s.key.replace(/^(loc|prop):/, ''), `v${s.version}`, s.request?.id, s.request?.state,
+    s.first_needed, s.approved && s.instinct ? 'approved' : 'unapproved', lookText(s.look)].join(' ').toLowerCase().replace(/_/g, ' ') + ' ' + s.key.toLowerCase();
+  const match = s => words.every(w => hay(s).includes(w.replace(/_/g, ' ')) || hay(s).includes(w));
   const open = S.data.sheets.filter(s => !(s.approved && s.instinct));
-  const shown = box.checked ? open : S.data.sheets;
-  $('#sheet-count').textContent = `(${open.length} of ${S.data.sheets.length})`;
+  const shown = (box.checked ? open : S.data.sheets).filter(match);
+  $('#sheet-count').textContent = words.length
+    ? `(${shown.length} match${shown.length === 1 ? '' : 'es'}; ${open.length} of ${S.data.sheets.length} not approved)`
+    : `(${open.length} of ${S.data.sheets.length})`;
   if (box.checked && !open.length) { $('#sheet-grid').replaceChildren(h('p', { class: 'hint' }, 'Every sheet is approved.')); return; }
+  if (!shown.length) { $('#sheet-grid').replaceChildren(h('p', { class: 'hint' }, `No sheet matches "${search.value}".`)); return; }
   for (const s of shown) groups[s.key.startsWith('loc:') ? 'Places' : s.key.startsWith('prop:') ? 'Objects' : 'Characters'].push(s);
   $('#sheet-grid').replaceChildren(...Object.entries(groups).filter(([, v]) => v.length).map(([name, list]) =>
     h('div', { class: 'sheet-group' }, h('h2', {}, name), h('div', { class: 'sheet-row' }, list.map(sheetCard)))));

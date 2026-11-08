@@ -49,7 +49,10 @@
   <section id="tab-sheets" class="tab">
     <div class="tab-head">
       <p>Reference sheets the panels are drawn from. Approve a sheet once it's right; panels are only sent to Instinct with sheets Instinct drew.</p>
-      <label class="sheet-filter"><input type="checkbox" id="sheet-unapproved"> Only not approved <span id="sheet-count" class="hint"></span></label>
+      <div class="sheet-tools">
+        <input type="search" id="sheet-search" placeholder="Filter sheets: name, version, request, description…  ( / )" autocomplete="off" spellcheck="false">
+        <label class="sheet-filter"><input type="checkbox" id="sheet-unapproved"> Only not approved <span id="sheet-count" class="hint"></span></label>
+      </div>
     </div>
     <div id="sheet-grid"></div>
   </section>
