@@ -1046,14 +1046,14 @@ panels:
     location: great_hall
     characters: [rusk, old_mags]
     extras: the household servants raising mugs, a cook holding a pie
-    pose: {rusk: "sitting stiffly at the long table, very red in the face", old_mags: "leaning over to kiss his cheek"}
+    pose: {rusk: 'sitting stiffly at the long table, very red in the face', old_mags: leaning over to kiss his cheek}
     blocking: the old knight sits at the table in the middle; the old woman leans in from the right to kiss his cheek
     shot: wide shot of the hall
     action: the household crowds the hall raising their mugs to the old knight, who sits very red in the face as a short round old laundress kisses him on the cheek; a cook holds up a pie
     lighting: warm evening candlelight
     text:
       - {type: narration, text: "By then the story had been settled, mostly by Master Rusk. An old man's lucky thrust."}
-      - {type: sfx, text: "HUZZAH!"}
+      - {type: sfx, text: "HUZZAH!", at: [0.637, 0.285]}
   - id: p93
     frame: full
     location: great_hall
