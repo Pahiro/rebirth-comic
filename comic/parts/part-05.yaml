@@ -36,7 +36,7 @@ panels:
     action: the little girl looks out east through the old window glass with a still, unchildlike expression
     lighting: white daylight on her face
     text:
-      - {type: narration, text: "I had spent twelve of them watching what came out of the Cinderlands when the ridges burned."}
+      - {type: narration, text: "I had spent twelve of them watching what came out of the Cinderlands when the ridges burned.", pos: auto}
   - id: p04
     frame: tall
     gap: pause
@@ -67,7 +67,7 @@ panels:
     action: in a dusty, poor farmyard, a farmer and two farmhands stand looking at the split wooden door of a low thatched byre; the door hangs open on one hinge
     lighting: hazy white daylight
     text:
-      - {type: narration, text: "The first sheep went from the Coles' fold at Ditchend, three miles from the house. Then two more. Then a calf."}
+      - {type: narration, text: "The first sheep went from the Coles' fold at Ditchend, three miles from the house. Then two more. Then a calf.", wrap: 0.379, at: [0.723, 0.056]}
   - id: p07
     frame: inset
     overlap: 0.15
@@ -121,10 +121,10 @@ panels:
     frame: wide
     scene_break: true
     location: great_hall
-    characters: [lord_edric, lady_isolde, roderic, maribel, wren]
-    blocking: the lord sits at the head of the long table on the left; the lady sits beside him; the young man sits halfway down the right side; the two girls sit at the far end on the right
-    shot: wide shot down the long dinner table
-    action: the family at dinner at the long oak table by candlelight; the lord at the head of the table frowns as if reading a bill
+    characters: [lord_edric, lady_isolde]
+    blocking: the lord sits at the head of the long table on the left; the lady sits at his right hand on the right
+    shot: wide shot of the head of the long dinner table, the near end of the table out of frame
+    action: dinner at the long oak table by candlelight; the lord at the head of the table frowns as if reading a bill while the lady beside him eats quietly
     lighting: warm candlelight, dark hall behind
     text:
       - {type: speech, speaker: lord_edric, text: "A drake. In the Eastmarch. In my woods."}

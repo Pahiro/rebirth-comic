@@ -1,5 +1,5 @@
 {
- "next": 640,
+ "next": 641,
  "requests": {
   "r-0001": {
    "kind": "sheet",
@@ -5117,18 +5117,31 @@
    "kind": "panel",
    "key": "p08",
    "target": "panels/05-p08.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0637_p08.png",
+   "fresh": true,
+   "bytes": 2633942
   },
   "r-0638": {
    "kind": "panel",
    "key": "p11",
    "target": "panels/05-p11.png",
-   "state": "requested"
+   "state": "failed",
+   "reason": "r-0638 (panel p11, wide, great hall with lord_edric-v1, lady_isolde-v2, roderic-v2, maribel-v9, wren-v9, loc-great_hall-v1): generation failed with network/daemon timeouts on 2 attempts under this request id (identical prompt to earlier r-0544, which failed 8 attempts the same way). Infrastructure failure, not a refusal; no result produced.\n"
   },
   "r-0639": {
    "kind": "panel",
    "key": "p31",
    "target": "panels/05-p31.png",
+   "state": "received",
+   "file": "r-0639_p31.png",
+   "fresh": true,
+   "bytes": 3106961
+  },
+  "r-0640": {
+   "kind": "panel",
+   "key": "p11",
+   "target": "panels/05-p11.png",
    "state": "requested"
   }
  }
