@@ -85,7 +85,7 @@ BALLOON_STYLES = {
     # Wren when draconic power cracks through her voice (rare; set per line with style: ember). Still her own
     # pale balloon, so it reads as HER, but the edge is scorched paper, the rim smoulders and the paper browns
     # toward the edge. A shout cracks into teeth; a shout or ornate: true throws sparks.
-    "ember":    {"edge": "charred", "shout_edge": "jagged", "fill": (196, 146, 98, 255), "fill_hi": (255, 251, 242, 255),
+    "ember":    {"edge": "charred", "shout_edge": "jagged", "fill": (240, 226, 206, 255), "fill_hi": (252, 248, 240, 255),
                  "border": (46, 24, 14, 255), "text": INK, "glow": (255, 104, 24, 170), "border_w": 0.9,
                  "ornament": "sparks", "orn": (255, 128, 32, 255), "orn2": (255, 232, 170, 255)},
     # The other Elder dragons, drawn to sit in a dark painted manhwa: near-black balloons with a hand-inked
