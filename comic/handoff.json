@@ -1,5 +1,5 @@
 {
- "next": 690,
+ "next": 693,
  "requests": {
   "r-0001": {
    "kind": "sheet",
@@ -5404,36 +5404,66 @@
    "kind": "panel",
    "key": "p27",
    "target": "panels/02-p27.png",
-   "state": "requested"
+   "state": "failed",
+   "reason": "Generation failed: image generation service timed out on every attempt (daemon response timeout), across 4 spaced attempts between 17:38 and 18:02 SAST on 2026-11-08. Prompt was used verbatim with the listed references; no content refusal occurred. Other requests in the same batch succeeded during the same window, so the cause is undetermined.\n"
   },
   "r-0685": {
    "kind": "panel",
    "key": "p35",
    "target": "panels/02-p35.png",
-   "state": "requested"
+   "state": "failed",
+   "reason": "Generation failed: image generation service timed out on every attempt (daemon response timeout), across 4 spaced attempts between 17:38 and 18:02 SAST on 2026-11-08. Prompt was used verbatim with the listed references; no content refusal occurred. Other requests in the same batch succeeded during the same window, so the cause is undetermined.\n"
   },
   "r-0686": {
    "kind": "panel",
    "key": "p36",
    "target": "panels/02-p36.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0686_p36.png",
+   "fresh": true,
+   "bytes": 3000345
   },
   "r-0687": {
    "kind": "panel",
    "key": "p49",
    "target": "panels/02-p49.png",
-   "state": "requested"
+   "state": "failed",
+   "reason": "Generation failed: image generation service timed out on every attempt (daemon response timeout), across 4 spaced attempts between 17:38 and 18:02 SAST on 2026-11-08. Prompt was used verbatim with the listed references; no content refusal occurred. Other requests in the same batch succeeded during the same window, so the cause is undetermined.\n"
   },
   "r-0688": {
    "kind": "panel",
    "key": "p55",
    "target": "panels/02-p55.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0688_p55.png",
+   "fresh": true,
+   "bytes": 2193382
   },
   "r-0689": {
    "kind": "panel",
    "key": "p58",
    "target": "panels/02-p58.png",
+   "state": "received",
+   "file": "r-0689_p58.png",
+   "fresh": true,
+   "bytes": 2917330
+  },
+  "r-0690": {
+   "kind": "panel",
+   "key": "p27",
+   "target": "panels/02-p27.png",
+   "state": "requested"
+  },
+  "r-0691": {
+   "kind": "panel",
+   "key": "p35",
+   "target": "panels/02-p35.png",
+   "state": "requested"
+  },
+  "r-0692": {
+   "kind": "panel",
+   "key": "p49",
+   "target": "panels/02-p49.png",
    "state": "requested"
   }
  }

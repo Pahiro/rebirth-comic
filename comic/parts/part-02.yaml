@@ -317,14 +317,12 @@ panels:
   - id: p27
     frame: full
     location: sun_altar
-    props: [pyre]
-    characters: [luminant_crane, cassian]
-    pose: {cassian: 'standing upright with his back pressed against the white stone pillar, both arms raised straight up above his head, the wrists crossed and locked together in one pale grey manacle chained to an iron ring set high in the pillar; standing in the pyre: a low, untidy heap of brushwood bundles and split logs piled round the base of the pillar exactly up to his knees, so his bare feet and shins are buried in the wood and his legs show from the knees up'}
-    positions: {luminant_crane: [50, 41.5], cassian: pillar}
-    camera: {at: [41, 40], look_at: [52, 48], lens: wide, height: eye}
-    blocking: the Luminant at the front edge of the platform in the foreground with his arms raised; behind him the chained man at the pillar; beyond that, the canopied dais in the background. The platform stands at the top of a hundred steep white steps; past its edge the steps drop away out of sight, and the crowd is a long way down and a long way off, a distant sea of heads filling the square far below, never small people standing right at his feet
-    shot: medium-wide shot from the side at platform height, the camera on the platform with the two of them, the distant crowd only in the lower background
-    action: the High Luminant addresses the crowd with raised arms, his white robes blinding in the dawn
+    characters: [luminant_crane]
+    positions: {luminant_crane: [50, 41.5]}
+    camera: {at: [40, 40], look_at: [55, 37], lens: normal, height: eye}
+    blocking: the Luminant alone at the front edge of the platform, seen from the side, arms raised to the crowd; past the edge the hundred steep white steps drop away out of sight, and the crowd is a long way down and a long way off, a distant sea of heads filling the square far below, never small people standing right at his feet
+    shot: medium shot from the side at platform height, the Luminant from the knees up filling the left half, the distant crowd far below in the background
+    action: the High Luminant addresses the crowd with both arms raised, his white robes blinding in the dawn
     lighting: low dawn sun striking the white robes
     text:
       - {type: shout, speaker: luminant_crane, text: "Citizens of Solmere!", pos: top-left, to: [0.513, 0.226]}
@@ -431,7 +429,7 @@ panels:
     camera: {at: pillar_left, look_at: pillar, lens: tele, height: eye}
     shot: close-up
     beat: aftermath
-    action: 'Cassian''s head is snapped to the side against the white pillar, a thrown stone glancing off his cheek and falling away past him; his chained arms above him'
+    action: 'a split second after a thrown stone struck him: Cassian''s head turned hard to the side against the white pillar, eyes squeezed shut, a fresh red graze on his cheekbone; his chained arms above him; no stone in the picture'
     lighting: cold dawn light
     text:
       - {type: sfx, text: "THOK", pos: top-right, angle: 8}
