@@ -132,13 +132,13 @@ panels:
     frame: full
     location: great_hall
     characters: [roderic]
-    pose: {roderic: "lounging in his chair at the table, touching his thin moustache with two fingers"}
+    pose: {roderic: 'lounging in his chair at the table, touching his thin moustache with two fingers'}
     shot: medium shot across the table
     action: the young man lounges at the table, smiling, touching his thin new moustache
     lighting: warm candlelight
     text:
-      - {type: speech, speaker: roderic, text: "Ditchend's not your woods, uncle. It's mine, eventually."}
-      - {type: narration, text: "He was eighteen now, and had grown a moustache that he touched when he thought nobody was looking."}
+      - {type: speech, speaker: roderic, text: "Ditchend's not your woods, uncle. It's mine, eventually.", at: [0.727, 0.066], to: [0.595, 0.209]}
+      - {type: narration, text: "He was eighteen now, and had grown a moustache that he touched when he thought nobody was looking.", pos: auto}
   - id: p13
     frame: full
     location: great_hall
