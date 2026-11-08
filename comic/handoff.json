@@ -1,5 +1,5 @@
 {
- "next": 652,
+ "next": 656,
  "requests": {
   "r-0001": {
    "kind": "sheet",
@@ -5094,31 +5094,62 @@
    "target": "panels/01-p04.png",
    "state": "received",
    "file": "r-0647_p04.png",
-   "fresh": true,
    "bytes": 3288911
   },
   "r-0648": {
    "kind": "sheet",
    "key": "cassian",
    "target": "refsheets/cassian-v7.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0648_cassian-v7.png",
+   "bytes": 2550213
   },
   "r-0649": {
    "kind": "sheet",
    "key": "cassian",
    "target": "refsheets/cassian-v8.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0649_cassian-v8.png",
+   "bytes": 2414651
   },
   "r-0650": {
    "kind": "panel",
    "key": "p56",
    "target": "panels/04-p56.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0650_p56.png",
+   "bytes": 2600590
   },
   "r-0651": {
    "kind": "panel",
    "key": "p59",
    "target": "panels/04-p59.png",
+   "state": "received",
+   "file": "r-0651_p59.png",
+   "bytes": 2716279
+  },
+  "r-0652": {
+   "kind": "sheet",
+   "key": "prop:pyre",
+   "target": "refsheets/prop-pyre-v2.png",
+   "state": "requested"
+  },
+  "r-0653": {
+   "kind": "sheet",
+   "key": "loc:sun_altar",
+   "target": "refsheets/loc-sun_altar-v3.png",
+   "state": "requested"
+  },
+  "r-0654": {
+   "kind": "sheet",
+   "key": "cassian",
+   "target": "refsheets/cassian-v7.png",
+   "state": "requested"
+  },
+  "r-0655": {
+   "kind": "sheet",
+   "key": "cassian",
+   "target": "refsheets/cassian-v8.png",
    "state": "requested"
   }
  }

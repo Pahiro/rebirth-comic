@@ -146,7 +146,7 @@ cassian:
     mark: a palm-sized scar shaped like a single dragon scale on the skin over his
       heart, the deep red-orange colour of a banked coal, glowing faintly
 - version: 7
-  look_hash: 14884f510e
+  look_hash: b7b510f874
   first_needed: 2/p24
   image: refsheets/cassian-v7.png
   approved: false
@@ -166,8 +166,8 @@ cassian:
     bound: 'chained upright at the white stone pillar inside the pyre: his back pressed
       against the pillar, both arms raised straight above his head, the wrists crossed
       and locked in one pale grey salt-crusted manacle chained to an iron ring in
-      the pillar; the ring of upright logs comes exactly to his hips and hides his
-      legs'
+      the pillar; his bare feet and shins are buried in the heaped brushwood and split
+      logs of the pyre, which come exactly to his knees'
     injury: a bruised, swollen face and a split lower lip from his arrest; raw red
       chafing at both wrists
     sheet_layout: 'A staging reference sheet on a plain light-grey background, no
@@ -178,15 +178,15 @@ cassian:
       pillar about 60 cm thick that rises out of the top of the frame; both arms raised
       straight up above his head, the wrists crossed and locked together in one pale
       grey salt-crusted iron manacle, chained short to an iron ring set in the pillar
-      just above his hands. Around the base of the pillar stands the pyre: a hollow
-      ring about 2 m across of rough split logs standing upright on end, packed tight
-      with no gaps, the tops cut level exactly at his hips, bound by exactly two dark
-      iron hoops; the pillar is at its exact centre and the logs are a short step
-      from his body on every side, so he shows from the hips up and his legs are hidden
-      inside the ring. The pillar, chain and logs are drawn the same in all three
-      views'
+      just above his hands. He is a tall man, 190 cm, with long legs in normal proportion.
+      Around the base of the pillar is the pyre: a low, untidy, round heap about 3
+      m across of brushwood bundles and rough split logs lying every which way, highest
+      against the pillar where it comes exactly to his knees and sloping down to the
+      floor at its edges; never a ring, drum or barrel, no iron hoops, no straight
+      sides. His feet and shins are buried in the wood; his whole body from the knees
+      up shows. The pillar, chain and wood are drawn the same in all three views'
 - version: 8
-  look_hash: 00d25a50d2
+  look_hash: f4d32bbca7
   first_needed: 2/p29
   image: refsheets/cassian-v8.png
   approved: false
@@ -206,8 +206,8 @@ cassian:
     bound: 'chained upright at the white stone pillar inside the pyre: his back pressed
       against the pillar, both arms raised straight above his head, the wrists crossed
       and locked in one pale grey salt-crusted manacle chained to an iron ring in
-      the pillar; the ring of upright logs comes exactly to his hips and hides his
-      legs'
+      the pillar; his bare feet and shins are buried in the heaped brushwood and split
+      logs of the pyre, which come exactly to his knees'
     injury: a bruised, swollen face and a split lower lip from his arrest; raw red
       chafing at both wrists
     mark: a palm-sized scar shaped like a single dragon scale on the skin over his
@@ -220,13 +220,13 @@ cassian:
       pillar about 60 cm thick that rises out of the top of the frame; both arms raised
       straight up above his head, the wrists crossed and locked together in one pale
       grey salt-crusted iron manacle, chained short to an iron ring set in the pillar
-      just above his hands. Around the base of the pillar stands the pyre: a hollow
-      ring about 2 m across of rough split logs standing upright on end, packed tight
-      with no gaps, the tops cut level exactly at his hips, bound by exactly two dark
-      iron hoops; the pillar is at its exact centre and the logs are a short step
-      from his body on every side, so he shows from the hips up and his legs are hidden
-      inside the ring. The pillar, chain and logs are drawn the same in all three
-      views'
+      just above his hands. He is a tall man, 190 cm, with long legs in normal proportion.
+      Around the base of the pillar is the pyre: a low, untidy, round heap about 3
+      m across of brushwood bundles and rough split logs lying every which way, highest
+      against the pillar where it comes exactly to his knees and sloping down to the
+      floor at its edges; never a ring, drum or barrel, no iron hoops, no straight
+      sides. His feet and shins are buried in the wood; his whole body from the knees
+      up shows. The pillar, chain and wood are drawn the same in all three views'
 prop:cassian_sword:
 - version: 1
   look_hash: f784af471f
@@ -510,6 +510,24 @@ loc:sun_altar:
       the condemned man stands; the canopied dais stands at the platform''s north
       edge facing the pillar; the crowd fills the square all around the base of the
       steps'
+- version: 3
+  look_hash: d3ddc6edd8
+  first_needed: 2/p24
+  image: refsheets/loc-sun_altar-v3.png
+  approved: false
+  look:
+    place: a huge city square paved in pale stone, packed with thousands of people;
+      in its centre a tall round platform of white stone at the top of a hundred white
+      steps; a single white stone pillar stands at the centre of the platform; on
+      the platform's far side a canopied wooden dais of white and gold; tall white-and-gold
+      buildings with gold domes surround the square
+    layout: 'the hundred steps rise on all sides to the round white platform; the
+      white pillar stands exactly in the centre of the platform, with the pyre heaped
+      round its base: a low, untidy round heap of brushwood bundles and split logs
+      about 3 m across, knee-high on a grown man against the pillar and spilling outward
+      at its edges, never a ring, drum or barrel; the canopied dais stands at the
+      platform''s north edge facing the pillar; the crowd fills the square all around
+      the base of the steps'
 prop:pyre:
 - version: 1
   look_hash: 5792d40320
@@ -531,6 +549,24 @@ prop:pyre:
       every view, with its back against the pillar, and the top of the logs is exactly
       at its hips. Never a cone, never leaning logs, never horizontal stacked logs,
       never a loose heap, never a solid drum filled to the pillar'
+- version: 2
+  look_hash: 613ef1da82
+  first_needed: 2/p24
+  image: refsheets/prop-pyre-v2.png
+  approved: false
+  look:
+    object: 'a pyre heaped round the base of a tall white stone pillar: bundles of
+      dry brushwood and bound faggots of sticks mixed with rough split logs lying
+      every which way, piled in a low, untidy, round heap about 3 m across. It is
+      a sloping pile, highest against the pillar, where it comes exactly to a grown
+      man''s knees, and spilling outward onto the platform floor at its edges. It
+      is never a wall, a ring, a drum or a barrel: no iron hoops, no straight sides,
+      no logs standing on end in a row. Dark bark, pale split ends, twigs, splashes
+      of black pitch. For scale, a plain featureless light-grey wooden artist''s mannequin
+      of a tall man stands with its back against the pillar in every view, its feet
+      and shins buried in the wood and the top of the heap exactly at its knees. Never
+      a cone, never leaning logs, never horizontal stacked logs, never a loose heap,
+      never a solid drum filled to the pillar'
 lady_isolde:
 - version: 1
   look_hash: aa2a3f3c7d
