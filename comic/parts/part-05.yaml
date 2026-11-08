@@ -87,11 +87,11 @@ panels:
     location: nursery
     characters: [wren, maribel]
     props: [small_bed]
-    pose: {wren: "lying on her back in bed with her eyes wide open, one hand pressed flat on her breastbone", maribel: "asleep on her side beside her, curled up"}
-    blocking: the little girl lies awake on the near side of the bed; her older sister sleeps curled on the far side
-    shot: tall high-angle shot looking down at the bed
-    action: two sisters share a small bed in the dark nursery; the older sister sleeps; the little girl lies wide awake, staring at the ceiling, a faint red-orange glow showing through the nightdress under her hand on her chest
-    lighting: dark night, moonlight from the window, a faint ember glow under the little girl's hand
+    pose: {wren: "sitting up in bed under the blankets, hugging her knees, eyes wide open", maribel: "fast asleep, curled up under the blankets with only her head on the pillow"}
+    blocking: the little girl sits up awake on the left of the bed; her older sister sleeps under the blankets on the right
+    shot: tall wide shot of the dark nursery, the bed small under the window
+    action: in the dark nursery the little girl sits up in bed, wide awake, staring at the window; beside her the older sister sleeps soundly under the blankets; the faintest warm ember glow hangs in the darkness around the little girl
+    lighting: dark night, cold moonlight from the window, a faint warm ember glow around the little girl
     text:
       - {type: narration, text: "I'd woken the night of the first sheep with the shard turning under my breastbone, slow and heavy and hot."}
       - {type: narration, text: "Like a dog lifting its head at a sound in the yard."}
@@ -352,10 +352,10 @@ panels:
     frame: inset
     overlap: 0.15
     location: ashgrove_manor
-    characters: [rusk]
-    pose: {rusk: "on horseback, looking up over his shoulder"}
-    shot: close shot of the old knight on horseback, looking up toward the camera
-    action: the old knight looks up from his horse, straight at the window
+    characters: [rusk, rusk_horse]
+    pose: {rusk: "sitting on the grey horse, both hands low on the reins and out of frame, looking up over his shoulder", rusk_horse: "standing, only its dapple-grey neck and pale mane in frame"}
+    shot: close shot from the chest up of the old knight on his dapple-grey horse, looking up toward the camera; his hands are below the frame
+    action: the old knight on his dapple-grey horse looks up, straight at the window
     lighting: dawn light
     text:
       - {type: narration, text: "Master Rusk didn't wave. He looked up once, at our window."}
