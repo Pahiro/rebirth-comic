@@ -60,6 +60,7 @@ async function boot() {
   stageBoxDraw();
   $('#revert').onclick = () => { if (S.saved) { S.edit = clone(S.saved); afterEdit(false); } };
   $('#prev-panel').onclick = () => step(-1);
+  $('#approve-btn').onclick = () => { const e = S.cur && panelEntry(S.cur); if (e && e.status.state === 'approved' && !e.review) setStatus(null); else setStatus('approved'); };
   $('#next-panel').onclick = () => step(1);
   $('#copy-msg').onclick = () => { navigator.clipboard.writeText($('#msg').value); toast('Copied'); };
   $('#pv-render').onclick = renderPart;
@@ -90,6 +91,7 @@ function onKey(e) {
   else if (e.altKey && e.key === 'ArrowDown') { e.preventDefault(); step(1); }
   else if (e.altKey && e.key === 'ArrowUp') { e.preventDefault(); step(-1); }
   else if (e.key === 'Escape') { $('#lightbox').hidden = true; closeModal(); }
+  else if (!typing && !e.ctrlKey && !e.metaKey && !e.altKey && (e.key === 'a' || e.key === 'A') && $('#tab-panels').classList.contains('on')) { e.preventDefault(); approveAndNext(); }
   else if (!typing && (e.key === 'Delete' || e.key === 'Backspace') && S.sel != null) { e.preventDefault(); removeItem(S.sel); }
 }
 
@@ -98,6 +100,7 @@ function panelEntry(pid) { return S.data.panels.find(p => p.panel.id === pid); }
 
 function stateDot(e) {
   if (e.request && e.request.state === 'requested') return h('span', { class: 'dot wait', title: 'waiting for Instinct' });
+  if (e.review) return h('span', { class: 'dot review', title: 'new art: needs review' });
   if (e.status.state) return h('span', { class: `dot ${e.status.state}`, title: e.status.state });
   return null;
 }
@@ -105,7 +108,29 @@ function stateDot(e) {
 function drawPanelList() {
   const list = $('#panel-list');
   list.replaceChildren();
-  for (const e of S.data.panels) {
+  const only = $('#only-review');
+  if (!only.dataset.wired) {
+    only.dataset.wired = 1;
+    try { only.checked = localStorage.getItem('onlyReview') === '1'; } catch {}
+    only.onchange = () => { try { localStorage.setItem('onlyReview', only.checked ? '1' : '0'); } catch {} drawPanelList(); };
+  }
+  const waiting = S.data.panels.filter(e => e.review).length;
+  $('#review-count').textContent = waiting ? `${waiting} to review` : 'all reviewed';
+  const all = $('#approve-all');
+  all.hidden = !waiting;
+  all.onclick = async () => {
+    const ids = S.data.panels.filter(e => e.review).map(e => e.panel.id);
+    if (!ids.length || !confirm(`Approve all ${ids.length} panels in part ${S.part} that need review?`)) return;
+    try {
+      await api(`/api/status-bulk/${S.part}`, { ids, state: 'approved' });
+      for (const e of S.data.panels) if (ids.includes(e.panel.id)) { e.status = { state: 'approved', note: '' }; e.review = false; }
+      toast(`Approved ${ids.length} panels`, 2500);
+      drawPanelList(); drawInspector();
+    } catch (err) { toast(`Approve all failed: ${err.message}`, 5000); }
+  };
+  const shown = only.checked ? S.data.panels.filter(e => e.review || e.panel.id === S.cur) : S.data.panels;
+  if (only.checked && !waiting) list.append(h('p', { class: 'hint' }, 'Nothing new to review.'));
+  for (const e of shown) {
     const p = e.panel;
     if (p.scene_break) list.append(h('div', { class: 'scene-sep' }));
     list.append(h('div', { class: `p-item${p.id === S.cur ? ' on' : ''}`, 'data-id': p.id, onclick: () => openPanel(p.id) },
@@ -376,6 +401,7 @@ function txt(value, onchange, rows = 0, attrs = {}) {
 }
 
 function drawInspector() {
+  drawApprove();
   const ins = $('#inspector'), p = S.edit, e = panelEntry(S.cur);
   if (!p) return ins.replaceChildren();
   const focusEl = document.activeElement?.id;
@@ -461,7 +487,7 @@ function drawInspector() {
     req?.reason ? h('div', { class: 'notes' }, h('div', { class: 'err' }, req.reason)) : null,
     e.status.note ? h('div', { class: 'hint' }, `Note: ${e.status.note}`) : null,
     h('div', { class: 'btns' },
-      h('button', { onclick: () => setStatus('approved') }, '✓ Approve art'),
+      h('button', { onclick: () => setStatus('approved'), disabled: e.status.state === 'approved' && !e.review }, e.status.state === 'approved' && !e.review ? '✓ Approved' : '✓ Approve art'),
       h('button', { onclick: () => askRedo('panel', S.cur, e) }, e.instinct || e.status.state ? 'Redraw with Instinct…' : 'Request from Instinct…'),
       e.status.state ? h('button', { onclick: () => setStatus(null) }, 'Clear') : null));
 
@@ -483,8 +509,31 @@ async function setStatus(state) {
   let note = '';
   if (state === 'redo') note = prompt('What is wrong?') || '';
   await api(`/api/status/${S.part}/${S.cur}`, { state, note });
-  panelEntry(S.cur).status = state ? { state, note } : {};
-  drawPanelList(); drawInspector();
+  const e = panelEntry(S.cur);
+  e.status = state ? { state, note } : {};
+  e.review = false;
+  drawPanelList(); drawInspector(); drawApprove();
+}
+
+// the Approve button in the stage bar: approve, or take an approval back
+function drawApprove() {
+  const b = $('#approve-btn'), e = S.cur && panelEntry(S.cur);
+  if (!b) return;
+  b.disabled = !e || !e.image;
+  const ok = e && e.status.state === 'approved' && !e.review;
+  b.classList.toggle('done', !!ok);
+  b.textContent = ok ? '✓ Approved' : '✓ Approve';
+  b.title = ok ? 'Approved. Click to take the approval back' : "Approve this panel's art (A approves and jumps to the next panel that needs review)";
+}
+
+async function approveAndNext() {
+  const e = S.cur && panelEntry(S.cur);
+  if (!e || !e.image) return;
+  await setStatus('approved');
+  toast(`${S.cur} approved`, 1500);
+  const ids = S.data.panels.map(x => x.panel.id), i = ids.indexOf(S.cur);
+  const next = S.data.panels.slice(i + 1).find(x => x.review) || S.data.panels.find(x => x.review);
+  if (next) openPanel(next.panel.id);
 }
 
 async function restore(target, file) {

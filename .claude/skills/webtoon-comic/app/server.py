@@ -290,6 +290,22 @@ def parts():
     return jsonify({"parts": nums, "comic": COMIC.name})
 
 
+def needs_review(status, art, instinct):
+    """New art nobody has judged: Instinct art with no verdict yet, or art newer than its verdict."""
+    if not art or not art.exists():
+        return False
+    if not status.get("state"):
+        return instinct
+    at = status.get("at")
+    if not at:
+        return False
+    try:
+        t = time.mktime(time.strptime(at, "%Y-%m-%d %H:%M:%S"))
+    except ValueError:      # older entries have minutes only: count them as the end of that minute
+        t = time.mktime(time.strptime(at, "%Y-%m-%d %H:%M")) + 59
+    return art.stat().st_mtime > t + 1
+
+
 @app.get("/api/state/<int:part>")
 def state(part):
     script = load_part(part)
@@ -301,9 +317,11 @@ def state(part):
         rel = f"panels/{part:02d}-{p['id']}.png"
         art = letter.find_art(COMIC, part, p)
         rel = str(art.relative_to(COMIC)) if art else rel
+        inst = bool(made_here(led, rel))
         panels.append({"panel": p, "image": url(rel) if art else None, "file": rel,
-                       "instinct": bool(made_here(led, rel)), "request": last_request(led, rel),
-                       "status": st.get(p["id"], {}), "versions": versions_of(rel)})
+                       "instinct": inst, "request": last_request(led, rel),
+                       "status": st.get(p["id"], {}), "review": needs_review(st.get(p["id"], {}), art, inst),
+                       "versions": versions_of(rel)})
     manifest = cs.load(COMIC / "refsheets.yaml") if (COMIC / "refsheets.yaml").exists() else {}
     sheets = []
     for key, vs in manifest.items():
@@ -356,11 +374,24 @@ def set_status(part, pid):
     with LOCK:
         st = load_json(status_path(part), {})
         if body.get("state"):
-            st[pid] = {"state": body["state"], "note": body.get("note", ""), "at": time.strftime("%Y-%m-%d %H:%M")}
+            st[pid] = {"state": body["state"], "note": body.get("note", ""), "at": time.strftime("%Y-%m-%d %H:%M:%S")}
         else:
             st.pop(pid, None)
         status_path(part).write_text(json.dumps(st, indent=1, ensure_ascii=False), encoding="utf-8")
     return jsonify({"ok": True})
+
+
+@app.post("/api/status-bulk/<int:part>")
+def set_status_bulk(part):
+    """One verdict for many panels at once (the panel list's "Approve all")."""
+    body = request.get_json()
+    now = time.strftime("%Y-%m-%d %H:%M:%S")
+    with LOCK:
+        st = load_json(status_path(part), {})
+        for pid in body.get("ids") or []:
+            st[pid] = {"state": body.get("state", "approved"), "note": "", "at": now}
+        status_path(part).write_text(json.dumps(st, indent=1, ensure_ascii=False), encoding="utf-8")
+    return jsonify({"ok": True, "count": len(body.get("ids") or [])})
 
 
 @app.post("/api/sheet/approve")

@@ -24,7 +24,14 @@
 <main>
   <!-- Panels -->
   <section id="tab-panels" class="tab on">
-    <aside id="panel-list"></aside>
+    <aside id="panel-side">
+      <div id="panel-list-head">
+        <span id="review-count" class="hint"></span>
+        <label class="check" title="Show only panels with new art you haven't approved"><input type="checkbox" id="only-review"> Needs review</label>
+        <button id="approve-all" class="approve small" title="Approve every panel in this part that needs review">✓ Approve all</button>
+      </div>
+      <div id="panel-list"></div>
+    </aside>
     <div id="stage-wrap">
       <div class="stage-bar">
         <strong id="stage-title">Pick a panel</strong>
@@ -33,6 +40,7 @@
         <button id="auto-place" title="Let automatic placement position every balloon in this panel (clears dragged positions)">Auto-place</button>
         <button id="clear-view" title="Show what automatic placement keeps clear. While on: drag on the art to add a keep-clear box, Shift-drag to mark an area free">Keep clear</button>
         <button id="clear-reset" hidden title="Remove the hand-drawn keep-clear boxes">× boxes</button>
+        <button id="approve-btn" class="approve" title="Approve this panel's art (A approves and jumps to the next panel that needs review)">✓ Approve</button>
         <button id="prev-panel" title="Previous panel (Alt+↑)">↑</button>
         <button id="next-panel" title="Next panel (Alt+↓)">↓</button>
         <button id="revert">Revert</button>
