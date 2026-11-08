@@ -835,6 +835,45 @@ maribel:
       bunches with dark-green ribbons
     age: 'about 11 years old, clearly older than her 8-year-old sister: a head taller
       than her and long-limbed, with a slimmer face that has lost its childish roundness'
+- version: 10
+  look_hash: a39266e141
+  first_needed: 6/p32
+  image: refsheets/maribel-v10.png
+  approved: false
+  look:
+    heritage: northern European-looking, fair skin with cool undertones
+    identity: 'Maribel Ashgrove: girl, a soft round face with a determined little
+      chin, large serious grey eyes under straight dark brows, a dusting of freckles
+      across the nose, rosy cheeks'
+    outfit:
+      base: a plain long-sleeved cream flannel nightdress to the ankles, bare feet
+      back: plain back of the cream nightdress
+    hair: thick, wavy dark chestnut-brown hair grown long past her shoulders, tied
+      back at the nape with a single dark-green ribbon
+    age: 'about 13 years old, clearly much older than her small younger sister: nearly
+      a head and a half taller than her, slim and long-limbed, a slimmer, quieter
+      face that has lost its childish roundness, the freckles fainter'
+- version: 11
+  look_hash: f67c886156
+  first_needed: 6/p71
+  image: refsheets/maribel-v11.png
+  approved: false
+  look:
+    heritage: northern European-looking, fair skin with cool undertones
+    identity: 'Maribel Ashgrove: girl, a soft round face with a determined little
+      chin, large serious grey eyes under straight dark brows, a dusting of freckles
+      across the nose, rosy cheeks'
+    outfit:
+      base: a long-sleeved dark-green wool dress falling to mid-calf, with a fitted
+        bodice, a narrow cream linen collar and cuffs, a plain cream linen apron,
+        dark wool stockings, brown leather ankle boots
+      back: plain back of the dark-green dress, the cream apron tied in a bow at the
+        back
+    hair: thick, wavy dark chestnut-brown hair grown long past her shoulders, tied
+      back at the nape with a single dark-green ribbon
+    age: 'about 13 years old, clearly much older than her small younger sister: nearly
+      a head and a half taller than her, slim and long-limbed, a slimmer, quieter
+      face that has lost its childish roundness, the freckles fainter'
 prop:captain:
 - version: 1
   look_hash: fa109ea4c6
@@ -1138,6 +1177,54 @@ wren:
     age: about 8 years old
     injury: her face, hands and dress smeared with dust, soot and grime from the streambed,
       a little blood at the corner of her mouth
+- version: 14
+  look_hash: e461b75113
+  first_needed: 6/p21
+  image: refsheets/wren-v14.png
+  approved: false
+  look:
+    heritage: northern European-looking, fair skin with cool undertones
+    identity: 'Wren Ashgrove: girl, small and slight for her age, a soft round face
+      with a small pointed chin, large expressive grey-green eyes with long dark lashes
+      and a gaze far too steady and knowing for a child, a small straight nose, a
+      tiny pale mole high on her right cheek, just under her right eye (on the viewer''s
+      left when she faces the viewer)'
+    outfit:
+      base: a plain dark-brown wool riding dress with long sleeves and a calf-length
+        full skirt, pulled on over a white nightdress whose frilled white hem shows
+        below the brown skirt, brown leather ankle boots
+      back: plain back of the brown riding dress, the white nightdress hem showing
+        below it
+    hair: long, straight, very dark brown hair, almost black; the braid looped up
+      and tied at the back of her head with a narrow bright cardinal-red silk ribbon;
+      on the LEFT side of her head the hair is singed away above the ear into short,
+      frizzled, blackened tufts, and the left half of the blunt fringe is burned back
+      to stubble
+    age: about 8 years old
+    injury: soot and grime smeared over her face, hands and dress; a long rip in the
+      left side of the brown skirt at the thigh, dark and wet with blood
+- version: 15
+  look_hash: 17557f812b
+  first_needed: 6/p95
+  image: refsheets/wren-v15.png
+  approved: false
+  look:
+    heritage: northern European-looking, fair skin with cool undertones
+    identity: 'Wren Ashgrove: girl, small and slight for her age, a soft round face
+      with a small pointed chin, large expressive grey-green eyes with long dark lashes
+      and a gaze far too steady and knowing for a child, a small straight nose, a
+      tiny pale mole high on her right cheek, just under her right eye (on the viewer''s
+      left when she faces the viewer)'
+    outfit:
+      base: 'a stable boy''s clothes, a little too big for her: a coarse undyed linen
+        shirt, a loose dark-brown wool coat with the cuffs turned back, baggy brown
+        wool breeches belted with a strap, grey wool stockings, scuffed brown ankle
+        boots, and a flat grey wool cap pulled low'
+      back: plain back of the loose brown wool coat, the flat grey cap
+    hair: very dark brown hair, almost black, the braid coiled up flat and pinned
+      under the flat grey cap so that only the blunt fringe shows; at a glance she
+      passes for a boy
+    age: about 8 years old
 loc:ashgrove_manor:
 - version: 1
   look_hash: 56bd2fc326
@@ -1521,3 +1608,77 @@ prop:pell_bow:
     object: 'a plain yew longbow about 1.8 m tall, strung: one piece of honey-brown
       wood, pale sapwood on the back and darker heartwood on the belly, a grip wrapped
       in worn brown leather, horn tips at both ends, no decoration'
+quill:
+- version: 1
+  look_hash: 2385a03822
+  first_needed: 6/p56
+  image: refsheets/quill-v1.png
+  approved: false
+  look:
+    heritage: northern European-looking, sallow indoor skin
+    identity: 'Quill, the Wendle pawnbroker and fence: man of no clear age, somewhere
+      between thirty and sixty, thin and quick, narrow sharp face, clean-shaven, a
+      long thin nose, hooded quick dark eyes, a thin mobile mouth, long bony fingers
+      stained with black ink at the tips'
+    outfit:
+      base: a rusty-black wool coat a size too big at the shoulders, worn over a faded
+        mustard-yellow waistcoat with mismatched horn buttons, a grey linen shirt
+        with ink-spotted cuffs, a narrow black neckcloth, dark-grey breeches, black
+        shoes
+      back: plain back of the rusty-black coat, a little shiny at the shoulders
+    hair: thin, straight, dark hair going grey at the temples, combed flat and tied
+      at the nape with a bit of string, a long white goose-quill pen tucked behind
+      his right ear
+loc:quill_shop:
+- version: 1
+  look_hash: b9889551a8
+  first_needed: 6/p56
+  image: refsheets/loc-quill_shop-v1.png
+  approved: false
+  look:
+    place: 'a cramped, dim pawnshop crammed with other people''s things: shelves to
+      the ceiling of clocks, candle sticks, boots, swords, crockery and bundles tied
+      with paper tags; a long scarred wooden counter across the room with a brass
+      hand-bell and a set of brass scales on it; a single bow window of small greenish
+      panes letting in thin light'
+    layout: the counter runs across the room from left to right, with the shopkeeper's
+      side behind it and the crammed shelves on the wall behind him; the bow window
+      is in the left wall, so its light falls across the counter from the left; the
+      street door is in the near right corner on the customer's side; a loose floorboard
+      behind the counter at its right-hand end
+loc:lantern_hill:
+- version: 1
+  look_hash: 83dd1afc09
+  first_needed: 6/p98
+  image: refsheets/loc-lantern_hill-v1.png
+  approved: false
+  look:
+    place: 'a small borderfolk village on a grassy shelf of a high ridge: about a
+      dozen low, round-cornered houses of grey fieldstone with thick green turf roofs
+      and low wooden doors, a faded paper lantern, red or white, hanging from an iron
+      hook over every door; smoke rising from stone chimneys; goats grazing on the
+      steep hillside above; a narrow stream running past the houses in a stone channel;
+      a stone well with a wooden bucket at the lower end of the village'
+    layout: the houses stand in a loose curved row along the shelf, with the hillside
+      rising steeply behind them; the stream runs along the front of the row in its
+      stone channel; the track comes up onto the shelf at the left end; the well and
+      the last house are at the right end
+hen_woman:
+- version: 1
+  look_hash: 4dd8244189
+  first_needed: 6/p104
+  image: refsheets/hen_woman-v1.png
+  approved: false
+  look:
+    heritage: East Asian-looking, warm sun-browned light-brown skin
+    identity: 'a borderfolk farm wife of Lantern Hill: woman, about 45, broad and
+      solid, a wide high-boned sun-browned face with deep laugh lines, a kind, tired
+      smile, calm dark-brown eyes'
+    outfit:
+      base: a long, faded indigo-blue wrapped cotton tunic dress to mid-calf, tied
+        at the waist with a woven red-and-white sash, loose dark-brown trousers beneath,
+        a coarse undyed linen apron, worn leather sandals
+      back: the indigo tunic's plain back, the red-and-white sash knotted at the small
+        of her back
+    hair: long black hair streaked with grey, wound in a thick plait round her head,
+      a few loose strands

@@ -42,6 +42,8 @@ families:
     heritage: northern European-looking, fair skin with cool undertones   # derived; Wren's family
   vale:
     heritage: northern European-looking, fair skin   # derived; Cassian's family at Ember Cross (matches his heritage)
+  borderfolk:
+    heritage: East Asian-looking, warm sun-browned light-brown skin   # story/geography.md; dragon-touched children among them are born pale
 
 characters:
   cassian:
@@ -397,6 +399,64 @@ characters:
     hair: white hair under a white linen cap
     outfit: a faded blue wool dress with the sleeves pushed up, a damp white apron
 
+  # ---- Chapter 6 ----
+  quill:
+    aka: [pawnbroker, fence, thin man]
+    heritage: northern European-looking, sallow indoor skin   # derived
+    identity: "Quill, the Wendle pawnbroker and fence: man of no clear age, somewhere between thirty and sixty, thin and quick, narrow sharp face, clean-shaven, a long thin nose, hooded quick dark eyes, a thin mobile mouth, long bony fingers stained with black ink at the tips"   # derived from ch 6
+    hair: thin, straight, dark hair going grey at the temples, combed flat and tied at the nape with a bit of string, a long white goose-quill pen tucked behind his right ear   # the quill is in the prose
+    outfit:
+      base: a rusty-black wool coat a size too big at the shoulders, worn over a faded mustard-yellow waistcoat with mismatched horn buttons, a grey linen shirt with ink-spotted cuffs, a narrow black neckcloth, dark-grey breeches, black shoes   # derived
+      back: plain back of the rusty-black coat, a little shiny at the shoulders
+  hen_woman:
+    aka: [woman, older woman]
+    family: borderfolk
+    identity: "a borderfolk farm wife of Lantern Hill: woman, about 45, broad and solid, a wide high-boned sun-browned face with deep laugh lines, a kind, tired smile, calm dark-brown eyes"   # derived; ch 6. Very likely the family Rook is sold to in the old life (outline-arc1), so she has a sheet
+    hair: long black hair streaked with grey, wound in a thick plait round her head, a few loose strands
+    outfit:
+      base: a long, faded indigo-blue wrapped cotton tunic dress to mid-calf, tied at the waist with a woven red-and-white sash, loose dark-brown trousers beneath, a coarse undyed linen apron, worn leather sandals
+      back: the indigo tunic's plain back, the red-and-white sash knotted at the small of her back
+  headwoman:
+    aka: [headwoman, old woman]
+    sheet: false
+    family: borderfolk
+    identity: "the headwoman of Lantern Hill: woman, about 60, small and upright, a wide high-boned weathered face, a guarded, closed expression, narrow dark eyes"
+    hair: iron-grey hair pulled back tight in a bun pinned with a carved bone pin
+    outfit: a long dark-red wrapped wool tunic dress over dark trousers, a black-and-white woven sash, a grey wool shawl round her shoulders
+  borderfolk_mother:
+    aka: [mother, young mother]
+    sheet: false
+    family: borderfolk
+    identity: "a young borderfolk mother: woman, about 25, small, round high-boned face, wary dark eyes"
+    hair: black hair in a single plait
+    outfit: a faded blue wrapped cotton tunic dress, dark trousers, an undyed apron
+  loft_mother:
+    aka: [woman, mother]
+    sheet: false
+    family: borderfolk
+    identity: "a borderfolk farm woman: woman, about 30, small and wiry, wide high-boned face gone white with fear, fierce dark eyes"
+    hair: black hair tied up in a cloth
+    outfit: a patched brown wrapped tunic dress, dark trousers, bare feet
+  dog_boy:
+    aka: [dog-boy, boy]
+    sheet: false
+    heritage: northern European-looking, fair grubby skin
+    identity: "the dog-boy who keeps Lord Edric's hounds: boy, about 12, thin as a rake, a snub nose, big ears, a smudged face"
+    hair: short, messy mouse-brown hair
+    outfit: a too-big brown wool tunic belted with rope, patched breeches, bare feet
+  kitchen_girl:
+    aka: [kitchen girl, girl]
+    sheet: false
+    heritage: northern European-looking, fair skin, rosy cheeks
+    identity: "the kitchen girl: girl, about 16, plump, a round chattering face, quick blue eyes"
+    hair: blonde hair under a white kerchief
+    outfit: a brown wool dress with the sleeves rolled, a flour-dusted white apron
+  old_hound:
+    aka: [hound, old dog, dog]
+    creature: true
+    sheet: false
+    identity: "the old hound: an old, lean tan-and-black hunting hound with long drooping ears, a grey muzzle and a stiff, crooked left foreleg from an old injury"   # the hound that came home limping in ch 5
+
 # How each kind of mana looks (story/mana-visuals.md). Panels use these ids in fx: [{power: ...}].
 powers:
   human:
@@ -522,6 +582,16 @@ props:
       inside it like the last coal in a grate
   hunting_spear:
     description: a long ash-wood boar spear with a broad leaf-shaped steel head and a short iron crossbar below it
+  hooded_lantern:
+    description: a small black iron lantern with a horn window and a hinged iron hood that shutters the light down to a narrow beam, a wire bail handle   # derived; Rusk's, ch 6
+  clay_pipe:
+    description: a short, plain white clay pipe, the bowl browned with use
+  coin_purse:
+    description: a small, worn drawstring purse of soft brown leather, heavy with coins
+  quill_ledger:
+    description: a thick, battered ledger bound in black leather, its pages filled with small cramped handwriting in brown-black ink
+  scale_sack:
+    description: a coarse, lumpy hessian sack tied at the neck with twine
 
 locations:
   throat_slope:
@@ -792,6 +862,93 @@ locations:
       the stables with their open doors run along the left side; the low wall is at the far side with the
       manor roofs and the bell tower rising beyond it; the sword rack and the water trough stand against
       the right-hand wall; the training dummy is in the near right corner
+
+  # ---- Chapter 6 ----
+  belfry:
+    setting: exterior
+    description: >-
+      the open belfry at the top of an old square stone bell tower at night: a single big bronze bell
+      hanging on a beam, a waist-high stone parapet with weathered pillars, and beyond it the dark open
+      countryside rolling away under the stars
+  ashgrove_stables:
+    setting: interior
+    description: >-
+      the inside of an old manor's stone stables: a row of wooden stalls along one side, golden straw on
+      a cobbled floor, harness and bridles hanging from pegs on the whitewashed wall, a wooden ladder up
+      to a hayloft heaped with hay, dusty light slanting through the open double doors
+  tack_room:
+    setting: interior
+    description: >-
+      a small, cluttered tack room in a stable: saddles on wooden racks, bridles and harness hanging from
+      pegs on rough plank walls, a tin of saddle soap, a small dusty window, an upturned wooden bucket used
+      as a seat
+  manor_laundry:
+    setting: interior
+    description: >-
+      a steamy stone laundry room: big wooden washtubs, a copper boiler over a fire, wet linen hanging
+      from lines under the beams, a stone floor puddled with water
+  wendle_lane:
+    setting: exterior
+    description: >-
+      a narrow, dingy back lane in a small market town: crooked timber-framed houses leaning together
+      overhead, a muddy cobbled gutter down the middle, the high blank brick wall of a tannery on one side
+      with stained hides hung over it, and a small shop with a bow window and a faded sign of three
+      brass balls
+  quill_shop:
+    setting: interior
+    sheet: true
+    description: >-
+      a cramped, dim pawnshop crammed with other people's things: shelves to the ceiling of clocks, candle
+      sticks, boots, swords, crockery and bundles tied with paper tags; a long scarred wooden counter
+      across the room with a brass hand-bell and a set of brass scales on it; a single bow window of small
+      greenish panes letting in thin light
+    layout: >-
+      the counter runs across the room from left to right, with the shopkeeper's side behind it and the
+      crammed shelves on the wall behind him; the bow window is in the left wall, so its light falls across
+      the counter from the left; the street door is in the near right corner on the customer's side; a
+      loose floorboard behind the counter at its right-hand end
+  eastern_ridge_road:
+    setting: exterior
+    description: >-
+      a stony track winding along a high, bare ridge in the borderlands: grey rock outcrops, tough yellow
+      grass and gorse, steep drops falling away to wooded valleys on both sides, and far off to the east
+      a long black line of burnt hills
+  lantern_hill:
+    setting: exterior
+    sheet: true
+    description: >-
+      a small borderfolk village on a grassy shelf of a high ridge: about a dozen low, round-cornered
+      houses of grey fieldstone with thick green turf roofs and low wooden doors, a faded paper lantern,
+      red or white, hanging from an iron hook over every door; smoke rising from stone chimneys; goats
+      grazing on the steep hillside above; a narrow stream running past the houses in a stone channel; a
+      stone well with a wooden bucket at the lower end of the village
+    layout: >-
+      the houses stand in a loose curved row along the shelf, with the hillside rising steeply behind
+      them; the stream runs along the front of the row in its stone channel; the track comes up onto the
+      shelf at the left end; the well and the last house are at the right end
+  ridge_village:
+    setting: exterior
+    description: >-
+      a tiny borderfolk hamlet of three or four turf-roofed grey stone houses on a steep slope, a faded
+      paper lantern over each door, a goat tethered by a woodpile, a dirt path winding down the hill
+  borderfolk_house:
+    setting: interior
+    description: >-
+      the single low room of a borderfolk stone house: thick rough grey stone walls, a low ceiling of
+      dark beams and turf, a small stone hearth with a cooking pot, woven red-and-white rugs on a packed
+      earth floor, a baby's willow basket by the fire
+  village_loft:
+    setting: interior
+    description: >-
+      a low, dim hayloft under a turf roof: rough rafters close overhead, loose straw on the boards, a
+      ladder poking up through a square hole in the floor, a little light through gaps in the eaves
+  ridge_overlook:
+    setting: exterior
+    description: >-
+      the bare grassy crest of a high ridge at dusk, looking east over the whole borderland: ridge after
+      ridge fading into blue haze, thin threads of grey smoke rising from dozens of tiny villages scattered
+      along them, and on the far horizon the long black line of the Cinderlands with a dull orange glow
+      along its crest
 
 prompt_state_keys: [time, weather]
 
