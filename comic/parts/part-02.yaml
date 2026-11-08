@@ -551,7 +551,7 @@ panels:
     lighting: cold dawn light
     props: [church_chains, pyre]
     text:
-      - {type: speech, speaker: cassian, text: "You held the pass with four hundred knights while forty-one of my people died on that mountain.", to: [0.255, 0.259], at: [0.298, 0.107]}
+      - {type: speech, speaker: cassian, text: "You held the pass with four hundred knights while forty-one of my people died on that mountain.", to: [0.255, 0.259], pos: auto}
       - {type: speech, speaker: halden, text: "Someone had to survive to tell the story.", pos: bottom-right, to: [0.75, 0.35]}
   - id: p45
     frame: half
