@@ -17,7 +17,9 @@ panels:
     action: sparse, stunted, pale wheat in the foreground with cracked bare earth between the stalks; beyond it the old grey manor and its squat bell tower under a white, cloudless sky, the ivy on its walls brown and dry
     lighting: flat, glaring white summer light, heat haze
     text:
-      - {type: narration, text: "The next summer was dry too, and the one after that was drier."}
+      - {type: narration, text: "The next summer was dry too, and the one after that was drier.", at: [0.332, 0.055]}
+    focus: [0.5, 0.1]
+    ratio: 0.6
   - id: p02
     frame: inset
     overlap: 0.15
@@ -27,7 +29,7 @@ panels:
     action: a streambed of dry, pale, rounded stones with cracked grey mud between them, a few dead brown leaves caught among the stones
     lighting: harsh white sun
     text:
-      - {type: narration, text: "The stream below the orchard didn't come back."}
+      - {type: narration, text: "The stream below the orchard didn't come back.", at: [0.342, 0.049]}
   - id: p03
     frame: tall
     gap: pause
@@ -72,15 +74,15 @@ panels:
     frame: full
     location: practice_yard
     characters: [wren, rusk]
-    pose: {rusk: "still bent over the trough, not looking up", wren: "standing beside the trough"}
+    pose: {rusk: 'still bent over the trough, not looking up', wren: standing beside the trough}
     blocking: the little girl on the left by the end of the trough; the old knight on the right, head down over his bucket
     shot: medium shot, the two of them by the trough
     action: the little girl speaks quietly beside the trough; the old knight goes on scrubbing the bucket without looking up
     lighting: soft afternoon light
     text:
-      - {type: speech, speaker: wren, text: "There's one in the Greywood again. North side, by the old charcoal pits."}
-      - {type: speech, speaker: rusk, text: "How do you know?"}
-      - {type: speech, speaker: wren, text: "I just do."}
+      - {type: speech, speaker: wren, text: "There's one in the Greywood again. North side, by the old charcoal pits.", at: [0.315, 0.096], to: [0.275, 0.216]}
+      - {type: speech, speaker: rusk, text: "How do you know?", pos: auto}
+      - {type: speech, speaker: wren, text: "I just do.", pos: auto}
   - id: p07
     frame: inset
     overlap: 0.15
@@ -97,24 +99,24 @@ panels:
     frame: full
     location: practice_yard
     characters: [rusk, wren]
-    pose: {rusk: "drying his hands on his breeches, turning away toward the stables", wren: "standing by the trough"}
+    pose: {rusk: 'drying his hands on his breeches, turning away toward the stables', wren: standing by the trough}
     blocking: the old knight walks away to the left toward the open stable doors; the little girl stays by the trough on the right
     shot: medium-wide shot
     action: the old knight wipes his hands on his breeches and walks off toward the stables; the little girl watches him go
     lighting: soft afternoon light
     text:
-      - {type: speech, speaker: wren, text: "Tonight."}
+      - {type: speech, speaker: wren, text: "Tonight.", at: [0.624, 0.042], to: [0.711, 0.155]}
   - id: p09
     frame: full
     gap: pause
     location: practice_yard
     characters: [rusk]
-    pose: {rusk: "stopped in the stable doorway, looking back over his shoulder"}
+    pose: {rusk: 'stopped in the stable doorway, looking back over his shoulder'}
     shot: medium shot of the old knight in the dark stable doorway
     action: the old knight has stopped in the open stable doorway and looks back over his shoulder, his face gruff and kind
     lighting: afternoon light outside, shadow inside the doorway
     text:
-      - {type: speech, speaker: rusk, text: "I'll hold the horses."}
+      - {type: speech, speaker: rusk, text: "I'll hold the horses.", at: [0.683, 0.129], to: [0.409, 0.19]}
 
   # ---- How it went ----
   - id: p10
@@ -123,25 +125,27 @@ panels:
     location: orchard
     characters: [rusk, rusk_horse, wren]
     props: [hooded_lantern]
-    pose: {rusk: "standing beside his horse holding the reins and a hooded lantern, a long bundle wrapped in sacking under his arm", rusk_horse: "standing patiently", wren: "dropping down from the top of the orchard wall"}
+    pose: {rusk: 'standing beside his horse holding the reins and a hooded lantern, a long bundle wrapped in sacking under his arm', rusk_horse: standing patiently, wren: dropping down from the top of the orchard wall}
     blocking: the old knight and his grey horse wait at the bottom of the orchard on the right; the little girl drops down off the high orchard wall on the left
     shot: wide shot of the bottom of the dark orchard
     action: the old knight waits under the apple trees with his old grey horse, a shuttered lantern throwing a single thin beam on the grass, a long bundle wrapped in sacking under his arm; the little girl drops lightly down from the top of the orchard wall
     lighting: night, moonlight, the thin yellow beam of the hooded lantern
     text:
       - {type: narration, text: "That was how it went, for three years."}
-      - {type: narration, text: "I'd feel one come, a coal in a banked fire somewhere out in the dark, and I'd tell him."}
+      - {type: narration, text: "I'd feel one come, a coal in a banked fire somewhere out in the dark, and I'd tell him.", at: [0.605, 0.119]}
   - id: p11
     frame: wide
     location: greywood
     characters: [rusk, wren, rusk_horse]
     props: [hooded_lantern]
-    pose: {rusk: "riding the grey horse", wren: "riding behind him, holding on round his waist", rusk_horse: "walking through the trees"}
+    pose: {rusk: riding the grey horse, wren: 'riding behind him, holding on round his waist', rusk_horse: walking through the trees}
     shot: wide side-on shot through dark tree trunks
     action: the old grey horse picks its way through the dark wood carrying the old knight with the little girl riding behind him, the lantern's narrow beam on the leaf litter ahead
     lighting: night, moonlight in bars between the trunks
     text:
-      - {type: narration, text: "He'd ride as far as the horses could go."}
+      - {type: narration, text: "He'd ride as far as the horses could go.", at: [0.761, 0.081]}
+    ratio: 0.7
+    focus: [0.5, 0.4]
   - id: p12
     frame: full
     location: greywood
@@ -160,26 +164,27 @@ panels:
     location: greywood
     characters: [rusk]
     props: [hooded_lantern]
-    pose: {rusk: "sitting on the stump, settling himself more comfortably, arms folded"}
+    pose: {rusk: 'sitting on the stump, settling himself more comfortably, arms folded'}
     shot: medium shot of the old knight on the stump
     action: the old knight shifts himself more comfortably on the stump, arms folded, unbothered
     lighting: night, moonlight
     text:
       - {type: narration, text: "He never came closer than that. I asked him once why not."}
-      - {type: speech, speaker: rusk, text: "Because if I'm there, I'll try to help. And then you'll have to look after me as well as the drake."}
-      - {type: speech, speaker: rusk, text: "And I'm too old to be looked after."}
+      - {type: speech, speaker: rusk, text: "Because if I'm there, I'll try to help. And then you'll have to look after me as well as the drake.", at: [0.721, 0.335], to: [0.523, 0.211]}
+      - {type: speech, speaker: rusk, text: "And I'm too old to be looked after.", at: [0.31, 0.537], to: [0.336, 0.434]}
   - id: p14
     frame: inset
     overlap: 0.15
     location: greywood
     characters: [rusk]
-    pose: {rusk: "sitting on the stump, nodding toward the dark trees"}
+    pose: {rusk: 'sitting on the stump, nodding toward the dark trees'}
     shot: close-up of the old knight's face
     action: the old knight nods toward the dark wood, a small gruff smile in his beard
     lighting: night, moonlight
     text:
-      - {type: speech, speaker: rusk, text: "Go on. I'll be here."}
-      - {type: narration, text: "He always was."}
+      - {type: speech, speaker: rusk, text: "Go on. I'll be here.", to: [0.518, 0.72]}
+      - {type: narration, text: "He always was.", at: [0.138, 1.051]}
+    focus: [0.5, 0.4]
 
   # ---- The second drake ----
   - id: p15
@@ -1059,9 +1064,9 @@ panels:
     action: the older girl speaks into the little girl's hair, holding on tighter; the little girl's red eyes are open, listening
     lighting: grey daylight
     text:
-      - {type: speech, speaker: maribel, text: "You just do it later than everybody else."}
-      - {type: speech, speaker: maribel, text: "Don't look at things like Father does. Not ever. Promise me."}
-      - {type: speech, speaker: wren, text: "I promise."}
+      - {type: speech, speaker: maribel, text: "You just do it later than everybody else.", to: [0.45, 0.15]}
+      - {type: speech, speaker: maribel, text: "Don't look at things like Father does. Not ever. Promise me.", to: [0.45, 0.15]}
+      - {type: speech, speaker: wren, text: "I promise.", to: [0.6, 0.3], pos: below}
   - id: p87
     frame: full
     gap: pause
@@ -1154,8 +1159,8 @@ panels:
     action: the two sisters lie face to face in bed in the dark; the older girl, nearly grown now, half smiles
     lighting: night, faint moonlight
     text:
-      - {type: speech, speaker: maribel, text: "You owe me the most enormous favour. Something with jewels in it."}
-      - {type: speech, speaker: wren, text: "Anything."}
+      - {type: speech, speaker: maribel, text: "You owe me the most enormous favour. Something with jewels in it.", to: [0.25, 0.3]}
+      - {type: speech, speaker: wren, text: "Anything.", to: [0.65, 0.35]}
   - id: p94
     frame: inset
     overlap: 0.15
@@ -1170,11 +1175,11 @@ panels:
       - {type: speech, speaker: maribel, text: "Come back."}
   - id: p95
     frame: wide
-    location: kings_road
+    location: country_road
     characters: [rusk, wren, rusk_horse]
     pose: {rusk: "riding the grey horse", wren: "riding behind him in boy's clothes, holding on", rusk_horse: "walking east down the road"}
-    shot: wide shot of the riders heading away down a dusty road at dawn
-    action: the old grey horse carries the old knight east down a dusty road at dawn with a small figure in a stable boy's cap and coat riding behind him
+    shot: wide shot from behind the riders, heading away down an empty country road at dawn
+    action: the old grey horse carries the old knight away down an empty country road at dawn, toward the low sun with a small figure in a stable boy's cap and coat riding behind him
     lighting: dawn, low gold light ahead of them
     text:
       - {type: narration, text: "So I went east with Master Rusk, in a stable boy's breeches and coat, with my braid pinned up under a cap."}
@@ -1228,8 +1233,9 @@ panels:
     frame: full
     location: lantern_hill
     characters: [headwoman]
-    extras: a handful of borderfolk villagers standing in their doorways, watching carefully
-    shot: medium-wide shot of the villagers watching
+    extras: three or four borderfolk villagers standing in two doorways behind her, watching carefully
+    pose: {headwoman: "standing upright in front of her door, arms folded, guarded"}
+    shot: one single medium shot of the headwoman in front of her house, villagers in the doorways behind her
     action: small, dark-haired villagers stand in their doorways watching the strangers with a careful, closed politeness; the headwoman stands at the front, upright and guarded
     lighting: bright daylight
     text:
@@ -1292,7 +1298,7 @@ panels:
     lighting: warm afternoon light
     text:
       - {type: narration, text: "At the last house, a woman was scattering grain for her hens. She gave us water without being asked."}
-      - {type: speech, speaker: rusk, text: "You've no little ones yourself?"}
+      - {type: speech, speaker: rusk, text: "You've no little ones yourself?", to: [0.62, 0.12]}
   - id: p105
     frame: full
     location: lantern_hill
@@ -1347,8 +1353,8 @@ panels:
     action: the old knight glances back over his shoulder; behind him the little girl stares at nothing, very pale
     lighting: late afternoon
     text:
-      - {type: speech, speaker: rusk, text: "I was a knight thirty years, my lady. I never once saw one of those children again."}
-      - {type: speech, speaker: rusk, text: "So if there was a child like that, in a place like that, the last thing anybody would do is show it to a stranger."}
+      - {type: speech, speaker: rusk, text: "I was a knight thirty years, my lady. I never once saw one of those children again.", to: [0.68, 0.15]}
+      - {type: speech, speaker: rusk, text: "So if there was a child like that, in a place like that, the last thing anybody would do is show it to a stranger.", to: [0.68, 0.15], pos: below}
 
   # ---- The search ----
   - id: p110
@@ -1436,8 +1442,8 @@ panels:
     action: the old knight and the little girl sit the horse in profile against the dusk sky, both looking out east; he does not turn his head
     lighting: dusk
     text:
-      - {type: speech, speaker: rusk, text: "Who is she?"}
-      - {type: speech, speaker: wren, text: "Somebody I owe."}
+      - {type: speech, speaker: rusk, text: "Who is she?", to: [0.6, 0.1]}
+      - {type: speech, speaker: wren, text: "Somebody I owe.", to: [0.3, 0.22]}
   - id: p117
     frame: full
     location: ridge_overlook
@@ -1479,7 +1485,7 @@ panels:
     action: the old knight turns the grey horse's head for home and looks back gently at the little girl behind him; she bows her head
     lighting: dusk turning to night
     text:
-      - {type: speech, speaker: rusk, text: "Come on, my lady. It's a long way home."}
+      - {type: speech, speaker: rusk, text: "Come on, my lady. It's a long way home.", to: [0.68, 0.12]}
   - id: p121
     frame: wide
     gap: pause
