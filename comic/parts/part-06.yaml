@@ -707,8 +707,8 @@ panels:
     action: the old knight bends and presses the purse into the little girl's hands, his big maimed hand closing hers round it
     lighting: daylight
     text:
-      - {type: speech, speaker: rusk, text: "My lady, I've a bed and a roof and three meals a day and nobody to spend it on. Take it."}
-      - {type: speech, speaker: rusk, text: "Buy yourself a ribbon you like.", to: [0.34, 0.908]}
+      - {type: speech, speaker: rusk, text: "My lady, I've a bed and a roof and three meals a day and nobody to spend it on. Take it.", at: [0.73, 0.838], to: [0.62, 0.199]}
+      - {type: speech, speaker: rusk, text: "Buy yourself a ribbon you like.", to: [0.603, 0.208], at: [0.283, 0.857]}
   - id: p58
     frame: inset
     overlap: 0.15
