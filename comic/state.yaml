@@ -840,3 +840,147 @@ events:
         the braid at the nape and another binding its end
       wren.holding: ''
     note: restores her look after an inserted scene
+  # ── Part 8 / chapter 8: The Missing Hero ────────────────────────────────────
+  - at: 8/p01
+    set:
+      time: early spring morning
+      weather: clear
+      wren.age: >-
+        about 12 years old, suddenly grown: a hand's breadth taller than at 10, slim, long-legged and
+        coltish, her face a little longer and less round though still clearly a child's; still a head
+        shorter than her 15-year-old sister
+      wren.outfit:
+        base: >-
+          the same high-necked dark slate-blue wool dress she has worn for years, now outgrown: the
+          long fitted sleeves a little short so her thin wrists show, the skirt let down twice to
+          mid-calf so two narrow bands of darker, unfaded blue cloth show near the hem where the old hems
+          were; a small white linen collar, no pinafore, black wool stockings and black leather buckle
+          shoes
+        back: plain back of the slate-blue dress, buttoned down the spine with small black buttons
+      wren.hair: "long, straight, very dark brown hair, almost black, with a blunt fringe; the rest plaited into one neat, tight braid that hangs down her back to between the shoulder blades, a small bow of narrow bright cardinal-red silk ribbon tied at the top of the braid at the nape and a plain black ribbon binding its end"
+      wren.holding: ''
+      wren.injury: ''
+    note: '"The year I turned twelve, I finally grew ... Nurse let my hems down" (prose). Part 8 day look.'
+  - at: 8/p09
+    set:
+      time: summer morning
+      lord_edric.holding: merrow_letter
+      maribel.age: >-
+        about 15 years old, a young lady now, clearly much older than her 12-year-old sister: a head
+        taller than her, slim, a grown-up figure beginning, a slim oval face that has lost its childish
+        roundness, the freckles faint, a composed, guarded expression
+      maribel.outfit:
+        base: >-
+          a long, plain dark-green wool day gown to the ankles, fitted to the waist, with long fitted
+          sleeves, a small cream linen collar, a narrow brown leather belt, plain brown leather shoes
+        back: plain back of the dark-green gown, laced closed with brown cord
+      maribel.hair: thick, wavy dark chestnut-brown hair grown long past her shoulders, tied back at the nape with a single dark-green ribbon
+    note: The letter from Merrow's steward; Maribel at 15 (prose).
+  - at: 8/p14
+    set:
+      lord_edric.holding: ''
+      time: hot summer afternoon
+  - at: 8/p22
+    set:
+      time: sunset
+  - at: 8/p25
+    set:
+      time: summer afternoon
+      kings_road.place: >-
+        the last stretch of a wide paved royal road on an ordinary summer afternoon, leading to the
+        white walls and gold-roofed towers of the capital city of Solmere, the great gold sunburst on the
+        cathedral dome catching the sun; a few carts and travellers on the road, no crowds, no flowers,
+        no banners
+      kings_road.layout: the road runs straight ahead into the distance toward the city gate between low stone kerbs; the city walls and towers rise at the end of the road
+    note: Twelve years after the triumph; an ordinary day, not the parade (prose).
+  - at: 8/p26
+    set:
+      sun_altar.place: >-
+        a huge city square paved in pale stone on an ordinary sunny day, only a few people crossing it;
+        in its centre a tall round platform of white stone at the top of a hundred white steps; a single
+        white stone pillar stands at the centre of the empty platform; tall white-and-gold buildings with
+        gold domes surround the square, the great gold-domed cathedral on its far side
+      sun_altar.layout: >-
+        the hundred steps rise on all sides to the round white platform; the white pillar, about 5 m
+        high, stands exactly in the centre of the platform with nothing around its base: no pyre, no
+        firewood, no dais, no crowd
+    note: '"There was nothing on them. Pigeons." The pyre and the crowd belonged to the old life; restore them for the arc 9 Sun Altar.'
+  - at: 8/p37
+    set:
+      time: hot hazy afternoon (a memory of the old life)
+    note: Wyle Crossing flashback.
+  - at: 8/p43
+    set:
+      time: late afternoon
+  - at: 8/p49
+    set:
+      time: afternoon
+      wren.outfit:
+        base: >-
+          a plain, modest dove-grey silk gown taken in from an older sister's, a high round neckline edged
+          with a narrow band of white lace, long fitted sleeves, a full skirt to the ankles, a narrow white
+          silk sash at the waist, grey silk slippers
+        back: plain back of the dove-grey gown, laced closed with grey cord, the white sash tied in a small bow
+      maribel.outfit:
+        base: >-
+          a pale sea-green silk court gown, carefully remade from an older one, a modest square neckline
+          edged in cream lace, a fitted bodice, long sleeves slashed at the elbow to show cream silk, a full
+          skirt to the floor, a narrow cream silk sash
+        back: plain back of the sea-green gown, laced closed with cream cord
+      maribel.hair: thick, wavy dark chestnut-brown hair, the front pinned back with two small pearl-headed pins, the rest falling loose and long down her back
+    note: Court clothes for the gallery and the feast (derived; remade gowns, the house is poor).
+  - at: 8/p57
+    set:
+      time: evening
+  - at: 8/p58
+    set:
+      halden.identity: "Halden Brask: young man, 18, tall (183 cm), lean and athletic, handsome, an open, charming, clean-shaven boyish face with a strong chin, warm bright-blue eyes, an easy, delighted smile"
+      halden.hair: wavy golden-blond hair, a little long and untidy, falling over his forehead
+      halden.outfit:
+        base: >-
+          court dress, no armour and no sword: a fitted white velvet doublet trimmed with gold braid along
+          every edge, a short white half-cape over the left shoulder clasped with a gold sunburst brooch,
+          white breeches, tall soft white leather boots, a white leather belt
+        front: a small gold embroidered sunburst on the left breast of the white doublet
+        back: the short white half-cape hanging from the left shoulder over the plain white back of the doublet
+      halden.holding: ''
+    note: '"He was eighteen. Newly knighted ... in white and gold" (prose). The man of 33 returns only in the old-life scenes.'
+  - at: 8/p61
+    set:
+      wren.holding: wren_fan
+  - at: 8/p62
+    set:
+      wren.holding: ''
+  - at: 8/p63
+    set:
+      halden.holding: wren_fan
+  - at: 8/p64
+    set:
+      halden.holding: ''
+      wren.holding: wren_fan
+  - at: 8/p72
+    set:
+      time: night, the last night of the feast
+      wren.holding: ''
+  - at: 8/p75
+    set:
+      time: bright morning
+      wren.outfit:
+        base: >-
+          the same high-necked dark slate-blue wool dress she has worn for years, now outgrown: the
+          long fitted sleeves a little short so her thin wrists show, the skirt let down twice to
+          mid-calf so two narrow bands of darker, unfaded blue cloth show near the hem where the old hems
+          were; a small white linen collar, no pinafore, black wool stockings and black leather buckle
+          shoes
+        back: plain back of the slate-blue dress, buttoned down the spine with small black buttons
+  - at: 8/p81
+    set:
+      time: night
+      wren.outfit:
+        base: a plain long-sleeved white cotton nightdress to the ankles with a small frilled collar, bare feet
+        back: plain back of the white nightdress
+      wren.hair: long, straight, very dark brown hair, almost black, with a blunt fringe, tied back at the nape with a narrow black ribbon
+      maribel.outfit:
+        base: a plain long-sleeved cream linen nightdress to the ankles, bare feet
+        back: plain back of the cream nightdress
+      maribel.hair: thick, wavy dark chestnut-brown hair grown long past her shoulders, tied back at the nape with a single dark-green ribbon

@@ -169,7 +169,7 @@ def cmd_sheets(a, comic):
         prev = by_key.get(key)
         versions = manifest[key]
         idx = next(i for i, v in enumerate(versions) if v["image"] == img)
-        earlier = versions[idx - 1] if idx else None
+        earlier = cs.closest_prev(comic, versions, versions[idx])   # the nearest look, not just v-1
         if prev:
             prompt += (f" This is a later look of the same {('person' if ':' not in key else 'thing')} as request "
                        f"{prev}: keep everything identical to that sheet except what the description changes.")

@@ -784,6 +784,30 @@ def panel_style_ref(comic, bible, part_no, pid, panel):
     return None
 
 
+def closest_prev(comic, versions, entry):
+    """The earlier sheet a new look is drawn from: the one whose look differs least, not
+    simply the last one (Wren's age-12 dress must not be drawn from her disguise sheet).
+    A change of age or identity costs most, so a new age is established once and its other
+    outfits chain from it. Ties go to the latest. `from: N` on the entry pins it by hand.
+    Sheets that were approved but moved away (rejected) are skipped."""
+    earlier = [v for v in versions if v["version"] < entry["version"]
+               and not (v.get("approved") and not (comic / v["image"]).exists())]
+    if entry.get("from"):
+        return next((v for v in earlier if v["version"] == entry["from"]), None)
+    look = entry["look"]
+
+    def cost(v):
+        old = v["look"]
+        keys = set(look) | set(old)
+        diff = [k for k in keys if look.get(k) != old.get(k)]
+        # ties: an approved sheet (latest first), else the earliest waiting one, so sibling
+        # looks of a new age all wait on that one sheet instead of queuing behind each other
+        ok = bool(v.get("approved"))
+        return (sum(10 if k in ("age", "identity") else 1 for k in diff), not ok,
+                -v["version"] if ok else v["version"])
+    return min(earlier, key=cost, default=None)
+
+
 def write_sheets(comic, bible, part_no, manifest, pending):
     style_ref = style_ref_path(comic, bible)
     out = comic / "parts" / f"part-{part_no:02d}.sheets.md"
@@ -801,9 +825,7 @@ def write_sheets(comic, bible, part_no, manifest, pending):
                       f"Wait: generate this after the style anchor {anchor} is approved, so every "
                       f"sheet is drawn in the same style. Run --write again to get its prompt.", ""]
             continue
-        prev = next((v for v in reversed(manifest[cid]) if v["version"] < entry["version"]), None)
-        if prev and prev.get("approved") and not (comic / prev["image"]).exists():
-            prev = None   # its sheet was rejected and moved away: draw fresh rather than from a missing file
+        prev = closest_prev(comic, manifest[cid], entry)
         if "CONFIRM" in yaml.safe_dump(entry["look"]):
             lines += [f"## {cid} v{entry['version']}  →  {entry['image']}",
                       f"Wait: bible.yaml still marks parts of {cid}'s look as CONFIRM. Settle those "

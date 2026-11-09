@@ -1,0 +1,1070 @@
+# Part 8: The Missing Hero (source/ch-08.md). Age 12: Wren grows; the season at court in Solmere;
+# the Sun Altar in daylight; the casualty lists for Wyle Crossing; Halden at 18 and the dropped fan;
+# Maribel's betrothal to Duke Merrow; the pale-eyed orphan; the night by the river.
+# Wren 12 and Maribel 15 throughout. Isolde, Edric and Rusk keep their established outfits on purpose:
+# the Ashgroves are visibly shabby at court.
+part: 8
+part_title: The Missing Hero
+cover: p63
+panels:
+  - id: p01
+    frame: full
+    scene_break: true
+    location: nursery
+    characters: [wren]
+    pose: {wren: 'standing at the window looking out, her sleeves too short so her thin wrists show'}
+    shot: medium-wide shot from inside the room
+    action: the twelve-year-old girl stands at the nursery window in a dress she has outgrown, the let-down hem bands visible near the bottom of her skirt, early sun on her face
+    lighting: clear early spring morning light through the window
+    text:
+      - {type: narration, text: "The year I turned twelve, I finally grew."}
+      - {type: narration, text: "It happened all at once, the way it does, as if my body had been waiting for permission."}
+  - id: p02
+    frame: half
+    location: nursery
+    characters: [wren, nurse]
+    pose: {wren: 'standing very straight on the low wooden stool, arms held out from her sides', nurse: 'kneeling on the floor at the hem of the girl''s skirt, frowning, unpicking the hem'}
+    blocking: the girl stands on the stool in the centre; the nurse kneels in front of her at the hem
+    shot: medium shot
+    action: the nurse kneels and unpicks the hem of the girl's skirt to let it down, frowning and grumbling; the girl stands on the stool looking patient
+    lighting: soft morning light
+    text:
+      - {type: narration, text: "Nurse let my hems down in the spring and again before midsummer, and complained both times."}
+  - id: p03
+    frame: wide
+    location: orchard
+    characters: [wren]
+    facing: {wren: back}
+    pose: {wren: 'standing flat-footed at a low old stone wall, looking over the top of it'}
+    shot: medium shot from behind her
+    action: the girl stands at the orchard wall and looks over it easily without standing on anything; a flat stepping stone lies unused in the grass at her feet
+    lighting: bright spring afternoon, blossom on the apple trees
+    text:
+      - {type: narration, text: "My wrists came out of my sleeves. I could see over the orchard wall without standing on the stone."}
+  - id: p04
+    frame: inset
+    location: orchard
+    characters: [wren]
+    pose: {wren: 'looking down thoughtfully, head bowed'}
+    shot: close-up of her face, blossom out of focus behind
+    action: close on the girl's thoughtful face as she looks down, a petal drifting past
+    lighting: soft spring light
+    text:
+      - {type: narration, text: "Whether it was the hearts or only time, I never knew, and there was nobody I could ask."}
+  - id: p05
+    frame: full
+    scene_break: true
+    location: nursery
+    characters: [lady_isolde, wren]
+    pose: {wren: 'sitting on the low wooden stool facing the viewer, her long dark hair loose down her back, not yet braided', lady_isolde: 'standing upright behind the stool, looking down at the top of the girl''s head, surprised'}
+    blocking: the girl sits on the stool in front; her mother stands behind her, her head and shoulders well above the girl's
+    shot: medium shot from the front
+    action: the mother has come to braid the girl's hair and finds she must stand up to reach it; she looks down at the top of her daughter's head
+    lighting: grey morning light from the window
+    text:
+      - {type: narration, text: "My mother noticed it one morning in the nursery, when she came to braid my hair and found she had to stand to reach."}
+  - id: p06
+    frame: inset
+    gap: pause
+    location: nursery
+    characters: [lady_isolde]
+    pose: {lady_isolde: 'standing very still, looking down, lips pressed together, not starting'}
+    shot: close-up of the mother's face from slightly below
+    action: close on the mother's face, still and troubled, looking down at her daughter's hair
+    lighting: grey morning light
+    text:
+      - {type: narration, text: "She stood behind me for a moment without starting."}
+  - id: p07
+    frame: half
+    location: nursery
+    characters: [lady_isolde, wren]
+    pose: {wren: 'sitting on the stool, looking straight ahead', lady_isolde: 'standing behind her, looking down with worried eyes'}
+    blocking: the girl seated in front, her mother standing behind her
+    shot: medium close two-shot
+    action: the mother speaks quietly over the girl's head, worried
+    lighting: grey morning light
+    text:
+      - {type: speech, speaker: lady_isolde, text: "You've grown."}
+      - {type: narration, text: "As if it were one more thing to worry about.", at: [0.376, 0.918]}
+  - id: p08
+    frame: inset
+    location: nursery
+    characters: [wren]
+    pose: {wren: 'sitting with her head tugged back, eyes watering, jaw set, not complaining'}
+    shot: close-up of the girl's face
+    action: close on the girl as her hair is pulled hard into a braid from behind, her eyes watering, enduring it
+    lighting: grey morning light
+    text:
+      - {type: narration, text: "Then she began, and pulled hard enough to make my eyes water, the way she always did."}
+  - id: p09
+    frame: wide
+    scene_break: true
+    location: great_hall
+    characters: [lord_edric]
+    pose: {lord_edric: seated at the table holding an opened letter up to read}
+    props: [merrow_letter]
+    shot: close-up insert of the thick letter in his hands, his face above it out of focus
+    action: the father holds up a letter of thick cream paper with a broken pale-blue wax seal, reading it at the breakfast table
+    lighting: summer morning light
+    text:
+      - {type: narration, text: "The letter came in the summer, from Duke Merrow's steward, on paper so thick it barely folded."}
+  - id: p10
+    frame: full
+    location: great_hall
+    characters: [lord_edric, lady_isolde, maribel, wren]
+    pose: {lord_edric: 'seated at the head of the table, laying the letter down beside his plate', maribel: 'seated, looking up at him', wren: 'seated, looking up at him', lady_isolde: 'seated, very still'}
+    props: [merrow_letter]
+    blocking: the father at the head of the long table on the left; the mother on his near side; the two girls side by side on the far side of the table
+    shot: medium-wide shot of the breakfast table
+    action: the father puts the letter down beside his plate and speaks to the table in general; the family stops eating
+    lighting: summer morning light through the tall windows
+    text:
+      - {type: narration, text: "My father read it at breakfast, twice."}
+      - {type: speech, speaker: lord_edric, text: "We go to court for the season."}
+  - id: p11
+    frame: inset
+    location: great_hall
+    characters: [maribel]
+    pose: {maribel: 'sitting very still, setting her spoon down very carefully, eyes lowered'}
+    shot: close-up
+    action: the fifteen-year-old girl lays her spoon down on the table very carefully, her face composed and closed
+    lighting: summer morning light
+    text:
+      - {type: narration, text: "Maribel put her spoon down very carefully."}
+  - id: p12
+    frame: tall
+    location: great_hall
+    characters: [maribel]
+    pose: {maribel: 'sitting upright with her hands in her lap, looking at nothing, composed'}
+    shot: medium close-up, slightly from the side
+    action: the older girl sits very upright and composed at the table, gazing past the viewer, a young lady already
+    lighting: summer morning light, the water stain on the plaster above
+    text:
+      - {type: narration, text: "She was fifteen. Everyone in the capital knew what the Ashgrove accounts looked like."}
+      - {type: narration, text: "A house with no son, an entail that went to a nephew, and two daughters:"}
+      - {type: narration, text: "one of them Third Grade and pretty, and the other one me."}
+      - {type: narration, text: "Maribel was the house's one asset. She'd known it since she was ten."}
+  - id: p13
+    frame: half
+    location: great_hall
+    characters: [maribel, lord_edric]
+    pose: {maribel: looking at her father steadily, lord_edric: picking up his cup without meeting her eyes}
+    blocking: the father on the left at the head of the table; the older girl on the right
+    shot: medium two-shot across the table
+    action: the older girl looks steadily at her father; he reaches for his cup and does not quite meet her eyes
+    lighting: summer morning light
+    text:
+      - {type: speech, speaker: maribel, text: "Duke Merrow."}
+      - {type: speech, speaker: lord_edric, text: "He'll be there. So will half the kingdom."}
+      - {type: speech, speaker: lord_edric, text: "We leave in a fortnight."}
+  - id: p14
+    frame: bleed
+    scene_break: true
+    location: country_road
+    characters: [rusk, rusk_horse]
+    pose: {rusk: riding the old grey horse at a walk beside the carriage, rusk_horse: walking}
+    props: [ashgrove_carriage]
+    blocking: the carriage rolls along the road toward the viewer; the old knight on the grey horse rides beside its right-hand side
+    shot: extreme wide shot, high angle
+    action: a lone black carriage rolls along a long summer road, the old knight riding alongside on his grey horse, dust trailing behind
+    lighting: hot summer afternoon
+    text:
+      - {type: narration, text: "The King's Road was seven days in the carriage, and my mother used every one of them."}
+  - id: p15
+    frame: full
+    location: carriage
+    characters: [lady_isolde, maribel, wren]
+    pose: {lady_isolde: 'sitting upright, lecturing, one finger raised', maribel: 'sitting with her hands folded, gazing out of the window', wren: 'sitting with her hands folded, listening carefully'}
+    blocking: the mother sits alone on the backward-facing bench on the left; the two girls sit side by side on the forward-facing bench on the right, the older girl by the window
+    shot: medium-wide shot across the carriage
+    action: inside the swaying carriage the mother lectures her two daughters, who sit opposite her
+    lighting: dusty summer light through the small window
+    text:
+      - {type: narration, text: "Forms of address. Which duke outranked which. The four curtsies, and which one you gave to a knight of the King's household."}
+      - {type: narration, text: "How to hold a fan, and how not to. What a lady said when she was asked her Grade, which was nothing, with a smile."}
+  - id: p16
+    frame: wide
+    location: country_road
+    characters: [lady_isolde, maribel, wren]
+    pose: {maribel: sinking into a low curtsy, wren: 'sinking into a low curtsy, wobbling slightly', lady_isolde: 'standing with her hands clasped, watching critically'}
+    props: [ashgrove_carriage]
+    blocking: the two girls curtsy side by side on the grass verge in the middle; the mother stands watching on the left; the carriage waits on the road behind them
+    shot: wide shot
+    action: at a roadside halt the two girls practise curtsies on the grassy verge while their mother watches critically; the carriage waits behind
+    lighting: hot summer afternoon
+    text:
+      - {type: speech, speaker: lady_isolde, text: "Again."}
+  - id: p17
+    frame: inset
+    location: country_road
+    characters: [lady_isolde]
+    pose: {lady_isolde: 'unsmiling, her chin raised'}
+    shot: close-up
+    action: close on the mother's unsmiling face
+    lighting: hot summer afternoon
+    text:
+      - {type: narration, text: "And when we got it right:"}
+      - {type: speech, speaker: lady_isolde, text: "Again."}
+  - id: p18
+    frame: half
+    location: carriage
+    characters: [maribel]
+    pose: {maribel: 'sitting with her eyes on the window, answering without looking round'}
+    shot: medium close-up by the window
+    action: the older girl gazes out of the carriage window, calm and perfect, the countryside sliding past
+    lighting: summer light through the window
+    text:
+      - {type: narration, text: "Maribel bore it the way she bore everything, with her eyes on the window and her answers perfect."}
+  - id: p19
+    frame: half
+    location: carriage
+    characters: [wren]
+    pose: {wren: 'sitting very upright, watching her mother across the carriage with a thoughtful, grown-up look'}
+    shot: medium close-up
+    action: the younger girl watches her mother across the carriage, understanding something
+    lighting: summer light through the window
+    text:
+      - {type: narration, text: "I bore it because I understood it now, in a way I hadn't at six."}
+      - {type: narration, text: "My mother couldn't give us swords."}
+  - id: p20
+    frame: tall
+    location: country_road
+    characters: [wren]
+    pose: {wren: 'sinking into a deep, slow, perfect curtsy, her back straight, eyes lowered'}
+    shot: medium shot, slightly low angle
+    action: the younger girl sinks into a deep, flawless curtsy on the roadside grass
+    lighting: low golden evening light
+    text:
+      - {type: narration, text: "A Ninth Grade girl at court is a joke that walks into every room before she does."}
+      - {type: narration, text: "The only thing standing between her and the punchline is how well she curtsies."}
+  - id: p21
+    frame: inset
+    location: country_road
+    characters: [lady_isolde]
+    pose: {lady_isolde: 'watching, a faint tightness at her mouth that is almost approval'}
+    shot: close-up
+    action: close on the mother as she watches, the faintest flicker of approval held back
+    lighting: low golden evening light
+    text:
+      - {type: narration, text: "My mother was arming us with the only weapon she had."}
+      - {type: narration, text: "I didn't tell her that. I curtsied again."}
+  - id: p22
+    frame: wide
+    scene_break: true
+    location: inn_yard
+    characters: [rusk]
+    facing: {rusk: back}
+    pose: {rusk: 'standing alone at the low wall at the open end of the yard, hands on his belt, looking west'}
+    shot: wide shot from the stable door
+    action: the old knight stands alone at the far end of the empty stable yard, looking west at the sunset
+    lighting: sunset, long shadows, the lantern just lit
+    text:
+      - {type: narration, text: "Master Rusk rode beside the carriage the whole way. The nearer we came to the capital, the quieter he got."}
+      - {type: narration, text: "On the sixth evening, I found him in the stable yard looking west at nothing."}
+  - id: p23
+    frame: half
+    location: inn_yard
+    characters: [wren, rusk]
+    facing: {rusk: back}
+    pose: {wren: walking up behind him, rusk: 'standing at the wall, looking west'}
+    blocking: the old knight at the wall in the foreground on the right with his back to the viewer; the girl approaching from the left
+    shot: medium shot
+    action: the girl comes up beside the old knight at the wall; he does not turn
+    lighting: sunset
+    text:
+      - {type: speech, speaker: wren, text: "You've been there before."}
+  - id: p24
+    frame: tall
+    location: inn_yard
+    characters: [rusk]
+    pose: {rusk: 'looking into the distance, not turning his head, his face tired'}
+    shot: close-up in profile against the sunset
+    action: close on the old knight's weathered profile against the sunset, his eyes far away
+    lighting: red-gold sunset light on one side of his face
+    text:
+      - {type: speech, speaker: rusk, text: "Thirty years, on and off."}
+      - {type: speech, speaker: rusk, text: "They promise you things there, my lady. It's the promising they're best at."}
+  - id: p25
+    frame: bleed
+    scene_break: true
+    location: kings_road
+    characters: []
+    props: [ashgrove_carriage]
+    shot: extreme wide establishing shot, high angle
+    action: the white walls and gold-roofed towers of the capital rise at the end of the long straight road; the great gold sunburst on the cathedral dome flashes in the sun; a small black carriage approaches the gate
+    lighting: bright summer afternoon
+    style_ref: panels/05-p01.png
+    text:
+      - {type: narration, text: "Solmere hadn't changed."}
+      - {type: narration, text: "The last time I'd come through those gates, the crowd had been throwing paper flowers, and I'd been too tired to catch any."}
+  - id: p26
+    frame: full
+    location: sun_altar
+    characters: [wren]
+    facing: {wren: back}
+    pose: {wren: 'seen from behind at the carriage window, her face turned toward the square'}
+    shot: wide shot over the girl's shoulder through the small carriage window
+    action: through the carriage window, past the girl's shoulder, the round white platform at the top of a hundred steps stands in the middle of the great square, the single pillar on top
+    lighting: bright summer afternoon
+    text:
+      - {type: narration, text: "The Sun Altar stood in the great square, where it had always stood. A round white platform at the top of a hundred steps."}
+  - id: p27
+    frame: inset
+    location: carriage
+    characters: [wren]
+    pose: {wren: 'staring out of the window, face pale and very still'}
+    shot: close-up through the window frame
+    action: close on the girl's pale, still face at the carriage window
+    lighting: bright light reflected off white stone
+    text:
+      - {type: narration, text: "I'd known it would be there. I'd thought about it for twelve years. I'd thought I was ready."}
+  - id: p28
+    frame: half
+    location: carriage
+    characters: [wren, lady_isolde]
+    pose: {wren: turning from the window, lady_isolde: 'looking at her daughter, about to object, then not'}
+    blocking: the girl on the right by the window; the mother on the opposite bench on the left
+    shot: medium two-shot
+    action: the girl turns from the window to speak; her mother looks at her face and holds back her usual rebuke
+    lighting: bright summer light
+    text:
+      - {type: speech, speaker: wren, text: "I'd like to walk."}
+      - {type: narration, text: "For once she didn't say a lady doesn't. Maybe it was my face."}
+  - id: p29
+    frame: wide
+    location: sun_altar
+    characters: [wren, maribel]
+    facing: {wren: back, maribel: back}
+    pose: {wren: walking slowly toward the steps, maribel: walking beside her}
+    blocking: the two girls walk side by side, small in the middle of the square, toward the foot of the steps; the younger girl on the left
+    shot: wide shot from behind them
+    action: the two sisters walk alone across the wide sunny square toward the foot of the great white steps
+    lighting: bright summer afternoon
+    text:
+      - {type: narration, text: "Maribel got down with me without being asked."}
+      - {type: narration, text: "I walked across the square. I made myself go close enough to see the steps."}
+  - id: p30
+    frame: tall
+    location: sun_altar
+    characters: [wren, maribel]
+    facing: {wren: back, maribel: back}
+    pose: {wren: standing at the foot of the steps looking up, maribel: standing beside her}
+    extras: pigeons strutting on the steps; a chestnut seller with a smoking iron brazier halfway up; two young apprentices sitting on the top step eating chestnuts and swinging their legs
+    blocking: the girls are small at the bottom of the frame, seen from behind; the steps rise steeply above them to the platform
+    shot: tall low-angle shot up the hundred steps
+    action: the white steps rise in the sun with pigeons, a chestnut seller and two lazy apprentices on them; nothing else; the girls look up from the bottom
+    lighting: bright summer sun on white stone
+    text:
+      - {type: narration, text: "There was nothing on them."}
+      - {type: narration, text: "Pigeons. A man selling hot chestnuts from a brazier halfway up, and two apprentices on the top step eating them, swinging their legs."}
+  - id: p31
+    frame: half
+    location: sun_altar
+    characters: [wren]
+    pose: {wren: 'staring up at the platform, her face drained of colour'}
+    shot: close-up from slightly below
+    action: close on the girl staring up, white-faced, the platform's edge high behind her
+    lighting: harsh summer sun
+    text:
+      - {type: narration, text: "Nobody looked at the altar at all. It was just a thing in the square, the way a well is."}
+  - id: p32
+    frame: half
+    location: sun_altar
+    characters: [maribel, wren]
+    pose: {maribel: looking sideways at her sister with concern, wren: 'looking straight ahead, answering flatly'}
+    blocking: the older girl on the left, the younger on the right
+    shot: medium close two-shot
+    action: the older sister looks at the younger one's pale face; the younger keeps her eyes ahead
+    lighting: bright summer sun
+    text:
+      - {type: speech, speaker: maribel, text: "You've gone white."}
+      - {type: speech, speaker: wren, text: "It's the sun."}
+  - id: p33
+    frame: inset
+    gap: pause
+    location: sun_altar
+    characters: [maribel]
+    pose: {maribel: 'glancing up toward the platform, her face thoughtful'}
+    shot: close-up
+    action: close on the older sister glancing up at the altar, then back, choosing not to ask
+    lighting: bright summer sun
+    text:
+      - {type: narration, text: "She looked at me, and then at the altar, and then back at me, and didn't ask."}
+  - id: p34
+    frame: full
+    scene_break: true
+    location: cathedral_steps
+    characters: [wren]
+    facing: {wren: back}
+    pose: {wren: standing on the top step looking up at the papers on the doors}
+    extras: a thin woman in a shabby brown shawl reading the papers with one hand pressed over her mouth
+    blocking: the woman stands at the left door; the girl stands a little behind on the right
+    shot: wide shot from the steps below
+    action: a woman reads the papers nailed to the great gilded doors with her hand over her mouth; the girl stops behind her to look
+    lighting: afternoon sun, the doors in shadow
+    text:
+      - {type: narration, text: "The casualty lists were nailed to the cathedral doors."}
+      - {type: narration, text: "A woman was reading them with her hand over her mouth. I knew that way of standing. I'd seen it outside a hundred tents."}
+  - id: p35
+    frame: half
+    location: cathedral_steps
+    characters: [wren]
+    facing: {wren: back}
+    pose: {wren: 'standing close to the doors, reading'}
+    shot: over-the-shoulder close shot past her head
+    action: over the girl's shoulder, close on a sheet of paper nailed to the gilded door, closely written in columns
+    lighting: shadow of the doorway
+    text:
+      - {type: narration, text: "The Crossing at Wyle. Raiders out of the south, three hundred, against the levy of the Southmarch."}
+      - {type: narration, text: "The crossing lost. Forty-one dead."}
+  - id: p36
+    frame: inset
+    location: cathedral_steps
+    characters: [wren]
+    pose: {wren: 'very still, eyes fixed on the paper'}
+    shot: close-up of her face
+    action: close on the girl's face as she reads, her eyes going hard and far away
+    lighting: shadow of the doorway
+    text:
+      - {type: narration, text: "I knew Wyle Crossing."}
+  - id: p37
+    frame: bleed
+    gap: pause
+    location: wyle_crossing
+    characters: []
+    extras: a ragged line of farm boys of the levy, about eighteen years old, in rough smocks with spears, standing knee-deep in the ford; on the far bank a mass of raiders in leather and rusty mail with axes coming down the slope
+    shot: extreme wide shot from the near bank
+    action: 'flashback to the old life: a ragged levy of farm boys stands knee-deep in a wide ford while raiders pour down the far bank toward them'
+    lighting: hot hazy afternoon, the colours faded like an old memory
+    style_ref: panels/05-p01.png
+    text:
+      - {type: narration, text: "In the old life I'd been eighteen, a smith's son with a borrowed spear, standing in the river with the Southmarch levy."}
+      - {type: narration, text: "Everybody else had run. I hadn't known enough to run."}
+  - id: p38
+    frame: wide
+    location: wyle_crossing
+    characters: []
+    extras: a broken farm cart dragged sideways across the middle of the ford; eleven farm boys braced behind it with spears levelled over it, soaked to the waist; on the far bank the raiders turning back up the slope
+    shot: wide shot from the side
+    action: 'flashback: a broken cart lies wedged across the ford with a handful of soaked farm boys braced behind it, spears out; on the far bank the raiders give up and turn back'
+    lighting: hot hazy afternoon, faded colours
+    style_ref: panels/05-p01.png
+    text:
+      - {type: narration, text: "I'd dragged a broken cart across the ford and held it there with eleven farm boys until the raiders gave up and went home."}
+      - {type: narration, text: "A mercenary captain called Gage had been watching from the ridge. That was how I'd come to the Iron Company, and everything after."}
+  - id: p39
+    frame: half
+    location: cathedral_steps
+    characters: [wren]
+    pose: {wren: 'standing still, her jaw set, looking at the list'}
+    shot: medium close-up from the side
+    action: back in the present, the girl stands rigid before the list, her jaw set
+    lighting: shadow of the doorway
+    text:
+      - {type: narration, text: "Nobody had dragged a cart across the ford this time. There'd been nobody to do it."}
+      - {type: narration, text: "I read the names. I didn't expect to know any."}
+  - id: p40
+    frame: inset
+    location: cathedral_steps
+    characters: [wren]
+    facing: {wren: back}
+    pose: {wren: 'reading, her head tilted toward one line'}
+    shot: extreme close-up over her shoulder on one line of a closely written list
+    action: over the girl's shoulder, very close on one line partway down a handwritten list on rough paper
+    lighting: shadow of the doorway
+    text:
+      - {type: narration, text: "Wat Fenner, of Lowry, aged seventeen."}
+  - id: p41
+    frame: wide
+    location: wyle_crossing
+    characters: []
+    extras: a skinny freckled farm boy of about sixteen going under in fast brown water, still clutching his spear in both hands, being hauled up by the collar of his smock by a strong young arm reaching in from the top of the frame
+    shot: close shot at water level
+    action: 'flashback: a drowning farm boy is hauled up out of the brown river by his collar, his spear still clenched in both hands, water streaming off him'
+    lighting: hot hazy light, faded colours
+    style_ref: panels/05-p01.png
+    text:
+      - {type: narration, text: "I'd pulled Wat Fenner out of that river by his collar."}
+      - {type: narration, text: "He'd been going under with his spear still in his hands, because nobody had told him to let go of it."}
+  - id: p42
+    frame: half
+    location: varn_inn
+    characters: []
+    extras: a sturdy man of about thirty with a cheerful freckled face in an innkeeper's apron, a small laughing boy of about four on his shoulders; beside him in the doorway a broad, strong woman with her arms folded and a fierce grin
+    shot: medium shot of the doorway
+    action: 'flashback: a cheerful innkeeper stands in his lamplit doorway with his small son on his shoulders and his formidable wife beside him'
+    lighting: warm lamplight at dusk, faded colours
+    style_ref: panels/07-p40.png
+    text:
+      - {type: narration, text: "He'd opened an inn in Varn with a wife who could throw a man out of it single-handed."}
+      - {type: narration, text: "He'd named his first son Cass. He'd been alive when I died."}
+  - id: p43
+    frame: tall
+    gap: pause
+    location: cathedral_steps
+    characters: [wren]
+    pose: {wren: 'standing motionless before the doors, small, her arms at her sides'}
+    shot: tall wide shot, the huge gilded doors towering over her
+    action: the small girl stands motionless before the enormous doors and their papers, dwarfed
+    lighting: the shadow of the doorway lengthening
+    text:
+      - {type: narration, text: "Aged seventeen."}
+      - {type: narration, text: "I stood there for a long time."}
+  - id: p44
+    frame: half
+    location: cathedral_steps
+    characters: [lord_edric]
+    pose: {lord_edric: 'stopped on the steps, half turned, looking down with a small frown'}
+    extras: a sleek, well-fed steward in a fine pale-blue coat with a ledger, one step behind him
+    shot: medium shot, low angle
+    action: the father has come out of the cathedral with another house's steward and stopped, frowning down at his daughter
+    lighting: afternoon sun
+    text:
+      - {type: speech, speaker: lord_edric, text: "What are you doing here?"}
+  - id: p45
+    frame: inset
+    location: cathedral_steps
+    characters: [wren]
+    pose: {wren: looking up at him calmly}
+    shot: close-up
+    action: the girl looks up at her father, calm
+    lighting: shadow of the doorway
+    text:
+      - {type: speech, speaker: wren, text: "Reading."}
+  - id: p46
+    frame: half
+    location: cathedral_steps
+    characters: [lord_edric]
+    pose: {lord_edric: 'looking from the list to his daughter, lips parted as if about to ask something'}
+    shot: medium close-up
+    action: the father looks at the list, then at his daughter, and starts to ask a question
+    lighting: afternoon sun
+    text:
+      - {type: narration, text: "He looked at me, a twelve-year-old girl reading the names of forty-one dead levy-men as if one of them belonged to her."}
+      - {type: narration, text: "I watched him start to ask."}
+  - id: p47
+    frame: inset
+    gap: pause
+    location: cathedral_steps
+    characters: [lord_edric]
+    pose: {lord_edric: 'closing his mouth, looking away'}
+    shot: close-up
+    action: close on the father's face as he closes his mouth and looks away
+    lighting: afternoon sun
+    text:
+      - {type: narration, text: "He didn't."}
+  - id: p48
+    frame: wide
+    location: cathedral_steps
+    characters: [lord_edric, wren]
+    facing: {lord_edric: back}
+    pose: {lord_edric: walking down the steps away from her, wren: 'standing at the doors, watching him go'}
+    blocking: the father in the foreground walking down the steps away from the viewer; the girl small at the doors above
+    shot: wide shot from below
+    action: the father walks down the steps without looking back; the girl stays by the doors
+    lighting: afternoon sun
+    text:
+      - {type: speech, speaker: lord_edric, text: "Your mother's looking for you."}
+  - id: p49
+    frame: full
+    scene_break: true
+    location: palace_gallery
+    characters: [maribel, wren]
+    extras: two court ladies in lavish brocade gowns with towering powdered hair, whispering to each other behind raised open fans
+    blocking: the two ladies on the left in the foreground with their fans; the two sisters walking past in the middle distance on the right
+    shot: medium-wide shot from behind the ladies
+    action: two grand court ladies whisper behind their fans, their eyes following the two sisters walking past
+    lighting: bright afternoon light from the tall windows
+    text:
+      - {type: narration, text: "They talked about us at court. Of course they did. They did it behind their fans, which my mother had taught us to read."}
+      - {type: whisper, text: "Mortgaged to the chimneys. And no son."}
+      - {type: whisper, text: "Well. The elder girl is pretty, I suppose."}
+  - id: p50
+    frame: half
+    location: palace_gallery
+    characters: [maribel, wren]
+    pose: {maribel: 'walking gracefully, turning her head with a perfect, gracious smile', wren: 'walking beside her, eyes lowered'}
+    blocking: the older girl nearer the viewer, the younger beside her
+    shot: medium shot
+    action: the older sister smiles graciously at the ladies as she passes, exactly the right smile; the younger walks beside her
+    lighting: bright afternoon light
+    text:
+      - {type: narration, text: "Maribel smiled at them both as we went by, exactly the right smile:"}
+      - {type: narration, text: "the second one my mother had taught us, the one for ladies of higher rank who had just insulted you."}
+  - id: p51
+    frame: inset
+    gap: pause
+    location: palace_gallery
+    characters: [maribel]
+    pose: {maribel: 'standing just round a corner, the smile gone, her face blank and tired'}
+    shot: close-up
+    action: round the corner, the older girl's smile has gone out of her face completely
+    lighting: the dimmer light round the corner
+    text:
+      - {type: narration, text: "She didn't let it drop until we turned the corner. Then it went out of her face like a candle."}
+  - id: p52
+    frame: wide
+    location: palace_gallery
+    characters: [rusk, wren, maribel]
+    pose: {rusk: stepping back against the wall and bowing, wren: walking, maribel: walking}
+    extras: a proud lord of about sixty in rich dark-green velvet with a heavy gold chain of office on his chest, followed by two clerks carrying armfuls of papers
+    blocking: the lord in green strides toward the viewer down the middle of the gallery; the old knight on the left steps to the wall and bows; the sisters on the right
+    shot: wide shot down the gallery
+    action: a lord in green velvet with a chain of office sweeps down the gallery with two clerks behind him; the old knight steps to the wall and bows
+    lighting: afternoon light
+  - id: p53
+    frame: half
+    location: palace_gallery
+    characters: [rusk]
+    pose: {rusk: bowed low against the wall}
+    extras: the lord in green velvet with the gold chain sweeping past in the foreground, his face turned away
+    shot: medium shot, the lord's green shoulder passing in the foreground
+    action: the lord in green goes by without a glance at the old knight bowing against the wall
+    lighting: afternoon light
+    text:
+      - {type: narration, text: "The man went by without looking at him."}
+  - id: p54
+    frame: half
+    location: palace_gallery
+    characters: [wren, rusk]
+    pose: {wren: looking up at him, rusk: 'straightening up slowly, looking after the lord'}
+    blocking: the old knight on the left, the girl on the right
+    shot: medium two-shot
+    action: the old knight straightens slowly, looking after the lord; the girl looks up at him
+    lighting: afternoon light
+    text:
+      - {type: speech, speaker: wren, text: "Who was that?"}
+      - {type: speech, speaker: rusk, text: "Lord of Harlow Reach."}
+      - {type: speech, speaker: rusk, text: "Should've been me, once. A long time ago."}
+  - id: p55
+    frame: inset
+    location: palace_gallery
+    characters: [rusk]
+    pose: {rusk: 'looking down at the girl, his face softening, a wry half-smile'}
+    shot: close-up
+    action: close on the old knight's face softening into a wry half-smile
+    lighting: afternoon light
+    text:
+      - {type: speech, speaker: rusk, text: "He's welcome to it, my lady. Draughty place. The roof leaks."}
+  - id: p56
+    frame: wide
+    location: palace_gallery
+    characters: [wren]
+    facing: {wren: back}
+    pose: {wren: looking back over her shoulder down the gallery}
+    extras: the small figure of the lord in green velvet far down the gallery
+    shot: wide shot past the girl down the gallery
+    action: the girl looks back down the long bright gallery at the distant figure in green velvet
+    lighting: afternoon light
+    text:
+      - {type: narration, text: "I looked back down the gallery at the green velvet and thought about thirty years."}
+  - id: p57
+    frame: bleed
+    scene_break: true
+    location: hall_of_dawn
+    characters: []
+    extras: a crowd of richly dressed nobles at the banquet tables and in the aisle
+    shot: extreme wide establishing shot down the length of the hall
+    action: the vast golden hall blazes with braziers and candlelight, packed with nobles at the feast
+    lighting: warm gold evening light from braziers and candles
+    style_ref: panels/02-p08.png
+    text:
+      - {type: narration, text: "The feast was in the Hall of the Dawn. Gold everywhere."}
+      - {type: narration, text: "It was the largest room I had ever been in that didn't have a dragon in it."}
+      - {type: narration, text: "The last time I'd stood in it, a king had poured me a cup of wine."}
+  - id: p58
+    frame: tall
+    location: hall_of_dawn
+    characters: [halden]
+    pose: {halden: 'leaning by a white pillar, laughing openly, head thrown back a little'}
+    extras: a laughing circle of young nobles and ladies around him
+    shot: medium shot, slightly low angle, the golden pillar behind him
+    action: a golden-haired young knight in white and gold leans against a pillar laughing, and everyone around him laughs too
+    lighting: warm gold candlelight
+    text:
+      - {type: narration, text: "He was eighteen. Newly knighted, the youngest of the King's household, with the Champion's eye on him and half the hall's."}
+      - {type: narration, text: "Everybody near him was laughing too, because that was what happened near Halden Brask."}
+  - id: p59
+    frame: half
+    location: hall_of_dawn
+    characters: [halden, maribel, lady_isolde, wren]
+    pose: {halden: bowing gallantly to the older girl, maribel: 'blushing, curtsying', lady_isolde: presenting her daughters, wren: standing a little behind}
+    blocking: the young knight on the left bowing; the older girl in the middle; the mother behind her; the younger girl at the right edge
+    shot: medium-wide shot
+    action: the mother presents her daughters; the young knight bows to the older girl, who blushes
+    lighting: warm gold candlelight
+    text:
+      - {type: narration, text: "My mother brought us to him, because everybody brought their daughters to him."}
+  - id: p60
+    frame: half
+    location: hall_of_dawn
+    characters: [halden]
+    pose: {halden: 'turning and looking down with a kind, slightly pitying smile'}
+    shot: medium close-up from the girl's eye level, looking up at him
+    action: the young knight turns and looks down with a kind, faintly pitying smile
+    lighting: warm gold candlelight
+    text:
+      - {type: narration, text: "I watched him decide to be kind about it, the way you'd be kind to a lame dog."}
+      - {type: speech, speaker: halden, text: "And this must be Lady Wren. I hear you ride."}
+  - id: p61
+    frame: tall
+    location: hall_of_dawn
+    characters: [wren]
+    pose: {wren: 'sinking into a deep, slow, perfect curtsy, the fan in her hand, eyes lowered'}
+    shot: medium shot
+    action: the girl sinks into a deep, flawless curtsy on the gold-veined marble floor
+    lighting: warm gold candlelight
+    text:
+      - {type: narration, text: "The third curtsy, the one for a knight of the King's household, low and slow and perfect. My mother's curtsy."}
+  - id: p62
+    frame: inset
+    location: hall_of_dawn
+    characters: [wren]
+    pose: {wren: 'rising from the curtsy, only the hem of her grey skirt visible at the top of the frame'}
+    props: [wren_fan]
+    shot: close-up at floor level
+    action: the small paper fan tumbles through the air toward the gold-veined marble floor beside the hem of a grey silk skirt
+    lighting: warm gold candlelight
+    text:
+      - {type: narration, text: "My fan slipped out of my fingers as I came up."}
+  - id: p63
+    frame: full
+    location: hall_of_dawn
+    characters: [halden, wren]
+    pose: {halden: 'down on one knee on the marble floor, holding the fan up toward her with both hands, smiling warmly', wren: 'standing over him, perfectly still, her face unreadable'}
+    blocking: the young knight kneels on the left, looking up; the girl stands on the right, looking down at him
+    shot: medium-wide shot from the side
+    action: the young knight has gone down on one knee to pick up the fan and holds it up to the girl with both hands, smiling; she stands looking down at him, very still
+    lighting: warm gold candlelight, the golden pillars behind
+    text:
+      - {type: narration, text: "He was quicker than I was. He went down on one knee to pick it up, which he didn't have to do."}
+      - {type: narration, text: "The last time Halden Brask had knelt beside me in this hall, he'd been holding a cup."}
+  - id: p64
+    frame: half
+    location: hall_of_dawn
+    characters: [wren]
+    pose: {wren: 'holding the closed fan against her chest, perfectly composed, her eyes cold'}
+    shot: close-up
+    action: the girl holds the fan, her face composed and polite, her eyes cold and steady
+    lighting: warm gold candlelight
+    text:
+      - {type: narration, text: "I took the fan. My hand didn't shake. Cassian had stood at the edge of the burial pits, and I could stand here."}
+      - {type: speech, speaker: wren, text: "Thank you, Sir Halden."}
+  - id: p65
+    frame: half
+    location: hall_of_dawn
+    characters: [halden, maribel]
+    pose: {halden: 'standing, brushing off his knee, already turning to the older girl with a smile', maribel: smiling politely}
+    blocking: the young knight on the left turning away toward the older girl on the right
+    shot: medium two-shot
+    action: the young knight gets up, brushes his knee and turns back to the older sister
+    lighting: warm gold candlelight
+    text:
+      - {type: speech, speaker: halden, text: "My pleasure, my lady."}
+      - {type: narration, text: "I was forgotten, the way the Ninth Grade one always is, which was exactly what I wanted."}
+  - id: p66
+    frame: wide
+    location: hall_of_dawn
+    characters: [lady_isolde, wren, halden]
+    pose: {lady_isolde: standing with her hands folded, wren: 'standing beside her mother, watching across the hall', halden: 'small in the distance, dancing'}
+    extras: dancing couples between the tables
+    blocking: the mother and the girl stand at the edge of the hall in the foreground on the left; far across the floor the young knight dances
+    shot: wide shot
+    action: the girl stands at the edge of the hall beside her mother, watching the young knight far across the floor
+    lighting: warm gold candlelight
+    text:
+      - {type: narration, text: "I stood beside my mother and watched him all evening."}
+  - id: p67
+    frame: inset
+    location: hall_of_dawn
+    characters: [wren]
+    pose: {wren: 'standing still, her eyes cold and calculating'}
+    shot: extreme close-up of her grey-green eyes
+    action: very close on the girl's cold, steady eyes, reflecting candlelight
+    lighting: candlelight
+    text:
+      - {type: narration, text: "I knew where the knife was, under my sleeve, where it always was now."}
+      - {type: narration, text: "I knew where his kidney was, and how long it took, and which door I'd go out of."}
+  - id: p68
+    frame: half
+    location: hall_of_dawn
+    characters: [halden]
+    pose: {halden: 'laughing, young and carefree, mid-dance'}
+    shot: medium shot
+    action: the young knight laughs as he dances, carefree and boyish
+    lighting: warm gold candlelight
+    text:
+      - {type: narration, text: "He hadn't done anything yet. He was eighteen, and laughing, and he'd picked up a little girl's fan."}
+  - id: p69
+    frame: tall
+    location: hall_of_dawn
+    characters: [wren]
+    pose: {wren: 'standing in shadow beside a pillar, half her face in darkness'}
+    shot: medium close-up, half in shadow
+    action: the girl stands half in a pillar's shadow, her face split between gold light and darkness
+    lighting: gold light on one side, deep shadow on the other
+    text:
+      - {type: narration, text: "In fifteen years he'd pour a cup of wine for the man who'd saved the kingdom,"}
+      - {type: narration, text: "and hold a sword over a sixteen-year-old girl on a white stone platform. But he hadn't done any of it yet."}
+      - {type: narration, text: "Do you punish a man for a crime he hasn't committed yet?"}
+  - id: p70
+    frame: half
+    location: hall_of_dawn
+    characters: [halden, maribel]
+    pose: {halden: 'dancing with her, smiling', maribel: 'dancing, smiling the correct smile'}
+    shot: medium-wide shot
+    action: the young knight dances with the older sister, both smiling
+    lighting: warm gold candlelight
+    text:
+      - {type: narration, text: "Cassian would have said no. Soldiers have rules, because without them all you are is a killer with a flag."}
+      - {type: narration, text: "I wasn't sure any more that I was Cassian."}
+  - id: p71
+    frame: inset
+    gap: pause
+    location: hall_of_dawn
+    characters: [wren]
+    pose: {wren: 'smiling politely, a small, controlled smile that does not reach her eyes'}
+    shot: close-up
+    action: close on the girl's small, polite smile; her eyes stay cold
+    lighting: warm gold candlelight
+    text:
+      - {type: narration, text: "I didn't take the knife out."}
+      - {type: narration, text: "I decided, the way you decide not to cross a river until you've seen how deep it is, that I would watch him."}
+      - {type: narration, text: "For now."}
+  - id: p72
+    frame: tall
+    scene_break: true
+    location: hall_of_dawn
+    characters: [duke_merrow]
+    pose: {duke_merrow: 'standing with his hands folded, speaking softly, smiling gently'}
+    extras: nobles leaning in to listen around him
+    shot: medium shot
+    action: a gentle silver-haired old duke speaks softly, and the nobles around him lean closer to hear
+    lighting: warm gold candlelight
+    text:
+      - {type: narration, text: "The betrothal was announced on the last night of the feast."}
+      - {type: narration, text: "Duke Merrow was fifty, silver-haired and soft-spoken. He gave money to the cathedral and the poor, and was known for both."}
+      - {type: narration, text: "When he spoke, people leaned closer to hear."}
+  - id: p73
+    frame: full
+    location: hall_of_dawn
+    characters: [duke_merrow, maribel]
+    pose: {duke_merrow: bowing his head over her hand, maribel: 'standing very straight, smiling'}
+    extras: nobles applauding around them
+    blocking: the old duke on the left bowing; the girl on the right smiling
+    shot: medium-wide shot
+    action: the old duke bows over the fifteen-year-old girl's hand while the hall applauds; she smiles
+    lighting: warm gold candlelight
+    text:
+      - {type: narration, text: "He kissed Maribel's hand. She smiled. The whole hall applauded."}
+  - id: p74
+    frame: inset
+    location: hall_of_dawn
+    characters: [lord_edric]
+    pose: {lord_edric: 'standing, his shoulders loosened, his face relieved and almost young'}
+    shot: close-up
+    action: close on the father's face, the tension gone from it, relieved
+    lighting: warm gold candlelight
+    text:
+      - {type: narration, text: "My father looked, for the first time in my life, like a man who had paid off a debt."}
+  - id: p75
+    frame: bleed
+    scene_break: true
+    location: cathedral_steps
+    characters: [duke_merrow]
+    pose: {duke_merrow: 'standing at the foot of the steps, his hands folded and his head bowed'}
+    extras: twenty orphan children in clean plain grey smocks standing in two rows on the steps; a priest in white robes walking along them holding up a gold sunburst; townsfolk watching
+    blocking: the children in two rows across the steps; the priest walking along the front row; the old duke at the bottom of the steps in the foreground
+    shot: wide shot
+    action: two rows of orphans in grey smocks stand on the cathedral steps as a priest blesses them; the duke stands at the bottom with his head humbly bowed
+    lighting: bright clean morning light
+    text:
+      - {type: narration, text: "The next morning, his charity brought a cart of orphans to the cathedral square to be blessed."}
+      - {type: narration, text: "His famous charity, that took in orphans from the border villages and raised them in the Light."}
+  - id: p76
+    frame: half
+    location: cathedral_steps
+    characters: []
+    extras: 'a little boy of about four in a grey smock at the end of a row of orphans: black hair, a pale, pinched face, and very pale, ice-blue eyes'
+    shot: close-up
+    action: close on a small orphan boy with black hair, a pale pinched face and eerie pale ice-blue eyes
+    lighting: bright morning light
+    style_ref: panels/07-p45.png
+    text:
+      - {type: narration, text: "At the end of the second row, there was a little boy with black hair and a pale, pinched face,"}
+      - {type: narration, text: "and eyes the colour of new ice."}
+  - id: p77
+    frame: inset
+    location: cathedral_steps
+    characters: [wren]
+    pose: {wren: 'frozen, staring, all colour gone from her face'}
+    shot: close-up
+    action: close on the girl, frozen, staring
+    lighting: bright morning light
+    text:
+      - {type: narration, text: "I went cold all the way down."}
+  - id: p78
+    frame: half
+    location: cathedral_steps
+    characters: [wren]
+    pose: {wren: 'standing by the cart, asking'}
+    extras: a kindly woman in a plain grey dress and white cap minding the orphans beside a plain farm cart, the little black-haired boy beside her
+    blocking: the girl on the left; the woman and the boy by the cart on the right
+    shot: medium shot
+    action: the girl stands by the orphans' cart and asks the woman minding them a question
+    lighting: bright morning light
+    text:
+      - {type: speech, speaker: wren, text: "How old is the little one?"}
+      - {type: speech, text: "Four, my lady."}
+  - id: p79
+    frame: half
+    location: cathedral_steps
+    characters: [wren]
+    facing: {wren: back}
+    pose: {wren: standing watching}
+    extras: the woman in the grey dress lifting the little black-haired boy up into the cart among the other orphans
+    shot: medium shot past the girl
+    action: the woman lifts the little boy into the cart; the girl watches
+    lighting: bright morning light
+    text:
+      - {type: narration, text: "Not her. Too old, and a boy. I'd known that the moment I saw him. I still asked."}
+      - {type: narration, text: "I asked about every pale-eyed child I ever saw, that year and every year after, as if one day the answer would be different."}
+  - id: p80
+    frame: tall
+    location: cathedral_steps
+    characters: [duke_merrow]
+    pose: {duke_merrow: 'reaching up toward the passing cart with a gentle smile, his hand out of frame'}
+    extras: the cart of orphans rolling past him, the little black-haired boy at its tail
+    shot: medium shot
+    action: the old duke reaches up toward the passing cart with a gentle, fond smile
+    lighting: bright morning light
+    text:
+      - {type: narration, text: "The Duke patted the boy's head as the cart went past him. Very gently."}
+  - id: p81
+    frame: full
+    scene_break: true
+    location: river_bedroom
+    characters: [maribel, wren]
+    pose: {maribel: 'lying on her back in the narrow bed, eyes open, staring at the ceiling', wren: 'lying on her side beside her sister, eyes open'}
+    blocking: both girls share the one narrow bed, the older girl nearer the window, the younger nearer the viewer
+    shot: high-angle wide shot of the bed
+    action: the two sisters lie awake side by side in a narrow bed in a bare rented room, faint light from the window
+    lighting: night, very dark, faint blue light from the small window
+    text:
+      - {type: narration, text: "That night, in the narrow bedroom of the house my father had rented by the river,"}
+      - {type: narration, text: "Maribel and I lay in the dark and didn't sleep."}
+  - id: p82
+    frame: half
+    location: river_bedroom
+    characters: [maribel]
+    pose: {maribel: 'lying on her back, staring at the ceiling'}
+    shot: close-up from above
+    action: the older sister speaks to the ceiling in the dark
+    lighting: night, faint blue window light
+    text:
+      - {type: speech, speaker: maribel, text: "He's very kind."}
+      - {type: speech, speaker: maribel, text: "Everyone says he's very kind."}
+  - id: p83
+    frame: inset
+    location: river_bedroom
+    characters: [wren]
+    pose: {wren: 'lying on her side, looking at her sister'}
+    shot: close-up
+    action: the younger sister watches her in the dark
+    lighting: night, faint blue window light
+    text:
+      - {type: speech, speaker: wren, text: "Do you want to marry him?"}
+  - id: p84
+    frame: tall
+    location: river_bedroom
+    characters: [maribel]
+    pose: {maribel: 'lying on her back, speaking lightly with a brittle little smile'}
+    shot: medium close-up from above
+    action: the older sister answers lightly, a brittle smile on her face
+    lighting: night, faint blue window light
+    text:
+      - {type: speech, speaker: maribel, text: "I want the roof to stay on."}
+      - {type: speech, speaker: maribel, text: "And I want you to have a dowry, one day, so you don't have to go to the Dawn Sisters and shave your head."}
+      - {type: speech, speaker: maribel, text: "And I want Mother to stop counting the candles."}
+  - id: p85
+    frame: half
+    gap: pause
+    location: river_bedroom
+    characters: [maribel]
+    pose: {maribel: 'lying still, the smile fixed on her face like a mask, her eyes glistening'}
+    shot: close-up
+    action: close on the older sister's face, the smile fixed and empty like a mask
+    lighting: night, faint blue window light
+    text:
+      - {type: speech, speaker: maribel, text: "He's very kind."}
+      - {type: narration, text: "I'd worn a mask for most of two lives. I knew what one looked like from the inside."}
+      - {type: narration, text: "I'd never seen Maribel wear one before."}
+  - id: p86
+    frame: wide
+    location: river_bedroom
+    characters: [wren, maribel]
+    pose: {wren: lying close against her sister under the quilt, maribel: lying still}
+    blocking: the two sisters side by side under the quilt, their arms hidden beneath it
+    shot: medium shot from above, their hands hidden under the quilt
+    action: the younger sister shifts closer under the quilt; their hands are hidden beneath it
+    lighting: night, faint blue window light
+    text:
+      - {type: narration, text: "I found her hand under the quilt and held it. She let me."}
+  - id: p87
+    frame: half
+    location: river_bedroom
+    characters: [maribel, wren]
+    pose: {maribel: 'lying on her back, eyes closed', wren: lying on her side facing her}
+    blocking: the older sister on the left, the younger on the right
+    shot: close two-shot from above
+    action: the sisters lie in the dark, the older one with her eyes closed
+    lighting: night, very dark
+    text:
+      - {type: speech, speaker: maribel, text: "Don't look at me like that."}
+      - {type: speech, speaker: wren, text: "I can't see you. It's dark."}
+      - {type: speech, speaker: maribel, text: "I can feel you doing it."}
+  - id: p88
+    frame: tall
+    location: river_bedroom
+    characters: [maribel]
+    pose: {maribel: 'turning her head on the pillow toward her sister, eyes open and serious'}
+    shot: close-up
+    action: the older sister turns her head on the pillow and looks at her sister, serious
+    lighting: night, faint blue window light
+    text:
+      - {type: speech, speaker: maribel, text: "You're not looking at me like Father does. You promised you wouldn't, and you don't."}
+      - {type: speech, speaker: maribel, text: "You're looking at me like you're going to do something about it."}
+  - id: p89
+    frame: half
+    location: river_bedroom
+    characters: [maribel, wren]
+    pose: {maribel: 'turned over on her side away from her sister, eyes closed', wren: 'lying on her back, wide awake'}
+    shot: medium shot from above
+    action: the older sister has turned over to sleep; the younger lies awake beside her, staring up
+    lighting: night, very dark
+    text:
+      - {type: narration, text: "She squeezed my hand, hard, and turned over and put her cold feet on my shins and went to sleep, or pretended to."}
+      - {type: narration, text: "I lay awake."}
+  - id: p90
+    frame: bleed
+    location: river_bedroom
+    characters: []
+    shot: view through the small bare window across the dark river
+    action: through the small window, the black river and, on the far bank, the palace's many windows still blazing with light, reflected in the water
+    lighting: night, golden palace lights on black water
+    style_ref: panels/05-p40.png
+    text:
+      - {type: narration, text: "Somewhere across the river, the lights of the palace were still burning, and Halden Brask was still dancing."}
+      - {type: narration, text: "Nobody in the whole bright city was thinking about Wyle Crossing."}
+  - id: p91
+    frame: full
+    location: river_bedroom
+    characters: [wren]
+    pose: {wren: lying on her back with her eyes open in the dark}
+    shot: close-up from above
+    action: close on the girl lying awake in the dark, her eyes open
+    lighting: night, a thin line of blue light across her face
+    text:
+      - {type: narration, text: "A battle I'd won once had been lost, and nobody would ever know it could have gone the other way."}
+      - {type: narration, text: "That was what the world without Cassian Vale looked like."}
+      - {type: narration, text: "Not a world where nothing happened. A world where the same things happened, and other people paid for them."}

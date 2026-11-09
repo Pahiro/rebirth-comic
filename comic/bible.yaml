@@ -456,6 +456,15 @@ characters:
     creature: true
     sheet: false
     identity: "the old hound: an old, lean tan-and-black hunting hound with long drooping ears, a grey muzzle and a stiff, crooked left foreleg from an old injury"   # the hound that came home limping in ch 5
+  duke_merrow:   # ch 8; derived look
+    aka: [duke, the duke, old man]
+    heritage: northern European-looking, fair skin, softly flushed at the cheeks
+    identity: "Duke Merrow: man, 50, of middle height and soft, comfortable build, a gentle, deeply lined face with kind, heavy-lidded pale-blue eyes, a neatly trimmed short silver beard, a soft, patient smile"
+    hair: thick silver-white hair, combed neatly back from the forehead to the collar
+    outfit:
+      base: a long, sober dove-grey velvet robe-coat to the ankles, very fine but deliberately plain, with no embroidery or jewels, a high white linen collar, soft grey leather shoes; a small plain gold sunburst of the Dawn on a simple plain gold chain at his throat
+      back: plain back of the long dove-grey velvet robe-coat
+
 
 # How each kind of mana looks (story/mana-visuals.md). Panels use these ids in fx: [{power: ...}].
 powers:
@@ -592,6 +601,13 @@ props:
     description: a thick, battered ledger bound in black leather, its pages filled with small cramped handwriting in brown-black ink
   scale_sack:
     description: a coarse, lumpy hessian sack tied at the neck with twine
+  merrow_letter:   # ch 8
+    description: a folded letter on very thick, cream-coloured paper, stiff enough to barely fold, sealed with a large disc of pale-blue wax pressed with a sunburst
+  wren_fan:   # ch 8; derived: a cheap, plain fan, the Ashgroves are poor
+    description: a small folding fan of plain ivory-coloured paper on thin pale wooden sticks, painted with a single sprig of grey-green willow leaves, a short loop of faded green silk cord at the end
+  ashgrove_carriage:   # ch 8; derived
+    description: an old-fashioned, well-kept but shabby black travelling carriage on four tall spoked wheels, its black lacquer dulled and scratched, small square windows with faded dark-green curtains, a trunk strapped on the back under oiled canvas, the Ashgrove arms on the door painted over long ago to a plain dark patch, drawn by two bay horses with a coachman in a brown coat up on the box
+
 
 locations:
   throat_slope:
@@ -954,6 +970,77 @@ locations:
       ridge fading into blue haze, thin threads of grey smoke rising from dozens of tiny villages scattered
       along them, and on the far horizon the long black line of the Cinderlands with a dull orange glow
       along its crest
+  carriage:   # ch 8
+    setting: interior
+    sheet: true
+    description: >-
+      the cramped interior of an old travelling carriage: two facing padded benches upholstered in worn,
+      faded dark-green velvet with the nap rubbed bare at the edges, dark varnished wooden panelling, a
+      small square window in each door with faded dark-green curtains tied back, a brass grab handle by
+      each window, a low ceiling quilted in the same faded green
+    layout: >-
+      exactly two benches facing each other across a narrow space barely a knee's width apart; exactly
+      one door with one small square window on each side, between the benches; the backward-facing bench
+      is behind the coachman, the forward-facing bench at the back; never more than two benches, never a
+      table
+  inn_yard:   # ch 8
+    setting: exterior
+    description: >-
+      the cobbled stable yard behind a country coaching inn at sunset: a long low stable block of
+      grey stone with half-doors along one side, a stone horse trough, a lantern hung on an iron bracket
+      beside the stable door, the two-storey timber-framed inn behind; beyond a low wall at the open
+      west end, flat fields running to the sunset
+  cathedral_steps:   # ch 8
+    setting: exterior
+    sheet: true
+    description: >-
+      the top of the broad steps in front of the great white cathedral of Solmere, on the side of the
+      great square: a wide flight of shallow white stone steps leading up to a pair of enormous
+      gilded bronze doors under a pointed arch carved with sunbursts; tall white stone walls and a gold
+      dome above; on both doors sheets of rough paper nailed up at chest height, covered in closely
+      written columns
+    layout: >-
+      the steps run up to exactly one pair of tall gilded bronze doors in the middle of the front wall;
+      the papers are nailed on both doors at chest height; one thick white stone column stands at each
+      side of the doors; the open square lies at the foot of the steps behind the viewer
+  wyle_crossing:   # ch 8, flashback to the old life
+    setting: exterior
+    description: >-
+      a wide, shallow river ford in open southern country under a hot, hazy sky: brown water to the
+      knees running fast over stones, low muddy banks with trampled reeds, a far bank rising to a low
+      scrubby ridge
+  varn_inn:   # ch 8, flashback to the old life
+    setting: exterior
+    description: >-
+      the warm, lamplit doorway of a small, cheerful timber-framed tavern on a town street at dusk, a
+      painted wooden sign without words hanging over the door showing a tankard, flower boxes under the
+      windows, warm yellow light spilling onto wet cobbles
+  palace_gallery:   # ch 8
+    setting: interior
+    sheet: true
+    description: >-
+      a long, grand gallery in the royal palace of Solmere: a polished floor of white and pale-gold
+      marble squares, tall arched windows full of afternoon light along one side, white walls hung with
+      huge gilt-framed paintings of kings and battles along the other, gilded sunburst mouldings on a
+      high white vaulted ceiling, little gilt benches between the paintings, courtiers in rich clothes
+      strolling in pairs
+    layout: >-
+      looking down the gallery from the near end, the tall arched windows are always on the right and
+      the paintings always on the left; the gallery ends in a wide arched opening where it turns a corner
+      to the left
+  river_bedroom:   # ch 8
+    setting: interior
+    sheet: true
+    description: >-
+      a narrow, plain rented bedroom in a tall old town house by the river: bare whitewashed walls
+      stained at the corners, a low sloping ceiling with one dark beam, a single narrow wooden bed with
+      a thin patched quilt, a small wooden chest at its foot, a rickety chair with a folded gown over it,
+      one small window with no curtain
+    layout: >-
+      the bed's head is against the left wall; exactly one small window, in the far wall beside the
+      bed's head, looking out over the dark river at the lights of a palace on the far bank; the door is
+      in the right wall; the room is never mirrored
+
 
 prompt_state_keys: [time, weather]
 
