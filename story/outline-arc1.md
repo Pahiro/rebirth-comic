@@ -29,6 +29,12 @@ Arc 1 is chapters 1–13 of Season 1 (see `ending-and-arcs.md`). Chapters 1–7 
   comes round, Wren has nothing to go on. She searches and fails. The first time she sees Rook in
   this life is in the cage.
 
+- **Isolde and Edric age from chapter 9 (decided 2026-11-09).** The bible still has Isolde at 30
+  and Edric at about 36, the ages at Wren's birth, and parts 1-8 keep those looks. From part 9
+  (Wren 14) add ledger events for both: Isolde about 44, Edric about 50, with grey in their hair
+  and deeper lines. Each needs a new sheet, drawn from their current one with a note on what
+  to keep.
+
 ## Chapters
 
 1. **A Heart for a Heart.** *(Written.)* The Throat, Vharoth's caldera, at the end of the Ashfall
