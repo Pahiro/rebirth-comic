@@ -16,7 +16,7 @@ panels:
     action: the older girl, taller now, kneels on the bed in her nightdress stuffing a long bolster under the quilt beside her into the shape of a sleeping child
     lighting: night, a single candle
     text:
-      - {type: narration, text: "Maribel covered for me. She was twelve, and then thirteen, and then fourteen, and very clever at not seeming clever."}
+      - {type: narration, text: "Maribel covered for me. She was twelve, and then thirteen, and then fourteen, and very clever at not seeming clever.", at: [0.305, 0.067]}
       - {type: narration, text: "She never asked where I went. She just made sure nobody else found out."}
   - id: p02
     frame: full
@@ -29,7 +29,8 @@ panels:
     action: the nurse peers in round the door holding up a candle; in the bed the older girl lies with her eyes shut and her arm across the bolster, so that it looks like two sleeping girls
     lighting: night, the nurse's candle
     text:
-      - {type: narration, text: "So that if Nurse looked in, she'd see two sleeping girls.", at: [0.255, 0.593], wrap: 0.473}
+      - {type: narration, text: "So that if Nurse looked in, she'd see two sleeping girls.", at: [0.255, 0.593], wrap: 0.52}
+      - {type: narration, text: "she tucks a doll under the quilt with just its hair showing, then curls her arm around it", at: [0.322, 0.031]}
   - id: p03
     frame: full
     location: great_hall
@@ -67,7 +68,7 @@ panels:
     lighting: night, moonlight through the window
     text:
       - {type: narration, text: "That night she sat up in bed when I came in, and she wasn't pretending to be asleep."}
-      - {type: speech, text: "I fell out of a tree for you today.", speaker: maribel}
+      - {type: speech, text: "I fell out of a tree for you today.", speaker: maribel, at: [0.733, 0.18]}
     frame: full
   - id: p06
     frame: inset
@@ -80,7 +81,7 @@ panels:
     lighting: night, moonlight
     text:
       - {type: speech, text: "Next time it won't be a tree. Next time it'll be you, and nobody will find you,", speaker: maribel}
-      - {type: speech, text: "and I'll be at breakfast telling Father you had bad dreams while you're lying dead in a ditch.", speaker: maribel}
+      - {type: speech, text: "and I'll be at breakfast telling Father you had bad dreams while you're lying dead in a ditch.", speaker: maribel, at: [-0.111, 1.521], to: [0.071, 1.052]}
   - id: p07
     location: nursery
     characters: [wren, maribel]
@@ -91,9 +92,9 @@ panels:
     action: the little girl sits down on the end of the bed, quiet and steady; the older girl glares at her from the head of the bed
     lighting: night, moonlight
     text:
-      - {type: speech, text: "I can't tell you.", speaker: wren}
-      - {type: speech, text: "Then I'll tell him.", speaker: maribel}
-      - {type: speech, text: "Then tell him. I'll still have to go.", speaker: wren}
+      - {type: speech, text: "I can't tell you.", speaker: wren, at: [0.471, 0.205], to: [0.376, 0.267]}
+      - {type: speech, text: "Then I'll tell him.", speaker: maribel, at: [0.734, 0.416], to: [0.771, 0.346]}
+      - {type: speech, text: "Then tell him. I'll still have to go.", speaker: wren, at: [0.258, 0.577], to: [0.248, 0.485]}
     frame: full
   - id: p08
     frame: inset
@@ -116,8 +117,8 @@ panels:
     action: the older girl leans forward and grips the little girl's wrist hard, fierce through her tears; the little girl lets her
     lighting: night, moonlight
     text:
-      - {type: speech, text: "Then you come back by first light. And you wake me. Every time.", speaker: maribel}
-      - {type: speech, text: "And I look at you, all of you, and you let me.", speaker: maribel}
+      - {type: speech, text: "Then you come back by first light. And you wake me. Every time.", speaker: maribel, to: [0.628, 0.277]}
+      - {type: speech, text: "And I look at you, all of you, and you let me.", speaker: maribel, to: [0.669, 0.412], at: [0.746, 0.696]}
     frame: full
   - id: p10
     location: nursery
@@ -129,8 +130,8 @@ panels:
     action: the older girl stares hard at the little girl, still holding her wrist; the little girl nods once
     lighting: night, moonlight
     text:
-      - {type: speech, text: "And if you're not back by first light, I go to Father, and I won't care what he does to you.", speaker: maribel}
-      - {type: speech, text: "All right.", speaker: wren}
+      - {type: speech, text: "And if you're not back by first light, I go to Father, and I won't care what he does to you.", speaker: maribel, at: [0.728, 0.421], to: [0.613, 0.252]}
+      - {type: speech, text: "All right.", speaker: wren, at: [0.267, 0.531], to: [0.299, 0.435]}
     frame: full
   - id: p11
     frame: wide
@@ -141,7 +142,7 @@ panels:
     action: 'the dark manor at night seen across the yard: one dim window high up in the house, and in the foreground the lamp glowing in the stable doorway'
     lighting: night, a three-quarter moon, a lamp in the stable doorway
     text:
-      - {type: narration, text: "It was the same rule Master Rusk had made. Neither of them ever knew about the other."}
+      - {type: narration, text: "It was the same rule Master Rusk had made. Neither of them ever knew about the other.", at: [0.313, 0.031]}
   - id: p12
     frame: full
     location: nursery
@@ -153,7 +154,7 @@ panels:
     action: the little girl slides into bed in the dark; the older girl is sitting up, wide awake, looking her over carefully in the moonlight, from her face down to her hands
     lighting: night, faint moonlight
     text:
-      - {type: narration, text: "Every time I came back after that, she was awake. She'd look at me in the moonlight, all of me, the way she'd said."}
+      - {type: narration, text: "Every time I came back after that, she was awake. She'd look at me in the moonlight, all of me, the way she'd said.", at: [0.295, 0.051]}
       - {type: narration, text: "And then she'd lie down and put her cold feet on my shins, as if she were checking I was all there."}
   - id: p13
     frame: inset
@@ -758,7 +759,8 @@ panels:
     action: 'seen from inside the dark room: the older girl stands barefoot in the half-open doorway with one hand flat on the door, blocking it; beyond her in the dark corridor the lady holds a candle and looks past her into the room'
     lighting: night, the lady's candle in the corridor
     text:
-      - {type: narration, text: "The fifth night she didn't go away."}
+      - {type: narration, text: "The fifth night she didn't go away.", at: [0.661, 0.028]}
+    mirror: true
   - id: p64
     frame: inset
     overlap: 0.15
@@ -769,18 +771,18 @@ panels:
     action: the lady's face lit by the candle, eyes lowered, very still, full of sorrow
     lighting: night, candlelight from below
     text:
-      - {type: speech, text: "When she was born, the midwife put her in my arms and told me there'd be no more.", speaker: lady_isolde}
-      - {type: speech, text: "I held her and thought: then you'll have to be enough.", speaker: lady_isolde}
+      - {type: speech, text: "When she was born, the midwife put her in my arms and told me there'd be no more.", speaker: lady_isolde, at: [1.091, 0.623], to: [0.646, 0.511]}
+      - {type: speech, text: "I held her and thought: then you'll have to be enough.", speaker: lady_isolde, at: [0.939, 1.091], to: [0.632, 0.893]}
   - id: p65
     location: nursery
     characters: [lady_isolde, maribel]
     pose: {lady_isolde: 'the candle lowered, looking at the floor', maribel: 'in the doorway, listening, her hand still on the door'}
     blocking: the lady on the left in the corridor; the older girl on the right in the doorway
     shot: medium shot from the corridor side
-    action: in the dark corridor the lady has lowered her candle and looks at the floor; the older girl listens in the doorway, her hand still on the door
+    action: in the dark corridor the lady has lowered her candle and looks at the floor; the older girl listens inside the doorway, her hand still on the door
     lighting: night, candlelight
     text:
-      - {type: speech, text: "And then the stone said she wasn't.", speaker: lady_isolde}
+      - {type: speech, text: "And then the stone said she wasn't.", speaker: lady_isolde, at: [0.354, 0.367], to: [0.298, 0.276]}
     frame: full
   - id: p66
     frame: inset
@@ -792,7 +794,7 @@ panels:
     action: the lady turns away down the dark corridor with her candle, her face in profile
     lighting: night, candlelight
     text:
-      - {type: speech, text: "I can't give her a future, Maribel. All I can give her is the manners for whatever future they give her.", speaker: lady_isolde}
+      - {type: speech, text: "I can't give her a future, Maribel. All I can give her is the manners for whatever future they give her.", speaker: lady_isolde, at: [-0.076, 0.707], to: [0.27, 0.37]}
   - id: p67
     location: nursery
     characters: [wren, maribel]
@@ -803,8 +805,8 @@ panels:
     action: the little girl lies awake on her back in the dark, eyes open; her older sister has turned her face into the pillow
     lighting: night, faint moonlight
     text:
-      - {type: speech, text: "Then she went back to bed. She never opened the door.", speaker: maribel}
-      - {type: narration, text: "I lay awake for a long time after Maribel fell asleep, with her cold feet on my shins."}
+      - {type: speech, text: "Then she went back to bed. She never opened the door.", speaker: maribel, at: [0.306, 0.139], to: [0.385, 0.258]}
+      - {type: narration, text: "I lay awake for a long time after Maribel fell asleep, with her cold feet on my shins.", at: [0.67, 0.713]}
     frame: full
   - id: p68
     frame: tall
