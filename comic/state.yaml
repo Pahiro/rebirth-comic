@@ -510,7 +510,7 @@ events:
         back: plain back of the slate-blue dress, the pinafore tied in a neat bow at the small of her back
       wren.hair: "long, straight, very dark brown hair, almost black, with a blunt fringe; the rest plaited into one neat, tight braid that hangs down her back to between the shoulder blades, a small bow of narrow black ribbon tied at the top of the braid at the nape and another binding its end"
     note: The first time she tells him, at nine. Her day look.
-  - at: 6/p10
+  - at: 6/p16
     set:
       time: night, moonlight
       wren.outfit:
@@ -520,34 +520,34 @@ events:
         back: plain back of the brown riding dress, the white nightdress hem showing below it
       wren.hair: "long, straight, very dark brown hair, almost black, with a blunt fringe; the rest plaited into one braid that is looped up and tied tight at the back of her head with a narrow bright cardinal-red silk ribbon, out of the way"
     note: The night-hunt look from part 5 (riding dress over nightdress, braid tied up with the red ribbon), kept for every hunt.
-  - at: 6/p12
-    set: {wren.holding: arming_sword}
   - at: 6/p18
-    set: {wren.holding: ""}
-  - at: 6/p19
     set: {wren.holding: arming_sword}
-  - at: 6/p21
+  - at: 6/p24
+    set: {wren.holding: ""}
+  - at: 6/p25
+    set: {wren.holding: arming_sword}
+  - at: 6/p27
     set:
       wren.hair: "long, straight, very dark brown hair, almost black; the braid looped up and tied at the back of her head with a narrow bright cardinal-red silk ribbon; on the LEFT side of her head the hair is singed away above the ear into short, frizzled, blackened tufts, and the left half of the blunt fringe is burned back to stubble"
       wren.injury: "soot and grime smeared over her face, hands and dress; a long rip in the left side of the brown skirt at the thigh, dark and wet with blood"
     note: '"My hair singed off on one side and a gash in my thigh that needed stitching."'
-  - at: 6/p22
+  - at: 6/p30
     set: {wren.holding: ""}
-  - at: 6/p25
+  - at: 6/p34
     set:
       wren.hair: "long, straight, very dark brown hair, almost black, with a blunt fringe; the rest plaited into one braid that is looped up and tied tight at the back of her head with a narrow bright cardinal-red silk ribbon, out of the way"
       wren.injury: ""
       wren.holding: arming_sword
     note: Later hunts; the hair has grown back.
-  - at: 6/p26
+  - at: 6/p35
     set: {wren.holding: kitchen_knife}
-  - at: 6/p27
+  - at: 6/p36
     set: {wren.holding: drake_heart}
-  - at: 6/p29
+  - at: 6/p38
     set: {wren.holding: ""}
-  - at: 6/p31
+  - at: 6/p40
     set: {time: "night, the first grey of dawn in the sky"}
-  - at: 6/p32
+  - at: 6/p41
     set:
       time: night
       weather: a bitter winter night, frost on the windows
@@ -564,7 +564,7 @@ events:
         base: a plain long-sleeved cream flannel nightdress to the ankles, bare feet
         back: plain back of the cream nightdress
     note: Maribel at 13 stands for 12 to 14 ("she'd grown tall and quiet"). Hair tied back now, not in bunches (derived).
-  - at: 6/p35
+  - at: 6/p44
     set:
       time: dawn, the sky going grey
       weather: a still, cold dawn
@@ -574,7 +574,7 @@ events:
           a white nightdress whose frilled white hem shows below the brown skirt, brown leather ankle boots
         back: plain back of the brown riding dress, the white nightdress hem showing below it
       wren.hair: "long, straight, very dark brown hair, almost black, with a blunt fringe; the rest plaited into one braid that is looped up and tied tight at the back of her head with a narrow bright cardinal-red silk ribbon, out of the way"
-  - at: 6/p36
+  - at: 6/p45
     set:
       time: morning
       weather: a grey, quiet morning
@@ -586,17 +586,17 @@ events:
         back: plain back of the slate-blue dress, the pinafore tied in a neat bow at the small of her back
       wren.hair: "long, straight, very dark brown hair, almost black, with a blunt fringe; the rest plaited into one neat, tight braid that hangs down her back to between the shoulder blades, a small bow of narrow black ribbon tied at the top of the braid at the nape and another binding its end"
     note: Her mother braids her hair.
-  - at: 6/p40
+  - at: 6/p49
     set: {time: morning, weather: a mild, dry day}
-  - at: 6/p47
+  - at: 6/p64
     set:
       time: afternoon
       groom.identity: "Hob, the young stable groom: young man, about 21, lanky, a long freckled face"
       groom.injury: "his right arm hangs useless in a grubby linen sling; the right side of his face, from the cheekbone down the jaw, is healed into shiny, tight, pinkish burn-scar skin"
     note: '"He''d never used his arm again ... the skin on that side of his face had healed shiny and tight." Right side chosen (derived).'
-  - at: 6/p53
+  - at: 6/p70
     set: {time: "evening, candlelight"}
-  - at: 6/p54
+  - at: 6/p71
     set:
       time: cold grey dawn
       wren.outfit:
@@ -606,7 +606,7 @@ events:
         back: plain back of the brown riding dress, the white nightdress hem showing below it
       wren.hair: "long, straight, very dark brown hair, almost black, with a blunt fringe; the rest plaited into one braid that is looped up and tied tight at the back of her head with a narrow bright cardinal-red silk ribbon, out of the way"
       wren.holding: kitchen_knife
-  - at: 6/p55
+  - at: 6/p72
     set:
       time: day
       weather: a grey market day
@@ -618,11 +618,11 @@ events:
         back: plain back of the brown riding dress
       wren.hair: "long, straight, very dark brown hair, almost black, with a blunt fringe; the rest plaited into one neat, tight braid that hangs down her back to between the shoulder blades, a small bow of narrow bright cardinal-red silk ribbon tied at the top of the braid at the nape and a plain black ribbon binding its end"
     note: Market day in Wendle with Rusk; riding dress and the red ribbon Quill remarks on (her part 5 lesson look).
-  - at: 6/p69
+  - at: 7/p01
     set:
       time: night, candlelight
       weather: a quiet night
-  - at: 6/p71
+  - at: 7/p03
     set:
       time: morning
       maribel.outfit:
@@ -638,9 +638,9 @@ events:
         back: plain back of the slate-blue dress, the pinafore tied in a neat bow at the small of her back
       wren.hair: "long, straight, very dark brown hair, almost black, with a blunt fringe; the rest plaited into one neat, tight braid that hangs down her back to between the shoulder blades, a small bow of narrow black ribbon tied at the top of the braid at the nape and another binding its end"
     note: Maribel's day look at 13, a longer, plainer dress than the child's pinafore (derived).
-  - at: 6/p72
+  - at: 7/p04
     set: {time: a bright afternoon}
-  - at: 6/p73
+  - at: 7/p12
     set:
       time: night
       wren.outfit:
@@ -650,7 +650,7 @@ events:
       maribel.outfit:
         base: a plain long-sleeved cream flannel nightdress to the ankles, bare feet
         back: plain back of the cream nightdress
-  - at: 6/p75
+  - at: 7/p14
     set:
       time: morning
       weather: a pale, chilly autumn morning
@@ -667,9 +667,9 @@ events:
           linen collar and cuffs, a plain cream linen apron, dark wool stockings, brown leather ankle boots
         back: plain back of the dark-green dress, the cream apron tied in a bow at the back
     note: The autumn she is ten.
-  - at: 6/p82
+  - at: 7/p21
     set: {time: grey autumn day}
-  - at: 6/p87
+  - at: 7/p26
     set:
       time: night
       wren.outfit:
@@ -679,11 +679,11 @@ events:
       maribel.outfit:
         base: a plain long-sleeved cream flannel nightdress to the ankles, bare feet
         back: plain back of the cream nightdress
-  - at: 6/p88
+  - at: 7/p27
     set:
       weather: a clear, warm summer night
     note: The year she turns eleven.
-  - at: 6/p90
+  - at: 7/p29
     set:
       time: day
       weather: a dry summer day
@@ -694,14 +694,14 @@ events:
           stockings and black leather buckle shoes
         back: plain back of the slate-blue dress, the pinafore tied in a neat bow at the small of her back
       wren.hair: "long, straight, very dark brown hair, almost black, with a blunt fringe; the rest plaited into one neat, tight braid that hangs down her back to between the shoulder blades, a small bow of narrow black ribbon tied at the top of the braid at the nape and another binding its end"
-  - at: 6/p93
+  - at: 7/p32
     set:
       time: night
       wren.outfit:
         base: a plain long-sleeved white cotton nightdress to the ankles with a small frilled collar, bare feet
         back: plain back of the white nightdress
       wren.hair: long, straight, very dark brown hair, almost black, with a blunt fringe, tied back at the nape with a narrow black ribbon
-  - at: 6/p95
+  - at: 7/p34
     set:
       time: dawn
       weather: a dry summer morning
@@ -713,24 +713,132 @@ events:
         back: plain back of the loose brown wool coat, the flat grey cap
       wren.hair: "very dark brown hair, almost black, the braid coiled up flat and pinned under the flat grey cap so that only the blunt fringe shows; at a glance she passes for a boy"
     note: '"A stable boy''s breeches and coat, with my braid pinned up under a cap." (derived details)'
-  - at: 6/p96
+  - at: 7/p35
     set: {time: night, wren.holding: arming_sword}
-  - at: 6/p97
+  - at: 7/p36
     set: {wren.holding: drake_heart}
-  - at: 6/p98
+  - at: 7/p37
     set:
       time: day
       weather: clear, bright mountain air
       wren.holding: ""
-  - at: 6/p104
+  - at: 7/p43
     set: {time: afternoon}
-  - at: 6/p107
+  - at: 7/p46
     set: {time: late afternoon}
-  - at: 6/p110
+  - at: 7/p49
     set: {time: day, weather: grey and overcast}
-  - at: 6/p114
+  - at: 7/p53
     set: {time: night, weather: a clear night}
-  - at: 6/p115
+  - at: 7/p54
     set: {time: dusk, weather: clear and still}
-  - at: 6/p121
+  - at: 7/p60
     set: {time: night}
+  - at: 6/p10
+    set:
+      time: night, moonlight
+      wren.outfit:
+        base: a plain dark-brown wool riding dress with long sleeves and a calf-length full skirt, pulled on over a white nightdress
+          whose frilled white hem shows below the brown skirt, brown leather ankle boots
+        back: plain back of the brown riding dress, the white nightdress hem showing below it
+      wren.hair: long, straight, very dark brown hair, almost black, with a blunt fringe; the rest plaited into one braid that
+        is looped up and tied tight at the back of her head with a narrow bright cardinal-red silk ribbon, out of the way
+      wren.holding: ''
+    note: new scene panel (was n1)
+  - at: 6/p28
+    set:
+      time: the first grey of dawn
+    note: new scene panel (was n7)
+  - at: 6/p51
+    set:
+      time: night, candlelight
+    note: new scene panel (was n10)
+  - at: 6/p54
+    set:
+      wren.outfit:
+        base: a plain long-sleeved white cotton nightdress to the ankles with a small frilled collar, bare feet
+        back: plain back of the white nightdress
+      wren.hair: long, straight, very dark brown hair, almost black, with a blunt fringe, tied back at the nape with a narrow
+        black ribbon
+      maribel.outfit:
+        base: a plain long-sleeved cream flannel nightdress to the ankles, bare feet
+        back: plain back of the cream nightdress
+    note: new scene panel (was n13)
+  - at: 6/p59
+    set:
+      time: night, moonlight
+      wren.outfit:
+        base: a plain dark-brown wool riding dress with long sleeves and a calf-length full skirt, pulled on over a white nightdress
+          whose frilled white hem shows below the brown skirt, brown leather ankle boots
+        back: plain back of the brown riding dress, the white nightdress hem showing below it
+      wren.hair: long, straight, very dark brown hair, almost black, with a blunt fringe; the rest plaited into one braid that
+        is looped up and tied tight at the back of her head with a narrow bright cardinal-red silk ribbon, out of the way
+      wren.holding: kitchen_knife
+    note: new scene panel (was n14)
+  - at: 6/p60
+    set:
+      wren.holding: ''
+    note: new scene panel (was n15)
+  - at: 6/p61
+    set:
+      time: night, the first grey of dawn in the sky
+    note: new scene panel (was n16)
+  - at: 6/p62
+    set:
+      time: morning
+    note: new scene panel (was n17)
+  - at: 7/p05
+    set:
+      time: night, moonlight
+      wren.outfit:
+        base: a plain dark-brown wool riding dress with long sleeves and a calf-length full skirt, pulled on over a white nightdress
+          whose frilled white hem shows below the brown skirt, brown leather ankle boots
+        back: plain back of the brown riding dress, the white nightdress hem showing below it
+      wren.hair: long, straight, very dark brown hair, almost black, with a blunt fringe; the rest plaited into one braid that
+        is looped up and tied tight at the back of her head with a narrow bright cardinal-red silk ribbon, out of the way
+      maribel.outfit:
+        base: a plain long-sleeved cream flannel nightdress to the ankles, bare feet
+        back: plain back of the cream nightdress
+    note: new scene panel (was m1)
+  - at: 7/p61
+    set:
+      maribel.outfit:
+        base: a plain long-sleeved cream flannel nightdress to the ankles, bare feet
+        back: plain back of the cream nightdress
+      time: night, moonlight
+    note: new scene panel (was i1)
+  - at: 7/p63
+    set:
+      time: night, candlelight
+    note: new scene panel (was i3)
+  - at: 7/p67
+    set:
+      wren.outfit:
+        base: a plain long-sleeved white cotton nightdress to the ankles with a small frilled collar, bare feet
+        back: plain back of the white nightdress
+      wren.hair: long, straight, very dark brown hair, almost black, with a blunt fringe, tied back at the nape with a narrow
+        black ribbon
+      time: night, moonlight
+    note: new scene panel (was i7)
+  - at: 6/p55
+    set:
+      wren.outfit:
+        base: a high-necked dark slate-blue wool dress with long fitted sleeves and a knee-length full skirt, a small white
+          linen collar, a pale grey linen pinafore apron over it, black wool stockings and black leather buckle shoes
+        back: plain back of the slate-blue dress, the pinafore tied in a neat bow at the small of her back
+      wren.hair: long, straight, very dark brown hair, almost black, with a blunt fringe; the rest plaited into one neat, tight
+        braid that hangs down her back to between the shoulder blades, a small bow of narrow black ribbon tied at the top of
+        the braid at the nape and another binding its end
+      time: morning
+    note: restores her look after an inserted scene
+  - at: 6/p63
+    set:
+      wren.outfit:
+        base: a high-necked dark slate-blue wool dress with long fitted sleeves and a knee-length full skirt, a small white
+          linen collar, a pale grey linen pinafore apron over it, black wool stockings and black leather buckle shoes
+        back: plain back of the slate-blue dress, the pinafore tied in a neat bow at the small of her back
+      wren.hair: long, straight, very dark brown hair, almost black, with a blunt fringe; the rest plaited into one neat, tight
+        braid that hangs down her back to between the shoulder blades, a small bow of narrow black ribbon tied at the top of
+        the braid at the nape and another binding its end
+      wren.holding: ''
+    note: restores her look after an inserted scene

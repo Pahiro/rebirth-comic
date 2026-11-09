@@ -1,9 +1,9 @@
-# Arc 1 outline: Ninth Grade (DRAFT v0.2, 12 chapters)
+# Arc 1 outline: Ninth Grade (DRAFT v0.3, 13 chapters)
 
 Narration is first person, past tense, from Cassian, who becomes Wren. The prologue (chapters 1
 and 2) is pure Cassian. From chapter 3 the "I" is a man in a girl's life, and it softens as she grows.
-Arc 1 is chapters 1–12 of Season 1 (see `ending-and-arcs.md`). Chapters 1–3 are written
-(`comic/source/ch-01.md` to `ch-03.md`).
+Arc 1 is chapters 1–13 of Season 1 (see `ending-and-arcs.md`). Chapters 1–7 are written
+(`comic/source/ch-01.md` to `ch-07.md`).
 
 ## Decisions (resolving the concept's open questions)
 
@@ -53,37 +53,43 @@ Arc 1 is chapters 1–12 of Season 1 (see `ending-and-arcs.md`). Chapters 1–3 
 5. **First Blood.** Age 8. A drake raids the estate's hunting grounds (or she slips away during a
    hunt). She kills it alone, cuts out the heart, and the shard drinks it. The Wyrmheart awakens.
    Far to the east, Vharoth opens one eye.
-6. **Nobody Knows.** *(Written.)* Ages 9–11 as a montage. Secret cultivation, drake hunts at night and the
-   hearts that start to change her. Rusk covers for her training; Maribel covers for her
-   disappearances. She builds an information network of servants, stable boys and a fence in the
-   market town. Then Rook's birth year comes, and Wren realises she doesn't know where her daughter
-   was born. She searches the border villages and finds nothing. The chapter ends on the failure.
-7. **The Missing Hero.** Ages 12–13. The kingdom without Cassian: a battle he once won, in a border
+6. **Nobody Knows.** *(Written.)* Ages 9–10 as a montage. Rusk refuses, she goes alone, and he
+   catches up and sets conditions (small ones only, home by first light) and keeps the secret from
+   Edric because of what the Church would do. Drake hunts at night and the hearts that start to change
+   her; the third drake, when he breaks his own rule and comes in after her. Edric suspects Rusk of
+   selling the hearts and covers for him anyway ("I don't want to know"); Rusk lets him think he's a
+   thief. The first heart she leaves. The information network of servants, Hob, and Quill the fence.
+7. **Somebody I Owe.** *(Written; split from chapter 6 on 2026-11-09.)* Ages 10–11. Maribel covers for
+   her, then blows up after falling out of the apple tree for her, and sets her own terms. The old
+   hound ("the way Father looks at the accounts"). Rook's birth year: the search along the eastern
+   ridges finds nothing. She comes home to learn Isolde stood at the nursery door every night and
+   never opened it. The chapter ends on the failure.
+8. **The Missing Hero.** Ages 12–13. The kingdom without Cassian: a battle he once won, in a border
    skirmish, is lost, and she reads the casualty lists. She sees Halden for the first time in this
    life, a charming young knight being groomed as a champion, and has to smile at him at a feast.
    The question is set: do you punish a man for a crime he hasn't committed yet? Maribel's
    betrothal to Duke Merrow is announced; Maribel pretends to be happy for the house.
-8. **The Trials.** Age 14. The royal trials. She holds back to win first place by a fraction. The
+9. **The Trials.** Age 14. The royal trials. She holds back to win first place by a fraction. The
    Church examiner is puzzled, and Halden is fascinated. At the victors' feast **Halden pours her
    wine** with the same easy smile as chapter 2; she drinks from a different cup (mirror the ch 2
    panel, no narration). His proposal to Lord Edric, who is delighted.
-9. **The Charity.** Age 15. Wren digs into Merrow to free Maribel, and finds his "refugee charity":
+10. **The Charity.** Age 15. Wren digs into Merrow to free Maribel, and finds his "refugee charity":
    the cages, the ledger, the Church buyer's seal. Then, in a cage, a 4-year-old with Rook's eyes.
    The realisation that Cassian never knew. She builds the honeypot, using herself as bait.
-10. **Caught in the Act.** The trap is sprung. She lets them choose, and they choose wrong. Her first
+11. **Caught in the Act.** The trap is sprung. She lets them choose, and they choose wrong. Her first
     real cruelty. Rook and the other children are freed. Wren hides Rook with a foster family on a
     farm she pays for in secret, as "the soldier"; Rook never learns her name. On the first visit
     she brings a crudely carved wooden animal, and every visit after brings another (plant: the
     animals lined up in Rook's bunk in arc 4). Rumours begin of a
     ghost in the slums. Merrow's ruin ends Maribel's betrothal.
-11. **Ashfall.** Vharoth's first attack: the war begins, a year early in places, because the world is
+12. **Ashfall.** Vharoth's first attack: the war begins, a year early in places, because the world is
     already different. News comes that the Iron Company is cut off at the place where, in the old
     life, Captain Gage died. Ashgrove is on the dragon's path too, and so is Ember Cross, where Cassian's parents died in
     the old life. She has already got the Vales out, weeks earlier, through her fence, and they never
     know why. Wren chooses: she rides for Gage
     and leaves Rusk to hold the estate. She reaches the Iron Company and saves Gage, a grizzled
     sellsword who has no idea who she is.
-12. **The Gate.** She rides home through the ash and finds the Ashgrove gate held, and Rusk dead in
+13. **The Gate.** She rides home through the ash and finds the Ashgrove gate held, and Rusk dead in
     it. The house survived because he stayed. She buries her teacher and gives his salute over the grave,
     properly this time. Gage's company moves on,
     and he tells her that if she ever wants work, she knows where to find them. Wren stops chasing
