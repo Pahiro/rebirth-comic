@@ -64,7 +64,7 @@ Arc 1 is chapters 1–13 of Season 1 (see `ending-and-arcs.md`). Chapters 1–7 
    hound ("the way Father looks at the accounts"). Rook's birth year: the search along the eastern
    ridges finds nothing. She comes home to learn Isolde stood at the nursery door every night and
    never opened it. The chapter ends on the failure.
-8. **The Missing Hero.** Ages 12–13. The kingdom without Cassian: a battle he once won, in a border
+8. **The Missing Hero.** *(Written, 2026-11-09: the court season in Solmere; Wyle Crossing and Wat Fenner; Halden at 18 picks up her fan; Merrow's betrothal and the pale-eyed orphan.)* Ages 12–13. The kingdom without Cassian: a battle he once won, in a border
    skirmish, is lost, and she reads the casualty lists. She sees Halden for the first time in this
    life, a charming young knight being groomed as a champion, and has to smile at him at a feast.
    The question is set: do you punish a man for a crime he hasn't committed yet? Maribel's
