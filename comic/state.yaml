@@ -527,10 +527,8 @@ events:
   - at: 6/p25
     set: {wren.holding: arming_sword}
   - at: 6/p27
-    set:
-      wren.hair: "long, straight, very dark brown hair, almost black; the braid looped up and tied at the back of her head with a narrow bright cardinal-red silk ribbon; on the LEFT side of her head the hair is singed away above the ear into short, frizzled, blackened tufts, and the left half of the blunt fringe is burned back to stubble"
-      wren.injury: "soot and grime smeared over her face, hands and dress; a long rip in the left side of the brown skirt at the thigh, dark and wet with blood"
-    note: '"My hair singed off on one side and a gash in my thigh that needed stitching."'
+    set: {}
+    note: '"Black with soot to the eyebrows, with a gash in my thigh." (the singed hair was dropped 2026-11-09: it could never have been hidden from the morning braiding)'
   - at: 6/p30
     set: {wren.holding: ""}
   - at: 6/p34
