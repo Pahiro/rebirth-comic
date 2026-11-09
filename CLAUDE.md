@@ -41,10 +41,17 @@ has to explain it.
 | `supporting-cast.md` | Allies and family: roles, rituals, stages, paths through the series. |
 | `geography.md` | The map: regions, the King's Road, the Throat, which arc happens where. |
 | `court.md` | Ranks (dukes, earls, barons; the Church of the Dawn), the nine curtsies, men's bows. |
+| `threads.md` | Everything on the page that could be called back: loose plants, repeated lines, habits, objects, the narrator's voice. |
 
 **Adding lore:** when a question of world-building gets settled (titles, customs, money, the
 calendar...), put it in the file it belongs to, or a new file in `story/` if none fits, and **add a
 row to this table**. A lore file that isn't listed here won't be read.
+
+**Updating threads:** whenever you notice a thread, update `threads.md` in the same piece of work.
+That applies while writing prose, reviewing it, editing a part script or lettering, not only after a
+chapter is written. A thread is a line, habit, object or minor character a later chapter could call
+back to, or a new use of one already listed. Add new ones with their chapter. Add the chapter to
+threads that recur. Move a thread to the ledger in `pacing-review.md` once it has a payoff.
 
 **What wins:** published prose (`comic/source/`) beats the plan. If a plan file contradicts a written
 chapter, fix the plan, or raise it with Bennet if the chapter looks wrong. Check new lore against
@@ -58,7 +65,8 @@ which one is the third).
 2. Reread the previous chapter's prose, and any earlier chapter the outline calls back to, so
    echoed lines are quoted exactly.
 3. From the callback ledger in `pacing-review.md`, list every plant and payoff that falls in this
-   chapter and every plant whose payoff is coming soon. Each one must appear in the prose.
+   chapter and every plant whose payoff is coming soon. Each one must appear in the prose. Then
+   scan `threads.md` for loose threads this chapter could pick up, and offer Bennet the best ones.
 4. Check the comic rules in `pacing-review.md`: setup on the page, a ritual where one is planned, a
    quiet panel before each hit, silent beats, an aftermath chapter after a major peak, and mirror
    compositions instead of flashbacks. Callbacks are never explained by narration.
@@ -75,6 +83,8 @@ which one is the third).
   chapter delivered. Add any new plant the chapter created, with its intended payoff.
 - If the prose changed the plan (a new character, a moved beat, a different fate), update
   `ending-and-arcs.md` and the arc outline in the same commit.
+- Add the chapter's new threads to `threads.md`: anything a later chapter could call back to (a
+  line, a habit, an object, a minor character). When a thread gets a payoff, move it to the ledger.
 - If the prose invented a piece of world-building, write it into the story bible (see **Adding lore**).
 - Tell Bennet which plants and payoffs the chapter carries, and anything derived that he might want
   to override.
