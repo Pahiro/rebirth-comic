@@ -6,1835 +6,1035 @@ part: 6
 part_title: Nobody Knows
 cover: p35
 panels:
-- id: p01
-  frame: wide
-  location: ashgrove_manor
-  characters: []
-  shot: wide establishing shot across a field of thin, failing wheat toward the manor
-  action: sparse, stunted, pale wheat in the foreground with cracked bare earth between the stalks; beyond it the old grey
-    manor and its squat bell tower under a white, cloudless sky, the ivy on its walls brown and dry
-  lighting: flat, glaring white summer light, heat haze
-  text:
-  - type: narration
-    text: The next summer was dry too, and the one after that was drier.
-    at:
-    - 0.332
-    - 0.055
-  focus:
-  - 0.5
-  - 0.1
-  ratio: 0.6
-- id: p02
-  frame: inset
-  overlap: 0.15
-  location: orchard
-  characters: []
-  shot: close shot down at a dry streambed
-  action: a streambed of dry, pale, rounded stones with cracked grey mud between them, a few dead brown leaves caught among
-    the stones
-  lighting: harsh white sun
-  text:
-  - type: narration
-    text: The stream below the orchard didn't come back.
-    at:
-    - 0.342
-    - 0.049
-- id: p03
-  frame: tall
-  gap: pause
-  location: belfry
-  characters:
-  - wren
-  facing:
-    wren: back
-  pose:
-    wren: standing at the stone parapet with both hands on it, seen from behind, looking out east
-  shot: medium-wide shot from behind the little girl inside the belfry, past the dark bronze bell
-  action: the little girl in her nightdress stands at the belfry parapet, small and seen from behind, the big dark bell hanging
-    beside her; far off on the eastern horizon a long, low band of dull orange glow lies along a line of hills, like a town
-    burning a long way off
-  lighting: night, starlight; the distant orange glow on the horizon
-  text:
-  - type: narration
-    text: In the east, the ridges of the Cinderlands burned all summer long.
-  - type: narration
-    text: On clear nights you could see the glow from the top of the bell tower.
-  - type: narration
-    text: I knew what it meant. I didn't know yet how much.
-- id: p04
-  frame: wide
-  location: cinder_ridges
-  characters:
-  - ash_drake
-  pose:
-    ash_drake: plodding along the dry riverbed, heading left, small in the frame
-  extras: a second ash-drake further back along the riverbed, smaller with distance
-  shot: very wide shot along a dry rocky river valley below burning ridges
-  action: two long low wingless drakes walk one behind the other down a dry rocky riverbed, heading west out of the burning
-    hills, the fire-glow of the ridge crests behind them
-  lighting: night, dull orange fire-glow along the ridges
-  text:
-  - type: narration
-    text: The drakes kept coming west.
-- id: p05
-  frame: full
-  scene_break: true
-  location: practice_yard
-  characters:
-  - rusk
-  - wren
-  pose:
-    rusk: bent over the stone water trough, washing out a bucket
-    wren: standing a few steps behind him, hands folded in front of her
-  blocking: the old knight bends over the water trough on the right; the little girl stands a few steps behind him on the
-    left; the yard is otherwise empty
-  shot: medium-wide shot across the empty yard
-  action: the old knight rinses a wooden bucket in the stone water trough, sleeves rolled; the little girl waits a few steps
-    behind him, very straight
-  lighting: soft late-spring afternoon light
-  text:
-  - type: narration
-    text: I told him first. That was the bargain, and I kept it.
-  - type: narration
-    text: The first time, I was nine.
-- id: p06
-  frame: full
-  location: practice_yard
-  characters:
-  - wren
-  - rusk
-  pose:
-    rusk: still bent over the trough, not looking up
-    wren: standing beside the trough
-  blocking: the little girl on the left by the end of the trough; the old knight on the right, head down over his bucket
-  shot: medium shot, the two of them by the trough
-  action: the little girl speaks quietly beside the trough; the old knight goes on scrubbing the bucket without looking up
-  lighting: soft afternoon light
-  text:
-  - type: speech
-    speaker: wren
-    text: There's one in the Greywood again. North side, by the old charcoal pits.
-    at:
-    - 0.315
-    - 0.096
-    to:
-    - 0.275
-    - 0.216
-  - type: speech
-    speaker: rusk
-    text: How do you know?
-    pos: auto
-  - type: speech
-    speaker: wren
-    text: I just do.
-    pos: auto
-- id: p07
-  frame: inset
-  overlap: 0.15
-  location: practice_yard
-  characters:
-  - rusk
-  pose:
-    rusk: bent over the trough, hands still in the water, thinking
-  shot: close-up of the old knight's face over the water
-  action: the old knight's weathered face, eyes on the water, thinking; his hands are still in the trough
-  lighting: soft afternoon light reflected off the water
-  text:
-  - type: narration
-    text: He'd seen the ash in the streambed. He'd never asked me what it was, and he didn't ask now.
-  - type: speech
-    text: No.
-    speaker: rusk
-- id: p08
-  frame: full
-  location: practice_yard
-  characters:
-  - rusk
-  - wren
-  pose:
-    rusk: drying his hands on his breeches, turning away toward the stables
-    wren: standing by the trough
-  blocking: the old knight walks away to the left toward the open stable doors; the little girl stays by the trough on the
-    right
-  shot: medium-wide shot
-  action: the old knight wipes his hands on his breeches and walks off toward the stables; the little girl watches him go
-  lighting: soft afternoon light
-  text:
-  - type: speech
-    text: Then I'll go alone.
-    speaker: wren
-    at:
-    - 0.624
-    - 0.042
-    to:
-    - 0.711
-    - 0.155
-- id: p09
-  frame: full
-  gap: pause
-  location: practice_yard
-  characters:
-  - rusk
-  pose:
-    rusk: stopped in the stable doorway, looking back over his shoulder
-  shot: medium shot of the old knight in the dark stable doorway
-  action: the old knight has stopped in the open stable doorway and looks back over his shoulder, his face gruff and kind
-  lighting: afternoon light outside, shadow inside the doorway
-  text:
-  - type: speech
-    text: You'll do no such thing, my lady.
-    speaker: rusk
-    at:
-    - 0.683
-    - 0.129
-    to:
-    - 0.409
-    - 0.19
-- id: p10
-  frame: tall
-  scene_break: true
-  location: orchard
-  characters:
-  - wren
-  pose:
-    wren: astride the top of the orchard wall, about to drop down the far side, a long bundle of sacking under one arm
-  shot: medium shot from below the wall
-  action: the little girl sits astride the top of the old orchard wall at night, about to drop down the far side, a long bundle
-    of sacking clutched under one arm; the dark wood beyond
-  lighting: night, moonlight
-  text:
-  - type: narration
-    text: I went over the orchard wall at midnight with the sword wrapped in a sack.
-- id: p11
-  frame: wide
-  location: greywood
-  characters:
-  - wren
-  - rusk
-  - rusk_horse
-  props:
-  - hooded_lantern
-  pose:
-    wren: stopped on the path, turning to look back, the sacking bundle hugged to her chest
-    rusk: riding hard on the grey up the path behind her, the hooded lantern swinging from the saddle
-    rusk_horse: trotting up the path
-  blocking: the little girl small on the path on the right, turning back; the old knight on the grey coming up the path from
-    the left
-  shot: wide shot along a dark woodland path
-  action: on a dark path between the trees the little girl turns, startled, as the old knight comes up the path behind her
-    on his grey horse, a swinging hooded lantern throwing light across the trunks
-  lighting: night, moonlight and the swinging lantern
-  text:
-  - type: narration
-    text: I was halfway to the charcoal pits when I heard the grey on the path behind me,
-  - type: narration
-    text: and Master Rusk on its back, swearing under his breath in a steady, inventive way I'd never heard from him before.
-- id: p12
-  location: greywood
-  characters:
-  - rusk
-  - wren
-  props:
-  - hooded_lantern
-  pose:
-    rusk: standing in front of her, dismounted, breathing hard, the lantern held low at his side
-    wren: standing still, hugging the sacking bundle
-  blocking: the old knight on the left, towering over her; the little girl on the right looking up at him
-  shot: medium shot, slightly low
-  action: the old knight stands in front of the little girl on the dark path, breathing hard, stern; she looks up at him and
-    doesn't move
-  lighting: night, lantern light from below
-  text:
-  - type: speech
-    text: I could tell your father. He'd lock you in.
-    speaker: rusk
-  - type: speech
-    text: And you'd climb out of a window and go on your own, and nobody would know where to look for you.
-    speaker: rusk
-  frame: full
-- id: p13
-  frame: inset
-  overlap: 0.15
-  location: greywood
-  characters:
-  - rusk
-  shot: close-up of the old knight's face
-  pose:
-    rusk: looking down, grave
-  action: the old knight's weathered face in the lantern light, grave and frightened for her
-  lighting: night, lantern light from below
-  text:
-  - type: speech
-    text: I saw what you left in that streambed, my lady.
-    speaker: rusk
-  - type: speech
-    text: If your father knew, he'd lock you up. If the Church knew, they'd do worse.
-    speaker: rusk
-- id: p14
-  location: greywood
-  characters:
-  - rusk
-  - wren
-  - rusk_horse
-  props:
-  - hooded_lantern
-  pose:
-    rusk: turning away to take the grey's bridle, not looking at her
-    wren: standing on the path watching him
-    rusk_horse: standing
-  blocking: the little girl on the left; the old knight on the right turning to his horse
-  shot: medium-wide shot
-  action: the old knight turns away from the little girl to take his horse's bridle, not looking at her; she watches him
-  lighting: night, lantern light
-  text:
-  - type: speech
-    text: Small ones. Only the small ones. Home before first light.
-    speaker: rusk
-  - type: speech
-    text: And if you're not back by first light, I come in after you, and then you'll have me to look after as well.
-    speaker: rusk
-  frame: full
-- id: p15
-  frame: inset
-  overlap: 0.15
-  gap: pause
-  location: greywood
-  characters:
-  - rusk
-  shot: close shot of the old knight from the side, holding the bridle
-  pose:
-    rusk: standing by the horse's head with the bridle, looking away into the trees
-  action: the old knight stands at his horse's head holding the bridle, gruff, looking away into the dark trees
-  lighting: night, lantern light
-  text:
-  - type: speech
-    text: I'll hold the horses.
-    speaker: rusk
-- id: p16
-  frame: tall
-  scene_break: true
-  location: orchard
-  characters:
-  - rusk
-  - rusk_horse
-  - wren
-  props:
-  - hooded_lantern
-  pose:
-    rusk: standing beside his horse holding the reins and a hooded lantern, a long bundle wrapped in sacking under his arm
-    rusk_horse: standing patiently
-    wren: dropping down from the top of the orchard wall
-  blocking: the old knight and his grey horse wait at the bottom of the orchard on the right; the little girl drops down off
-    the high orchard wall on the left
-  shot: wide shot of the bottom of the dark orchard
-  action: the old knight waits under the apple trees with his old grey horse, a shuttered lantern throwing a single thin beam
-    on the grass, a long bundle wrapped in sacking under his arm; the little girl drops lightly down from the top of the orchard
-    wall
-  lighting: night, moonlight, the thin yellow beam of the hooded lantern
-  text:
-  - type: narration
-    text: That was how it went, for three years.
-  - type: narration
-    text: I'd feel one come, a coal in a banked fire somewhere out in the dark, and I'd tell him.
-    at:
-    - 0.605
-    - 0.119
-- id: p17
-  frame: wide
-  location: greywood
-  characters:
-  - rusk
-  - wren
-  - rusk_horse
-  props:
-  - hooded_lantern
-  pose:
-    rusk: riding the grey horse
-    wren: riding behind him, holding on round his waist
-    rusk_horse: walking through the trees
-  shot: wide side-on shot through dark tree trunks
-  action: the old grey horse picks its way through the dark wood carrying the old knight with the little girl riding behind
-    him, the lantern's narrow beam on the leaf litter ahead
-  lighting: night, moonlight in bars between the trunks
-  text:
-  - type: narration
-    text: He'd ride as far as the horses could go.
-    at:
-    - 0.761
-    - 0.081
-  ratio: 0.7
-  focus:
-  - 0.5
-  - 0.4
-- id: p18
-  frame: full
-  location: greywood
-  characters:
-  - rusk
-  - rusk_horse
-  - wren
-  props:
-  - hooded_lantern
-  facing:
-    wren: back
-  pose:
-    rusk: sitting on a tree stump with the reins in his lap
-    rusk_horse: standing behind the stump, head low
-    wren: walking away from the viewer into the dark trees, the bare sword in her hand
-  blocking: the old knight sits on a stump on the left with the horse behind him; the little girl walks away into the dark
-    wood on the right, seen from behind
-  shot: medium-wide shot
-  action: the old knight sits on a tree stump with the reins in his lap and the shuttered lantern at his feet; the little
-    girl walks away from him into the dark wood, the short sword bare in her hand
-  lighting: night, moonlight, a little lantern light at his feet
-  text:
-  - type: narration
-    text: Then he'd sit on a stump with the reins in his lap while I went the rest of the way on foot.
-- id: p19
-  frame: full
-  location: greywood
-  characters:
-  - rusk
-  props:
-  - hooded_lantern
-  pose:
-    rusk: sitting on the stump, settling himself more comfortably, arms folded
-  shot: medium shot of the old knight on the stump
-  action: the old knight shifts himself more comfortably on the stump, arms folded, unbothered
-  lighting: night, moonlight
-  text:
-  - type: narration
-    text: He never came closer than that. I asked him once why not.
-  - type: speech
-    speaker: rusk
-    text: Because if I'm there, I'll try to help. And then you'll have to look after me as well as the drake.
-    at:
-    - 0.721
-    - 0.335
-    to:
-    - 0.523
-    - 0.211
-  - type: speech
-    speaker: rusk
-    text: And I'm too old to be looked after.
-    at:
-    - 0.31
-    - 0.537
-    to:
-    - 0.336
-    - 0.434
-- id: p20
-  frame: inset
-  overlap: 0.15
-  location: greywood
-  characters:
-  - rusk
-  pose:
-    rusk: sitting on the stump, nodding toward the dark trees
-  shot: close-up of the old knight's face
-  action: the old knight nods toward the dark wood, a small gruff smile in his beard
-  lighting: night, moonlight
-  text:
-  - type: speech
-    speaker: rusk
-    text: Go on. I'll be here.
-    to:
-    - 0.518
-    - 0.72
-  - type: narration
-    text: He always was.
-    at:
-    - 0.138
-    - 1.051
-  focus:
-  - 0.5
-  - 0.4
-- id: p21
-  frame: wide
-  scene_break: true
-  location: ditchend_farm
-  characters:
-  - ash_drake
-  pose:
-    ash_drake: crouched inside the sheepfold under the wall, head down, feeding
-  extras: a dead sheep under the drake's forefeet, half dragged under the drystone wall
-  shot: wide shot of a drystone sheepfold on a moonlit hillside
-  action: a long low drake crouches inside a drystone sheepfold, feeding on a sheep it has dragged in under the wall; the
-    pale stones of the fold glow in the moonlight
-  lighting: night, bright moonlight, the drake's throat a dull red glow
-  text:
-  - type: narration
-    text: The second drake was in a sheepfold above Ditchend, eating a ewe it had dragged in under the wall.
-- id: p22
-  frame: tall
-  tilt: -4
-  location: ditchend_farm
-  characters:
-  - wren
-  - ash_drake
-  pose:
-    wren: leaping down off the top of the drystone wall, the sword gripped point-down in both hands above her head
-    ash_drake: head still down in its kill, not yet looking up
-  blocking: the little girl high on the left, in the air above the wall; the drake below her on the right, its back turned
-  shot: high shot looking down past the little girl as she leaps
-  foreground: the little girl's two fists on the hilt and the sword point aimed straight down
-  beat: windup
-  fx:
-  - power: wren
-    from: her chest
-    to: her arms
-    flow: gather
-    shape: thin ember lines running under the skin from her chest down both arms to her fists
-  action: the little girl leaps off the top of the fold wall, the short sword raised point-down over her head in both fists,
-    her braid flying up behind her, her body one long curve from her raised fists to her trailing feet; below her the drake's
-    spined back, its head still down in its kill
-  lighting: moonlight, the thin ember lines in her arms
-- id: p23
-  frame: wide
-  location: ditchend_farm
-  characters:
-  - wren
-  - ash_drake
-  pose:
-    wren: landing astride the drake's neck, driving the sword down behind its head
-    ash_drake: head jerked up, convulsing
-  shot: medium shot, low, from the side
-  beat: impact
-  react:
-  - stones knocked off the top of the wall flying outward
-  - dust and loose wool thrown up in a ring
-  action: the little girl lands on the drake's neck and drives the sword down to the hilt behind its head; its head jerks
-    up, mouth wide; stones fly off the top of the wall and dust bursts out in a ring around them
-  lighting: moonlight and the flare of the drake's throat
-  text:
-  - type: sfx
-    text: THUNK
-    sfx: impact
-- id: p24
-  frame: inset
-  overlap: 0.15
-  location: ditchend_farm
-  characters:
-  - rusk
-  props:
-  - clay_pipe
-  pose:
-    rusk: sitting on a boulder lower down the hillside, just lighting a short clay pipe
-  shot: close shot of the old knight lighting his pipe
-  action: the old knight sits on a boulder lower down the hill, cupping a small flame to the bowl of a short clay pipe, unhurried
-  lighting: night, the tiny flame lighting his face
-  text:
-  - type: narration
-    text: It was smaller than the first, and younger, and stupider, and I killed it in the time it took Master Rusk to fill
-      his pipe.
-    wrap: 0.445
-    at:
-    - 1.087
-    - 0.262
-- id: p25
-  frame: tall
-  scene_break: true
-  location: greywood
-  characters:
-  - wren
-  - ash_drake
-  pose:
-    wren: back pressed against a big oak trunk, sword held low and ready, eyes turned toward the drake
-    ash_drake: circling slowly between the trees, low to the ground, watching her
-  blocking: the little girl on the right with her back to a big oak; the drake on the left, half hidden among the trunks,
-    circling
-  shot: medium-wide shot through the trees
-  beat: windup
-  action: the little girl stands with her back against a huge oak trunk, sword low; between the dark trunks on the left the
-    drake circles slowly, low and patient, only its glowing throat and its small black eyes clear in the dark
-  lighting: night, dark, the dull red glow of the drake's throat
-  text:
-  - type: narration
-    text: The third was not stupid.
-- id: p26
-  frame: full
-  tilt: 5
-  location: greywood
-  characters:
-  - wren
-  - ash_drake
-  pose:
-    wren: twisting aside, flinging herself away from a jet of burning tar, sword swinging
-    ash_drake: head thrust forward, spitting
-  blocking: the drake on the left spitting; the little girl on the right throwing herself aside
-  shot: medium shot from just behind the drake's head
-  foreground: the drake's open jaws and the spray of burning tar leaving them
-  beat: impact
-  react:
-  - bark bursting off the oak trunk in burning splinters
-  - dry bracken catching fire in a line
-  fx:
-  - power: wren
-    from: her chest
-    to: the blade
-    flow: strike
-    shape: ember lines burning up her arms and a thin line of ember light along the sword's edge
-  action: the drake spits a jet of burning black tar; the little girl twists aside from it, the fire passing so close that
-    sparks shower over her; bark bursts off the oak behind her in burning splinters and the dry bracken flames up in a line;
-    her swing is already coming round
-  lighting: the orange light of the burning tar and bracken
-  text:
-  - type: sfx
-    text: FWASSH
-    sfx: impact
-- id: p27
-  frame: wide
-  location: greywood
-  characters:
-  - wren
-  - ash_drake
-  pose:
-    wren: down on one knee, leaning on her planted sword, head hanging
-    ash_drake: lying dead on its side
-  shot: wide shot of the clearing
-  beat: aftermath
-  action: the drake lies dead on its side among patches of smouldering bracken; the little girl kneels beside it on one knee,
-    leaning on her planted sword, head down, exhausted; thin smoke drifts across the clearing
-  lighting: late night, dim moonlight, the last orange embers of the bracken
-  text:
-  - type: narration
-    text: It took me half the night.
-- id: p28
-  location: greywood
-  characters:
-  - wren
-  pose:
-    wren: slumped against a burned tree trunk, one hand pressed to her bloodied left thigh, head back, exhausted; her face,
-      hands and dress smeared with soot, a long rip in the left side of her brown skirt at the thigh, dark and wet with blood
-  shot: medium shot among burned trees
-  action: the little girl sits slumped against a charred tree trunk, one hand pressed to her bloodied left thigh, head tipped
-    back, too exhausted to stand; smoke drifts between the blackened trees
-  lighting: the first grey of dawn through smoke
-  text:
-  - type: narration
-    text: The sky was going grey before I could walk. I didn't get back to the stump.
-  frame: full
-- id: p29
-  frame: wide
-  location: greywood
-  characters:
-  - rusk
-  props:
-  - hooded_lantern
-  pose:
-    rusk: striding fast through the burned trees, the lantern held high, shouting
-  shot: wide shot of the burned wood
-  action: the old knight strides fast between blackened, smoking tree trunks holding the hooded lantern high above his head,
-    shouting for her
-  lighting: the first grey of dawn, the lantern's yellow light
-  text:
-  - type: narration
-    text: He came for me.
-  - type: shout
-    text: MY LADY!
-    speaker: rusk
-- id: p30
-  frame: full
-  location: greywood
-  characters:
-  - wren
-  - rusk
-  props:
-  - hooded_lantern
-  pose:
-    wren: limping toward him between the burned trees, one hand pressed to her left thigh; her face, hands and dress smeared
-      with soot, a long rip in the left side of her brown skirt at the thigh, dark and wet with blood
-    rusk: dropping to one knee in front of her, the lantern held up, his other arm out to catch her
-  blocking: the little girl limps in from the left between burned trees; the old knight kneels on the right, lantern up, arm
-    out
-  shot: medium-wide shot
-  action: among blackened, smoking trees the little girl limps toward the old knight, one hand pressed to her bloodied left
-    thigh; he drops to one knee in front of her with the lantern held up and his other arm out to catch her
-  lighting: the first grey of dawn, the lantern's yellow light
-  text:
-  - type: narration
-    text: He found me limping towards him, black with soot to the eyebrows, with a gash in my thigh that needed stitching.
-- id: p31
-  frame: full
-  location: greywood
-  characters:
-  - rusk
-  - wren
-  props:
-  - hooded_lantern
-  pose:
-    rusk: kneeling, stitching with a needle and thread, head bent
-    wren: sitting on the stump, scowling, gripping its edge with both hands; her face, hands and dress smeared with soot,
-      a long rip in the left side of her brown skirt at the thigh, dark and wet with blood
-  blocking: the little girl sits on the stump on the left, scowling; the old knight kneels on the right, head bent over his
-    needle
-  shot: medium close shot of the two of them in the lantern light, framed from the girl's waist up; the wound itself below
-    the frame
-  action: the old knight kneels in the lantern light pulling a needle and thread with his maimed hand, his mouth open, singing;
-    the little girl sits above him on the stump gripping its edge, scowling at him, more annoyed than hurt
-  lighting: night, warm yellow lantern light from below
-  text:
-  - type: song
-    speaker: rusk
-    text: Oh, the miller had a daughter, and the daughter had a goat...
-    to:
-    - 0.672
-    - 0.231
-    at:
-    - 0.699
-    - -0.017
-  - type: narration
-    text: He sang, very quietly, with all the wrong words, so that I'd have something to be annoyed about instead of the needle.
-- id: p32
-  frame: inset
-  overlap: 0.15
-  location: greywood
-  characters:
-  - rusk
-  props:
-  - hooded_lantern
-  shot: extreme close-up of the old knight's maimed hand pulling a needle and thread
-  pose:
-    rusk: kneeling, stitching
-  action: the old knight's weathered, three-fingered hand pulls a needle and thread up into the lantern light; the hand trembles
-  lighting: night, warm yellow lantern light
-  text:
-  - type: narration
-    text: His hands shook the whole time. I don't think he knew I could see.
-- id: p33
-  frame: inset
-  overlap: 0.15
-  location: greywood
-  characters:
-  - ash_drake
-  pose:
-    ash_drake: a dark shape lunging
-  shot: blurred close shot
-  blur: the whole picture, smeared and half-remembered
-  action: a smeared, half-seen shape of a drake lunging out of darkness, the glow of its throat a blurred streak, nothing
-    sharp
-  lighting: dark, one blurred red glow
-  text:
-  - type: narration
-    text: The fourth, I can hardly remember.
-    at:
-    - 0.489
-    - 0.97
-- id: p34
-  frame: full
-  scene_break: true
-  location: greywood
-  characters:
-  - wren
-  pose:
-    wren: walking alone between the trees, the sword over her shoulder, head down
-  shot: medium-wide shot from in front, the little girl small among the trunks
-  action: the little girl walks alone through the dark wood with the short sword over her shoulder, eyes on the ground, set
-    and unhappy
-  lighting: night, cold moonlight
-  text:
-  - type: narration
-    text: At first, I took the heart every time.
-  - type: narration
-    text: I'd tell myself, on the walk out, that this time I wouldn't.
-- id: p35
-  frame: tall
-  location: greywood
-  characters:
-  - wren
-  - ash_drake
-  pose:
-    wren: standing over the dead drake with a knife in her hand, one hand pressed to her chest
-    ash_drake: lying dead on its back, belly up
-  shot: low shot from beside the drake's body looking up at the little girl
-  foreground: the drake's slack grey forefoot and claws
-  fx:
-  - power: wren
-    from: her breastbone
-    flow: gather
-    shape: a small ember glow under her breastbone, faint sparks being drawn in toward it
-  action: the little girl stands over the dead drake with a kitchen knife in her hand and her other hand pressed flat to her
-    chest, where a small ember glow pulses under her breastbone, faint sparks drifting in toward it; her face is hard and
-    unhappy
-  lighting: moonlight from above, the ember glow from her chest on her chin
-  text:
-  - type: narration
-    text: Then I'd stand over the body in the dark with the knife in my hand,
-  - type: narration
-    text: and the shard turning under my breastbone like a dog that smells meat.
-  - type: narration
-    text: And I'd do it anyway.
-- id: p36
-  frame: full
-  location: greywood
-  characters:
-  - wren
-  props:
-  - drake_heart
-  pose:
-    wren: kneeling, cupping a drake's heart in both hands
-  shot: close shot of the little girl's hands holding the heart, her face above
-  action: the little girl kneels holding a drake's heart in both hands; the ember glow inside it is faint and fading, and
-    only a thin warm light runs into her fingers; she looks at it without any joy
-  lighting: dark, a faint orange glow from the heart
-  text:
-  - type: narration
-    text: The first heart had broken me open and rebuilt me in a night.
-  - type: narration
-    text: The second gave me a fever for two days. The third, a single bad night.
-    at:
-    - 0.609
-    - 0.888
-  - type: narration
-    text: By the fifth, all it did was warm my hands.
-    at:
-    - 0.24
-    - 0.987
-- id: p37
-  frame: full
-  location: greywood
-  characters:
-  - wren
-  props:
-  - drake_heart
-  pose:
-    wren: kneeling, the dead grey heart in her lap, staring at her own open hands
-  shot: medium shot from the side
-  action: the little girl kneels beside the drake's body with a dead grey heart in her lap, staring down at her own open hands
-  lighting: night, moonlight
-  text:
-  - type: narration
-    text: Each one was worth less than the last. Cassian had seen hunters eat drake hearts in the war, the desperate ones.
-  - type: narration
-    text: A little stronger for a month, then nothing, then another heart, chasing the first one for the rest of their lives.
-- id: p38
-  frame: inset
-  overlap: 0.15
-  location: greywood
-  characters:
-  - wren
-  shot: extreme close-up of the little girl's eyes
-  action: the little girl's eyes in the dark, still faintly ember-orange, staring at nothing
-  lighting: dark, the faint ember glow of her eyes
-  text:
-  - type: narration
-    text: I told myself I wasn't like them. I told myself I needed it.
-  - type: narration
-    text: I didn't let myself think about which of those was true.
-- id: p39
-  frame: wide
-  location: greywood
-  characters:
-  - rusk
-  - rusk_horse
-  props:
-  - hooded_lantern
-  facing:
-    rusk: back
-  pose:
-    rusk: sitting on the stump far off, his back to the wood
-    rusk_horse: standing beside him
-  shot: very wide shot, the old knight small at the edge of the wood
-  action: far off at the edge of the dark wood, the old knight sits on his stump with his back turned to the trees, beside
-    his horse, the lantern shuttered at his feet
-  lighting: night, moonlight
-  text:
-  - type: narration
-    text: Master Rusk never watched.
-- id: p40
-  frame: full
-  location: greywood
-  characters:
-  - rusk
-  - wren
-  props:
-  - hooded_lantern
-  pose:
-    rusk: standing by the stump, looking up at the sky
-    wren: standing in front of him, her hands at her sides
-  blocking: the little girl on the left, back from the wood; the old knight on the right, his face tipped up to the sky
-  shot: medium shot
-  action: the little girl has come back to the stump; the old knight has already looked at her hands and her eyes, and now
-    looks up at the sky instead, his face carefully ordinary
-  lighting: night, the first grey of dawn in the sky
-  text:
-  - type: speech
-    speaker: rusk
-    text: Wind's going round to the east. We'll have a frost.
-    at:
-    - 0.592
-    - 0.323
-    to:
-    - 0.618
-    - 0.215
-  - type: narration
-    text: He never asked where the hearts went.
-- id: p41
-  frame: full
-  scene_break: true
-  location: nursery
-  characters:
-  - wren
-  - maribel
-  props:
-  - small_bed
-  pose:
-    wren: lying on top of the quilt in her nightdress, wide awake, arms behind her head
-    maribel: huddled under the quilt up to her nose, shivering
-  blocking: both girls in the one bed under the window; the little girl lies on top of the quilt on the left; the older girl
-    is buried under it on the right
-  shot: medium shot from the foot of the bed
-  action: in the cold nursery the fire is out; the little girl lies on top of the quilt in her thin nightdress, perfectly
-    comfortable; beside her the older girl is buried under the quilt to the nose, shivering, frost feathering the window above
-    them
-  lighting: cold blue winter moonlight through a frosted window
-  text:
-  - type: narration
-    text: The hearts changed me in small ways, at first. I stopped feeling the cold.
-  - type: speech
-    speaker: maribel
-    text: The fire's OUT. How are you not freezing?
-- id: p42
-  frame: inset
-  overlap: 0.15
-  location: nursery
-  characters:
-  - wren
-  shot: extreme close-up of the little girl's face on the pillow, listening
-  action: the little girl lies with her eyes open in the dark, listening, one ear turned to the floor
-  lighting: dark, cold moonlight
-  text:
-  - type: narration
-    text: I could hear the cook swearing in the kitchen two floors down, and the horses shifting in their stalls across the
-      yard.
-- id: p43
-  frame: full
-  location: edric_study
-  characters:
-  - lord_edric
-  props:
-  - accounts_book
-  pose:
-    lord_edric: hunched at his desk over an account book, running a finger down a column, lips moving
-  shot: medium shot of the lord at his desk by candlelight
-  action: the lord sits hunched over an open account book by a single candle, running his finger down a column of figures
-    and muttering under his breath
-  lighting: night, a single candle
-  text:
-  - type: narration
-    text: And once, my father in his study, adding up a column of numbers under his breath and getting it wrong.
-  - type: whisper
-    speaker: lord_edric
-    text: '...thirty-four, and nine, forty-five...'
-    to:
-    - 0.553
-    - 0.367
-- id: p44
-  frame: tall
-  location: greywood
-  characters:
-  - wren
-  pose:
-    wren: kneeling at the edge of a small pool, staring down at her reflection
-  shot: high shot over the little girl's shoulder, down onto the pool and her reflection
-  foreground: her reflection in the black water, the eyes glowing ember-orange
-  action: the little girl kneels at the edge of a small still pool in the wood, staring at her reflection; in the black water
-    her eyes still glow ember-orange, bright as coals, while the sky above the trees goes grey
-  lighting: the grey of first dawn, her ember eyes the only colour
-  text:
-  - type: narration
-    text: My eyes took longer to fade, after. After the first heart, the time it takes to say a prayer.
-  - type: narration
-    text: After the sixth, I sat by a pool in the Greywood until the sky went grey before I dared go home.
-- id: p45
-  frame: full
-  scene_break: true
-  location: nursery
-  characters:
-  - lady_isolde
-  - wren
-  pose:
-    lady_isolde: standing behind the little girl, braiding her hair
-    wren: sitting very still on a low stool, facing the viewer
-  blocking: the little girl sits on a low stool facing the viewer; her mother stands behind her braiding her hair
-  shot: medium shot from the front
-  action: the lady stands behind the little girl braiding her long dark hair; the little girl sits on a low stool, very still,
-    eyes lowered
-  lighting: soft grey morning light from the window
-  text:
-  - type: narration
-    text: I didn't grow much. My mother worried about it, in her way,
-  - type: narration
-    text: which was to say nothing and order the cook to put more butter in everything.
-    at:
-    - 0.283
-    - 0.247
-  - type: speech
-    speaker: lady_isolde
-    text: You're always warm now.
-    to:
-    - 0.651
-    - 0.137
-- id: p46
-  frame: inset
-  overlap: 0.15
-  location: nursery
-  characters:
-  - lady_isolde
-  - wren
-  shot: extreme close-up of the mother's pale fingers at the back of the little girl's neck, on the braid
-  action: the mother's slender pale fingers rest on the back of the little girl's neck as she works the braid
-  lighting: soft grey morning light
-  text:
-  - type: narration
-    text: Her fingers were cold on the back of my neck, the way they always were. I couldn't feel the cold in them at all.
-    at:
-    - 1.039
-    - 0.048
-  - type: speech
-    speaker: wren
-    text: Am I?
-    at:
-    - 0.861
-    - 0.683
-- id: p47
-  frame: full
-  location: nursery
-  characters:
-  - lady_isolde
-  - wren
-  pose:
-    lady_isolde: standing behind the little girl with both hands resting on her shoulders, looking down at her
-    wren: sitting on the stool, eyes wide
-  blocking: the little girl on the stool in front; her mother behind her, hands on her shoulders
-  shot: medium shot
-  action: the braid is finished and tied with a black ribbon; the lady's hands rest on the little girl's shoulders for a moment,
-    something unsaid in her face; the little girl sits very still, eyes wide
-  lighting: soft grey morning light
-  text:
-  - type: narration
-    text: Her hands rested on my shoulders for a moment, the way they never did.
-- id: p48
-  frame: full
-  gap: pause
-  location: nursery
-  characters:
-  - wren
-  pose:
-    wren: sitting alone on the stool, one hand on her own shoulder
-  shot: medium-wide shot, the little girl small and alone in the room, the door open and empty
-  action: the little girl sits alone on the stool with one hand laid on her own shoulder where her mother's hand had been;
-    the door stands open on an empty corridor
-  lighting: soft grey morning light
-  text:
-  - type: narration
-    text: I couldn't feel the cold any more. I could still feel that.
-- id: p49
-  frame: wide
-  scene_break: true
-  location: greywood
-  characters:
-  - hunter
-  - ash_drake
-  pose:
-    hunter: crouching by the dead drake, pushing his hat back, staring
-    ash_drake: lying dead on its back in the leaves, a hole in its chest
-  extras: two more hunters in oilskins behind him, leaning on spears
-  shot: wide shot
-  action: hunters in oilskin coats stand around a dead drake lying belly-up in the leaf litter with a hole cut in its chest;
-    the senior hunter crouches beside it pushing his hat back, baffled
-  lighting: grey morning light in the wood
-  text:
-  - type: narration
-    text: The bounties were Master Rusk's idea, though he'd never admit it.
-- id: p50
-  frame: full
-  location: edric_study
-  characters:
-  - lord_edric
-  - rusk
-  props:
-  - coin_purse
-  pose:
-    lord_edric: seated at his desk, holding out a purse, looking up hard
-    rusk: standing in front of the desk, cap in hand
-  blocking: the lord sits behind the desk on the left holding out the purse; the old knight stands on the right, cap in his
-    hands
-  shot: medium shot across the desk
-  action: the lord holds a small purse out across his desk and looks up at the old knight very hard; the old knight stands
-    with his cap in his hands, face perfectly bland
-  lighting: daylight from the narrow window
-  text:
-  - type: narration
-    text: My father paid him five silver every time, and every time he looked at him a little harder.
-  - type: speech
-    speaker: lord_edric
-    text: Three drakes in a year, Master Rusk. At your age.
-    at:
-    - 0.27
-    - 0.206
-    to:
-    - 0.23
-    - 0.3
-  - type: speech
-    speaker: rusk
-    text: Lucky, my lord. I've always been lucky.
-- id: p51
-  scene_break: true
-  location: edric_study
-  characters:
-  - lord_edric
-  - rusk
-  pose:
-    lord_edric: standing at the desk, one hand flat on an open ledger
-    rusk: standing before the desk, cap in hand
-  blocking: the lord on the left behind his desk; the old knight on the right, cap in his hands
-  shot: medium shot across the candlelit desk
-  action: late at night the lord stands behind his desk with one hand flat on an open ledger, looking at the old knight; the
-    old knight stands with his cap in his hands
-  lighting: night, a single candle on the desk
-  text:
-  - type: narration
-    text: That night my father sent for him again. I heard every word from two floors up. I could hear everything, by then.
-  - type: speech
-    text: Six silver a heart, the Church buyer pays. Every drake you've brought me, Master Rusk, and not one of them with
-      a heart in it.
-    speaker: lord_edric
-  frame: full
-- id: p52
-  frame: inset
-  overlap: 0.15
-  location: edric_study
-  characters:
-  - rusk
-  shot: close-up of the old knight's face
-  pose:
-    rusk: silent, jaw set, eyes level
-  action: the old knight's face in the candlelight, silent, jaw set, meeting his lord's eyes
-  lighting: night, candlelight
-  text:
-  - type: narration
-    text: Master Rusk didn't say anything.
-- id: p53
-  location: edric_study
-  characters:
-  - lord_edric
-  pose:
-    lord_edric: sitting down heavily in his chair, rubbing his brow, not looking up
-  shot: medium close shot of the lord at his desk
-  action: the lord sits down heavily in his chair behind the desk and rubs his brow, tired, not looking up
-  lighting: night, a single candle
-  text:
-  - type: speech
-    text: I'm not a rich man. And I'll not ask a man who's served this house thirty years where his six silver goes.
-    speaker: lord_edric
-  - type: speech
-    text: Whatever you're doing with them, I don't want to know. And the Church had better not either.
-    speaker: lord_edric
-  frame: full
-- id: p54
-  location: nursery
-  characters:
-  - wren
-  - maribel
-  props:
-  - small_bed
-  pose:
-    wren: lying awake on her back, eyes open, staring at the ceiling
-    maribel: asleep beside her
-  blocking: both girls in the one bed; the little girl awake on the left, the older girl asleep on the right
-  shot: high shot looking down on the bed
-  action: in the dark nursery the little girl lies awake on her back with her eyes open, listening; her older sister sleeps
-    beside her
-  lighting: night, faint moonlight
-  text:
-  - type: narration
-    text: He let my father think he was a thief.
-  - type: narration
-    text: He never denied it, and he never told me he'd been asked.
-  frame: full
-- id: p55
-  frame: full
-  location: practice_yard
-  characters:
-  - old_mags
-  - rusk
-  pose:
-    old_mags: on tiptoe, kissing the old knight on the cheek, hands on his arms
-    rusk: standing stiff as a post, red to the ears, eyes screwed shut
-  extras: a few grinning servants watching in the background
-  blocking: the old laundress on the left stretching up to kiss him; the old knight on the right, rigid and red-faced
-  shot: medium shot
-  action: the short round old laundress stands on tiptoe to kiss the big old knight on the cheek in front of everyone; he
-    stands rigid, red to the tips of his ears, looking as if he would rather be eaten; servants grin behind them
-  lighting: bright daylight
-  text:
-  - type: narration
-    text: By the fifth, Master Rusk was the finest drake-hunter in the Eastmarch. He hated it.
-  - type: narration
-    text: Old Mags kissed him on both cheeks every single time, in front of everybody.
-    at:
-    - 0.347
-    - 0.496
-- id: p56
-  frame: full
-  location: practice_yard
-  characters:
-  - rusk
-  - wren
-  props:
-  - coin_purse
-  pose:
-    rusk: holding out a small purse to the little girl
-    wren: standing with her hands behind her back
-  blocking: the old knight on the right holding out the purse; the little girl on the left, hands behind her back
-  shot: medium shot
-  action: in the empty yard the old knight holds out the purse to the little girl; she keeps her hands behind her back
-  lighting: daylight
-  text:
-  - type: speech
-    speaker: rusk
-    text: It's yours. I'll not take pay for holding horses.
-  - type: speech
-    speaker: wren
-    text: Keep it.
-    at:
-    - 0.325
-    - 0.485
-    to:
-    - 0.267
-    - 0.435
-- id: p57
-  frame: full
-  location: practice_yard
-  characters:
-  - rusk
-  - wren
-  props:
-  - coin_purse
-  pose:
-    rusk: pressing the purse into the little girl's hands
-    wren: holding the purse in both hands, looking down at it
-  shot: medium close shot, the old knight bending to her
-  action: the old knight bends and presses the purse into the little girl's hands, his big maimed hand closing hers round
-    it
-  lighting: daylight
-  text:
-  - type: speech
-    speaker: rusk
-    text: My lady, I've a bed and a roof and three meals a day and nobody to spend it on. Take it.
-  - type: speech
-    speaker: rusk
-    text: Buy yourself a ribbon you like.
-    to:
-    - 0.34
-    - 0.908
-- id: p58
-  frame: inset
-  overlap: 0.15
-  location: practice_yard
-  characters:
-  - wren
-  props:
-  - coin_purse
-  shot: close shot of the purse in the little girl's small hands
-  action: the little girl's small hands holding the heavy leather purse
-  lighting: daylight
-  text:
-  - type: narration
-    text: I didn't buy a ribbon.
-- id: p59
-  frame: tall
-  scene_break: true
-  location: greywood
-  characters:
-  - wren
-  - ash_drake
-  pose:
-    wren: kneeling by the dead drake with the knife in her hand, her other hand pressed to her chest
-    ash_drake: lying dead on its side
-  shot: medium shot beside the drake's body
-  fx:
-  - power: wren
-    from: her breastbone
-    flow: gather
-    shape: a small ember glow under her breastbone, faint sparks being drawn in toward it
-  action: the little girl kneels by a dead drake with a kitchen knife in her hand and her other hand pressed to her chest,
-    where a small ember glow pulses under her breastbone; her face is tight, fighting something
-  lighting: moonlight, the ember glow from her chest on her chin
-  text:
-  - type: narration
-    text: I thought about my father's voice in the study at every drake after that.
-  - type: narration
-    text: At the seventh, I knelt by the body with the knife in my hand,
-  - type: narration
-    text: and the shard turned under my breastbone like a dog that smells meat.
-- id: p60
-  frame: inset
-  overlap: 0.15
-  location: greywood
-  characters:
-  - wren
-  shot: close shot of a small hand pushing a knife into its sheath at a belt
-  pose:
-    wren: kneeling
-  action: a small girl's hand pushes the kitchen knife back into a plain leather sheath at her belt
-  lighting: moonlight
-  text:
-  - type: narration
-    text: And I put the knife away.
-- id: p61
-  location: greywood
-  characters:
-  - rusk
-  - wren
-  props:
-  - hooded_lantern
-  pose:
-    rusk: standing by the stump, looking up at the sky
-    wren: standing in front of him, her empty hands at her sides, trembling
-  blocking: the little girl on the left, back from the wood; the old knight on the right, face tipped up to the sky
-  shot: medium shot
-  action: the little girl stands before the old knight with her empty hands at her sides, shaking; he has looked at her hands
-    and now looks up at the sky
-  lighting: night, the first grey of dawn in the sky
-  text:
-  - type: narration
-    text: It was the hardest thing I'd done in either life. I walked back to the stump with my hands empty.
-  - type: speech
-    text: Frost by morning.
-    speaker: rusk
-  - type: narration
-    text: I couldn't answer him.
-  frame: full
-- id: p62
-  frame: wide
-  location: greywood
-  characters: []
-  style_ref: panels/06-p71.png
-  extras: three hunters in leather and a mule cart hauling away a whole dead grey drake, its chest unopened
-  shot: wide shot of a woodland track
-  action: in the morning, three hunters lead a mule cart down a woodland track, a whole dead grey drake lashed across the
-    cart, its chest unopened
-  lighting: hazy morning light
-  text:
-  - type: narration
-    text: I didn't stop. Some nights I left them for the hunters, and some nights I didn't.
-  - type: narration
-    text: I couldn't always have told you why.
-  - type: narration
-    text: The ones I left went to the Church buyer in Wendle, and into the Church's elixirs. I tried not to think about that
-      either.
-- id: p63
-  frame: full
-  scene_break: true
-  location: nursery
-  characters:
-  - wren
-  pose:
-    wren: standing at the window, looking down, one hand on the glass
-  shot: medium shot from the side, the little girl at the window
-  action: the little girl stands at the nursery window looking down into the yard below, one hand on the glass, watching,
-    intent
-  lighting: daylight from the window
-  text:
-  - type: narration
-    text: Cassian learned one thing in the war worth more than all his swordsmanship.
-  - type: narration
-    text: You don't win by being the strongest man on the field.
-  - type: narration
-    text: You win by knowing, before anyone else does, where the field is going to be.
-    at:
-    - 0.284
-    - 0.261
-  - type: narration
-    text: So I started listening.
-- id: p64
-  frame: full
-  location: ashgrove_stables
-  characters:
-  - groom
-  pose:
-    groom: crouched by a saddle on the straw, trying to buckle its girth with his teeth, one arm in a sling
-  shot: medium shot behind the hayloft ladder
-  action: the young groom crouches in the straw by a saddle, trying to pull a girth strap tight with his teeth, his right
-    arm useless in a sling; the right side of his face is shiny, tight burn scar
-  lighting: dusty afternoon light slanting through the stable
-  text:
-  - type: narration
-    text: Hob was the first. He'd lived, the way the physician said he would, and he'd never used his arm again.
-  - type: narration
-    text: A one-armed groom couldn't do a groom's work. He'd have been turned off by the next spring.
-- id: p65
-  frame: full
-  location: ashgrove_stables
-  characters:
-  - wren
-  - groom
-  pose:
-    wren: standing in front of him, chin up
-    groom: standing, staring down at her, a strap still in his good hand
-  blocking: the little girl on the left, the top of her head level with his chest; the tall young groom on the right, staring
-    down at her
-  shot: medium shot, low enough to show how small she is beside him
-  action: the little girl stands in front of the lanky young groom, the top of her head only reaching his chest; he stares
-    down at her
-  lighting: dusty afternoon light
-  text:
-  - type: speech
-    speaker: wren
-    text: I can't pay you much. But I can pay you more than nothing, every month, as long as you want it.
-    at:
-    - 0.301
-    - 0.59
-    to:
-    - 0.314
-    - 0.452
-  - type: speech
-    speaker: groom
-    text: For what, my lady?
-    at:
-    - 0.702
-    - 0.801
-    to:
-    - 0.679
-    - 0.71
-- id: p66
-  frame: full
-  location: ashgrove_stables
-  characters:
-  - wren
-  - groom
-  pose:
-    wren: looking straight up at him
-    groom: looking down at his own scarred arm in its sling
-  blocking: the little girl on the left looking up; the groom on the right looking down at his arm
-  shot: medium close shot
-  action: the little girl looks steadily up at the groom; he looks down at the burn scar on his own arm in its sling, something
-    changing in his face
-  lighting: dusty afternoon light
-  text:
-  - type: speech
-    speaker: wren
-    text: For telling me things. Who rides in. Who rides out. What they talk about while you're taking their horses.
-    to:
-    - 0.282
-    - 0.569
-  - type: speech
-    speaker: groom
-    text: All right.
-  - type: narration
-    text: He never asked me why. I think he knew who'd killed the drake. I think he'd always known.
-- id: p67
-  frame: half
-  location: manor_laundry
-  characters:
-  - old_mags
-  - wren
-  pose:
-    old_mags: up to her elbows in a washtub, talking
-    wren: sitting on an upturned basket, listening
-  shot: medium shot in the steamy laundry
-  action: the old laundress talks away with her arms in a washtub; the little girl sits on an upturned basket beside her,
-    listening
-  lighting: steamy grey light
-  text:
-  - type: narration
-    text: Old Mags heard everything that came through the laundry, which was everything.
-    at:
-    - 0.44
-    - 0.872
-- id: p68
-  frame: half
-  location: practice_yard
-  characters:
-  - dog_boy
-  - old_hound
-  - wren
-  pose:
-    dog_boy: sitting on the wall with the hounds, talking
-    old_hound: lying at his feet
-    wren: sitting beside him on the wall
-  extras: two more hounds lolling at his feet
-  shot: medium shot
-  action: the skinny dog-boy sits on the low yard wall with the hounds at his feet, talking with his hands; the little girl
-    sits beside him, listening; an old grey-muzzled hound lies in the dust below
-  lighting: afternoon sun
-  text:
-  - type: narration
-    text: The dog-boy knew which tenants were poaching and which were starving.
-    at:
-    - 0.489
-    - 0.922
-- id: p69
-  frame: full
-  location: manor_kitchen
-  characters:
-  - kitchen_girl
-  - wren
-  pose:
-    kitchen_girl: chattering, waving a wooden spoon
-    wren: sitting on a stool at the end of the long table, listening
-  shot: medium shot along the kitchen table
-  action: the plump kitchen girl chatters and waves a wooden spoon; the little girl sits on a stool at the end of the scrubbed
-    table with her chin on her hands, giving her full attention
-  lighting: warm firelight from the big hearth
-  text:
-  - type: narration
-    text: I paid them in small coins and favours, and in listening, which turned out to be the thing they wanted most.
-  - type: narration
-    text: Nobody had ever asked them what they knew before.
-- id: p70
-  frame: inset
-  overlap: 0.15
-  location: great_hall
-  characters:
-  - wren
-  - lord_edric
-  pose:
-    wren: sitting quietly at the dinner table, eyes lowered
-    lord_edric: at the head of the table, talking, not looking at her
-  blocking: the little girl sits small at the near end of the table on the left; her father talks at the head of the table
-    on the right, not looking at her
-  shot: medium shot down the dinner table
-  action: the little girl sits quietly at the dinner table, eating, eyes down; her father talks at the head of the table without
-    looking at her
-  lighting: evening candlelight
-  text:
-  - type: narration
-    text: By the time I was ten, I knew more about the Eastmarch than my father did. He'd always said I was the quiet one.
-    at:
-    - 0.446
-    - 0.931
-- id: p71
-  frame: wide
-  scene_break: true
-  location: greywood
-  characters:
-  - wren
-  - ash_drake
-  props:
-  - scale_sack
-  - kitchen_knife
-  pose:
-    wren: kneeling by the dead drake, prising off a scale with a knife
-    ash_drake: lying dead on its side
-  shot: medium-wide shot at dawn
-  action: the little girl kneels by a dead drake prising grey scales off its flank with a knife and dropping them into a sack;
-    a few long black teeth lie on a cloth beside her
-  lighting: cold grey dawn
-  text:
-  - type: narration
-    text: The money had to go somewhere, and the drakes didn't only have hearts.
-  - type: narration
-    text: The hunters took the scales, when they found the bodies. But I found the bodies first.
-    at:
-    - 0.683
-    - 1.053
-- id: p72
-  frame: tall
-  location: wendle_lane
-  characters:
-  - wren
-  props:
-  - scale_sack
-  pose:
-    wren: walking down the lane with a lumpy sack over her shoulder
-  shot: wide shot down the narrow lane, the little girl small in the middle of it
-  action: the little girl walks down a narrow, dingy back lane with a lumpy sack over her shoulder, past the high tannery
-    wall hung with hides, toward a small shop with a sign of three brass balls
-  lighting: grey market-day light, deep shadow in the lane
-  text:
-  - type: narration
-    text: The man I sold them to was called Quill. He kept a pawnshop in Wendle, an hour's ride west,
-  - type: narration
-    text: in a narrow street behind the tannery where nobody went who didn't need to.
-- id: p73
-  frame: full
-  location: quill_shop
-  characters:
-  - quill
-  - wren
-  pose:
-    quill: leaning on the counter, looking down over it
-    wren: standing at the counter, her chin barely clearing it, the sack over her shoulder
-  blocking: the pawnbroker behind the counter on the right, leaning over it; the little girl on the customer's side on the
-    left, her chin barely above the counter
-  shot: medium shot across the counter
-  action: the thin pawnbroker leans on his counter and peers down at the little girl, whose chin barely clears it; she looks
-    back at him steadily, a sack over her shoulder
-  lighting: thin greenish light from the bow window on the left
-  text:
-  - type: speech
-    speaker: quill
-    text: Lost, little miss?
-    at:
-    - 0.664
-    - 0.389
-    to:
-    - 0.641
-    - 0.323
-- id: p74
-  frame: full
-  location: quill_shop
-  characters:
-  - quill
-  pose:
-    quill: holding one grey scale up to the window light, tapping it with a fingernail, listening
-  extras: a heap of grey drake scales sorted by size and four long black teeth on the counter in front of him
-  shot: medium close shot of the pawnbroker at the counter
-  action: on the counter lie a double handful of grey scales sorted by size and four long black teeth; the pawnbroker holds
-    one scale up to the window light and taps it with an ink-stained fingernail, listening
-  lighting: thin greenish window light from the left
-  text:
-  - type: speech
-    speaker: quill
-    text: Where'd you get these?
-- id: p75
-  frame: full
-  location: quill_shop
-  characters:
-  - quill
-  - wren
-  pose:
-    quill: putting the scale down, leaning back
-    wren: standing at the counter, steady
-  blocking: the pawnbroker behind the counter on the right; the little girl on the left
-  shot: medium shot across the counter
-  action: the pawnbroker lays the scale down and leans back with a thin smile; the little girl looks steadily back at him
-    over the counter
-  lighting: thin window light
-  text:
-  - type: speech
-    speaker: wren
-    text: I found them.
-    at:
-    - 0.239
-    - 0.124
-    to:
-    - 0.262
-    - 0.21
-  - type: speech
-    speaker: quill
-    text: You found them. Two silver for the lot, and I don't ask where.
-    at:
-    - 0.672
-    - 0.715
-    to:
-    - 0.704
-    - 0.566
-- id: p76
-  frame: full
-  location: quill_shop
-  characters:
-  - wren
-  pose:
-    wren: standing at the counter, both hands flat on its edge
-  shot: low close shot of the little girl over the edge of the counter, from his side
-  foreground: the edge of the counter and the heap of grey scales
-  action: the little girl looks straight up over the counter edge, both small hands flat on it, utterly calm
-  lighting: thin window light
-  text:
-  - type: speech
-    speaker: wren
-    text: Fourteen. That's what the armourers on Gold Street pay, less what they pay the carter, less a third for you because
-      you're a thief.
-    to:
-    - 0.478
-    - 0.502
-- id: p77
-  frame: inset
-  overlap: 0.15
-  location: quill_shop
-  characters:
-  - quill
-  pose:
-    quill: laughing, head back, plucking the quill pen from behind his ear
-  shot: close-up of the pawnbroker laughing
-  action: the pawnbroker barks a sudden laugh, head thrown back, plucking the goose-quill pen from behind his ear
-  lighting: thin window light
-  text:
-  - type: sfx
-    text: HAH!
-  - type: speech
-    speaker: quill
-    text: Nine.
-- id: p78
-  frame: full
-  location: quill_shop
-  characters:
-  - quill
-  - wren
-  props:
-  - quill_ledger
-  pose:
-    quill: leaning over his open ledger, licking the end of the pen
-    wren: standing at the counter, one eyebrow raised
-  blocking: the pawnbroker on the right over his ledger; the little girl on the left
-  shot: medium shot across the counter
-  action: the pawnbroker opens his ledger and licks the end of his pen, eyeing the little girl; she raises one eyebrow
-  lighting: thin window light
-  text:
-  - type: speech
-    speaker: wren
-    text: Twelve.
-  - type: speech
-    speaker: quill
-    text: Ten, and I'll throw in what you really came for.
-- id: p79
-  frame: full
-  location: quill_shop
-  characters:
-  - quill
-  props:
-  - quill_ledger
-  pose:
-    quill: leaning on the counter on his elbows, pen in hand, explaining with a sly smile
-  shot: medium close shot of the pawnbroker
-  action: the pawnbroker leans on the counter on his elbows, pen in hand, with a sly, knowing smile
-  lighting: thin window light
-  text:
-  - type: speech
-    speaker: quill
-    text: Nobody brings me drake scales and wants silver. Not a little lady from one of the houses with a ribbon in her hair.
-    to:
-    - 0.639
-    - 0.352
-  - type: speech
-    speaker: quill
-    text: You can't spend silver without your mother asking where you got it. Everybody wants something else.
-    to:
-    - 0.625
-    - 0.372
-- id: p80
-  frame: full
-  location: quill_shop
-  characters:
-  - wren
-  - quill
-  props:
-  - quill_ledger
-  pose:
-    wren: standing at the counter, looking up at him
-    quill: pen stopped above the ledger
-  blocking: the little girl on the left; the pawnbroker on the right, his pen stopped in mid-air
-  shot: medium shot across the counter
-  action: the little girl asks her question quietly; the pawnbroker's pen stops above the page
-  lighting: thin window light
-  text:
-  - type: speech
-    speaker: wren
-    text: What does the Church buyer pay for, in Wendle? Not just hearts. Everything. And who sells it to him.
-    at:
-    - 0.288
-    - 0.096
-    to:
-    - 0.24
-    - 0.256
-  - type: speech
-    speaker: quill
-    text: That's an odd question, little miss.
-    at:
-    - 0.681
-    - 0.336
-    to:
-    - 0.699
-    - 0.254
-- id: p81
-  frame: full
-  location: quill_shop
-  characters:
-  - quill
-  - wren
-  props:
-  - quill_ledger
-  pose:
-    quill: writing a long line in the ledger in a small cramped hand
-    wren: watching him write
-  blocking: the pawnbroker on the right bent over the ledger; the little girl on the left watching
-  shot: medium shot
-  action: the pawnbroker writes a long line in his ledger in a small cramped hand and blots it; the little girl watches every
-    stroke
-  lighting: thin window light
-  text:
-  - type: speech
-    speaker: wren
-    text: Ten silver, and you'll answer that question every month, for as long as I keep bringing you scales.
-    at:
-    - 0.295
-    - 0.086
-    to:
-    - 0.282
-    - 0.258
-- id: p82
-  frame: full
-  location: quill_shop
-  characters:
-  - quill
-  - wren
-  pose:
-    quill: sorting the scales into piles with one finger, not looking up
-    wren: standing perfectly still
-  blocking: the pawnbroker on the right sorting scales; the little girl on the left
-  shot: medium shot across the counter
-  action: the pawnbroker sorts the grey scales into neat piles with one finger, casually, not looking up; the little girl
-    stands perfectly still
-  lighting: thin window light
-  text:
-  - type: speech
-    speaker: quill
-    text: There's never any hearts with these. I've noticed that. Six silver apiece, the Church pays.
-    at:
-    - 0.546
-    - 0.03
-    to:
-    - 0.685
-    - 0.158
-  - type: speech
-    speaker: wren
-    text: Foxes.
-- id: p83
-  frame: inset
-  overlap: 0.15
-  location: quill_shop
-  characters:
-  - quill
-  shot: extreme close-up of the pawnbroker's face, utterly still
-  action: the pawnbroker looks up at her, his narrow face completely still for a moment, hooded eyes unreadable
-  lighting: thin window light
-- id: p84
-  frame: full
-  location: quill_shop
-  characters:
-  - quill
-  - wren
-  pose:
-    quill: pushing a small stack of silver coins across the counter, grinning
-    wren: reaching for the coins
-  blocking: the pawnbroker on the right pushing the coins across; the little girl on the left reaching for them
-  shot: medium shot
-  action: the pawnbroker grins and pushes a stack of ten silver coins across the counter to the little girl
-  lighting: thin window light
-  text:
-  - type: speech
-    speaker: quill
-    text: Come back any time, little miss.
-    to:
-    - 0.652
-    - 0.107
-  - type: narration
-    text: I came back every month for two years. He cheated me every time, a little, and I let him, a little.
-- id: p85
-  frame: inset
-  overlap: 0.15
-  location: quill_shop
-  characters: []
-  props:
-  - quill_ledger
-  shot: close shot down into a dark space under a lifted floorboard
-  action: a loose floorboard lifted up behind the counter, and in the dark space below it a second battered black ledger lying
-    open on a page of cramped handwriting
-  lighting: dim, a slant of light across the open page
-  text:
-  - type: narration
-    text: And the second ledger under his floor grew a page for me that he never showed anyone.
+  - id: p01
+    frame: wide
+    location: ashgrove_manor
+    characters: []
+    shot: wide establishing shot across a field of thin, failing wheat toward the manor
+    action: sparse, stunted, pale wheat in the foreground with cracked bare earth between the stalks; beyond it the old grey manor and its squat bell tower under a white, cloudless sky, the ivy on its walls brown and dry
+    lighting: flat, glaring white summer light, heat haze
+    text:
+      - {type: narration, text: "The next summer was dry too, and the one after that was drier.", at: [0.332, 0.055]}
+    focus: [0.5, 0.1]
+    ratio: 0.6
+  - id: p02
+    frame: inset
+    overlap: 0.15
+    location: orchard
+    characters: []
+    shot: close shot down at a dry streambed
+    action: a streambed of dry, pale, rounded stones with cracked grey mud between them, a few dead brown leaves caught among the stones
+    lighting: harsh white sun
+    text:
+      - {type: narration, text: "The stream below the orchard didn't come back.", at: [0.342, 0.049]}
+  - id: p03
+    frame: tall
+    gap: pause
+    location: belfry
+    characters: [wren]
+    facing: {wren: back}
+    pose: {wren: 'standing at the stone parapet with both hands on it, seen from behind, looking out east'}
+    shot: medium-wide shot from behind the little girl inside the belfry, past the dark bronze bell
+    action: the little girl in her nightdress stands at the belfry parapet, small and seen from behind, the big dark bell hanging beside her; far off on the eastern horizon a long, low band of dull orange glow lies along a line of hills, like a town burning a long way off
+    lighting: night, starlight; the distant orange glow on the horizon
+    text:
+      - {type: narration, text: "In the east, the ridges of the Cinderlands burned all summer long."}
+      - {type: narration, text: "On clear nights you could see the glow from the top of the bell tower."}
+      - {type: narration, text: "I knew what it meant. I didn't know yet how much."}
+  - id: p04
+    frame: wide
+    location: cinder_ridges
+    characters: [ash_drake]
+    pose: {ash_drake: 'plodding along the dry riverbed, heading left, small in the frame'}
+    extras: a second ash-drake further back along the riverbed, smaller with distance
+    shot: very wide shot along a dry rocky river valley below burning ridges
+    action: two long low wingless drakes walk one behind the other down a dry rocky riverbed, heading west out of the burning hills, the fire-glow of the ridge crests behind them
+    lighting: night, dull orange fire-glow along the ridges
+    text:
+      - {type: narration, text: "The drakes kept coming west."}
+  - id: p05
+    frame: full
+    scene_break: true
+    location: practice_yard
+    characters: [rusk, wren]
+    pose: {rusk: 'bent over the stone water trough, washing out a bucket', wren: 'standing a few steps behind him, hands folded in front of her'}
+    blocking: the old knight bends over the water trough on the right; the little girl stands a few steps behind him on the left; the yard is otherwise empty
+    shot: medium-wide shot across the empty yard
+    action: the old knight rinses a wooden bucket in the stone water trough, sleeves rolled; the little girl waits a few steps behind him, very straight
+    lighting: soft late-spring afternoon light
+    text:
+      - {type: narration, text: "I told him first. That was the bargain, and I kept it."}
+      - {type: narration, text: "The first time, I was nine."}
+  - id: p06
+    frame: full
+    location: practice_yard
+    characters: [wren, rusk]
+    pose: {rusk: 'still bent over the trough, not looking up', wren: standing beside the trough}
+    blocking: the little girl on the left by the end of the trough; the old knight on the right, head down over his bucket
+    shot: medium shot, the two of them by the trough
+    action: the little girl speaks quietly beside the trough; the old knight goes on scrubbing the bucket without looking up
+    lighting: soft afternoon light
+    text:
+      - {type: speech, speaker: wren, text: "There's one in the Greywood again. North side, by the old charcoal pits.", at: [0.315, 0.096], to: [0.275, 0.216]}
+      - {type: speech, speaker: rusk, text: "How do you know?", pos: auto}
+      - {type: speech, speaker: wren, text: "I just do.", pos: auto}
+  - id: p07
+    frame: inset
+    overlap: 0.15
+    location: practice_yard
+    characters: [rusk]
+    pose: {rusk: 'bent over the trough, hands still in the water, thinking'}
+    shot: close-up of the old knight's face over the water
+    action: the old knight's weathered face, eyes on the water, thinking; his hands are still in the trough
+    lighting: soft afternoon light reflected off the water
+    text:
+      - {type: narration, text: "He'd seen the ash in the streambed. He'd never asked me what it was, and he didn't ask now."}
+      - {type: speech, text: "No.", speaker: rusk}
+  - id: p08
+    frame: full
+    location: practice_yard
+    characters: [rusk, wren]
+    pose: {rusk: 'drying his hands on his breeches, turning away toward the stables', wren: standing by the trough}
+    blocking: the old knight walks away to the left toward the open stable doors; the little girl stays by the trough on the right
+    shot: medium-wide shot
+    action: the old knight wipes his hands on his breeches and walks off toward the stables; the little girl watches him go
+    lighting: soft afternoon light
+    text:
+      - {type: speech, text: "Then I'll go alone.", speaker: wren, at: [0.624, 0.042], to: [0.711, 0.155]}
+  - id: p09
+    frame: full
+    gap: pause
+    location: practice_yard
+    characters: [rusk]
+    pose: {rusk: 'stopped in the stable doorway, looking back over his shoulder'}
+    shot: medium shot of the old knight in the dark stable doorway
+    action: the old knight has stopped in the open stable doorway and looks back over his shoulder, his face gruff and kind
+    lighting: afternoon light outside, shadow inside the doorway
+    text:
+      - {type: speech, text: "You'll do no such thing, my lady.", speaker: rusk, at: [0.683, 0.129], to: [0.409, 0.19]}
+  - id: p10
+    frame: tall
+    scene_break: true
+    location: orchard
+    characters: [wren]
+    pose: {wren: 'astride the top of the orchard wall, about to drop down the far side, a long bundle of sacking under one arm'}
+    shot: medium shot from below the wall
+    action: the little girl sits astride the top of the old orchard wall at night, about to drop down the far side, a long bundle of sacking clutched under one arm; the dark wood beyond
+    lighting: night, moonlight
+    text:
+      - {type: narration, text: "I went over the orchard wall at midnight with the sword wrapped in a sack."}
+  - id: p11
+    frame: wide
+    location: greywood
+    characters: [wren, rusk, rusk_horse]
+    props: [hooded_lantern]
+    pose: {wren: 'stopped on the path, turning to look back, the sacking bundle hugged to her chest', rusk: 'riding hard on the grey up the path behind her, the hooded lantern swinging from the saddle', rusk_horse: trotting up the path}
+    blocking: the little girl small on the path on the right, turning back; the old knight on the grey coming up the path from the left
+    shot: wide shot along a dark woodland path
+    action: on a dark path between the trees the little girl turns, startled, as the old knight comes up the path behind her on his grey horse, a swinging hooded lantern throwing light across the trunks
+    lighting: night, moonlight and the swinging lantern
+    text:
+      - {type: narration, text: "I was halfway to the charcoal pits when I heard the grey on the path behind me,"}
+      - {type: narration, text: "and Master Rusk on its back, swearing under his breath in a steady, inventive way I'd never heard from him before."}
+  - id: p12
+    location: greywood
+    characters: [rusk, wren]
+    props: [hooded_lantern]
+    pose: {rusk: 'standing in front of her, dismounted, breathing hard, the lantern held low at his side', wren: 'standing still, hugging the sacking bundle'}
+    blocking: the old knight on the left, towering over her; the little girl on the right looking up at him
+    shot: medium shot, slightly low
+    action: the old knight stands in front of the little girl on the dark path, breathing hard, stern; she looks up at him and doesn't move
+    lighting: night, lantern light from below
+    text:
+      - {type: speech, text: "I could tell your father. He'd lock you in.", speaker: rusk}
+      - {type: speech, text: "And you'd climb out of a window and go on your own, and nobody would know where to look for you.", speaker: rusk}
+    frame: full
+  - id: p13
+    frame: inset
+    overlap: 0.15
+    location: greywood
+    characters: [rusk]
+    shot: close-up of the old knight's face
+    pose: {rusk: 'looking down, grave'}
+    action: the old knight's weathered face in the lantern light, grave and frightened for her
+    lighting: night, lantern light from below
+    text:
+      - {type: speech, text: "I saw what you left in that streambed, my lady.", speaker: rusk}
+      - {type: speech, text: "If your father knew, he'd lock you up. If the Church knew, they'd do worse.", speaker: rusk}
+  - id: p14
+    location: greywood
+    characters: [rusk, wren, rusk_horse]
+    props: [hooded_lantern]
+    pose: {rusk: 'turning away to take the grey''s bridle, not looking at her', wren: standing on the path watching him, rusk_horse: standing}
+    blocking: the little girl on the left; the old knight on the right turning to his horse
+    shot: medium-wide shot
+    action: the old knight turns away from the little girl to take his horse's bridle, not looking at her; she watches him
+    lighting: night, lantern light
+    text:
+      - {type: speech, text: "Small ones. Only the small ones. Home before first light.", speaker: rusk}
+      - {type: speech, text: "And if you're not back by first light, I come in after you, and then you'll have me to look after as well.", speaker: rusk}
+    frame: full
+  - id: p15
+    frame: inset
+    overlap: 0.15
+    gap: pause
+    location: greywood
+    characters: [rusk]
+    shot: close shot of the old knight from the side, holding the bridle
+    pose: {rusk: 'standing by the horse''s head with the bridle, looking away into the trees'}
+    action: the old knight stands at his horse's head holding the bridle, gruff, looking away into the dark trees
+    lighting: night, lantern light
+    text:
+      - {type: speech, text: "I'll hold the horses.", speaker: rusk}
+  - id: p16
+    frame: tall
+    scene_break: true
+    location: orchard
+    characters: [rusk, rusk_horse, wren]
+    props: [hooded_lantern]
+    pose: {rusk: 'standing beside his horse holding the reins and a hooded lantern, a long bundle wrapped in sacking under his arm', rusk_horse: standing patiently, wren: dropping down from the top of the orchard wall}
+    blocking: the old knight and his grey horse wait at the bottom of the orchard on the right; the little girl drops down off the high orchard wall on the left
+    shot: wide shot of the bottom of the dark orchard
+    action: the old knight waits under the apple trees with his old grey horse, a shuttered lantern throwing a single thin beam on the grass, a long bundle wrapped in sacking under his arm; the little girl drops lightly down from the top of the orchard wall
+    lighting: night, moonlight, the thin yellow beam of the hooded lantern
+    text:
+      - {type: narration, text: "That was how it went, for three years."}
+      - {type: narration, text: "I'd feel one come, a coal in a banked fire somewhere out in the dark, and I'd tell him.", at: [0.605, 0.119]}
+  - id: p17
+    frame: wide
+    location: greywood
+    characters: [rusk, wren, rusk_horse]
+    props: [hooded_lantern]
+    pose: {rusk: riding the grey horse, wren: 'riding behind him, holding on round his waist', rusk_horse: walking through the trees}
+    shot: wide side-on shot through dark tree trunks
+    action: the old grey horse picks its way through the dark wood carrying the old knight with the little girl riding behind him, the lantern's narrow beam on the leaf litter ahead
+    lighting: night, moonlight in bars between the trunks
+    text:
+      - {type: narration, text: "He'd ride as far as the horses could go.", at: [0.761, 0.081]}
+    ratio: 0.7
+    focus: [0.5, 0.4]
+  - id: p18
+    frame: full
+    location: greywood
+    characters: [rusk, rusk_horse, wren]
+    props: [hooded_lantern]
+    facing: {wren: back}
+    pose: {rusk: sitting on a tree stump with the reins in his lap, rusk_horse: 'standing behind the stump, head low', wren: 'walking away from the viewer into the dark trees, the bare sword in her hand'}
+    blocking: the old knight sits on a stump on the left with the horse behind him; the little girl walks away into the dark wood on the right, seen from behind
+    shot: medium-wide shot
+    action: the old knight sits on a tree stump with the reins in his lap and the shuttered lantern at his feet; the little girl walks away from him into the dark wood, the short sword bare in her hand
+    lighting: night, moonlight, a little lantern light at his feet
+    text:
+      - {type: narration, text: "Then he'd sit on a stump with the reins in his lap while I went the rest of the way on foot."}
+  - id: p19
+    frame: full
+    location: greywood
+    characters: [rusk]
+    props: [hooded_lantern]
+    pose: {rusk: 'sitting on the stump, settling himself more comfortably, arms folded'}
+    shot: medium shot of the old knight on the stump
+    action: the old knight shifts himself more comfortably on the stump, arms folded, unbothered
+    lighting: night, moonlight
+    text:
+      - {type: narration, text: "He never came closer than that. I asked him once why not."}
+      - {type: speech, speaker: rusk, text: "Because if I'm there, I'll try to help. And then you'll have to look after me as well as the drake.", at: [0.721, 0.335], to: [0.523, 0.211]}
+      - {type: speech, speaker: rusk, text: "And I'm too old to be looked after.", at: [0.31, 0.537], to: [0.336, 0.434]}
+  - id: p20
+    frame: inset
+    overlap: 0.15
+    location: greywood
+    characters: [rusk]
+    pose: {rusk: 'sitting on the stump, nodding toward the dark trees'}
+    shot: close-up of the old knight's face
+    action: the old knight nods toward the dark wood, a small gruff smile in his beard
+    lighting: night, moonlight
+    text:
+      - {type: speech, speaker: rusk, text: "Go on. I'll be here.", to: [0.518, 0.72]}
+      - {type: narration, text: "He always was.", at: [0.138, 1.051]}
+    focus: [0.5, 0.4]
+  - id: p21
+    frame: wide
+    scene_break: true
+    location: ditchend_farm
+    characters: [ash_drake]
+    pose: {ash_drake: 'crouched inside the sheepfold under the wall, head down, feeding'}
+    extras: a dead sheep under the drake's forefeet, half dragged under the drystone wall
+    shot: wide shot of a drystone sheepfold on a moonlit hillside
+    action: a long low drake crouches inside a drystone sheepfold, feeding on a sheep it has dragged in under the wall; the pale stones of the fold glow in the moonlight
+    lighting: night, bright moonlight, the drake's throat a dull red glow
+    text:
+      - {type: narration, text: "The second drake was in a sheepfold above Ditchend, eating a ewe it had dragged in under the wall."}
+  - id: p22
+    frame: tall
+    tilt: -4
+    location: ditchend_farm
+    characters: [wren, ash_drake]
+    pose: {wren: 'leaping down off the top of the drystone wall, the sword gripped point-down in both hands above her head', ash_drake: 'head still down in its kill, not yet looking up'}
+    blocking: the little girl high on the left, in the air above the wall; the drake below her on the right, its back turned
+    shot: high shot looking down past the little girl as she leaps
+    foreground: the little girl's two fists on the hilt and the sword point aimed straight down
+    beat: windup
+    fx: [{power: wren, from: her chest, to: her arms, flow: gather, shape: thin ember lines running under the skin from her chest down both arms to her fists}]
+    action: the little girl leaps off the top of the fold wall, the short sword raised point-down over her head in both fists, her braid flying up behind her, her body one long curve from her raised fists to her trailing feet; below her the drake's spined back, its head still down in its kill
+    lighting: moonlight, the thin ember lines in her arms
+  - id: p23
+    frame: wide
+    location: ditchend_farm
+    characters: [wren, ash_drake]
+    pose: {wren: 'landing astride the drake''s neck, driving the sword down behind its head', ash_drake: 'head jerked up, convulsing'}
+    shot: medium shot, low, from the side
+    beat: impact
+    react: [stones knocked off the top of the wall flying outward, dust and loose wool thrown up in a ring]
+    action: the little girl lands on the drake's neck and drives the sword down to the hilt behind its head; its head jerks up, mouth wide; stones fly off the top of the wall and dust bursts out in a ring around them
+    lighting: moonlight and the flare of the drake's throat
+    text:
+      - {type: sfx, text: "THUNK", sfx: impact}
+  - id: p24
+    frame: inset
+    overlap: 0.15
+    location: ditchend_farm
+    characters: [rusk]
+    props: [clay_pipe]
+    pose: {rusk: 'sitting on a boulder lower down the hillside, just lighting a short clay pipe'}
+    shot: close shot of the old knight lighting his pipe
+    action: the old knight sits on a boulder lower down the hill, cupping a small flame to the bowl of a short clay pipe, unhurried
+    lighting: night, the tiny flame lighting his face
+    text:
+      - {type: narration, text: "It was smaller than the first, and younger, and stupider, and I killed it in the time it took Master Rusk to fill his pipe.", wrap: 0.445, at: [1.087, 0.262]}
+  - id: p25
+    frame: tall
+    scene_break: true
+    location: greywood
+    characters: [wren, ash_drake]
+    pose: {wren: 'back pressed against a big oak trunk, sword held low and ready, eyes turned toward the drake', ash_drake: 'circling slowly between the trees, low to the ground, watching her'}
+    blocking: the little girl on the right with her back to a big oak; the drake on the left, half hidden among the trunks, circling
+    shot: medium-wide shot through the trees
+    beat: windup
+    action: the little girl stands with her back against a huge oak trunk, sword low; between the dark trunks on the left the drake circles slowly, low and patient, only its glowing throat and its small black eyes clear in the dark
+    lighting: night, dark, the dull red glow of the drake's throat
+    text:
+      - {type: narration, text: "The third was not stupid."}
+  - id: p26
+    frame: full
+    tilt: 5
+    location: greywood
+    characters: [wren, ash_drake]
+    pose: {wren: 'twisting aside, flinging herself away from a jet of burning tar, sword swinging', ash_drake: 'head thrust forward, spitting'}
+    blocking: the drake on the left spitting; the little girl on the right throwing herself aside
+    shot: medium shot from just behind the drake's head
+    foreground: the drake's open jaws and the spray of burning tar leaving them
+    beat: impact
+    react: [bark bursting off the oak trunk in burning splinters, dry bracken catching fire in a line]
+    fx: [{power: wren, from: her chest, to: the blade, flow: strike, shape: ember lines burning up her arms and a thin line of ember light along the sword's edge}]
+    action: the drake spits a jet of burning black tar; the little girl twists aside from it, the fire passing so close that sparks shower over her; bark bursts off the oak behind her in burning splinters and the dry bracken flames up in a line; her swing is already coming round
+    lighting: the orange light of the burning tar and bracken
+    text:
+      - {type: sfx, text: "FWASSH", sfx: impact}
+  - id: p27
+    frame: wide
+    location: greywood
+    characters: [wren, ash_drake]
+    pose: {wren: 'down on one knee, leaning on her planted sword, head hanging', ash_drake: lying dead on its side}
+    shot: wide shot of the clearing
+    beat: aftermath
+    action: the drake lies dead on its side among patches of smouldering bracken; the little girl kneels beside it on one knee, leaning on her planted sword, head down, exhausted; thin smoke drifts across the clearing
+    lighting: late night, dim moonlight, the last orange embers of the bracken
+    text:
+      - {type: narration, text: "It took me half the night."}
+  - id: p28
+    location: greywood
+    characters: [wren]
+    pose: {wren: 'slumped against a burned tree trunk, one hand pressed to her bloodied left thigh, head back, exhausted; her face, hands and dress smeared with soot, a long rip in the left side of her brown skirt at the thigh, dark and wet with blood'}
+    shot: medium shot among burned trees
+    action: the little girl sits slumped against a charred tree trunk, one hand pressed to her bloodied left thigh, head tipped back, too exhausted to stand; smoke drifts between the blackened trees
+    lighting: the first grey of dawn through smoke
+    text:
+      - {type: narration, text: "The sky was going grey before I could walk. I didn't get back to the stump."}
+    frame: full
+  - id: p29
+    frame: wide
+    location: greywood
+    characters: [rusk]
+    props: [hooded_lantern]
+    pose: {rusk: 'striding fast through the burned trees, the lantern held high, shouting'}
+    shot: wide shot of the burned wood
+    action: the old knight strides fast between blackened, smoking tree trunks holding the hooded lantern high above his head, shouting for her
+    lighting: the first grey of dawn, the lantern's yellow light
+    text:
+      - {type: narration, text: "He came for me."}
+      - {type: shout, text: "MY LADY!", speaker: rusk}
+  - id: p30
+    frame: full
+    location: greywood
+    characters: [wren, rusk]
+    props: [hooded_lantern]
+    pose: {wren: 'limping toward him between the burned trees, one hand pressed to her left thigh; her face, hands and dress smeared with soot, a long rip in the left side of her brown skirt at the thigh, dark and wet with blood', rusk: 'dropping to one knee in front of her, the lantern held up, his other arm out to catch her'}
+    blocking: the little girl limps in from the left between burned trees; the old knight kneels on the right, lantern up, arm out
+    shot: medium-wide shot
+    action: among blackened, smoking trees the little girl limps toward the old knight, one hand pressed to her bloodied left thigh; he drops to one knee in front of her with the lantern held up and his other arm out to catch her
+    lighting: the first grey of dawn, the lantern's yellow light
+    text:
+      - {type: narration, text: "He found me limping towards him, black with soot to the eyebrows, with a gash in my thigh that needed stitching."}
+  - id: p31
+    frame: full
+    location: greywood
+    characters: [rusk, wren]
+    props: [hooded_lantern]
+    pose: {rusk: 'kneeling, stitching with a needle and thread, head bent', wren: 'sitting on the stump, scowling, gripping its edge with both hands; her face, hands and dress smeared with soot, a long rip in the left side of her brown skirt at the thigh, dark and wet with blood'}
+    blocking: the little girl sits on the stump on the left, scowling; the old knight kneels on the right, head bent over his needle
+    shot: medium close shot of the two of them in the lantern light, framed from the girl's waist up; the wound itself below the frame
+    action: the old knight kneels in the lantern light pulling a needle and thread with his maimed hand, his mouth open, singing; the little girl sits above him on the stump gripping its edge, scowling at him, more annoyed than hurt
+    lighting: night, warm yellow lantern light from below
+    text:
+      - {type: song, speaker: rusk, text: "Oh, the miller had a daughter, and the daughter had a goat...", to: [0.672, 0.231], at: [0.699, -0.017]}
+      - {type: narration, text: "He sang, very quietly, with all the wrong words, so that I'd have something to be annoyed about instead of the needle."}
+  - id: p32
+    frame: inset
+    overlap: 0.15
+    location: greywood
+    characters: [rusk]
+    props: [hooded_lantern]
+    shot: extreme close-up of the old knight's maimed hand pulling a needle and thread
+    pose: {rusk: 'kneeling, stitching'}
+    action: the old knight's weathered, three-fingered hand pulls a needle and thread up into the lantern light; the hand trembles
+    lighting: night, warm yellow lantern light
+    text:
+      - {type: narration, text: "His hands shook the whole time. I don't think he knew I could see."}
+  - id: p33
+    frame: inset
+    overlap: 0.15
+    location: greywood
+    characters: [ash_drake]
+    pose: {ash_drake: a dark shape lunging}
+    shot: blurred close shot
+    blur: the whole picture, smeared and half-remembered
+    action: a smeared, half-seen shape of a drake lunging out of darkness, the glow of its throat a blurred streak, nothing sharp
+    lighting: dark, one blurred red glow
+    text:
+      - {type: narration, text: "The fourth, I can hardly remember.", at: [0.489, 0.97]}
+  - id: p34
+    frame: full
+    scene_break: true
+    location: greywood
+    characters: [wren]
+    pose: {wren: 'walking alone between the trees, the sword over her shoulder, head down'}
+    shot: medium-wide shot from in front, the little girl small among the trunks
+    action: the little girl walks alone through the dark wood with the short sword over her shoulder, eyes on the ground, set and unhappy
+    lighting: night, cold moonlight
+    text:
+      - {type: narration, text: "At first, I took the heart every time."}
+      - {type: narration, text: "I'd tell myself, on the walk out, that this time I wouldn't."}
+  - id: p35
+    frame: tall
+    location: greywood
+    characters: [wren, ash_drake]
+    pose: {wren: 'standing over the dead drake with a knife in her hand, one hand pressed to her chest', ash_drake: 'lying dead on its back, belly up'}
+    shot: low shot from beside the drake's body looking up at the little girl
+    foreground: the drake's slack grey forefoot and claws
+    fx: [{power: wren, from: her breastbone, flow: gather, shape: 'a small ember glow under her breastbone, faint sparks being drawn in toward it'}]
+    action: the little girl stands over the dead drake with a kitchen knife in her hand and her other hand pressed flat to her chest, where a small ember glow pulses under her breastbone, faint sparks drifting in toward it; her face is hard and unhappy
+    lighting: moonlight from above, the ember glow from her chest on her chin
+    text:
+      - {type: narration, text: "Then I'd stand over the body in the dark with the knife in my hand,"}
+      - {type: narration, text: "and the shard turning under my breastbone like a dog that smells meat."}
+      - {type: narration, text: "And I'd do it anyway."}
+  - id: p36
+    frame: full
+    location: greywood
+    characters: [wren]
+    props: [drake_heart]
+    pose: {wren: 'kneeling, cupping a drake''s heart in both hands'}
+    shot: close shot of the little girl's hands holding the heart, her face above
+    action: the little girl kneels holding a drake's heart in both hands; the ember glow inside it is faint and fading, and only a thin warm light runs into her fingers; she looks at it without any joy
+    lighting: dark, a faint orange glow from the heart
+    text:
+      - {type: narration, text: "The first heart had broken me open and rebuilt me in a night."}
+      - {type: narration, text: "The second gave me a fever for two days. The third, a single bad night.", at: [0.609, 0.888]}
+      - {type: narration, text: "By the fifth, all it did was warm my hands.", at: [0.24, 0.987]}
+  - id: p37
+    frame: full
+    location: greywood
+    characters: [wren]
+    props: [drake_heart]
+    pose: {wren: 'kneeling, the dead grey heart in her lap, staring at her own open hands'}
+    shot: medium shot from the side
+    action: the little girl kneels beside the drake's body with a dead grey heart in her lap, staring down at her own open hands
+    lighting: night, moonlight
+    text:
+      - {type: narration, text: "Each one was worth less than the last. Cassian had seen hunters eat drake hearts in the war, the desperate ones."}
+      - {type: narration, text: "A little stronger for a month, then nothing, then another heart, chasing the first one for the rest of their lives."}
+  - id: p38
+    frame: inset
+    overlap: 0.15
+    location: greywood
+    characters: [wren]
+    shot: extreme close-up of the little girl's eyes
+    action: the little girl's eyes in the dark, still faintly ember-orange, staring at nothing
+    lighting: dark, the faint ember glow of her eyes
+    text:
+      - {type: narration, text: "I told myself I wasn't like them. I told myself I needed it."}
+      - {type: narration, text: "I didn't let myself think about which of those was true."}
+  - id: p39
+    frame: wide
+    location: greywood
+    characters: [rusk, rusk_horse]
+    props: [hooded_lantern]
+    facing: {rusk: back}
+    pose: {rusk: 'sitting on the stump far off, his back to the wood', rusk_horse: standing beside him}
+    shot: very wide shot, the old knight small at the edge of the wood
+    action: far off at the edge of the dark wood, the old knight sits on his stump with his back turned to the trees, beside his horse, the lantern shuttered at his feet
+    lighting: night, moonlight
+    text:
+      - {type: narration, text: "Master Rusk never watched."}
+  - id: p40
+    frame: full
+    location: greywood
+    characters: [rusk, wren]
+    props: [hooded_lantern]
+    pose: {rusk: 'standing by the stump, looking up at the sky', wren: 'standing in front of him, her hands at her sides'}
+    blocking: the little girl on the left, back from the wood; the old knight on the right, his face tipped up to the sky
+    shot: medium shot
+    action: the little girl has come back to the stump; the old knight has already looked at her hands and her eyes, and now looks up at the sky instead, his face carefully ordinary
+    lighting: night, the first grey of dawn in the sky
+    text:
+      - {type: speech, speaker: rusk, text: "Wind's going round to the east. We'll have a frost.", at: [0.592, 0.323], to: [0.618, 0.215]}
+      - {type: narration, text: "He never asked where the hearts went."}
+  - id: p41
+    frame: full
+    scene_break: true
+    location: nursery
+    characters: [wren, maribel]
+    props: [small_bed]
+    pose: {wren: 'lying on top of the quilt in her nightdress, wide awake, arms behind her head', maribel: 'huddled under the quilt up to her nose, shivering'}
+    blocking: both girls in the one bed under the window; the little girl lies on top of the quilt on the left; the older girl is buried under it on the right
+    shot: medium shot from the foot of the bed
+    action: in the cold nursery the fire is out; the little girl lies on top of the quilt in her thin nightdress, perfectly comfortable; beside her the older girl is buried under the quilt to the nose, shivering, frost feathering the window above them
+    lighting: cold blue winter moonlight through a frosted window
+    text:
+      - {type: narration, text: "The hearts changed me in small ways, at first. I stopped feeling the cold."}
+      - {type: speech, speaker: maribel, text: "The fire's OUT. How are you not freezing?"}
+  - id: p42
+    frame: inset
+    overlap: 0.15
+    location: nursery
+    characters: [wren]
+    shot: extreme close-up of the little girl's face on the pillow, listening
+    action: the little girl lies with her eyes open in the dark, listening, one ear turned to the floor
+    lighting: dark, cold moonlight
+    text:
+      - {type: narration, text: "I could hear the cook swearing in the kitchen two floors down, and the horses shifting in their stalls across the yard."}
+  - id: p43
+    frame: full
+    location: edric_study
+    characters: [lord_edric]
+    props: [accounts_book]
+    pose: {lord_edric: 'hunched at his desk over an account book, running a finger down a column, lips moving'}
+    shot: medium shot of the lord at his desk by candlelight
+    action: the lord sits hunched over an open account book by a single candle, running his finger down a column of figures and muttering under his breath
+    lighting: night, a single candle
+    text:
+      - {type: narration, text: "And once, my father in his study, adding up a column of numbers under his breath and getting it wrong."}
+      - {type: whisper, speaker: lord_edric, text: "...thirty-four, and nine, forty-five...", to: [0.553, 0.367]}
+  - id: p44
+    frame: tall
+    location: greywood
+    characters: [wren]
+    pose: {wren: 'kneeling at the edge of a small pool, staring down at her reflection'}
+    shot: high shot over the little girl's shoulder, down onto the pool and her reflection
+    foreground: her reflection in the black water, the eyes glowing ember-orange
+    action: the little girl kneels at the edge of a small still pool in the wood, staring at her reflection; in the black water her eyes still glow ember-orange, bright as coals, while the sky above the trees goes grey
+    lighting: the grey of first dawn, her ember eyes the only colour
+    text:
+      - {type: narration, text: "My eyes took longer to fade, after. After the first heart, the time it takes to say a prayer."}
+      - {type: narration, text: "After the sixth, I sat by a pool in the Greywood until the sky went grey before I dared go home."}
+  - id: p45
+    frame: full
+    scene_break: true
+    location: nursery
+    characters: [lady_isolde, wren]
+    pose: {lady_isolde: 'standing behind the little girl, braiding her hair', wren: 'sitting very still on a low stool, facing the viewer'}
+    blocking: the little girl sits on a low stool facing the viewer; her mother stands behind her braiding her hair
+    shot: medium shot from the front
+    action: the lady stands behind the little girl braiding her long dark hair; the little girl sits on a low stool, very still, eyes lowered
+    lighting: soft grey morning light from the window
+    text:
+      - {type: narration, text: "I didn't grow much. My mother worried about it, in her way,"}
+      - {type: narration, text: "which was to say nothing and order the cook to put more butter in everything.", at: [0.283, 0.247]}
+      - {type: speech, speaker: lady_isolde, text: "You're always warm now.", to: [0.651, 0.137]}
+  - id: p46
+    frame: inset
+    overlap: 0.15
+    location: nursery
+    characters: [lady_isolde, wren]
+    shot: extreme close-up of the mother's pale fingers at the back of the little girl's neck, on the braid
+    action: the mother's slender pale fingers rest on the back of the little girl's neck as she works the braid
+    lighting: soft grey morning light
+    text:
+      - {type: narration, text: "Her fingers were cold on the back of my neck, the way they always were. I couldn't feel the cold in them at all.", at: [1.039, 0.048]}
+      - {type: speech, speaker: wren, text: "Am I?", at: [0.861, 0.683]}
+  - id: p47
+    frame: full
+    location: nursery
+    characters: [lady_isolde, wren]
+    pose: {lady_isolde: 'standing behind the little girl with both hands resting on her shoulders, looking down at her', wren: 'sitting on the stool, eyes wide'}
+    blocking: the little girl on the stool in front; her mother behind her, hands on her shoulders
+    shot: medium shot
+    action: the braid is finished and tied with a black ribbon; the lady's hands rest on the little girl's shoulders for a moment, something unsaid in her face; the little girl sits very still, eyes wide
+    lighting: soft grey morning light
+    text:
+      - {type: narration, text: "Her hands rested on my shoulders for a moment, the way they never did."}
+  - id: p48
+    frame: full
+    gap: pause
+    location: nursery
+    characters: [wren]
+    pose: {wren: 'sitting alone on the stool, one hand on her own shoulder'}
+    shot: medium-wide shot, the little girl small and alone in the room, the door open and empty
+    action: the little girl sits alone on the stool with one hand laid on her own shoulder where her mother's hand had been; the door stands open on an empty corridor
+    lighting: soft grey morning light
+    text:
+      - {type: narration, text: "I couldn't feel the cold any more. I could still feel that."}
+  - id: p49
+    frame: wide
+    scene_break: true
+    location: greywood
+    characters: [hunter, ash_drake]
+    pose: {hunter: 'crouching by the dead drake, pushing his hat back, staring', ash_drake: 'lying dead on its back in the leaves, a hole in its chest'}
+    extras: two more hunters in oilskins behind him, leaning on spears
+    shot: wide shot
+    action: hunters in oilskin coats stand around a dead drake lying belly-up in the leaf litter with a hole cut in its chest; the senior hunter crouches beside it pushing his hat back, baffled
+    lighting: grey morning light in the wood
+    text:
+      - {type: narration, text: "The bounties were Master Rusk's idea, though he'd never admit it."}
+  - id: p50
+    frame: full
+    location: edric_study
+    characters: [lord_edric, rusk]
+    props: [coin_purse]
+    pose: {lord_edric: 'seated at his desk, holding out a purse, looking up hard', rusk: 'standing in front of the desk, cap in hand'}
+    blocking: the lord sits behind the desk on the left holding out the purse; the old knight stands on the right, cap in his hands
+    shot: medium shot across the desk
+    action: the lord holds a small purse out across his desk and looks up at the old knight very hard; the old knight stands with his cap in his hands, face perfectly bland
+    lighting: daylight from the narrow window
+    text:
+      - {type: narration, text: "My father paid him five silver every time, and every time he looked at him a little harder."}
+      - {type: speech, speaker: lord_edric, text: "Three drakes in a year, Master Rusk. At your age.", at: [0.27, 0.206], to: [0.23, 0.3]}
+      - {type: speech, speaker: rusk, text: "Lucky, my lord. I've always been lucky."}
+  - id: p51
+    scene_break: true
+    location: edric_study
+    characters: [lord_edric, rusk]
+    pose: {lord_edric: 'standing at the desk, one hand flat on an open ledger', rusk: 'standing before the desk, cap in hand'}
+    blocking: the lord on the left behind his desk; the old knight on the right, cap in his hands
+    shot: medium shot across the candlelit desk
+    action: late at night the lord stands behind his desk with one hand flat on an open ledger, looking at the old knight; the old knight stands with his cap in his hands
+    lighting: night, a single candle on the desk
+    text:
+      - {type: narration, text: "That night my father sent for him again. I heard every word from two floors up. I could hear everything, by then."}
+      - {type: speech, text: "Six silver a heart, the Church buyer pays. Every drake you've brought me, Master Rusk, and not one of them with a heart in it.", speaker: lord_edric}
+    frame: full
+  - id: p52
+    frame: inset
+    overlap: 0.15
+    location: edric_study
+    characters: [rusk]
+    shot: close-up of the old knight's face
+    pose: {rusk: 'silent, jaw set, eyes level'}
+    action: the old knight's face in the candlelight, silent, jaw set, meeting his lord's eyes
+    lighting: night, candlelight
+    text:
+      - {type: narration, text: "Master Rusk didn't say anything."}
+  - id: p53
+    location: edric_study
+    characters: [lord_edric]
+    pose: {lord_edric: 'sitting down heavily in his chair, rubbing his brow, not looking up'}
+    shot: medium close shot of the lord at his desk
+    action: the lord sits down heavily in his chair behind the desk and rubs his brow, tired, not looking up
+    lighting: night, a single candle
+    text:
+      - {type: speech, text: "I'm not a rich man. And I'll not ask a man who's served this house thirty years where his six silver goes.", speaker: lord_edric}
+      - {type: speech, text: "Whatever you're doing with them, I don't want to know. And the Church had better not either.", speaker: lord_edric}
+    frame: full
+  - id: p54
+    location: nursery
+    characters: [wren, maribel]
+    props: [small_bed]
+    pose: {wren: 'lying awake on her back, eyes open, staring at the ceiling', maribel: asleep beside her}
+    blocking: both girls in the one bed; the little girl awake on the left, the older girl asleep on the right
+    shot: high shot looking down on the bed
+    action: in the dark nursery the little girl lies awake on her back with her eyes open, listening; her older sister sleeps beside her
+    lighting: night, faint moonlight
+    text:
+      - {type: narration, text: "He let my father think he was a thief."}
+      - {type: narration, text: "He never denied it, and he never told me he'd been asked."}
+    frame: full
+  - id: p55
+    frame: full
+    location: practice_yard
+    characters: [old_mags, rusk]
+    pose: {old_mags: 'on tiptoe, kissing the old knight on the cheek, hands on his arms', rusk: 'standing stiff as a post, red to the ears, eyes screwed shut'}
+    extras: a few grinning servants watching in the background
+    blocking: the old laundress on the left stretching up to kiss him; the old knight on the right, rigid and red-faced
+    shot: medium shot
+    action: the short round old laundress stands on tiptoe to kiss the big old knight on the cheek in front of everyone; he stands rigid, red to the tips of his ears, looking as if he would rather be eaten; servants grin behind them
+    lighting: bright daylight
+    text:
+      - {type: narration, text: "By the fifth, Master Rusk was the finest drake-hunter in the Eastmarch. He hated it."}
+      - {type: narration, text: "Old Mags kissed him on both cheeks every single time, in front of everybody.", at: [0.347, 0.496]}
+  - id: p56
+    frame: full
+    location: practice_yard
+    characters: [rusk, wren]
+    props: [coin_purse]
+    pose: {rusk: holding out a small purse to the little girl, wren: standing with her hands behind her back}
+    blocking: the old knight on the right holding out the purse; the little girl on the left, hands behind her back
+    shot: medium shot
+    action: in the empty yard the old knight holds out the purse to the little girl; she keeps her hands behind her back
+    lighting: daylight
+    text:
+      - {type: speech, speaker: rusk, text: "It's yours. I'll not take pay for holding horses."}
+      - {type: speech, speaker: wren, text: "Keep it.", at: [0.325, 0.485], to: [0.267, 0.435]}
+  - id: p57
+    frame: full
+    location: practice_yard
+    characters: [rusk, wren]
+    props: [coin_purse]
+    pose: {rusk: pressing the purse into the little girl's hands, wren: 'holding the purse in both hands, looking down at it'}
+    shot: medium close shot, the old knight bending to her
+    action: the old knight bends and presses the purse into the little girl's hands, his big maimed hand closing hers round it
+    lighting: daylight
+    text:
+      - {type: speech, speaker: rusk, text: "My lady, I've a bed and a roof and three meals a day and nobody to spend it on. Take it."}
+      - {type: speech, speaker: rusk, text: "Buy yourself a ribbon you like.", to: [0.34, 0.908]}
+  - id: p58
+    frame: inset
+    overlap: 0.15
+    location: practice_yard
+    characters: [wren]
+    props: [coin_purse]
+    shot: close shot of the purse in the little girl's small hands
+    action: the little girl's small hands holding the heavy leather purse
+    lighting: daylight
+    text:
+      - {type: narration, text: "I didn't buy a ribbon."}
+  - id: p59
+    frame: tall
+    scene_break: true
+    location: greywood
+    characters: [wren, ash_drake]
+    pose: {wren: 'kneeling by the dead drake with the knife in her hand, her other hand pressed to her chest', ash_drake: lying dead on its side}
+    shot: medium shot beside the drake's body
+    fx: [{power: wren, from: her breastbone, flow: gather, shape: 'a small ember glow under her breastbone, faint sparks being drawn in toward it'}]
+    action: the little girl kneels by a dead drake with a kitchen knife in her hand and her other hand pressed to her chest, where a small ember glow pulses under her breastbone; her face is tight, fighting something
+    lighting: moonlight, the ember glow from her chest on her chin
+    text:
+      - {type: narration, text: "I thought about my father's voice in the study at every drake after that."}
+      - {type: narration, text: "At the seventh, I knelt by the body with the knife in my hand,"}
+      - {type: narration, text: "and the shard turned under my breastbone like a dog that smells meat."}
+  - id: p60
+    frame: inset
+    overlap: 0.15
+    location: greywood
+    characters: [wren]
+    shot: close shot of a small hand pushing a knife into its sheath at a belt
+    pose: {wren: kneeling}
+    action: a small girl's hand pushes the kitchen knife back into a plain leather sheath at her belt
+    lighting: moonlight
+    text:
+      - {type: narration, text: "And I put the knife away."}
+  - id: p61
+    location: greywood
+    characters: [rusk, wren]
+    props: [hooded_lantern]
+    pose: {rusk: 'standing by the stump, looking up at the sky', wren: 'standing in front of him, her empty hands at her sides, trembling'}
+    blocking: the little girl on the left, back from the wood; the old knight on the right, face tipped up to the sky
+    shot: medium shot
+    action: the little girl stands before the old knight with her empty hands at her sides, shaking; he has looked at her hands and now looks up at the sky
+    lighting: night, the first grey of dawn in the sky
+    text:
+      - {type: narration, text: "It was the hardest thing I'd done in either life. I walked back to the stump with my hands empty."}
+      - {type: speech, text: "Frost by morning.", speaker: rusk}
+      - {type: narration, text: "I couldn't answer him."}
+    frame: full
+  - id: p62
+    frame: wide
+    location: greywood
+    characters: []
+    style_ref: panels/06-p71.png
+    extras: three hunters in leather and a mule cart hauling away a whole dead grey drake, its chest unopened
+    shot: wide shot of a woodland track
+    action: in the morning, three hunters lead a mule cart down a woodland track, a whole dead grey drake lashed across the cart, its chest unopened
+    lighting: hazy morning light
+    text:
+      - {type: narration, text: "I didn't stop. Some nights I left them for the hunters, and some nights I didn't."}
+      - {type: narration, text: "I couldn't always have told you why."}
+      - {type: narration, text: "The ones I left went to the Church buyer in Wendle, and into the Church's elixirs. I tried not to think about that either."}
+  - id: p63
+    frame: full
+    scene_break: true
+    location: nursery
+    characters: [wren]
+    pose: {wren: 'standing at the window, looking down, one hand on the glass'}
+    shot: medium shot from the side, the little girl at the window
+    action: the little girl stands at the nursery window looking down into the yard below, one hand on the glass, watching, intent
+    lighting: daylight from the window
+    text:
+      - {type: narration, text: "Cassian learned one thing in the war worth more than all his swordsmanship."}
+      - {type: narration, text: "You don't win by being the strongest man on the field."}
+      - {type: narration, text: "You win by knowing, before anyone else does, where the field is going to be.", at: [0.284, 0.261]}
+      - {type: narration, text: "So I started listening."}
+  - id: p64
+    frame: full
+    location: ashgrove_stables
+    characters: [groom]
+    pose: {groom: 'crouched by a saddle on the straw, trying to buckle its girth with his teeth, one arm in a sling'}
+    shot: medium shot behind the hayloft ladder
+    action: the young groom crouches in the straw by a saddle, trying to pull a girth strap tight with his teeth, his right arm useless in a sling; the right side of his face is shiny, tight burn scar
+    lighting: dusty afternoon light slanting through the stable
+    text:
+      - {type: narration, text: "Hob was the first. He'd lived, the way the physician said he would, and he'd never used his arm again."}
+      - {type: narration, text: "A one-armed groom couldn't do a groom's work. He'd have been turned off by the next spring."}
+  - id: p65
+    frame: full
+    location: ashgrove_stables
+    characters: [wren, groom]
+    pose: {wren: 'standing in front of him, chin up', groom: 'standing, staring down at her, a strap still in his good hand'}
+    blocking: the little girl on the left, the top of her head level with his chest; the tall young groom on the right, staring down at her
+    shot: medium shot, low enough to show how small she is beside him
+    action: the little girl stands in front of the lanky young groom, the top of her head only reaching his chest; he stares down at her
+    lighting: dusty afternoon light
+    text:
+      - {type: speech, speaker: wren, text: "I can't pay you much. But I can pay you more than nothing, every month, as long as you want it.", at: [0.301, 0.59], to: [0.314, 0.452]}
+      - {type: speech, speaker: groom, text: "For what, my lady?", at: [0.702, 0.801], to: [0.679, 0.71]}
+  - id: p66
+    frame: full
+    location: ashgrove_stables
+    characters: [wren, groom]
+    pose: {wren: looking straight up at him, groom: looking down at his own scarred arm in its sling}
+    blocking: the little girl on the left looking up; the groom on the right looking down at his arm
+    shot: medium close shot
+    action: the little girl looks steadily up at the groom; he looks down at the burn scar on his own arm in its sling, something changing in his face
+    lighting: dusty afternoon light
+    text:
+      - {type: speech, speaker: wren, text: "For telling me things. Who rides in. Who rides out. What they talk about while you're taking their horses.", to: [0.282, 0.569]}
+      - {type: speech, speaker: groom, text: "All right."}
+      - {type: narration, text: "He never asked me why. I think he knew who'd killed the drake. I think he'd always known."}
+  - id: p67
+    frame: half
+    location: manor_laundry
+    characters: [old_mags, wren]
+    pose: {old_mags: 'up to her elbows in a washtub, talking', wren: 'sitting on an upturned basket, listening'}
+    shot: medium shot in the steamy laundry
+    action: the old laundress talks away with her arms in a washtub; the little girl sits on an upturned basket beside her, listening
+    lighting: steamy grey light
+    text:
+      - {type: narration, text: "Old Mags heard everything that came through the laundry, which was everything.", at: [0.44, 0.872]}
+  - id: p68
+    frame: half
+    location: practice_yard
+    characters: [dog_boy, old_hound, wren]
+    pose: {dog_boy: 'sitting on the wall with the hounds, talking', old_hound: lying at his feet, wren: sitting beside him on the wall}
+    extras: two more hounds lolling at his feet
+    shot: medium shot
+    action: the skinny dog-boy sits on the low yard wall with the hounds at his feet, talking with his hands; the little girl sits beside him, listening; an old grey-muzzled hound lies in the dust below
+    lighting: afternoon sun
+    text:
+      - {type: narration, text: "The dog-boy knew which tenants were poaching and which were starving.", at: [0.489, 0.922]}
+  - id: p69
+    frame: full
+    location: manor_kitchen
+    characters: [kitchen_girl, wren]
+    pose: {kitchen_girl: 'chattering, waving a wooden spoon', wren: 'sitting on a stool at the end of the long table, listening'}
+    shot: medium shot along the kitchen table
+    action: the plump kitchen girl chatters and waves a wooden spoon; the little girl sits on a stool at the end of the scrubbed table with her chin on her hands, giving her full attention
+    lighting: warm firelight from the big hearth
+    text:
+      - {type: narration, text: "I paid them in small coins and favours, and in listening, which turned out to be the thing they wanted most."}
+      - {type: narration, text: "Nobody had ever asked them what they knew before."}
+  - id: p70
+    frame: inset
+    overlap: 0.15
+    location: great_hall
+    characters: [wren, lord_edric]
+    pose: {wren: 'sitting quietly at the dinner table, eyes lowered', lord_edric: 'at the head of the table, talking, not looking at her'}
+    blocking: the little girl sits small at the near end of the table on the left; her father talks at the head of the table on the right, not looking at her
+    shot: medium shot down the dinner table
+    action: the little girl sits quietly at the dinner table, eating, eyes down; her father talks at the head of the table without looking at her
+    lighting: evening candlelight
+    text:
+      - {type: narration, text: "By the time I was ten, I knew more about the Eastmarch than my father did. He'd always said I was the quiet one.", at: [0.446, 0.931]}
+  - id: p71
+    frame: wide
+    scene_break: true
+    location: greywood
+    characters: [wren, ash_drake]
+    props: [scale_sack, kitchen_knife]
+    pose: {wren: 'kneeling by the dead drake, prising off a scale with a knife', ash_drake: lying dead on its side}
+    shot: medium-wide shot at dawn
+    action: the little girl kneels by a dead drake prising grey scales off its flank with a knife and dropping them into a sack; a few long black teeth lie on a cloth beside her
+    lighting: cold grey dawn
+    text:
+      - {type: narration, text: "The money had to go somewhere, and the drakes didn't only have hearts."}
+      - {type: narration, text: "The hunters took the scales, when they found the bodies. But I found the bodies first.", at: [0.683, 1.053]}
+  - id: p72
+    frame: tall
+    location: wendle_lane
+    characters: [wren]
+    props: [scale_sack]
+    pose: {wren: walking down the lane with a lumpy sack over her shoulder}
+    shot: wide shot down the narrow lane, the little girl small in the middle of it
+    action: the little girl walks down a narrow, dingy back lane with a lumpy sack over her shoulder, past the high tannery wall hung with hides, toward a small shop with a sign of three brass balls
+    lighting: grey market-day light, deep shadow in the lane
+    text:
+      - {type: narration, text: "The man I sold them to was called Quill. He kept a pawnshop in Wendle, an hour's ride west,"}
+      - {type: narration, text: "in a narrow street behind the tannery where nobody went who didn't need to."}
+  - id: p73
+    frame: full
+    location: quill_shop
+    characters: [quill, wren]
+    pose: {quill: 'leaning on the counter, looking down over it', wren: 'standing at the counter, her chin barely clearing it, the sack over her shoulder'}
+    blocking: the pawnbroker behind the counter on the right, leaning over it; the little girl on the customer's side on the left, her chin barely above the counter
+    shot: medium shot across the counter
+    action: the thin pawnbroker leans on his counter and peers down at the little girl, whose chin barely clears it; she looks back at him steadily, a sack over her shoulder
+    lighting: thin greenish light from the bow window on the left
+    text:
+      - {type: speech, speaker: quill, text: "Lost, little miss?", at: [0.664, 0.389], to: [0.641, 0.323]}
+  - id: p74
+    frame: full
+    location: quill_shop
+    characters: [quill]
+    pose: {quill: 'holding one grey scale up to the window light, tapping it with a fingernail, listening'}
+    extras: a heap of grey drake scales sorted by size and four long black teeth on the counter in front of him
+    shot: medium close shot of the pawnbroker at the counter
+    action: on the counter lie a double handful of grey scales sorted by size and four long black teeth; the pawnbroker holds one scale up to the window light and taps it with an ink-stained fingernail, listening
+    lighting: thin greenish window light from the left
+    text:
+      - {type: speech, speaker: quill, text: "Where'd you get these?"}
+  - id: p75
+    frame: full
+    location: quill_shop
+    characters: [quill, wren]
+    pose: {quill: 'putting the scale down, leaning back', wren: 'standing at the counter, steady'}
+    blocking: the pawnbroker behind the counter on the right; the little girl on the left
+    shot: medium shot across the counter
+    action: the pawnbroker lays the scale down and leans back with a thin smile; the little girl looks steadily back at him over the counter
+    lighting: thin window light
+    text:
+      - {type: speech, speaker: wren, text: "I found them.", at: [0.239, 0.124], to: [0.262, 0.21]}
+      - {type: speech, speaker: quill, text: "You found them. Two silver for the lot, and I don't ask where.", at: [0.672, 0.715], to: [0.704, 0.566]}
+  - id: p76
+    frame: full
+    location: quill_shop
+    characters: [wren]
+    pose: {wren: 'standing at the counter, both hands flat on its edge'}
+    shot: low close shot of the little girl over the edge of the counter, from his side
+    foreground: the edge of the counter and the heap of grey scales
+    action: the little girl looks straight up over the counter edge, both small hands flat on it, utterly calm
+    lighting: thin window light
+    text:
+      - {type: speech, speaker: wren, text: "Fourteen. That's what the armourers on Gold Street pay, less what they pay the carter, less a third for you because you're a thief.", to: [0.478, 0.502]}
+  - id: p77
+    frame: inset
+    overlap: 0.15
+    location: quill_shop
+    characters: [quill]
+    pose: {quill: 'laughing, head back, plucking the quill pen from behind his ear'}
+    shot: close-up of the pawnbroker laughing
+    action: the pawnbroker barks a sudden laugh, head thrown back, plucking the goose-quill pen from behind his ear
+    lighting: thin window light
+    text:
+      - {type: sfx, text: "HAH!"}
+      - {type: speech, speaker: quill, text: "Nine."}
+  - id: p78
+    frame: full
+    location: quill_shop
+    characters: [quill, wren]
+    props: [quill_ledger]
+    pose: {quill: 'leaning over his open ledger, licking the end of the pen', wren: 'standing at the counter, one eyebrow raised'}
+    blocking: the pawnbroker on the right over his ledger; the little girl on the left
+    shot: medium shot across the counter
+    action: the pawnbroker opens his ledger and licks the end of his pen, eyeing the little girl; she raises one eyebrow
+    lighting: thin window light
+    text:
+      - {type: speech, speaker: wren, text: "Twelve."}
+      - {type: speech, speaker: quill, text: "Ten, and I'll throw in what you really came for."}
+  - id: p79
+    frame: full
+    location: quill_shop
+    characters: [quill]
+    props: [quill_ledger]
+    pose: {quill: 'leaning on the counter on his elbows, pen in hand, explaining with a sly smile'}
+    shot: medium close shot of the pawnbroker
+    action: the pawnbroker leans on the counter on his elbows, pen in hand, with a sly, knowing smile
+    lighting: thin window light
+    text:
+      - {type: speech, speaker: quill, text: "Nobody brings me drake scales and wants silver. Not a little lady from one of the houses with a ribbon in her hair.", to: [0.639, 0.352]}
+      - {type: speech, speaker: quill, text: "You can't spend silver without your mother asking where you got it. Everybody wants something else.", to: [0.625, 0.372]}
+  - id: p80
+    frame: full
+    location: quill_shop
+    characters: [wren, quill]
+    props: [quill_ledger]
+    pose: {wren: 'standing at the counter, looking up at him', quill: pen stopped above the ledger}
+    blocking: the little girl on the left; the pawnbroker on the right, his pen stopped in mid-air
+    shot: medium shot across the counter
+    action: the little girl asks her question quietly; the pawnbroker's pen stops above the page
+    lighting: thin window light
+    text:
+      - {type: speech, speaker: wren, text: "What does the Church buyer pay for, in Wendle? Not just hearts. Everything. And who sells it to him.", at: [0.288, 0.096], to: [0.24, 0.256]}
+      - {type: speech, speaker: quill, text: "That's an odd question, little miss.", at: [0.681, 0.336], to: [0.699, 0.254]}
+  - id: p81
+    frame: full
+    location: quill_shop
+    characters: [quill, wren]
+    props: [quill_ledger]
+    pose: {quill: writing a long line in the ledger in a small cramped hand, wren: watching him write}
+    blocking: the pawnbroker on the right bent over the ledger; the little girl on the left watching
+    shot: medium shot
+    action: the pawnbroker writes a long line in his ledger in a small cramped hand and blots it; the little girl watches every stroke
+    lighting: thin window light
+    text:
+      - {type: speech, speaker: wren, text: "Ten silver, and you'll answer that question every month, for as long as I keep bringing you scales.", at: [0.295, 0.086], to: [0.282, 0.258]}
+  - id: p82
+    frame: full
+    location: quill_shop
+    characters: [quill, wren]
+    pose: {quill: 'sorting the scales into piles with one finger, not looking up', wren: standing perfectly still}
+    blocking: the pawnbroker on the right sorting scales; the little girl on the left
+    shot: medium shot across the counter
+    action: the pawnbroker sorts the grey scales into neat piles with one finger, casually, not looking up; the little girl stands perfectly still
+    lighting: thin window light
+    text:
+      - {type: speech, speaker: quill, text: "There's never any hearts with these. I've noticed that. Six silver apiece, the Church pays.", at: [0.546, 0.03], to: [0.685, 0.158]}
+      - {type: speech, speaker: wren, text: "Foxes."}
+  - id: p83
+    frame: inset
+    overlap: 0.15
+    location: quill_shop
+    characters: [quill]
+    shot: extreme close-up of the pawnbroker's face, utterly still
+    action: the pawnbroker looks up at her, his narrow face completely still for a moment, hooded eyes unreadable
+    lighting: thin window light
+  - id: p84
+    frame: full
+    location: quill_shop
+    characters: [quill, wren]
+    pose: {quill: 'pushing a small stack of silver coins across the counter, grinning', wren: reaching for the coins}
+    blocking: the pawnbroker on the right pushing the coins across; the little girl on the left reaching for them
+    shot: medium shot
+    action: the pawnbroker grins and pushes a stack of ten silver coins across the counter to the little girl
+    lighting: thin window light
+    text:
+      - {type: speech, speaker: quill, text: "Come back any time, little miss.", to: [0.652, 0.107]}
+      - {type: narration, text: "I came back every month for two years. He cheated me every time, a little, and I let him, a little."}
+  - id: p85
+    frame: inset
+    overlap: 0.15
+    location: quill_shop
+    characters: []
+    props: [quill_ledger]
+    shot: close shot down into a dark space under a lifted floorboard
+    action: a loose floorboard lifted up behind the counter, and in the dark space below it a second battered black ledger lying open on a page of cramped handwriting
+    lighting: dim, a slant of light across the open page
+    text:
+      - {type: narration, text: "And the second ledger under his floor grew a page for me that he never showed anyone."}

@@ -5,1453 +5,818 @@ part: 7
 part_title: Somebody I Owe
 cover: p54
 panels:
-- id: p01
-  frame: full
-  scene_break: true
-  location: nursery
-  characters:
-  - maribel
-  props:
-  - small_bed
-  pose:
-    maribel: kneeling on the bed, stuffing a long bolster under the quilt beside her
-  shot: medium shot of the bed
-  action: the older girl, taller now, kneels on the bed in her nightdress stuffing a long bolster under the quilt beside her
-    into the shape of a sleeping child
-  lighting: night, a single candle
-  text:
-  - type: narration
-    text: Maribel covered for me. She was twelve, and then thirteen, and then fourteen, and very clever at not seeming clever.
-  - type: narration
-    text: She never asked where I went. She just made sure nobody else found out.
-- id: p02
-  frame: full
-  location: nursery
-  characters:
-  - nurse
-  - maribel
-  props:
-  - small_bed
-  pose:
-    nurse: standing in the half-open doorway, leaning in to look; one hand holds a short candlestick up at chest height, her
-      elbow bent close to her body; her other arm is hidden behind the door
-    maribel: lying in bed with her eyes shut, one arm across the bolster beside her
-  blocking: the nurse in the doorway on the right, half hidden by the door, only one arm visible, holding the candle; the
-    bed on the left, the older girl lying with her arm across the shape beside her
-  shot: medium-wide shot from inside the dark room
-  action: the nurse peers in round the door holding up a candle; in the bed the older girl lies with her eyes shut and her
-    arm across the bolster, so that it looks like two sleeping girls
-  lighting: night, the nurse's candle
-  text:
-  - type: narration
-    text: So that if Nurse looked in, she'd see two sleeping girls.
-    at:
-    - 0.764
-    - 0.589
-    wrap: 0.334
-- id: p03
-  frame: full
-  location: great_hall
-  characters:
-  - maribel
-  - lady_isolde
-  - wren
-  pose:
-    maribel: rolling her eyes at the breakfast table
-    lady_isolde: sighing
-    wren: yawning behind her hand
-  blocking: the older girl in the middle rolling her eyes; the little girl on the left yawning; the mother on the right sighing
-  shot: medium shot of the breakfast table
-  action: at breakfast the little girl yawns behind her hand; the older girl rolls her eyes theatrically; the lady sighs
-  lighting: morning light
-  text:
-  - type: speech
-    speaker: maribel
-    text: Bad dreams again. She kept me awake half the night.
-    at:
-    - 0.507
-    - 0.134
-    to:
-    - 0.486
-    - 0.274
-- id: p04
-  frame: tall
-  location: orchard
-  characters:
-  - maribel
-  pose:
-    maribel: falling backwards off a low apple-tree branch, arms flung out, mouth open in a theatrical shriek
-  extras: three servants with baskets and a broom staring in horror below the tree
-  shot: medium-wide shot of the apple tree
-  beat: impact
-  react:
-  - apples and leaves shaken loose and falling around her
-  action: the older girl topples backwards off a low branch of an apple tree with her arms flung wide and her mouth open in
-    a very theatrical shriek, apples and leaves raining down; three servants below gape in horror
-  lighting: bright afternoon sun
-  text:
-  - type: narration
-    text: Once, when I came back with my thigh stitched, she told the house I'd fallen out of the apple tree.
-  - type: narration
-    text: Then she fell out of it herself the next afternoon, on purpose, in front of three servants, so the story would have
-      company.
-- id: p05
-  scene_break: true
-  location: nursery
-  characters:
-  - maribel
-  - wren
-  props:
-  - small_bed
-  pose:
-    maribel: sitting bolt upright in bed, pushing up her left sleeve to show a big dark bruise from elbow to wrist, furious
-    wren: just inside the window, frozen, in her night-hunt clothes
-  blocking: the older girl sitting up in the bed on the right; the little girl just in from the window on the left
-  shot: medium-wide shot of the moonlit nursery
-  action: the older girl sits bolt upright in bed, wide awake, pushing up her sleeve to show a big dark bruise from her elbow
-    to her wrist; the little girl has just climbed in at the window and freezes
-  lighting: night, moonlight through the window
-  text:
-  - type: narration
-    text: That night she sat up in bed when I came in, and she wasn't pretending to be asleep.
-  - type: speech
-    text: I fell out of a tree for you today.
-    speaker: maribel
-  frame: full
-- id: p06
-  frame: inset
-  overlap: 0.15
-  location: nursery
-  characters:
-  - maribel
-  shot: close-up of the older girl's face
-  pose:
-    maribel: furious, eyes wet
-  action: the older girl's face in the moonlight, furious, her eyes wet
-  lighting: night, moonlight
-  text:
-  - type: speech
-    text: Next time it won't be a tree. Next time it'll be you, and nobody will find you,
-    speaker: maribel
-  - type: speech
-    text: and I'll be at breakfast telling Father you had bad dreams while you're lying dead in a ditch.
-    speaker: maribel
-- id: p07
-  location: nursery
-  characters:
-  - wren
-  - maribel
-  props:
-  - small_bed
-  pose:
-    wren: sitting down on the end of the bed, calm, facing her
-    maribel: sitting up against the bolster, glaring
-  blocking: the little girl sitting on the end of the bed on the left; the older girl sitting up at the head of the bed on
-    the right
-  shot: medium shot across the bed
-  action: the little girl sits down on the end of the bed, quiet and steady; the older girl glares at her from the head of
-    the bed
-  lighting: night, moonlight
-  text:
-  - type: speech
-    text: I can't tell you.
-    speaker: wren
-  - type: speech
-    text: Then I'll tell him.
-    speaker: maribel
-  - type: speech
-    text: Then tell him. I'll still have to go.
-    speaker: wren
-  frame: full
-- id: p08
-  frame: inset
-  overlap: 0.15
-  location: nursery
-  characters:
-  - maribel
-  shot: close-up of the older girl's face
-  pose:
-    maribel: silent tears running down, mouth pressed tight
-  action: 'the older girl''s face as she understands: silent angry tears run down her cheeks, her mouth pressed tight'
-  lighting: night, moonlight
-  text:
-  - type: narration
-    text: I watched her understand that I meant it, and I watched how much she hated it.
-- id: p09
-  location: nursery
-  characters:
-  - maribel
-  - wren
-  props:
-  - small_bed
-  pose:
-    maribel: leaning forward, gripping the little girl's wrist hard, fierce
-    wren: letting her
-  blocking: the older girl on the right leaning forward; the little girl on the left
-  shot: medium close shot of the two girls
-  action: the older girl leans forward and grips the little girl's wrist hard, fierce through her tears; the little girl lets
-    her
-  lighting: night, moonlight
-  text:
-  - type: speech
-    text: Then you come back by first light. And you wake me. Every time.
-    speaker: maribel
-  - type: speech
-    text: And I look at you, all of you, and you let me.
-    speaker: maribel
-  frame: full
-- id: p10
-  location: nursery
-  characters:
-  - maribel
-  - wren
-  props:
-  - small_bed
-  pose:
-    maribel: still gripping the little girl's wrist, staring at her
-    wren: nodding
-  blocking: the older girl on the right; the little girl on the left
-  shot: medium shot
-  action: the older girl stares hard at the little girl, still holding her wrist; the little girl nods once
-  lighting: night, moonlight
-  text:
-  - type: speech
-    text: And if you're not back by first light, I go to Father, and I won't care what he does to you.
-    speaker: maribel
-  - type: speech
-    text: All right.
-    speaker: wren
-  frame: full
-- id: p11
-  frame: wide
-  location: ashgrove_manor
-  characters: []
-  style_ref: panels/05-p40.png
-  shot: wide shot of the manor yard at night
-  action: 'the dark manor at night seen across the yard: one dim window high up in the house, and in the foreground the lamp
-    glowing in the stable doorway'
-  lighting: night, a three-quarter moon, a lamp in the stable doorway
-  text:
-  - type: narration
-    text: It was the same rule Master Rusk had made. Neither of them ever knew about the other.
-- id: p12
-  frame: full
-  location: nursery
-  characters:
-  - wren
-  - maribel
-  props:
-  - small_bed
-  pose:
-    wren: sliding under the quilt
-    maribel: sitting up, wide awake, looking the little girl over carefully
-  blocking: both girls in the one bed; the little girl sliding in on the left; the older girl sitting up on the right, looking
-    her over
-  shot: medium close shot of the two girls in bed
-  action: the little girl slides into bed in the dark; the older girl is sitting up, wide awake, looking her over carefully
-    in the moonlight, from her face down to her hands
-  lighting: night, faint moonlight
-  text:
-  - type: narration
-    text: Every time I came back after that, she was awake. She'd look at me in the moonlight, all of me, the way she'd said.
-  - type: narration
-    text: And then she'd lie down and put her cold feet on my shins, as if she were checking I was all there.
-- id: p13
-  frame: inset
-  overlap: 0.15
-  location: nursery
-  characters:
-  - wren
-  shot: extreme close-up of the little girl's open eyes in the dark
-  action: the little girl lies awake in the dark, eyes open, staring at the ceiling
-  lighting: dark, faint moonlight
-  text:
-  - type: narration
-    text: I never told her that I couldn't feel how cold they were any more.
-- id: p14
-  frame: wide
-  scene_break: true
-  location: ashgrove_stables
-  characters:
-  - old_hound
-  - dog_boy
-  pose:
-    old_hound: lying dead on its side in the straw, curled, peaceful
-    dog_boy: standing frozen at the stall, a bowl in his hands
-  shot: wide shot down the stables
-  action: the old grey-muzzled hound lies curled on its side in the straw of an empty stall, quite still; the dog-boy has
-    stopped dead at the stall with a bowl in his hands
-  lighting: pale autumn morning light through the open doors
-  text:
-  - type: narration
-    text: The hound died in the autumn I was ten. It was the old one, the one that had come home limping from the first hunt.
-    at:
-    - 0.304
-    - -0.009
-- id: p15
-  frame: full
-  location: ashgrove_stables
-  characters:
-  - maribel
-  - old_hound
-  - dog_boy
-  - groom
-  style_ref: panels/06-p64.png
-  pose:
-    maribel: sitting in the straw with the dead hound's head in her lap, crying
-    old_hound: dead, its head in her lap
-    dog_boy: crouching, crying, rubbing his eyes with both fists; both his arms are free and unhurt, no sling
-    groom: standing turned half away, head bowed, eyes shut, jaw clenched; his right forearm lies inside a grubby linen sling
-      across his chest, the hand tucked in it and still; his left hand grips the wooden stall post beside him; neither hand
-      is near his face
-  blocking: the older girl sits in the straw in the centre with the hound's head in her lap; the barefoot dog-boy crouches
-    on the left, both arms free; the young groom stands on the right, turned half away, the only one with an arm in a sling
-  shot: medium-wide shot
-  action: the older girl sits in the straw with the dead hound's head in her lap, crying her heart out; the dog-boy cries
-    beside her; the young groom, his right arm resting in its sling, has turned half away with his head bowed, holding onto
-    a stall post
-  lighting: pale autumn light
-  text:
-  - type: narration
-    text: Maribel cried. She'd fed it bacon rind under the table for two years.
-- id: p16
-  frame: tall
-  location: ashgrove_stables
-  characters:
-  - wren
-  pose:
-    wren: standing straight in the open doorway, hands at her sides, face still
-  shot: medium-wide shot from inside the stable, the little girl framed in the bright doorway
-  action: the little girl stands in the stable doorway with the light behind her, hands still at her sides, her face completely
-    still, watching
-  lighting: bright doorway behind her, her face in shadow
-  text:
-  - type: narration
-    text: I stood in the doorway and watched.
-  - type: narration
-    text: Cassian had done it for twelve years. You keep your face still. You keep your hands still.
-  - type: narration
-    text: The men are watching you to find out how bad it is.
-- id: p17
-  frame: inset
-  overlap: 0.15
-  location: ashgrove_stables
-  characters:
-  - wren
-  shot: extreme close-up of the little girl's still, dry eyes
-  action: the little girl's eyes, dry and level and calm
-  lighting: shadowed
-  text:
-  - type: narration
-    text: It was an old dog. It had died in its sleep, in the straw, warm, which is better than most things get.
-- id: p18
-  frame: full
-  location: ashgrove_stables
-  characters:
-  - maribel
-  - wren
-  pose:
-    maribel: sitting in the straw with the hound's head in her lap, looking up, face wet, no longer crying
-    wren: standing in the doorway
-  blocking: the older girl sits in the straw on the right looking up; the little girl stands in the doorway on the left
-  shot: medium shot over the little girl's shoulder toward the older girl
-  action: the older girl has stopped crying all at once and looks up at the little girl from the straw, her face wet and red,
-    staring
-  lighting: pale autumn light
-  text:
-  - type: speech
-    speaker: maribel
-    text: You didn't even blink.
-    at:
-    - 0.709
-    - 0.174
-    to:
-    - 0.707
-    - 0.236
-  - type: speech
-    speaker: wren
-    text: It was old.
-    to:
-    - 0.355
-    - 0.339
-- id: p19
-  frame: full
-  location: ashgrove_stables
-  characters:
-  - maribel
-  pose:
-    maribel: sitting in the straw, looking up, eyes narrowed
-  shot: close shot of the older girl's face
-  action: the older girl looks up with her wet face very still and her eyes narrowed, seeing something she doesn't like
-  lighting: pale autumn light
-  text:
-  - type: speech
-    speaker: maribel
-    text: You looked at it the way Father looks at the accounts.
-- id: p20
-  frame: inset
-  overlap: 0.15
-  gap: pause
-  location: ashgrove_stables
-  characters:
-  - wren
-  shot: close-up of the little girl's face, the stillness cracking
-  action: the little girl's face, still, but something behind the eyes struck
-  lighting: shadowed
-  text:
-  - type: narration
-    text: That hit harder than the drake's tail had.
-- id: p21
-  frame: full
-  location: nursery
-  characters:
-  - wren
-  props:
-  - small_bed
-  pose:
-    wren: sitting on the edge of the bed, hands in her lap, staring at nothing
-  shot: medium-wide shot, the door shut
-  action: the little girl sits on the edge of the bed in the empty nursery with her hands in her lap, the door shut, staring
-    at nothing
-  lighting: grey autumn daylight
-  text:
-  - type: narration
-    text: 'I thought: she''s right.'
-  - type: narration
-    text: I wondered, coldly, as if it were somebody else's problem, whether the hearts had taken something with them. Whether
-      that was the price.
-- id: p22
-  frame: inset
-  overlap: 0.15
-  location: nursery
-  characters:
-  - wren
-  shot: close-up of the little girl's face, the chin starting to tremble
-  action: the little girl's face; her chin has started to tremble and her eyes are filling
-  lighting: grey daylight
-  text:
-  - type: narration
-    text: Then I thought about the bacon rind.
-  - type: narration
-    text: And the way the old dog had lifted its head that night, in the dark, and known me, and let me go.
-- id: p23
-  frame: tall
-  location: nursery
-  characters:
-  - wren
-  props:
-  - small_bed
-  pose:
-    wren: doubled over on the edge of the bed, face buried in her hands, shoulders heaving
-  shot: medium shot from slightly above
-  action: the little girl is doubled over on the edge of the bed with her face buried in her hands, sobbing with her whole
-    body, her shoulders heaving
-  lighting: grey daylight
-  text:
-  - type: narration
-    text: I cried the way children cry, with my whole body.
-  - type: narration
-    text: It wasn't only the dog. It was Pell, curled round his bow in the ash. It was Dagny's braids.
-  - type: narration
-    text: It was Old Tam and the twins and Brother Odo, and Rook on her knees on the white stone, looking at me.
-  - type: narration
-    text: Nobody was watching. I was a little girl crying over a dog, and little girls are allowed to do that.
-- id: p24
-  frame: full
-  location: nursery
-  characters:
-  - maribel
-  - wren
-  props:
-  - small_bed
-  pose:
-    maribel: kneeling on the bed, holding the little girl tight, chin on top of her head, eyes shut
-    wren: crying into her sister's pinafore
-  shot: medium close shot of the two sisters
-  action: the older girl has climbed onto the bed and holds the little girl hard with her chin on the top of her head and
-    her eyes shut; the little girl cries into her pinafore
-  lighting: grey daylight
-  text:
-  - type: speech
-    speaker: maribel
-    text: You did blink.
-    to:
-    - 0.672
-    - 0.073
-  - type: speech
-    speaker: wren
-    text: I know.
-    at:
-    - 0.158
-    - 0.214
-    to:
-    - 0.248
-    - 0.274
-- id: p25
-  frame: full
-  location: nursery
-  characters:
-  - maribel
-  - wren
-  props:
-  - small_bed
-  pose:
-    maribel: holding the little girl, speaking into her hair
-    wren: held, eyes red, listening
-  shot: close shot of the two of them
-  action: the older girl speaks into the little girl's hair, holding on tighter; the little girl's red eyes are open, listening
-  lighting: grey daylight
-  text:
-  - type: speech
-    speaker: maribel
-    text: You just do it later than everybody else.
-    to:
-    - 0.45
-    - 0.15
-  - type: speech
-    speaker: maribel
-    text: Don't look at things like Father does. Not ever. Promise me.
-    to:
-    - 0.447
-    - 0.05
-    at:
-    - 0.304
-    - 0.574
-  - type: speech
-    speaker: wren
-    text: I promise.
-    to:
-    - 0.6
-    - 0.3
-    pos: below
-- id: p26
-  frame: full
-  gap: pause
-  location: nursery
-  characters:
-  - wren
-  - maribel
-  props:
-  - small_bed
-  pose:
-    wren: lying awake on her back
-    maribel: asleep on her side with one arm flung across the little girl
-  shot: high shot looking down on the bed
-  action: the two sisters in bed at night; the older girl is asleep with her arm thrown across the little girl as if she might
-    go somewhere; the little girl lies awake, calm
-  lighting: night, soft moonlight
-  text:
-  - type: narration
-    text: That was the year I learned I could be two things. The face I kept for the world,
-  - type: narration
-    text: and underneath it a girl who was allowed, with the door shut and her sister's arms round her, to come apart.
-  - type: narration
-    text: Cassian had never had anywhere to come apart. I did.
-- id: p27
-  frame: tall
-  scene_break: true
-  location: belfry
-  characters:
-  - wren
-  pose:
-    wren: standing at the parapet, both hands on it, looking east
-  shot: medium shot from the side, the little girl's profile against the night sky
-  action: the little girl stands at the belfry parapet in profile, looking east toward the faint orange glow on the horizon,
-    her face grave
-  lighting: night, starlight, the far glow on the horizon
-  text:
-  - type: narration
-    text: The year I turned eleven was the year Rook was born.
-  - type: narration
-    text: Somewhere out there, sometime this year, a baby with strange pale eyes was going to be born.
-- id: p28
-  frame: full
-  location: nursery
-  characters:
-  - wren
-  pose:
-    wren: kneeling on the floor over a map spread out by candlelight, one finger on it
-  shot: high shot over the little girl and the map
-  action: the little girl kneels on the floorboards by candlelight over an old hand-drawn map of the eastern borderlands,
-    one finger resting on a tiny village drawn high on a ridge
-  lighting: night, a single candle on the floor
-  text:
-  - type: narration
-    text: I didn't know when. She'd never known her own birthday. I didn't know her name either.
-  - type: narration
-    text: What I did know was where I'd found her. A borderfolk village on the eastern ridges. Lantern Hill.
-  - type: narration
-    text: When I found it, it was ash, and so was everyone in it, except her. So that was where I'd go.
-- id: p29
-  frame: full
-  scene_break: true
-  location: tack_room
-  characters:
-  - rusk
-  - wren
-  pose:
-    rusk: sitting on an upturned bucket mending a bridle with an awl and thread, not looking up
-    wren: standing in front of him
-  blocking: the old knight sits on an upturned bucket on the right with a bridle across his knees; the little girl stands
-    on the left
-  shot: medium shot in the cramped tack room
-  action: the old knight sits on an upturned bucket mending a bridle across his knees, not looking up; the little girl stands
-    in front of him
-  lighting: dusty light from the small window
-  text:
-  - type: narration
-    text: I told Master Rusk first. I needed to go east, for a few days, and I couldn't tell him why.
-  - type: speech
-    speaker: rusk
-    text: Is it a drake?
-  - type: speech
-    speaker: wren
-    text: No.
-- id: p30
-  frame: inset
-  overlap: 0.15
-  location: tack_room
-  characters:
-  - rusk
-  pose:
-    rusk: biting off a thread
-  shot: close shot of the old knight biting off his thread
-  action: the old knight ties off a stitch and bites the thread, thinking
-  lighting: dusty window light
-  text:
-  - type: speech
-    speaker: rusk
-    text: Is it dangerous?
-  - type: speech
-    speaker: offpanel
-    text: I don't know.
-- id: p31
-  frame: full
-  location: tack_room
-  characters:
-  - rusk
-  - wren
-  pose:
-    rusk: putting the bridle down, looking up at her at last
-    wren: standing, surprised
-  blocking: the old knight on the right looking up; the little girl on the left
-  shot: medium shot
-  action: the old knight puts the bridle down and looks up at the little girl at last, gruff and resigned
-  lighting: dusty window light
-  text:
-  - type: speech
-    speaker: rusk
-    text: Lord Haskett at Rawley's been writing to your father for a month, asking to borrow his drake-hunter.
-    at:
-    - 0.382
-    - 0.502
-    to:
-    - 0.551
-    - 0.374
-  - type: speech
-    speaker: rusk
-    text: There's one taking his cattle, out on the ridge road. Two days east.
-    at:
-    - 0.655
-    - 0.734
-    to:
-    - 0.661
-    - 0.547
-  - type: speech
-    speaker: rusk
-    text: I suppose I could say yes.
-    at:
-    - 0.307
-    - 0.924
-- id: p32
-  frame: full
-  location: nursery
-  characters:
-  - maribel
-  - wren
-  props:
-  - small_bed
-  pose:
-    maribel: lying on her side in bed, facing the little girl, half smiling
-    wren: lying facing her
-  shot: close shot of the two sisters in bed, face to face
-  action: the two sisters lie face to face in bed in the dark; the older girl, nearly grown now, half smiles
-  lighting: night, faint moonlight
-  text:
-  - type: speech
-    speaker: maribel
-    text: You owe me the most enormous favour. Something with jewels in it.
-    to:
-    - 0.294
-    - 0.214
-  - type: speech
-    speaker: wren
-    text: Anything.
-    to:
-    - 0.65
-    - 0.35
-- id: p33
-  frame: inset
-  overlap: 0.15
-  location: nursery
-  characters:
-  - maribel
-  props:
-  - small_bed
-  pose:
-    maribel: turning over, her back to the little girl
-  shot: close shot
-  action: the older girl rolls over with her back to the little girl, pulling the quilt up
-  lighting: night, faint moonlight
-  text:
-  - type: speech
-    speaker: maribel
-    text: Come back.
-    to:
-    - 0.553
-    - 0.294
-- id: p34
-  frame: wide
-  location: country_road
-  characters:
-  - rusk
-  - wren
-  - rusk_horse
-  pose:
-    rusk: riding the grey horse
-    wren: riding behind him in boy's clothes, holding on
-    rusk_horse: walking east down the road
-  shot: wide shot from behind the riders, heading away down an empty country road at dawn
-  action: the old grey horse carries the old knight away down an empty country road at dawn, toward the low sun with a small
-    figure in a stable boy's cap and coat riding behind him
-  lighting: dawn, low gold light ahead of them
-  text:
-  - type: narration
-    text: So I went east with Master Rusk, in a stable boy's breeches and coat, with my braid pinned up under a cap.
-    at:
-    - 0.604
-    - -0.081
-  - type: narration
-    text: Maribel told the house I'd taken to my bed with a summer fever, and that she'd nurse me herself.
-    at:
-    - 0.644
-    - 1.045
-- id: p35
-  frame: tall
-  scene_break: true
-  tilt: -4
-  location: eastern_ridge_road
-  characters:
-  - wren
-  - ash_drake
-  pose:
-    wren: ducking low under the drake's lunge and driving the sword up into its throat
-    ash_drake: lunging down at her from a rock, jaws open
-  blocking: the drake lunges from a rock above on the right; the little girl ducks under it on the left
-  shot: low shot from the stony track
-  foreground: the little girl's two fists and the sword thrusting upward
-  beat: impact
-  react:
-  - loose stones and grit thrown out from under her boots
-  - gorse flattened round them
-  fx:
-  - power: wren
-    from: her chest
-    to: the blade
-    flow: strike
-    shape: ember lines up her arms and a thin bright line of ember along the edge of the blade
-  action: the drake lunges down off a rock with its jaws open; the little girl, in boy's clothes, ducks under it and drives
-    the short sword straight up into its glowing throat; grit sprays from under her boots
-  lighting: night, moonlight and the flare of the drake's throat
-  text:
-  - type: narration
-    text: There was a drake on the ridge road. I killed it the first night.
-- id: p36
-  frame: inset
-  overlap: 0.15
-  location: eastern_ridge_road
-  characters:
-  - wren
-  props:
-  - drake_heart
-  shot: close shot of the heart in the little girl's hands
-  action: a drake's heart in the little girl's hands, its glow faint, only warming her fingers
-  lighting: night, a faint orange glow
-  text:
-  - type: narration
-    text: I took its heart, and it warmed my hands, and that was all.
-- id: p37
-  frame: bleed
-  scene_break: true
-  location: lantern_hill
-  characters:
-  - rusk
-  - wren
-  - rusk_horse
-  pose:
-    rusk: riding up onto the shelf
-    wren: riding behind him, staring
-    rusk_horse: walking
-  extras: goats on the hillside above
-  shot: wide shot of the village from the end of the track, the riders small in the foreground on the left
-  action: the riders come up onto the grassy shelf where the village stands, alive, low turf-roofed stone houses with smoke
-    rising from the chimneys and faded red and white paper lanterns over every door; goats on the hillside above; a stream
-    running past in its stone channel
-  lighting: bright mountain daylight
-  text:
-  - type: narration
-    text: Then we rode on to Lantern Hill.
-  - type: narration
-    text: It was there. I'd only ever seen it burned.
-- id: p38
-  frame: full
-  location: lantern_hill
-  characters:
-  - headwoman
-  extras: three or four borderfolk villagers standing in two doorways behind her, watching carefully
-  pose:
-    headwoman: standing upright in front of her door, arms folded, guarded
-  shot: one single medium shot of the headwoman in front of her house, villagers in the doorways behind her
-  action: small, dark-haired villagers stand in their doorways watching the strangers with a careful, closed politeness; the
-    headwoman stands at the front, upright and guarded
-  lighting: bright daylight
-  text:
-  - type: narration
-    text: They looked at Master Rusk's sword and my lowland coat the way you'd look at weather coming.
-- id: p39
-  frame: full
-  location: lantern_hill
-  characters:
-  - wren
-  - headwoman
-  pose:
-    wren: standing in front of the headwoman, cap in hand
-    headwoman: listening, arms folded
-  blocking: the little girl in boy's clothes on the left, cap in her hands; the headwoman on the right
-  shot: medium shot
-  action: the little girl in her boy's clothes speaks to the headwoman, cap in her hands; the headwoman listens with her arms
-    folded
-  lighting: daylight
-  text:
-  - type: speech
-    speaker: wren
-    text: My mistress at Ashgrove wants a wet nurse. She's asking after women who've had babies this year.
-    at:
-    - 0.343
-    - 0.054
-    to:
-    - 0.293
-    - 0.225
-  - type: narration
-    text: It was a bad lie, and I knew it as I told it.
-    at:
-    - 0.564
-    - 0.344
-- id: p40
-  frame: tall
-  location: borderfolk_house
-  characters:
-  - borderfolk_mother
-  - wren
-  pose:
-    borderfolk_mother: lifting a baby out of a basket
-    wren: leaning in to look
-  extras: a plump baby girl with a fuzz of black hair in her mother's arms
-  shot: medium shot by the hearth
-  action: a young borderfolk mother lifts her sleepy baby girl out of a basket by the fire; the little girl leans in close
-    to look
-  lighting: warm firelight inside the house
-  text:
-  - type: narration
-    text: There'd been three babies born at Lantern Hill since the winter. Two boys and a girl.
-- id: p41
-  frame: inset
-  overlap: 0.15
-  location: borderfolk_house
-  characters: []
-  style_ref: panels/07-p51.png
-  extras: a round, placid borderfolk baby with a fuzz of black hair, just woken, looking up
-  shot: extreme close-up of the baby's face
-  action: a round, placid baby's face with a fuzz of black hair, blinking up with dark-brown eyes
-  lighting: warm firelight
-  text:
-  - type: narration
-    text: Her eyes were dark brown.
-- id: p42
-  frame: full
-  location: lantern_hill
-  characters:
-  - wren
-  - headwoman
-  pose:
-    wren: looking up at the headwoman, urgent
-    headwoman: face closing, chin lifting
-  blocking: the little girl on the left; the headwoman on the right
-  shot: medium close shot
-  action: outside again, the little girl asks again, too eagerly; the headwoman's face closes like a door
-  lighting: daylight
-  text:
-  - type: speech
-    speaker: wren
-    text: There's no other girl? Born this year? With pale eyes?
-    at:
-    - 0.33
-    - 0.603
-    to:
-    - 0.357
-    - 0.494
-  - type: speech
-    speaker: headwoman
-    text: There are no babies like that here.
-    at:
-    - 0.695
-    - 0.771
-    to:
-    - 0.697
-    - 0.654
-- id: p43
-  frame: full
-  location: lantern_hill
-  characters:
-  - hen_woman
-  - rusk
-  - wren
-  - rusk_horse
-  pose:
-    hen_woman: holding out a tin cup of water
-    rusk: standing by the well holding the horse
-    wren: taking the cup
-    rusk_horse: drinking from a bucket
-  extras: a few brown hens pecking round her feet
-  blocking: the woman on the left by the well, handing over the cup; the little girl in the middle taking it; the old knight
-    on the right with the horse drinking
-  shot: medium-wide shot at the well by the last house
-  action: at the last house a broad, sun-browned older woman with grain scattered round her feet hands a cup of water to the
-    little girl; the old knight's horse drinks from the bucket at the well
-  lighting: warm afternoon light
-  text:
-  - type: narration
-    text: At the last house, a woman was scattering grain for her hens. She gave us water without being asked.
-  - type: speech
-    speaker: rusk
-    text: You've no little ones yourself?
-    to:
-    - 0.62
-    - 0.12
-    at:
-    - 0.598
-    - 0.665
-- id: p44
-  frame: full
-  location: lantern_hill
-  characters:
-  - hen_woman
-  pose:
-    hen_woman: drying the tin cup on her apron, smiling without much in it
-  shot: medium close shot of the woman
-  action: the woman dries the cup on her apron with a kind, tired smile that has not much in it
-  lighting: warm afternoon light
-  text:
-  - type: speech
-    speaker: hen_woman
-    text: None. The Dawn never sent us one. We'd have liked a daughter.
-    to:
-    - 0.409
-    - 0.256
-  - type: speech
-    speaker: hen_woman
-    text: Safe road, sir.
-    to:
-    - 0.404
-    - 0.269
-- id: p45
-  frame: inset
-  overlap: 0.15
-  location: lantern_hill
-  characters:
-  - wren
-  shot: close shot of the little girl looking back over her shoulder at the village
-  action: the little girl looks back over her shoulder at the headwoman's house, frowning, thinking hard
-  lighting: afternoon light
-  text:
-  - type: narration
-    text: I didn't think anything of it. I was thinking about the headwoman's face.
-- id: p46
-  frame: wide
-  scene_break: true
-  location: eastern_ridge_road
-  characters:
-  - rusk
-  - wren
-  - rusk_horse
-  pose:
-    rusk: riding, looking straight ahead, grim
-    wren: riding behind him
-    rusk_horse: walking down the track
-  shot: wide side-on shot along the ridge track
-  action: the old knight and the little girl ride down the stony ridge track on the grey, the village small behind them on
-    its shelf
-  lighting: late afternoon
-  text:
-  - type: speech
-    speaker: rusk
-    text: She thought we were Church. Didn't you see it? The minute you said 'pale eyes'.
-    at:
-    - 0.549
-    - -0.38
-    to:
-    - 0.522
-    - 0.014
-  focus:
-  - 0.5
-  - 0
-- id: p47
-  frame: full
-  location: eastern_ridge_road
-  characters:
-  - rusk
-  pose:
-    rusk: riding, eyes on the track ahead
-  shot: medium close shot of the old knight riding
-  action: the old knight rides with his eyes on the track ahead, his face heavy with something old
-  lighting: late afternoon
-  text:
-  - type: speech
-    speaker: rusk
-    text: The Church sends men out to the border villages, every few years. Looking for children that are... touched. The
-      ones with the eyes.
-    at:
-    - 0.683
-    - 0.429
-    to:
-    - 0.586
-    - 0.248
-  - type: speech
-    speaker: rusk
-    text: They take them away to be raised in the Light.
-    at:
-    - 0.341
-    - 0.719
-    to:
-    - 0.375
-    - 0.608
-- id: p48
-  frame: full
-  location: eastern_ridge_road
-  characters:
-  - rusk
-  - wren
-  pose:
-    rusk: riding, glancing back over his shoulder at her
-    wren: riding behind him, staring at nothing
-  shot: close shot of the two of them on the horse
-  action: the old knight glances back over his shoulder; behind him the little girl stares at nothing, very pale
-  lighting: late afternoon
-  text:
-  - type: speech
-    speaker: rusk
-    text: I was a knight thirty years, my lady. I never once saw one of those children again.
-    to:
-    - 0.68
-    - 0.15
-    at:
-    - 0.684
-    - 0.461
-  - type: speech
-    speaker: rusk
-    text: So if there was a child like that, in a place like that, the last thing anybody would do is show it to a stranger.
-    to:
-    - 0.683
-    - 0.208
-    at:
-    - 0.531
-    - 0.972
-- id: p49
-  frame: wide
-  scene_break: true
-  location: ridge_village
-  characters:
-  - rusk
-  - wren
-  pose:
-    rusk: standing back with the horse
-    wren: standing at a doorway, cap in hand
-  extras: a borderfolk woman closing her door in the little girl's face
-  shot: wide shot of the hamlet on the slope
-  action: in a tiny hamlet on a slope the little girl stands at a doorway with her cap in her hand while the woman inside
-    shuts the door on her; the old knight waits back on the path with the horse
-  lighting: grey overcast daylight
-  text:
-  - type: narration
-    text: We rode the ridge for two more days. I told him the drake had a mate. It was the first lie I'd ever told him.
-  - type: narration
-    text: He knew it, and said 'Right', and rode where I pointed.
-    at:
-    - 0.408
-    - 0.524
-    wrap: 0.359
-  - type: narration
-    text: Five villages. Everywhere, doors that closed when I said the wrong word.
-    at:
-    - 0.697
-    - 1.02
-- id: p50
-  frame: tall
-  location: village_loft
-  characters:
-  - wren
-  pose:
-    wren: climbing up through the hole in the loft floor at the top of the ladder, staring
-  extras: a small wooden cradle in the straw under the eaves
-  shot: medium shot from inside the dim loft as the little girl's head and shoulders come up through the floor
-  action: the little girl climbs up through the square hole in the floor of a dim hayloft and stops dead, staring at a small
-    wooden cradle in the straw under the eaves
-  lighting: dim, thin light through gaps in the eaves
-  text:
-  - type: narration
-    text: In the fourth village, I heard a baby crying in a loft, above a house where the woman swore there was no baby.
-- id: p51
-  frame: inset
-  overlap: 0.15
-  location: village_loft
-  characters: []
-  extras: a pale-skinned, black-haired baby lying in a cradle, looking up with very pale, ice-coloured eyes
-  shot: extreme close-up of the baby in the cradle, looking up
-  action: a pale-skinned baby with black hair looks straight up out of the cradle with eyes the colour of new ice
-  lighting: dim, a slant of light across the baby's face
-  text:
-  - type: narration
-    text: My heart stopped.
-- id: p52
-  frame: full
-  location: village_loft
-  characters:
-  - wren
-  - loft_mother
-  pose:
-    wren: backing away from the cradle with both hands raised
-    loft_mother: coming up the ladder behind her with a hay-fork, white-faced
-  extras: the cradle in the straw between them
-  blocking: the little girl on the left backing away from the cradle with her hands up; the woman on the right, up through
-    the hole in the floor, holding a hay-fork
-  shot: medium shot in the loft
-  action: the little girl backs away from the cradle with both hands raised; a borderfolk woman has come up the ladder behind
-    her, white with fear, holding a hay-fork
-  lighting: dim loft light
-  text:
-  - type: narration
-    text: Then I saw it was a boy. A year old, at least. Not her.
-- id: p53
-  frame: full
-  location: eastern_ridge_road
-  characters:
-  - wren
-  pose:
-    wren: lying on her back in the bracken, one hand flat on her chest, eyes open
-  shot: high shot looking down on the little girl lying in the bracken at night
-  fx:
-  - power: wren
-    from: under her hand on her chest
-    flow: hold
-    shape: the faintest ember glow showing between her fingers
-  action: the little girl lies awake on her back in the bracken under the stars with one hand flat on her chest, the faintest
-    ember glow between her fingers, reaching out for something
-  lighting: night, starlight
-  text:
-  - type: narration
-    text: I lay awake every night with my hand on my chest and reached out for anything that felt the way Rook had felt to
-      me.
-  - type: narration
-    text: There was nothing. Or there was something, and it was too small. A spark in a cradle somewhere, among a hundred
-      hearth-fires.
-  - type: narration
-    text: I didn't know which. I still don't.
-- id: p54
-  frame: bleed
-  scene_break: true
-  location: ridge_overlook
-  characters:
-  - rusk
-  - wren
-  - rusk_horse
-  facing:
-    rusk: back
-    wren: back
-  pose:
-    rusk: sitting on the grey horse, seen from behind
-    wren: sitting behind him, seen from behind
-    rusk_horse: standing still on the crest
-  shot: very wide shot from behind the riders, small at the bottom of the frame, looking out east over the borderland
-  action: the old knight and the little girl sit on the grey horse at the top of the ridge, small and seen from behind; below
-    them ridge after ridge fades into blue haze, with dozens of thin threads of grey smoke rising from tiny villages, and
-    on the far horizon the long black line of the Cinderlands glows dull orange
-  lighting: dusk, blue haze and a faint orange glow on the horizon
-  text:
-  - type: narration
-    text: On the last evening, we stopped at the top of the ridge.
-  - type: narration
-    text: Dozens of villages. More than I'd counted. More than I could have searched in a year.
-- id: p55
-  frame: full
-  location: ridge_overlook
-  characters:
-  - rusk
-  - wren
-  pose:
-    rusk: sitting the horse, looking out, not at her
-    wren: sitting behind him, looking out
-  shot: close shot of the two of them in profile on the horse
-  action: the old knight and the little girl sit the horse in profile against the dusk sky, both looking out east; he does
-    not turn his head
-  lighting: dusk
-  text:
-  - type: speech
-    speaker: rusk
-    text: Who is she?
-    to:
-    - 0.6
-    - 0.1
-  - type: speech
-    speaker: wren
-    text: Somebody I owe.
-    to:
-    - 0.244
-    - 0.266
-    at:
-    - 0.277
-    - 0.423
-- id: p56
-  frame: full
-  location: ridge_overlook
-  characters:
-  - wren
-  pose:
-    wren: looking out over the valleys, cap in her hands
-  shot: close shot of the little girl's face in profile
-  action: the little girl's face in profile in the dusk, looking out, very still, the far orange glow in her eyes
-  lighting: dusk
-  text:
-  - type: narration
-    text: I'd found her once by accident, because everything else had burned.
-  - type: narration
-    text: If I did everything right this time, nothing would burn. There'd be no ash for her to stand in.
-- id: p57
-  frame: inset
-  overlap: 0.15
-  gap: pause
-  location: ridge_overlook
-  characters:
-  - wren
-  shot: extreme close-up of the little girl's eyes
-  action: the little girl's eyes, wet, catching the last light
-  lighting: last dusk light
-  text:
-  - type: narration
-    text: And it meant I'd never find her at all.
-- id: p58
-  frame: bleed
-  location: ridge_overlook
-  characters: []
-  shot: very wide shot of the dark ridges below
-  action: night falling over the borderland; along the dark ridges below, tiny points of red and white light come out one
-    by one over the doors of the villages, as far as the eye can see, under the first stars
-  lighting: deep blue dusk, tiny red and white lantern lights
-  text:
-  - type: narration
-    text: The lanterns came out, one by one, over the doors of the villages below,
-  - type: narration
-    text: little points of red and white along the ridges, as far as I could see.
-- id: p59
-  frame: full
-  location: ridge_overlook
-  characters:
-  - rusk
-  - wren
-  - rusk_horse
-  pose:
-    rusk: turning the horse's head toward home, looking back at her gently
-    wren: sitting behind him, head bowed
-    rusk_horse: turning
-  shot: medium shot
-  action: the old knight turns the grey horse's head for home and looks back gently at the little girl behind him; she bows
-    her head
-  lighting: dusk turning to night
-  text:
-  - type: speech
-    speaker: rusk
-    text: Come on, my lady. It's a long way home.
-    to:
-    - 0.577
-    - 0.064
-    at:
-    - 0.67
-    - -0.031
-- id: p60
-  frame: wide
-  gap: pause
-  location: eastern_ridge_road
-  characters:
-  - rusk
-  - wren
-  - rusk_horse
-  pose:
-    rusk: riding
-    wren: riding behind him
-    rusk_horse: walking west
-  shot: very wide shot, the riders tiny on the dark ridge track
-  action: the grey horse carries its two riders away west along the dark ridge track, tiny under a huge sky full of stars,
-    the lantern-lit ridges behind them
-  lighting: night, starlight
-  text:
-  - type: narration
-    text: I went home. I didn't find her.
-- id: p61
-  scene_break: true
-  location: nursery
-  characters:
-  - maribel
-  - wren
-  props:
-  - small_bed
-  pose:
-    maribel: sitting up in bed, awake, looking at her
-    wren: climbing in over the windowsill, the flat cap in her hand
-  blocking: the little girl climbing in at the window on the left; the older girl sitting up in bed on the right
-  shot: medium-wide shot of the moonlit nursery
-  action: the little girl, in her stable-boy clothes, climbs in over the nursery windowsill with her cap in her hand; her
-    older sister is sitting up in bed, awake, looking at her
-  lighting: night, moonlight through the window
-  text:
-  - type: narration
-    text: Maribel was awake when I climbed in through the nursery window, six nights after I'd gone.
-  - type: speech
-    text: Mother came.
-    speaker: maribel
-  frame: full
-- id: p62
-  location: nursery
-  characters:
-  - maribel
-  props:
-  - small_bed
-  pose:
-    maribel: lying back, the quilt pulled up to her chin, looking at the ceiling
-  shot: medium close shot of the older girl in bed
-  action: the older girl lies back with the quilt pulled up to her chin, talking to the ceiling
-  lighting: night, moonlight
-  text:
-  - type: speech
-    text: Every night. I told her you were asleep. I told her it was catching.
-    speaker: maribel
-  - type: speech
-    text: Every night she stood in the door with her candle, and I stood in front of it.
-    speaker: maribel
-  frame: full
-- id: p63
-  frame: tall
-  location: nursery
-  characters:
-  - maribel
-  - lady_isolde
-  pose:
-    maribel: standing barefoot in the half-open doorway, one hand flat on the door, blocking it
-    lady_isolde: standing in the dark corridor holding a candle, looking past the girl into the room
-  blocking: the older girl in the doorway in the foreground, her back half to us; the lady beyond her in the dark corridor
-    with the candle
-  shot: medium shot from inside the dark nursery toward the half-open door
-  action: 'seen from inside the dark room: the older girl stands barefoot in the half-open doorway with one hand flat on the
-    door, blocking it; beyond her in the dark corridor the lady holds a candle and looks past her into the room'
-  lighting: night, the lady's candle in the corridor
-  text:
-  - type: narration
-    text: The fifth night she didn't go away.
-- id: p64
-  frame: inset
-  overlap: 0.15
-  location: nursery
-  characters:
-  - lady_isolde
-  shot: close-up of the lady's face in candlelight
-  pose:
-    lady_isolde: eyes lowered, very still
-  action: the lady's face lit by the candle, eyes lowered, very still, full of sorrow
-  lighting: night, candlelight from below
-  text:
-  - type: speech
-    text: When she was born, the midwife put her in my arms and told me there'd be no more.
-    speaker: lady_isolde
-  - type: speech
-    text: 'I held her and thought: then you''ll have to be enough.'
-    speaker: lady_isolde
-- id: p65
-  location: nursery
-  characters:
-  - lady_isolde
-  - maribel
-  pose:
-    lady_isolde: the candle lowered, looking at the floor
-    maribel: in the doorway, listening, her hand still on the door
-  blocking: the lady on the left in the corridor; the older girl on the right in the doorway
-  shot: medium shot from the corridor side
-  action: in the dark corridor the lady has lowered her candle and looks at the floor; the older girl listens in the doorway,
-    her hand still on the door
-  lighting: night, candlelight
-  text:
-  - type: speech
-    text: And then the stone said she wasn't.
-    speaker: lady_isolde
-  frame: full
-- id: p66
-  frame: inset
-  overlap: 0.15
-  location: nursery
-  characters:
-  - lady_isolde
-  shot: close shot of the lady turning away down the corridor
-  pose:
-    lady_isolde: turning away, the candle in her hand
-  action: the lady turns away down the dark corridor with her candle, her face in profile
-  lighting: night, candlelight
-  text:
-  - type: speech
-    text: I can't give her a future, Maribel. All I can give her is the manners for whatever future they give her.
-    speaker: lady_isolde
-- id: p67
-  location: nursery
-  characters:
-  - wren
-  - maribel
-  props:
-  - small_bed
-  pose:
-    wren: lying awake on her back, eyes open
-    maribel: turned on her side away, face in the pillow
-  blocking: both girls in the one bed; the little girl awake on the left; the older girl turned away on the right
-  shot: high shot looking down on the bed
-  action: the little girl lies awake on her back in the dark, eyes open; her older sister has turned her face into the pillow
-  lighting: night, faint moonlight
-  text:
-  - type: speech
-    text: Then she went back to bed. She never opened the door.
-    speaker: maribel
-  - type: narration
-    text: I lay awake for a long time after Maribel fell asleep, with her cold feet on my shins.
-  frame: full
-- id: p68
-  frame: tall
-  gap: pause
-  location: nursery
-  characters: []
-  style_ref: panels/05-p44.png
-  props:
-  - small_bed
-  shot: from beside the bed toward the closed nursery door
-  action: the closed nursery door in the dark, seen from beside the bed; a thin line of faint light under it
-  lighting: night, a faint line of light under the door
-  text:
-  - type: narration
-    text: I'd been six days on the ridges looking for my daughter.
-  - type: narration
-    text: And all that time my mother had been standing at a door, a few feet from an empty bed, not opening it.
-  - type: narration
-    text: That was the year I learned that knowing the future isn't the same as knowing where to stand in it.
+  - id: p01
+    frame: full
+    scene_break: true
+    location: nursery
+    characters: [maribel]
+    props: [small_bed]
+    pose: {maribel: 'kneeling on the bed, stuffing a long bolster under the quilt beside her'}
+    shot: medium shot of the bed
+    action: the older girl, taller now, kneels on the bed in her nightdress stuffing a long bolster under the quilt beside her into the shape of a sleeping child
+    lighting: night, a single candle
+    text:
+      - {type: narration, text: "Maribel covered for me. She was twelve, and then thirteen, and then fourteen, and very clever at not seeming clever."}
+      - {type: narration, text: "She never asked where I went. She just made sure nobody else found out."}
+  - id: p02
+    frame: full
+    location: nursery
+    characters: [nurse, maribel]
+    props: [small_bed]
+    pose: {nurse: 'standing in the half-open doorway, leaning in to look; one hand holds a short candlestick up at chest height, her elbow bent close to her body; her other arm is hidden behind the door', maribel: 'lying in bed with her eyes shut, one arm across the bolster beside her'}
+    blocking: the nurse in the doorway on the right, half hidden by the door, only one arm visible, holding the candle; the bed on the left, the older girl lying with her arm across the shape beside her
+    shot: medium-wide shot from inside the dark room
+    action: the nurse peers in round the door holding up a candle; in the bed the older girl lies with her eyes shut and her arm across the bolster, so that it looks like two sleeping girls
+    lighting: night, the nurse's candle
+    text:
+      - {type: narration, text: "So that if Nurse looked in, she'd see two sleeping girls.", at: [0.764, 0.589], wrap: 0.334}
+  - id: p03
+    frame: full
+    location: great_hall
+    characters: [maribel, lady_isolde, wren]
+    pose: {maribel: rolling her eyes at the breakfast table, lady_isolde: sighing, wren: yawning behind her hand}
+    blocking: the older girl in the middle rolling her eyes; the little girl on the left yawning; the mother on the right sighing
+    shot: medium shot of the breakfast table
+    action: at breakfast the little girl yawns behind her hand; the older girl rolls her eyes theatrically; the lady sighs
+    lighting: morning light
+    text:
+      - {type: speech, speaker: maribel, text: "Bad dreams again. She kept me awake half the night.", at: [0.507, 0.134], to: [0.486, 0.274]}
+  - id: p04
+    frame: tall
+    location: orchard
+    characters: [maribel]
+    pose: {maribel: 'falling backwards off a low apple-tree branch, arms flung out, mouth open in a theatrical shriek'}
+    extras: three servants with baskets and a broom staring in horror below the tree
+    shot: medium-wide shot of the apple tree
+    beat: impact
+    react: [apples and leaves shaken loose and falling around her]
+    action: the older girl topples backwards off a low branch of an apple tree with her arms flung wide and her mouth open in a very theatrical shriek, apples and leaves raining down; three servants below gape in horror
+    lighting: bright afternoon sun
+    text:
+      - {type: narration, text: "Once, when I came back with my thigh stitched, she told the house I'd fallen out of the apple tree."}
+      - {type: narration, text: "Then she fell out of it herself the next afternoon, on purpose, in front of three servants, so the story would have company."}
+  - id: p05
+    scene_break: true
+    location: nursery
+    characters: [maribel, wren]
+    props: [small_bed]
+    pose: {maribel: 'sitting bolt upright in bed, pushing up her left sleeve to show a big dark bruise from elbow to wrist, furious', wren: 'just inside the window, frozen, in her night-hunt clothes'}
+    blocking: the older girl sitting up in the bed on the right; the little girl just in from the window on the left
+    shot: medium-wide shot of the moonlit nursery
+    action: the older girl sits bolt upright in bed, wide awake, pushing up her sleeve to show a big dark bruise from her elbow to her wrist; the little girl has just climbed in at the window and freezes
+    lighting: night, moonlight through the window
+    text:
+      - {type: narration, text: "That night she sat up in bed when I came in, and she wasn't pretending to be asleep."}
+      - {type: speech, text: "I fell out of a tree for you today.", speaker: maribel}
+    frame: full
+  - id: p06
+    frame: inset
+    overlap: 0.15
+    location: nursery
+    characters: [maribel]
+    shot: close-up of the older girl's face
+    pose: {maribel: 'furious, eyes wet'}
+    action: the older girl's face in the moonlight, furious, her eyes wet
+    lighting: night, moonlight
+    text:
+      - {type: speech, text: "Next time it won't be a tree. Next time it'll be you, and nobody will find you,", speaker: maribel}
+      - {type: speech, text: "and I'll be at breakfast telling Father you had bad dreams while you're lying dead in a ditch.", speaker: maribel}
+  - id: p07
+    location: nursery
+    characters: [wren, maribel]
+    props: [small_bed]
+    pose: {wren: 'sitting down on the end of the bed, calm, facing her', maribel: 'sitting up against the bolster, glaring'}
+    blocking: the little girl sitting on the end of the bed on the left; the older girl sitting up at the head of the bed on the right
+    shot: medium shot across the bed
+    action: the little girl sits down on the end of the bed, quiet and steady; the older girl glares at her from the head of the bed
+    lighting: night, moonlight
+    text:
+      - {type: speech, text: "I can't tell you.", speaker: wren}
+      - {type: speech, text: "Then I'll tell him.", speaker: maribel}
+      - {type: speech, text: "Then tell him. I'll still have to go.", speaker: wren}
+    frame: full
+  - id: p08
+    frame: inset
+    overlap: 0.15
+    location: nursery
+    characters: [maribel]
+    shot: close-up of the older girl's face
+    pose: {maribel: 'silent tears running down, mouth pressed tight'}
+    action: 'the older girl''s face as she understands: silent angry tears run down her cheeks, her mouth pressed tight'
+    lighting: night, moonlight
+    text:
+      - {type: narration, text: "I watched her understand that I meant it, and I watched how much she hated it."}
+  - id: p09
+    location: nursery
+    characters: [maribel, wren]
+    props: [small_bed]
+    pose: {maribel: 'leaning forward, gripping the little girl''s wrist hard, fierce', wren: letting her}
+    blocking: the older girl on the right leaning forward; the little girl on the left
+    shot: medium close shot of the two girls
+    action: the older girl leans forward and grips the little girl's wrist hard, fierce through her tears; the little girl lets her
+    lighting: night, moonlight
+    text:
+      - {type: speech, text: "Then you come back by first light. And you wake me. Every time.", speaker: maribel}
+      - {type: speech, text: "And I look at you, all of you, and you let me.", speaker: maribel}
+    frame: full
+  - id: p10
+    location: nursery
+    characters: [maribel, wren]
+    props: [small_bed]
+    pose: {maribel: 'still gripping the little girl''s wrist, staring at her', wren: nodding}
+    blocking: the older girl on the right; the little girl on the left
+    shot: medium shot
+    action: the older girl stares hard at the little girl, still holding her wrist; the little girl nods once
+    lighting: night, moonlight
+    text:
+      - {type: speech, text: "And if you're not back by first light, I go to Father, and I won't care what he does to you.", speaker: maribel}
+      - {type: speech, text: "All right.", speaker: wren}
+    frame: full
+  - id: p11
+    frame: wide
+    location: ashgrove_manor
+    characters: []
+    style_ref: panels/05-p40.png
+    shot: wide shot of the manor yard at night
+    action: 'the dark manor at night seen across the yard: one dim window high up in the house, and in the foreground the lamp glowing in the stable doorway'
+    lighting: night, a three-quarter moon, a lamp in the stable doorway
+    text:
+      - {type: narration, text: "It was the same rule Master Rusk had made. Neither of them ever knew about the other."}
+  - id: p12
+    frame: full
+    location: nursery
+    characters: [wren, maribel]
+    props: [small_bed]
+    pose: {wren: sliding under the quilt, maribel: 'sitting up, wide awake, looking the little girl over carefully'}
+    blocking: both girls in the one bed; the little girl sliding in on the left; the older girl sitting up on the right, looking her over
+    shot: medium close shot of the two girls in bed
+    action: the little girl slides into bed in the dark; the older girl is sitting up, wide awake, looking her over carefully in the moonlight, from her face down to her hands
+    lighting: night, faint moonlight
+    text:
+      - {type: narration, text: "Every time I came back after that, she was awake. She'd look at me in the moonlight, all of me, the way she'd said."}
+      - {type: narration, text: "And then she'd lie down and put her cold feet on my shins, as if she were checking I was all there."}
+  - id: p13
+    frame: inset
+    overlap: 0.15
+    location: nursery
+    characters: [wren]
+    shot: extreme close-up of the little girl's open eyes in the dark
+    action: the little girl lies awake in the dark, eyes open, staring at the ceiling
+    lighting: dark, faint moonlight
+    text:
+      - {type: narration, text: "I never told her that I couldn't feel how cold they were any more."}
+  - id: p14
+    frame: wide
+    scene_break: true
+    location: ashgrove_stables
+    characters: [old_hound, dog_boy]
+    pose: {old_hound: 'lying dead on its side in the straw, curled, peaceful', dog_boy: 'standing frozen at the stall, a bowl in his hands'}
+    shot: wide shot down the stables
+    action: the old grey-muzzled hound lies curled on its side in the straw of an empty stall, quite still; the dog-boy has stopped dead at the stall with a bowl in his hands
+    lighting: pale autumn morning light through the open doors
+    text:
+      - {type: narration, text: "The hound died in the autumn I was ten. It was the old one, the one that had come home limping from the first hunt.", at: [0.304, -0.009]}
+  - id: p15
+    frame: full
+    location: ashgrove_stables
+    characters: [maribel, old_hound, dog_boy, groom]
+    style_ref: panels/06-p64.png
+    pose: {maribel: 'sitting in the straw with the dead hound''s head in her lap, crying', old_hound: 'dead, its head in her lap', dog_boy: 'crouching, crying, rubbing his eyes with both fists; both his arms are free and unhurt, no sling', groom: 'standing turned half away, head bowed, eyes shut, jaw clenched; his right forearm lies inside a grubby linen sling across his chest, the hand tucked in it and still; his left hand grips the wooden stall post beside him; neither hand is near his face'}
+    blocking: the older girl sits in the straw in the centre with the hound's head in her lap; the barefoot dog-boy crouches on the left, both arms free; the young groom stands on the right, turned half away, the only one with an arm in a sling
+    shot: medium-wide shot
+    action: the older girl sits in the straw with the dead hound's head in her lap, crying her heart out; the dog-boy cries beside her; the young groom, his right arm resting in its sling, has turned half away with his head bowed, holding onto a stall post
+    lighting: pale autumn light
+    text:
+      - {type: narration, text: "Maribel cried. She'd fed it bacon rind under the table for two years."}
+  - id: p16
+    frame: tall
+    location: ashgrove_stables
+    characters: [wren]
+    pose: {wren: 'standing straight in the open doorway, hands at her sides, face still'}
+    shot: medium-wide shot from inside the stable, the little girl framed in the bright doorway
+    action: the little girl stands in the stable doorway with the light behind her, hands still at her sides, her face completely still, watching
+    lighting: bright doorway behind her, her face in shadow
+    text:
+      - {type: narration, text: "I stood in the doorway and watched."}
+      - {type: narration, text: "Cassian had done it for twelve years. You keep your face still. You keep your hands still."}
+      - {type: narration, text: "The men are watching you to find out how bad it is."}
+  - id: p17
+    frame: inset
+    overlap: 0.15
+    location: ashgrove_stables
+    characters: [wren]
+    shot: extreme close-up of the little girl's still, dry eyes
+    action: the little girl's eyes, dry and level and calm
+    lighting: shadowed
+    text:
+      - {type: narration, text: "It was an old dog. It had died in its sleep, in the straw, warm, which is better than most things get."}
+  - id: p18
+    frame: full
+    location: ashgrove_stables
+    characters: [maribel, wren]
+    pose: {maribel: 'sitting in the straw with the hound''s head in her lap, looking up, face wet, no longer crying', wren: standing in the doorway}
+    blocking: the older girl sits in the straw on the right looking up; the little girl stands in the doorway on the left
+    shot: medium shot over the little girl's shoulder toward the older girl
+    action: the older girl has stopped crying all at once and looks up at the little girl from the straw, her face wet and red, staring
+    lighting: pale autumn light
+    text:
+      - {type: speech, speaker: maribel, text: "You didn't even blink.", at: [0.709, 0.174], to: [0.707, 0.236]}
+      - {type: speech, speaker: wren, text: "It was old.", to: [0.355, 0.339]}
+  - id: p19
+    frame: full
+    location: ashgrove_stables
+    characters: [maribel]
+    pose: {maribel: 'sitting in the straw, looking up, eyes narrowed'}
+    shot: close shot of the older girl's face
+    action: the older girl looks up with her wet face very still and her eyes narrowed, seeing something she doesn't like
+    lighting: pale autumn light
+    text:
+      - {type: speech, speaker: maribel, text: "You looked at it the way Father looks at the accounts."}
+  - id: p20
+    frame: inset
+    overlap: 0.15
+    gap: pause
+    location: ashgrove_stables
+    characters: [wren]
+    shot: close-up of the little girl's face, the stillness cracking
+    action: the little girl's face, still, but something behind the eyes struck
+    lighting: shadowed
+    text:
+      - {type: narration, text: "That hit harder than the drake's tail had."}
+  - id: p21
+    frame: full
+    location: nursery
+    characters: [wren]
+    props: [small_bed]
+    pose: {wren: 'sitting on the edge of the bed, hands in her lap, staring at nothing'}
+    shot: medium-wide shot, the door shut
+    action: the little girl sits on the edge of the bed in the empty nursery with her hands in her lap, the door shut, staring at nothing
+    lighting: grey autumn daylight
+    text:
+      - {type: narration, text: "I thought: she's right."}
+      - {type: narration, text: "I wondered, coldly, as if it were somebody else's problem, whether the hearts had taken something with them. Whether that was the price."}
+  - id: p22
+    frame: inset
+    overlap: 0.15
+    location: nursery
+    characters: [wren]
+    shot: close-up of the little girl's face, the chin starting to tremble
+    action: the little girl's face; her chin has started to tremble and her eyes are filling
+    lighting: grey daylight
+    text:
+      - {type: narration, text: "Then I thought about the bacon rind."}
+      - {type: narration, text: "And the way the old dog had lifted its head that night, in the dark, and known me, and let me go."}
+  - id: p23
+    frame: tall
+    location: nursery
+    characters: [wren]
+    props: [small_bed]
+    pose: {wren: 'doubled over on the edge of the bed, face buried in her hands, shoulders heaving'}
+    shot: medium shot from slightly above
+    action: the little girl is doubled over on the edge of the bed with her face buried in her hands, sobbing with her whole body, her shoulders heaving
+    lighting: grey daylight
+    text:
+      - {type: narration, text: "I cried the way children cry, with my whole body."}
+      - {type: narration, text: "It wasn't only the dog. It was Pell, curled round his bow in the ash. It was Dagny's braids."}
+      - {type: narration, text: "It was Old Tam and the twins and Brother Odo, and Rook on her knees on the white stone, looking at me."}
+      - {type: narration, text: "Nobody was watching. I was a little girl crying over a dog, and little girls are allowed to do that."}
+  - id: p24
+    frame: full
+    location: nursery
+    characters: [maribel, wren]
+    props: [small_bed]
+    pose: {maribel: 'kneeling on the bed, holding the little girl tight, chin on top of her head, eyes shut', wren: crying into her sister's pinafore}
+    shot: medium close shot of the two sisters
+    action: the older girl has climbed onto the bed and holds the little girl hard with her chin on the top of her head and her eyes shut; the little girl cries into her pinafore
+    lighting: grey daylight
+    text:
+      - {type: speech, speaker: maribel, text: "You did blink.", to: [0.672, 0.073]}
+      - {type: speech, speaker: wren, text: "I know.", at: [0.158, 0.214], to: [0.248, 0.274]}
+  - id: p25
+    frame: full
+    location: nursery
+    characters: [maribel, wren]
+    props: [small_bed]
+    pose: {maribel: 'holding the little girl, speaking into her hair', wren: 'held, eyes red, listening'}
+    shot: close shot of the two of them
+    action: the older girl speaks into the little girl's hair, holding on tighter; the little girl's red eyes are open, listening
+    lighting: grey daylight
+    text:
+      - {type: speech, speaker: maribel, text: "You just do it later than everybody else.", to: [0.45, 0.15]}
+      - {type: speech, speaker: maribel, text: "Don't look at things like Father does. Not ever. Promise me.", to: [0.447, 0.05], at: [0.304, 0.574]}
+      - {type: speech, speaker: wren, text: "I promise.", to: [0.6, 0.3], pos: below}
+  - id: p26
+    frame: full
+    gap: pause
+    location: nursery
+    characters: [wren, maribel]
+    props: [small_bed]
+    pose: {wren: lying awake on her back, maribel: asleep on her side with one arm flung across the little girl}
+    shot: high shot looking down on the bed
+    action: the two sisters in bed at night; the older girl is asleep with her arm thrown across the little girl as if she might go somewhere; the little girl lies awake, calm
+    lighting: night, soft moonlight
+    text:
+      - {type: narration, text: "That was the year I learned I could be two things. The face I kept for the world,"}
+      - {type: narration, text: "and underneath it a girl who was allowed, with the door shut and her sister's arms round her, to come apart."}
+      - {type: narration, text: "Cassian had never had anywhere to come apart. I did."}
+  - id: p27
+    frame: tall
+    scene_break: true
+    location: belfry
+    characters: [wren]
+    pose: {wren: 'standing at the parapet, both hands on it, looking east'}
+    shot: medium shot from the side, the little girl's profile against the night sky
+    action: the little girl stands at the belfry parapet in profile, looking east toward the faint orange glow on the horizon, her face grave
+    lighting: night, starlight, the far glow on the horizon
+    text:
+      - {type: narration, text: "The year I turned eleven was the year Rook was born."}
+      - {type: narration, text: "Somewhere out there, sometime this year, a baby with strange pale eyes was going to be born."}
+  - id: p28
+    frame: full
+    location: nursery
+    characters: [wren]
+    pose: {wren: 'kneeling on the floor over a map spread out by candlelight, one finger on it'}
+    shot: high shot over the little girl and the map
+    action: the little girl kneels on the floorboards by candlelight over an old hand-drawn map of the eastern borderlands, one finger resting on a tiny village drawn high on a ridge
+    lighting: night, a single candle on the floor
+    text:
+      - {type: narration, text: "I didn't know when. She'd never known her own birthday. I didn't know her name either."}
+      - {type: narration, text: "What I did know was where I'd found her. A borderfolk village on the eastern ridges. Lantern Hill."}
+      - {type: narration, text: "When I found it, it was ash, and so was everyone in it, except her. So that was where I'd go."}
+  - id: p29
+    frame: full
+    scene_break: true
+    location: tack_room
+    characters: [rusk, wren]
+    pose: {rusk: 'sitting on an upturned bucket mending a bridle with an awl and thread, not looking up', wren: standing in front of him}
+    blocking: the old knight sits on an upturned bucket on the right with a bridle across his knees; the little girl stands on the left
+    shot: medium shot in the cramped tack room
+    action: the old knight sits on an upturned bucket mending a bridle across his knees, not looking up; the little girl stands in front of him
+    lighting: dusty light from the small window
+    text:
+      - {type: narration, text: "I told Master Rusk first. I needed to go east, for a few days, and I couldn't tell him why."}
+      - {type: speech, speaker: rusk, text: "Is it a drake?"}
+      - {type: speech, speaker: wren, text: "No."}
+  - id: p30
+    frame: inset
+    overlap: 0.15
+    location: tack_room
+    characters: [rusk]
+    pose: {rusk: biting off a thread}
+    shot: close shot of the old knight biting off his thread
+    action: the old knight ties off a stitch and bites the thread, thinking
+    lighting: dusty window light
+    text:
+      - {type: speech, speaker: rusk, text: "Is it dangerous?"}
+      - {type: speech, speaker: offpanel, text: "I don't know."}
+  - id: p31
+    frame: full
+    location: tack_room
+    characters: [rusk, wren]
+    pose: {rusk: 'putting the bridle down, looking up at her at last', wren: 'standing, surprised'}
+    blocking: the old knight on the right looking up; the little girl on the left
+    shot: medium shot
+    action: the old knight puts the bridle down and looks up at the little girl at last, gruff and resigned
+    lighting: dusty window light
+    text:
+      - {type: speech, speaker: rusk, text: "Lord Haskett at Rawley's been writing to your father for a month, asking to borrow his drake-hunter.", at: [0.382, 0.502], to: [0.551, 0.374]}
+      - {type: speech, speaker: rusk, text: "There's one taking his cattle, out on the ridge road. Two days east.", at: [0.655, 0.734], to: [0.661, 0.547]}
+      - {type: speech, speaker: rusk, text: "I suppose I could say yes.", at: [0.307, 0.924]}
+  - id: p32
+    frame: full
+    location: nursery
+    characters: [maribel, wren]
+    props: [small_bed]
+    pose: {maribel: 'lying on her side in bed, facing the little girl, half smiling', wren: lying facing her}
+    shot: close shot of the two sisters in bed, face to face
+    action: the two sisters lie face to face in bed in the dark; the older girl, nearly grown now, half smiles
+    lighting: night, faint moonlight
+    text:
+      - {type: speech, speaker: maribel, text: "You owe me the most enormous favour. Something with jewels in it.", to: [0.294, 0.214]}
+      - {type: speech, speaker: wren, text: "Anything.", to: [0.65, 0.35]}
+  - id: p33
+    frame: inset
+    overlap: 0.15
+    location: nursery
+    characters: [maribel]
+    props: [small_bed]
+    pose: {maribel: 'turning over, her back to the little girl'}
+    shot: close shot
+    action: the older girl rolls over with her back to the little girl, pulling the quilt up
+    lighting: night, faint moonlight
+    text:
+      - {type: speech, speaker: maribel, text: "Come back.", to: [0.553, 0.294]}
+  - id: p34
+    frame: wide
+    location: country_road
+    characters: [rusk, wren, rusk_horse]
+    pose: {rusk: riding the grey horse, wren: 'riding behind him in boy''s clothes, holding on', rusk_horse: walking east down the road}
+    shot: wide shot from behind the riders, heading away down an empty country road at dawn
+    action: the old grey horse carries the old knight away down an empty country road at dawn, toward the low sun with a small figure in a stable boy's cap and coat riding behind him
+    lighting: dawn, low gold light ahead of them
+    text:
+      - {type: narration, text: "So I went east with Master Rusk, in a stable boy's breeches and coat, with my braid pinned up under a cap.", at: [0.604, -0.081]}
+      - {type: narration, text: "Maribel told the house I'd taken to my bed with a summer fever, and that she'd nurse me herself.", at: [0.644, 1.045]}
+  - id: p35
+    frame: tall
+    scene_break: true
+    tilt: -4
+    location: eastern_ridge_road
+    characters: [wren, ash_drake]
+    pose: {wren: ducking low under the drake's lunge and driving the sword up into its throat, ash_drake: 'lunging down at her from a rock, jaws open'}
+    blocking: the drake lunges from a rock above on the right; the little girl ducks under it on the left
+    shot: low shot from the stony track
+    foreground: the little girl's two fists and the sword thrusting upward
+    beat: impact
+    react: [loose stones and grit thrown out from under her boots, gorse flattened round them]
+    fx: [{power: wren, from: her chest, to: the blade, flow: strike, shape: ember lines up her arms and a thin bright line of ember along the edge of the blade}]
+    action: the drake lunges down off a rock with its jaws open; the little girl, in boy's clothes, ducks under it and drives the short sword straight up into its glowing throat; grit sprays from under her boots
+    lighting: night, moonlight and the flare of the drake's throat
+    text:
+      - {type: narration, text: "There was a drake on the ridge road. I killed it the first night."}
+  - id: p36
+    frame: inset
+    overlap: 0.15
+    location: eastern_ridge_road
+    characters: [wren]
+    props: [drake_heart]
+    shot: close shot of the heart in the little girl's hands
+    action: a drake's heart in the little girl's hands, its glow faint, only warming her fingers
+    lighting: night, a faint orange glow
+    text:
+      - {type: narration, text: "I took its heart, and it warmed my hands, and that was all."}
+  - id: p37
+    frame: bleed
+    scene_break: true
+    location: lantern_hill
+    characters: [rusk, wren, rusk_horse]
+    pose: {rusk: riding up onto the shelf, wren: 'riding behind him, staring', rusk_horse: walking}
+    extras: goats on the hillside above
+    shot: wide shot of the village from the end of the track, the riders small in the foreground on the left
+    action: the riders come up onto the grassy shelf where the village stands, alive, low turf-roofed stone houses with smoke rising from the chimneys and faded red and white paper lanterns over every door; goats on the hillside above; a stream running past in its stone channel
+    lighting: bright mountain daylight
+    text:
+      - {type: narration, text: "Then we rode on to Lantern Hill."}
+      - {type: narration, text: "It was there. I'd only ever seen it burned."}
+  - id: p38
+    frame: full
+    location: lantern_hill
+    characters: [headwoman]
+    extras: three or four borderfolk villagers standing in two doorways behind her, watching carefully
+    pose: {headwoman: 'standing upright in front of her door, arms folded, guarded'}
+    shot: one single medium shot of the headwoman in front of her house, villagers in the doorways behind her
+    action: small, dark-haired villagers stand in their doorways watching the strangers with a careful, closed politeness; the headwoman stands at the front, upright and guarded
+    lighting: bright daylight
+    text:
+      - {type: narration, text: "They looked at Master Rusk's sword and my lowland coat the way you'd look at weather coming."}
+  - id: p39
+    frame: full
+    location: lantern_hill
+    characters: [wren, headwoman]
+    pose: {wren: 'standing in front of the headwoman, cap in hand', headwoman: 'listening, arms folded'}
+    blocking: the little girl in boy's clothes on the left, cap in her hands; the headwoman on the right
+    shot: medium shot
+    action: the little girl in her boy's clothes speaks to the headwoman, cap in her hands; the headwoman listens with her arms folded
+    lighting: daylight
+    text:
+      - {type: speech, speaker: wren, text: "My mistress at Ashgrove wants a wet nurse. She's asking after women who've had babies this year.", at: [0.343, 0.054], to: [0.293, 0.225]}
+      - {type: narration, text: "It was a bad lie, and I knew it as I told it.", at: [0.564, 0.344]}
+  - id: p40
+    frame: tall
+    location: borderfolk_house
+    characters: [borderfolk_mother, wren]
+    pose: {borderfolk_mother: lifting a baby out of a basket, wren: leaning in to look}
+    extras: a plump baby girl with a fuzz of black hair in her mother's arms
+    shot: medium shot by the hearth
+    action: a young borderfolk mother lifts her sleepy baby girl out of a basket by the fire; the little girl leans in close to look
+    lighting: warm firelight inside the house
+    text:
+      - {type: narration, text: "There'd been three babies born at Lantern Hill since the winter. Two boys and a girl."}
+  - id: p41
+    frame: inset
+    overlap: 0.15
+    location: borderfolk_house
+    characters: []
+    style_ref: panels/07-p51.png
+    extras: a round, placid borderfolk baby with a fuzz of black hair, just woken, looking up
+    shot: extreme close-up of the baby's face
+    action: a round, placid baby's face with a fuzz of black hair, blinking up with dark-brown eyes
+    lighting: warm firelight
+    text:
+      - {type: narration, text: "Her eyes were dark brown."}
+  - id: p42
+    frame: full
+    location: lantern_hill
+    characters: [wren, headwoman]
+    pose: {wren: 'looking up at the headwoman, urgent', headwoman: 'face closing, chin lifting'}
+    blocking: the little girl on the left; the headwoman on the right
+    shot: medium close shot
+    action: outside again, the little girl asks again, too eagerly; the headwoman's face closes like a door
+    lighting: daylight
+    text:
+      - {type: speech, speaker: wren, text: "There's no other girl? Born this year? With pale eyes?", at: [0.33, 0.603], to: [0.357, 0.494]}
+      - {type: speech, speaker: headwoman, text: "There are no babies like that here.", at: [0.695, 0.771], to: [0.697, 0.654]}
+  - id: p43
+    frame: full
+    location: lantern_hill
+    characters: [hen_woman, rusk, wren, rusk_horse]
+    pose: {hen_woman: holding out a tin cup of water, rusk: standing by the well holding the horse, wren: taking the cup, rusk_horse: drinking from a bucket}
+    extras: a few brown hens pecking round her feet
+    blocking: the woman on the left by the well, handing over the cup; the little girl in the middle taking it; the old knight on the right with the horse drinking
+    shot: medium-wide shot at the well by the last house
+    action: at the last house a broad, sun-browned older woman with grain scattered round her feet hands a cup of water to the little girl; the old knight's horse drinks from the bucket at the well
+    lighting: warm afternoon light
+    text:
+      - {type: narration, text: "At the last house, a woman was scattering grain for her hens. She gave us water without being asked."}
+      - {type: speech, speaker: rusk, text: "You've no little ones yourself?", to: [0.62, 0.12], at: [0.598, 0.665]}
+  - id: p44
+    frame: full
+    location: lantern_hill
+    characters: [hen_woman]
+    pose: {hen_woman: 'drying the tin cup on her apron, smiling without much in it'}
+    shot: medium close shot of the woman
+    action: the woman dries the cup on her apron with a kind, tired smile that has not much in it
+    lighting: warm afternoon light
+    text:
+      - {type: speech, speaker: hen_woman, text: "None. The Dawn never sent us one. We'd have liked a daughter.", to: [0.409, 0.256]}
+      - {type: speech, speaker: hen_woman, text: "Safe road, sir.", to: [0.404, 0.269]}
+  - id: p45
+    frame: inset
+    overlap: 0.15
+    location: lantern_hill
+    characters: [wren]
+    shot: close shot of the little girl looking back over her shoulder at the village
+    action: the little girl looks back over her shoulder at the headwoman's house, frowning, thinking hard
+    lighting: afternoon light
+    text:
+      - {type: narration, text: "I didn't think anything of it. I was thinking about the headwoman's face."}
+  - id: p46
+    frame: wide
+    scene_break: true
+    location: eastern_ridge_road
+    characters: [rusk, wren, rusk_horse]
+    pose: {rusk: 'riding, looking straight ahead, grim', wren: riding behind him, rusk_horse: walking down the track}
+    shot: wide side-on shot along the ridge track
+    action: the old knight and the little girl ride down the stony ridge track on the grey, the village small behind them on its shelf
+    lighting: late afternoon
+    text:
+      - {type: speech, speaker: rusk, text: "She thought we were Church. Didn't you see it? The minute you said 'pale eyes'.", at: [0.549, -0.38], to: [0.522, 0.014]}
+    focus: [0.5, 0]
+  - id: p47
+    frame: full
+    location: eastern_ridge_road
+    characters: [rusk]
+    pose: {rusk: 'riding, eyes on the track ahead'}
+    shot: medium close shot of the old knight riding
+    action: the old knight rides with his eyes on the track ahead, his face heavy with something old
+    lighting: late afternoon
+    text:
+      - {type: speech, speaker: rusk, text: "The Church sends men out to the border villages, every few years. Looking for children that are... touched. The ones with the eyes.", at: [0.683, 0.429], to: [0.586, 0.248]}
+      - {type: speech, speaker: rusk, text: "They take them away to be raised in the Light.", at: [0.341, 0.719], to: [0.375, 0.608]}
+  - id: p48
+    frame: full
+    location: eastern_ridge_road
+    characters: [rusk, wren]
+    pose: {rusk: 'riding, glancing back over his shoulder at her', wren: 'riding behind him, staring at nothing'}
+    shot: close shot of the two of them on the horse
+    action: the old knight glances back over his shoulder; behind him the little girl stares at nothing, very pale
+    lighting: late afternoon
+    text:
+      - {type: speech, speaker: rusk, text: "I was a knight thirty years, my lady. I never once saw one of those children again.", to: [0.68, 0.15], at: [0.684, 0.461]}
+      - {type: speech, speaker: rusk, text: "So if there was a child like that, in a place like that, the last thing anybody would do is show it to a stranger.", to: [0.683, 0.208], at: [0.531, 0.972]}
+  - id: p49
+    frame: wide
+    scene_break: true
+    location: ridge_village
+    characters: [rusk, wren]
+    pose: {rusk: standing back with the horse, wren: 'standing at a doorway, cap in hand'}
+    extras: a borderfolk woman closing her door in the little girl's face
+    shot: wide shot of the hamlet on the slope
+    action: in a tiny hamlet on a slope the little girl stands at a doorway with her cap in her hand while the woman inside shuts the door on her; the old knight waits back on the path with the horse
+    lighting: grey overcast daylight
+    text:
+      - {type: narration, text: "We rode the ridge for two more days. I told him the drake had a mate. It was the first lie I'd ever told him."}
+      - {type: narration, text: "He knew it, and said 'Right', and rode where I pointed.", at: [0.408, 0.524], wrap: 0.359}
+      - {type: narration, text: "Five villages. Everywhere, doors that closed when I said the wrong word.", at: [0.697, 1.02]}
+  - id: p50
+    frame: tall
+    location: village_loft
+    characters: [wren]
+    pose: {wren: 'climbing up through the hole in the loft floor at the top of the ladder, staring'}
+    extras: a small wooden cradle in the straw under the eaves
+    shot: medium shot from inside the dim loft as the little girl's head and shoulders come up through the floor
+    action: the little girl climbs up through the square hole in the floor of a dim hayloft and stops dead, staring at a small wooden cradle in the straw under the eaves
+    lighting: dim, thin light through gaps in the eaves
+    text:
+      - {type: narration, text: "In the fourth village, I heard a baby crying in a loft, above a house where the woman swore there was no baby."}
+  - id: p51
+    frame: inset
+    overlap: 0.15
+    location: village_loft
+    characters: []
+    extras: a pale-skinned, black-haired baby lying in a cradle, looking up with very pale, ice-coloured eyes
+    shot: extreme close-up of the baby in the cradle, looking up
+    action: a pale-skinned baby with black hair looks straight up out of the cradle with eyes the colour of new ice
+    lighting: dim, a slant of light across the baby's face
+    text:
+      - {type: narration, text: "My heart stopped."}
+  - id: p52
+    frame: full
+    location: village_loft
+    characters: [wren, loft_mother]
+    pose: {wren: backing away from the cradle with both hands raised, loft_mother: 'coming up the ladder behind her with a hay-fork, white-faced'}
+    extras: the cradle in the straw between them
+    blocking: the little girl on the left backing away from the cradle with her hands up; the woman on the right, up through the hole in the floor, holding a hay-fork
+    shot: medium shot in the loft
+    action: the little girl backs away from the cradle with both hands raised; a borderfolk woman has come up the ladder behind her, white with fear, holding a hay-fork
+    lighting: dim loft light
+    text:
+      - {type: narration, text: "Then I saw it was a boy. A year old, at least. Not her."}
+  - id: p53
+    frame: full
+    location: eastern_ridge_road
+    characters: [wren]
+    pose: {wren: 'lying on her back in the bracken, one hand flat on her chest, eyes open'}
+    shot: high shot looking down on the little girl lying in the bracken at night
+    fx: [{power: wren, from: under her hand on her chest, flow: hold, shape: the faintest ember glow showing between her fingers}]
+    action: the little girl lies awake on her back in the bracken under the stars with one hand flat on her chest, the faintest ember glow between her fingers, reaching out for something
+    lighting: night, starlight
+    text:
+      - {type: narration, text: "I lay awake every night with my hand on my chest and reached out for anything that felt the way Rook had felt to me."}
+      - {type: narration, text: "There was nothing. Or there was something, and it was too small. A spark in a cradle somewhere, among a hundred hearth-fires."}
+      - {type: narration, text: "I didn't know which. I still don't."}
+  - id: p54
+    frame: bleed
+    scene_break: true
+    location: ridge_overlook
+    characters: [rusk, wren, rusk_horse]
+    facing: {rusk: back, wren: back}
+    pose: {rusk: 'sitting on the grey horse, seen from behind', wren: 'sitting behind him, seen from behind', rusk_horse: standing still on the crest}
+    shot: very wide shot from behind the riders, small at the bottom of the frame, looking out east over the borderland
+    action: the old knight and the little girl sit on the grey horse at the top of the ridge, small and seen from behind; below them ridge after ridge fades into blue haze, with dozens of thin threads of grey smoke rising from tiny villages, and on the far horizon the long black line of the Cinderlands glows dull orange
+    lighting: dusk, blue haze and a faint orange glow on the horizon
+    text:
+      - {type: narration, text: "On the last evening, we stopped at the top of the ridge."}
+      - {type: narration, text: "Dozens of villages. More than I'd counted. More than I could have searched in a year."}
+  - id: p55
+    frame: full
+    location: ridge_overlook
+    characters: [rusk, wren]
+    pose: {rusk: 'sitting the horse, looking out, not at her', wren: 'sitting behind him, looking out'}
+    shot: close shot of the two of them in profile on the horse
+    action: the old knight and the little girl sit the horse in profile against the dusk sky, both looking out east; he does not turn his head
+    lighting: dusk
+    text:
+      - {type: speech, speaker: rusk, text: "Who is she?", to: [0.6, 0.1]}
+      - {type: speech, speaker: wren, text: "Somebody I owe.", to: [0.244, 0.266], at: [0.277, 0.423]}
+  - id: p56
+    frame: full
+    location: ridge_overlook
+    characters: [wren]
+    pose: {wren: 'looking out over the valleys, cap in her hands'}
+    shot: close shot of the little girl's face in profile
+    action: the little girl's face in profile in the dusk, looking out, very still, the far orange glow in her eyes
+    lighting: dusk
+    text:
+      - {type: narration, text: "I'd found her once by accident, because everything else had burned."}
+      - {type: narration, text: "If I did everything right this time, nothing would burn. There'd be no ash for her to stand in."}
+  - id: p57
+    frame: inset
+    overlap: 0.15
+    gap: pause
+    location: ridge_overlook
+    characters: [wren]
+    shot: extreme close-up of the little girl's eyes
+    action: the little girl's eyes, wet, catching the last light
+    lighting: last dusk light
+    text:
+      - {type: narration, text: "And it meant I'd never find her at all."}
+  - id: p58
+    frame: bleed
+    location: ridge_overlook
+    characters: []
+    shot: very wide shot of the dark ridges below
+    action: night falling over the borderland; along the dark ridges below, tiny points of red and white light come out one by one over the doors of the villages, as far as the eye can see, under the first stars
+    lighting: deep blue dusk, tiny red and white lantern lights
+    text:
+      - {type: narration, text: "The lanterns came out, one by one, over the doors of the villages below,"}
+      - {type: narration, text: "little points of red and white along the ridges, as far as I could see."}
+  - id: p59
+    frame: full
+    location: ridge_overlook
+    characters: [rusk, wren, rusk_horse]
+    pose: {rusk: 'turning the horse''s head toward home, looking back at her gently', wren: 'sitting behind him, head bowed', rusk_horse: turning}
+    shot: medium shot
+    action: the old knight turns the grey horse's head for home and looks back gently at the little girl behind him; she bows her head
+    lighting: dusk turning to night
+    text:
+      - {type: speech, speaker: rusk, text: "Come on, my lady. It's a long way home.", to: [0.577, 0.064], at: [0.67, -0.031]}
+  - id: p60
+    frame: wide
+    gap: pause
+    location: eastern_ridge_road
+    characters: [rusk, wren, rusk_horse]
+    pose: {rusk: riding, wren: riding behind him, rusk_horse: walking west}
+    shot: very wide shot, the riders tiny on the dark ridge track
+    action: the grey horse carries its two riders away west along the dark ridge track, tiny under a huge sky full of stars, the lantern-lit ridges behind them
+    lighting: night, starlight
+    text:
+      - {type: narration, text: "I went home. I didn't find her."}
+  - id: p61
+    scene_break: true
+    location: nursery
+    characters: [maribel, wren]
+    props: [small_bed]
+    pose: {maribel: 'sitting up in bed, awake, looking at her', wren: 'climbing in over the windowsill, the flat cap in her hand'}
+    blocking: the little girl climbing in at the window on the left; the older girl sitting up in bed on the right
+    shot: medium-wide shot of the moonlit nursery
+    action: the little girl, in her stable-boy clothes, climbs in over the nursery windowsill with her cap in her hand; her older sister is sitting up in bed, awake, looking at her
+    lighting: night, moonlight through the window
+    text:
+      - {type: narration, text: "Maribel was awake when I climbed in through the nursery window, six nights after I'd gone."}
+      - {type: speech, text: "Mother came.", speaker: maribel}
+    frame: full
+  - id: p62
+    location: nursery
+    characters: [maribel]
+    props: [small_bed]
+    pose: {maribel: 'lying back, the quilt pulled up to her chin, looking at the ceiling'}
+    shot: medium close shot of the older girl in bed
+    action: the older girl lies back with the quilt pulled up to her chin, talking to the ceiling
+    lighting: night, moonlight
+    text:
+      - {type: speech, text: "Every night. I told her you were asleep. I told her it was catching.", speaker: maribel}
+      - {type: speech, text: "Every night she stood in the door with her candle, and I stood in front of it.", speaker: maribel}
+    frame: full
+  - id: p63
+    frame: tall
+    location: nursery
+    characters: [maribel, lady_isolde]
+    pose: {maribel: 'standing barefoot in the half-open doorway, one hand flat on the door, blocking it', lady_isolde: 'standing in the dark corridor holding a candle, looking past the girl into the room'}
+    blocking: the older girl in the doorway in the foreground, her back half to us; the lady beyond her in the dark corridor with the candle
+    shot: medium shot from inside the dark nursery toward the half-open door
+    action: 'seen from inside the dark room: the older girl stands barefoot in the half-open doorway with one hand flat on the door, blocking it; beyond her in the dark corridor the lady holds a candle and looks past her into the room'
+    lighting: night, the lady's candle in the corridor
+    text:
+      - {type: narration, text: "The fifth night she didn't go away."}
+  - id: p64
+    frame: inset
+    overlap: 0.15
+    location: nursery
+    characters: [lady_isolde]
+    shot: close-up of the lady's face in candlelight
+    pose: {lady_isolde: 'eyes lowered, very still'}
+    action: the lady's face lit by the candle, eyes lowered, very still, full of sorrow
+    lighting: night, candlelight from below
+    text:
+      - {type: speech, text: "When she was born, the midwife put her in my arms and told me there'd be no more.", speaker: lady_isolde}
+      - {type: speech, text: "I held her and thought: then you'll have to be enough.", speaker: lady_isolde}
+  - id: p65
+    location: nursery
+    characters: [lady_isolde, maribel]
+    pose: {lady_isolde: 'the candle lowered, looking at the floor', maribel: 'in the doorway, listening, her hand still on the door'}
+    blocking: the lady on the left in the corridor; the older girl on the right in the doorway
+    shot: medium shot from the corridor side
+    action: in the dark corridor the lady has lowered her candle and looks at the floor; the older girl listens in the doorway, her hand still on the door
+    lighting: night, candlelight
+    text:
+      - {type: speech, text: "And then the stone said she wasn't.", speaker: lady_isolde}
+    frame: full
+  - id: p66
+    frame: inset
+    overlap: 0.15
+    location: nursery
+    characters: [lady_isolde]
+    shot: close shot of the lady turning away down the corridor
+    pose: {lady_isolde: 'turning away, the candle in her hand'}
+    action: the lady turns away down the dark corridor with her candle, her face in profile
+    lighting: night, candlelight
+    text:
+      - {type: speech, text: "I can't give her a future, Maribel. All I can give her is the manners for whatever future they give her.", speaker: lady_isolde}
+  - id: p67
+    location: nursery
+    characters: [wren, maribel]
+    props: [small_bed]
+    pose: {wren: 'lying awake on her back, eyes open', maribel: 'turned on her side away, face in the pillow'}
+    blocking: both girls in the one bed; the little girl awake on the left; the older girl turned away on the right
+    shot: high shot looking down on the bed
+    action: the little girl lies awake on her back in the dark, eyes open; her older sister has turned her face into the pillow
+    lighting: night, faint moonlight
+    text:
+      - {type: speech, text: "Then she went back to bed. She never opened the door.", speaker: maribel}
+      - {type: narration, text: "I lay awake for a long time after Maribel fell asleep, with her cold feet on my shins."}
+    frame: full
+  - id: p68
+    frame: tall
+    gap: pause
+    location: nursery
+    characters: []
+    style_ref: panels/05-p44.png
+    props: [small_bed]
+    shot: from beside the bed toward the closed nursery door
+    action: the closed nursery door in the dark, seen from beside the bed; a thin line of faint light under it
+    lighting: night, a faint line of light under the door
+    text:
+      - {type: narration, text: "I'd been six days on the ridges looking for my daughter."}
+      - {type: narration, text: "And all that time my mother had been standing at a door, a few feet from an empty bed, not opening it."}
+      - {type: narration, text: "That was the year I learned that knowing the future isn't the same as knowing where to stand in it."}
