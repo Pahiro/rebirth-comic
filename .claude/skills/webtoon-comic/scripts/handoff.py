@@ -219,7 +219,7 @@ def cmd_panels(a, comic):
         pairs = [(comic / x, Path(x).name) for x in refs]
         prompt = j["prompt"]
         last = made_here(led, j["out"])
-        if a.change and last and (comic / j["out"]).exists():
+        if a.change and last and (comic / j["out"]).exists() and not a.fresh:
             pairs.append((comic / j["out"], f"{pid}.{last}.png"))
             prompt += (f" The attached {pid}.{last}.png is your previous attempt at this panel: keep what is "
                        f"right in it and change this: {a.change}")
@@ -331,6 +331,8 @@ def main():
     ap.add_argument("--only")
     ap.add_argument("--image", action="append", help="sheets: just this sheet image (repeatable)")
     ap.add_argument("--note", help="sheets: extra instruction appended to every sheet prompt")
+    ap.add_argument("--fresh", action="store_true",
+                    help="panels: don't attach the previous attempt (it anchors composition and mistakes); --change goes in as a plain instruction")
     ap.add_argument("--change", help="what must differ from the previous attempt (attached if the generator made it)")
     ap.add_argument("--remote")
     ap.add_argument("--dry-run", action="store_true")

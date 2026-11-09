@@ -62,7 +62,7 @@ Scripts are in this skill's `scripts/` directory; run them with `python3` (they 
    - **Move rejected sheets with plain `mv`, then check with `ls`.** `git mv -k` silently skips untracked files, which left a rejected sheet in place to be attached as "your earlier sheet" to its own redo.
    - **Check every view of a location sheet for mirroring**, approved or not: swapped walls (door and fireplace changing sides) or pews facing the wrong way. The sheet layout no longer asks for a reverse angle for this reason. A mirrored approved sheet also poisons every later version chained to it.
    - **Run `check_script.py --write` after a sheet is requested or rejected**, so `refsheets.yaml` records the version. Otherwise an edit to that look reuses the old image file as if it were current. Move a rejected sheet into `refsheets/rejected/` before requesting its replacement.
-   - **`--change` attaches the previous attempt**, which anchors its composition. Use it to fix a detail, not to re-stage a shot: for a new camera or blocking use `--note`, and withdraw a stale request with `handoff.py COMIC PART cancel --only r-NNNN`.
+   - **`--change` attaches the previous attempt**, which anchors its composition. Use it to fix a detail, not to re-stage a shot or fix anatomy (rebirth 6/p70: three redos came back as the same broken arms). `--fresh` sends the change as a plain instruction without the old picture; the editor's redo dialog does that unless "Start from the previous attempt" is ticked: for a new camera or blocking use `--note`, and withdraw a stale request with `handoff.py COMIC PART cancel --only r-NNNN`.
 
 ## Workflow
 

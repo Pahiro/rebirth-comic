@@ -586,19 +586,25 @@ function askRedo(kind, target, entry) {
   const made = entry.instinct;
   const ta = h('textarea', { rows: 4, placeholder: made ? 'e.g. her dress needs short puffed sleeves; the platform must be above head height' : 'optional: anything to be sure of' });
   const unsaved = kind === 'panel' && isDirty();
+  const keep = h('input', { type: 'checkbox' });
+  const keepRow = made && kind === 'panel' ? h('label', { class: 'check', style: 'display:block;margin:6px 0' }, keep,
+    ' Start from the previous attempt',
+    h('div', { class: 'muted', style: 'font-size:12px;margin-left:22px' },
+      'Only for a small fix (a colour, a missing prop). Instinct copies the old picture closely, mistakes included. Leave it off to redraw from scratch with your note.')) : null;
   openModal(
     h('h2', {}, `${made ? 'Redraw' : 'Request'} ${kind === 'panel' ? `panel ${target}` : target.split('/').pop()}`),
-    h('p', { class: 'muted' }, made
-      ? 'Instinct gets its previous attempt attached, plus what to change.'
+    h('p', { class: 'muted' }, made && kind === 'panel'
+      ? 'Instinct redraws from the prompt and reference sheets, with your note as an instruction.'
+      : made ? 'Instinct gets its previous attempt attached, plus what to change.'
       : kind === 'panel' ? 'Instinct gets the prompt and the reference sheets it drew.' : 'Instinct draws this sheet from its own original chapter art.'),
     unsaved ? h('p', { class: 'notes' }, 'This panel has unsaved changes: they will be saved first so the prompt includes them.') : null,
-    ta,
+    ta, keepRow,
     h('div', { class: 'btns' }, h('button', { onclick: closeModal }, 'Cancel'),
       h('button', { class: 'primary', onclick: async () => {
         if (unsaved) await save();
         closeModal();
         try {
-          const job = await api('/api/request', { part: S.part, kind, target, change: ta.value });
+          const job = await api('/api/request', { part: S.part, kind, target, change: ta.value, keep_prev: keep.checked });
           if (kind === 'panel') await api(`/api/status/${S.part}/${S.cur}`, { state: 'redo', note: ta.value });
           trackJob(job);
         } catch (e) { toast(e.message, 5000); }

@@ -476,6 +476,8 @@ def make_request():
         title = f"{'Redo' if change else 'Request'} panel {b['target']}"
     if change:
         args += ["--change", change]
+    if b["kind"] == "panel" and not b.get("keep_prev"):
+        args += ["--fresh"]   # the previous attempt anchors its own mistakes (rebirth 6/p70, p102)
     return jsonify(public(enqueue(title, args)))
 
 
