@@ -1,5 +1,5 @@
 {
- "next": 871,
+ "next": 872,
  "requests": {
   "r-0001": {
    "kind": "sheet",
@@ -7010,19 +7010,37 @@
    "kind": "panel",
    "key": "p28",
    "target": "panels/06-p28.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0868_p28.png",
+   "fresh": true,
+   "bytes": 2858080
   },
   "r-0869": {
    "kind": "panel",
    "key": "p30",
    "target": "panels/06-p30.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0869_p30.png",
+   "fresh": true,
+   "bytes": 2927378
   },
   "r-0870": {
    "kind": "panel",
    "key": "p31",
    "target": "panels/06-p31.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-0870_p31.png",
+   "fresh": true,
+   "bytes": 2934627
+  },
+  "r-0871": {
+   "kind": "panel",
+   "key": "p15",
+   "target": "panels/06-p15.png",
+   "state": "received",
+   "file": "r-0871_p15.png",
+   "fresh": true,
+   "bytes": 2848554
   }
  }
 }

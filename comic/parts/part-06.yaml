@@ -176,9 +176,8 @@ panels:
       - {type: speech, text: "And if you're not back by first light, I come in after you, and then you'll have me to look after as well.", speaker: rusk, at: [0.506, 0.863], to: [0.504, 0.64]}
     frame: full
   - id: p15
-    frame: inset
+    frame: wide
     overlap: 0.15
-    gap: pause
     location: greywood
     characters: [rusk]
     shot: close shot of the old knight from the side, holding the bridle
@@ -186,7 +185,10 @@ panels:
     action: the old knight stands at his horse's head, gruff, looking away into the dark trees
     lighting: night, lantern light
     text:
-      - {type: speech, text: "I'll hold the horses.", speaker: rusk, at: [0.8, 0.511], to: [0.745, 0.395]}
+      - {type: speech, text: "I'll hold the horses.", speaker: rusk, at: [0.704, 0.737], to: [0.695, 0.509]}
+    ratio: 0.65
+    focus: [0.5, 0]
+    gap: pause
   - id: p16
     frame: tall
     scene_break: true
@@ -363,7 +365,7 @@ panels:
     lighting: the first grey of dawn, the lantern's yellow light
     text:
       - {type: narration, text: "He came for me."}
-      - {type: shout, text: "MY LADY!", speaker: rusk}
+      - {type: shout, text: "MY LADY!", speaker: rusk, at: [0.619, 0.349], to: [0.506, 0.233]}
   - id: p30
     frame: full
     location: greywood
@@ -767,9 +769,9 @@ panels:
     action: in the morning, three hunters lead a mule cart down a woodland track, a whole dead grey drake lashed across the cart, its chest unopened
     lighting: hazy morning light
     text:
-      - {type: narration, text: "I didn't stop. Some nights I left them for the hunters, and some nights I didn't."}
-      - {type: narration, text: "I couldn't always have told you why."}
-      - {type: narration, text: "The ones I left went to the Church buyer in Wendle, and into the Church's elixirs. I tried not to think about that either."}
+      - {type: narration, text: "I didn't stop. Some nights I left them for the hunters, and some nights I didn't.", at: [0.278, -0.105]}
+      - {type: narration, text: "I couldn't always have told you why.", at: [0.215, 0.729]}
+      - {type: narration, text: "The ones I left went to the Church buyer in Wendle, and into the Church's elixirs. I tried not to think about that either.", at: [0.656, 1.087]}
   - id: p63
     frame: full
     scene_break: true
