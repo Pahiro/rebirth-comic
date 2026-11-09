@@ -29,8 +29,8 @@ panels:
     action: the nurse peers in round the door holding up a candle; in the bed the older girl lies with her eyes shut and her arm curled round a doll tucked under the quilt with only its dark hair showing on the pillow, so that it looks like two sleeping girls
     lighting: night, the nurse's candle
     text:
-      - {type: narration, text: "So that if Nurse looked in, she'd see two sleeping girls.", at: [0.255, 0.593], wrap: 0.52}
       - {type: narration, text: "When I went out at night, she'd tuck my old doll under the quilt with just its hair showing, and curl her arm round it,", at: [0.394, 0.027], wrap: 0.701}
+      - {type: narration, text: "so that if Nurse looked in, she'd see two sleeping girls.", at: [0.255, 0.593], wrap: 0.52}
   - id: p03
     frame: full
     location: great_hall
@@ -291,7 +291,7 @@ panels:
     action: the older girl has climbed onto the bed and holds the little girl hard with her chin on the top of her head and her eyes shut; the little girl cries into her pinafore
     lighting: grey daylight
     text:
-      - {type: speech, speaker: maribel, text: "You did blink.", to: [0.672, 0.073]}
+      - {type: speech, speaker: maribel, text: "So you do blink.", to: [0.672, 0.073]}
       - {type: speech, speaker: wren, text: "I know.", at: [0.158, 0.214], to: [0.248, 0.274]}
   - id: p25
     frame: full
@@ -303,7 +303,7 @@ panels:
     action: the older girl speaks into the little girl's hair, holding on tighter; the little girl's red eyes are open, listening
     lighting: grey daylight
     text:
-      - {type: speech, speaker: maribel, text: "You just do it later than everybody else.", to: [0.45, 0.15]}
+      - {type: speech, speaker: maribel, text: "Just later than the rest of us.", to: [0.45, 0.15]}
       - {type: speech, speaker: maribel, text: "Don't look at things like Father does. Not ever. Promise me.", to: [0.447, 0.05], at: [0.304, 0.574]}
       - {type: speech, speaker: wren, text: "I promise.", to: [0.6, 0.3], pos: below}
   - id: p26
