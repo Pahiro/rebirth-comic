@@ -29,7 +29,7 @@ panels:
     action: the nurse kneels and unpicks the hem of the girl's skirt to let it down, frowning and grumbling; the girl stands on the stool looking patient
     lighting: soft morning light
     text:
-      - {type: narration, text: "Nurse let my hems down in the spring and again before midsummer, and complained both times."}
+      - {type: narration, text: "Nurse let my hems down in the spring and again before midsummer, and complained both times.", at: [1.017, 0.109]}
   - id: p03
     frame: wide
     location: orchard
@@ -40,7 +40,7 @@ panels:
     action: the girl stands at the orchard wall and looks over it easily without standing on anything; a flat stepping stone lies unused in the grass at her feet
     lighting: bright spring afternoon, blossom on the apple trees
     text:
-      - {type: narration, text: "My wrists came out of my sleeves. I could see over the orchard wall without standing on the stone."}
+      - {type: narration, text: "My wrists came out of my sleeves. I could see over the orchard wall without standing on the stone.", at: [0.223, 0.555], wrap: 0.33}
   - id: p04
     frame: inset
     location: orchard
@@ -50,7 +50,7 @@ panels:
     action: close on the girl's thoughtful face as she looks down, a petal drifting past
     lighting: soft spring light
     text:
-      - {type: narration, text: "Whether it was the hearts or only time, I never knew, and there was nobody I could ask."}
+      - {type: narration, text: "Whether it was the hearts or only time, I never knew, and there was nobody I could ask.", at: [-0.041, 0.973]}
   - id: p05
     frame: full
     scene_break: true
@@ -84,7 +84,7 @@ panels:
     action: the mother speaks quietly over the girl's head, worried
     lighting: grey morning light
     text:
-      - {type: speech, speaker: lady_isolde, text: "You've grown."}
+      - {type: speech, speaker: lady_isolde, text: "You've grown.", to: [0.51, 0.172], at: [1.059, 0.074]}
       - {type: narration, text: "As if it were one more thing to worry about.", at: [0.376, 0.918]}
   - id: p08
     frame: inset
@@ -120,7 +120,7 @@ panels:
     lighting: summer morning light through the tall windows
     text:
       - {type: narration, text: "My father read it at breakfast, twice."}
-      - {type: speech, speaker: lord_edric, text: "We go to court for the season."}
+      - {type: speech, speaker: lord_edric, text: "We go to court for the season.", at: [0.252, 0.208], to: [0.405, 0.392]}
   - id: p11
     frame: inset
     location: great_hall
@@ -154,9 +154,9 @@ panels:
     action: the older girl looks steadily at her father; he reaches for his cup and does not quite meet her eyes
     lighting: summer morning light
     text:
-      - {type: speech, speaker: maribel, text: "Duke Merrow."}
-      - {type: speech, speaker: lord_edric, text: "He'll be there. So will half the kingdom."}
-      - {type: speech, speaker: lord_edric, text: "We leave in a fortnight."}
+      - {type: speech, speaker: maribel, text: "Duke Merrow.", at: [1.158, 0.24]}
+      - {type: speech, speaker: lord_edric, text: "We leave in a fortnight.", at: [-0.19, 0.904], to: [0.25, 0.406]}
+      - {type: speech, speaker: lord_edric, text: "He'll be there. So will half the kingdom.", at: [-0.148, 0.556], to: [0.179, 0.392]}
   - id: p14
     frame: bleed
     scene_break: true
@@ -180,8 +180,8 @@ panels:
     action: inside the swaying carriage the mother lectures her two daughters, who sit opposite her
     lighting: dusty summer light through the small window
     text:
-      - {type: narration, text: "Forms of address. Which duke outranked which. The four curtsies, and which one you gave to a knight of the King's household."}
-      - {type: narration, text: "How to hold a fan, and how not to. What a lady said when she was asked her Grade, which was nothing, with a smile."}
+      - {type: narration, text: "Forms of address. Which duke outranked which. The nine curtsies, and which one you gave to a knight of the King's household.", at: [0.481, 0.02], wrap: 0.95}
+      - {type: narration, text: "How to hold a fan, and how not to. What a lady said when she was asked her Grade, which was nothing, with a smile.", at: [0.476, 0.839], wrap: 0.474}
   - id: p16
     frame: wide
     location: country_road
@@ -193,7 +193,9 @@ panels:
     action: at a roadside halt the two girls practise curtsies on the grassy verge while their mother watches critically; the carriage waits behind
     lighting: hot summer afternoon
     text:
-      - {type: speech, speaker: lady_isolde, text: "Again."}
+      - {type: speech, speaker: lady_isolde, text: "Again.", at: [0.344, 0.101], to: [0.213, 0.148]}
+    focus: [0.5, 0]
+    ratio: 0.5
   - id: p17
     frame: inset
     location: country_road
@@ -224,8 +226,8 @@ panels:
     action: the younger girl watches her mother across the carriage, understanding something
     lighting: summer light through the window
     text:
-      - {type: narration, text: "I bore it because I understood it now, in a way I hadn't at six."}
-      - {type: narration, text: "My mother couldn't give us swords."}
+      - {type: narration, text: "I bore it because I understood it now.", at: [0.492, 0.948]}
+      - {type: narration, text: "Once, it had only been the price of a sword.", at: [-0.031, 1.237]}
   - id: p20
     frame: tall
     location: country_road
@@ -235,8 +237,8 @@ panels:
     action: the younger girl sinks into a deep, flawless curtsy on the roadside grass
     lighting: low golden evening light
     text:
-      - {type: narration, text: "A Ninth Grade girl at court is a joke that walks into every room before she does."}
-      - {type: narration, text: "The only thing standing between her and the punchline is how well she curtsies."}
+      - {type: narration, text: "A Ninth Grade girl at court is a joke that walks into every room before she does.", at: [0.297, 0.021]}
+      - {type: narration, text: "The only thing standing between her and the punchline is how well she curtsies.", at: [0.678, 0.939]}
   - id: p21
     frame: inset
     location: country_road
@@ -259,8 +261,8 @@ panels:
     action: the old knight stands alone at the far end of the empty stable yard, looking west at the sunset
     lighting: sunset, long shadows, the lantern just lit
     text:
-      - {type: narration, text: "Master Rusk rode beside the carriage the whole way. The nearer we came to the capital, the quieter he got."}
-      - {type: narration, text: "On the sixth evening, I found him in the stable yard looking west at nothing."}
+      - {type: narration, text: "Master Rusk rode beside the carriage the whole way. The nearer we came to the capital, the quieter he got.", at: [0.376, -0.063], wrap: 0.674}
+      - {type: narration, text: "On the sixth evening, I found him in the stable yard looking west at nothing.", at: [0.685, 0.806]}
   - id: p23
     frame: half
     location: inn_yard
@@ -272,7 +274,7 @@ panels:
     action: the girl comes up beside the old knight at the wall; he does not turn
     lighting: sunset
     text:
-      - {type: speech, speaker: wren, text: "You've been there before."}
+      - {type: speech, speaker: wren, text: "You've been there before?", at: [0.002, 0.1], to: [0.332, 0.307]}
   - id: p24
     frame: tall
     location: inn_yard
@@ -282,8 +284,8 @@ panels:
     action: close on the old knight's weathered profile against the sunset, his eyes far away
     lighting: red-gold sunset light on one side of his face
     text:
-      - {type: speech, speaker: rusk, text: "Thirty years, on and off."}
-      - {type: speech, speaker: rusk, text: "They promise you things there, my lady. It's the promising they're best at."}
+      - {type: speech, speaker: rusk, text: "Thirty years, on and off.", to: [0.541, 0.342]}
+      - {type: speech, speaker: rusk, text: "They promise you things there, my lady. It's the promising they're best at.", to: [0.559, 0.344]}
   - id: p25
     frame: bleed
     scene_break: true
@@ -307,7 +309,7 @@ panels:
     action: through the carriage window, past the girl's shoulder, the round white platform at the top of a hundred steps stands in the middle of the great square, the single pillar on top
     lighting: bright summer afternoon
     text:
-      - {type: narration, text: "The Sun Altar stood in the great square, where it had always stood. A round white platform at the top of a hundred steps."}
+      - {type: narration, text: "The Sun Altar stood in the great square, where it had always stood. A round white platform.", at: [0.331, 0.033]}
   - id: p27
     frame: inset
     location: carriage
@@ -328,8 +330,8 @@ panels:
     action: the girl turns from the window to speak; her mother looks at her face and holds back her usual rebuke
     lighting: bright summer light
     text:
-      - {type: speech, speaker: wren, text: "I'd like to walk."}
-      - {type: narration, text: "For once she didn't say a lady doesn't. Maybe it was my face."}
+      - {type: speech, speaker: wren, text: "I'd like to walk.", at: [0.991, 0.08]}
+      - {type: narration, text: "For once she didn't say a lady doesn't. Maybe it was my face.", at: [-0.03, 0.744]}
   - id: p29
     frame: wide
     location: sun_altar
@@ -342,7 +344,7 @@ panels:
     lighting: bright summer afternoon
     text:
       - {type: narration, text: "Maribel got down with me without being asked."}
-      - {type: narration, text: "I walked across the square. I made myself go close enough to see the steps."}
+      - {type: narration, text: "I walked across the square. I made myself go close enough to see the steps.", at: [0.462, 1.091], wrap: 0.813}
   - id: p30
     frame: tall
     location: sun_altar
@@ -377,7 +379,7 @@ panels:
     action: the older sister looks at the younger one's pale face; the younger keeps her eyes ahead
     lighting: bright summer sun
     text:
-      - {type: speech, speaker: maribel, text: "You've gone white."}
+      - {type: speech, speaker: maribel, text: "You've gone white.", at: [0.442, -0.044], to: [0.357, 0.102]}
       - {type: speech, speaker: wren, text: "It's the sun."}
   - id: p33
     frame: inset
@@ -415,8 +417,8 @@ panels:
     action: over the girl's shoulder, close on a sheet of paper nailed to the gilded door, closely written in columns
     lighting: shadow of the doorway
     text:
-      - {type: narration, text: "The Crossing at Wyle. Raiders out of the south, three hundred, against the levy of the Southmarch."}
-      - {type: narration, text: "The crossing lost. Forty-one dead."}
+      - {type: narration, text: "The Crossing at Wyle. Raiders out of the south, three hundred, against the levy of the Southmarch.", at: [0.615, -0.066], wrap: 0.95}
+      - {type: narration, text: "The crossing lost. Forty-one dead.", at: [1.014, 0.789]}
   - id: p36
     frame: inset
     location: cathedral_steps
@@ -438,7 +440,7 @@ panels:
     lighting: hot hazy afternoon, the colours faded like an old memory
     style_ref: panels/05-p01.png
     text:
-      - {type: narration, text: "In the old life I'd been eighteen, a smith's son with a borrowed spear, standing in the river with the Southmarch levy."}
+      - {type: narration, text: "In the old life I'd been eighteen, a smith's son with a borrowed spear, standing in the river with the Southmarch levy.", at: [0.327, 0.005], wrap: 0.733}
       - {type: narration, text: "Everybody else had run. I hadn't known enough to run."}
   - id: p38
     frame: wide
@@ -450,8 +452,8 @@ panels:
     lighting: hot hazy afternoon, faded colours
     style_ref: panels/05-p01.png
     text:
-      - {type: narration, text: "I'd dragged a broken cart across the ford and held it there with eleven farm boys until the raiders gave up and went home."}
-      - {type: narration, text: "A mercenary captain called Gage had been watching from the ridge. That was how I'd come to the Iron Company, and everything after."}
+      - {type: narration, text: "I'd dragged a broken cart across the ford and held it there with eleven farm boys until the raiders gave up and went home.", at: [0.344, 0.023], wrap: 0.884}
+      - {type: narration, text: "A mercenary captain called Gage had been watching from the ridge. That was how I'd come to the Iron Company, and everything after.", at: [0.782, 0.716], wrap: 0.307}
   - id: p39
     frame: half
     location: cathedral_steps
@@ -715,7 +717,7 @@ panels:
     action: the girl sinks into a deep, flawless curtsy on the gold-veined marble floor
     lighting: warm gold candlelight
     text:
-      - {type: narration, text: "The third curtsy, the one for a knight of the King's household, low and slow and perfect. My mother's curtsy."}
+      - {type: narration, text: "The sixth curtsy, the one for a knight of the King's household, low and slow and perfect. My mother's curtsy."}
   - id: p62
     frame: inset
     location: hall_of_dawn
