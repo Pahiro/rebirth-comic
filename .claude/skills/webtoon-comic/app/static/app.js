@@ -77,8 +77,20 @@ function showTab(t) {
   $$('.tab').forEach(s => s.classList.toggle('on', s.id === `tab-${t}`));
 }
 
+async function drawPartCounts() {
+  try {
+    const ov = await api('/api/overview');
+    for (const o of $('#part').options) {
+      const c = ov[o.value] || {};
+      const bits = [c.new ? `${c.new} new` : '', c.waiting ? `${c.waiting} waiting` : '', c.failed ? `${c.failed} failed` : ''].filter(Boolean);
+      o.textContent = `Part ${o.value}${bits.length ? ' · ' + bits.join(', ') : ''}`;
+    }
+  } catch {}
+}
+
 async function load() {
   S.data = await api(`/api/state/${S.part}`);
+  drawPartCounts();
   for (const j of S.data.jobs) S.jobsSeen.set(j.id, j.state);
   drawPanelList(); drawSheets(); drawRequests();
   const pid = S.cur || S.data.panels[0]?.panel.id;
@@ -100,6 +112,7 @@ function panelEntry(pid) { return S.data.panels.find(p => p.panel.id === pid); }
 
 function stateDot(e) {
   if (e.request && e.request.state === 'requested') return h('span', { class: 'dot wait', title: 'waiting for Instinct' });
+  if (e.request && e.request.state === 'failed' && !e.review) return h('span', { class: 'dot failed', title: `request failed: ${e.request.reason || ''}` });
   if (e.review) return h('span', { class: 'dot review', title: 'new art: needs review' });
   if (e.status.state) return h('span', { class: `dot ${e.status.state}`, title: e.status.state });
   return null;
@@ -108,14 +121,25 @@ function stateDot(e) {
 function drawPanelList() {
   const list = $('#panel-list');
   list.replaceChildren();
-  const only = $('#only-review');
-  if (!only.dataset.wired) {
-    only.dataset.wired = 1;
-    try { only.checked = localStorage.getItem('onlyReview') === '1'; } catch {}
-    only.onchange = () => { try { localStorage.setItem('onlyReview', only.checked ? '1' : '0'); } catch {} drawPanelList(); };
+  const filt = $('#panel-filter');
+  if (!filt.dataset.wired) {
+    filt.dataset.wired = 1;
+    try { filt.value = localStorage.getItem('panelFilter') || 'all'; } catch {}
+    filt.onchange = () => { try { localStorage.setItem('panelFilter', filt.value); } catch {} drawPanelList(); };
   }
   const waiting = S.data.panels.filter(e => e.review).length;
-  $('#review-count').textContent = waiting ? `${waiting} to review` : 'all reviewed';
+  const FILTERS = {
+    all: () => true,
+    review: e => e.review,
+    new: e => e.new_alt,
+    waiting: e => e.request?.state === 'requested',
+    failed: e => e.request?.state === 'failed' && !e.review,
+  };
+  const counts = Object.fromEntries(Object.entries(FILTERS).map(([k, f]) => [k, S.data.panels.filter(f).length]));
+  for (const o of filt.options) o.textContent = o.textContent.replace(/ \(\d+\)$/, '') + (o.value === 'all' ? '' : ` (${counts[o.value]})`);
+  $('#review-count').textContent = [waiting ? `${waiting} to review` : 'all reviewed',
+    counts.new ? `${counts.new} new` : '', counts.waiting ? `${counts.waiting} waiting` : '',
+    counts.failed ? `${counts.failed} failed` : ''].filter(Boolean).join(' · ');
   const all = $('#approve-all');
   all.hidden = !waiting;
   all.onclick = async () => {
@@ -123,20 +147,24 @@ function drawPanelList() {
     if (!ids.length || !confirm(`Approve all ${ids.length} panels in part ${S.part} that need review?`)) return;
     try {
       await api(`/api/status-bulk/${S.part}`, { ids, state: 'approved' });
-      for (const e of S.data.panels) if (ids.includes(e.panel.id)) { e.status = { state: 'approved', note: '' }; e.review = false; }
+      for (const e of S.data.panels) if (ids.includes(e.panel.id)) { e.status = { state: 'approved', note: '' }; e.review = false; e.new_alt = false; }
       toast(`Approved ${ids.length} panels`, 2500);
       drawPanelList(); drawInspector();
     } catch (err) { toast(`Approve all failed: ${err.message}`, 5000); }
   };
-  const shown = only.checked ? S.data.panels.filter(e => e.review || e.panel.id === S.cur) : S.data.panels;
-  if (only.checked && !waiting) list.append(h('p', { class: 'hint' }, 'Nothing new to review.'));
+  const f = FILTERS[filt.value] || FILTERS.all;
+  const shown = S.data.panels.filter(e => f(e) || e.panel.id === S.cur);
+  if (filt.value !== 'all' && !counts[filt.value]) list.append(h('p', { class: 'hint' }, 'Nothing here.'));
   for (const e of shown) {
     const p = e.panel;
     if (p.scene_break) list.append(h('div', { class: 'scene-sep' }));
     list.append(h('div', { class: `p-item${p.id === S.cur ? ' on' : ''}`, 'data-id': p.id, onclick: () => openPanel(p.id) },
       e.image ? h('img', { src: e.image, loading: 'lazy', alt: '' }) : h('div', { class: 'noimg' }),
       h('div', { class: 'meta' },
-        h('div', { class: 'id' }, p.id, stateDot(e), e.instinct ? h('span', { class: 'tag inst', style: 'margin-left:6px' }, 'Instinct') : null),
+        h('div', { class: 'id' }, p.id, stateDot(e),
+          e.new_alt ? h('span', { class: 'tag newalt', style: 'margin-left:6px', title: 'a redraw arrived; the old version is kept to compare' }, 'NEW') : null,
+          e.request?.state === 'requested' ? h('span', { class: 'tag wait', style: 'margin-left:6px' }, e.request.id) : null,
+          e.instinct && !e.new_alt && e.request?.state !== 'requested' ? h('span', { class: 'tag inst', style: 'margin-left:6px' }, 'Instinct') : null),
         h('div', { class: 'sub' }, `${p.frame || 'full'} · ${p.shot || ''}`),
         h('div', { class: 'sub' }, (p.text || []).map(t => t.text).join(' / ') || '(silent)'))));
   }
@@ -495,7 +523,19 @@ function drawInspector() {
     h('div', { class: 'ver' }, h('img', { src: v.url, onclick: () => lightbox(v.url), loading: 'lazy', alt: '' }),
       h('div', { title: v.name }, v.label), h('button', { onclick: () => restore(e.file, v.file) }, 'Use this')))) : h('div', { class: 'muted' }, 'No other versions');
 
+  // a redraw just arrived: show it next to the version it replaced
+  const prev = e.new_alt ? e.versions.filter(v => v.label === 'replaced').slice(-1)[0] : null;
+  const altBanner = prev ? h('div', { class: 'alt-banner' },
+    h('div', {}, h('span', { class: 'tag newalt' }, 'NEW'), ` Redraw arrived${req?.id ? ` (${req.id})` : ''}. Compare with the version it replaced:`),
+    h('div', { class: 'pair' },
+      h('div', {}, h('img', { src: e.image, onclick: () => lightbox(e.image), alt: '' }), h('div', { class: 'cap' }, 'new')),
+      h('div', {}, h('img', { src: prev.url, onclick: () => lightbox(prev.url), alt: '' }), h('div', { class: 'cap' }, 'previous'))),
+    h('div', { class: 'btns' },
+      h('button', { class: 'approve', onclick: () => setStatus('approved') }, '✓ Keep the new one'),
+      h('button', { onclick: () => restore(e.file, prev.file) }, 'Use the previous one'))) : null;
+
   ins.replaceChildren(
+    altBanner,
     h('h3', {}, 'Lettering'), list, add, itemBox,
     h('h3', {}, 'Art'), e.image ? h('img', { src: e.image, style: 'width:100%;border-radius:6px;cursor:zoom-in', onclick: () => lightbox(e.image), alt: '' }) : null,
     reviewBox,
@@ -511,7 +551,7 @@ async function setStatus(state) {
   await api(`/api/status/${S.part}/${S.cur}`, { state, note });
   const e = panelEntry(S.cur);
   e.status = state ? { state, note } : {};
-  e.review = false;
+  e.review = false; e.new_alt = false;
   drawPanelList(); drawInspector(); drawApprove();
 }
 

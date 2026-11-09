@@ -27,7 +27,13 @@
     <aside id="panel-side">
       <div id="panel-list-head">
         <span id="review-count" class="hint"></span>
-        <label class="check" title="Show only panels with new art you haven't approved"><input type="checkbox" id="only-review"> Needs review</label>
+        <select id="panel-filter" title="Which panels to list">
+          <option value="all">All panels</option>
+          <option value="review">Needs review</option>
+          <option value="new">New versions</option>
+          <option value="waiting">Requested (waiting)</option>
+          <option value="failed">Failed requests</option>
+        </select>
         <button id="approve-all" class="approve small" title="Approve every panel in this part that needs review">✓ Approve all</button>
       </div>
       <div id="panel-list"></div>

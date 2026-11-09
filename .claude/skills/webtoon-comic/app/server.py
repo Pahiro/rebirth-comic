@@ -318,10 +318,14 @@ def state(part):
         art = letter.find_art(COMIC, part, p)
         rel = str(art.relative_to(COMIC)) if art else rel
         inst = bool(made_here(led, rel))
+        vers = versions_of(rel)
+        review = needs_review(st.get(p["id"], {}), art, inst)
         panels.append({"panel": p, "image": url(rel) if art else None, "file": rel,
                        "instinct": inst, "request": last_request(led, rel),
-                       "status": st.get(p["id"], {}), "review": needs_review(st.get(p["id"], {}), art, inst),
-                       "versions": versions_of(rel)})
+                       "status": st.get(p["id"], {}), "review": review,
+                       # a redraw arrived and the art it replaced is kept: a new alternative to compare
+                       "new_alt": bool(review and any(v["label"] == "replaced" for v in vers)),
+                       "versions": vers})
     manifest = cs.load(COMIC / "refsheets.yaml") if (COMIC / "refsheets.yaml").exists() else {}
     sheets = []
     for key, vs in manifest.items():
@@ -425,6 +429,38 @@ def restore():
             shutil.move(target, old / f"{target.stem}.before-restore-{time.strftime('%Y%m%d-%H%M%S')}{target.suffix}")
         shutil.copy(src, target)
     return jsonify({"ok": True})
+
+
+@app.get("/api/overview")
+def overview():
+    """Per part: panels waiting for Instinct, redraws that failed, and new versions not yet reviewed."""
+    led = ledger()
+    last = {}
+    for r, q in led["requests"].items():
+        if q.get("kind") == "panel" and q.get("state") != "cancelled":
+            last[q.get("target")] = (r, q)
+    out = {}
+    for f in (COMIC / "parts").glob("part-*.yaml"):
+        m = re.match(r"part-(\d+)\.yaml$", f.name)
+        if not m:
+            continue
+        n = int(m.group(1))
+        st = load_json(status_path(n), {})
+        c = {"waiting": 0, "failed": 0, "new": 0, "review": 0}
+        for target, (r, q) in last.items():
+            if not str(target).startswith(f"panels/{n:02d}-"):
+                continue
+            pid = Path(target).stem.split("-", 1)[1]
+            if q["state"] == "requested":
+                c["waiting"] += 1
+            elif q["state"] == "failed":
+                c["failed"] += 1
+            elif q["state"] == "received" and needs_review(st.get(pid, {}), COMIC / target, True):
+                c["review"] += 1
+                if any((COMIC / "panels" / "replaced").glob(f"{Path(target).stem}.*")):
+                    c["new"] += 1
+        out[n] = c
+    return jsonify(out)
 
 
 @app.post("/api/request")

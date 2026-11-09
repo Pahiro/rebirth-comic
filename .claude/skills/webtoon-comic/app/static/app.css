@@ -56,6 +56,13 @@ button.approve.done { background: rgba(111, 191, 115, .18); }
 .tag.ok { color: var(--ok); border-color: var(--ok); }
 .tag.bad { color: var(--bad); border-color: var(--bad); }
 .tag.wait { color: var(--wait); border-color: var(--wait); }
+.tag.newalt { color: #fff; background: #5aa9ff; border-color: #5aa9ff; font-weight: 600; }
+.dot.failed { background: transparent; box-shadow: inset 0 0 0 2px var(--bad); }
+.alt-banner { border: 1px solid #5aa9ff; border-radius: 6px; padding: 8px; margin: 6px 0; background: rgba(90, 169, 255, .08); }
+.alt-banner .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin: 6px 0; }
+.alt-banner img { width: 100%; border-radius: 4px; cursor: zoom-in; }
+.alt-banner .cap { font-size: 11px; color: var(--muted); text-align: center; }
+#panel-filter { font-size: 12px; }
 
 #stage-wrap { flex: 1; overflow-y: auto; padding: 10px 16px; min-width: 0; }
 .stage-bar { display: flex; gap: 8px; align-items: center; margin-bottom: 8px; position: sticky; top: -10px; background: var(--bg); padding: 6px 0; z-index: 5; }
