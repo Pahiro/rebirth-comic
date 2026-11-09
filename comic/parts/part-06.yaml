@@ -230,12 +230,12 @@ panels:
     location: ditchend_farm
     characters: [rusk]
     props: [clay_pipe]
-    pose: {rusk: "sitting on a boulder lower down the hillside, just lighting a short clay pipe"}
+    pose: {rusk: 'sitting on a boulder lower down the hillside, just lighting a short clay pipe'}
     shot: close shot of the old knight lighting his pipe
     action: the old knight sits on a boulder lower down the hill, cupping a small flame to the bowl of a short clay pipe, unhurried
     lighting: night, the tiny flame lighting his face
     text:
-      - {type: narration, text: "It was smaller than the first, and younger, and stupider, and I killed it in the time it took Master Rusk to fill his pipe."}
+      - {type: narration, text: "It was smaller than the first, and younger, and stupider, and I killed it in the time it took Master Rusk to fill his pipe.", wrap: 0.445, at: [1.087, 0.262]}
 
   # ---- The third drake ----
   - id: p19
@@ -295,26 +295,26 @@ panels:
     location: greywood
     characters: [rusk, wren]
     props: [hooded_lantern]
-    pose: {rusk: "kneeling, stitching with a needle and thread, head bent", wren: "sitting on the stump, scowling, gripping its edge with both hands"}
+    pose: {rusk: 'kneeling, stitching with a needle and thread, head bent', wren: 'sitting on the stump, scowling, gripping its edge with both hands'}
     blocking: the little girl sits on the stump on the left, scowling; the old knight kneels on the right, head bent over his needle
     shot: medium close shot of the two of them in the lantern light, framed from the girl's waist up; the wound itself below the frame
     action: the old knight kneels in the lantern light pulling a needle and thread with his maimed hand, his mouth open, singing; the little girl sits above him on the stump gripping its edge, scowling at him, more annoyed than hurt
     lighting: night, warm yellow lantern light from below
     text:
-      - {type: speech, speaker: rusk, text: "Oh, the miller had a daughter, and the daughter had a goat..."}
+      - {type: song, speaker: rusk, text: "Oh, the miller had a daughter, and the daughter had a goat...", to: [0.672, 0.231], at: [0.699, -0.017]}
       - {type: narration, text: "He sang, very quietly, with all the wrong words, so that I'd have something to be annoyed about instead of the needle."}
   - id: p24
     frame: inset
     overlap: 0.15
     location: greywood
     characters: [ash_drake]
-    pose: {ash_drake: "a dark shape lunging"}
+    pose: {ash_drake: a dark shape lunging}
     shot: blurred close shot
     blur: the whole picture, smeared and half-remembered
     action: a smeared, half-seen shape of a drake lunging out of darkness, the glow of its throat a blurred streak, nothing sharp
     lighting: dark, one blurred red glow
     text:
-      - {type: narration, text: "The fourth, I can hardly remember."}
+      - {type: narration, text: "The fourth, I can hardly remember.", at: [0.489, 0.97]}
 
   # ---- The hearts ----
   - id: p25
@@ -348,14 +348,14 @@ panels:
     location: greywood
     characters: [wren]
     props: [drake_heart]
-    pose: {wren: "kneeling, cupping a drake's heart in both hands"}
+    pose: {wren: 'kneeling, cupping a drake''s heart in both hands'}
     shot: close shot of the little girl's hands holding the heart, her face above
     action: the little girl kneels holding a drake's heart in both hands; the ember glow inside it is faint and fading, and only a thin warm light runs into her fingers; she looks at it without any joy
     lighting: dark, a faint orange glow from the heart
     text:
       - {type: narration, text: "The first heart had broken me open and rebuilt me in a night."}
-      - {type: narration, text: "The second gave me a fever for two days. The third, a single bad night."}
-      - {type: narration, text: "By the fifth, all it did was warm my hands."}
+      - {type: narration, text: "The second gave me a fever for two days. The third, a single bad night.", at: [0.609, 0.888]}
+      - {type: narration, text: "By the fifth, all it did was warm my hands.", at: [0.24, 0.987]}
   - id: p28
     frame: full
     location: greywood

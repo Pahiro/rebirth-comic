@@ -13,7 +13,7 @@ Writes COMIC_DIR/out/part-NN/strip.png plus slice-NN.jpg pieces cut in
 gutters (never through a balloon) for phone reading / messaging apps.
 
 text[] item fields:
-  type:  speech | shout | whisper | thought | narration | sfx
+  type:  speech | shout | whisper | thought | song | narration | sfx   (song: wavy edge, music notes)
   text:  the words
   speaker: character id or 'offpanel' (informational; offpanel gets no tail)
   pos:   inside the panel  -> top-left top top-right mid-left mid mid-right
@@ -246,7 +246,7 @@ class Item:
         self.kind = spec.get("type", "speech")
         self.target = None          # absolute tail target, set at layout time
         self.voice = spec.get("style")   # balloon style; layout() fills in the speaker's default
-        style = {"shout": "bold", "sfx": "sfx", "narration": "italic"}.get(self.kind, "regular")
+        style = {"shout": "bold", "sfx": "sfx", "narration": "italic", "song": "italic"}.get(self.kind, "regular")
         size = fonts.size * (2.1 if self.kind == "sfx" else 1.08 if self.kind == "shout" else 1) * float(spec.get("size", 1))
         self.style, self.fsize = style, size
         font = fonts.get(style, size)
@@ -264,7 +264,7 @@ class Item:
             self.w, self.h = self._sfx.width / SS, self._sfx.height / SS
         else:
             # ellipse that circumscribes the text box, with breathing room
-            k = 1.18 if self.kind == "thought" else 1.0
+            k = 1.18 if self.kind == "thought" else 1.08 if self.kind == "song" else 1.0
             self.rx = (tw / 2) * 1.30 * k + 16
             self.ry = (th / 2) * 1.40 * k + 14
             self.w, self.h = 2 * self.rx, 2 * self.ry
@@ -282,6 +282,8 @@ class Item:
         if self.target and self.kind != "narration" and self.spec.get("speaker") != "offpanel":
             tail = (self.target[0] - self.cx, self.target[1] - self.cy)
         pad = 20 + (0.45 * min(self.rx, self.ry) if self.kind == "thought" else 0)   # cloud puffs stick out
+        if self.kind == "song":
+            pad += 40                                                                  # the notes float off the rim
         if self.voice in BALLOON_STYLES:
             pad += 26                                                                  # spikes and glow
             if self._ornament(BALLOON_STYLES[self.voice]):
@@ -315,6 +317,8 @@ class Item:
             self._cloud(d, ox, oy, s, tip)
         elif self.kind == "shout":
             self._burst(d, ox, oy, s, tip)
+        elif self.kind == "song":
+            self._song(d, ox, oy, s, tip)
         else:
             self._ellipse(d, ox, oy, s, tip, dashed=self.kind == "whisper")
         draw_lines(d, self.lines, font, ox, oy, self.lh * SS)
@@ -354,6 +358,60 @@ class Item:
             d.polygon(self._tail_poly(ox, oy, tip), fill=PAPER, outline=INK, width=s)
             inner = (ox - rx + s, oy - ry + s, ox + rx - s, oy + ry - s)
             d.ellipse(inner, fill=PAPER)
+
+    def _song(self, d, ox, oy, s, tip):
+        """Singing: a gently wavy balloon with two or three ink music notes drifting off its rim."""
+        rx, ry = self.rx * SS, self.ry * SS
+        def wavy(shrink=0.0):
+            pts = []
+            for i in range(160):
+                a = 2 * math.pi * i / 160
+                k = 1.0 + 0.04 * math.sin(11 * a)
+                pts.append((ox + (rx * k - shrink) * math.cos(a), oy + (ry * k - shrink) * math.sin(a)))
+            return pts
+        d.polygon(wavy(), fill=PAPER, outline=INK, width=s)
+        if tip:
+            d.polygon(self._tail_poly(ox, oy, tip), fill=PAPER, outline=INK, width=s)
+            d.polygon(wavy(s * 1.2), fill=PAPER)
+        rng = self._rng(7)
+        ta = math.atan2(tip[1] / (self.ry or 1), tip[0] / (self.rx or 1)) if tip else None
+        spots = [a for a in (-0.30, -2.80, -1.15, -1.95)                 # upper right, upper left, top
+                 if ta is None or abs((a - ta + math.pi) % (2 * math.pi) - math.pi) > 0.7][:3]
+        u = min(self.rx, self.ry) * SS
+        for n, a in enumerate(spots):
+            x, y = self._ring(ox, oy, a + rng.uniform(-0.08, 0.08), 1.0)
+            x += math.cos(a) * u * 0.18; y += math.sin(a) * u * 0.10
+            size, tilt = u * rng.uniform(0.19, 0.24), rng.uniform(-0.3, 0.3)
+            self._note(d, x, y, size, tilt, double=(n == 1), color=PAPER, grow=size * 0.22)   # white outline
+            self._note(d, x, y, size, tilt, double=(n == 1))
+
+    def _note(self, d, x, y, size, tilt, double=False, color=INK, grow=0.0):
+        """An eighth note (or a beamed pair), head at (x, y); grow > 0 draws a fatter copy for an outline."""
+        def head(cx, cy):
+            pts = []
+            for i in range(24):
+                t = 2 * math.pi * i / 24
+                px, py = (size * 0.62 + grow) * math.cos(t), (size * 0.42 + grow) * math.sin(t)
+                c, sn = math.cos(-0.45 + tilt), math.sin(-0.45 + tilt)
+                pts.append((cx + px * c - py * sn, cy + px * sn + py * c))
+            d.polygon(pts, fill=color)
+        w = max(2, int(size * 0.16 + 2 * grow))
+        stem = size * 2.3
+        g = grow
+        if double:
+            x2, y2 = x + size * 1.9 * math.cos(tilt), y + size * 1.9 * math.sin(tilt)
+            for cx, cy in ((x, y), (x2, y2)):
+                head(cx, cy)
+                d.line([(cx + size * 0.52, cy - size * 0.1 + g), (cx + size * 0.52, cy - stem - g)], fill=color, width=w)
+            bx0, by0, bx1, by1 = x + size * 0.52, y - stem, x2 + size * 0.52, y2 - stem
+            d.polygon([(bx0 - g, by0 - g), (bx1 + g, by1 - g), (bx1 + g, by1 + size * 0.45 + g), (bx0 - g, by0 + size * 0.45 + g)], fill=color)
+        else:
+            head(x, y)
+            sx = x + size * 0.52
+            d.line([(sx, y - size * 0.1 + g), (sx, y - stem - g)], fill=color, width=w)
+            flag = [(sx, y - stem), (sx + size * 0.55, y - stem + size * 0.55), (sx + size * 0.75, y - stem + size * 1.2),
+                    (sx + size * 0.45, y - stem + size * 1.75)]
+            d.line(flag, fill=color, width=w, joint="curve")
 
     def _burst(self, d, ox, oy, s, tip):
         rx, ry = self.rx * SS * 1.05, self.ry * SS * 1.1
@@ -1047,7 +1105,7 @@ def aim_tail(it, rect, side, vert):
     w, h = rect[2] - rect[0], rect[3] - rect[1]
     if it.spec.get("to"):
         it.target = (rect[0] + it.spec["to"][0] * w, rect[1] + it.spec["to"][1] * h)
-    elif it.kind in ("speech", "shout", "whisper"):
+    elif it.kind in ("speech", "shout", "whisper", "song"):
         it.target = (it.cx + (40 if side == "left" else -40 if side == "right" else 0),
                      it.cy - it.h if vert == "bottom" else it.cy + it.h)   # tails point into the panel
 
@@ -1089,7 +1147,7 @@ def place_inner(items, rect, panel, notes, strip_w=None, info=None, others=(), p
                 it.auto_target = (tx, ty)
                 it.other_mouths = [m for f in (info.faces or []) for m in [autoplace.mouth(info, f)]
                                    if math.hypot(m[0] - tx, m[1] - ty) > 0.12 * w_]
-            if it.kind in ("speech", "shout", "whisper") and not face and not it.spec.get("to") \
+            if it.kind in ("speech", "shout", "whisper", "song") and not face and not it.spec.get("to") \
                     and it.spec.get("speaker") not in (None, "offpanel") and info.faces:
                 notes.append(f"{panel['id']}: couldn't tell which face is {it.spec.get('speaker')}'s; "
                              f"tail guessed (drag its tip to set to:)")
@@ -1137,7 +1195,7 @@ def load_bible(comic):
 
 
 def is_auto(it, script_auto=False):
-    if it.kind not in ("speech", "shout", "whisper", "thought", "narration"):
+    if it.kind not in ("speech", "shout", "whisper", "song", "thought", "narration"):
         return False
     if it.spec.get("at"):
         return AUTO == "all"

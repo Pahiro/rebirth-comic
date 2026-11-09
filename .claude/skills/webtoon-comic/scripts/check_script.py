@@ -487,7 +487,7 @@ def check(comic, part_no):
             elif not bible["characters"][c].get("identity"):
                 errors.append(f"character '{c}': missing 'identity' lock string")
         speakers = {t.get("speaker") for t in panel.get("text") or []
-                    if t.get("type") in ("speech", "shout", "whisper")}
+                    if t.get("type") in ("speech", "shout", "whisper", "song")}
         for s in speakers - set(panel.get("characters") or []) - {None, "offpanel"}:
             warns.append(f"{tag}: '{s}' speaks but isn't in characters (use speaker: offpanel "
                          f"if they're out of frame)")
@@ -589,7 +589,7 @@ def check(comic, part_no):
             if len(words.split()) > 25:
                 warns.append(f"{tag}: {t.get('type')} by {t.get('speaker')} is "
                              f"{len(words.split())} words — split it (max ~25)")
-            if t.get("type") not in ("speech", "shout", "whisper", "thought", "narration", "sfx"):
+            if t.get("type") not in ("speech", "shout", "whisper", "song", "thought", "narration", "sfx"):
                 errors.append(f"{tag}: text type '{t.get('type')}' unknown")
 
         if not any(e.startswith(tag + ":") for e in errors):

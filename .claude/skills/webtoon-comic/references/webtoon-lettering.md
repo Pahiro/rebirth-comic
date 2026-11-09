@@ -40,3 +40,8 @@ A balloon style says *whose voice this is*, so readers take a new style as a new
   Still a pale balloon, so it reads as hers, but scorched at the edge and smouldering; jagged on a shout.
   Reserve it for the rare beats where her power shows in front of someone (two or three a season). Everyday
   channelling keeps her normal balloon and lets the art carry the power.
+
+## Singing (`type: song`)
+A wavy-edged balloon in italic with two or three ink music notes (white-outlined, so they read on dark
+art) drifting off its upper rim. Use it for any sung line; keep the lyric short, and let a caption carry
+the commentary ("with all the wrong words").

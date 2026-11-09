@@ -22,7 +22,7 @@ const api = async (path, body) => {
 const clone = o => JSON.parse(JSON.stringify(o));
 const round = x => Math.round(x * 1000) / 1000;
 
-const TYPES = ['speech', 'thought', 'narration', 'shout', 'whisper', 'sfx'];
+const TYPES = ['speech', 'thought', 'narration', 'shout', 'whisper', 'song', 'sfx'];
 // special-voice balloons from letter.py BALLOON_STYLES; a character's default is `balloon:` in bible.yaml
 // SFX looks from letter.py SFX_STYLES; 'automatic' picks one from the word
 const SFX_STYLES = ['impact', 'roar', 'metal', 'fire', 'pulse', 'soft', 'crowd', 'breath', 'laugh', 'wood', 'whoosh', 'classic'];
@@ -51,7 +51,7 @@ async function boot() {
   $('#pull').onclick = async () => trackJob(await api('/api/pull', { part: S.part }));
   $('#save').onclick = save;
   $('#auto-place').onclick = () => {
-    for (const t of items()) if (['speech', 'shout', 'whisper', 'thought', 'narration'].includes(t.type)
+    for (const t of items()) if (['speech', 'shout', 'whisper', 'song', 'thought', 'narration'].includes(t.type)
         && !String(t.pos || '').match(/^(above|below)/)) { delete t.at; t.pos = 'auto'; }
     afterEdit();
   };
@@ -191,7 +191,7 @@ function setItem(i, key, value) {
 
 function addItem(type) {
   const t = { type };
-  if (['speech', 'thought', 'shout', 'whisper'].includes(type)) t.speaker = (S.edit.characters || [])[0] || 'offpanel';
+  if (['speech', 'thought', 'shout', 'whisper', 'song'].includes(type)) t.speaker = (S.edit.characters || [])[0] || 'offpanel';
   t.text = type === 'sfx' ? 'BAM' : '…';
   items().push(t);
   S.sel = items().length - 1;
@@ -314,7 +314,7 @@ function drawHandles() {
       box.append(grip);
     }
     const kind = items()[it.i]?.type || 'speech';
-    if (['speech', 'shout', 'whisper', 'thought'].includes(kind) && items()[it.i]?.speaker !== 'offpanel') {
+    if (['speech', 'shout', 'whisper', 'song', 'thought'].includes(kind) && items()[it.i]?.speaker !== 'offpanel') {
       const tgt = it.target || [(a + c) / 2, d + 30];
       const dot = h('div', { class: 'h-tail', title: 'drag to aim the tail', style: `left:${tgt[0] * k}px;top:${tgt[1] * k}px` });
       drag(dot, (dx, dy) => { dot.style.transform = `translate(${dx}px,${dy}px)`; },
@@ -437,7 +437,7 @@ function drawInspector() {
           h('button', { onclick: () => setItem(i, 'wrap', round(Math.min(0.95, (t.wrap || (t.type === 'narration' ? 0.62 : 0.4)) * 1.2))) }, 'Wider')))),
       t.size || t.wrap ? h('button', { onclick: () => { delete t.size; delete t.wrap; afterEdit(); } }, 'Reset size') : null,
       field('Position', sel(POSITIONS, t.at ? '' : t.pos, v => setItem(i, 'pos', v), t.at ? `pinned at ${t.at.join(', ')} (dragged)`
-        : S.data.auto_place && ['speech', 'shout', 'whisper', 'thought', 'narration'].includes(t.type) ? 'auto: avoid faces (part default)' : 'default spot')),
+        : S.data.auto_place && ['speech', 'shout', 'whisper', 'song', 'thought', 'narration'].includes(t.type) ? 'auto: avoid faces (part default)' : 'default spot')),
       t.type === 'sfx' ? h('div', { class: 'row' },
         field('Look', sel(SFX_STYLES, t.sfx || '', v => { if (v) setItem(i, 'sfx', v); else { delete t.sfx; afterEdit(); } }, 'automatic')),
         field('Angle°', num(t.angle, v => setItem(i, 'angle', v), { step: 1 })),
