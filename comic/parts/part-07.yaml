@@ -761,6 +761,8 @@ panels:
     text:
       - {type: narration, text: "The fifth night she didn't go away.", at: [0.661, 0.028]}
     mirror: true
+    ratio: 1.1
+    focus: [0.5, 0]
   - id: p64
     frame: inset
     overlap: 0.15
