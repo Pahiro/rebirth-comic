@@ -396,13 +396,13 @@ panels:
     location: greywood
     characters: [rusk, wren]
     props: [hooded_lantern]
-    pose: {rusk: "standing by the stump, looking up at the sky", wren: "standing in front of him, her hands at her sides"}
+    pose: {rusk: 'standing by the stump, looking up at the sky', wren: 'standing in front of him, her hands at her sides'}
     blocking: the little girl on the left, back from the wood; the old knight on the right, his face tipped up to the sky
     shot: medium shot
     action: the little girl has come back to the stump; the old knight has already looked at her hands and her eyes, and now looks up at the sky instead, his face carefully ordinary
     lighting: night, the first grey of dawn in the sky
     text:
-      - {type: speech, speaker: rusk, text: "Wind's going round to the east. We'll have a frost."}
+      - {type: speech, speaker: rusk, text: "Wind's going round to the east. We'll have a frost.", at: [0.592, 0.323], to: [0.618, 0.215]}
       - {type: narration, text: "He never asked where the hearts went."}
 
   # ---- The changes ----
@@ -435,13 +435,13 @@ panels:
     location: edric_study
     characters: [lord_edric]
     props: [accounts_book]
-    pose: {lord_edric: "hunched at his desk over an account book, running a finger down a column, lips moving"}
+    pose: {lord_edric: 'hunched at his desk over an account book, running a finger down a column, lips moving'}
     shot: medium shot of the lord at his desk by candlelight
     action: the lord sits hunched over an open account book by a single candle, running his finger down a column of figures and muttering under his breath
     lighting: night, a single candle
     text:
       - {type: narration, text: "And once, my father in his study, adding up a column of numbers under his breath and getting it wrong."}
-      - {type: whisper, speaker: lord_edric, text: "...thirty-four, and nine, forty-five..."}
+      - {type: whisper, speaker: lord_edric, text: "...thirty-four, and nine, forty-five...", to: [0.553, 0.367]}
   - id: p35
     frame: tall
     location: greywood
@@ -459,15 +459,15 @@ panels:
     scene_break: true
     location: nursery
     characters: [lady_isolde, wren]
-    pose: {lady_isolde: "standing behind the little girl, braiding her hair", wren: "sitting very still on a low stool, facing the viewer"}
+    pose: {lady_isolde: 'standing behind the little girl, braiding her hair', wren: 'sitting very still on a low stool, facing the viewer'}
     blocking: the little girl sits on a low stool facing the viewer; her mother stands behind her braiding her hair
     shot: medium shot from the front
     action: the lady stands behind the little girl braiding her long dark hair; the little girl sits on a low stool, very still, eyes lowered
     lighting: soft grey morning light from the window
     text:
       - {type: narration, text: "I didn't grow much. My mother worried about it, in her way,"}
-      - {type: narration, text: "which was to say nothing and order the cook to put more butter in everything."}
-      - {type: speech, speaker: lady_isolde, text: "You're always warm now."}
+      - {type: narration, text: "which was to say nothing and order the cook to put more butter in everything.", at: [0.283, 0.247]}
+      - {type: speech, speaker: lady_isolde, text: "You're always warm now.", to: [0.651, 0.137]}
   - id: p37
     frame: inset
     overlap: 0.15
@@ -477,8 +477,8 @@ panels:
     action: the mother's slender pale fingers rest on the back of the little girl's neck as she works the braid
     lighting: soft grey morning light
     text:
-      - {type: narration, text: "Her fingers were cold on the back of my neck, the way they always were. I couldn't feel the cold in them at all."}
-      - {type: speech, speaker: wren, text: "Am I?"}
+      - {type: narration, text: "Her fingers were cold on the back of my neck, the way they always were. I couldn't feel the cold in them at all.", at: [1.039, 0.048]}
+      - {type: speech, speaker: wren, text: "Am I?", at: [0.861, 0.683]}
   - id: p38
     frame: full
     location: nursery
@@ -520,20 +520,20 @@ panels:
     location: edric_study
     characters: [lord_edric, rusk]
     props: [coin_purse]
-    pose: {lord_edric: "seated at his desk, holding out a purse, looking up hard", rusk: "standing in front of the desk, cap in hand"}
+    pose: {lord_edric: 'seated at his desk, holding out a purse, looking up hard', rusk: 'standing in front of the desk, cap in hand'}
     blocking: the lord sits behind the desk on the left holding out the purse; the old knight stands on the right, cap in his hands
     shot: medium shot across the desk
     action: the lord holds a small purse out across his desk and looks up at the old knight very hard; the old knight stands with his cap in his hands, face perfectly bland
     lighting: daylight from the narrow window
     text:
       - {type: narration, text: "My father paid him five silver every time, and every time he looked at him a little harder."}
-      - {type: speech, speaker: lord_edric, text: "Three drakes in a year, Master Rusk. At your age."}
+      - {type: speech, speaker: lord_edric, text: "Three drakes in a year, Master Rusk. At your age.", at: [0.27, 0.206], to: [0.23, 0.3]}
       - {type: speech, speaker: rusk, text: "Lucky, my lord. I've always been lucky."}
   - id: p42
     frame: full
     location: practice_yard
     characters: [old_mags, rusk]
-    pose: {old_mags: "on tiptoe, kissing the old knight on the cheek, hands on his arms", rusk: "standing stiff as a post, red to the ears, eyes screwed shut"}
+    pose: {old_mags: 'on tiptoe, kissing the old knight on the cheek, hands on his arms', rusk: 'standing stiff as a post, red to the ears, eyes screwed shut'}
     extras: a few grinning servants watching in the background
     blocking: the old laundress on the left stretching up to kiss him; the old knight on the right, rigid and red-faced
     shot: medium shot
@@ -541,32 +541,32 @@ panels:
     lighting: bright daylight
     text:
       - {type: narration, text: "By the fifth, Master Rusk was the finest drake-hunter in the Eastmarch. He hated it."}
-      - {type: narration, text: "Old Mags kissed him on both cheeks every single time, in front of everybody."}
+      - {type: narration, text: "Old Mags kissed him on both cheeks every single time, in front of everybody.", at: [0.347, 0.496]}
   - id: p43
     frame: full
     location: practice_yard
     characters: [rusk, wren]
     props: [coin_purse]
-    pose: {rusk: "holding out a small purse to the little girl", wren: "standing with her hands behind her back"}
+    pose: {rusk: holding out a small purse to the little girl, wren: standing with her hands behind her back}
     blocking: the old knight on the right holding out the purse; the little girl on the left, hands behind her back
     shot: medium shot
     action: in the empty yard the old knight holds out the purse to the little girl; she keeps her hands behind her back
     lighting: daylight
     text:
       - {type: speech, speaker: rusk, text: "It's yours. I'll not take pay for holding horses."}
-      - {type: speech, speaker: wren, text: "Keep it."}
+      - {type: speech, speaker: wren, text: "Keep it.", at: [0.325, 0.485], to: [0.267, 0.435]}
   - id: p44
     frame: full
     location: practice_yard
     characters: [rusk, wren]
     props: [coin_purse]
-    pose: {rusk: "pressing the purse into the little girl's hands", wren: "holding the purse in both hands, looking down at it"}
+    pose: {rusk: pressing the purse into the little girl's hands, wren: 'holding the purse in both hands, looking down at it'}
     shot: medium close shot, the old knight bending to her
     action: the old knight bends and presses the purse into the little girl's hands, his big maimed hand closing hers round it
     lighting: daylight
     text:
       - {type: speech, speaker: rusk, text: "My lady, I've a bed and a roof and three meals a day and nobody to spend it on. Take it."}
-      - {type: speech, speaker: rusk, text: "Buy yourself a ribbon you like."}
+      - {type: speech, speaker: rusk, text: "Buy yourself a ribbon you like.", to: [0.34, 0.908]}
   - id: p45
     frame: inset
     overlap: 0.15
@@ -585,14 +585,14 @@ panels:
     scene_break: true
     location: nursery
     characters: [wren]
-    pose: {wren: "standing at the window, looking down, one hand on the glass"}
+    pose: {wren: 'standing at the window, looking down, one hand on the glass'}
     shot: medium shot from the side, the little girl at the window
     action: the little girl stands at the nursery window looking down into the yard below, one hand on the glass, watching, intent
     lighting: daylight from the window
     text:
       - {type: narration, text: "Cassian learned one thing in the war worth more than all his swordsmanship."}
       - {type: narration, text: "You don't win by being the strongest man on the field."}
-      - {type: narration, text: "You win by knowing, before anyone else does, where the field is going to be."}
+      - {type: narration, text: "You win by knowing, before anyone else does, where the field is going to be.", at: [0.284, 0.261]}
       - {type: narration, text: "So I started listening."}
   - id: p47
     frame: full
@@ -609,48 +609,48 @@ panels:
     frame: full
     location: ashgrove_stables
     characters: [wren, groom]
-    pose: {wren: "standing in front of him, chin up", groom: "standing, staring down at her, a strap still in his good hand"}
+    pose: {wren: 'standing in front of him, chin up', groom: 'standing, staring down at her, a strap still in his good hand'}
     blocking: the little girl on the left, the top of her head level with his chest; the tall young groom on the right, staring down at her
     shot: medium shot, low enough to show how small she is beside him
     action: the little girl stands in front of the lanky young groom, the top of her head only reaching his chest; he stares down at her
     lighting: dusty afternoon light
     text:
-      - {type: speech, speaker: wren, text: "I can't pay you much. But I can pay you more than nothing, every month, as long as you want it."}
-      - {type: speech, speaker: groom, text: "For what, my lady?"}
+      - {type: speech, speaker: wren, text: "I can't pay you much. But I can pay you more than nothing, every month, as long as you want it.", at: [0.301, 0.59], to: [0.314, 0.452]}
+      - {type: speech, speaker: groom, text: "For what, my lady?", at: [0.702, 0.801], to: [0.679, 0.71]}
   - id: p49
     frame: full
     location: ashgrove_stables
     characters: [wren, groom]
-    pose: {wren: "looking straight up at him", groom: "looking down at his own scarred arm in its sling"}
+    pose: {wren: looking straight up at him, groom: looking down at his own scarred arm in its sling}
     blocking: the little girl on the left looking up; the groom on the right looking down at his arm
     shot: medium close shot
     action: the little girl looks steadily up at the groom; he looks down at the burn scar on his own arm in its sling, something changing in his face
     lighting: dusty afternoon light
     text:
-      - {type: speech, speaker: wren, text: "For telling me things. Who rides in. Who rides out. What they talk about while you're taking their horses."}
+      - {type: speech, speaker: wren, text: "For telling me things. Who rides in. Who rides out. What they talk about while you're taking their horses.", to: [0.282, 0.569]}
       - {type: speech, speaker: groom, text: "All right."}
       - {type: narration, text: "He never asked me why. I think he knew who'd killed the drake. I think he'd always known."}
   - id: p50
     frame: half
     location: manor_laundry
     characters: [old_mags, wren]
-    pose: {old_mags: "up to her elbows in a washtub, talking", wren: "sitting on an upturned basket, listening"}
+    pose: {old_mags: 'up to her elbows in a washtub, talking', wren: 'sitting on an upturned basket, listening'}
     shot: medium shot in the steamy laundry
     action: the old laundress talks away with her arms in a washtub; the little girl sits on an upturned basket beside her, listening
     lighting: steamy grey light
     text:
-      - {type: narration, text: "Old Mags heard everything that came through the laundry, which was everything."}
+      - {type: narration, text: "Old Mags heard everything that came through the laundry, which was everything.", at: [0.44, 0.872]}
   - id: p51
     frame: half
     location: practice_yard
     characters: [dog_boy, old_hound, wren]
-    pose: {dog_boy: "sitting on the wall with the hounds, talking", old_hound: "lying at his feet", wren: "sitting beside him on the wall"}
+    pose: {dog_boy: 'sitting on the wall with the hounds, talking', old_hound: lying at his feet, wren: sitting beside him on the wall}
     extras: two more hounds lolling at his feet
     shot: medium shot
     action: the skinny dog-boy sits on the low yard wall with the hounds at his feet, talking with his hands; the little girl sits beside him, listening; an old grey-muzzled hound lies in the dust below
     lighting: afternoon sun
     text:
-      - {type: narration, text: "The dog-boy knew which tenants were poaching and which were starving."}
+      - {type: narration, text: "The dog-boy knew which tenants were poaching and which were starving.", at: [0.489, 0.922]}
   - id: p52
     frame: full
     location: manor_kitchen
@@ -667,13 +667,13 @@ panels:
     overlap: 0.15
     location: great_hall
     characters: [wren, lord_edric]
-    pose: {wren: "sitting quietly at the dinner table, eyes lowered", lord_edric: "at the head of the table, talking, not looking at her"}
+    pose: {wren: 'sitting quietly at the dinner table, eyes lowered', lord_edric: 'at the head of the table, talking, not looking at her'}
     blocking: the little girl sits small at the near end of the table on the left; her father talks at the head of the table on the right, not looking at her
     shot: medium shot down the dinner table
     action: the little girl sits quietly at the dinner table, eating, eyes down; her father talks at the head of the table without looking at her
     lighting: evening candlelight
     text:
-      - {type: narration, text: "By the time I was ten, I knew more about the Eastmarch than my father did. He'd always said I was the quiet one."}
+      - {type: narration, text: "By the time I was ten, I knew more about the Eastmarch than my father did. He'd always said I was the quiet one.", at: [0.446, 0.931]}
 
   # ---- Quill ----
   - id: p54
@@ -682,13 +682,13 @@ panels:
     location: greywood
     characters: [wren, ash_drake]
     props: [scale_sack, kitchen_knife]
-    pose: {wren: "kneeling by the dead drake, prising off a scale with a knife", ash_drake: "lying dead on its side"}
+    pose: {wren: 'kneeling by the dead drake, prising off a scale with a knife', ash_drake: lying dead on its side}
     shot: medium-wide shot at dawn
     action: the little girl kneels by a dead drake prising grey scales off its flank with a knife and dropping them into a sack; a few long black teeth lie on a cloth beside her
     lighting: cold grey dawn
     text:
       - {type: narration, text: "The money had to go somewhere, and the drakes didn't only have hearts."}
-      - {type: narration, text: "The hunters took the scales, when they found the bodies. But I found the bodies first."}
+      - {type: narration, text: "The hunters took the scales, when they found the bodies. But I found the bodies first.", at: [0.683, 1.053]}
   - id: p55
     frame: tall
     location: wendle_lane
@@ -705,13 +705,13 @@ panels:
     frame: full
     location: quill_shop
     characters: [quill, wren]
-    pose: {quill: "leaning on the counter, looking down over it", wren: "standing at the counter, her chin barely clearing it, the sack over her shoulder"}
+    pose: {quill: 'leaning on the counter, looking down over it', wren: 'standing at the counter, her chin barely clearing it, the sack over her shoulder'}
     blocking: the pawnbroker behind the counter on the right, leaning over it; the little girl on the customer's side on the left, her chin barely above the counter
     shot: medium shot across the counter
     action: the thin pawnbroker leans on his counter and peers down at the little girl, whose chin barely clears it; she looks back at him steadily, a sack over her shoulder
     lighting: thin greenish light from the bow window on the left
     text:
-      - {type: speech, speaker: quill, text: "Lost, little miss?"}
+      - {type: speech, speaker: quill, text: "Lost, little miss?", at: [0.664, 0.389], to: [0.641, 0.323]}
   - id: p57
     frame: full
     location: quill_shop
@@ -727,25 +727,25 @@ panels:
     frame: full
     location: quill_shop
     characters: [quill, wren]
-    pose: {quill: "putting the scale down, leaning back", wren: "standing at the counter, steady"}
+    pose: {quill: 'putting the scale down, leaning back', wren: 'standing at the counter, steady'}
     blocking: the pawnbroker behind the counter on the right; the little girl on the left
     shot: medium shot across the counter
     action: the pawnbroker lays the scale down and leans back with a thin smile; the little girl looks steadily back at him over the counter
     lighting: thin window light
     text:
-      - {type: speech, speaker: wren, text: "I found them."}
-      - {type: speech, speaker: quill, text: "You found them. Two silver for the lot, and I don't ask where."}
+      - {type: speech, speaker: wren, text: "I found them.", at: [0.239, 0.124], to: [0.262, 0.21]}
+      - {type: speech, speaker: quill, text: "You found them. Two silver for the lot, and I don't ask where.", at: [0.672, 0.715], to: [0.704, 0.566]}
   - id: p59
     frame: full
     location: quill_shop
     characters: [wren]
-    pose: {wren: "standing at the counter, both hands flat on its edge"}
+    pose: {wren: 'standing at the counter, both hands flat on its edge'}
     shot: low close shot of the little girl over the edge of the counter, from his side
     foreground: the edge of the counter and the heap of grey scales
     action: the little girl looks straight up over the counter edge, both small hands flat on it, utterly calm
     lighting: thin window light
     text:
-      - {type: speech, speaker: wren, text: "Fourteen. That's what the armourers on Gold Street pay, less what they pay the carter, less a third for you because you're a thief."}
+      - {type: speech, speaker: wren, text: "Fourteen. That's what the armourers on Gold Street pay, less what they pay the carter, less a third for you because you're a thief.", to: [0.478, 0.502]}
   - id: p60
     frame: inset
     overlap: 0.15
@@ -776,49 +776,49 @@ panels:
     location: quill_shop
     characters: [quill]
     props: [quill_ledger]
-    pose: {quill: "leaning on the counter on his elbows, pen in hand, explaining with a sly smile"}
+    pose: {quill: 'leaning on the counter on his elbows, pen in hand, explaining with a sly smile'}
     shot: medium close shot of the pawnbroker
     action: the pawnbroker leans on the counter on his elbows, pen in hand, with a sly, knowing smile
     lighting: thin window light
     text:
-      - {type: speech, speaker: quill, text: "Nobody brings me drake scales and wants silver. Not a little lady from one of the houses with a ribbon in her hair."}
-      - {type: speech, speaker: quill, text: "You can't spend silver without your mother asking where you got it. Everybody wants something else."}
+      - {type: speech, speaker: quill, text: "Nobody brings me drake scales and wants silver. Not a little lady from one of the houses with a ribbon in her hair.", to: [0.639, 0.352]}
+      - {type: speech, speaker: quill, text: "You can't spend silver without your mother asking where you got it. Everybody wants something else.", to: [0.625, 0.372]}
   - id: p63
     frame: full
     location: quill_shop
     characters: [wren, quill]
     props: [quill_ledger]
-    pose: {wren: "standing at the counter, looking up at him", quill: "pen stopped above the ledger"}
+    pose: {wren: 'standing at the counter, looking up at him', quill: pen stopped above the ledger}
     blocking: the little girl on the left; the pawnbroker on the right, his pen stopped in mid-air
     shot: medium shot across the counter
     action: the little girl asks her question quietly; the pawnbroker's pen stops above the page
     lighting: thin window light
     text:
-      - {type: speech, speaker: wren, text: "What does the Church buyer pay for, in Wendle? Not just hearts. Everything. And who sells it to him."}
-      - {type: speech, speaker: quill, text: "That's an odd question, little miss."}
+      - {type: speech, speaker: wren, text: "What does the Church buyer pay for, in Wendle? Not just hearts. Everything. And who sells it to him.", at: [0.288, 0.096], to: [0.24, 0.256]}
+      - {type: speech, speaker: quill, text: "That's an odd question, little miss.", at: [0.681, 0.336], to: [0.699, 0.254]}
   - id: p64
     frame: full
     location: quill_shop
     characters: [quill, wren]
     props: [quill_ledger]
-    pose: {quill: "writing a long line in the ledger in a small cramped hand", wren: "watching him write"}
+    pose: {quill: writing a long line in the ledger in a small cramped hand, wren: watching him write}
     blocking: the pawnbroker on the right bent over the ledger; the little girl on the left watching
     shot: medium shot
     action: the pawnbroker writes a long line in his ledger in a small cramped hand and blots it; the little girl watches every stroke
     lighting: thin window light
     text:
-      - {type: speech, speaker: wren, text: "Ten silver, and you'll answer that question every month, for as long as I keep bringing you scales."}
+      - {type: speech, speaker: wren, text: "Ten silver, and you'll answer that question every month, for as long as I keep bringing you scales.", at: [0.295, 0.086], to: [0.282, 0.258]}
   - id: p65
     frame: full
     location: quill_shop
     characters: [quill, wren]
-    pose: {quill: "sorting the scales into piles with one finger, not looking up", wren: "standing perfectly still"}
+    pose: {quill: 'sorting the scales into piles with one finger, not looking up', wren: standing perfectly still}
     blocking: the pawnbroker on the right sorting scales; the little girl on the left
     shot: medium shot across the counter
     action: the pawnbroker sorts the grey scales into neat piles with one finger, casually, not looking up; the little girl stands perfectly still
     lighting: thin window light
     text:
-      - {type: speech, speaker: quill, text: "There's never any hearts with these. I've noticed that. Six silver apiece, the Church pays."}
+      - {type: speech, speaker: quill, text: "There's never any hearts with these. I've noticed that. Six silver apiece, the Church pays.", at: [0.546, 0.03], to: [0.685, 0.158]}
       - {type: speech, speaker: wren, text: "Foxes."}
   - id: p66
     frame: inset
@@ -832,13 +832,13 @@ panels:
     frame: full
     location: quill_shop
     characters: [quill, wren]
-    pose: {quill: "pushing a small stack of silver coins across the counter, grinning", wren: "reaching for the coins"}
+    pose: {quill: 'pushing a small stack of silver coins across the counter, grinning', wren: reaching for the coins}
     blocking: the pawnbroker on the right pushing the coins across; the little girl on the left reaching for them
     shot: medium shot
     action: the pawnbroker grins and pushes a stack of ten silver coins across the counter to the little girl
     lighting: thin window light
     text:
-      - {type: speech, speaker: quill, text: "Come back any time, little miss."}
+      - {type: speech, speaker: quill, text: "Come back any time, little miss.", to: [0.652, 0.107]}
       - {type: narration, text: "I came back every month for two years. He cheated me every time, a little, and I let him, a little."}
   - id: p68
     frame: inset
@@ -871,24 +871,24 @@ panels:
     location: nursery
     characters: [nurse, maribel]
     props: [small_bed]
-    pose: {nurse: "peering round the door with a candle", maribel: "lying in bed with her eyes shut, one arm across the bolster beside her"}
+    pose: {nurse: peering round the door with a candle, maribel: 'lying in bed with her eyes shut, one arm across the bolster beside her'}
     blocking: the nurse in the doorway on the right with her candle; the bed on the left, the older girl lying with her arm across the shape beside her
     shot: medium-wide shot from inside the dark room
     action: the nurse peers in round the door holding up a candle; in the bed the older girl lies with her eyes shut and her arm across the bolster, so that it looks like two sleeping girls
     lighting: night, the nurse's candle
     text:
-      - {type: narration, text: "So that if Nurse looked in, she'd see two sleeping girls."}
+      - {type: narration, text: "So that if Nurse looked in, she'd see two sleeping girls.", at: [0.764, 0.589], wrap: 0.334}
   - id: p71
     frame: full
     location: great_hall
     characters: [maribel, lady_isolde, wren]
-    pose: {maribel: "rolling her eyes at the breakfast table", lady_isolde: "sighing", wren: "yawning behind her hand"}
+    pose: {maribel: rolling her eyes at the breakfast table, lady_isolde: sighing, wren: yawning behind her hand}
     blocking: the older girl in the middle rolling her eyes; the little girl on the left yawning; the mother on the right sighing
     shot: medium shot of the breakfast table
     action: at breakfast the little girl yawns behind her hand; the older girl rolls her eyes theatrically; the lady sighs
     lighting: morning light
     text:
-      - {type: speech, speaker: maribel, text: "Bad dreams again. She kept me awake half the night."}
+      - {type: speech, speaker: maribel, text: "Bad dreams again. She kept me awake half the night.", at: [0.507, 0.134], to: [0.486, 0.274]}
   - id: p72
     frame: tall
     location: orchard
@@ -933,20 +933,21 @@ panels:
     scene_break: true
     location: ashgrove_stables
     characters: [old_hound, dog_boy]
-    pose: {old_hound: "lying dead on its side in the straw, curled, peaceful", dog_boy: "standing frozen at the stall, a bowl in his hands"}
+    pose: {old_hound: 'lying dead on its side in the straw, curled, peaceful', dog_boy: 'standing frozen at the stall, a bowl in his hands'}
     shot: wide shot down the stables
     action: the old grey-muzzled hound lies curled on its side in the straw of an empty stall, quite still; the dog-boy has stopped dead at the stall with a bowl in his hands
     lighting: pale autumn morning light through the open doors
     text:
-      - {type: narration, text: "The hound died in the autumn I was ten. It was the old one, the one that had come home limping from the first hunt."}
+      - {type: narration, text: "The hound died in the autumn I was ten. It was the old one, the one that had come home limping from the first hunt.", at: [0.304, -0.009]}
   - id: p76
     frame: full
     location: ashgrove_stables
     characters: [maribel, old_hound, dog_boy, groom]
-    pose: {maribel: "sitting in the straw with the dead hound's head in her lap, crying", old_hound: "dead, its head in her lap", dog_boy: "crying, rubbing his eyes", groom: "turned half away, rubbing his face with his good hand"}
-    blocking: the older girl sits in the straw in the centre with the hound's head in her lap; the dog-boy crouches on the left; the groom stands on the right, turned half away
+    style_ref: panels/06-p47.png   # Hob with his sling, approved
+    pose: {maribel: "sitting in the straw with the dead hound's head in her lap, crying", old_hound: "dead, its head in her lap", dog_boy: "crouching, crying, rubbing his eyes with both fists; both his arms are free and unhurt, no sling", groom: "turned half away; his right arm strapped across his chest in a grubby linen sling, useless; he wipes his face with his LEFT hand"}
+    blocking: the older girl sits in the straw in the centre with the hound's head in her lap; the barefoot dog-boy crouches on the left, both arms free; the young groom stands on the right, turned half away, the only one with an arm in a sling
     shot: medium-wide shot
-    action: the older girl sits in the straw with the dead hound's head in her lap, crying her heart out; the dog-boy cries beside her; the groom has turned half away, rubbing his face with his good hand
+    action: the older girl sits in the straw with the dead hound's head in her lap, crying her heart out; the dog-boy cries beside her; the young groom, his right arm in a sling, has turned half away, wiping his face with his left hand
     lighting: pale autumn light
     text:
       - {type: narration, text: "Maribel cried. She'd fed it bacon rind under the table for two years."}
@@ -976,14 +977,14 @@ panels:
     frame: full
     location: ashgrove_stables
     characters: [maribel, wren]
-    pose: {maribel: "sitting in the straw with the hound's head in her lap, looking up, face wet, no longer crying", wren: "standing in the doorway"}
+    pose: {maribel: 'sitting in the straw with the hound''s head in her lap, looking up, face wet, no longer crying', wren: standing in the doorway}
     blocking: the older girl sits in the straw on the right looking up; the little girl stands in the doorway on the left
     shot: medium shot over the little girl's shoulder toward the older girl
     action: the older girl has stopped crying all at once and looks up at the little girl from the straw, her face wet and red, staring
     lighting: pale autumn light
     text:
-      - {type: speech, speaker: maribel, text: "You didn't even blink."}
-      - {type: speech, speaker: wren, text: "It was old."}
+      - {type: speech, speaker: maribel, text: "You didn't even blink.", at: [0.709, 0.174], to: [0.707, 0.236]}
+      - {type: speech, speaker: wren, text: "It was old.", to: [0.355, 0.339]}
   - id: p80
     frame: full
     location: ashgrove_stables
@@ -1047,25 +1048,25 @@ panels:
     location: nursery
     characters: [maribel, wren]
     props: [small_bed]
-    pose: {maribel: "kneeling on the bed, holding the little girl tight, chin on top of her head, eyes shut", wren: "crying into her sister's pinafore"}
+    pose: {maribel: 'kneeling on the bed, holding the little girl tight, chin on top of her head, eyes shut', wren: crying into her sister's pinafore}
     shot: medium close shot of the two sisters
     action: the older girl has climbed onto the bed and holds the little girl hard with her chin on the top of her head and her eyes shut; the little girl cries into her pinafore
     lighting: grey daylight
     text:
-      - {type: speech, speaker: maribel, text: "You did blink."}
-      - {type: speech, speaker: wren, text: "I know."}
+      - {type: speech, speaker: maribel, text: "You did blink.", to: [0.672, 0.073]}
+      - {type: speech, speaker: wren, text: "I know.", at: [0.158, 0.214], to: [0.248, 0.274]}
   - id: p86
     frame: full
     location: nursery
     characters: [maribel, wren]
     props: [small_bed]
-    pose: {maribel: "holding the little girl, speaking into her hair", wren: "held, eyes red, listening"}
+    pose: {maribel: 'holding the little girl, speaking into her hair', wren: 'held, eyes red, listening'}
     shot: close shot of the two of them
     action: the older girl speaks into the little girl's hair, holding on tighter; the little girl's red eyes are open, listening
     lighting: grey daylight
     text:
       - {type: speech, speaker: maribel, text: "You just do it later than everybody else.", to: [0.45, 0.15]}
-      - {type: speech, speaker: maribel, text: "Don't look at things like Father does. Not ever. Promise me.", to: [0.45, 0.15]}
+      - {type: speech, speaker: maribel, text: "Don't look at things like Father does. Not ever. Promise me.", to: [0.447, 0.05], at: [0.304, 0.574]}
       - {type: speech, speaker: wren, text: "I promise.", to: [0.6, 0.3], pos: below}
   - id: p87
     frame: full
@@ -1140,26 +1141,26 @@ panels:
     frame: full
     location: tack_room
     characters: [rusk, wren]
-    pose: {rusk: "putting the bridle down, looking up at her at last", wren: "standing, surprised"}
+    pose: {rusk: 'putting the bridle down, looking up at her at last', wren: 'standing, surprised'}
     blocking: the old knight on the right looking up; the little girl on the left
     shot: medium shot
     action: the old knight puts the bridle down and looks up at the little girl at last, gruff and resigned
     lighting: dusty window light
     text:
-      - {type: speech, speaker: rusk, text: "Lord Haskett at Rawley's been writing to your father for a month, asking to borrow his drake-hunter."}
-      - {type: speech, speaker: rusk, text: "There's one taking his cattle, out on the ridge road. Two days east."}
-      - {type: speech, speaker: rusk, text: "I suppose I could say yes."}
+      - {type: speech, speaker: rusk, text: "Lord Haskett at Rawley's been writing to your father for a month, asking to borrow his drake-hunter.", at: [0.382, 0.502], to: [0.551, 0.374]}
+      - {type: speech, speaker: rusk, text: "There's one taking his cattle, out on the ridge road. Two days east.", at: [0.655, 0.734], to: [0.661, 0.547]}
+      - {type: speech, speaker: rusk, text: "I suppose I could say yes.", at: [0.307, 0.924]}
   - id: p93
     frame: full
     location: nursery
     characters: [maribel, wren]
     props: [small_bed]
-    pose: {maribel: "lying on her side in bed, facing the little girl, half smiling", wren: "lying facing her"}
+    pose: {maribel: 'lying on her side in bed, facing the little girl, half smiling', wren: lying facing her}
     shot: close shot of the two sisters in bed, face to face
     action: the two sisters lie face to face in bed in the dark; the older girl, nearly grown now, half smiles
     lighting: night, faint moonlight
     text:
-      - {type: speech, speaker: maribel, text: "You owe me the most enormous favour. Something with jewels in it.", to: [0.25, 0.3]}
+      - {type: speech, speaker: maribel, text: "You owe me the most enormous favour. Something with jewels in it.", to: [0.294, 0.214]}
       - {type: speech, speaker: wren, text: "Anything.", to: [0.65, 0.35]}
   - id: p94
     frame: inset
@@ -1167,23 +1168,23 @@ panels:
     location: nursery
     characters: [maribel]
     props: [small_bed]
-    pose: {maribel: "turning over, her back to the little girl"}
+    pose: {maribel: 'turning over, her back to the little girl'}
     shot: close shot
     action: the older girl rolls over with her back to the little girl, pulling the quilt up
     lighting: night, faint moonlight
     text:
-      - {type: speech, speaker: maribel, text: "Come back."}
+      - {type: speech, speaker: maribel, text: "Come back.", to: [0.553, 0.294]}
   - id: p95
     frame: wide
     location: country_road
     characters: [rusk, wren, rusk_horse]
-    pose: {rusk: "riding the grey horse", wren: "riding behind him in boy's clothes, holding on", rusk_horse: "walking east down the road"}
+    pose: {rusk: riding the grey horse, wren: 'riding behind him in boy''s clothes, holding on', rusk_horse: walking east down the road}
     shot: wide shot from behind the riders, heading away down an empty country road at dawn
     action: the old grey horse carries the old knight away down an empty country road at dawn, toward the low sun with a small figure in a stable boy's cap and coat riding behind him
     lighting: dawn, low gold light ahead of them
     text:
-      - {type: narration, text: "So I went east with Master Rusk, in a stable boy's breeches and coat, with my braid pinned up under a cap."}
-      - {type: narration, text: "Maribel told the house I'd taken to my bed with a summer fever, and that she'd nurse me herself."}
+      - {type: narration, text: "So I went east with Master Rusk, in a stable boy's breeches and coat, with my braid pinned up under a cap.", at: [0.604, -0.081]}
+      - {type: narration, text: "Maribel told the house I'd taken to my bed with a summer fever, and that she'd nurse me herself.", at: [0.644, 1.045]}
 
   # ---- The ridge road ----
   - id: p96
@@ -1244,14 +1245,14 @@ panels:
     frame: full
     location: lantern_hill
     characters: [wren, headwoman]
-    pose: {wren: "standing in front of the headwoman, cap in hand", headwoman: "listening, arms folded"}
+    pose: {wren: 'standing in front of the headwoman, cap in hand', headwoman: 'listening, arms folded'}
     blocking: the little girl in boy's clothes on the left, cap in her hands; the headwoman on the right
     shot: medium shot
     action: the little girl in her boy's clothes speaks to the headwoman, cap in her hands; the headwoman listens with her arms folded
     lighting: daylight
     text:
-      - {type: speech, speaker: wren, text: "My mistress at Ashgrove wants a wet nurse. She's asking after women who've had babies this year."}
-      - {type: narration, text: "It was a bad lie, and I knew it as I told it."}
+      - {type: speech, speaker: wren, text: "My mistress at Ashgrove wants a wet nurse. She's asking after women who've had babies this year.", at: [0.343, 0.054], to: [0.293, 0.225]}
+      - {type: narration, text: "It was a bad lie, and I knew it as I told it.", at: [0.564, 0.344]}
   - id: p101
     frame: tall
     location: borderfolk_house
@@ -1268,6 +1269,7 @@ panels:
     overlap: 0.15
     location: borderfolk_house
     characters: []
+    style_ref: panels/06-p112.png   # the other baby close-up, approved: same rendering, different baby
     extras: a round, placid borderfolk baby with a fuzz of black hair, just woken, looking up
     shot: extreme close-up of the baby's face
     action: a round, placid baby's face with a fuzz of black hair, blinking up with dark-brown eyes
@@ -1278,19 +1280,19 @@ panels:
     frame: full
     location: lantern_hill
     characters: [wren, headwoman]
-    pose: {wren: "looking up at the headwoman, urgent", headwoman: "face closing, chin lifting"}
+    pose: {wren: 'looking up at the headwoman, urgent', headwoman: 'face closing, chin lifting'}
     blocking: the little girl on the left; the headwoman on the right
     shot: medium close shot
     action: outside again, the little girl asks again, too eagerly; the headwoman's face closes like a door
     lighting: daylight
     text:
-      - {type: speech, speaker: wren, text: "There's no other girl? Born this year? With pale eyes?"}
-      - {type: speech, speaker: headwoman, text: "There are no babies like that here."}
+      - {type: speech, speaker: wren, text: "There's no other girl? Born this year? With pale eyes?", at: [0.33, 0.603], to: [0.357, 0.494]}
+      - {type: speech, speaker: headwoman, text: "There are no babies like that here.", at: [0.695, 0.771], to: [0.697, 0.654]}
   - id: p104
     frame: full
     location: lantern_hill
     characters: [hen_woman, rusk, wren, rusk_horse]
-    pose: {hen_woman: "holding out a tin cup of water", rusk: "standing by the well holding the horse", wren: "taking the cup", rusk_horse: "drinking from a bucket"}
+    pose: {hen_woman: holding out a tin cup of water, rusk: standing by the well holding the horse, wren: taking the cup, rusk_horse: drinking from a bucket}
     extras: a few brown hens pecking round her feet
     blocking: the woman on the left by the well, handing over the cup; the little girl in the middle taking it; the old knight on the right with the horse drinking
     shot: medium-wide shot at the well by the last house
@@ -1298,18 +1300,18 @@ panels:
     lighting: warm afternoon light
     text:
       - {type: narration, text: "At the last house, a woman was scattering grain for her hens. She gave us water without being asked."}
-      - {type: speech, speaker: rusk, text: "You've no little ones yourself?", to: [0.62, 0.12]}
+      - {type: speech, speaker: rusk, text: "You've no little ones yourself?", to: [0.62, 0.12], at: [0.598, 0.665]}
   - id: p105
     frame: full
     location: lantern_hill
     characters: [hen_woman]
-    pose: {hen_woman: "drying the tin cup on her apron, smiling without much in it"}
+    pose: {hen_woman: 'drying the tin cup on her apron, smiling without much in it'}
     shot: medium close shot of the woman
     action: the woman dries the cup on her apron with a kind, tired smile that has not much in it
     lighting: warm afternoon light
     text:
-      - {type: speech, speaker: hen_woman, text: "None. The Dawn never sent us one. We'd have liked a daughter."}
-      - {type: speech, speaker: hen_woman, text: "Safe road, sir."}
+      - {type: speech, speaker: hen_woman, text: "None. The Dawn never sent us one. We'd have liked a daughter.", to: [0.409, 0.256]}
+      - {type: speech, speaker: hen_woman, text: "Safe road, sir.", to: [0.404, 0.269]}
   - id: p106
     frame: inset
     overlap: 0.15
@@ -1327,34 +1329,35 @@ panels:
     scene_break: true
     location: eastern_ridge_road
     characters: [rusk, wren, rusk_horse]
-    pose: {rusk: "riding, looking straight ahead, grim", wren: "riding behind him", rusk_horse: "walking down the track"}
+    pose: {rusk: 'riding, looking straight ahead, grim', wren: riding behind him, rusk_horse: walking down the track}
     shot: wide side-on shot along the ridge track
     action: the old knight and the little girl ride down the stony ridge track on the grey, the village small behind them on its shelf
     lighting: late afternoon
     text:
-      - {type: speech, speaker: rusk, text: "She thought we were Church. Didn't you see it? The minute you said 'pale eyes'."}
+      - {type: speech, speaker: rusk, text: "She thought we were Church. Didn't you see it? The minute you said 'pale eyes'.", at: [0.549, -0.38], to: [0.522, 0.014]}
+    focus: [0.5, 0]
   - id: p108
     frame: full
     location: eastern_ridge_road
     characters: [rusk]
-    pose: {rusk: "riding, eyes on the track ahead"}
+    pose: {rusk: 'riding, eyes on the track ahead'}
     shot: medium close shot of the old knight riding
     action: the old knight rides with his eyes on the track ahead, his face heavy with something old
     lighting: late afternoon
     text:
-      - {type: speech, speaker: rusk, text: "The Church sends men out to the border villages, every few years. Looking for children that are... touched. The ones with the eyes."}
-      - {type: speech, speaker: rusk, text: "They take them away to be raised in the Light."}
+      - {type: speech, speaker: rusk, text: "The Church sends men out to the border villages, every few years. Looking for children that are... touched. The ones with the eyes.", at: [0.683, 0.429], to: [0.586, 0.248]}
+      - {type: speech, speaker: rusk, text: "They take them away to be raised in the Light.", at: [0.341, 0.719], to: [0.375, 0.608]}
   - id: p109
     frame: full
     location: eastern_ridge_road
     characters: [rusk, wren]
-    pose: {rusk: "riding, glancing back over his shoulder at her", wren: "riding behind him, staring at nothing"}
+    pose: {rusk: 'riding, glancing back over his shoulder at her', wren: 'riding behind him, staring at nothing'}
     shot: close shot of the two of them on the horse
     action: the old knight glances back over his shoulder; behind him the little girl stares at nothing, very pale
     lighting: late afternoon
     text:
-      - {type: speech, speaker: rusk, text: "I was a knight thirty years, my lady. I never once saw one of those children again.", to: [0.68, 0.15]}
-      - {type: speech, speaker: rusk, text: "So if there was a child like that, in a place like that, the last thing anybody would do is show it to a stranger.", to: [0.68, 0.15], pos: below}
+      - {type: speech, speaker: rusk, text: "I was a knight thirty years, my lady. I never once saw one of those children again.", to: [0.68, 0.15], at: [0.684, 0.461]}
+      - {type: speech, speaker: rusk, text: "So if there was a child like that, in a place like that, the last thing anybody would do is show it to a stranger.", to: [0.683, 0.208], at: [0.531, 0.972]}
 
   # ---- The search ----
   - id: p110
@@ -1362,15 +1365,15 @@ panels:
     scene_break: true
     location: ridge_village
     characters: [rusk, wren]
-    pose: {rusk: "standing back with the horse", wren: "standing at a doorway, cap in hand"}
+    pose: {rusk: standing back with the horse, wren: 'standing at a doorway, cap in hand'}
     extras: a borderfolk woman closing her door in the little girl's face
     shot: wide shot of the hamlet on the slope
     action: in a tiny hamlet on a slope the little girl stands at a doorway with her cap in her hand while the woman inside shuts the door on her; the old knight waits back on the path with the horse
     lighting: grey overcast daylight
     text:
       - {type: narration, text: "We rode the ridge for four more days. I told him the drake had a mate. It was the first lie I'd ever told him."}
-      - {type: narration, text: "He knew it, and said 'Right', and rode where I pointed."}
-      - {type: narration, text: "Eleven villages. Everywhere, doors that closed when I said the wrong word."}
+      - {type: narration, text: "He knew it, and said 'Right', and rode where I pointed.", at: [0.408, 0.524], wrap: 0.359}
+      - {type: narration, text: "Eleven villages. Everywhere, doors that closed when I said the wrong word.", at: [0.697, 1.02]}
   - id: p111
     frame: tall
     location: village_loft
@@ -1437,13 +1440,13 @@ panels:
     frame: full
     location: ridge_overlook
     characters: [rusk, wren]
-    pose: {rusk: "sitting the horse, looking out, not at her", wren: "sitting behind him, looking out"}
+    pose: {rusk: 'sitting the horse, looking out, not at her', wren: 'sitting behind him, looking out'}
     shot: close shot of the two of them in profile on the horse
     action: the old knight and the little girl sit the horse in profile against the dusk sky, both looking out east; he does not turn his head
     lighting: dusk
     text:
       - {type: speech, speaker: rusk, text: "Who is she?", to: [0.6, 0.1]}
-      - {type: speech, speaker: wren, text: "Somebody I owe.", to: [0.3, 0.22]}
+      - {type: speech, speaker: wren, text: "Somebody I owe.", to: [0.244, 0.266], at: [0.277, 0.423]}
   - id: p117
     frame: full
     location: ridge_overlook
@@ -1480,21 +1483,21 @@ panels:
     frame: full
     location: ridge_overlook
     characters: [rusk, wren, rusk_horse]
-    pose: {rusk: "turning the horse's head toward home, looking back at her gently", wren: "sitting behind him, head bowed", rusk_horse: "turning"}
+    pose: {rusk: 'turning the horse''s head toward home, looking back at her gently', wren: 'sitting behind him, head bowed', rusk_horse: turning}
     shot: medium shot
     action: the old knight turns the grey horse's head for home and looks back gently at the little girl behind him; she bows her head
     lighting: dusk turning to night
     text:
-      - {type: speech, speaker: rusk, text: "Come on, my lady. It's a long way home.", to: [0.68, 0.12]}
+      - {type: speech, speaker: rusk, text: "Come on, my lady. It's a long way home.", to: [0.577, 0.064], at: [0.67, -0.031]}
   - id: p121
     frame: wide
     gap: pause
     location: eastern_ridge_road
     characters: [rusk, wren, rusk_horse]
-    pose: {rusk: "riding", wren: "riding behind him", rusk_horse: "walking west"}
+    pose: {rusk: riding, wren: riding behind him, rusk_horse: walking west}
     shot: very wide shot, the riders tiny on the dark ridge track
     action: the grey horse carries its two riders away west along the dark ridge track, tiny under a huge sky full of stars, the lantern-lit ridges behind them
     lighting: night, starlight
     text:
       - {type: narration, text: "I went home. I didn't find her."}
-      - {type: narration, text: "That was the year I learned that knowing the future isn't the same as knowing where to stand in it."}
+      - {type: narration, text: "That was the year I learned that knowing the future isn't the same as knowing where to stand in it.", at: [0.651, 0.916]}

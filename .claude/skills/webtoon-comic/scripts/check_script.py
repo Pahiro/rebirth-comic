@@ -324,7 +324,8 @@ def build_prompt(bible, panel, state, refs=(), style_ref=None):
                       "composition above says" +
                       ("; match the art style and rendering of the attached style reference image" if style_ref else ""))
     elif style_ref:
-        pieces.append("Match the art style and rendering of the attached style reference image exactly, but copy none of its content")
+        pieces.append("Match the art style and rendering of the attached style reference image exactly: its ink linework, "
+                      "hard cel shadows and palette; copy none of its subject or composition")
     # With a computed camera, the map says what is in frame; the full layout text would
     # list things behind the camera too (and the model would draw them).
     view = panel.get("camera") and loc.get("map")
@@ -345,7 +346,9 @@ def build_prompt(bible, panel, state, refs=(), style_ref=None):
         poses = panel.get("pose") or {}
         lines = [character_string(c, bible["characters"][c], state, bible, facing.get(c, "front"))
                  + (f"; POSE: {poses[c]}" if poses.get(c) else "") for c in chars]
-        still = [c for c in chars if re.search(r"motionless|limp|\bdead\b|unconscious|lifeless|corpse", str(poses.get(c, "")), re.I)]
+        # only the pose's own subject: "the dead hound's head in her lap" doesn't make her a body
+        still = [c for c in chars if re.search(r"motionless|\blimp\b|(?<!the )(?<!a )\bdead\b|unconscious|lifeless|corpse",
+                                                re.split(r"[,;]", str(poses.get(c, "")))[0], re.I)]
         if still:   # "exactly 2 people" alone gets a body drawn as a second active person
             people += (f", of whom {len(still)} {'is a body' if len(still) == 1 else 'are bodies'} "
                        f"lying motionless and taking no part in the action")
@@ -764,6 +767,23 @@ def style_ref_path(comic, bible):
     return ref if ref and (comic / ref).exists() else None
 
 
+def panel_style_ref(comic, bible, part_no, pid, panel):
+    """The style image a panel request attaches. Never a character sheet (it would draw that
+    character into the scene): a finished panel, from the panel's own `style_ref: panels/..`,
+    else the bible's `panel_style_reference`, else `style_reference` if that is not a sheet."""
+    own = f"panels/{part_no:02d}-{pid}.png"   # don't reference a panel to redraw itself
+    choice = panel.get("style_ref")
+    if choice is False:   # content unlike the swatch (space, abstract): it leaks in
+        return None
+    if isinstance(choice, str):
+        return choice if choice != own and (comic / choice).exists() else None
+    for key in ("panel_style_reference", "style_reference"):
+        ref = bible.get(key)
+        if ref and (comic / ref).exists() and ref != own and not re.search(r"-v\d+\.png$", ref):
+            return ref
+    return None
+
+
 def write_sheets(comic, bible, part_no, manifest, pending):
     style_ref = style_ref_path(comic, bible)
     out = comic / "parts" / f"part-{part_no:02d}.sheets.md"
@@ -835,11 +855,7 @@ def write_prompts(comic, bible, part_no, entries, per_panel):
         sheets = per_panel.get(pid, [])
         # A sheet as style reference would put that character (or their old look) into the
         # scene, so panels take only a panel or a people-free swatch as style reference.
-        own = style_ref == f"panels/{part_no:02d}-{pid}.png"   # don't reference a panel to redraw itself
-        is_sheet = bool(style_ref and re.search(r"-v\d+\.png$", style_ref))   # versioned sheets carry people
-        ref = style_ref if style_ref and not is_sheet and not own else None
-        if panel.get("style_ref") is False:   # content unlike the swatch (space, abstract): it leaks in
-            ref = None
+        ref = panel_style_ref(comic, bible, part_no, pid, panel)
         if is_close(panel):   # a place sheet turns a close-up back into the establishing shot
             sheets = [e for e in sheets if not e["image"].startswith("refsheets/loc-")]
         attach = list(dict.fromkeys([e["image"] for e in sheets] + ([ref] if ref else [])))
@@ -922,7 +938,8 @@ def main():
         for pid, panel, st in entries:
             if pid == a.show:
                 p = build_prompt(bible, panel, st, refs=per_panel.get(pid, []),
-                                 style_ref=style_ref_path(comic, bible))
+                                 style_ref=panel_style_ref(comic, bible, a.part, pid, panel))
+                print(f"style reference: {panel_style_ref(comic, bible, a.part, pid, panel) or 'none'}")
                 print(f"\nstate: {st}\n\n{p}")
     print(f"\n{len(entries)} panel(s) assembled, {len(errors)} error(s), {len(warns)} warning(s)")
     if errors:

@@ -42,6 +42,7 @@ Scripts are in this skill's `scripts/` directory; run them with `python3` (they 
 13. **Lessons from earlier image generation** — the prompt builder already handles the first three:
    - Reference sheets drag panels toward the sheet's own composition. Prompts open with `Composition: <shot>, framed exactly like this: <action>`; close, insert, POV and under-something shots drop the place sheet; tight shots state that legs and feet are out of frame.
    - The style swatch leaks its *content* into unrelated scenes (a burning street into deep space): give such panels `style_ref: false`.
+   - A panel with no characters attaches no sheet, so it has nothing to copy the style from and comes back soft and flat (rebirth 6/p102). Give it `style_ref: panels/NN-pXX.png`, an approved panel of a similar shot. The bible's `panel_style_reference` sets a default for all panels; a character sheet is never used for this.
    - A body in frame: give the character a `pose` (lying, motionless) so the head count says so. If the model still animates them or swaps roles with the living character, drop them from `characters` and describe the body under `extras`.
    - A story detail the model keeps dropping (a platform's height, a door's position) goes in the panel's `blocking` in plain spatial words, not just the bible.
    - If a location sheet itself got a detail wrong, crop it down to the views that are right, or reject it; the next version is drawn fresh, not from the rejected file.

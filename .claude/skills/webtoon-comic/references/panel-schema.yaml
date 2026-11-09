@@ -24,6 +24,8 @@ panels:
     scene_break: false          # true = big gutter (a change of time or place)
     frame: full                 # manhwa framing, see below. Also sets the generated image's shape
     style_ref: false            # optional: skip the style swatch when the shot shares nothing with it (space, abstract); its content leaks in otherwise
+                                # or a finished panel to attach as this panel's style reference, e.g. panels/06-p112.png
+                                # (a similar approved shot). Panels with no characters attach nothing else, and come back off-style
     pose: {mother: lying face-down and motionless on the carpet}   # optional per character; a body/unconscious pose is also called out in the head count
     location: rooftop           # key from bible.locations, which fixes interior/exterior
     characters: [mara]          # bible keys. Everyone visible and nobody else.
