@@ -134,8 +134,9 @@ panels:
     action: on a dark path between the trees the little girl turns, startled, as the old knight comes up the path behind her on his grey horse, a swinging hooded lantern throwing light across the trunks
     lighting: night, moonlight and the swinging lantern
     text:
-      - {type: narration, text: "I was halfway to the charcoal pits when I heard the grey on the path behind me,"}
-      - {type: narration, text: "and Master Rusk on its back, swearing under his breath in a steady, inventive way I'd never heard from him before."}
+      - {type: narration, text: "I was halfway to the charcoal pits when I heard the grey on the path behind me,", at: [0.693, -0.034]}
+      - {type: narration, text: "and Master Rusk on its back, swearing under his breath in a steady, inventive way I'd never heard from him before.", wrap: 0.766, at: [0.382, 0.969]}
+    focus: [0.5, 0]
   - id: p12
     location: greywood
     characters: [rusk, wren]
@@ -146,8 +147,8 @@ panels:
     action: the old knight stands in front of the little girl on the dark path, breathing hard, stern; she looks up at him and doesn't move
     lighting: night, lantern light from below
     text:
-      - {type: speech, text: "I could tell your father. He'd lock you in.", speaker: rusk}
-      - {type: speech, text: "And you'd climb out of a window and go on your own, and nobody would know where to look for you.", speaker: rusk}
+      - {type: speech, text: "I could tell your father. He'd lock you in.", speaker: rusk, at: [0.357, 0.276], to: [0.372, 0.177]}
+      - {type: speech, text: "And you'd climb out of a window and go on your own, and nobody would know where to look for you.", speaker: rusk, at: [0.321, 0.647]}
     frame: full
   - id: p13
     frame: inset
@@ -159,7 +160,7 @@ panels:
     action: the old knight's weathered face in the lantern light, grave and frightened for her
     lighting: night, lantern light from below
     text:
-      - {type: speech, text: "I saw what you left in that streambed, my lady.", speaker: rusk}
+      - {type: speech, text: "I saw what you left in that streambed, my lady.", speaker: rusk, to: [0.509, 0.64]}
       - {type: speech, text: "If your father knew, he'd lock you up. If the Church knew, they'd do worse.", speaker: rusk}
   - id: p14
     location: greywood
@@ -171,8 +172,8 @@ panels:
     action: the old knight turns away from the little girl to take his horse's bridle, not looking at her; she watches him
     lighting: night, lantern light
     text:
-      - {type: speech, text: "Small ones. Only the small ones. Home before first light.", speaker: rusk}
-      - {type: speech, text: "And if you're not back by first light, I come in after you, and then you'll have me to look after as well.", speaker: rusk}
+      - {type: speech, text: "Small ones. Only the small ones. Home before first light.", speaker: rusk, at: [0.309, 0.212], to: [0.541, 0.263]}
+      - {type: speech, text: "And if you're not back by first light, I come in after you, and then you'll have me to look after as well.", speaker: rusk, at: [0.506, 0.863], to: [0.504, 0.64]}
     frame: full
   - id: p15
     frame: inset
@@ -182,10 +183,10 @@ panels:
     characters: [rusk]
     shot: close shot of the old knight from the side, holding the bridle
     pose: {rusk: 'standing by the horse''s head with the bridle, looking away into the trees'}
-    action: the old knight stands at his horse's head holding the bridle, gruff, looking away into the dark trees
+    action: the old knight stands at his horse's head, gruff, looking away into the dark trees
     lighting: night, lantern light
     text:
-      - {type: speech, text: "I'll hold the horses.", speaker: rusk}
+      - {type: speech, text: "I'll hold the horses.", speaker: rusk, at: [0.8, 0.511], to: [0.745, 0.395]}
   - id: p16
     frame: tall
     scene_break: true
@@ -631,7 +632,7 @@ panels:
     lighting: night, a single candle on the desk
     text:
       - {type: narration, text: "That night my father sent for him again. I heard every word from two floors up. I could hear everything, by then."}
-      - {type: speech, text: "Six silver a heart, the Church buyer pays. Every drake you've brought me, Master Rusk, and not one of them with a heart in it.", speaker: lord_edric}
+      - {type: speech, text: "Six silver a heart, the Church buyer pays. Every drake you've brought me, Master Rusk, and not one of them with a heart in it.", speaker: lord_edric, at: [0.319, 0.436], to: [0.301, 0.257]}
     frame: full
   - id: p52
     frame: inset
@@ -652,8 +653,8 @@ panels:
     action: the lord sits down heavily in his chair behind the desk and rubs his brow, tired, not looking up
     lighting: night, a single candle
     text:
-      - {type: speech, text: "I'm not a rich man. And I'll not ask a man who's served this house thirty years where his six silver goes.", speaker: lord_edric}
-      - {type: speech, text: "Whatever you're doing with them, I don't want to know. And the Church had better not either.", speaker: lord_edric}
+      - {type: speech, text: "I'm not a rich man. And I'll not ask a man who was promised a lordship three times where his six silver goes.", speaker: lord_edric, at: [0.725, 0.509], to: [0.602, 0.351]}
+      - {type: speech, text: "Whatever you're doing with them, I don't want to know. And the Church had better not either.", speaker: lord_edric, at: [0.289, 0.769], to: [0.366, 0.567]}
     frame: full
   - id: p54
     location: nursery
