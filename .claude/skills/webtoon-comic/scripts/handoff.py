@@ -79,11 +79,27 @@ def made_here(led, target):
     return got[-1] if got else None
 
 
-def message(rids, folder):
+def _runs(rids):
+    """r-0830, r-0831, r-0832, r-0840 -> 'r-0830 to r-0832, r-0840'"""
+    nums = sorted(int(r[2:]) for r in rids)
+    out, start = [], None
+    for i, n in enumerate(nums):
+        start = n if start is None else start
+        if i + 1 == len(nums) or nums[i + 1] != n + 1:
+            out.append(f"r-{start:04d}" if start == n else f"r-{start:04d} to r-{n:04d}")
+            start = None
+    return ", ".join(out)
+
+
+def message(led, folder):
+    """The text for Instinct: every request still waiting, not only the batch just sent,
+    so one message covers redraws asked for one at a time."""
+    rids = sorted((r for r, q in led["requests"].items() if q.get("state") == "requested"), key=lambda r: int(r[2:]))
     if not rids:
         return ""
-    span = rids[0] if len(rids) == 1 else f"{rids[0]} to {rids[-1]}"
-    return (f"New requests in Comic Handoff / {folder} / requests ({span}). Follow README.md: "
+    what = ", ".join(led["requests"][r]["key"] for r in rids)
+    n = f"{len(rids)} request{'s' if len(rids) != 1 else ''}"
+    return (f"{n} waiting in Comic Handoff / {folder} / requests: {_runs(rids)} ({what}). Follow README.md: "
             f"use each prompt, attach the listed references, save the full-resolution originals to "
             f"results/ as <request_id>_<name>.png, and add results/batch-{rids[0]}-{rids[-1]}.done when finished.")
 
@@ -198,7 +214,7 @@ def cmd_sheets(a, comic):
     if not a.dry_run:
         save_ledger(comic, led)
     print(f"\n{len(reqs)} sheet request(s) {'prepared (dry run)' if a.dry_run else 'uploaded'}.")
-    print("MESSAGE: " + message([r for r, _ in reqs], handoff_folder(comic)))
+    print("MESSAGE: " + message(led, handoff_folder(comic)))
 
 
 def cmd_panels(a, comic):
@@ -237,7 +253,7 @@ def cmd_panels(a, comic):
     if not a.dry_run:
         save_ledger(comic, led)
     print(f"\n{len(reqs)} panel request(s) {'prepared (dry run)' if a.dry_run else 'uploaded'}.")
-    print("MESSAGE: " + message([r for r, _ in reqs], handoff_folder(comic)))
+    print("MESSAGE: " + message(led, handoff_folder(comic)))
 
 
 def cmd_pull(a, comic):

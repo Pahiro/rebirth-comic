@@ -29,6 +29,7 @@ sys.path.insert(0, str(SCRIPTS))
 import check_script as cs  # noqa: E402
 import autoplace  # noqa: E402
 import letter  # noqa: E402
+import handoff  # noqa: E402
 
 STATIC = Path(__file__).resolve().parent / "static"
 app = Flask(__name__, static_folder=None)
@@ -336,6 +337,7 @@ def state(part):
                            "look": v.get("look"), "versions": versions_of(v["image"])})
     reqs = [dict(q, id=r) for r, q in led["requests"].items()]
     return jsonify({"panels": panels, "sheets": sheets, "requests": reqs,
+                    "message": handoff.message(led, handoff.handoff_folder(COMIC)),
                     "characters": sorted((bible.get("characters") or {}).keys()),
                     "frames": list(letter.FRAMES), "gaps": list(letter.GAPS),
                     "auto_place": bool(script.get("auto_place", True)),

@@ -652,6 +652,7 @@ function drawJobs(jobs) {
 }
 
 function drawRequests() {
+  $('#msg').value = S.data.message || 'Nothing waiting for Instinct.';
   $('#req-table tbody').replaceChildren(...[...S.data.requests].reverse().map(q => h('tr', {},
     h('td', {}, q.id), h('td', {}, q.kind), h('td', {}, q.key),
     h('td', {}, h('span', { class: `tag ${q.state === 'received' ? 'ok' : q.state === 'failed' ? 'bad' : 'wait'}` }, q.state),
