@@ -225,7 +225,7 @@ LoRA matters. Later chapters could be leaner, at 40–60 panels like most webtoo
 | | 6. The Ghost of Solmere | 75–88 | 21–22 | Capital intrigue and honeypots. Hesk in the undercity. **Midpoint reveal:** the earlier regressors and what the Elders are. *Season 2 ends* on Rook seeing Wren's shadow move wrong, discovering the hearts Wren has hidden from her, and stepping back from her for the first time. | **Hesk** (willing) |
 | **3** | 7. The Rot-Mother | 89–104 | 22–24 | Morvaine's plague and the Ardent Empire invasion. She nearly breaks her rule; Rook (11–13) stops her. Joren in the sick-houses. | **Morvaine** (battle) |
 | | 8. The Storm-Wing | 105–116 | 24–25 | Ythril's storm and the sky duel. Rook's own arc: a fighter in her own right, and her first command. | **Ythril** (battle, joy) |
-| | 9. The Sun Altar | 117–132 | 25–26 | History rhymes. **Wren is powerless on the altar** while Rook is condemned (see below). Dagny dies holding the line. The crowd turns. Halden is caught in the act; the villagers testify; the king and Church fall. | — |
+| | 9. The Sun Altar | 117–132 | 25–26 | History rhymes. **Wren is powerless on the altar** while Rook is condemned (see below). Dagny dies holding the line. Isolde and Edric claim her in front of the Church. The crowd turns. Halden is caught in the act; the villagers testify; the king and Church fall. | — |
 | | 10. A Heart for a Heart | 133–150 | 26–27 | Opens with the family too late: Isolde learns the truth, and Edric's "If you had been a son…" / "I was." Auren's observatory. A last ordinary day with Rook, Maribel, Joren and the Ninth (only Wren knows it's goodbye). She breaks the thread: no more second chances. The rematch at the Throat. The realm and the seal. Epilogue: Rook's wedding and her daughter. | **Auren** (willing), **Vharoth** (rematch) |
 
 ## Rook's two lives
@@ -387,6 +387,11 @@ It has to be Edric's only choice, and it's secretly the one way he can save her 
 - **The unguarded stable.** Maribel gets Wren's sword and horse out that night and believes she did it
   alone. The guards had been sent elsewhere; we never see by whom. Readers can catch it; Wren doesn't.
   The truth surfaces at the start of arc 10.
+- **The ribbon.** Tied round the sword's hilt is Isolde's black braiding ribbon, unsigned. Wren assumes
+  it was Maribel and keeps it there for the rest of the series. Revealed at the arc 10 braid.
+- **Undone at the Sun Altar (arc 9).** Isolde stands beside Maribel at the ledgers and claims her in
+  front of the Church ("That is my daughter"), and Edric joins her ("I have a daughter"). It costs House
+  Ashgrove its standing and seat at court, perhaps its lands. See Isolde in `supporting-cast.md`.
 - **It's earned.** Wren really did cut down a baron and his guards in front of witnesses. The Church
   controls the story: the dragon-touched children in the mines are Church property, not victims, so
   the realm sees a Ninth Grade bride who murdered her betrothed on her wedding eve. Voss's crimes only

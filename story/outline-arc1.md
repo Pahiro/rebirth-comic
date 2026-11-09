@@ -88,10 +88,11 @@ Arc 1 is chapters 1–13 of Season 1 (see `ending-and-arcs.md`). Chapters 1–7 
     the old life. She has already got the Vales out, weeks earlier, through her fence, and they never
     know why. Wren chooses: she rides for Gage
     and leaves Rusk to hold the estate. She reaches the Iron Company and saves Gage, a grizzled
-    sellsword who has no idea who she is.
+    sellsword who has no idea who she is. **At home:** while she's "lost in the evacuation", Isolde goes
+    out into the ash herself, in her good gown, the only time anyone sees her run. She finds nothing.
 13. **The Gate.** She rides home through the ash and finds the Ashgrove gate held, and Rusk dead in
     it. The house survived because he stayed. She buries her teacher and gives his salute over the grave,
-    properly this time. Gage's company moves on,
+    properly this time. The next morning Isolde braids her hair, and her hands shake. Gage's company moves on,
     and he tells her that if she ever wants work, she knows where to find them. Wren stops chasing
     Cassian's ghosts and starts choosing as Wren. *Arc 1 ends; Arc 2 opens with her joining the Iron
     Company in disguise.*

@@ -58,13 +58,39 @@ The Ninth stays small, about thirty at its largest. It's a family the world wrot
   begs Edric in private and has no answer to him. In public she stays silent, because speaking would
   wreck the one plan that saves Wren, and she can't tell Wren that. Her regret is that **Wren left
   believing her mother didn't fight for her.**
-- **Her fate: open.** Ideas so far, none chosen:
-  - she stands up to Edric once, at real cost. What it should cost is unclear: he stayed with her when
-    she couldn't have more children, he loves her, and he has regrets of his own.
-  - she dies protecting Wren, out of regret for not standing up to him. If so, after the arc 10 braid,
-    not instead of it.
-- **Arc 10:** after the truth comes out, she asks to braid Wren's hair once more. Wren lets her. Neither
-  says anything.
+- **Her arc: armour, then sword (decided with Bennet, 2026-11-09).** She protects the only way a lady
+  can: manners, form, reputation. It's the armour she gives her daughters, and every time it matters it
+  fails Wren. Her arc is the day she stops using form as armour and uses it as a weapon: her name and
+  rank as the Lady of Ashgrove are the one sword she has.
+  1. **Arc 1, the armour tightens (ch 8–13).** As Wren grows, she drills the forms harder: a Ninth Grade
+     daughter needs perfect manners to survive at court. **The Ashfall (ch 12–13):** while Wren is "lost in
+     the evacuation" for three days, Isolde goes out into the ash herself, in her good gown, the only time
+     anyone sees her run. She finds nothing. The morning after Wren comes back, she braids her hair and
+     her hands shake (it mirrors Rusk's shaking hands at the stitching, ch 6; Wren notices both).
+  2. **Arc 3, the armour fails.** She fights the Voss match the only way she knows: proper channels,
+     private pleas to Edric, hunting for any other match. She loses. Then the disowning bind (begs in
+     private, silent in public; see `ending-and-arcs.md`). **The ribbon:** the night Wren leaves, Isolde's
+     black braiding ribbon is tied round the hilt of the sword Maribel smuggles out. Unsigned; Wren assumes
+     it was Maribel. Wren keeps it on the hilt for the rest of the series.
+  3. **Arcs 4–8, a chosen silence.** Mostly offstage, one or two short cutaways at most: she asks every
+     traveller about a girl with a sword, and keeps Wren's place laid at the table. Edric sees and says
+     nothing.
+  4. **Arc 9, the sword: she stands at the Sun Altar.** When Maribel reads the ledgers aloud, the Lady of
+     Ashgrove stands beside her, in front of the Church and the crowd, and says Wren's name: **"That is my
+     daughter."** It's the disowning reversed: Edric struck the name in front of the Church; she speaks it
+     there. **Then Edric steps up beside her: "I have a daughter."** The man who stayed, stays again: both
+     their redemptions in one beat.
+     - **The cost: the house and their standing.** Claiming her undoes everything the disowning bought. It
+       makes Ashgrove answerable for an accused heretic and puts the house's name behind an accusation
+       against the Church. Even after the crowd turns, the Crown can't let a noble house side against the
+       Church unpunished: they lose their seat at court and their standing, perhaps the lands. She chooses
+       it with her eyes open; the woman whose whole life was armour gives it up. Never Edric's love: he's
+       on her side.
+  5. **Arc 10, the truth and the braid.** She learns Wren saved the house and was "Ash" all along, and
+     asks to braid her hair once more. Wren lets her. Neither says anything. Wren is still wearing the
+     ribbon on her hilt, and Isolde sees it: that's how Wren learns it was her mother's.
+- **She lives.** Her death was considered and dropped (Bennet, 2026-11-09): Dagny already dies at the Sun
+  Altar, and it would cost the arc 10 braid.
 
 ### Maribel Ashgrove
 - **Arcs 1–2:** she covers for Wren. Her betrothal to Merrow collapses in ch 10.
