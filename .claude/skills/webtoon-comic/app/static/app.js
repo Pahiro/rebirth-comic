@@ -153,7 +153,7 @@ function drawPanelList() {
     } catch (err) { toast(`Approve all failed: ${err.message}`, 5000); }
   };
   const f = FILTERS[filt.value] || FILTERS.all;
-  const shown = S.data.panels.filter(e => f(e) || e.panel.id === S.cur);
+  const shown = S.data.panels.filter(f);
   if (filt.value !== 'all' && !counts[filt.value]) list.append(h('p', { class: 'hint' }, 'Nothing here.'));
   for (const e of shown) {
     const p = e.panel;
