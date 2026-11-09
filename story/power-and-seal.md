@@ -75,6 +75,19 @@ Lance-Commander) could still kill her outright, which is why being found out is 
 
 - **Drake hearts:** a small surge, worth less each time. They help a child climb; they mean little to
   a Radiant.
+- **Leaving a heart (Bennet, 2026-11-09).** From about the seventh drake (ch 6), when "I need it" has
+  plainly run out, she starts leaving some hearts in the carcass for the hunters. It's the first proof
+  that she's still the one choosing, so it is never easy:
+  - **The first one she leaves:** she kneels with the knife, the shard turning like a dog that smells
+    meat, and puts the knife away. She walks back to Rusk with empty hands. He looks at her hands, then
+    the sky, and says something about the weather; this time she can't answer him.
+  - **She doesn't stop.** She leaves some and takes some, and can't always say why. Some nights she wins,
+    some she doesn't. The hunger rule below stands, and season 2's reveal to Rook (she never stopped)
+    stays true.
+  - **It thins the pattern.** Hunters start finding whole drakes, so "every one missing its heart"
+    becomes an irregular pattern that reads more like luck than a thief.
+  - **The irony:** the hearts she leaves go to the Church buyer and into the Church's elixirs, the trade
+    she tears down in arc 9. Her restraint feeds the machine. Wren thinks it once; nobody says it.
 - **True dragon hearts:** a large surge. No marks: hearts show only as tells while she uses their power
   (see "Tells, not marks" in `ending-and-arcs.md`).
 - **Elder hearts:** a dominion, and **the Elder's will comes with it.** The Elders aren't destroyed

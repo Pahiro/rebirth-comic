@@ -89,6 +89,13 @@ See `ending-and-arcs.md` (the son he wanted) and `antagonists.md` (Roderic).
 - **Who:** a retired common-born knight who was promised a lordship for thirty years of service and
   never got one. Dry, kind, two fingers missing from his left hand. He sings badly on purpose.
 - **What he wants:** one student worth all of it, before he dies.
+- **What it costs him (Bennet, 2026-11-09):** his honour, the one thing thirty years of service left him.
+  He lets his lord believe he's a thief smuggling drake hearts past the Church, and never denies it (see
+  "The missing hearts" in `ending-and-arcs.md`). It's part of his pushback: he doesn't just go along
+  with her, he pays for her secret.
+- **Why he keeps the secret (ch 6, to write):** he saw the ash and the cut-out heart, and he knows the
+  Church buys hearts. Telling Edric means she's locked up and climbs out alone, or someone starts asking
+  what she is. "If your father knew, he'd lock you up. If the Church knew, they'd do worse."
 - **The ritual:** the salute that starts every lesson (see `pacing-review.md`).
 - **He needs one funny scene:** the first lesson that goes wrong for him (ch 4) is the obvious place.
 - **Stage:** Cored. He holds the gate on courage, not power.

@@ -307,6 +307,24 @@ Kindling Rite "as a sum that wouldn't come out right".
 - **He sees more than he says.** Already planted in ch 6: he pays Rusk "and looked at him very hard",
   and "Three drakes in a year, Master Rusk. At your age." He suspects and lets it go. Add one or two
   more beats like it in arcs 1–2: he knows, and chooses not to see.
+- **The missing hearts (Bennet, 2026-11-09).** Every drake "Rusk" kills is found with its heart cut out:
+  six silver each from the Church buyer, five or six times over. A lord in debt does that sum, and the
+  only answer that makes sense to him is that **Rusk is selling them under the table.** Nobody would guess
+  his Ninth Grade daughter is eating them.
+  - **It's a crime.** The Church holds the trade in drake hearts for its elixirs, so a private sale is
+    smuggling against the Church.
+  - **The study scene (ch 6, after "At your age", ~150 words / 4–5 panels):** Edric calls Rusk in alone.
+    Rusk doesn't deny it. Edric: "Whatever you're doing with them, I don't want to know. And the Church
+    had better not either." He covers for his knight even believing him a thief: the man who stayed
+    protects his own.
+  - **The family echo:** Maribel's "I don't want to know. I just want you to come back," and Edric's "I
+    don't want to know." The Ashgroves love each other by not asking. At the disowning Edric does the same
+    thing in reverse.
+  - **It fades:** once Wren starts leaving some hearts (see "Leaving a heart" in `power-and-seal.md`), the
+    hunters find whole drakes again, and Edric has reason to let it go.
+  - **Seed for later (open):** the Church buyer notices the Eastmarch's hearts going missing, and the
+    senior hunter's "Somebody's had it" becomes a rumour of a heart thief in the east. Could put a Church
+    agent on Rusk's trail in arc 2 or 3, or feed the Voss/Church plot.
 - **The last word (start of arc 10).** When the truth comes out that Wren saved the house, Edric finally
   looks at her properly and says, "If you had been a son…" She answers: "I was." He'll never know
   what she means. By then the reader knows what the disowning really was (below), so "I was" cuts both
