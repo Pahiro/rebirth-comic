@@ -300,9 +300,17 @@ Kindling Rite "as a sum that wouldn't come out right".
 - **Roderic** circles the house, waiting. He pushes the Voss match and is loudest for the
   disowning, because the fewer Ashgrove daughters with friends at court, the safer his
   inheritance. He's a later target for a honeypot.
+- **He stayed (decided by Bennet, 2026-11-09).** A lord with no heir could petition to set aside a wife
+  who can give him no son. Edric refused. One line plants it in arc 1 or 2 (Roderic sneering about it
+  is the obvious mouth). He loves Isolde more than the house, and Wren is what that love cost him. He
+  carries his own regret and sadness; he's never a villain.
+- **He sees more than he says.** Already planted in ch 6: he pays Rusk "and looked at him very hard",
+  and "Three drakes in a year, Master Rusk. At your age." He suspects and lets it go. Add one or two
+  more beats like it in arcs 1–2: he knows, and chooses not to see.
 - **The last word (start of arc 10).** When the truth comes out that Wren saved the house, Edric finally
   looks at her properly and says, "If you had been a son…" She answers: "I was." He'll never know
-  what she means.
+  what she means. By then the reader knows what the disowning really was (below), so "I was" cuts both
+  ways: he did protect her once, and it cost him his daughter.
 
 ### Arc 1 (to 15): sneaking out
 - Night drills with Rusk, night drake hunts, a day "out riding". Absences of hours, or a night at
@@ -343,12 +351,31 @@ Kindling Rite "as a sum that wouldn't come out right".
   eve of the wedding, catches him, and punishes him. For the first time she does it in front of
   witnesses: a Ninth Grade bride cut down a baron and his guards.
 
-### The disowning
-- The Church demands blood for its patron. To save the house, **Lord Edric strikes her name from
-  the rolls of House Ashgrove** in front of the Church, and declares her no daughter of his. It's
-  politics more than hatred. He chooses the house over his child, and that's what makes it hurt.
-- Lady Isolde doesn't stop him. Maribel does the only thing she can: she gets Wren's sword and
-  horse out of the stables that night.
+### The disowning (reworked with Bennet, 2026-11-09)
+It has to be Edric's only choice, and it's secretly the one way he can save her life.
+- **The bind.** The Church demands blood for its patron. A lord answers for his household, so its
+  first demand is: **surrender your daughter for Church justice**, which ends on the altar. A father
+  must hand over his daughter, but he can't hand over someone who isn't his daughter. So **Lord Edric
+  strikes her name from the rolls of House Ashgrove** in front of the Church and declares her no
+  daughter of his. She becomes a nameless outlaw the Church has to hunt instead of receiving in chains,
+  and the house isn't answerable for a stranger's crime.
+- **Every other door is shut.** Refuse the Church: the house is attainted, Isolde and Maribel lose
+  everything, and the Church takes Wren anyway. Hand her over: she dies. Disown her: she loses
+  everything but her life, and the others keep their home. It reads as politics over love, and it is
+  both.
+- **He never says it.** In private Isolde begs him; he explains the bind and she has no answer. In
+  public he's cold and final. Wren believes it's rejection, because it fits everything she already
+  believes about him (the bill, the sum that wouldn't come out right).
+- **The unguarded stable.** Maribel gets Wren's sword and horse out that night and believes she did it
+  alone. The guards had been sent elsewhere; we never see by whom. Readers can catch it; Wren doesn't.
+  The truth surfaces at the start of arc 10.
+- **It's earned.** Wren really did cut down a baron and his guards in front of witnesses. The Church
+  controls the story: the dragon-touched children in the mines are Church property, not victims, so
+  the realm sees a Ninth Grade bride who murdered her betrothed on her wedding eve. Voss's crimes only
+  come out at the Sun Altar (arc 9).
+- **It mirrors him staying.** He gave up the house's future for the wife he loves; now he gives up the
+  daughter he loves (in his tangled way, and because Isolde loves her) to keep the house standing for
+  the others. Same man, same kind of choice.
 - **Wren leaves with nothing,** takes Rook (7) from the foster farm, and founds **the Ninth**.
   Some of the Iron Company and a few others the world has written off follow her. From here on,
   she needs nobody's permission.

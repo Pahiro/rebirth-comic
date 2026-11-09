@@ -50,7 +50,19 @@ The Ninth stays small, about thirty at its largest. It's a family the world wrot
   knows how to give them, so she gives it fiercely.
 - **The ritual (new plant, ch 4):** every morning before lessons, she braids Wren's hair, without
   speaking. It's the only time she touches her.
-- **Her failure:** she doesn't stop the disowning (arc 3).
+- **Who she is (Bennet, 2026-11-09):** full of sadness, regret and love for her unlucky Ninth Grade
+  daughter. She carries Wren's future like a grief. She loves her too much to be complicit in her
+  danger: she's never Wren's secret ally, and Wren's secrets are kept *from* her, never with her help.
+- **Her failure:** she doesn't stop the disowning (arc 3). It's a bind, not cowardice: stopping it
+  would cost Maribel her future or Wren her life (see "The disowning" in `ending-and-arcs.md`). She
+  begs Edric in private and has no answer to him. In public she stays silent, because speaking would
+  wreck the one plan that saves Wren, and she can't tell Wren that. Her regret is that **Wren left
+  believing her mother didn't fight for her.**
+- **Her fate: open.** Ideas so far, none chosen:
+  - she stands up to Edric once, at real cost. What it should cost is unclear: he stayed with her when
+    she couldn't have more children, he loves her, and he has regrets of his own.
+  - she dies protecting Wren, out of regret for not standing up to him. If so, after the arc 10 braid,
+    not instead of it.
 - **Arc 10:** after the truth comes out, she asks to braid Wren's hair once more. Wren lets her. Neither
   says anything.
 
