@@ -165,7 +165,8 @@ def clear_overlay(strip, panel, part, rect):
         return
     with _I.open(art_path) as art:
         size = art.size
-    info = autoplace.PanelInfo(COMIC, str(art_path), size, rect, panel.get("focus", (0.5, 0.5)), panel.get("clear"))
+    info = autoplace.PanelInfo(COMIC, str(art_path), size, rect, panel.get("focus", (0.5, 0.5)), panel.get("clear"),
+                               mirror=bool(panel.get("mirror")))
     x0, y0, x1, y1 = (int(v) for v in rect)
     over = _I.new("RGBA", (x1 - x0, y1 - y0), (0, 0, 0, 0))
     px, step = over.load(), 4

@@ -23,6 +23,7 @@ panels:
   - id: p01
     scene_break: false          # true = big gutter (a change of time or place)
     frame: full                 # manhwa framing, see below. Also sets the generated image's shape
+    mirror: true                # optional: flip the art left-right when lettering (watch one-sided details: missing fingers, slings, scars)
     style_ref: false            # optional: skip the style swatch when the shot shares nothing with it (space, abstract); its content leaks in otherwise
                                 # or a finished panel to attach as this panel's style reference, e.g. panels/06-p112.png
                                 # (a similar approved shot). Panels with no characters attach nothing else, and come back off-style

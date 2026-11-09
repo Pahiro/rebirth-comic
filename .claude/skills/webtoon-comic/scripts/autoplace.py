@@ -32,7 +32,7 @@ TAIL_W, ORDER_W, WRONG_FACE, TAIL_CROSS = 6.0, 0.35, 2.0, 3.0
 class PanelInfo:
     """Keep-clear data for one placed panel: maps strip coordinates to the art's weight map."""
 
-    def __init__(self, comic, art_path, art_size, rect, focus, boxes=None):
+    def __init__(self, comic, art_path, art_size, rect, focus, boxes=None, mirror=False):
         self.rect = rect
         self.wmap = self.faces = None
         # hand-drawn boxes from the panel's clear: list, as fractions of the frame; weight face | free
@@ -44,8 +44,12 @@ class PanelInfo:
         if not (base.with_suffix(".png").exists() and base.with_suffix(".json").exists()):
             return
         self.wmap = Image.open(base.with_suffix(".png")).convert("L")
-        self.px = self.wmap.load()
         info = json.loads(base.with_suffix(".json").read_text())
+        if mirror:   # the art is drawn flipped, so flip what must stay clear with it
+            self.wmap = self.wmap.transpose(Image.Transpose.FLIP_LEFT_RIGHT)
+            for k in ("faces", "hands", "people"):
+                info[k] = [[1 - b[2], b[1], 1 - b[0], b[3], *b[4:]] for b in info.get(k, [])]
+        self.px = self.wmap.load()
         # the crop letter.cover() takes of the art, as fractions of the image
         W, H = art_size
         w, h = rect[2] - rect[0], rect[3] - rect[1]

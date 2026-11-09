@@ -50,6 +50,7 @@ Panel framing (manhwa layout, composed per scene):
           (tall -> pause; wide/inset/half -> tight)
   overlap: 0.15  (inset only) pulls it up over the previous panel
   align:  left | right (inset)   focus: [x, y] crop centre   tilt: degrees (slanted edges)
+  mirror: true flips the art left-right (focus and balloons then refer to the flipped picture)
   ratio:  override height/width
 """
 import argparse
@@ -1239,6 +1240,10 @@ def layout(comic, part, script, fonts, W):
             wf, ratio = FRAMES[f]
             art_path = find_art(comic, part, panel)
             art = Image.open(art_path) if art_path else None
+            if art is not None and panel.get("mirror"):
+                # flip left-right; keep .filename so the keep-clear map is still found (and flipped too)
+                art = art.transpose(Image.Transpose.FLIP_LEFT_RIGHT)
+                art.filename = str(art_path)
             if not art_path:
                 notes.append(f"{panel['id']}: no image found, used placeholder")
             if f == "half":
@@ -1304,7 +1309,8 @@ def layout(comic, part, script, fonts, W):
             inner = [it for it in items_by_panel[panel["id"]] if not it.pos.startswith(("above", "below"))]
             rect = rects[panel["id"]]
             info = autoplace.PanelInfo(comic, getattr(art, "filename", None), art.size if art else (1, 1),
-                                       rect, panel.get("focus", (0.5, 0.5)), panel.get("clear")) if art else \
+                                       rect, panel.get("focus", (0.5, 0.5)), panel.get("clear"),
+                                       mirror=bool(panel.get("mirror"))) if art else \
                 autoplace.PanelInfo(comic, None, (1, 1), rect, (0.5, 0.5), panel.get("clear"))
             others = [r for r in all_rects if r != rect]
             spill = max(spill, place_inner(inner, rect, panel, notes, W, info, others, all_items, bible, script_auto))

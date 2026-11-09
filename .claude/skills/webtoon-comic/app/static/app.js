@@ -159,7 +159,7 @@ function drawPanelList() {
     const p = e.panel;
     if (p.scene_break) list.append(h('div', { class: 'scene-sep' }));
     list.append(h('div', { class: `p-item${p.id === S.cur ? ' on' : ''}`, 'data-id': p.id, onclick: () => openPanel(p.id) },
-      e.image ? h('img', { src: e.image, loading: 'lazy', alt: '' }) : h('div', { class: 'noimg' }),
+      e.image ? h('img', { src: e.image, loading: 'lazy', alt: '', style: e.panel.mirror ? 'transform:scaleX(-1)' : '' }) : h('div', { class: 'noimg' }),
       h('div', { class: 'meta' },
         h('div', { class: 'id' }, p.id, stateDot(e),
           e.new_alt ? h('span', { class: 'tag newalt', style: 'margin-left:6px', title: 'a redraw arrived; the old version is kept to compare' }, 'NEW') : null,
@@ -495,7 +495,16 @@ function drawInspector() {
     p.frame === 'inset' ? h('div', { class: 'row' },
       field('Inset side', sel(['left', 'right'], p.align, v => setPanel('align', v), 'alternate')),
       field('Overlap', num(p.overlap, v => setPanel('overlap', v), { step: 0.05, min: 0, max: 0.5 }))) : null,
-    h('label', { class: 'check' }, h('input', { type: 'checkbox', checked: !!p.scene_break, onchange: ev => setPanel('scene_break', ev.target.checked) }), 'Scene break before this panel'));
+    h('label', { class: 'check' }, h('input', { type: 'checkbox', checked: !!p.scene_break, onchange: ev => setPanel('scene_break', ev.target.checked) }), 'Scene break before this panel'),
+    h('label', { class: 'check', title: 'Flip the picture left-right. Watch for details that must stay on one side (a missing finger, a sling, a scar).' },
+      h('input', { type: 'checkbox', checked: !!p.mirror, onchange: ev => {
+        // keep the same part of the picture in frame: the crop focus flips with it
+        const fx = x => Math.round((1 - x) * 1000) / 1000;
+        if (p.focus) S.edit.focus = [fx(p.focus[0]), p.focus[1]];
+        // pinned balloons and tails follow the faces they pointed at
+        for (const t of p.text || []) for (const k of ['at', 'to']) if (Array.isArray(t[k])) t[k] = [fx(t[k][0]), t[k][1]];
+        setPanel('mirror', ev.target.checked);
+      } }), 'Mirror (flip left-right)'));
 
   // story (changes the prompt)
   const story = h('div', {},
@@ -537,7 +546,7 @@ function drawInspector() {
   ins.replaceChildren(
     altBanner,
     h('h3', {}, 'Lettering'), list, add, itemBox,
-    h('h3', {}, 'Art'), e.image ? h('img', { src: e.image, style: 'width:100%;border-radius:6px;cursor:zoom-in', onclick: () => lightbox(e.image), alt: '' }) : null,
+    h('h3', {}, 'Art'), e.image ? h('img', { src: e.image, style: 'width:100%;border-radius:6px;cursor:zoom-in' + (p.mirror ? ';transform:scaleX(-1)' : ''), onclick: () => lightbox(e.image), alt: '' }) : null,
     reviewBox,
     h('h3', {}, 'Framing'), framing,
     h('h3', {}, 'Story'), story,
