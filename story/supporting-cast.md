@@ -70,7 +70,9 @@ The Ninth stays small, about thirty at its largest. It's a family the world wrot
   2. **Arc 3, the armour fails.** She fights the Voss match the only way she knows: proper channels,
      private pleas to Edric, hunting for any other match. She loses. Then the disowning bind (begs in
      private, silent in public; see `ending-and-arcs.md`). **The ribbon:** the night Wren leaves, Isolde's
-     black braiding ribbon is tied round the hilt of the sword Maribel smuggles out. Unsigned; Wren assumes
+     black braiding ribbon is tied round the hilt of the sword Maribel smuggles out (Brenna's sword,
+     forged in arc 2; two prop sheets, with and without the ribbon: see the Vale family in
+     `ending-and-arcs.md`). Unsigned; Wren assumes
      it was Maribel. Wren keeps it on the hilt for the rest of the series.
   3. **Arcs 4–8, a chosen silence.** Mostly offstage, one or two short cutaways at most: she asks every
      traveller about a girl with a sword, and keeps Wren's place laid at the table. Edric sees and says

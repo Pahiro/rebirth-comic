@@ -510,6 +510,14 @@ It has to be Edric's only choice, and it's secretly the one way he can save her 
   empty. They'll never know who saved them, and it's the first time a Cassian ghost is saved
   without costing Wren her own people. (Rusk is the one who pays, in a different way, the same
   night.)
+- **Brenna's sword (arc 2) and the ribbon (arc 3).** The sword Brenna forges is the one Wren carries
+  for the rest of the series, and the one Maribel smuggles out on the night of the disowning, with
+  Isolde's black braiding ribbon tied round the hilt. **Comic: it needs two prop sheets** (Bennet,
+  2026-11-09): `brenna_sword` without the ribbon (arcs 2–3, up to the disowning) and with the ribbon
+  (from the disowning on). The ribbon goes on as a ledger change at the disowning panel
+  (e.g. `brenna_sword.ribbon`), which triggers the second sheet. It replaces the `arming_sword`
+  prop from Rusk's lessons. Design the sword before arc 2's panels; Cassian forged his own at his
+  father's smithy, so Brenna's should echo the Vale forge's style without copying Cassian's blade.
 - **Brenna takes the forge.** With no son, Brenna becomes the smith herself, against everyone's
   advice: a daughter doing a son's work, like Wren. She rebuilds the Ember Cross smithy after the
   war's first year. In arc 2 she forges Wren's sword without knowing whose it is, the same plain
