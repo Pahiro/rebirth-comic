@@ -291,7 +291,8 @@ panels:
     action: the little girl lands on the drake's neck and drives the sword down to the hilt behind its head; its head jerks up, mouth wide; stones fly off the top of the wall and dust bursts out in a ring around them
     lighting: moonlight and the flare of the drake's throat
     text:
-      - {type: sfx, text: "THUNK", sfx: impact}
+      - {type: sfx, text: "THUNK", sfx: impact, at: [0.494, 0.636]}
+    focus: [0.5, 0]
   - id: p24
     frame: inset
     overlap: 0.15
