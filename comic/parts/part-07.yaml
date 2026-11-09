@@ -23,14 +23,14 @@ panels:
     location: nursery
     characters: [nurse, maribel]
     props: [small_bed]
-    pose: {nurse: 'standing in the half-open doorway, leaning in to look; one hand holds a short candlestick up at chest height, her elbow bent close to her body; her other arm is hidden behind the door', maribel: 'lying in bed with her eyes shut, one arm across the bolster beside her'}
-    blocking: the nurse in the doorway on the right, half hidden by the door, only one arm visible, holding the candle; the bed on the left, the older girl lying with her arm across the shape beside her
+    pose: {nurse: 'standing in the half-open doorway, leaning in to look; one hand holds a short candlestick up at chest height, her elbow bent close to her body; her other arm is hidden behind the door', maribel: 'lying in bed with her eyes shut, one arm curled round a doll tucked under the quilt beside her, only the doll''s dark hair showing on the pillow'}
+    blocking: the nurse in the doorway on the right, half hidden by the door, only one arm visible, holding the candle; the bed on the left, the older girl lying with her arm round the doll-shaped lump beside her
     shot: medium-wide shot from inside the dark room
-    action: the nurse peers in round the door holding up a candle; in the bed the older girl lies with her eyes shut and her arm across the bolster, so that it looks like two sleeping girls
+    action: the nurse peers in round the door holding up a candle; in the bed the older girl lies with her eyes shut and her arm curled round a doll tucked under the quilt with only its dark hair showing on the pillow, so that it looks like two sleeping girls
     lighting: night, the nurse's candle
     text:
       - {type: narration, text: "So that if Nurse looked in, she'd see two sleeping girls.", at: [0.255, 0.593], wrap: 0.52}
-      - {type: narration, text: "she tucks a doll under the quilt with just its hair showing, then curls her arm around it", at: [0.322, 0.031]}
+      - {type: narration, text: "When I went out at night, she'd tuck my old doll under the quilt with just its hair showing, and curl her arm round it,", at: [0.394, 0.027], wrap: 0.701}
   - id: p03
     frame: full
     location: great_hall
