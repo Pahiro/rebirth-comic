@@ -465,6 +465,46 @@ characters:
       base: a long, sober dove-grey velvet robe-coat to the ankles, very fine but deliberately plain, with no embroidery or jewels, a high white linen collar, soft grey leather shoes; a small plain gold sunburst of the Dawn on a simple plain gold chain at his throat
       back: plain back of the long dove-grey velvet robe-coat
 
+  # ---- Chapter 9: The Trials (all derived unless the prose says otherwise) ----
+  sir_holm:
+    aka: [champion, big man, master of the lists]
+    heritage: northern European-looking, fair skin weathered by years outdoors   # derived
+    identity: "Sir Corwin Holm, the King's Champion: man, about 50, very big and broad (192 cm), heavy-shouldered and thick-necked with a thick waist, a broad, flat, heavy-jowled impassive face like a closed gate, a wide flattened nose, heavy straight black brows, small deep-set dark-brown eyes, a smooth clean-shaven heavy jaw with no stubble, an old white scar through his lower lip"   # "a big, quiet man with a face like a closed gate" (prose); redrawn 2026-11-10, v1 copied Cassian
+    hair: thick black hair cropped very short all over, evenly grey at both temples, no streak
+    outfit:   # derived: the Champion's colours are the King's crimson, set against Halden's white
+      base: >-
+        a long knee-length surcoat of fine deep crimson wool, clean and well kept with a straight, neatly
+        hemmed edge, worn over a fine shirt of bright polished steel mail with long sleeves, bare hands with
+        no gauntlets, a broad black leather belt, dark-grey breeches, plain smooth black riding boots, a heavy
+        plain gold chain of office across the shoulders
+      front: a plain gold embroidered sunburst on the chest of the crimson surcoat
+      back: plain crimson back of the surcoat, no emblem
+  piers_avery:
+    aka: [boy, earl's heir, champion of the bouts]
+    heritage: northern European-looking, fair skin with a healthy outdoor flush   # derived
+    identity: "Piers Avery, the Earl of Stour's heir: boy, 14, tall for his age (175 cm), long-limbed and already broad in the shoulders, a handsome, sharp-boned face with a straight nose, hazel eyes, a confident half-smile, sure of himself"   # "tall for fourteen and already sure of it" (prose)
+    hair: thick straight auburn-red hair cut short at the sides and swept up and back on top
+    outfit:   # derived: the Stour colours, deep blue and silver
+      base: >-
+        a close-fitting quilted arming doublet of deep blue linen with silver points at the shoulders, a
+        white linen shirt showing at the collar, a narrow black sword belt, dark-grey breeches, tall
+        polished black boots
+      back: plain quilted deep-blue back of the arming doublet
+  herald:
+    aka: [herald]
+    sheet: false
+    heritage: northern European-looking, pale skin   # derived
+    identity: "the King's herald: man, about 40, thin and upright, a long solemn clean-shaven face"
+    hair: short, neat dark hair
+    outfit: a tabard quartered crimson and gold with a gold sunburst on the crimson quarters, worn over a black doublet with long sleeves, black hose, a flat black velvet cap
+  harlow_lord:
+    aka: [man in green]
+    sheet: false
+    heritage: northern European-looking, florid skin   # derived
+    identity: "the Lord of Harlow Reach: man, about 60, heavy and florid, jowly, a grey forked beard"
+    hair: thin grey hair
+    outfit: a doublet of rich green velvet, a heavy gold chain of office across the chest
+
 
 # How each kind of mana looks (story/mana-visuals.md). Panels use these ids in fx: [{power: ...}].
 powers:
@@ -607,6 +647,44 @@ props:
     description: a small folding fan of plain ivory-coloured paper on thin pale wooden sticks, painted with a single sprig of grey-green willow leaves, a short loop of faded green silk cord at the end
   ashgrove_carriage:   # ch 8; derived
     description: an old-fashioned, well-kept but shabby black travelling carriage on four tall spoked wheels, its black lacquer dulled and scratched, small square windows with faded dark-green curtains, a trunk strapped on the back under oiled canvas, the Ashgrove arms on the door painted over long ago to a plain dark patch, drawn by two bay horses with a coachman in a brown coat up on the box
+
+  # ── Chapter 9 ──
+  trials_sword:
+    sheet: true
+    # the blades of the lists, the same for every entrant in the forms; edged blades, the bouts blunted
+    description: >-
+      a light, slender sword of the King's lists about 85 cm long: a narrow, straight, bright steel blade
+      with a shallow central groove, a simple straight gilded crossguard with small round finials, a grip
+      wound with white leather, a small round gilded pommel; no scabbard
+  silk_frame:
+    sheet: true
+    description: >-
+      a tall wooden frame standing on the sand: two upright posts of white-painted wood about 2 m high,
+      set 1 m apart on heavy square wooden feet, joined at the top by a white crossbar; from the middle
+      of the crossbar hangs a single strip of plain white silk a hand's breadth wide, falling straight to
+      just above the sand. Nothing else hangs from it; it is never a door, an arch or a gate
+  stone_stand:
+    sheet: true
+    # the resonance stone at the Trials: "on a little gilded stand, so that it could hear each of us draw"
+    description: >-
+      the resonance stone, a smooth egg of cloudy pale-grey crystal the size of a man's fist, without
+      facets or markings, set upright in a small gilded stand: a low round gilt base the width of a hand
+      with three short curved gilt claws holding the egg; no cushion. Unlit it is dull grey; it glows from
+      inside when it is lit
+  champion_sunburst:
+    sheet: true
+    description: >-
+      a small brooch of gold about 5 cm across, shaped as a sunburst: a round domed centre with twelve
+      straight pointed rays of alternating length, a plain pin on the back; bright polished gold, no
+      jewels, no writing
+  forms_book:
+    description: a small, thin book bound in faded pink cloth, open to pages of fine line drawings of a young lady in a wide skirt holding a sword in different positions, no writing on the pages
+  isolde_fan:
+    description: a plain folding fan of dark-green silk on dark wooden sticks, closed
+  herald_scroll:
+    description: a long scroll of cream paper unrolled downward from a wooden roller
+  oil_rag:
+    description: a small greasy cloth rag
 
 
 locations:
@@ -1041,6 +1119,60 @@ locations:
       bed's head, looking out over the dark river at the lights of a palace on the far bank; the door is
       in the right wall; the room is never mirrored
 
+  # ── Chapter 9 ──
+  tiltyard:
+    setting: exterior
+    sheet: true
+    description: >-
+      the royal tiltyard below the palace walls of Solmere on a summer day: a broad level ground of raked
+      pale sand with a large marked circle in its middle, enclosed by a waist-high wooden rail painted white;
+      along one long side, tall tiered wooden stands crowded with courtiers in rich clothes, with a canopied
+      royal box of crimson and gold at their centre; at the rail in front of the stands a long judges'
+      table under a white awning; behind the far side of the yard rise the tall white palace walls with gold
+      roofs; white and gold banners on poles
+    layout: >-
+      seen from the sand, the stands are always behind the judges' table and the royal box is at the
+      centre of the stands, raised above everyone; the judges' table stands at the rail directly in front
+      of the stands with exactly three chairs behind it; the palace wall closes the opposite side; the
+      circle of sand is in the middle of the yard and the silk frame, when it is up, stands in the centre
+      of the circle
+  river_yard:
+    setting: exterior
+    sheet: true
+    description: >-
+      the small, cramped cobbled stable yard behind a tall, narrow rented town house by the river: old
+      uneven cobbles with loose straw scattered over them, a short row of two stable doors in a weathered
+      brick wall, a long stone water trough, a square stone mounting block with three worn steps, a
+      wooden water butt, a narrow gate in a high brick wall; the tall back of the narrow house with small
+      windows rising over it
+    layout: >-
+      the stable doors are in the left-hand wall; the water trough stands against the right-hand wall with
+      the mounting block beside it nearer the house; the house is behind the viewer's back when looking at
+      the gate, which is in the far wall; straw lies thickest in front of the stable doors
+  river_stair:
+    setting: interior
+    description: >-
+      the steep, narrow wooden stair of an old, narrow rented town house: dark, worn wooden steps between
+      bare whitewashed walls, a thin wooden handrail, a narrow passage of bare boards at the foot with a
+      plain wooden door to a parlour standing a hand's width ajar
+  river_parlour:
+    setting: interior
+    description: >-
+      a small, plain front parlour in a rented town house: faded yellow walls, two worn armchairs either
+      side of a small cold fireplace, a narrow window onto the street, a threadbare rug
+  river_dining:
+    setting: interior
+    description: >-
+      a small, plain dining room in a rented town house by the river: a dark oak table set for supper with
+      a white cloth, pewter plates and candles in pewter sticks, high-backed wooden chairs, a dark sideboard,
+      faded green walls, one narrow window with the curtains drawn
+  palace_courtyard:
+    setting: exterior
+    description: >-
+      a paved inner courtyard of the royal palace of Solmere at night: pale flagstones, tall white walls with
+      rows of tall arched windows glowing warm gold with the light of a feast inside, iron torch brackets
+      with burning torches along the walls, and in the far wall a dark round-headed arch leading through to
+      the stables
 
 prompt_state_keys: [time, weather]
 

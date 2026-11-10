@@ -488,6 +488,22 @@ king_osric:
         gold spikes shaped like the rays of the sun
       back: the plain white ermine mantle hanging down the back
     hair: thin grey hair combed straight back
+- version: 2
+  look_hash: 4b608d7fff
+  first_needed: 9/p85
+  image: refsheets/king_osric-v2.png
+  approved: true
+  look:
+    heritage: northern European-looking, pale sallow skin
+    identity: 'King Osric the Third: man, about 45, tall, thin and very upright, a
+      long narrow face with lean cheeks, a narrow, neatly trimmed dark-brown beard,
+      pale watery-blue eyes that never stop moving'
+    outfit:
+      base: a long robe of deep crimson velvet with gold-embroidered cuffs and hem,
+        a heavy white ermine mantle over the shoulders, many gold rings, a crown of
+        gold spikes shaped like the rays of the sun
+      back: the plain white ermine mantle hanging down the back
+    hair: dark-brown hair combed straight back, only a touch of grey at the temples
 luminant_crane:
 - version: 1
   look_hash: 4fc5002fea
@@ -641,6 +657,25 @@ lady_isolde:
         cord
     hair: long dark chestnut-brown hair pinned up neatly at the back of the head,
       a few loose strands at the temples
+- version: 3
+  look_hash: 0602fbeb78
+  first_needed: 9/p01
+  image: refsheets/lady_isolde-v3.png
+  approved: true
+  look:
+    heritage: northern European-looking, fair skin with cool undertones
+    identity: 'Lady Isolde Ashgrove: woman, 44, slender and elegant, oval face, high
+      cheekbones, soft green eyes, fine lines at the corners of her eyes and mouth,
+      her face thinner and more severe than in her youth'
+    outfit:
+      base: a long, high-waisted gown of dark moss-green wool with long fitted sleeves
+        and a square neckline edged in plain cream lace, a narrow dark-brown leather
+        belt, a small silver locket on a fine chain, plain dark-brown leather shoes
+      back: plain back of the moss-green gown, laced closed down the spine with dark-green
+        cord
+    hair: long dark chestnut-brown hair pinned up neatly at the back of the head,
+      a few loose strands at the temples, several fine threads of silver-grey at the
+      left temple
 baby_wren:
 - version: 1
   look_hash: c0f6b5d89b
@@ -728,6 +763,26 @@ lord_edric:
       back: plain back of the long burgundy coat with a single vent
     hair: straight dark-blond hair cut short and combed back from a high forehead,
       receding a little at the temples
+- version: 2
+  look_hash: 7a43636b3d
+  first_needed: 9/p03
+  image: refsheets/lord_edric-v2.png
+  approved: true
+  look:
+    heritage: northern European-looking, fair skin with cool undertones
+    identity: 'Lord Edric Ashgrove: man, about 50, tall (188 cm) and lean, a long
+      narrow face grown gaunt, a straight nose and a clean-shaven, firmly closed mouth,
+      cool grey eyes with heavy tired shadows beneath them, two deep lines between
+      the brows and deep lines from nose to mouth'
+    outfit:
+      base: a long, fitted dark-burgundy wool frock coat of fine cloth, worn shiny
+        at the elbows, both cuffs visibly darned with slightly mismatched thread;
+        a high-collared ivory linen shirt, a dark-grey waistcoat with plain pewter
+        buttons, charcoal breeches, tall black riding boots, a plain silver signet
+        ring on the right hand
+      back: plain back of the long burgundy coat with a single vent
+    hair: straight dark-blond hair heavily streaked with grey, cut short and combed
+      back from a high forehead, receding at the temples
 prop:cradle:
 - version: 1
   look_hash: 9b6530e0f0
@@ -1406,6 +1461,81 @@ wren:
     age: 'about 12 years old, suddenly grown: a hand''s breadth taller than at 10,
       slim, long-legged and coltish, her face a little longer and less round though
       still clearly a child''s; still a head shorter than her 15-year-old sister'
+- version: 19
+  look_hash: 079975d612
+  first_needed: 9/p01
+  image: refsheets/wren-v19.png
+  approved: true
+  look:
+    heritage: northern European-looking, fair skin with cool undertones
+    identity: 'Wren Ashgrove: girl, small and slight for her age, a soft round face
+      with a small pointed chin, large expressive grey-green eyes with long dark lashes
+      and a gaze far too steady and knowing for a child, a small straight nose, a
+      tiny pale mole high on her right cheek, just under her right eye (on the viewer''s
+      left when she faces the viewer)'
+    outfit:
+      base: a long, plain, high-necked day gown of faded slate-blue wool reaching
+        her ankles, made over from her elder sister's old one, long fitted sleeves,
+        a small white linen collar, a narrow black belt at the waist, black leather
+        shoes
+      back: plain back of the slate-blue gown, buttoned down the spine with small
+        black buttons
+    hair: long, straight, very dark brown hair, almost black, with a blunt fringe;
+      the rest plaited into one neat, tight braid that hangs down her back to between
+      the shoulder blades, a small bow of narrow bright cardinal-red silk ribbon tied
+      at the top of the braid at the nape and a plain black ribbon binding its end
+    age: 'about 14 years old: slim and slight, still small for her age, her face longer
+      and finer than at 12, the first hint of a young lady''s figure but still clearly
+      a girl, still shorter than her elder sister'
+- version: 20
+  look_hash: 75bd22b9ae
+  first_needed: 9/p46
+  image: refsheets/wren-v20.png
+  approved: true
+  look:
+    heritage: northern European-looking, fair skin with cool undertones
+    identity: 'Wren Ashgrove: girl, small and slight for her age, a soft round face
+      with a small pointed chin, large expressive grey-green eyes with long dark lashes
+      and a gaze far too steady and knowing for a child, a small straight nose, a
+      tiny pale mole high on her right cheek, just under her right eye (on the viewer''s
+      left when she faces the viewer)'
+    outfit:
+      base: a plain, modest gown of pale sand-coloured silk, a high round neckline
+        edged with a narrow band of white lace, long close-fitting sleeves, a fitted
+        bodice and a full, light skirt to the ankles that swings out when she turns,
+        a narrow white silk sash at the waist, soft pale leather slippers
+      back: plain back of the sand-coloured gown, laced closed with white cord, the
+        white sash tied in a small bow
+    hair: long, straight, very dark brown hair, almost black, with a blunt fringe;
+      the rest plaited into one neat, tight braid that hangs down her back to between
+      the shoulder blades, a small bow of narrow bright cardinal-red silk ribbon tied
+      at the top of the braid at the nape and a plain black ribbon binding its end
+    age: 'about 14 years old: slim and slight, still small for her age, her face longer
+      and finer than at 12, the first hint of a young lady''s figure but still clearly
+      a girl, still shorter than her elder sister'
+- version: 21
+  look_hash: eea5a6da3a
+  first_needed: 9/p121
+  image: refsheets/wren-v21.png
+  approved: true
+  look:
+    heritage: northern European-looking, fair skin with cool undertones
+    identity: 'Wren Ashgrove: girl, small and slight for her age, a soft round face
+      with a small pointed chin, large expressive grey-green eyes with long dark lashes
+      and a gaze far too steady and knowing for a child, a small straight nose, a
+      tiny pale mole high on her right cheek, just under her right eye (on the viewer''s
+      left when she faces the viewer)'
+    outfit:
+      base: a plain long-sleeved white cotton nightdress to the ankles with a small
+        frilled collar, bare feet
+      back: plain back of the white nightdress
+    hair: long, straight, very dark brown hair, almost black, with a blunt fringe;
+      the rest plaited into one neat, tight braid that hangs down her back to between
+      the shoulder blades, a small bow of narrow bright cardinal-red silk ribbon tied
+      at the top of the braid at the nape and a plain black ribbon binding its end
+    age: 'about 14 years old: slim and slight, still small for her age, her face longer
+      and finer than at 12, the first hint of a young lady''s figure but still clearly
+      a girl, still shorter than her elder sister'
 loc:ashgrove_manor:
 - version: 1
   look_hash: 56bd2fc326
@@ -1468,6 +1598,21 @@ acolyte:
       front: a gold eight-spoked sun wheel stitched on the chest of the robe
       back: plain white back of the robe
     hair: head shaved completely bald
+- version: 2
+  look_hash: c838620dd8
+  first_needed: 9/p41
+  image: refsheets/acolyte-v2.png
+  approved: true
+  look:
+    heritage: southern European-looking, olive skin
+    identity: 'the examiner: man, about 28, slim, a smooth clean-shaven face a little
+      fuller than in his youth, large dark-brown eyes, a fixed polite smile'
+    outfit:
+      base: long white robes of fine wool with wide sleeves, a narrow gold stole hanging
+        from both shoulders, a white rope belt, soft white shoes
+      front: a gold eight-spoked sun wheel stitched on the chest of the robe
+      back: plain white back of the robe, the gold stole hanging behind the neck
+    hair: head shaved completely bald
 prop:resonance_stone:
 - version: 1
   look_hash: 807db44430
@@ -1519,6 +1664,24 @@ roderic:
       confident oval face, cool grey eyes like his uncle''s, a straight nose, a thin,
       carefully groomed new blond moustache, and a pleasant, practised smile that
       never reaches the eyes'
+    outfit:
+      base: a fashionable fitted doublet of sky-blue silk with a row of small silver
+        buttons, a white linen shirt with lace at the cuffs and a falling lace collar,
+        dove-grey breeches, polished black knee boots, a short dark-blue half-cape
+        slung over his left shoulder
+      back: the short dark-blue half-cape over the left shoulder of the sky-blue doublet
+    hair: wavy dark-blond hair worn to the collar and swept back
+- version: 3
+  look_hash: ac26669522
+  first_needed: 9/p114
+  image: refsheets/roderic-v3.png
+  approved: true
+  look:
+    heritage: northern European-looking, fair skin with cool undertones
+    identity: 'Roderic Ashgrove: man, 24, tall, slim and handsome, a little fuller
+      in the face than at 18, a smooth, confident oval face, cool grey eyes like his
+      uncle''s, a straight nose, a well-groomed full blond moustache, and a pleasant,
+      practised smile that never reaches the eyes'
     outfit:
       base: a fashionable fitted doublet of sky-blue silk with a row of small silver
         buttons, a white linen shirt with lace at the cuffs and a falling lace collar,
@@ -1631,6 +1794,25 @@ rusk:
         with the sleeves rolled to the elbow, faded dark-blue wool breeches, old tall
         brown riding boots cracked at the ankles, a plain wide brown leather belt
       back: plain back of the worn brown leather jerkin
+    hair: iron-grey hair cropped short, thinning on top
+- version: 2
+  look_hash: 518c1a9a6d
+  first_needed: 9/p84
+  image: refsheets/rusk-v2.png
+  approved: true
+  look:
+    heritage: northern European-looking, weathered ruddy skin
+    identity: 'Master Tobin Rusk: man, about 60, big and broad (186 cm) and a little
+      heavy, slow-moving, a weathered square face with a broken, crooked nose, deep
+      crow''s feet, small sharp grey eyes, a short grizzled grey beard; his left hand
+      is missing its ring finger and little finger, healed to old stumps'
+    outfit:
+      base: 'his old good coat: a long, old-fashioned dark-green broadcloth coat to
+        the knee, carefully brushed, its cut thirty years out of date and worn shiny
+        at the seams, a row of dull brass buttons, over a clean white linen shirt
+        and a plain dark waistcoat, faded dark-blue wool breeches, old brown riding
+        boots polished as well as they will go'
+      back: plain back of the long dark-green coat, a single vent
     hair: iron-grey hair cropped short, thinning on top
 loc:practice_yard:
 - version: 1
@@ -1946,3 +2128,127 @@ loc:river_bedroom:
       the far wall beside the bed's head, looking out over the dark river at the lights
       of a palace on the far bank; the door is in the right wall; the room is never
       mirrored
+loc:tiltyard:
+- version: 1
+  look_hash: 1bbaca3fec
+  first_needed: 9/p11
+  image: refsheets/loc-tiltyard-v1.png
+  approved: true
+  look:
+    place: 'the royal tiltyard below the palace walls of Solmere on a summer day:
+      a broad level ground of raked pale sand with a large marked circle in its middle,
+      enclosed by a waist-high wooden rail painted white; along one long side, tall
+      tiered wooden stands crowded with courtiers in rich clothes, with a canopied
+      royal box of crimson and gold at their centre; at the rail in front of the stands
+      a long judges'' table under a white awning; behind the far side of the yard
+      rise the tall white palace walls with gold roofs; white and gold banners on
+      poles'
+    layout: seen from the sand, the stands are always behind the judges' table and
+      the royal box is at the centre of the stands, raised above everyone; the judges'
+      table stands at the rail directly in front of the stands with exactly three
+      chairs behind it; the palace wall closes the opposite side; the circle of sand
+      is in the middle of the yard and the silk frame, when it is up, stands in the
+      centre of the circle
+prop:silk_frame:
+- version: 1
+  look_hash: 8d49e0c52f
+  first_needed: 9/p13
+  image: refsheets/prop-silk_frame-v1.png
+  approved: true
+  look:
+    object: 'a tall wooden frame standing on the sand: two upright posts of white-painted
+      wood about 2 m high, set 1 m apart on heavy square wooden feet, joined at the
+      top by a white crossbar; from the middle of the crossbar hangs a single strip
+      of plain white silk a hand''s breadth wide, falling straight to just above the
+      sand. Nothing else hangs from it; it is never a door, an arch or a gate'
+loc:river_yard:
+- version: 1
+  look_hash: 3665df7e1c
+  first_needed: 9/p14
+  image: refsheets/loc-river_yard-v1.png
+  approved: true
+  look:
+    place: 'the small, cramped cobbled stable yard behind a tall, narrow rented town
+      house by the river: old uneven cobbles with loose straw scattered over them,
+      a short row of two stable doors in a weathered brick wall, a long stone water
+      trough, a square stone mounting block with three worn steps, a wooden water
+      butt, a narrow gate in a high brick wall; the tall back of the narrow house
+      with small windows rising over it'
+    layout: the stable doors are in the left-hand wall; the water trough stands against
+      the right-hand wall with the mounting block beside it nearer the house; the
+      house is behind the viewer's back when looking at the gate, which is in the
+      far wall; straw lies thickest in front of the stable doors
+piers_avery:
+- version: 1
+  look_hash: 599f59d254
+  first_needed: 9/p38
+  image: refsheets/piers_avery-v1.png
+  approved: true
+  look:
+    heritage: northern European-looking, fair skin with a healthy outdoor flush
+    identity: 'Piers Avery, the Earl of Stour''s heir: boy, 14, tall for his age (175
+      cm), long-limbed and already broad in the shoulders, a handsome, sharp-boned
+      face with a straight nose, hazel eyes, a confident half-smile, sure of himself'
+    outfit:
+      base: a close-fitting quilted arming doublet of deep blue linen with silver
+        points at the shoulders, a white linen shirt showing at the collar, a narrow
+        black sword belt, dark-grey breeches, tall polished black boots
+      back: plain quilted deep-blue back of the arming doublet
+    hair: thick straight auburn-red hair cut short at the sides and swept up and back
+      on top
+prop:trials_sword:
+- version: 1
+  look_hash: cc2ef8c01a
+  first_needed: 9/p38
+  image: refsheets/prop-trials_sword-v1.png
+  approved: true
+  look:
+    object: 'a light, slender sword of the King''s lists about 85 cm long: a narrow,
+      straight, bright steel blade with a shallow central groove, a simple straight
+      gilded crossguard with small round finials, a grip wound with white leather,
+      a small round gilded pommel; no scabbard'
+sir_holm:
+- version: 1
+  look_hash: b1cf40bd33
+  first_needed: 9/p41
+  image: refsheets/sir_holm-v1.png
+  approved: true
+  look:
+    heritage: northern European-looking, fair skin weathered by years outdoors
+    identity: 'Sir Corwin Holm, the King''s Champion: man, about 50, very big and
+      broad (192 cm), heavy-shouldered and thick-necked with a thick waist, a broad,
+      flat, heavy-jowled impassive face like a closed gate, a wide flattened nose,
+      heavy straight black brows, small deep-set dark-brown eyes, a smooth clean-shaven
+      heavy jaw with no stubble, an old white scar through his lower lip'
+    outfit:
+      base: a long knee-length surcoat of fine deep crimson wool, clean and well kept
+        with a straight, neatly hemmed edge, worn over a fine shirt of bright polished
+        steel mail with long sleeves, bare hands with no gauntlets, a broad black
+        leather belt, dark-grey breeches, plain smooth black riding boots, a heavy
+        plain gold chain of office across the shoulders
+      front: a plain gold embroidered sunburst on the chest of the crimson surcoat
+      back: plain crimson back of the surcoat, no emblem
+    hair: thick black hair cropped very short all over, evenly grey at both temples,
+      no streak
+prop:stone_stand:
+- version: 1
+  look_hash: 6aeb892d1f
+  first_needed: 9/p41
+  image: refsheets/prop-stone_stand-v1.png
+  approved: true
+  look:
+    object: 'the resonance stone, a smooth egg of cloudy pale-grey crystal the size
+      of a man''s fist, without facets or markings, set upright in a small gilded
+      stand: a low round gilt base the width of a hand with three short curved gilt
+      claws holding the egg; no cushion. Unlit it is dull grey; it glows from inside
+      when it is lit'
+prop:champion_sunburst:
+- version: 1
+  look_hash: 519383001f
+  first_needed: 9/p85
+  image: refsheets/prop-champion_sunburst-v1.png
+  approved: true
+  look:
+    object: 'a small brooch of gold about 5 cm across, shaped as a sunburst: a round
+      domed centre with twelve straight pointed rays of alternating length, a plain
+      pin on the back; bright polished gold, no jewels, no writing'
