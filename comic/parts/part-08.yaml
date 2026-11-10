@@ -174,7 +174,7 @@ panels:
     frame: full
     location: carriage
     characters: [lady_isolde, maribel, wren]
-    pose: {lady_isolde: 'sitting upright, lecturing, one finger raised', maribel: 'sitting with her hands folded, gazing out of the window', wren: 'sitting with her hands folded, listening carefully'}
+    pose: {lady_isolde: 'sitting upright, lecturing, both hands resting together in her lap, her chin lifted', maribel: 'sitting with her hands folded, her face turned away to look out of the window beside her', wren: 'sitting with her hands folded, listening carefully'}
     blocking: the mother sits alone on the backward-facing bench on the left; the two girls sit side by side on the forward-facing bench on the right, the older girl by the window
     shot: medium-wide shot across the carriage
     action: inside the swaying carriage the mother lectures her two daughters, who sit opposite her
@@ -463,8 +463,8 @@ panels:
     action: back in the present, the girl stands rigid before the list, her jaw set
     lighting: shadow of the doorway
     text:
-      - {type: narration, text: "Nobody had dragged a cart across the ford this time. There'd been nobody to do it."}
-      - {type: narration, text: "I read the names. I didn't expect to know any."}
+      - {type: narration, text: "Nobody had dragged a cart across the ford this time. There'd been nobody to do it.", at: [1.048, 0.537]}
+      - {type: narration, text: "I read the names. I didn't expect to know any.", at: [0.991, 0.844]}
   - id: p40
     frame: inset
     location: cathedral_steps
@@ -499,7 +499,7 @@ panels:
     style_ref: panels/07-p40.png
     text:
       - {type: narration, text: "He'd opened an inn in Varn with a wife who could throw a man out of it single-handed."}
-      - {type: narration, text: "He'd named his first son Cass. He'd been alive when I died."}
+      - {type: narration, text: "He'd named his first son Cass. He'd been alive when I died.", at: [-0.072, 0.986]}
   - id: p43
     frame: tall
     gap: pause
@@ -513,7 +513,6 @@ panels:
       - {type: narration, text: "Aged seventeen."}
       - {type: narration, text: "I stood there for a long time."}
   - id: p44
-    frame: half
     location: cathedral_steps
     characters: [lord_edric]
     pose: {lord_edric: 'stopped on the steps, half turned, looking down with a small frown'}
@@ -522,17 +521,19 @@ panels:
     action: the father has come out of the cathedral with another house's steward and stopped, frowning down at his daughter
     lighting: afternoon sun
     text:
-      - {type: speech, speaker: lord_edric, text: "What are you doing here?"}
+      - {type: speech, speaker: lord_edric, text: "What are you doing here?", at: [0.066, 0.147], to: [0.416, 0.26]}
+    focus: [0.5, 0]
+    frame: inset
   - id: p45
     frame: inset
     location: cathedral_steps
     characters: [wren]
-    pose: {wren: looking up at him calmly}
-    shot: close-up
-    action: the girl looks up at her father, calm
+    pose: {wren: looking up calmly at someone above and out of frame}
+    shot: close-up, slightly high angle, the girl alone in the frame
+    action: the girl alone, looking up calmly at someone out of frame above her; nobody else in the picture
     lighting: shadow of the doorway
     text:
-      - {type: speech, speaker: wren, text: "Reading."}
+      - {type: speech, speaker: wren, text: "Reading.", at: [0.963, 0.103], to: [0.227, 0.335]}
   - id: p46
     frame: half
     location: cathedral_steps
@@ -566,7 +567,8 @@ panels:
     action: the father walks down the steps without looking back; the girl stays by the doors
     lighting: afternoon sun
     text:
-      - {type: speech, speaker: lord_edric, text: "Your mother's looking for you."}
+      - {type: speech, speaker: lord_edric, text: "Your mother's looking for you.", at: [0.567, 0.927], to: [0.448, 0.602]}
+    focus: [0.5, 0.1]
   - id: p49
     frame: full
     scene_break: true
@@ -579,8 +581,8 @@ panels:
     lighting: bright afternoon light from the tall windows
     text:
       - {type: narration, text: "They talked about us at court. Of course they did. They did it behind their fans, which my mother had taught us to read."}
-      - {type: whisper, text: "Mortgaged to the chimneys. And no son."}
-      - {type: whisper, text: "Well. The elder girl is pretty, I suppose."}
+      - {type: whisper, text: "Mortgaged to the chimneys. And no son.", to: [0.221, 0.264]}
+      - {type: whisper, text: "Well. The elder girl is pretty, I suppose.", to: [0.316, 0.409]}
   - id: p50
     frame: half
     location: palace_gallery
@@ -592,7 +594,7 @@ panels:
     lighting: bright afternoon light
     text:
       - {type: narration, text: "Maribel smiled at them both as we went by, exactly the right smile:"}
-      - {type: narration, text: "the second one my mother had taught us, the one for ladies of higher rank who had just insulted you."}
+      - {type: narration, text: "the second one my mother had taught us, the one for ladies of higher rank who had just insulted you.", at: [-0.072, 0.869]}
   - id: p51
     frame: inset
     gap: pause
@@ -635,9 +637,9 @@ panels:
     action: the old knight straightens slowly, looking after the lord; the girl looks up at him
     lighting: afternoon light
     text:
-      - {type: speech, speaker: wren, text: "Who was that?"}
-      - {type: speech, speaker: rusk, text: "Lord of Harlow Reach."}
-      - {type: speech, speaker: rusk, text: "Should've been me, once. A long time ago."}
+      - {type: speech, speaker: wren, text: "Who was that?", at: [0.612, 0.488], to: [0.722, 0.358]}
+      - {type: speech, speaker: rusk, text: "Lord of Harlow Reach.", at: [-0.023, 0.683]}
+      - {type: speech, speaker: rusk, text: "Should've been me, once. A long time ago.", at: [0.518, 1.006]}
   - id: p55
     frame: inset
     location: palace_gallery
@@ -659,7 +661,7 @@ panels:
     action: the girl looks back down the long bright gallery at the distant figure in green velvet
     lighting: afternoon light
     text:
-      - {type: narration, text: "I looked back down the gallery at the green velvet and thought about thirty years."}
+      - {type: narration, text: "I looked back down the gallery at the green velvet and thought about thirty years.", at: [0.663, 1.034]}
   - id: p57
     frame: bleed
     scene_break: true
@@ -696,7 +698,7 @@ panels:
     action: the mother presents her daughters; the young knight bows to the older girl, who blushes
     lighting: warm gold candlelight
     text:
-      - {type: narration, text: "My mother brought us to him, because everybody brought their daughters to him."}
+      - {type: narration, text: "My mother brought us to him, because everybody brought their daughters to him.", at: [0.482, -0.055]}
   - id: p60
     frame: half
     location: hall_of_dawn
@@ -750,7 +752,7 @@ panels:
     action: the girl holds the fan, her face composed and polite, her eyes cold and steady
     lighting: warm gold candlelight
     text:
-      - {type: narration, text: "I took the fan. My hand didn't shake. Cassian had stood at the edge of the burial pits, and I could stand here."}
+      - {type: narration, text: "I took the fan. My hand didn't shake. Cassian had stood at the edge of the burial pits, and I could stand here.", at: [0.505, 0.949]}
       - {type: speech, speaker: wren, text: "Thank you, Sir Halden."}
   - id: p65
     frame: half
@@ -762,8 +764,8 @@ panels:
     action: the young knight gets up, brushes his knee and turns back to the older sister
     lighting: warm gold candlelight
     text:
-      - {type: speech, speaker: halden, text: "My pleasure, my lady."}
-      - {type: narration, text: "I was forgotten, the way the Ninth Grade one always is, which was exactly what I wanted."}
+      - {type: speech, speaker: halden, text: "My pleasure, my lady.", to: [0.474, 0.212]}
+      - {type: narration, text: "I was forgotten, the way the Ninth Grade one always is, which was exactly what I wanted.", at: [0.497, 0.921]}
   - id: p66
     frame: wide
     location: hall_of_dawn
@@ -775,7 +777,7 @@ panels:
     action: the girl stands at the edge of the hall beside her mother, watching the young knight far across the floor
     lighting: warm gold candlelight
     text:
-      - {type: narration, text: "I stood beside my mother and watched him all evening."}
+      - {type: narration, text: "I stood beside my mother and watched him all evening.", at: [0.671, 0.775]}
   - id: p67
     frame: inset
     location: hall_of_dawn
@@ -785,7 +787,7 @@ panels:
     action: very close on the girl's cold, steady eyes, reflecting candlelight
     lighting: candlelight
     text:
-      - {type: narration, text: "I knew where the knife was, under my sleeve, where it always was now."}
+      - {type: narration, text: "I knew where the knife was, under my sleeve, where it always was now.", at: [0.028, 0.072]}
       - {type: narration, text: "I knew where his kidney was, and how long it took, and which door I'd go out of."}
   - id: p68
     frame: half
@@ -796,7 +798,7 @@ panels:
     action: the young knight laughs as he dances, carefree and boyish
     lighting: warm gold candlelight
     text:
-      - {type: narration, text: "He hadn't done anything yet. He was eighteen, and laughing, and he'd picked up a little girl's fan."}
+      - {type: narration, text: "He hadn't done anything yet. He was eighteen, and laughing, and he'd picked up a little girl's fan.", at: [0.987, 1.011]}
   - id: p69
     frame: tall
     location: hall_of_dawn
@@ -818,8 +820,8 @@ panels:
     action: the young knight dances with the older sister, both smiling
     lighting: warm gold candlelight
     text:
-      - {type: narration, text: "Cassian would have said no. Soldiers have rules, because without them all you are is a killer with a flag."}
-      - {type: narration, text: "I wasn't sure any more that I was Cassian."}
+      - {type: narration, text: "Cassian would have said no. Soldiers have rules, because without them all you are is a killer with a flag.", at: [0.003, 0.854]}
+      - {type: narration, text: "I wasn't sure any more that I was Cassian.", at: [1.044, 0.985]}
   - id: p71
     frame: inset
     gap: pause
@@ -916,8 +918,8 @@ panels:
     action: the girl stands by the orphans' cart and asks the woman minding them a question
     lighting: bright morning light
     text:
-      - {type: speech, speaker: wren, text: "How old is the little one?"}
-      - {type: speech, text: "Four, my lady."}
+      - {type: speech, speaker: wren, text: "How old is the little one?", at: [0.66, 0.031], to: [0.395, 0.254]}
+      - {type: speech, text: "Four, my lady.", to: [0.754, 0.575]}
   - id: p79
     frame: half
     location: cathedral_steps
@@ -930,7 +932,7 @@ panels:
     lighting: bright morning light
     text:
       - {type: narration, text: "Not her. Too old, and a boy. I'd known that the moment I saw him. I still asked."}
-      - {type: narration, text: "I asked about every pale-eyed child I ever saw, that year and every year after, as if one day the answer would be different."}
+      - {type: narration, text: "I asked about every pale-eyed child I ever saw, that year and every year after, as if one day the answer would be different.", at: [0.515, 0.93]}
   - id: p80
     frame: tall
     location: cathedral_steps
@@ -955,6 +957,7 @@ panels:
     text:
       - {type: narration, text: "That night, in the narrow bedroom of the house my father had rented by the river,"}
       - {type: narration, text: "Maribel and I lay in the dark and didn't sleep."}
+    zoom: 1.15
   - id: p82
     frame: half
     location: river_bedroom
@@ -999,8 +1002,8 @@ panels:
     lighting: night, faint blue window light
     text:
       - {type: speech, speaker: maribel, text: "He's very kind."}
-      - {type: narration, text: "I'd worn a mask for most of two lives. I knew what one looked like from the inside."}
-      - {type: narration, text: "I'd never seen Maribel wear one before."}
+      - {type: narration, text: "I'd worn a mask for most of two lives. I knew what one looked like from the inside.", at: [0.958, 1.154]}
+      - {type: narration, text: "I'd never seen Maribel wear one before.", at: [0.991, 1.424]}
   - id: p86
     frame: wide
     location: river_bedroom
@@ -1045,8 +1048,8 @@ panels:
     action: the older sister has turned over to sleep; the younger lies awake beside her, staring up
     lighting: night, very dark
     text:
-      - {type: narration, text: "She squeezed my hand, hard, and turned over and put her cold feet on my shins and went to sleep, or pretended to."}
-      - {type: narration, text: "I lay awake."}
+      - {type: narration, text: "She squeezed my hand, hard, and turned over and put her cold feet on my shins and went to sleep, or pretended to.", at: [0.251, 0.075]}
+      - {type: narration, text: "I lay awake.", at: [0.936, 0.338]}
   - id: p90
     frame: bleed
     location: river_bedroom
@@ -1058,6 +1061,8 @@ panels:
     text:
       - {type: narration, text: "Somewhere across the river, the lights of the palace were still burning, and Halden Brask was still dancing."}
       - {type: narration, text: "Nobody in the whole bright city was thinking about Wyle Crossing."}
+    zoom: 2
+    focus: [0.4, 0.35]
   - id: p91
     frame: full
     location: river_bedroom
