@@ -51,6 +51,8 @@ Panel framing (manhwa layout, composed per scene):
   overlap: 0.15  (inset only) pulls it up over the previous panel
   align:  left | right (inset)   focus: [x, y] crop centre   tilt: degrees (slanted edges)
   mirror: true flips the art left-right (focus and balloons then refer to the flipped picture)
+  zoom:   1.3 crops tighter than the frame needs (default 1), leaving room to pan the focus on both
+          axes. At 1 the art just fills the frame, so one focus axis has nothing to move.
   ratio:  override height/width
 """
 import argparse
@@ -1021,10 +1023,11 @@ def find_art(comic, part, panel):
     return next((c for c in candidates if c.exists()), None)
 
 
-def cover(img, w, h, focus):
-    """Crop to the w:h aspect around focus (fractions), then resize: like CSS object-fit: cover."""
+def cover(img, w, h, focus, zoom=1.0):
+    """Crop to the w:h aspect around focus (fractions), then resize: like CSS object-fit: cover.
+    zoom > 1 crops tighter, so the focus can pan on both axes."""
     fx, fy = focus
-    scale = max(w / img.width, h / img.height)
+    scale = max(w / img.width, h / img.height) * max(1.0, float(zoom or 1))
     cw, ch = w / scale, h / scale
     x0 = min(max(fx * img.width - cw / 2, 0), img.width - cw)
     y0 = min(max(fy * img.height - ch / 2, 0), img.height - ch)
@@ -1034,7 +1037,7 @@ def cover(img, w, h, focus):
 def frame_panel(art, w, h, panel, frame):
     """The art cropped into its frame: border, optional tilted (parallelogram) edges, inset sticker look."""
     w, h = int(w), int(h)
-    img = cover(art.convert("RGBA"), w, h, panel.get("focus", (0.5, 0.5)))
+    img = cover(art.convert("RGBA"), w, h, panel.get("focus", (0.5, 0.5)), panel.get("zoom", 1))
     tilt = float(panel.get("tilt", 0))
     dy = abs(w * math.tan(math.radians(tilt)))
     if tilt > 0:
@@ -1310,7 +1313,7 @@ def layout(comic, part, script, fonts, W):
             rect = rects[panel["id"]]
             info = autoplace.PanelInfo(comic, getattr(art, "filename", None), art.size if art else (1, 1),
                                        rect, panel.get("focus", (0.5, 0.5)), panel.get("clear"),
-                                       mirror=bool(panel.get("mirror"))) if art else \
+                                       mirror=bool(panel.get("mirror")), zoom=panel.get("zoom", 1)) if art else \
                 autoplace.PanelInfo(comic, None, (1, 1), rect, (0.5, 0.5), panel.get("clear"))
             others = [r for r in all_rects if r != rect]
             spill = max(spill, place_inner(inner, rect, panel, notes, W, info, others, all_items, bible, script_auto))

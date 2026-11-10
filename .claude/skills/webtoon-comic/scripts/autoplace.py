@@ -32,7 +32,7 @@ TAIL_W, ORDER_W, WRONG_FACE, TAIL_CROSS = 6.0, 0.35, 2.0, 3.0
 class PanelInfo:
     """Keep-clear data for one placed panel: maps strip coordinates to the art's weight map."""
 
-    def __init__(self, comic, art_path, art_size, rect, focus, boxes=None, mirror=False):
+    def __init__(self, comic, art_path, art_size, rect, focus, boxes=None, mirror=False, zoom=1.0):
         self.rect = rect
         self.wmap = self.faces = None
         # hand-drawn boxes from the panel's clear: list, as fractions of the frame; weight face | free
@@ -53,7 +53,7 @@ class PanelInfo:
         # the crop letter.cover() takes of the art, as fractions of the image
         W, H = art_size
         w, h = rect[2] - rect[0], rect[3] - rect[1]
-        scale = max(w / W, h / H)
+        scale = max(w / W, h / H) * max(1.0, float(zoom or 1))
         cw, ch = w / scale, h / scale
         fx, fy = focus
         x0 = min(max(fx * W - cw / 2, 0), W - cw)
