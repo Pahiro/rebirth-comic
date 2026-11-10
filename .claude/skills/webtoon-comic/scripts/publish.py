@@ -7,6 +7,10 @@ Reads COMIC/out/part-NN/slice-*.jpg (run letter.py, or "Render part" in the edit
 writes DIR (default COMIC/site/):
   index.html          title page and the list of parts
   part-NN/index.html  the part as one vertical scroll, with a progress line and a next-part card
+  read/index.html     the prose section, separate from the comic: its own contents page of the
+                      chapters (source/ch-NN.md) set by the bible's site.prose: `all`, or a list such as
+                      [1, 2, 3]; no prose section when it's unset
+  read/ch-NN/index.html  one chapter as a reading page
   part-NN/NN.jpg      the slices
 The site is plain static files, so any web server can host it. Parts without slices are listed as
 "coming soon". Pages carry noindex, so search engines leave a family site alone. The reader
@@ -111,6 +115,31 @@ footer{max-width:760px;margin:0 auto;padding:10px 20px 48px;color:var(--ash);fon
 .end .part{text-align:left;margin-bottom:18px}
 .end .home{color:var(--ash);font-size:16px}
 
+/* ---- prose ---- */
+.prose{max-width:36em;margin:0 auto;padding:92px 22px 40px;font:400 20px/1.7 var(--text);color:#e2dbcc}
+.prose h1{font:400 clamp(34px,8vw,48px)/1.1 var(--display);margin:0 0 6px;color:var(--bone)}
+.prose .kicker{display:block;font:400 15px/1 var(--text);color:var(--ember);letter-spacing:.06em;
+  text-transform:uppercase;margin-bottom:14px}
+.prose .len{color:var(--ash);font-size:15px;margin:0 0 40px}
+.prose p{margin:0 0 1.05em;hyphens:auto}
+.prose p.verse{font-style:italic;padding-left:1.2em;border-left:2px solid var(--line)}
+.prose hr{border:0;margin:2.2em auto;width:12px;height:12px;border-radius:50%;background:var(--ember);
+  box-shadow:0 0 10px 3px rgba(232,129,58,.55)}
+.prose-index{max-width:760px;margin:0 auto;padding:92px 20px 48px}
+.prose-index h1{font:400 clamp(40px,10vw,64px)/1 var(--display);margin:0 0 8px}
+.prose-index .kicker{display:block;font:400 15px/1 var(--text);color:var(--ember);letter-spacing:.06em;
+  text-transform:uppercase;margin-bottom:14px}
+.prose-index .len{color:var(--ash);font-size:15px;margin:0 0 28px}
+.prose-index .back{margin-top:32px;color:var(--ash);font-size:16px}
+.chapters{display:grid;gap:12px}
+.chapter{display:flex;align-items:baseline;gap:14px;padding:16px 18px;border-radius:6px;text-decoration:none;
+  box-shadow:inset 0 0 0 1px var(--line)}
+.chapter:hover,.chapter:focus-visible{background:var(--char)}
+.chapter .n{flex:none;color:var(--ember);font-size:15px}
+.chapter b{font:400 24px/1.15 var(--display)}
+.chapter .meta{margin-left:auto;flex:none;color:var(--ash);font-size:14px}
+.end .chapter{text-align:left;margin-bottom:18px}
+
 @media (prefers-reduced-motion:reduce){.ember{animation:none}.part img,.bar{transition:none}}
 @media (min-width:900px){.hero{min-height:88vh}}
 """
@@ -124,7 +153,7 @@ READER_JS = r"""
   th.style.transform='scaleX('+f.toFixed(4)+')';
   if(scrollY>last+6&&scrollY>120)bar.classList.add('hide');else if(scrollY<last-6)bar.classList.remove('hide');
   last=scrollY;clearTimeout(t);t=setTimeout(()=>{try{localStorage.setItem(key,JSON.stringify({f}));
-  localStorage.setItem('last',JSON.stringify({part:document.body.dataset.part,f,at:Date.now()}))}catch(e){}},300)}
+  if(!document.body.dataset.part.startsWith('ch-'))localStorage.setItem('last',JSON.stringify({part:document.body.dataset.part,f,at:Date.now()}))}catch(e){}},300)}
  addEventListener('scroll',tick,{passive:true});tick();})();
 """
 
@@ -187,6 +216,34 @@ def web_image(src, dst, width, crop=None):
     if im.width > width:
         im = im.resize((width, round(im.height * width / im.width)), Image.LANCZOS)
     im.save(dst, quality=84, optimize=True, progressive=True)
+
+
+def prose_html(md):
+    """The chapter files' Markdown: a '# ' title, paragraphs, '---' scene breaks, *italic*, **bold**.
+    A paragraph whose every line is in italics (a hymn, a remembered line) keeps its line breaks."""
+    lines = md.strip().splitlines()
+    title = lines[0].lstrip("# ").strip() if lines and lines[0].startswith("# ") else ""
+    body = "\n".join(lines[1:] if title else lines)
+
+    def inline(t):
+        t = html.escape(t, quote=False)
+        t = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", t)
+        return re.sub(r"\*(.+?)\*", r"<em>\1</em>", t)
+
+    out, words = [], 0
+    for block in re.split(r"\n\s*\n", body):
+        rows = [r.strip() for r in block.strip().splitlines() if r.strip()]
+        if not rows:
+            continue
+        if all(re.fullmatch(r"-{3,}|\*{3,}", r) for r in rows):
+            out.append("<hr>")
+            continue
+        words += sum(len(r.split()) for r in rows)
+        if len(rows) > 1 and all(r.startswith("*") and r.endswith("*") for r in rows):
+            out.append("<p class=verse>" + "<br>".join(inline(r.strip("*")) for r in rows) + "</p>")
+        else:
+            out.append("<p>" + inline(" ".join(rows)) + "</p>")
+    return title, "".join(out), words
 
 
 def main():
@@ -272,6 +329,52 @@ def main():
                  og_meta(cfg, f"{title}, Part {p['n']}: {p['name']}", cfg.get("blurb"), f"/img/cover-{nn}.jpg", f"/part-{nn}/")),
             encoding="utf-8")
 
+    chapters = []
+    want = cfg.get("prose")
+    if want == "all":
+        want = [int(f.stem.split("-")[1]) for f in (comic / "source").glob("ch-[0-9][0-9].md")]
+    for n in sorted(int(x) for x in (want or [])):
+        src = comic / "source" / f"ch-{n:02d}.md"
+        if not src.exists():
+            print(f"prose: no {src}, skipped")
+            continue
+        ctitle, chtml, words = prose_html(src.read_text(encoding="utf-8"))
+        name = re.sub(r"^Chapter\s+\d+\s*[:.]\s*", "", ctitle) or f"Chapter {n}"
+        chapters.append({"n": n, "name": name, "html": chtml, "words": words, "mins": max(1, round(words / 230))})
+
+    def chapter_link(c):
+        return (f"<a class=chapter href='/read/ch-{c['n']:02d}/'><span class=n>Chapter {c['n']}</span>"
+                f"<b>{html.escape(c['name'])}</b><span class=meta>{c['mins']} min</span></a>")
+
+    for i, c in enumerate(chapters):
+        nn = f"{c['n']:02d}"
+        d = site / "read" / f"ch-{nn}"
+        d.mkdir(parents=True)
+        nxt = f"<p>End of Chapter {c['n']}.</p>" + (chapter_link(chapters[i + 1]) if i + 1 < len(chapters) else "")
+        body = (f"<div class=thread></div><header class=bar><a href='/read/'>{html.escape(title)}</a>"
+                f"<span>Chapter {c['n']}: {html.escape(c['name'])}</span></header>"
+                f"<article class=prose><span class=kicker>Chapter {c['n']}</span><h1>{html.escape(c['name'])}</h1>"
+                f"<p class=len>{c['words']:,} words, about {c['mins']} minutes</p>{c['html']}</article>"
+                f"<section class=end>{nxt}<a class=home href='/read/'>All chapters</a></section>"
+                f"<script src='/reader.js?v={stamp}'></script>")
+        (d / "index.html").write_text(
+            page(f"Chapter {c['n']}: {c['name']} · {title}", body, "reader", f"data-part='ch-{nn}'",
+                 og_meta(cfg, f"{title}, Chapter {c['n']}: {c['name']}", cfg.get("blurb"), "/img/hero.jpg",
+                         f"/read/ch-{nn}/")),
+            encoding="utf-8")
+    if chapters:     # the prose section's own contents page
+        words = sum(c["words"] for c in chapters)
+        body = (f"<header class=bar><a href='/'>{html.escape(title)}</a><span>The story in prose</span></header>"
+                f"<section class=prose-index><span class=kicker>The story in prose</span>"
+                f"<h1>{html.escape(title)}</h1><p class=len>{len(chapters)} chapters, {words:,} words</p>"
+                f"<div class=chapters>{''.join(chapter_link(c) for c in chapters)}</div>"
+                f"<p class=back><a href='/'>Back to the comic</a></p></section>")
+        (site / "read" / "index.html").write_text(
+            page(f"The story in prose · {title}", body, "reader", "",
+                 og_meta(cfg, f"{title}: the story in prose", cfg.get("blurb"), "/img/hero.jpg", "/read/")),
+            encoding="utf-8")
+    prose_link = "<a class=go href='/read/'>Read the prose</a>" if chapters else ""
+
     hero = cfg.get("hero")
     hero_img = ""
     if hero and (comic / "panels" / f"{hero}.png").exists():
@@ -296,12 +399,12 @@ def main():
             cards.append(f"<div class='part soon'><span class=cap><span class=n>Part {p['n']}</span>"
                          f"<b>{html.escape(p['name'])}</b><span class=meta>Coming soon</span></span></div>")
     names = json.dumps({f"{p['n']:02d}": f"Part {p['n']}" for p in ready})
-    body = (f"<section class=hero>{hero_img}<div class=hero-in><h1>{h1}</h1>{tag}{epi}{blurb}{start}</div></section>"
-            f"<section class=parts id=parts><h2>Parts</h2>{''.join(cards)}</section>"
+    body = (f"<section class=hero>{hero_img}<div class=hero-in><h1>{h1}</h1>{tag}{epi}{blurb}{start}{prose_link}</div></section>"
+            f"<section class=parts id=parts><h2>Parts</h2>{''.join(cards)}</section>" +
             f"<footer>Updated {time.strftime('%-d %B %Y')}</footer><script src='/index.js?v={stamp}'></script>")
     (site / "index.html").write_text(page(title, body, "", f"data-parts='{html.escape(names)}'",
                                           og_meta(cfg, title, cfg.get("blurb"), "/img/hero.jpg", "/")), encoding="utf-8")
-    print(f"built {site}: {len(ready)} part(s) ready of {len(parts)}")
+    print(f"built {site}: {len(ready)} part(s) ready of {len(parts)}, {len(chapters)} prose chapter(s)")
 
     if a.deploy:
         bits = a.deploy.split(":")

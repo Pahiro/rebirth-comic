@@ -1118,7 +1118,7 @@ def place_inner(items, rect, panel, notes, strip_w=None, info=None, others=(), p
                 bible=None, script_auto=False):
     """Balloons inside one panel, in reading order, strictly top to bottom. Elements pinned
     with at: go exactly there first; automatic ones (autoplace) and fixed pos: ones follow in order.
-    Returns how far automatic balloons spill below the panel (the next gap grows by that much)."""
+    Returns how far automatic (or, with auto placement, dragged) balloons spill below the panel (the next gap grows by that much)."""
     import autoplace
     taken, last_top, prev, spill = [], None, None, 0.0
     w, h = rect[2] - rect[0], rect[3] - rect[1]
@@ -1135,9 +1135,18 @@ def place_inner(items, rect, panel, notes, strip_w=None, info=None, others=(), p
         aim_tail(it, rect, "left" if it.spec["at"][0] < 0.5 else "right",
                  "bottom" if it.spec["at"][1] > 0.6 else "top")
         taken.append(it)
-    for it in items:
+        # dragged below the panel: the gap to the next panel grows to make room (parts placed by
+        # hand, auto_place: false, keep their gutters as they are)
+        if script_auto and it.kind != "sfx" and not it.spec.get("break"):
+            spill = max(spill, it.rect[3] - rect[3])
+    for n, it in enumerate(items):
         if it in pinned:
+            # a dragged balloon keeps its place in the reading order: the balloons after it in the
+            # list stay below it, the ones before it stay above it (see the limit below)
+            if it.kind != "sfx":
+                last_top, prev = it.rect[1], it
             continue
+        nxt = next((o for o in items[n + 1:] if o in pinned and o.kind != "sfx"), None)
         if strip_w and info is not None and is_auto(it, script_auto):
             if info.wmap is None and not info.boxes and not getattr(place_inner, "_warned", {}).get(panel["id"]):
                 place_inner.__dict__.setdefault("_warned", {})[panel["id"]] = True
@@ -1155,7 +1164,16 @@ def place_inner(items, rect, panel, notes, strip_w=None, info=None, others=(), p
                     and it.spec.get("speaker") not in (None, "offpanel") and info.faces:
                 notes.append(f"{panel['id']}: couldn't tell which face is {it.spec.get('speaker')}'s; "
                              f"tail guessed (drag its tip to set to:)")
-            if autoplace.place(it, info, others, taken + list(placed_items), prev, strip_w, MARGIN, 1e9) is not None:
+            # stay above the next dragged balloon in the list; if nothing fits there, place it anyway
+            limit = nxt.rect[1] - 0.45 * it.h + it.h if nxt is not None else 1e9
+            obstacles = taken + list(placed_items)
+            fits = autoplace.place(it, info, others, obstacles, prev, strip_w, MARGIN, limit) is not None
+            if not fits and nxt is not None:
+                fits = autoplace.place(it, info, others, obstacles, prev, strip_w, MARGIN, 1e9) is not None
+                if fits:
+                    notes.append(f"{panel['id']}: no room for \"{it.spec.get('text', '')[:24]}\" above the "
+                                 f"balloon dragged after it; it went below (drag that one lower)")
+            if fits:
                 side = "left" if it.cx < (rect[0] + rect[2]) / 2 else "right"
                 vert = "bottom" if it.cy > rect[1] + 0.6 * (rect[3] - rect[1]) else "top"
                 if it.spec.get("to") or not getattr(it, "auto_target", None):
@@ -1175,7 +1193,7 @@ def place_inner(items, rect, panel, notes, strip_w=None, info=None, others=(), p
         elif it.spec.get("break") and vert == "bottom":
             it.cy = rect[3] - 6
         if last_top is not None:
-            it.cy = max(it.cy, last_top + it.h / 2 + 0.45 * taken[-1].h)
+            it.cy = max(it.cy, last_top + it.h / 2 + 0.45 * prev.h)
         while any(overlaps(it.rect, o.rect) for o in taken):
             it.cy += 6
         if it.rect[3] > rect[3] + 10 and not it.spec.get("break"):
@@ -1430,7 +1448,7 @@ def render(comic, part, script, fonts, width=800, bg="#ffffff"):
     strip = Image.new("RGBA", (width, height), bg)
     for y, img, x in sorted(placed, key=lambda p: (p[1].width < width, p[0])):   # insets on top
         strip.alpha_composite(img, (x, int(y)))
-    for it in items:
+    for it in reversed(items):      # the first balloon in the script is drawn on top
         it.render(strip, fonts)
     return strip.convert("RGB"), placed, items, height, notes
 

@@ -311,8 +311,9 @@ function drawHandles() {
   };
   for (const it of r.items) {
     const [a, b, c, d] = it.rect;
+    // the first balloon in the list is drawn on top, so its handle sits on top too
     const el = h('div', { class: `h-item${it.i === S.sel ? ' on' : ''}`, title: 'drag to move · click to edit',
-      style: `left:${a * k}px;top:${b * k}px;width:${(c - a) * k}px;height:${(d - b) * k}px` });
+      style: `left:${a * k}px;top:${b * k}px;width:${(c - a) * k}px;height:${(d - b) * k}px;z-index:${1000 - it.i}` });
     if (it.kind !== 'sfx') mark(el, verdict(it.rect, it));
     drag(el, (dx, dy) => {
         el.style.transform = `translate(${dx}px,${dy}px)`;
@@ -323,6 +324,11 @@ function drawHandles() {
         const cx = (a + c) / 2 + dx / k, cy = (b + d) / 2 + dy / k;
         const t = items()[it.i];
         t.at = [round((cx - x0) / pw), round((cy - y0) / ph)];
+        // keep the tail where automatic placement aimed it (at the speaker), not the pinned default
+        if (!t.to && it.target && it.kind !== 'narration' && t.speaker !== 'offpanel') {
+          const clamp = v => Math.max(-0.3, Math.min(1.3, v));
+          t.to = [round(clamp((it.target[0] - x0) / pw)), round(clamp((it.target[1] - y0) / ph))];
+        }
         delete t.pos;
         S.sel = it.i;
         afterEdit();
@@ -330,7 +336,7 @@ function drawHandles() {
     box.append(el);
     if (it.i === S.sel) {        // corner grip: drag sideways to make the balloon wider or narrower
       const grip = h('div', { class: 'h-grip', title: 'drag to make the balloon wider or narrower',
-        style: `left:${c * k}px;top:${d * k}px` });
+        style: `left:${c * k}px;top:${d * k}px;z-index:2000` });
       const w0 = (c - a) * k;
       drag(grip, dx => { el.style.width = `${Math.max(20, w0 + dx)}px`; grip.style.transform = `translate(${dx}px,0)`; },
         (dx, dy, moved) => {
@@ -344,7 +350,7 @@ function drawHandles() {
     const kind = items()[it.i]?.type || 'speech';
     if (['speech', 'shout', 'whisper', 'song', 'thought'].includes(kind) && items()[it.i]?.speaker !== 'offpanel') {
       const tgt = it.target || [(a + c) / 2, d + 30];
-      const dot = h('div', { class: 'h-tail', title: 'drag to aim the tail', style: `left:${tgt[0] * k}px;top:${tgt[1] * k}px` });
+      const dot = h('div', { class: 'h-tail', title: 'drag to aim the tail', style: `left:${tgt[0] * k}px;top:${tgt[1] * k}px;z-index:2000` });
       drag(dot, (dx, dy) => { dot.style.transform = `translate(${dx}px,${dy}px)`; },
         (dx, dy, moved) => {
           if (!moved) return;

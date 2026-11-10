@@ -157,7 +157,7 @@ def look_of(cid, char, state, bible):
     look = {"heritage": heritage_of(bible, char),
             "identity": str(state.get(f"{cid}.identity") or char.get("identity", "")).strip()}
     for k in LOOK_KEYS:
-        v = state.get(f"{cid}.{k}", char.get(k))
+        v = state.get(f"{cid}.{k}") or char.get(k)    # '' clears a ledger change back to the bible's look
         if v:
             look[k] = v
     for k, v in sorted(state.items()):
@@ -338,7 +338,9 @@ def build_prompt(bible, panel, state, refs=(), style_ref=None):
     if chars:
         # creatures (bible `creature: true`: a dragon, a horse with a name) are counted apart from people
         beasts = [c for c in chars if bible["characters"][c].get("creature")]
-        n, nb = len(chars) - len(beasts), len(beasts)
+        # a group entry (bible `count: 4`, e.g. "the other four strays") counts as that many people
+        n = sum(int(bible["characters"][c].get("count", 1)) for c in chars if c not in beasts)
+        nb = len(beasts)
         counts = ([("one person" if n == 1 else f"exactly {n} people")] if n else []) + \
                  ([("one creature" if nb == 1 else f"exactly {nb} creatures")] if nb else [])
         people = " and ".join(counts)
