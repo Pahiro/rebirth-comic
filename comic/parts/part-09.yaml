@@ -110,11 +110,12 @@ panels:
   - id: p08
     frame: inset
     location: carriage
-    characters: [lord_edric]
+    characters: [lord_edric, lady_isolde]
     props: [accounts_book]
-    pose: {lord_edric: looking back down at the account book on his knee}
-    shot: medium shot
-    action: the lord considers a moment, then goes back to his papers with a small dismissive tilt of the head
+    pose: {lord_edric: 'sitting, looking back down at the account book on his knee', lady_isolde: 'sitting very upright beside him, her head turned away to look out of the window'}
+    blocking: the lord sits on the left of the forward-facing bench; his wife sits close beside him on the same bench on the right, by the window, turned away from him, cut off by the right edge of the frame at the shoulder; the opposite bench is behind the camera
+    shot: medium shot from the opposite bench
+    action: the lord considers a moment, then goes back to his papers with a small dismissive tilt of the head, his wife beside him gazing out of the window
     lighting: summer daylight
     text:
       - {type: narration, text: "He thought about the two silver. Then he went back to his papers.", at: [0.504, -0.067]}
@@ -215,10 +216,10 @@ panels:
     location: river_yard
     characters: [rusk, wren]
     props: [forms_book]
-    pose: {rusk: 'holding a small open book out at arm''s length in his right hand, squinting at it with deep disgust', wren: 'standing beside him with her sword held point-down, looking at the book'}
-    blocking: the old knight on the left holds the book out at arm's length; the girl stands at his right elbow on the right
+    pose: {rusk: 'holding a small open book out at arm''s length in his right hand, its pages turned toward his own face, squinting at it with deep disgust', wren: 'standing beside him with her sword held point-down, looking at the book'}
+    blocking: the old knight on the left holds the book out at arm's length, its pages facing him and its pink front cover facing the viewer; the girl stands at his right elbow on the right
     shot: medium two-shot
-    action: the old knight holds a small pink cloth book of drawings at arm's length and frowns at it with deep disgust; the girl looks on
+    action: the old knight holds a small pink cloth book at arm's length and frowns into it with deep disgust; we see its pink front cover with the drawing of a young lady in a wide skirt holding a sword; the girl looks on
     lighting: dawn light
     text:
       - {type: narration, text: "He'd opened a little book that Mistress Hollin had lent my mother, with drawings of a young lady in a wide skirt performing the Twelve.", at: [0.493, 0.409], wrap: 0.79}
@@ -282,8 +283,8 @@ panels:
     action: the old knight, coming round from his turn, consults the little book again
     lighting: dawn light
     text:
-      - {type: speech, speaker: rusk, text: "And then you finish with the curtsy. To the King's dais."}
-      - {type: speech, speaker: rusk, text: "The First curtsy. Knee to the floor."}
+      - {type: speech, speaker: rusk, text: "And then you finish with the curtsy. To the King's dais.", at: [1.096, 0.261], to: [0.61, 0.187]}
+      - {type: speech, speaker: rusk, text: "The First curtsy. Knee to the floor.", at: [-0.158, 0.403], to: [0.2, 0.26]}
   - id: p21
     frame: wide
     location: river_yard
@@ -294,8 +295,9 @@ panels:
     action: the girl tries to spare him; the old knight draws himself up with offended dignity
     lighting: dawn light
     text:
-      - {type: speech, speaker: wren, text: "You don't have to show me that one."}
-      - {type: speech, speaker: rusk, text: "I'm your master. I'll show you all of it."}
+      - {type: speech, speaker: wren, text: "You don't have to show me that one.", at: [0.33, -0.082], to: [0.298, 0.136]}
+      - {type: speech, speaker: rusk, text: "I'm your master. I'll show you all of it.", at: [0.325, 0.783], to: [0.595, 0.504]}
+    focus: [0.5, 0]
   - id: p22
     frame: inset
     location: river_yard
@@ -349,7 +351,7 @@ panels:
     action: the old knight, still kneeling, speaks gloomily to the cobbles
     lighting: dawn light
     text:
-      - {type: speech, speaker: rusk, text: "Thirty years. Nobody once told me there'd be curtsying."}
+      - {type: speech, speaker: rusk, text: "Thirty years. Nobody once told me there'd be curtsying.", at: [0.712, 0.799], to: [0.617, 0.411]}
   - id: p27
     frame: full
     location: river_yard
@@ -388,8 +390,8 @@ panels:
     lighting: warm morning light
     text:
       - {type: narration, text: "He got up. It took longer than getting down."}
-      - {type: speech, speaker: rusk, text: "Again. From the first cut."}
-      - {type: speech, speaker: rusk, text: "And this time don't laugh at your master."}
+      - {type: speech, speaker: rusk, text: "Again. From the first cut.", at: [0.365, 0.534], to: [0.301, 0.368]}
+      - {type: speech, speaker: rusk, text: "And this time don't laugh at your master.", at: [0.609, 1.026]}
 
   # ---- The fourth morning ----
   - id: p30
@@ -398,31 +400,31 @@ panels:
     location: river_yard
     characters: [rusk, wren]
     props: [rusk_waster, arming_sword, oil_rag]
-    pose: {rusk: 'sitting on the stone mounting block, oiling his wooden sword with a rag', wren: 'standing in the middle of the yard with her sword raised in guard'}
+    pose: {rusk: 'sitting on the stone mounting block, oiling his wooden sword with a rag', wren: standing in the middle of the yard with her sword raised in guard}
     blocking: the old knight sits on the mounting block on the right; the girl stands in the middle of the yard on the left
     shot: wide shot across the yard
     action: the old knight sits on the mounting block oiling his wooden sword while the girl works through a guard in the straw
     lighting: early morning sun
     text:
-      - {type: narration, text: "He told me what the champion gets on the fourth morning, by accident."}
-      - {type: narration, text: "He knew what I was."}
-      - {type: narration, text: "He didn't know all of it, but he'd seen the ash in the streambed, and he knew how much I'd have to hide."}
-      - {type: narration, text: "We'd worked out the whole thing between us like a campaign:"}
-      - {type: narration, text: "which movements to make clumsy, and how clumsy, and which to do well enough for my mother."}
+      - {type: narration, text: "He told me what the champion gets on the fourth morning, by accident.", at: [0.355, -0.638]}
+      - {type: narration, text: "He knew what I was.", at: [0.215, -0.414]}
+      - {type: narration, text: "He didn't know all of it, but he'd seen the ash in the streambed, and he knew how much I'd have to hide.", at: [0.654, -0.101]}
+      - {type: narration, text: "We'd worked out the whole thing between us like a campaign:", at: [0.349, 0.598]}
+      - {type: narration, text: "which movements to make clumsy, and how clumsy, and which to do well enough for my mother.", at: [0.658, 0.937]}
   - id: p31
     frame: full
     location: river_yard
     characters: [wren]
     props: [arming_sword]
     pose: {wren: 'holding her sword up before her face, studying its edge'}
-    fx: [{power: wren, from: her hands, to: the blade, flow: hold, shape: the faintest hair-thin line of pale light along the edge of the blade, almost colourless, with a single tiny orange spark at its tip}]
-    shot: close shot of the blade held upright before her face
-    action: the girl holds her sword upright before her eyes; a hair-thin line of pale light runs along its edge, barely there
+    fx: [{power: wren, from: the hilt below the frame, to: the blade, flow: hold, shape: 'the faintest hair-thin line of pale light along the edge of the blade, almost colourless, with a single tiny orange spark at its tip'}]
+    shot: close-up of her face and the upright blade; her hands and the sword's hilt are below the bottom edge of the frame, out of shot
+    action: the girl studies the edge of her sword held upright before her eyes, only the blade in view; a hair-thin line of pale light runs along its edge, barely there
     lighting: soft morning light
     text:
       - {type: narration, text: "And the silk. I'd have to cut the silk."}
-      - {type: narration, text: "A girl who drags it gets laughed off the sand, and my mother had paid two silver for something better than laughter."}
-      - {type: speech, speaker: offpanel, text: "A thin edge. The thinnest you can hold. A knight's edge, my lady, not..."}
+      - {type: narration, text: "A girl who drags it gets laughed off the sand, and my mother had paid two silver for something better than laughter.", at: [0.658, 0.863]}
+      - {type: speech, speaker: offpanel, text: "A thin edge. The thinnest you can hold. A knight's edge, my lady, not...", at: [0.279, 1.055]}
       - {type: narration, text: "He didn't say what. He never did."}
   - id: p32
     frame: inset
@@ -463,14 +465,15 @@ panels:
     location: river_yard
     characters: [rusk, wren]
     props: [rusk_waster]
-    pose: {rusk: 'sitting, holding the wooden sword up to the light at eye level and looking along its blade', wren: 'standing, watching him'}
+    pose: {rusk: 'sitting, his right fist wrapped round the wooden sword''s grip below the crossguard, arm raised so the blade points up and away at the sky, squinting along it with one eye shut; his left hand resting on his knee', wren: 'standing, watching him'}
     blocking: the old knight sits on the mounting block on the right; the girl stands on the left
     shot: medium-wide shot
     action: the old knight holds his wooden sword up to the light and sights along it; the girl watches him
     lighting: morning sun behind the sword
     text:
-      - {type: speech, speaker: rusk, text: "Middle of the list, my lady."}
-      - {type: speech, speaker: wren, text: "Yes, Master Rusk."}
+      - {type: speech, speaker: rusk, text: "Middle of the list, my lady.", at: [0.729, 0.688]}
+      - {type: speech, speaker: wren, text: "Yes, Master Rusk.", at: [0.258, 0.888], to: [0.265, 0.311]}
+    focus: [0.5, 0]
   - id: p36
     frame: inset
     gap: pause
@@ -512,7 +515,7 @@ panels:
     text:
       - {type: narration, text: "A boy called Piers Avery won them."}
       - {type: narration, text: "He was the Earl of Stour's heir, Third Grade, tall for fourteen and already sure of it,"}
-      - {type: narration, text: "and he'd cored at thirteen, which almost nobody does."}
+      - {type: narration, text: "and he'd cored at thirteen, which almost nobody does.", at: [0.714, 0.347]}
       - {type: narration, text: "When he edged his blade you could see it from the stands:"}
       - {type: narration, text: "a thin line of white light along the steel, like frost on a window."}
   - id: p39
@@ -567,7 +570,7 @@ panels:
     action: the young golden-haired knight in white and gold sits with his chin on his hand, idly watching, smiling
     lighting: shade under the awning
     text:
-      - {type: narration, text: "Beside him sat the youngest knight of the King's household, because the youngest always does, in white and gold, with his chin on his hand."}
+      - {type: narration, text: "Beside him sat the youngest knight of the King's household, because the youngest always does, in white and gold, with his chin on his hand.", at: [0.449, -0.102], wrap: 0.95}
   - id: p43
     frame: inset
     overlap: 0.15
@@ -593,8 +596,8 @@ panels:
     text:
       - {type: narration, text: "The third judge was the Church's."}
       - {type: narration, text: "He sat at the end of the table with a resonance stone beside him on a little gilded stand,"}
-      - {type: narration, text: "so that it could hear each of us draw."}
-      - {type: narration, text: "He had a shaved head and white robes stitched with the wheel of the dawn, and a fixed polite smile."}
+      - {type: narration, text: "so that it could hear each of us draw.", at: [0.373, 0.981]}
+      - {type: narration, text: "He had a shaved head and white robes stitched with the wheel of the dawn, and a fixed polite smile.", at: [0.891, 1.255]}
   # p45: MEMORY, made locally: memory_panel.py comic/panels/03-p67.png comic/panels/09-p45.png --crop 0,50,700,983
   - id: p45
     frame: inset
@@ -605,7 +608,7 @@ panels:
     action: the young acolyte holds the crystal egg out on its crimson velvet cushion with a kind, practised smile; faded like a memory
     lighting: faded memory tones
     text:
-      - {type: narration, text: "I'd seen that smile before, over a velvet cushion, when I was six.", at: [0.333, 0.905]}
+      - {type: narration, text: "I'd seen that smile before, over a velvet cushion, when I was six.", at: [0.474, 0.97]}
 
   # ---- The forms ----
   - id: p46
@@ -619,7 +622,7 @@ panels:
     action: the girl waits at the rail in a sand-coloured gown among the other daughters, calm and still
     lighting: hot late-morning sun
     text:
-      - {type: narration, text: "The sons went first, by rank, and the daughters after, by lot. I drew fifteenth."}
+      - {type: narration, text: "The sons went first, by rank, and the daughters after, by lot. I drew fifteenth.", at: [0.686, 0.808]}
   - id: p47
     frame: full
     location: tiltyard
@@ -644,7 +647,7 @@ panels:
     lighting: the warm gold glow of the stone in the shade
     style_ref: panels/08-p25.png
     text:
-      - {type: narration, text: "The stone on its stand glowed a steady gold. The stands applauded. Holm wrote something down."}
+      - {type: narration, text: "The stone on its stand glowed a steady gold. The stands applauded. Holm wrote something down.", at: [0.336, -0.016]}
   - id: p49
     frame: wide
     location: tiltyard
@@ -656,8 +659,8 @@ panels:
     lighting: bright summer sun
     style_ref: panels/08-p25.png
     text:
-      - {type: narration, text: "The daughters were mostly what the court expected."}
-      - {type: narration, text: "Pretty Twelves, with the turn in the middle done nicely and the cuts done carefully, and the silk dragged and torn, and kind applause."}
+      - {type: narration, text: "The daughters were mostly what the court expected.", at: [0.307, -0.009]}
+      - {type: narration, text: "Pretty Twelves, with the turn in the middle done nicely and the cuts done carefully, and the silk dragged and torn, and kind applause.", at: [0.537, 1.065], wrap: 0.813}
   - id: p50
     frame: inset
     location: tiltyard
@@ -676,14 +679,14 @@ panels:
     characters: [herald, wren]
     props: [trials_sword]
     extras: the crowded stands in the background, courtiers smiling behind their fans
-    pose: {herald: 'standing at the rail, calling out', wren: 'walking out onto the sand holding her sword point-down'}
+    pose: {herald: 'standing at the rail, calling out', wren: walking out onto the sand holding her sword point-down}
     blocking: the herald stands at the rail on the left; the girl walks out onto the sand on the right, small against the stands
     shot: wide shot
     action: the herald calls out at the rail; the girl in the sand-coloured gown walks out alone onto the raked sand while the stands smile
     lighting: hot noon sun
     text:
-      - {type: shout, speaker: herald, text: "The Lady Wren Ashgrove!"}
-      - {type: narration, text: "And the stands made the small, pleased sound people make when the joke they've been waiting for finally walks in."}
+      - {type: shout, speaker: herald, text: "The Lady Wren Ashgrove!", at: [0.28, 0.214], to: [0.13, 0.37]}
+      - {type: narration, text: "And the stands made the small, pleased sound people make when the joke they've been waiting for finally walks in.", at: [0.332, 0.854]}
   - id: p52
     frame: full
     location: tiltyard
@@ -706,8 +709,8 @@ panels:
     lighting: harsh white noon glare washing out every colour
     style_ref: panels/08-p25.png
     text:
-      - {type: narration, text: "It was past noon. The sun stood straight overhead, white and hard, and the sand threw it back up into your eyes."}
-      - {type: narration, text: "You couldn't have seen the colour of anything in that light. I'd thought about that for four days."}
+      - {type: narration, text: "It was past noon. The sun stood straight overhead, white and hard, and the sand threw it back up into your eyes.", at: [0.317, 0.007]}
+      - {type: narration, text: "You couldn't have seen the colour of anything in that light. I'd thought about that for four days.", at: [0.649, 1.04]}
   - id: p54
     frame: tall
     location: tiltyard
@@ -729,8 +732,8 @@ panels:
     action: the girl begins the movements, careful and a little stiff, a pretty, ordinary girl's Twelve
     lighting: harsh noon light
     text:
-      - {type: narration, text: "I'd like to tell you I meant to do it. I'm not sure I did."}
-      - {type: narration, text: "I'd meant to do it badly, and I'd rehearsed doing it badly, and somewhere around the fourth movement I stopped."}
+      - {type: narration, text: "I'd like to tell you I meant to do it. I'm not sure I did.", at: [0.711, 0.009]}
+      - {type: narration, text: "I'd meant to do it badly, and I'd rehearsed doing it badly, and somewhere around the fourth movement I stopped.", at: [0.404, 1.018], wrap: 0.772}
   # p56: MEMORY, made locally once 09-p24 is approved: memory_panel.py comic/panels/09-p24.png comic/panels/09-p56.png
   - id: p56
     frame: inset
@@ -789,7 +792,7 @@ panels:
     style_ref: panels/08-p25.png
     text:
       - {type: narration, text: "I made it slower than I could have, and smaller. It was still better than anything they'd seen that day,"}
-      - {type: narration, text: "and I could hear the stands go quiet around me, one row at a time."}
+      - {type: narration, text: "and I could hear the stands go quiet around me, one row at a time.", at: [0.596, 0.907]}
   - id: p61
     frame: half
     location: tiltyard
@@ -801,7 +804,7 @@ panels:
     action: the girl comes round to face the silk, her sword drawn back for the final stroke
     lighting: harsh noon light
     text:
-      - {type: narration, text: "The twelfth movement brings you round to face the silk."}
+      - {type: narration, text: "The twelfth movement brings you round to face the silk.", at: [0.15, 0.087]}
   - id: p62
     frame: inset
     gap: pause
@@ -809,14 +812,14 @@ panels:
     characters: []
     props: [trials_sword]
     extras: a girl's hand on the hilt, out of focus
-    fx: [{power: wren, from: the hilt, to: the blade, flow: hold, shape: a hair-thin line of pale light along the edge of the blade, so faint it has no colour at all in the glare}]
+    fx: [{power: wren, from: the hilt, to: the blade, flow: hold, shape: a hair-thin line of pale light along the edge of the blade, so faint it has no colour at all in the glare: null}]
     shot: extreme close-up along the steel of the blade
     action: along the steel, in the white glare, a line of light so faint it has no colour
     lighting: white noon glare
     style_ref: panels/08-p25.png
     text:
       - {type: narration, text: "I let the edge come. The thinnest I could hold."}
-      - {type: narration, text: "For one instant, in the full white noon, a line along the steel too faint to have a colour, and I cut."}
+      - {type: narration, text: "For one instant, in the full white noon, a line along the steel too faint to have a colour, and I cut.", at: [0.019, 0.979]}
   - id: p63
     frame: wide
     location: tiltyard
@@ -827,7 +830,7 @@ panels:
     action: the girl's blade has passed through; the strip of silk still hangs whole and unmoving on the frame
     lighting: harsh noon light
     text:
-      - {type: narration, text: "The silk didn't move."}
+      - {type: narration, text: "The silk didn't move.", at: [0.53, 0.001]}
   - id: p64
     frame: full
     location: tiltyard
@@ -852,7 +855,7 @@ panels:
     style_ref: panels/08-p25.png
     text:
       - {type: narration, text: "At the end of the table, the stone on its gilded stand flickered once."}
-      - {type: narration, text: "A thin grey light, like a candle at the far end of a hall. Then nothing."}
+      - {type: narration, text: "A thin grey light, like a candle at the far end of a hall. Then nothing.", at: [0.522, 0.991]}
   - id: p66
     frame: full
     location: tiltyard
@@ -889,7 +892,7 @@ panels:
     lighting: shade under the awning
     text:
       - {type: narration, text: "They gave Piers Avery twenty-seven marks of thirty."}
-      - {type: narration, text: "They gave me twenty-eight."}
+      - {type: narration, text: "They gave me twenty-eight.", at: [0.48, 0.976]}
   - id: p69
     frame: full
     location: tiltyard
@@ -912,8 +915,8 @@ panels:
     action: the herald reads from his paper at the rail, frowning, as if he does not trust it
     lighting: hot afternoon sun
     text:
-      - {type: narration, text: "What happened next was the herald, who had to read it twice, because the first time nobody believed him."}
-      - {type: shout, speaker: herald, text: "Champion of the forms: the Lady Wren Ashgrove!"}
+      - {type: narration, text: "What happened next was the herald, who had to read it twice, because the first time nobody believed him.", at: [0.641, 0.915]}
+      - {type: shout, speaker: herald, text: "Champion of the forms: the Lady Wren Ashgrove!", at: [0.284, 1.41], to: [0.371, 0.234]}
       - {type: narration, text: "No daughter had taken the forms in forty years. Never a Ninth."}
   - id: p71
     frame: full
@@ -934,26 +937,27 @@ panels:
     location: tiltyard
     characters: [lady_isolde]
     props: [isolde_fan]
-    pose: {lady_isolde: 'gripping the closed fan in her lap'}
+    pose: {lady_isolde: gripping the closed fan in her lap}
     shot: extreme close-up of a woman's hands gripping a closed fan in her lap
     action: her knuckles are white on the closed fan
     lighting: afternoon sun
     text:
-      - {type: narration, text: "and her face was perfectly composed, and her knuckles on the fan were white."}
+      - {type: narration, text: "and her face was perfectly composed, and her knuckles on the fan were white.", at: [0.542, 0.05]}
   - id: p73
     frame: wide
     location: tiltyard
     characters: [lord_edric, wren, rusk]
     props: [trials_sword]
-    pose: {lord_edric: 'standing at the rail, looking hard at the girl', wren: 'standing before him holding her sword point-down', rusk: 'standing at the end of the rail with his arms folded'}
+    pose: {lord_edric: 'standing at the rail, looking hard at the girl', wren: standing before him holding her sword point-down, rusk: standing at the end of the rail with his arms folded}
     blocking: the father stands on the left facing the girl in the middle; the old knight stands at the end of the rail on the right with his arms folded
     shot: medium-wide shot along the rail
     action: the father has come down to the rail; he looks from the girl along the rail to the old knight, who stands with his arms folded
     lighting: hot afternoon sun
     text:
-      - {type: narration, text: "My father was staring at the sand where the silk was. He looked at me, and then along the rail to Master Rusk."}
-      - {type: speech, speaker: lord_edric, text: "Rusk taught you that."}
-      - {type: narration, text: "It wasn't a question."}
+      - {type: narration, text: "My father was staring at the sand where the silk was. He looked at me, and then along the rail to Master Rusk.", at: [0.39, -0.13], wrap: 0.885}
+      - {type: speech, speaker: lord_edric, text: "Rusk taught you that.", to: [0.233, 0.417], at: [0.283, 0.699]}
+      - {type: narration, text: "It wasn't a question.", at: [0.753, 0.807]}
+    focus: [0.5, 0]
   - id: p74
     frame: inset
     overlap: 0.15
@@ -964,7 +968,7 @@ panels:
     action: the old knight gazes up at the sky with perfect innocence
     lighting: bright afternoon sky
     text:
-      - {type: speech, speaker: rusk, text: "Fine weather for it, my lord."}
+      - {type: speech, speaker: rusk, text: "Fine weather for it, my lord.", to: [0.586, 0.206], at: [1.06, 0.293]}
   - id: p75
     frame: full
     location: tiltyard
@@ -975,8 +979,8 @@ panels:
     action: the father looks down at his fourteen-year-old daughter in her sand-coloured gown for a long moment, beginning to work something out
     lighting: afternoon sun
     text:
-      - {type: narration, text: "My father went on looking at him for a long moment."}
-      - {type: narration, text: "Then he looked at me, a fourteen-year-old girl in a sand-coloured gown, and I watched him start to add something up, and decide not to."}
+      - {type: narration, text: "My father went on looking at him for a long moment.", at: [0.713, 0.012]}
+      - {type: narration, text: "Then he looked at me, a fourteen-year-old girl in a sand-coloured gown, and I watched him start to add something up, and decide not to.", at: [0.358, 0.531]}
       - {type: narration, text: "He let it go."}
   - id: p76
     frame: half
@@ -989,8 +993,8 @@ panels:
     action: the old knight and the girl stand side by side, both looking straight ahead, talking without looking at each other
     lighting: afternoon sun
     text:
-      - {type: whisper, speaker: rusk, text: "Too much, my lady."}
-      - {type: speech, speaker: wren, text: "It was the sun."}
+      - {type: whisper, speaker: rusk, text: "Too much, my lady.", at: [0.707, 0.01], to: [0.376, 0.191]}
+      - {type: speech, speaker: wren, text: "It was the sun.", at: [1.051, 0.786], to: [0.839, 0.44]}
 
   # ---- The re-test ----
   - id: p77
@@ -998,13 +1002,13 @@ panels:
     location: tiltyard
     characters: [acolyte, wren]
     props: [stone_stand]
-    pose: {acolyte: 'standing behind the judges'' table, beckoning with one hand, smiling', wren: 'walking toward the table'}
+    pose: {acolyte: 'standing behind the judges'' table, beckoning with one hand, smiling', wren: walking toward the table}
     blocking: the examiner stands behind the table on the right; the girl walks toward him from the left
     shot: medium-wide shot
     action: the smiling examiner beckons the girl back to the judges' table
     lighting: afternoon sun
     text:
-      - {type: narration, text: "The examiner called me back before the sand was cleared."}
+      - {type: narration, text: "The examiner called me back before the sand was cleared.", at: [0.31, -0.068]}
   - id: p78
     frame: full
     location: tiltyard
@@ -1016,8 +1020,8 @@ panels:
     action: the examiner has lifted the crystal egg off its gilded stand, which stays on the table behind him, and holds it out on his open palm to the girl as if offering her a sweet, smiling
     lighting: afternoon sun under the awning's edge
     text:
-      - {type: speech, speaker: acolyte, text: "Indulge me, my lady."}
-      - {type: speech, speaker: acolyte, text: "Hold it in both hands. Breathe."}
+      - {type: speech, speaker: acolyte, text: "Indulge me, my lady.", at: [0.391, 0.296], to: [0.332, 0.177]}
+      - {type: speech, speaker: acolyte, text: "Hold it in both hands. Breathe.", at: [0.25, 0.428], to: [0.332, 0.177]}
   - id: p79
     frame: inset
     location: tiltyard
@@ -1043,8 +1047,8 @@ panels:
     action: the examiner writes one line in a small book taken from his sleeve, in a neat hand, still smiling
     lighting: shade under the awning
     text:
-      - {type: speech, speaker: acolyte, text: "Ninth Grade. As before."}
-      - {type: whisper, speaker: acolyte, text: "Remarkable silk."}
+      - {type: speech, speaker: acolyte, text: "Ninth Grade. As before.", at: [-0.121, 0.152], to: [0.519, 0.286]}
+      - {type: whisper, speaker: acolyte, text: "Remarkable silk.", at: [-0.054, 0.61], to: [0.519, 0.286]}
       - {type: narration, text: "His smile stayed exactly where it was."}
   - id: p81
     frame: wide
@@ -1055,7 +1059,7 @@ panels:
     action: at the far end of the judges' table, the big champion sits silently watching
     lighting: shade under the awning
     text:
-      - {type: narration, text: "At the other end of the table, Holm was watching us. He didn't say anything."}
+      - {type: narration, text: "At the other end of the table, Holm was watching us. He didn't say anything.", wrap: 0.558, at: [0.3, 0.076]}
   - id: p82
     frame: half
     location: tiltyard
@@ -1066,7 +1070,7 @@ panels:
     action: the young knight leans on the rail, chin on hand, and speaks as the girl goes past
     lighting: afternoon sun
     text:
-      - {type: speech, speaker: halden, text: "I'd heard you ride. Nobody told me you did anything else."}
+      - {type: speech, speaker: halden, text: "I'd heard you ride. Nobody told me you did anything else.", at: [-0.052, 0.852], to: [0.323, 0.234]}
 
   # ---- The victors' feast ----
   - id: p83
@@ -1093,20 +1097,20 @@ panels:
     action: the old knight sits very upright at the plain low table by the doors among the masters and household knights, in his old good coat
     lighting: warm candlelight, dimmer by the doors
     text:
-      - {type: narration, text: "Master Rusk sat at the low tables near the door, with the masters and the household knights,"}
-      - {type: narration, text: "in his old good coat, which had been his good coat for thirty years."}
+      - {type: narration, text: "Master Rusk sat at the low tables near the door, with the masters and the household knights,", at: [0.638, -0.069]}
+      - {type: narration, text: "in his old good coat, which had been his good coat for thirty years.", at: [0.257, 0.96]}
   - id: p85
     frame: full
     location: hall_of_dawn
     characters: [king_osric, wren]
     props: [champion_sunburst]
-    pose: {king_osric: 'standing, bending slightly forward to pin a small gold brooch to the girl''s gown, looking at her face', wren: 'standing very still'}
+    pose: {king_osric: 'standing, bending slightly forward to pin a small gold brooch to the girl''s gown, looking at her face', wren: standing very still}
     blocking: the King stands on the left, the girl on the right, facing each other
     shot: medium two-shot from the side, their hands out of the frame
     action: the thin, dark-bearded King pins a small gold sunburst to the girl's gown with his own hands, his eyes on her face
     lighting: warm gold candlelight
     text:
-      - {type: narration, text: "King Osric gave the sunbursts himself. He was younger than the man I remembered, a thin, upright man past forty with a narrow dark beard,"}
+      - {type: narration, text: "King Osric gave the sunbursts himself. He was younger than the man I remembered, a thin, upright man past forty with a narrow dark beard,", at: [0.62, 0.008], wrap: 0.767}
       - {type: narration, text: "but the eyes were the same. They never stopped moving."}
   - id: p86
     frame: inset
@@ -1130,19 +1134,19 @@ panels:
     action: the girl sinks into the deepest curtsy before the King, who lets her hold it
     lighting: warm candlelight
     text:
-      - {type: narration, text: "I sank into the First curtsy. He let me hold it a long time before he bid me rise."}
+      - {type: narration, text: "I sank into the First curtsy. He let me hold it a long time before he bid me rise.", at: [1.091, 0.129]}
   - id: p88
     frame: wide
     location: hall_of_dawn
     characters: [herald]
     props: [herald_scroll]
-    pose: {herald: 'standing below the dais reading from a long unrolled scroll'}
+    pose: {herald: standing below the dais reading from a long unrolled scroll}
     shot: medium shot
     action: the herald reads down a long scroll below the dais
     lighting: warm candlelight
     text:
-      - {type: narration, text: "Then the herald read the masters: a duke's armsmaster, a Lance-captain, a famous swordsman from the south who stood and bowed with a flourish."}
-      - {type: speech, speaker: herald, text: "Master of the champion of the forms: Sir Tobin Rusk, knight, of the household of Ashgrove."}
+      - {type: narration, text: "Then the herald read the masters: a duke's armsmaster, a Lance-captain, a famous swordsman from the south who stood and bowed with a flourish.", at: [0.348, 1.025]}
+      - {type: speech, speaker: herald, text: "Master of the champion of the forms: Sir Tobin Rusk, knight, of the household of Ashgrove.", at: [0.773, 1.697], to: [0.493, 0.49]}
   - id: p89
     frame: wide
     gap: pause
@@ -1187,7 +1191,7 @@ panels:
     lighting: warm candlelight
     text:
       - {type: narration, text: "The hall applauded. Not for long. It was the end of a long list, and the wine had come round."}
-      - {type: narration, text: "But Master Rusk stood there through every second of it, very red in the face, and didn't sit down until it was quite finished."}
+      - {type: narration, text: "But Master Rusk stood there through every second of it, very red in the face, and didn't sit down until it was quite finished.", at: [0.658, 0.358]}
   - id: p93
     frame: half
     location: hall_of_dawn
@@ -1199,8 +1203,8 @@ panels:
     lighting: warm candlelight
     text:
       - {type: narration, text: "Maribel got up from our table,"}
-      - {type: narration, text: "walked the whole length of the hall to the low tables in front of everybody, and kissed him on both cheeks."}
-      - {type: narration, text: "He went red to the ears."}
+      - {type: narration, text: "walked the whole length of the hall to the low tables in front of everybody, and kissed him on both cheeks.", at: [1.025, 0.524]}
+      - {type: narration, text: "He went red to the ears.", at: [0.019, 0.799]}
       - {type: narration, text: "I watched him from the champions' table the whole time."}
 
   # ---- The cup ----
@@ -1227,7 +1231,7 @@ panels:
     action: the young knight goes down on one knee beside the girl's chair and offers her the golden goblet in both hands, smiling warmly
     lighting: warm gold light
     text:
-      - {type: speech, speaker: halden, text: "To the champion!"}
+      - {type: speech, speaker: halden, text: "To the champion!", at: [0.236, 0.049], to: [0.262, 0.322]}
   - id: p96
     frame: inset
     overlap: 0.15
@@ -1263,7 +1267,7 @@ panels:
     lighting: warm gold candlelight
     text:
       - {type: narration, text: "I set the cup down beside my plate,"}
-      - {type: narration, text: "and when Maribel came back to our table and sat down next to me, I drank from hers."}
+      - {type: narration, text: "and when Maribel came back to our table and sat down next to me, I drank from hers.", at: [0.475, 0.895]}
       - {type: narration, text: "She looked at me, and then at the full cup by my plate, and didn't ask."}
 
   # ---- Merrow ----
@@ -1278,7 +1282,7 @@ panels:
     lighting: warm candlelight
     text:
       - {type: narration, text: "Duke Merrow came down to congratulate me before the dancing. He was kind about it. Everybody said he was kind."}
-      - {type: narration, text: "He took my hand in both of his and patted it, very gently, and said that his little ones had watched from the stands,"}
+      - {type: narration, text: "He took my hand in both of his and patted it, very gently, and said that his little ones had watched from the stands,", at: [0.639, 0.838]}
       - {type: narration, text: "and been so excited, and would talk of nothing else for a week."}
   - id: p100
     frame: wide
@@ -1290,21 +1294,21 @@ panels:
     lighting: hot noon sun
     style_ref: panels/08-p25.png
     text:
-      - {type: narration, text: "They had been in the stands. I'd seen them:"}
-      - {type: narration, text: "a row of children in clean grey smocks, high up at the back where the seats were cheapest."}
-      - {type: narration, text: "I'd looked along the row for pale eyes before I went out on the sand, out of habit. I hadn't seen any."}
+      - {type: narration, text: "They had been in the stands. I'd seen them:", at: [0.234, 0.059]}
+      - {type: narration, text: "a row of children in clean grey smocks, high up at the back where the seats were cheapest.", at: [0.678, 0.354]}
+      - {type: narration, text: "I'd looked along the row for pale eyes before I went out on the sand, out of habit. I hadn't seen any.", wrap: 0.767}
   - id: p101
     frame: half
     location: hall_of_dawn
     characters: [duke_merrow, wren]
-    pose: {duke_merrow: 'smiling gently', wren: 'curtsying slightly, smiling politely'}
+    pose: {duke_merrow: smiling gently, wren: 'curtsying slightly, smiling politely'}
     blocking: the duke on the left, the girl on the right
     shot: medium two-shot
     action: the duke smiles his gentle smile; the girl smiles back, politely
     lighting: warm candlelight
     text:
-      - {type: speech, speaker: duke_merrow, text: "You must come and see them one day, Lady Wren. They'd like that."}
-      - {type: speech, speaker: wren, text: "I'd like that very much, Your Grace."}
+      - {type: speech, speaker: duke_merrow, text: "You must come and see them one day, Lady Wren. They'd like that.", at: [-0.067, 0.713], to: [0.213, 0.319]}
+      - {type: speech, speaker: wren, text: "I'd like that very much, Your Grace.", to: [0.835, 0.441]}
 
   # ---- The sunburst ----
   - id: p102
@@ -1318,18 +1322,18 @@ panels:
     action: in the torchlit courtyard, with the feast glowing in the windows above, the girl holds something out on her palm to the old knight
     lighting: night, flickering orange torchlight and gold window light
     text:
-      - {type: narration, text: "I gave Master Rusk the sunburst that night in the courtyard, while the hall was still dancing."}
+      - {type: narration, text: "I gave Master Rusk the sunburst that night in the courtyard, while the hall was still dancing.", wrap: 0.84, at: [0.468, -0.083]}
+    focus: [0.5, 0]
   - id: p103
     frame: inset
     overlap: 0.15
     location: palace_courtyard
-    characters: []
+    characters: [wren]
     props: [champion_sunburst]
-    extras: a girl's open palm
-    shot: close-up of the gold sunburst lying in a girl's open palm
-    action: the small gold sunburst lies in the girl's palm, catching the torchlight
+    pose: {wren: 'only her right hand and wrist in frame: a fourteen-year-old girl''s small, slender hand held out palm up, her sleeve cuff at the wrist; her face and body are out of frame'}
+    shot: close-up from just above the girl's small open hand, the gold sunburst lying in her palm; her sleeve cuff at the lower edge, the torchlit courtyard dark and blurred behind
+    action: the small gold sunburst lies in the girl's palm, catching the torchlight; the hand is in true proportion to the sunburst and to a slight girl, shaded with the same tones as the courtyard, with no heavy outline round it
     lighting: night, orange torchlight glinting on gold
-    style_ref: panels/08-p90.png
     text:
       - {type: narration, text: "He looked at it in my palm the way he'd looked at the silk."}
       - {type: speech, speaker: offpanel, text: "It's yours, my lady."}
@@ -1363,14 +1367,15 @@ panels:
     location: palace_courtyard
     characters: [rusk, wren]
     props: [champion_sunburst]
-    pose: {rusk: 'raising his empty right hand to his lips in salute', wren: 'raising her empty right hand to her lips in salute'}
+    pose: {rusk: raising his empty right hand to his lips in salute, wren: raising her empty right hand to her lips in salute}
     blocking: the old knight on the right, the girl on the left, facing each other
     shot: medium two-shot from the side
     action: with no swords, the old knight and the girl lift their empty hands to their lips in the salute
     lighting: night, torchlight
     text:
-      - {type: narration, text: "He didn't thank me. He lifted his empty hand to his lips, and to his brow."}
-      - {type: narration, text: "I lifted mine."}
+      - {type: narration, text: "He didn't thank me. He lifted his empty hand to his lips, and to his brow.", at: [0.29, 0.094]}
+      - {type: narration, text: "I lifted mine.", at: [0.467, 0.891]}
+    focus: [0.5, 0]
   - id: p107
     frame: tall
     location: palace_courtyard
@@ -1410,7 +1415,7 @@ panels:
     lighting: morning light from the street window
     text:
       - {type: narration, text: "I sat on it with my hands round my knees and listened to the man who'd poisoned me ask for my hand."}
-      - {type: speech, speaker: halden, text: "I'd want no dowry. I'd not have one, my lord. People would say I'd married for it."}
+      - {type: speech, speaker: halden, text: "I'd want no dowry. I'd not have one, my lord. People would say I'd married for it.", at: [0.373, 0.43], to: [0.366, 0.137]}
       - {type: speech, speaker: halden, text: "Let them say I married the champion of the forms."}
   - id: p110
     frame: inset
@@ -1422,9 +1427,9 @@ panels:
     action: the girl's face on the dim stair, eyes steady
     lighting: dim, a sliver of light across her eyes
     text:
-      - {type: narration, text: "He was charming about it. He was always charming."}
-      - {type: narration, text: "I heard what he meant under it, the way I'd heard it under everything he ever said:"}
-      - {type: narration, text: "let them say the King's young knight chose the Ninth Grade girl with nothing."}
+      - {type: narration, text: "He was charming about it. He was always charming.", at: [1.126, 0.233]}
+      - {type: narration, text: "I heard what he meant under it, the way I'd heard it under everything he ever said:", at: [1.093, 0.471]}
+      - {type: narration, text: "let them say the King's young knight chose the Ninth Grade girl with nothing.", at: [1.073, 0.758]}
   # p111: MEMORY, made locally: memory_panel.py comic/panels/08-p63.png comic/panels/09-p111.png
   - id: p111
     frame: half
@@ -1446,8 +1451,8 @@ panels:
     action: in the narrow passage at the foot of the stairs the father stops and looks at the girl on the bottom step
     lighting: dim morning light
     text:
-      - {type: narration, text: "When the door had closed behind him, he came out into the passage and found me at the bottom of the stairs,"}
-      - {type: narration, text: "where I'd come down to look as if I'd only just arrived."}
+      - {type: narration, text: "When the door had closed behind him, he came out into the passage and found me at the bottom of the stairs,", at: [0.699, 0.029]}
+      - {type: narration, text: "where I'd come down to look as if I'd only just arrived.", at: [0.411, 0.213]}
   - id: p113
     frame: inset
     gap: pause
@@ -1484,7 +1489,7 @@ panels:
     action: the cousin smiles round the table, pleased with himself
     lighting: candlelight
     text:
-      - {type: speech, speaker: roderic, text: "Most men would have put the wife aside and got one the usual way, years ago."}
+      - {type: speech, speaker: roderic, text: "Most men would have put the wife aside and got one the usual way, years ago.", at: [0.691, 0.461], to: [0.461, 0.236]}
       - {type: speech, speaker: roderic, text: "Uncle Edric's sentimental."}
   - id: p116
     frame: inset
@@ -1523,7 +1528,7 @@ panels:
     lighting: grey early morning light from the small window
     text:
       - {type: narration, text: "The next morning my mother braided my hair."}
-      - {type: narration, text: "She came in before breakfast, the way she always did, and stood behind me, because she still had to stand to reach, and began."}
+      - {type: narration, text: "She came in before breakfast, the way she always did, and stood behind me, because she still had to stand to reach, and began.", at: [0.345, 0.726]}
   - id: p119
     frame: inset
     overlap: 0.15
@@ -1547,8 +1552,8 @@ panels:
     lighting: grey morning light
     text:
       - {type: narration, text: "I sat very still and waited. In the glass, there was the grey at her temple, and her face, and nothing on it at all."}
-      - {type: narration, text: "Then she went on, and finished, and tied it off with the black ribbon,"}
-      - {type: narration, text: "and pulled hard enough to make my eyes water, the way she always did."}
+      - {type: narration, text: "Then she went on, and finished, and tied it off with the black ribbon,", at: [1.117, 0.368], wrap: 0.416}
+      - {type: narration, text: "and pulled hard enough to make my eyes water, the way she always did.", at: [-0.023, 1.065]}
 
   # ---- Night ----
   - id: p121
@@ -1562,9 +1567,9 @@ panels:
     action: the two sisters lie awake side by side in the dark in the narrow bed
     lighting: night, faint blue light from the window, the palace lights across the river
     text:
-      - {type: narration, text: "That night, in the narrow bedroom by the river, Maribel lay in the dark beside me for a long time before she said anything."}
-      - {type: speech, speaker: maribel, text: "Do you want to marry him?"}
-      - {type: speech, speaker: wren, text: "He's very kind."}
+      - {type: narration, text: "That night, in the narrow bedroom by the river, Maribel lay in the dark beside me for a long time before she said anything.", at: [0.627, -0.079]}
+      - {type: speech, speaker: maribel, text: "Do you want to marry him?", to: [0.184, 0.61], at: [0.208, 0.874]}
+      - {type: speech, speaker: wren, text: "He's very kind.", to: [0.447, 0.587]}
   - id: p122
     frame: full
     location: river_bedroom
@@ -1594,13 +1599,14 @@ panels:
     location: river_bedroom
     characters: [maribel, wren]
     pose: {maribel: 'lying on her side, turned away toward the wall', wren: 'lying on her back, eyes open'}
-    blocking: the elder sister lies turned away toward the wall; the girl lies on her back beside her
+    blocking: the camera stands at the open side of the bed; the headboard and pillows are at the RIGHT of the frame, so both heads are on the right and their feet point left; the elder sister lies on the far side of the bed against the wall, turned away from us toward the wall; the girl lies on the near side, closest to the camera, on her back
     shot: medium-wide shot of the bed from the side
     action: the elder sister has turned over to the wall; both lie still and awake in the dark
     lighting: very dark, faint blue light
     text:
       - {type: narration, text: "She let out a breath."}
       - {type: narration, text: "Then she turned over and put her cold feet on my shins, and lay there, and I lay there, and neither of us slept."}
+    mirror: true
   - id: p125
     frame: full
     location: river_bedroom
@@ -1612,6 +1618,8 @@ panels:
     text:
       - {type: narration, text: "He hadn't done anything yet."}
       - {type: narration, text: "He was twenty, and charming, and he'd given a Ninth Grade girl the last mark because it made a better story."}
+    zoom: 1.8
+    focus: [0.4, 0]
   # p126: MEMORY, made locally: memory_panel.py comic/panels/02-p16.png comic/panels/09-p126.png
   - id: p126
     frame: half

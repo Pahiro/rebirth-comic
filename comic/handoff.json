@@ -1,5 +1,5 @@
 {
- "next": 1132,
+ "next": 1147,
  "requests": {
   "r-0001": {
    "kind": "sheet",
@@ -9052,6 +9052,102 @@
    "file": "r-1131_p128.png",
    "fresh": true,
    "bytes": 1764816
+  },
+  "r-1132": {
+   "kind": "panel",
+   "key": "p08",
+   "target": "panels/09-p08.png",
+   "state": "requested"
+  },
+  "r-1133": {
+   "kind": "panel",
+   "key": "p15",
+   "target": "panels/09-p15.png",
+   "state": "requested"
+  },
+  "r-1134": {
+   "kind": "panel",
+   "key": "p31",
+   "target": "panels/09-p31.png",
+   "state": "received",
+   "file": "r-1134_p31.png",
+   "fresh": true,
+   "bytes": 2731209
+  },
+  "r-1135": {
+   "kind": "panel",
+   "key": "p35",
+   "target": "panels/09-p35.png",
+   "state": "received",
+   "file": "r-1135_p35.png",
+   "fresh": true,
+   "bytes": 3155609
+  },
+  "r-1136": {
+   "kind": "panel",
+   "key": "p19",
+   "target": "panels/09-p19.png",
+   "state": "requested"
+  },
+  "r-1137": {
+   "kind": "panel",
+   "key": "p33",
+   "target": "panels/09-p33.png",
+   "state": "requested"
+  },
+  "r-1138": {
+   "kind": "panel",
+   "key": "p50",
+   "target": "panels/09-p50.png",
+   "state": "requested"
+  },
+  "r-1139": {
+   "kind": "panel",
+   "key": "p52",
+   "target": "panels/09-p52.png",
+   "state": "requested"
+  },
+  "r-1140": {
+   "kind": "panel",
+   "key": "p91",
+   "target": "panels/09-p91.png",
+   "state": "requested"
+  },
+  "r-1141": {
+   "kind": "panel",
+   "key": "p94",
+   "target": "panels/09-p94.png",
+   "state": "requested"
+  },
+  "r-1142": {
+   "kind": "panel",
+   "key": "p114",
+   "target": "panels/09-p114.png",
+   "state": "requested"
+  },
+  "r-1143": {
+   "kind": "panel",
+   "key": "p117",
+   "target": "panels/09-p117.png",
+   "state": "requested"
+  },
+  "r-1144": {
+   "kind": "panel",
+   "key": "p103",
+   "target": "panels/09-p103.png",
+   "state": "requested"
+  },
+  "r-1145": {
+   "kind": "panel",
+   "key": "p124",
+   "target": "panels/09-p124.png",
+   "state": "requested"
+  },
+  "r-1146": {
+   "kind": "sheet",
+   "key": "nib",
+   "target": "refsheets/nib-v1.png",
+   "state": "requested"
   }
  }
 }
