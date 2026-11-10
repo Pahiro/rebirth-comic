@@ -222,7 +222,7 @@ breaks her rule, and Rook steps between them. It's played out in the real world,
 - **Blackmilk** is the Church's answer: dawnmilk brewed with dragon blood, made to lock draconic
   channels. It was developed by testing on dragon-touched children, bought through Merrow's charity
   and worked in Voss's mines.
-- **Plant:** a ledger line about "black trials" in Merrow's records (ch 10), and the test-room in
+- **Plant:** a ledger line about "black trials" in Merrow's records (planted ch 10: "sent on for the black trials, per W."), and the test-room in
   Voss's mine (arc 3). Both read as one more horror at the time. In arc 9 Wren tastes lilies and
   something like iron, and the reader knows what it is before she says it.
 

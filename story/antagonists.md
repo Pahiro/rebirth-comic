@@ -69,7 +69,7 @@ Each antagonist also mirrors something about Wren or her people, so they're more
 
 | Arc | Antagonist | Who | Mirror | Caught in the act | Fate |
 |---|---|---|---|---|---|
-| 1 | **Duke Merrow** | Runs the "refugee charity" that sells children and supplies the Church with dragon-touched ones | A man who sells children, against the girl who will rescue one | Selling a caged child to Wren, who has dressed as a buyer | Planned in `outline-arc1.md` ch 10: her first real cruelty |
+| 1 | **Duke Merrow** | Runs the "refugee charity" that sells children and supplies the Church with dragon-touched ones | A man who sells children, against the girl who will rescue one | Selling Wren herself at his yearly private sale in the tithe barn at Sallow Cross, where she has let his steward's men sweep her up as a stray from Wendle market (set up ch 10; the buyer idea dropped: she's too young to pass as one) | Ch 11: her first real cruelty. **Master Fane**, his steward, keeps the Refuge and the ledger |
 | 2 | **Mother Hild** | Abbess of the Dawn Sisters' field hospital; sells stolen elixirs and dawnmilk | A small corruption that Wren chooses to use, not punish | Selling dawnmilk at night | Spared, as the price of Wren's cover. She returns as a witness in arc 9: a minor redemption |
 | 3 | **Baron Aldric Voss** | A mine-lord in his fifties with two dead wives; his mines use dragon-touched children; the blackmilk test-room is in his mine | Buys a bride the way Edric sells a daughter | On the eve of the wedding, in the test-room | Cut down with his guards, in front of witnesses. The cause of the disowning |
 | 3, 6 | **Cousin Roderic Ashgrove** | Edric's nephew and heir to the entail | The heir who gets everything Wren is denied | **Arc 6:** caught arranging Edric's "accident" to inherit early | She lets him walk into the accident he arranged. **She saves the father who disowned her, and he never knows.** |
@@ -78,6 +78,44 @@ Each antagonist also mirrors something about Wren or her people, so they're more
 | 5, 7, 9 | **Captain Sefton Marr** (placeholder) | Captain of the **Red Lanterns**, a rival mercenary company: a sellsword with no code | The Ninth's opposite | **Arc 9:** sells Wren's location to the Church | Killed in the rescue (by Joren's arrow?) |
 | 7 | **War-Marshal Isaura Venn** (placeholder) | A Sovereign; she leads the Ardent Empire's invasion through the plague-weakened border | The honourable enemy, set against the dishonourable allies at home | — | Wren beats her and spares her. A treaty ends the invasion. She becomes a respected foe, perhaps an ally later. |
 | 9 | **Ser Corwin Holm, the King's Champion** (placeholder) | A Sovereign, loyal and honest. He believes he's guarding justice. | A good man serving bad masters | — | **He kills Dagny** while she holds the line. After seeing the ledgers, he lays down his sword. Tragic, not villainous. |
+
+### Duke Merrow: the kind man with one locked door (arc 1; Bennet, 2026-11-10)
+Merrow doesn't think he's a villain. He thinks he's kind, and most of the court agrees. What makes him
+dangerous is that nearly everything he does has a Light story he believes, and the one thing that
+doesn't, he never looks at in daylight.
+
+| What he does | What he tells himself | What it is |
+|---|---|---|
+| Takes in border orphans, raises them in the Light; the clean ones in grey sing at the cathedral and sit in the cheap seats at the Trials (ch 8, 9) | Charity. He means it and is proud of it | Mostly true. Also his shop window |
+| Takes pale-eyed children from the ridge villages "for their safety", for a fee the villages pay him (ch 10: "4 silver received, for her keep"), and hands them to the Church under its seal | Mercy and piety: the Church says they're dragon-tainted; better it raises them than a frightened village drowns them | **Fraud.** The villages give them up to hide them *from* the Church, and pay for it; he delivers them to the Church. Their consent is fear, bought with a lie. Nobody in Lantern Hill is a villain |
+| Sends some on "for the black trials, per W." | He doesn't know what the black trials are and has never asked | **Complicit by not asking.** The Ashgroves love each other by not asking ("I don't want to know"); Merrow profits by it |
+| Sells the strong boys to the Ironhills ("labour, 3 silver") | Work and bread for boys who'd starve; it keeps the Refuge open | **Selling children.** Legal-looking as indenture, a lie to the donors and the cathedral who paid for a home. Feeds Voss's mines (arc 3) |
+| Has his steward's men sweep "strays" from Wendle market | Feeding beggars | **Kidnapping.** Nobody gave these children up |
+| **The private sale**, once a year, the week before the Church buyer: "His Grace attending. Private sale." Plain children sold by him, in the barn, to men in closed carriages | Nothing. There is no Light story for it | **The crime.** It's why it happens at night, in a locked barn, in the steward's hand only |
+
+- **What the trap catches (ch 11).** Not the charity: that's defensible, the Church is his partner in it,
+  and nobody would believe a girl against it. Wren puts herself in the one room with no Light in it, as a
+  stray in a pen, and lets him choose. "She lets them choose, and they choose wrong" means: he walks into
+  the barn at all. He gets one moment of real self-knowledge, when he sees who the stray is.
+- **Mirror.** A kind man who never asks, set against a girl who asks about every pale-eyed child "as if
+  one day the answer would be different".
+- **The night (ch 11 plan):** he sends the house to bed; only Fane, a hooded buyer and the buyer's man come
+  to the barn. He names a price for the cropped, beaten stray, and then sees who she is. The lantern goes
+  out; no power on show. **Rusk takes the credit** for the rescue, which is also the story the Church
+  believes: Merrow's account of the girl is dismissed as raving, but written down (a second Church line
+  about her, after "Remarkable silk", for Crane in arc 6).
+- **Fate (Bennet, 2026-11-10):** she doesn't kill him. She leaves him in his own pen and **takes the ledger**.
+  His household lets him out at dawn, but the Church can't forgive a duke who has lost its book, with its
+  seal on every page, along with thirty children who could talk. Fane sends to Wendle, the Church buyer
+  rides out the same day, and within the week Merrow is "taken ill" and goes to a house of the Dawn to
+  recover, and never comes out. Fane leaves his service and vanishes. The ledger goes under Quill's floor
+  for arc 9. **The buyer's man** is the one she kills, in the dark (her first kill in this life, private);
+  Voss (arc 3) stays her first killing in front of witnesses.
+- **The buyer** is Baron Voss's agent, a mine-company factor from the Ironhills buying plain children.
+  She sees only a ring, or the red Ironhills mud on his boots, before the lantern goes out; in arc 3 she
+  sees the same man at Voss's elbow.
+- **Master Fane**, his steward, keeps the Refuge and the ledger, and writes the private-sale lines in his
+  own hand.
 
 ## The Elders as antagonists
 - **Sarneth** (arc 4) and **Morvaine** (arc 7) are true enemies, out of grief and hatred. Both are

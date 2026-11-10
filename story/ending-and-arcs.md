@@ -505,7 +505,7 @@ It has to be Edric's only choice, and it's secretly the one way he can save her 
   letters were the only home he had left, and he always answered too late. The last one arrived
   the winter before the Throat, and he never answered it at all. In chapter 2 she was in the crowd
   at the Sun Altar, or she wasn't. He never found out, and neither do we.
-- **The new timeline (ch 10–11).** Wren knows the date. Before the Ashfall, she gets the Vales out
+- **The new timeline (ch 11; not yet in ch 10).** Wren knows the date. Before the Ashfall, she gets the Vales out
   without them ever knowing why: a stranger's generous offer for the smithy's stock and a contract
   in a town to the south, arranged through her fence. They take it grumbling. The smithy burns
   empty. They'll never know who saved them, and it's the first time a Cassian ghost is saved

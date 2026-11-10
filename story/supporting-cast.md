@@ -36,7 +36,7 @@ repeating it: this time it's one of the people she was trying to save.
 |---|---|---|---|
 | Wren, Rook, Dagny, Bram and Corin Hessel | arc 3 | Founders | — |
 | **Quill** (placeholder) | arc 3 (known since arc 1) | The market-town fence from Wren's information network (ch 6). Sharp, greedy, more loyal than he'll admit. | Quartermaster and spymaster. He arranges the Vales' rescue (ch 10–11) and the Ashgrove money (arc 3), so he's how the family's truth is proven in arc 10. |
-| **Wick** (placeholder) | arc 4 | One of the children freed from Merrow's cages alongside Rook (ch 10). Finds Wren at 12 and won't leave. | A runner and scout, and Rook's age-mate and friend. The living proof that the first honeypot mattered. |
+| **Wick** (placeholder) | arc 4 | One of the children freed from Merrow's cages alongside Rook (ch 11). Possibly the pale-eyed loft baby from ch 7, now about 5; Wren never recognises him (Bennet, 2026-11-10: he was too ordinary to know again). Finds Wren at 12 and won't leave. | A runner and scout, and Rook's age-mate and friend. The living proof that the first honeypot mattered. |
 | **Kesh** (placeholder) | arc 5 | A tribal girl from the village Halden ordered burned. She was led out in the dark and never saw her rescuer's face. | **She's the survivor who tells Wren Joren's story in arc 7**, when she recognises his voice in the sick-house. |
 | **Joren** | arc 5 | The branded "coward", secretly Pell | See `ending-and-arcs.md` |
 | **Brother Odo** | arc 6 | — | — |
@@ -65,8 +65,12 @@ The Ninth stays small, about thirty at its largest. It's a family the world wrot
   1. **Arc 1, the armour tightens (ch 8–13).** As Wren grows, she drills the forms harder: a Ninth Grade
      daughter needs perfect manners to survive at court. **The Ashfall (ch 12–13):** while Wren is "lost in
      the evacuation" for three days, Isolde goes out into the ash herself, in her good gown, the only time
-     anyone sees her run. She finds nothing. The morning after Wren comes back, she braids her hair and
-     her hands shake (it mirrors Rusk's shaking hands at the stitching, ch 6; Wren notices both).
+     anyone sees her run. She finds nothing. The morning after Wren comes back, she comes in with the
+     black ribbon and there's nothing to braid (the hair was cut in ch 11); she stands with the ribbon in
+     her hands, and her hands shake (it mirrors Rusk's shaking hands at the stitching, ch 6; Wren notices
+     both). **Ch 11, the armour holds:** when Wren goes missing in Wendle, Isolde sends Rusk and sits at
+     the window all night in her good gown without moving; the first thing she sees when Wren is carried
+     in is the hacked-off hair.
   2. **Arc 3, the armour fails.** She fights the Voss match the only way she knows: proper channels,
      private pleas to Edric, hunting for any other match. She loses. Then the disowning bind (begs in
      private, silent in public; see `ending-and-arcs.md`). **The ribbon:** the night Wren leaves, Isolde's
@@ -95,7 +99,7 @@ The Ninth stays small, about thirty at its largest. It's a family the world wrot
   Altar, and it would cost the arc 10 braid.
 
 ### Maribel Ashgrove
-- **Arcs 1–2:** she covers for Wren. Her betrothal to Merrow collapses in ch 10.
+- **Arcs 1–2:** she covers for Wren. Her betrothal to Merrow collapses in ch 11. In ch 10 she holds Wren's hand under the carriage rug all the way home from the Refuge, smiling out of the window, and puts her cold feet on Wren's shins again.
 - **Arc 3: her own choice.** She marries **Tomas Reyne** (placeholder), a merchant's son with honest
   money and no title. It's a scandal Edric tolerates because the house needs the money. It's the first
   thing Maribel ever chooses for herself, and Wren is the one who tells her to.
@@ -126,9 +130,16 @@ See `ending-and-arcs.md` (the son he wanted) and `antagonists.md` (Roderic).
   what she is. "If your father knew, he'd lock you up. If the Church knew, they'd do worse."
 - **The ritual:** the salute that starts every lesson (see `pacing-review.md`).
 - **He needs one funny scene:** the first lesson that goes wrong for him (ch 4) is the obvious place.
+- **Ch 11, the credit (Bennet, 2026-11-10):** he works out that she let herself be taken, rides to the
+  Refuge, and arrives at the end. He's furious with her, and then takes the credit for rescuing her, because
+  it's the only story that hides her. The man Edric thought a thief brings his daughter home: some of the
+  honour he gave up in ch 6 comes back, just before the gate. The Church and Merrow's people now know an
+  Ashgrove knight has seen the barn.
 - **Stage:** Cored. He holds the gate on courage, not power.
 
 ### Rook's foster family (arcs 1–3)
+- **Decided (Bennet, 2026-11-10):** Rook is kept away from Ashgrove until Wren is stronger, and must grow into the Rook Cassian knew, not a manor servant. The hen woman option is dropped; the Fenns stand. It rhymes with the old life, where she was sold at 4 to a farming family as a field hand: this time a farm again, but chosen, paid for and loved. The waiting for "the soldier" is what builds her wound (being left behind). The farm must lie off Vharoth's path in ch 12.
+- **Not the old life's family.** In the old timeline Rook was sold on at 4 from Merrow's charity to an unnamed borderfolk farming family as a field hand: bought labour, nothing known of how they treated her, presumably dead when their village burned when she was 9 (`ending-and-arcs.md`). She never told Cassian any of it, so Wren can't know who they were. The hen woman's bible note ("very likely" that family) is an old guess, not canon. The Fenns are this timeline only.
 - **The Fenns** (placeholder): Widow Marta Fenn and her teenage son on a hill farm, paid by "the
   soldier". Marta is warm, practical and asks no questions.
 - **Arc 3:** taking Rook away from Marta is a real goodbye, and Rook's first lost home.
@@ -149,7 +160,7 @@ Rook is the series' heart, so she needs wants that aren't just about Wren.
 - **What she wants as a teenager: to be Wren's equal.** To be needed, not protected. Her first command
   is in arc 8.
 - **What she wants for herself: where she came from.** Wren never found Rook's birth village (ch 6),
-  but Merrow's ledger (ch 10) names the place she was bought. In arc 8, Rook goes looking on her own:
+  but Merrow's ledger names the place she was bought (ch 10: Lantern Hill, the village Wren searched in ch 7; the headwoman hid her from Wren, then gave her to the charity "for her safety", and the village paid four silver for her keep). In arc 8, Rook goes looking on her own:
   a burned-out village, and a grave. Or a mother who sold her. That's Rook's own arc in arc 8, and
   it's where she decides that the Ninth is the family she chooses.
 - **What she becomes:** a spear teacher. By the epilogue she teaches dragon-touched children at a
