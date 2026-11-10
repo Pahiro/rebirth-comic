@@ -57,7 +57,7 @@ open, draconic mana, and the hearts.
 | 3 | ch 3 (canon) | Cored | The core forms around the shard | It runs hot and dark |
 | 8 | ch 5 | **Tempered** | The first drake heart | The Wyrmheart wakes; Vharoth opens one eye |
 | 9–13 | ch 6–7 | Tempered | Drake hearts at night, each worth less than the last | The soldier's mask; Maribel sees it, and then sees it crack |
-| 14 | ch 8, the trials | Tempered, **shows as high Cored** | — | The top youths are Cored, so she wins by a fraction |
+| 14 | ch 9, the trials | Tempered, **shows as high Cored** | — | The top youths are Cored, so she wins by a fraction: one mark, a silk cut with an edge too faint in the noon sun to show its colour, and a stone that only flickers grey (ch 9) |
 | 15 | ch 11, the Ashfall | **Radiant** | She breaks through riding to Gage, too early and by force | Her channels bleed for weeks; she hides it at Rusk's funeral |
 | 15–17 | arc 2 | Radiant | Her first true dragon's heart, at the end of the arc | As "Ash" she fights at Tempered so no one asks questions |
 | 18–19 | arc 4 | **Sovereign** + sea | Sarneth's heart forces the breakthrough in the middle of her grief | She can't hold the dominion yet, so the seas go still for a season |
@@ -222,7 +222,7 @@ breaks her rule, and Rook steps between them. It's played out in the real world,
 - **Blackmilk** is the Church's answer: dawnmilk brewed with dragon blood, made to lock draconic
   channels. It was developed by testing on dragon-touched children, bought through Merrow's charity
   and worked in Voss's mines.
-- **Plant:** a ledger line about "black trials" in Merrow's records (ch 9), and the test-room in
+- **Plant:** a ledger line about "black trials" in Merrow's records (ch 10), and the test-room in
   Voss's mine (arc 3). Both read as one more horror at the time. In arc 9 Wren tastes lilies and
   something like iron, and the reader knows what it is before she says it.
 

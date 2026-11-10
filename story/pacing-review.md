@@ -52,7 +52,7 @@ reader recognises it: an echoed line, an object, or a mirrored panel.
 | Pell curled around his bow, dead | ch 1 | Joren asleep the same way, and Wren knows him (arc 7) | Mirrored panel |
 | Dagny's braids burned to the scalp | ch 1 | Dagny dies at the Sun Altar and the fire takes her braids again (arc 9) | Mirrored panel |
 | Dawnmilk "tastes like the lilies they put on graves" | ch 2 | Wren smells lilies in Mother Hild's stolen stock (arc 2); tastes it again on the altar and knows (arc 9) | Echoed line |
-| Halden pours the wine: "To my brother." | ch 2 | Halden pours for her at the trials feast (arc 1, ch 8) and she drinks from a different cup; in arc 9 he pours again | Mirrored panel |
+| Halden pours the wine: "To my brother." | ch 2 | Halden pours for her at the trials feast (ch 9) and she drinks from a different cup (paid ch 09: he kneels, "To the champion", then quietly "There's something about you"; she drinks from Maribel's); in arc 9 he pours again | Mirrored panel |
 | The scar shown to the crowd as proof of "dragon-tainted" | ch 2 | In arc 9 Wren has no scar to show; when Rook is condemned, her grief forces her eyes ember in front of the crowd. This time it's true, and the crowd still chooses her. | Mirrored panel, reversed |
 | The crowd cheering the pyre | ch 2 | The crowd at the Sun Altar in arc 9 turns the other way, led by the villagers Joren saved | Mirrored panel, reversed |
 | "Hey, old man." | ch 2 | Rook (13) starts calling Wren "old man" because she "talks like a grizzled sergeant" (arc 8). Wren has to leave the room. | Echoed line |
@@ -79,6 +79,10 @@ reader recognises it: an echoed line, an object, or a mirrored panel.
 | Roderic walks the house as his inheritance and pats her head (planted ch 4) | ch 4 | Arc 6: he walks into the accident he arranged for Edric | Character |
 | Rusk sings badly to cover the sparring (planted ch 4) | ch 4 onward | The silence where his singing should be after ch 11 | Ritual |
 | Vharoth opens one eye | ch 5 | **(new)** A one-panel cutaway of Vharoth every time she takes an Elder heart. He reacts more each time (both eyes open; he lifts his head; he laughs; he stands). No narration. | Recurring motif |
+| **(new)** Rusk wears the champion's sunburst Wren gives him, pinned over his heart on his old good coat (planted ch 09) | ch 9 | He's found dead in the Ashgrove gate with it still on his coat (ch 13). She buries him with it, and gives the salute | Object |
+| **(new)** The Church examiner (young Crane, unnamed) re-tests her after the silk, writes one line in a small book: "Remarkable silk." (planted ch 09) | ch 9 | Arc 6, when Crane learns what she is, the book is open on his desk at that page. Arc 9: "I tested you myself, you know. Ninth Grade." Twice | Object; echoed line |
+| **(new)** Merrow: "You must come and see them one day, Lady Wren. They'd like that." (planted ch 09) | ch 9 | Ch 10: she takes him up on it. It's her way into the charity | Echoed line |
+| **(new)** Halden gives her the deciding mark because it makes a better story, and proposes for the same reason (planted ch 09) | ch 9 | Arc 3: he drops her the same way, for a better story | Character |
 | Gage: "you know where to find us" | ch 12 | Gage's men walk out with her when she's disowned (arc 3) | Echoed line |
 | **(new)** Halden's levy archer in the dark leading villagers out, face unseen | arc 5 | Revealed as Joren in arc 7. Readers who noticed the bow feel clever. | Hidden in plain sight |
 | Mother Hild's elixir racket | arc 2 | She's a witness against the Church in arc 9 | Character returns |

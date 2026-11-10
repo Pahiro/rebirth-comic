@@ -55,7 +55,7 @@ Each antagonist also mirrors something about Wren or her people, so they're more
 *Already designed: charming, handsome, warm blue eyes, an easy smile.*
 - **What he wants.** To rise as high as possible without ever standing in the fire himself. He's
   genuinely strong (Radiant), which makes his cowardice a choice.
-- **His climb.** Rising young knight (ch 7), the trials and his proposal (ch 8), a champion built on
+- **His climb.** Rising young knight (ch 8), the trials, where he casts the deciding mark for Wren, and his proposal (ch 9), a champion built on
   other men's deaths (arc 2), jilting Wren for a great house's daughter (arc 3), the village order and
   Joren's brand (arc 5), Lord Marshal (arc 7). In arc 8 he sets the trap that becomes the Sun Altar.
 - **Mirror.** Joren's opposite: a man who will always do the evil thing as long as someone else pays.

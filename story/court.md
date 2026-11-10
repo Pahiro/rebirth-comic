@@ -81,6 +81,29 @@ only weapon a lady is allowed to carry, so hers are made harder to handle.
   office do. But every curtsy she gives is watched for a mistake (ch 8). (Ninth Grade and the Ninth
   curtsy are a coincidence of numbers that court wits won't leave alone.)
 
+## The King's Trials
+
+Held every summer in the last week of the court season, on the tiltyard under the palace walls in
+Solmere. Any Kindled youth of fourteen can be put forward by their house; it costs two silver to enter.
+Settled in ch 9.
+
+- **The bouts are for sons.** Blunted steel, a circle of sand, three touches.
+- **The forms are for anyone.** The **Sunwise Twelve**, twelve movements as old as the Church, performed
+  alone. The ladies' version has a turn in the middle (Rusk: "a *twirl*"). It ends facing a strip of
+  white silk hung from a frame, which must be cut in one stroke: an unedged blade drags silk, so a
+  clean cut needs a mana edge. Then the **First curtsy** to the King's dais, held until bidden.
+- **The saying:** "A lady may show a blade. She may never cross one." It's how noble daughters can
+  compete at all, and it squares with Isolde's "noble daughters do not fight" (ch 4).
+- **Three judges, thirty marks:** the master of the lists (the King's Champion, Sir Corwin Holm), the
+  youngest knight of the King's household (by custom; in ch 9, Halden), and a Church examiner with a
+  resonance stone on a gilded stand beside him, which glows as each entrant draws. The examiner
+  marks for the stone.
+- **The prizes:** a gold sunburst pinned on by the King, and the champion's master's name read out in
+  the Hall of the Dawn at the victors' feast. At the feast **the youngest household knight pours for the
+  champions** (it's tradition).
+- **Daughters** usually drag the silk and get kind applause. In ch 9 no daughter had won the forms in
+  forty years, and never a Ninth.
+
 ## Real-world comparisons
 
 None of this copies a real court, but each piece has a real model.

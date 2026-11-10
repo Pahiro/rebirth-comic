@@ -3,7 +3,7 @@
 Narration is first person, past tense, from Cassian, who becomes Wren. The prologue (chapters 1
 and 2) is pure Cassian. From chapter 3 the "I" is a man in a girl's life, and it softens as she grows.
 Arc 1 is chapters 1–13 of Season 1 (see `ending-and-arcs.md`). Chapters 1–7 are written
-(`comic/source/ch-01.md` to `ch-07.md`).
+(`comic/source/ch-01.md` to `ch-09.md`).
 
 ## Decisions (resolving the concept's open questions)
 
@@ -75,7 +75,7 @@ Arc 1 is chapters 1–13 of Season 1 (see `ending-and-arcs.md`). Chapters 1–7 
    life, a charming young knight being groomed as a champion, and has to smile at him at a feast.
    The question is set: do you punish a man for a crime he hasn't committed yet? Maribel's
    betrothal to Duke Merrow is announced; Maribel pretends to be happy for the house.
-9. **The Trials.** Age 14. The royal trials. She holds back to win first place by a fraction. The
+9. **The Trials.** *(Written, 2026-11-10: Isolde enters her in the forms; Rusk's twirl and curtsy; she wins by one mark, Halden's, so Rusk's name is read in the Hall; young Crane re-tests her; the cup; Halden's proposal; Roderic's "put the wife aside".)* Age 14. The royal trials. She holds back to win first place by a fraction. The
    Church examiner is puzzled, and Halden is fascinated. At the victors' feast **Halden pours her
    wine** with the same easy smile as chapter 2; she drinks from a different cup (mirror the ch 2
    panel, no narration). His proposal to Lord Edric, who is delighted.

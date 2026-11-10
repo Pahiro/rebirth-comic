@@ -302,7 +302,8 @@ Kindling Rite "as a sum that wouldn't come out right".
   inheritance. He's a later target for a honeypot.
 - **He stayed (decided by Bennet, 2026-11-09).** A lord with no heir could petition to set aside a wife
   who can give him no son. Edric refused. One line plants it in arc 1 or 2 (Roderic sneering about it
-  is the obvious mouth). He loves Isolde more than the house, and Wren is what that love cost him. He
+  is the obvious mouth). **(planted ch 09:** "Most men would have put the wife aside and got one the
+  usual way, years ago. Uncle Edric's sentimental." / "Pass the salt, Roderic.") He loves Isolde more than the house, and Wren is what that love cost him. He
   carries his own regret and sadness; he's never a villain.
 - **He sees more than he says.** Already planted in ch 6: he pays Rusk "and looked at him very hard",
   and "Three drakes in a year, Master Rusk. At your age." He suspects and lets it go. Add one or two

@@ -149,7 +149,7 @@ Rook is the series' heart, so she needs wants that aren't just about Wren.
 - **What she wants as a teenager: to be Wren's equal.** To be needed, not protected. Her first command
   is in arc 8.
 - **What she wants for herself: where she came from.** Wren never found Rook's birth village (ch 6),
-  but Merrow's ledger (ch 9) names the place she was bought. In arc 8, Rook goes looking on her own:
+  but Merrow's ledger (ch 10) names the place she was bought. In arc 8, Rook goes looking on her own:
   a burned-out village, and a grave. Or a mother who sold her. That's Rook's own arc in arc 8, and
   it's where she decides that the Ninth is the family she chooses.
 - **What she becomes:** a spear teacher. By the epilogue she teaches dragon-touched children at a
