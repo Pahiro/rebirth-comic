@@ -63,6 +63,8 @@ reader recognises it: an echoed line, an object, or a mirrored panel.
 | Brenna would name her eldest son after Cassian | ch 3 | Rook names her daughter Wren (epilogue). And **(new)** Brenna, now grown, forges Wren's sword at the Ember Cross smithy without knowing whose it is (arc 2) | Parallel |
 | Brenna's letters every winter; he never wrote back in time | ch 3 | **(new)** Wren writes to Brenna, anonymously, every winter of the war, and always on time | Parallel |
 | The Kindling stone can't see her | ch 3 | **(new)** Rook's own Kindling Rite at 6 (arc 2/3): Wren holds her hand at the stone, knowing it will grade her Ninth | Mirrored scene |
+| Rook's Kindling record: the priest writes down a Ninth Grade, pale-eyed child (arc 2 end) | arc 2 | Arc 3: the Church and Voss's people come asking at the Fenns' door; Marta: "Take her." Rook has already packed. The Fenns live | Consequence of a tender peak |
+| Marta Fenn | arc 1 (ch 11) | Epilogue: Marta in the second row at Rook's wedding, older. One panel, no comment | Silent panel |
 | Maribel's cold feet in Wren's bed: "You're the cleverest person in this whole house." | ch 3 | The night of the disowning, Maribel climbs into Wren's bed one last time, then gets her sword and horse out (arc 3) | Ritual |
 | The mole under her right eye | ch 3 | **(new)** At the seal, in her full form, Rook touches the mole, the one thing about her face that didn't change | Visual |
 

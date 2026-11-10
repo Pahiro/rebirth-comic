@@ -218,8 +218,8 @@ LoRA matters. Later chapters could be leaner, at 40–60 panels like most webtoo
 | Season | Arc | Chapters | Wren's age | Core | Elder |
 |---|---|---|---|---|---|
 | **1** | 1. Ninth Grade | 1–13 | 0–15 | Rebirth, the bargain, the first drake, the trials, Merrow's charity and **finding Rook (4)**, Rusk's death. | Vharoth wakes |
-| | 2. The Iron Company | 13–28 | 15–17 | Mercenary in disguise in the war's first campaigns. Gage and the brothers who don't know her. Rook (4–6) is hidden with a foster family; Wren visits as "the soldier", with a carved animal each time. Brenna forges her sword. Her first true dragon. **Old Tam dies, ten years early, because she saved Gage.** Ends on **Rook's Kindling Rite** (6), Wren holding her hand at the stone. | — |
-| | 3. The Marriage Market | 29–42 | 17–18 | Ashgrove's debts; Baron Voss. She fixes the finances with future knowledge, catches Voss in the act, and is **cast out**. She takes Rook (7) and **founds her own company, the Ninth.** *Season 1 ends.* | — |
+| | 2. The Iron Company | 13–28 | 15–17 | Mercenary in disguise in the war's first campaigns. Gage and the brothers who don't know her. Rook (4–6) is hidden with a foster family; Wren visits as "the soldier", with a carved animal each time. Brenna forges her sword. Her first true dragon. **Old Tam dies, ten years early, because she saved Gage.** Ends on **Rook's Kindling Rite** (6), Wren holding her hand at the stone; the priest records a Ninth Grade, pale-eyed child, and the Church now knows where she is. | — |
+| | 3. The Marriage Market | 29–42 | 17–18 | Ashgrove's debts; Baron Voss. She fixes the finances with future knowledge, catches Voss in the act, and is **cast out**. Her enemies come asking at the Fenns' door; Marta: "Take her." She takes Rook (7), who has already packed, and **founds her own company, the Ninth.** The Fenns live. *Season 1 ends.* | — |
 | **2** | 4. The Drowned Queen | 43–58 | 18–19 | The Saltreach sea war and the Church hatchery. **Rook is lost at sea** (see below). Sarneth dies in Wren's grief. | **Sarneth** (battle) |
 | | 5. The Living Mountain | 59–74 | 19–21 | The tribal war. Halden's village order; **Joren is branded** and drifts into the Ninth. Rook (8–10) takes up the spear. | **Ostrakar** (willing) |
 | | 6. The Ghost of Solmere | 75–88 | 21–22 | Capital intrigue and honeypots. Hesk in the undercity. **Midpoint reveal:** the earlier regressors and what the Elders are. *Season 2 ends* on Rook seeing Wren's shadow move wrong, discovering the hearts Wren has hidden from her, and stepping back from her for the first time. | **Hesk** (willing) |
@@ -252,7 +252,7 @@ LoRA matters. Later chapters could be leaner, at 40–60 panels like most webtoo
 ### Together in this timeline
 - **Arc 1–2:** Rook (4–6) is hidden with a foster family on a farm Wren pays for in secret. Wren
   visits as "the soldier". Rook doesn't know her real name.
-- **Arc 3:** when Wren is disowned, she takes Rook (7) with her and founds **the Ninth**, a mercenary
+- **Arc 3:** when Wren is disowned, and the Church and Voss's people come asking at the farm (the Kindling record), she takes Rook (7) with her to keep the Fenns safe (they live; see `supporting-cast.md`) and founds **the Ninth**, a mercenary
   company of outcasts named for her own grade and Rook's. It's the Iron Company's mirror: a family
   of people the world has written off.
 - **The relationship.** Wren is 11 years older, and she refuses to be called mother or father. She

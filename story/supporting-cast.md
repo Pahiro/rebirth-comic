@@ -142,7 +142,11 @@ See `ending-and-arcs.md` (the son he wanted) and `antagonists.md` (Roderic).
 - **Not the old life's family.** In the old timeline Rook was sold on at 4 from Merrow's charity to an unnamed borderfolk farming family as a field hand: bought labour, nothing known of how they treated her, presumably dead when their village burned when she was 9 (`ending-and-arcs.md`). She never told Cassian any of it, so Wren can't know who they were. The hen woman's bible note ("very likely" that family) is an old guess, not canon. The Fenns are this timeline only.
 - **The Fenns** (placeholder): Widow Marta Fenn and her teenage son on a hill farm, paid by "the
   soldier". Marta is warm, practical and asks no questions.
-- **Arc 3:** taking Rook away from Marta is a real goodbye, and Rook's first lost home.
+- **Arc 3: why she leaves (decided, Bennet, 2026-11-10). The Fenns live.** Rook's Kindling Rite at 6 (end of arc 2) grades her Ninth with pale eyes, and the village priest writes it down: the Church now knows of a Ninth Grade child on that farm, the kind it paid Merrow to collect, and it already suspects the Ashgrove house of holding Merrow's ledger. Holding her hand at the stone is the arc's tender peak and the moment Wren puts her in danger. In arc 3, when Wren brings Voss down (his man was the buyer in the barn) and is cast out, her enemies look into "the soldier" and the child she visits. Someone comes asking at the Fenns' door. Marta says "They came asking. Take her." Rook has already packed her own bag (her wound: she won't be left behind). Rook leaves *to keep the Fenns safe*.
+  - A real goodbye and Rook's first lost home, but a door that still exists, not a grave. Deliberately unlike the old life, where her farm family died when the village burned. It feeds "a room with a door that locks from the inside".
+  - Wren's lesson: hiding someone only works while nobody's looking; once she has enemies, everyone near Rook pays. That's why the Ninth must be a family that can defend itself.
+  - **Epilogue:** Marta at Rook's wedding, older, second row. One panel, no comment.
+  - Rejected alternative: a Church raid kills the Fenns (too close to the old-life burning; too much guilt before arc 4).
 
 ## Rook: what she wants for herself
 
