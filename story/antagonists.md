@@ -69,7 +69,7 @@ Each antagonist also mirrors something about Wren or her people, so they're more
 
 | Arc | Antagonist | Who | Mirror | Caught in the act | Fate |
 |---|---|---|---|---|---|
-| 1 | **Duke Merrow** | Runs the "refugee charity" that sells children and supplies the Church with dragon-touched ones | A man who sells children, against the girl who will rescue one | Selling Wren herself at his yearly private sale in the tithe barn at Sallow Cross, where she has let his steward's men sweep her up as a stray from Wendle market (set up ch 10; the buyer idea dropped: she's too young to pass as one) | Ch 11: her first real cruelty. **Master Fane**, his steward, keeps the Refuge and the ledger |
+| 1 | **Duke Merrow** | Runs the "refugee charity" that sells children and supplies the Church with dragon-touched ones | A man who sells children, against the girl who will rescue one | Selling Wren herself at his yearly private sale in the tithe barn at Sallow Cross, where she has let his steward's men sweep her up as a stray from Wendle market (set up ch 10, sprung ch 11) | Ch 11: her first real cruelty; ch 12: "taken ill". **Master Fane**, his steward, keeps the Refuge and the ledger |
 | 2 | **Mother Hild** | Abbess of the Dawn Sisters' field hospital; sells stolen elixirs and dawnmilk | A small corruption that Wren chooses to use, not punish | Selling dawnmilk at night | Spared, as the price of Wren's cover. She returns as a witness in arc 9: a minor redemption |
 | 3 | **Baron Aldric Voss** | A mine-lord in his fifties with two dead wives; his mines use dragon-touched children; the blackmilk test-room is in his mine | Buys a bride the way Edric sells a daughter | On the eve of the wedding, in the test-room | Cut down with his guards, in front of witnesses. The cause of the disowning |
 | 3, 6 | **Cousin Roderic Ashgrove** | Edric's nephew and heir to the entail | The heir who gets everything Wren is denied | **Arc 6:** caught arranging Edric's "accident" to inherit early | She lets him walk into the accident he arranged. **She saves the father who disowned her, and he never knows.** |
@@ -99,12 +99,12 @@ doesn't, he never looks at in daylight.
   the barn at all. He gets one moment of real self-knowledge, when he sees who the stray is.
 - **Mirror.** A kind man who never asks, set against a girl who asks about every pale-eyed child "as if
   one day the answer would be different".
-- **The night (ch 11 plan):** he sends the house to bed; only Fane, a hooded buyer and the buyer's man come
+- **The night (ch 11, written):** he sends the house to bed; only Fane, a hooded buyer and the buyer's man come
   to the barn. He names a price for the cropped, beaten stray, and then sees who she is. The lantern goes
   out; no power on show. **Rusk takes the credit** for the rescue, which is also the story the Church
   believes: Merrow's account of the girl is dismissed as raving, but written down (a second Church line
   about her, after "Remarkable silk", for Crane in arc 6).
-- **Fate (Bennet, 2026-11-10):** she doesn't kill him. She leaves him in his own pen and **takes the ledger**.
+- **Fate (Bennet, 2026-11-10):** she doesn't kill him. She kicks him into his own pen (ch 11; he tries "Let us be sensible… Think of your father's roof" first), rolls Fane and the buyer in with him, still breathing, and **takes the ledger**. He stays awake on purpose: his account of the girl has to exist.
   His household lets him out at dawn, but the Church can't forgive a duke who has lost its book, with its
   seal on every page, along with thirty children who could talk. Fane sends to Wendle, the Church buyer
   rides out the same day, and within the week Merrow is "taken ill" and goes to a house of the Dawn to

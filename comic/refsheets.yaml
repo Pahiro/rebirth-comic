@@ -315,6 +315,64 @@ rook:
     injury: 'badly beaten: both eyes swollen almost shut and bruised purple, her lower
       lip split to the chin, bloody knuckles; her left leg has no splint and hangs
       bent and useless'
+- version: 5
+  from: 1
+  look_hash: f8f4de8318
+  first_needed: 11/p17
+  image: refsheets/rook-v5.png
+  approved: false
+  look:
+    heritage: East Asian-looking, pale ivory skin
+    identity: 'Rook: girl, 4 years old, tiny and starved thin, far smaller than a
+      healthy four-year-old, a small sharp face that is mostly eyes, hollow cheeks,
+      a small pointed chin, striking pale silver-grey eyes with no colour in the irises,
+      the colour of new ice'
+    outfit:
+      base: a filthy, shapeless shift of undyed sacking to her shins, far too big,
+        bare thin arms, bare feet
+      back: plain back of the sacking shift
+    hair: black hair hacked off short and ragged close to the head with something
+      blunt, uneven tufts and a ragged short fringe
+    injury: a half-healed cut through her right eyebrow, the scab still dark; grime
+      on her face and arms
+- version: 6
+  look_hash: 0f4e7139e0
+  first_needed: 11/p77
+  image: refsheets/rook-v6.png
+  approved: false
+  look:
+    heritage: East Asian-looking, pale ivory skin
+    identity: 'Rook: girl, 4 years old, tiny and starved thin, far smaller than a
+      healthy four-year-old, a small sharp face that is mostly eyes, hollow cheeks,
+      a small pointed chin, striking pale silver-grey eyes with no colour in the irises,
+      the colour of new ice'
+    outfit:
+      base: the filthy sacking shift to her shins, and a big rough grey wool blanket
+        wrapped round her shoulders, far too big, dragging on the boards behind her;
+        bare feet
+      back: the rough grey blanket wrapped round her, dragging behind
+    hair: black hair hacked off short and ragged close to the head with something
+      blunt, uneven tufts and a ragged short fringe
+    injury: a half-healed cut through her right eyebrow, the scab still dark; grime
+      on her face and arms
+- version: 7
+  look_hash: 5abf099620
+  first_needed: 12/p79
+  image: refsheets/rook-v7.png
+  approved: false
+  look:
+    heritage: East Asian-looking, pale ivory skin
+    identity: 'Rook: girl, 4 years old, tiny and thin, far smaller than a healthy
+      four-year-old, a little less hollow in the cheeks than in the barn, a small
+      sharp face that is mostly eyes, a small pointed chin, striking pale silver-grey
+      eyes with no colour in the irises, the colour of new ice; scrubbed clean'
+    outfit:
+      base: a brown wool dress somebody has cut down for her, too long in the sleeves,
+        the hem roughly turned up, to her shins; bare feet
+      back: plain back of the cut-down brown wool dress
+    hair: black hair growing out a little from a ragged crop, short and uneven, a
+      ragged fringe
+    injury: the cut through her right eyebrow closed to a thin pink line
 prop:rook_spear:
 - version: 1
   look_hash: 8036ceef30
@@ -676,6 +734,46 @@ lady_isolde:
     hair: long dark chestnut-brown hair pinned up neatly at the back of the head,
       a few loose strands at the temples, several fine threads of silver-grey at the
       left temple
+- version: 4
+  look_hash: 14fc33ca1e
+  first_needed: 10/p04
+  image: refsheets/lady_isolde-v4.png
+  approved: false
+  look:
+    heritage: northern European-looking, fair skin with cool undertones
+    identity: 'Lady Isolde Ashgrove: woman, 44, slender and elegant, oval face, high
+      cheekbones, soft green eyes, fine lines at the corners of her eyes and mouth,
+      her face thinner and more severe than in her youth'
+    outfit:
+      base: a long, high-waisted gown of dark moss-green wool with long fitted sleeves
+        and a square neckline edged in plain cream lace, a narrow dark-brown leather
+        belt, a small silver locket on a fine chain, plain dark-brown leather shoes
+      back: plain back of the moss-green gown, laced closed down the spine with dark-green
+        cord
+    hair: long dark chestnut-brown hair pinned up neatly at the back of the head,
+      a few loose strands at the temples, a streak of silver-grey at the left temple,
+      wider than in the summer, and fine threads of grey through the rest
+- version: 5
+  look_hash: afd108cde0
+  first_needed: 12/p27
+  image: refsheets/lady_isolde-v5.png
+  approved: false
+  look:
+    heritage: northern European-looking, fair skin with cool undertones
+    identity: 'Lady Isolde Ashgrove: woman, 44, slender and elegant, oval face, high
+      cheekbones, soft green eyes, fine lines at the corners of her eyes and mouth,
+      her face thinner and more severe than in her youth'
+    outfit:
+      base: a long, high-waisted gown of dark moss-green wool with long fitted sleeves
+        and a square neckline edged in plain cream lace, a narrow dark-brown leather
+        belt, a small silver locket on a fine chain, plain dark-brown leather shoes;
+        the whole front of the skirt crushed into straight, hard creases from the
+        waist to the hem, as if gripped in both fists all night
+      back: plain back of the moss-green gown, laced closed down the spine with dark-green
+        cord
+    hair: long dark chestnut-brown hair pinned up neatly at the back of the head,
+      a few loose strands at the temples, a streak of silver-grey at the left temple,
+      wider than in the summer, and fine threads of grey through the rest
 baby_wren:
 - version: 1
   look_hash: c0f6b5d89b
@@ -742,6 +840,21 @@ nurse:
         white linen apron, a small white kerchief at the neck, black shoes
       back: the long white apron tied in a bow at the back of the grey dress
     hair: frizzy ginger hair pinned up under a white linen cap
+- version: 2
+  look_hash: 937ff0f8a2
+  first_needed: 10/p83
+  image: refsheets/nurse-v2.png
+  approved: false
+  look:
+    heritage: northern European-looking, fair skin with pink cheeks
+    identity: 'the nurse: woman, about 45, plump and soft, a broad freckled face lined
+      and tired now, kind worried pale-blue eyes, a wide mouth'
+    outfit:
+      base: a plain dove-grey wool dress with the sleeves pushed to the elbow, a long
+        white linen apron, a small white kerchief at the neck, black shoes
+      back: the long white apron tied in a bow at the back of the grey dress
+    hair: frizzy ginger hair faded and threaded with grey, pinned up under a white
+      linen cap
 lord_edric:
 - version: 1
   look_hash: 0807884c15
@@ -1036,6 +1149,46 @@ maribel:
       sister: a head taller than her, slim, a grown-up figure beginning, a slim oval
       face that has lost its childish roundness, the freckles faint, a composed, guarded
       expression'
+- version: 15
+  look_hash: 079feb1811
+  first_needed: 10/p06
+  image: refsheets/maribel-v15.png
+  approved: false
+  look:
+    heritage: northern European-looking, fair skin with cool undertones
+    identity: 'Maribel Ashgrove: girl, a soft round face with a determined little
+      chin, large serious grey eyes under straight dark brows, a dusting of freckles
+      across the nose, rosy cheeks'
+    outfit:
+      base: a long, plain dark-green wool day gown to the ankles, fitted to the waist,
+        with long fitted sleeves, a small cream linen collar, a narrow brown leather
+        belt, plain brown leather shoes
+      back: plain back of the dark-green gown, laced closed with brown cord
+    hair: thick, wavy dark chestnut-brown hair grown long past her shoulders, tied
+      back at the nape with a single dark-green ribbon
+    age: 'about 18 years old, a young woman about to be married: a head taller than
+      her sister, slim and graceful with a grown woman''s figure, a fine oval face
+      that has lost all its childish roundness, the freckles faded almost away, a
+      composed, guarded, very still expression'
+- version: 16
+  look_hash: cd4e7a79b1
+  first_needed: 10/p07
+  image: refsheets/maribel-v16.png
+  approved: false
+  look:
+    heritage: northern European-looking, fair skin with cool undertones
+    identity: 'Maribel Ashgrove: girl, a soft round face with a determined little
+      chin, large serious grey eyes under straight dark brows, a dusting of freckles
+      across the nose, rosy cheeks'
+    outfit:
+      base: a plain long-sleeved cream linen nightdress to the ankles, bare feet
+      back: plain back of the cream nightdress
+    hair: thick, wavy dark chestnut-brown hair grown long past her shoulders, tied
+      back at the nape with a single dark-green ribbon
+    age: 'about 18 years old, a young woman about to be married: a head taller than
+      her sister, slim and graceful with a grown woman''s figure, a fine oval face
+      that has lost all its childish roundness, the freckles faded almost away, a
+      composed, guarded, very still expression'
 prop:captain:
 - version: 1
   look_hash: fa109ea4c6
@@ -1536,6 +1689,325 @@ wren:
     age: 'about 14 years old: slim and slight, still small for her age, her face longer
       and finer than at 12, the first hint of a young lady''s figure but still clearly
       a girl, still shorter than her elder sister'
+- version: 22
+  look_hash: ca8eaae41f
+  first_needed: 10/p06
+  image: refsheets/wren-v22.png
+  approved: false
+  look:
+    heritage: northern European-looking, fair skin with cool undertones
+    identity: 'Wren Ashgrove: girl, small and slight for her age, a soft round face
+      with a small pointed chin, large expressive grey-green eyes with long dark lashes
+      and a gaze far too steady and knowing for a child, a small straight nose, a
+      tiny pale mole high on her right cheek, just under her right eye (on the viewer''s
+      left when she faces the viewer)'
+    outfit:
+      base: a long, plain, high-necked day gown of faded slate-blue wool reaching
+        her ankles, made over from her elder sister's old one, long fitted sleeves,
+        a small white linen collar, a narrow black belt at the waist, black leather
+        shoes
+      back: plain back of the slate-blue gown, buttoned down the spine with small
+        black buttons
+    hair: long, straight, very dark brown hair, almost black, with a blunt fringe;
+      the rest plaited into one neat, tight braid that hangs down her back to between
+      the shoulder blades, a small bow of narrow bright cardinal-red silk ribbon tied
+      at the top of the braid at the nape and a plain black ribbon binding its end
+    age: 'about 15 years old: slim and slight, still small for her age (she could
+      pass for twelve in a plain dress), her face a little longer and finer than at
+      14, a young lady''s figure only just beginning, still a head shorter than her
+      elder sister'
+- version: 23
+  look_hash: 6544550fec
+  first_needed: 10/p07
+  image: refsheets/wren-v23.png
+  approved: false
+  look:
+    heritage: northern European-looking, fair skin with cool undertones
+    identity: 'Wren Ashgrove: girl, small and slight for her age, a soft round face
+      with a small pointed chin, large expressive grey-green eyes with long dark lashes
+      and a gaze far too steady and knowing for a child, a small straight nose, a
+      tiny pale mole high on her right cheek, just under her right eye (on the viewer''s
+      left when she faces the viewer)'
+    outfit:
+      base: a plain long-sleeved white cotton nightdress to the ankles with a small
+        frilled collar, bare feet
+      back: plain back of the white nightdress
+    hair: long, straight, very dark brown hair, almost black, with a blunt fringe;
+      the rest plaited into one neat, tight braid that hangs down her back to between
+      the shoulder blades, a small bow of narrow bright cardinal-red silk ribbon tied
+      at the top of the braid at the nape and a plain black ribbon binding its end
+    age: 'about 15 years old: slim and slight, still small for her age (she could
+      pass for twelve in a plain dress), her face a little longer and finer than at
+      14, a young lady''s figure only just beginning, still a head shorter than her
+      elder sister'
+- version: 24
+  look_hash: 7d45d609a2
+  first_needed: 10/p11
+  image: refsheets/wren-v24.png
+  approved: false
+  look:
+    heritage: northern European-looking, fair skin with cool undertones
+    identity: 'Wren Ashgrove: girl, small and slight for her age, a soft round face
+      with a small pointed chin, large expressive grey-green eyes with long dark lashes
+      and a gaze far too steady and knowing for a child, a small straight nose, a
+      tiny pale mole high on her right cheek, just under her right eye (on the viewer''s
+      left when she faces the viewer)'
+    outfit:
+      base: a long, plain, high-necked day gown of faded slate-blue wool reaching
+        her ankles with a small white linen collar, under a hooded, ankle-length cloak
+        of plain dark charcoal-grey wool fastened at the throat with a plain round
+        pewter clasp, black leather ankle boots
+      back: plain back of the charcoal-grey cloak, its hood hanging down behind
+    hair: long, straight, very dark brown hair, almost black, with a blunt fringe;
+      the rest plaited into one neat, tight braid that hangs down her back to between
+      the shoulder blades, a small bow of narrow bright cardinal-red silk ribbon tied
+      at the top of the braid at the nape and a plain black ribbon binding its end
+    age: 'about 15 years old: slim and slight, still small for her age (she could
+      pass for twelve in a plain dress), her face a little longer and finer than at
+      14, a young lady''s figure only just beginning, still a head shorter than her
+      elder sister'
+- version: 25
+  look_hash: bbc5eaf36f
+  first_needed: 10/p95
+  image: refsheets/wren-v25.png
+  approved: false
+  look:
+    heritage: northern European-looking, fair skin with cool undertones
+    identity: 'Wren Ashgrove: girl, small and slight for her age, a soft round face
+      with a small pointed chin, large expressive grey-green eyes with long dark lashes
+      and a gaze far too steady and knowing for a child, a small straight nose, a
+      tiny pale mole high on her right cheek, just under her right eye (on the viewer''s
+      left when she faces the viewer)'
+    outfit:
+      base: her plainest dress, an old, faded dun-brown wool dress with a high round
+        neck and no collar, long sleeves a little short at the wrist, a skirt to mid-calf,
+        a darn at one elbow; over it a hooded, ankle-length cloak of plain dark charcoal-grey
+        wool fastened at the throat with a plain round pewter clasp; black wool stockings,
+        black leather ankle boots
+      back: plain back of the charcoal-grey cloak, its hood hanging down behind
+    hair: long, straight, very dark brown hair, almost black, with a blunt fringe;
+      the rest plaited into one neat, tight braid that hangs down her back to between
+      the shoulder blades, a small bow of narrow bright cardinal-red silk ribbon tied
+      at the top of the braid at the nape and a plain black ribbon binding its end
+    age: 'about 15 years old: slim and slight, still small for her age (she could
+      pass for twelve in a plain dress), her face a little longer and finer than at
+      14, a young lady''s figure only just beginning, still a head shorter than her
+      elder sister'
+- version: 26
+  look_hash: a31eb1cd9d
+  first_needed: 10/p99
+  image: refsheets/wren-v26.png
+  approved: false
+  look:
+    heritage: northern European-looking, fair skin with cool undertones
+    identity: 'Wren Ashgrove: girl, small and slight for her age, a soft round face
+      with a small pointed chin, large expressive grey-green eyes with long dark lashes
+      and a gaze far too steady and knowing for a child, a small straight nose, a
+      tiny pale mole high on her right cheek, just under her right eye (on the viewer''s
+      left when she faces the viewer)'
+    outfit:
+      base: her plainest dress, an old, faded dun-brown wool dress with a high round
+        neck and no collar, long sleeves a little short at the wrist, a skirt to mid-calf,
+        a darn at one elbow; no cloak, no stockings, bare feet
+      back: plain back of the faded dun-brown dress, buttoned at the neck with two
+        horn buttons
+    hair: long, straight, very dark brown hair, almost black, with a blunt fringe;
+      the rest plaited into one neat, tight braid that hangs down her back to between
+      the shoulder blades, a small bow of narrow bright cardinal-red silk ribbon tied
+      at the top of the braid at the nape and a plain black ribbon binding its end
+    age: 'about 15 years old: slim and slight, still small for her age (she could
+      pass for twelve in a plain dress), her face a little longer and finer than at
+      14, a young lady''s figure only just beginning, still a head shorter than her
+      elder sister'
+    injury: soot rubbed into her face, her neck and the backs of her hands, grimy
+      as a street child
+- version: 27
+  look_hash: f7b8e2b926
+  first_needed: 10/p109
+  image: refsheets/wren-v27.png
+  approved: false
+  look:
+    heritage: northern European-looking, fair skin with cool undertones
+    identity: 'Wren Ashgrove: girl, small and slight for her age, a soft round face
+      with a small pointed chin, large expressive grey-green eyes with long dark lashes
+      and a gaze far too steady and knowing for a child, a small straight nose, a
+      tiny pale mole high on her right cheek, just under her right eye (on the viewer''s
+      left when she faces the viewer)'
+    outfit: &id003
+      base: her plainest dress, an old, faded dun-brown wool dress with a high round
+        neck, long sleeves a little short at the wrist, a skirt to mid-calf, now torn
+        open at the left shoulder seam and soaked and filthy with brown slush; bare
+        feet
+      back: back of the same torn, muddied brown dress
+    hair: long, straight, very dark brown hair, almost black, with a blunt fringe;
+      the rest plaited into one neat, tight braid that hangs down her back to between
+      the shoulder blades, a small bow of narrow bright cardinal-red silk ribbon tied
+      at the top of the braid at the nape and a plain black ribbon binding its end
+    age: 'about 15 years old: slim and slight, still small for her age (she could
+      pass for twelve in a plain dress), her face a little longer and finer than at
+      14, a young lady''s figure only just beginning, still a head shorter than her
+      elder sister'
+    injury: soot and slush on her face, neck and hands; her lower lip split and bleeding
+      down her chin; her left eye swollen half shut and darkening purple; bruises
+      on her left cheekbone and jaw
+- version: 28
+  look_hash: a0af8db7ac
+  first_needed: 10/p114
+  image: refsheets/wren-v28.png
+  approved: false
+  look:
+    heritage: northern European-looking, fair skin with cool undertones
+    identity: 'Wren Ashgrove: girl, small and slight for her age, a soft round face
+      with a small pointed chin, large expressive grey-green eyes with long dark lashes
+      and a gaze far too steady and knowing for a child, a small straight nose, a
+      tiny pale mole high on her right cheek, just under her right eye (on the viewer''s
+      left when she faces the viewer)'
+    outfit: *id003
+    hair: very dark brown hair, almost black, hacked off short and ragged at the nape
+      with a blunt knife, uneven, the blunt fringe left; the long braid gone
+    age: 'about 15 years old: slim and slight, still small for her age (she could
+      pass for twelve in a plain dress), her face a little longer and finer than at
+      14, a young lady''s figure only just beginning, still a head shorter than her
+      elder sister'
+    injury: soot and slush on her face, neck and hands; her lower lip split and bleeding
+      down her chin; her left eye swollen half shut and darkening purple; bruises
+      on her left cheekbone and jaw; a shallow knife cut in her scalp behind her right
+      ear, bleeding into the cropped hair
+- version: 29
+  look_hash: ef7d7fca38
+  first_needed: 11/p79
+  image: refsheets/wren-v29.png
+  approved: false
+  look:
+    heritage: northern European-looking, fair skin with cool undertones
+    identity: 'Wren Ashgrove: girl, small and slight for her age, a soft round face
+      with a small pointed chin, large expressive grey-green eyes with long dark lashes
+      and a gaze far too steady and knowing for a child, a small straight nose, a
+      tiny pale mole high on her right cheek, just under her right eye (on the viewer''s
+      left when she faces the viewer)'
+    outfit:
+      base: her plainest dress, an old, faded dun-brown wool dress with a high round
+        neck, long sleeves a little short at the wrist, a skirt to mid-calf, now torn
+        open at the left shoulder seam and soaked and filthy with brown slush; bare
+        feet
+      back: back of the same torn, muddied brown dress
+    hair: very dark brown hair, almost black, hacked off short and ragged at the nape
+      with a blunt knife, uneven, the blunt fringe left; the long braid gone
+    age: 'about 15 years old: slim and slight, still small for her age (she could
+      pass for twelve in a plain dress), her face a little longer and finer than at
+      14, a young lady''s figure only just beginning, still a head shorter than her
+      elder sister'
+    injury: soot and dried blood on her face, neck and hands; the split lip scabbed
+      over, dried blood down her chin; the left eye still bruised purple but open
+      now; bruises on her left cheekbone and jaw; a scabbed knife cut in her scalp
+      behind her right ear
+- version: 30
+  look_hash: 1b49b3ba5f
+  first_needed: 12/p22
+  image: refsheets/wren-v30.png
+  approved: false
+  look:
+    heritage: northern European-looking, fair skin with cool undertones
+    identity: 'Wren Ashgrove: girl, small and slight for her age, a soft round face
+      with a small pointed chin, large expressive grey-green eyes with long dark lashes
+      and a gaze far too steady and knowing for a child, a small straight nose, a
+      tiny pale mole high on her right cheek, just under her right eye (on the viewer''s
+      left when she faces the viewer)'
+    outfit:
+      base: Master Rusk's big, heavy old brown wool riding coat to the knee on him
+        and to her ankles on her, the sleeves turned back twice, the wide collar up
+        round her neck, over the torn and filthy dun-brown dress; bare feet
+      back: plain back of the huge brown riding coat, the long vent, the hem near
+        the ground
+    hair: very dark brown hair, almost black, hacked off short and ragged at the nape
+      with a blunt knife, uneven, the blunt fringe left; the long braid gone
+    age: 'about 15 years old: slim and slight, still small for her age (she could
+      pass for twelve in a plain dress), her face a little longer and finer than at
+      14, a young lady''s figure only just beginning, still a head shorter than her
+      elder sister'
+    injury: soot and dried blood on her face, neck and hands; the split lip scabbed
+      over, dried blood down her chin; the left eye still bruised purple but open
+      now; bruises on her left cheekbone and jaw; a scabbed knife cut in her scalp
+      behind her right ear
+- version: 31
+  look_hash: 301fec2f40
+  first_needed: 12/p46
+  image: refsheets/wren-v31.png
+  approved: false
+  look:
+    heritage: northern European-looking, fair skin with cool undertones
+    identity: 'Wren Ashgrove: girl, small and slight for her age, a soft round face
+      with a small pointed chin, large expressive grey-green eyes with long dark lashes
+      and a gaze far too steady and knowing for a child, a small straight nose, a
+      tiny pale mole high on her right cheek, just under her right eye (on the viewer''s
+      left when she faces the viewer)'
+    outfit:
+      base: a long, plain, high-necked day gown of faded slate-blue wool reaching
+        her ankles, made over from her elder sister's old one, long fitted sleeves,
+        a small white linen collar, a narrow black belt at the waist, black leather
+        shoes
+      back: plain back of the slate-blue gown, buttoned down the spine with small
+        black buttons
+    hair: very dark brown hair, almost black, hacked off short and ragged at the nape,
+      mostly hidden under a plain flat dark-grey wool cap pulled down to her ears,
+      the blunt fringe showing
+    age: 'about 15 years old: slim and slight, still small for her age (she could
+      pass for twelve in a plain dress), her face a little longer and finer than at
+      14, a young lady''s figure only just beginning, still a head shorter than her
+      elder sister'
+    injury: her face washed clean; the bruises on her left cheekbone and jaw and round
+      her left eye fading, yellow at the edges; the lower lip healing, a dark scab
+      at the split; a scabbed cut in her scalp behind her right ear
+- version: 32
+  look_hash: bbf73272ec
+  first_needed: 12/p52
+  image: refsheets/wren-v32.png
+  approved: false
+  look:
+    heritage: northern European-looking, fair skin with cool undertones
+    identity: 'Wren Ashgrove: girl, small and slight for her age, a soft round face
+      with a small pointed chin, large expressive grey-green eyes with long dark lashes
+      and a gaze far too steady and knowing for a child, a small straight nose, a
+      tiny pale mole high on her right cheek, just under her right eye (on the viewer''s
+      left when she faces the viewer)'
+    outfit:
+      base: a plain long-sleeved white cotton nightdress to the ankles with a small
+        frilled collar, bare feet
+      back: plain back of the white nightdress
+    hair: very dark brown hair, almost black, hacked off short and ragged at the nape
+      with a blunt knife, uneven, the blunt fringe left; the long braid gone
+    age: 'about 15 years old: slim and slight, still small for her age (she could
+      pass for twelve in a plain dress), her face a little longer and finer than at
+      14, a young lady''s figure only just beginning, still a head shorter than her
+      elder sister'
+    injury: her face washed clean; the bruises on her left cheekbone and jaw and round
+      her left eye fading, yellow at the edges; the lower lip healing, a dark scab
+      at the split; a scabbed cut in her scalp behind her right ear
+- version: 33
+  look_hash: 2eda18f58c
+  first_needed: 12/p73
+  image: refsheets/wren-v33.png
+  approved: false
+  look:
+    heritage: northern European-looking, fair skin with cool undertones
+    identity: 'Wren Ashgrove: girl, small and slight for her age, a soft round face
+      with a small pointed chin, large expressive grey-green eyes with long dark lashes
+      and a gaze far too steady and knowing for a child, a small straight nose, a
+      tiny pale mole high on her right cheek, just under her right eye (on the viewer''s
+      left when she faces the viewer)'
+    outfit:
+      base: the dark clothes she hunts in, close-fitting and plain, sized for her
+        now - a dark-brown wool coat to mid-thigh buttoned to the throat, a dark-grey
+        linen shirt, dark-brown wool breeches, black leather knee boots, a plain black
+        leather belt with a short knife in a sheath on the right hip, a flat dark-grey
+        wool cap pulled low
+      back: plain back of the dark-brown coat, the flat grey cap
+    hair: very dark brown hair, almost black, cropped short and ragged at the nape,
+      a little evened out, under the flat dark-grey cap, the blunt fringe showing
+    age: 'about 15 years old: slim and slight, still small for her age (she could
+      pass for twelve in a plain dress), her face a little longer and finer than at
+      14, a young lady''s figure only just beginning, still a head shorter than her
+      elder sister'
 loc:ashgrove_manor:
 - version: 1
   look_hash: 56bd2fc326
@@ -1564,6 +2036,22 @@ loc:kiln_lane:
       an open front showing a glowing forge and a black anvil, a wooden bench by the
       door, a small muddy yard with chickens, a hand-cut wooden sign hanging over
       the door carved with a hammer and a horseshoe; autumn leaves on the cobbles'
+    layout: the lane runs straight downhill from the town at the top to the smithy
+      at the bottom; the smithy faces up the lane; the stream runs past on its right-hand
+      side; the yard is on its left
+- version: 2
+  look_hash: 4fbe97051e
+  first_needed: 12/p72
+  image: refsheets/loc-kiln_lane-v2.png
+  approved: false
+  look:
+    place: 'a narrow cobbled lane running downhill out of a small town, between low
+      stone cottages, to a village smithy at its bottom beside a shallow stream: a
+      low stone forge with a thatched roof and a tall soot-blackened stone chimney,
+      an open front showing a cold forge and a black anvil, a wooden bench by the
+      door, a small muddy yard with chickens, a hand-cut wooden sign hanging over
+      the door carved with a hammer and a horseshoe; early spring, bare trees just
+      budding, no autumn leaves'
     layout: the lane runs straight downhill from the town at the top to the smithy
       at the bottom; the smithy faces up the lane; the stream runs past on its right-hand
       side; the yard is on its left
@@ -1814,6 +2302,44 @@ rusk:
         boots polished as well as they will go'
       back: plain back of the long dark-green coat, a single vent
     hair: iron-grey hair cropped short, thinning on top
+- version: 3
+  look_hash: 3d131ecdc4
+  first_needed: 11/p80
+  image: refsheets/rusk-v3.png
+  approved: false
+  look:
+    heritage: northern European-looking, weathered ruddy skin
+    identity: 'Master Tobin Rusk: man, about 60, big and broad (186 cm) and a little
+      heavy, slow-moving, a weathered square face with a broken, crooked nose, deep
+      crow''s feet, small sharp grey eyes, a short grizzled grey beard; his left hand
+      is missing its ring finger and little finger, healed to old stumps'
+    outfit:
+      base: a big, heavy old brown wool riding coat to the knee with deep pockets
+        and a wide collar turned up, over his scuffed dark-brown leather jerkin and
+        undyed linen shirt, faded dark-blue wool breeches, old tall brown riding boots
+      back: plain back of the heavy brown riding coat, a long vent
+    hair: iron-grey hair cropped short, thinning on top
+- version: 4
+  look_hash: f636cc9a2b
+  first_needed: 12/p65
+  image: refsheets/rusk-v4.png
+  approved: false
+  look:
+    heritage: northern European-looking, weathered ruddy skin
+    identity: 'Master Tobin Rusk: man, about 60, big and broad (186 cm) and a little
+      heavy, slow-moving, a weathered square face with a broken, crooked nose, deep
+      crow''s feet, small sharp grey eyes, a short grizzled grey beard; his left hand
+      is missing its ring finger and little finger, healed to old stumps'
+    outfit:
+      base: 'his old good coat: a long, old-fashioned dark-green broadcloth coat to
+        the knee, carefully brushed, its cut thirty years out of date and worn shiny
+        at the seams, a row of dull brass buttons, buttoned to the throat, over a
+        plain dark waistcoat, faded dark-blue wool breeches, old brown riding boots
+        polished as well as they will go'
+      front: a small gold sunburst brooch pinned over his heart on the left breast
+        of the coat
+      back: plain back of the long dark-green coat, a single vent
+    hair: iron-grey hair cropped short, thinning on top
 loc:practice_yard:
 - version: 1
   look_hash: 3d7244533b
@@ -1992,6 +2518,26 @@ quill:
     hair: thin, straight, dark hair going grey at the temples, combed flat and tied
       at the nape with a bit of string, a long white goose-quill pen tucked behind
       his right ear
+- version: 2
+  look_hash: 860469ca60
+  first_needed: 10/p12
+  image: refsheets/quill-v2.png
+  approved: false
+  look:
+    heritage: northern European-looking, sallow indoor skin
+    identity: 'Quill, the Wendle pawnbroker and fence: man of no clear age, somewhere
+      between thirty and sixty, thin and quick, narrow sharp face, clean-shaven, a
+      long thin nose, hooded quick dark eyes, a thin mobile mouth, long bony fingers
+      stained with black ink at the tips'
+    outfit:
+      base: a rusty-black wool coat a size too big at the shoulders, worn over a faded
+        mustard-yellow waistcoat with mismatched horn buttons, a grey linen shirt
+        with ink-spotted cuffs, a narrow black neckcloth, dark-grey breeches, black
+        shoes
+      back: plain back of the rusty-black coat, a little shiny at the shoulders
+    hair: thin, straight dark hair gone half grey, more grey than dark at the temples,
+      combed flat and tied at the nape with a bit of string, a long white goose-quill
+      pen tucked behind his right ear
 loc:quill_shop:
 - version: 1
   look_hash: b9889551a8
@@ -2252,3 +2798,372 @@ prop:champion_sunburst:
     object: 'a small brooch of gold about 5 cm across, shaped as a sunburst: a round
       domed centre with twelve straight pointed rays of alternating length, a plain
       pin on the back; bright polished gold, no jewels, no writing'
+nib:
+- version: 1
+  look_hash: 95017264f9
+  first_needed: 6/p86
+  image: refsheets/nib-v1.png
+  approved: false
+  look:
+    heritage: northern European-looking, pale freckled skin, grubby
+    identity: 'Nib, Quill''s street runner: boy, a sharp-chinned grubby face with
+      a spray of freckles across the nose, quick pale-blue eyes, a wide cheeky grin
+      with one upper front tooth missing (his right, the viewer''s left)'
+    outfit:
+      base: a man's grey linen shirt far too big for him, sleeves rolled to the elbows,
+        belted at the waist with a length of knotted rope; patched brown wool breeches
+        cut off below the knee; bare, dirty feet
+      back: plain back of the oversized grey shirt, the rope belt knotted at his left
+        hip
+    hair: a thatch of dirty ginger hair hacked short with a knife, sticking up at
+      the crown
+- version: 2
+  look_hash: 244d62e0b5
+  first_needed: 10/p34
+  image: refsheets/nib-v2.png
+  approved: false
+  look:
+    heritage: northern European-looking, pale freckled skin, grubby
+    identity: 'Nib, Quill''s street runner: boy, a sharp-chinned grubby face with
+      a spray of freckles across the nose, quick pale-blue eyes, a wide cheeky grin
+      with one upper front tooth missing (his right, the viewer''s left)'
+    outfit:
+      base: a man's grey linen shirt far too big for him, sleeves rolled to the elbows,
+        belted at the waist with a length of knotted rope; patched brown wool breeches
+        cut off below the knee; bare, dirty feet
+      back: plain back of the oversized grey shirt, the rope belt knotted at his left
+        hip
+    hair: a thatch of dirty ginger hair hacked short with a knife, sticking up at
+      the crown
+    age: 'about 12 years old: gangly and all knees and elbows, grown tall and thin,
+      a head taller than at seven, his face longer and sharper, still a boy'
+- version: 3
+  look_hash: 5a9cff286f
+  first_needed: 11/p13
+  image: refsheets/nib-v3.png
+  approved: false
+  look:
+    heritage: northern European-looking, pale freckled skin, grubby
+    identity: 'Nib, Quill''s street runner: boy, a sharp-chinned grubby face with
+      a spray of freckles across the nose, quick pale-blue eyes, a wide cheeky grin
+      with one upper front tooth missing (his right, the viewer''s left)'
+    outfit:
+      base: a man's grey linen shirt far too big for him, sleeves rolled to the elbows,
+        belted at the waist with a length of knotted rope; patched brown wool breeches
+        cut off below the knee; bare, dirty feet
+      back: plain back of the oversized grey shirt, the rope belt knotted at his left
+        hip
+    hair: a thatch of dirty ginger hair hacked short with a knife, sticking up at
+      the crown
+    age: 'about 12 years old: gangly and all knees and elbows, grown tall and thin,
+      a head taller than at seven, his face longer and sharper, still a boy'
+    injury: filthy from a fortnight in the straw, hollow-eyed and pinched, a yellowing
+      bruise on his left cheekbone
+loc:wendle_market:
+- version: 1
+  look_hash: b66a723a36
+  first_needed: 10/p34
+  image: refsheets/loc-wendle_market-v1.png
+  approved: false
+  look:
+    place: 'the crowded market square of a small, grimy market town in late winter:
+      trodden muddy cobbles, rows of stalls under patched canvas awnings selling cabbages,
+      cloth, pots and live hens in wicker cages, timber-framed houses leaning over
+      the square, a stone market cross in the middle, a low stone bridge over a brown
+      river at one side with beggars sitting along its parapet'
+    layout: the market cross stands in the middle of the square; the bridge is at
+      the left side; the tall brick chimney of the tannery rises over the roofs on
+      the right, where a narrow lane leads off the square
+tanner_elder:
+- version: 1
+  look_hash: 8463c3001a
+  first_needed: 10/p37
+  image: refsheets/tanner_elder-v1.png
+  approved: false
+  look:
+    heritage: northern European-looking, coarse ruddy skin, the hands and forearms
+      stained brown from the tan pits
+    identity: 'the elder Tanner''s Row brother: man, about 35, big and heavy-shouldered
+      with thick tanner''s arms, a broad flat face with a flat, broken nose, small
+      pale eyes, a heavy jaw dark with stubble'
+    outfit:
+      base: a greasy, blackened leather tanner's apron over a filthy grey wool shirt
+        with the sleeves shoved past the elbows, a shapeless brown wool coat hanging
+        open over it, dark breeches, heavy wooden-soled boots
+      back: plain back of the shapeless brown wool coat, the apron strings knotted
+        over it
+    hair: dark-brown hair shaved close to the scalp
+tanner_younger:
+- version: 1
+  look_hash: 90bf3d48ab
+  first_needed: 10/p37
+  image: refsheets/tanner_younger-v1.png
+  approved: false
+  look:
+    heritage: northern European-looking, coarse ruddy skin, the hands and forearms
+      stained brown from the tan pits
+    identity: 'the younger Tanner''s Row brother: man, about 30, as big as his brother,
+      with the same thick tanner''s arms and the same flat, broken nose, a fleshier
+      face, a loose grinning mouth with one eye-tooth missing, small pale eyes'
+    outfit:
+      base: a long, greasy dun-coloured wool coat with deep pockets, a dirty linen
+        shirt open at the neck, a leather belt with an empty knife sheath on the right
+        hip, dark breeches, heavy wooden-soled boots
+      back: plain back of the long dun-coloured coat
+    hair: lank, greasy dark-brown hair to the jaw, tucked behind the ears
+loc:tanners_row:
+- version: 1
+  look_hash: c9eb65caa8
+  first_needed: 10/p37
+  image: refsheets/loc-tanners_row-v1.png
+  approved: false
+  look:
+    place: 'a narrow, filthy back alley behind a tannery at dusk in winter: high blank
+      walls of soot-stained brick close on both sides, stained hides hung over the
+      walls, a muddy gutter of brown water down the middle over broken cobbles, a
+      few low doorways, one smoky lantern on a bracket, and at the far end the alley
+      opens onto a small dark yard where a cart could stand'
+    layout: the alley runs straight away from the viewer to the small yard at the
+      far end; the lantern bracket is on the left wall halfway along; the gutter runs
+      down the middle
+loc:east_road:
+- version: 1
+  look_hash: 63555fed4c
+  first_needed: 10/p39
+  image: refsheets/loc-east_road-v1.png
+  approved: false
+  look:
+    place: 'the east road out of Wendle: a rutted dirt road running long and straight
+      through bare, rolling late-winter sheep country, low drystone walls and black
+      thorn hedges on either side, a dark wood of thorn trees along one side, the
+      long bare line of the ridges on the eastern horizon'
+    layout: the road runs straight away from the viewer toward the ridges on the horizon;
+      the thorn wood lies along the left-hand side of the road; open sheep fields
+      on the right
+loc:manor_front:
+- version: 1
+  look_hash: 5c18f8a2e7
+  first_needed: 10/p56
+  image: refsheets/loc-manor_front-v1.png
+  approved: false
+  look:
+    place: 'the front of an old grey-stone manor house, a little neglected: a wide
+      cobbled forecourt; a flight of five worn stone steps up to a heavy arched oak
+      front door in the middle of the house front; ivy on the walls; a stone mounting
+      block at the foot of the steps; a gravel drive coming in between two weathered
+      stone gateposts; an archway through to the stables'
+    layout: seen from the drive, the house front runs left to right across the frame;
+      the five steps and the arched front door are in the middle; on the upper floor,
+      up and to the left of the door, the tall narrow mullioned nursery window; the
+      stone mounting block stands at the foot of the steps on the right; the gateposts
+      and the drive are behind the camera; the stable archway is in the right-hand
+      wing; exactly one front door
+master_fane:
+- version: 1
+  look_hash: 09a187adbb
+  first_needed: 10/p59
+  image: refsheets/master_fane-v1.png
+  approved: false
+  look:
+    heritage: northern European-looking, pale indoor skin
+    identity: 'Master Fane, Duke Merrow''s steward: man, about 45, tall and thin,
+      a long, careful, clean-shaven face with hollow cheeks, a narrow straight nose,
+      thin lips held in a patient, practised smile, watchful pale-grey eyes; a smudge
+      of black ink on the second finger of his right hand'
+    outfit:
+      base: a long, plain, close-buttoned black wool coat to the knee with a high
+        collar and a row of small black buttons, a plain white linen band at the throat,
+        black breeches, black stockings, plain black shoes with steel buckles; no
+        jewellery
+      back: plain back of the long black coat
+    hair: thin, straight dark-brown hair, neatly cut and combed flat to his head,
+      greying a little at the temples
+loc:refuge_yard:
+- version: 1
+  look_hash: 9ca8428b64
+  first_needed: 11/p05
+  image: refsheets/loc-refuge_yard-v1.png
+  approved: false
+  look:
+    place: 'the yard of the Duke of Merrow''s Refuge at Sallow Cross, an old farm
+      under bare grey ridges: a new, high, smooth whitewashed wall all round with
+      a wooden gate and a small porter''s lodge; a two-storey old farmhouse freshly
+      whitewashed, with new small-paned windows and five stone steps up to a black
+      front door; a little square wooden bell-tower on the farmhouse roof topped with
+      a gilded sunburst; a neat garden of clipped box hedges; behind a kitchen garden
+      of turnip rows, a long, old, grey stone tithe barn with a steep stone-slate
+      roof, tall double doors of grey weathered oak, small high windows with their
+      shutters nailed shut, and a deep rutted cart track worn into the turf from a
+      small back gate in the wall to the barn doors'
+    layout: seen from the front gate, the farmhouse stands across the far side of
+      the yard with its steps in the middle and the bell-tower on its roof; the box
+      garden lies in front of it; the kitchen garden and the long barn are on the
+      right, the barn running from the farmhouse back toward the rear wall; the back
+      gate is in the rear wall behind the barn, joined to the barn doors by the cart
+      track; exactly one barn, exactly one bell-tower
+prop:merrow_ledger:
+- version: 1
+  look_hash: 714c318b5e
+  first_needed: 11/p07
+  image: refsheets/prop-merrow_ledger-v1.png
+  approved: false
+  look:
+    object: 'a large, heavy account ledger bound in dark-grey cloth with a black leather
+      spine, lying open: clean cream pages ruled in thin red lines into neat columns,
+      filled with tiny, very neat dark-brown clerk''s handwriting too small to read,
+      and at the end of some lines a small round blot of white sealing wax pressed
+      with a wheel of eight spokes'
+loc:tithe_barn:
+- version: 1
+  look_hash: eee2158516
+  first_needed: 11/p08
+  image: refsheets/loc-tithe_barn-v1.png
+  approved: false
+  look:
+    place: 'the inside of a long, old stone tithe barn at night: rough grey stone
+      walls, huge dark oak roof beams high overhead lost in darkness, a straight aisle
+      of trodden earth and straw down the middle, and on both sides a row of old stalls
+      closed across the front with close-set wooden bars (the pens); at the far end
+      a plain wooden clerk''s table with a stool, an inkwell and a stub of candle,
+      under a small high window whose shutters are nailed shut; the near end has the
+      tall double doors'
+    layout: looking down the barn from the doors, the aisle runs straight away from
+      the viewer to the clerk's table at the far end; exactly eight barred pens line
+      the left side of the aisle and exactly eight the right; the table stands across
+      the far end under the one nailed window; there is no other window and no other
+      door. Never mirrored
+prop:pens:
+- version: 1
+  look_hash: af46c3f836
+  first_needed: 11/p09
+  image: refsheets/prop-pens-v1.png
+  approved: false
+  look:
+    object: a row of old wooden stalls in a stone barn, each closed across the front
+      with close-set upright wooden bars from floor to head height, the gaps between
+      the bars narrower than a child's hand; a plain wooden bar door in each front
+      held shut with an iron hasp and a wooden peg; each stall about 2 m wide and
+      3 m deep with a low plank partition between stalls, dirty trampled straw on
+      the floor; exactly eight stalls along each side of the barn. They are pens with
+      wooden bars, never iron cages, never chained
+hooded_buyer:
+- version: 1
+  look_hash: 0130debcd9
+  first_needed: 11/p31
+  image: refsheets/hooded_buyer-v1.png
+  approved: false
+  look:
+    heritage: northern European-looking, fair skin weathered by wind
+    identity: 'the buyer: man, about 45, tall and heavy-set, his face kept in the
+      shadow of his hood: a square jaw, a close-trimmed greying beard, a thin hard
+      mouth; a heavy plain gold ring on the third finger of his left hand'
+    outfit:
+      base: a long, heavy hooded riding cloak of charcoal-grey oiled wool, the deep
+        hood drawn up and forward, held shut at the chest by his left hand; under
+        it dark-brown leather riding clothes; tall black riding boots caked to the
+        ankle in dark brick-red mud
+      back: plain back of the long charcoal-grey cloak, the hood up
+    hair: hidden under the hood
+buyers_man:
+- version: 1
+  look_hash: 0f5e7f3b5a
+  first_needed: 11/p31
+  image: refsheets/buyers_man-v1.png
+  approved: false
+  look:
+    heritage: northern European-looking, fair skin
+    identity: 'the buyer''s man: young man, about 22, broad and quiet, thick-necked,
+      a plain square clean-shaven face, flat watchful brown eyes'
+    outfit:
+      base: a plain dark-brown leather jerkin over a grey wool shirt, a long knife
+        sheathed on his belt, dark breeches, black riding boots splashed with brick-red
+        mud
+      back: plain back of the dark-brown leather jerkin
+    hair: light-brown hair cropped short
+prop:buyers_carriage:
+- version: 1
+  look_hash: db6bd7cb6a
+  first_needed: 11/p74
+  image: refsheets/prop-buyers_carriage-v1.png
+  approved: false
+  look:
+    object: a closed travelling carriage painted plain black with no crest, four black-spoked
+      wheels, a high driver's box at the front, a small window in each door, drawn
+      by two black horses
+loc:quill_yard:
+- version: 1
+  look_hash: 8a277b4a12
+  first_needed: 11/p94
+  image: refsheets/loc-quill_yard-v1.png
+  approved: false
+  look:
+    place: 'the small muddy cobbled yard behind a pawnshop: high soot-stained brick
+      walls on three sides, wide wooden double gates onto the back lane, a pump and
+      a stone trough, and the back of the narrow house with its grey plank back door
+      at the top of one worn stone step'
+    layout: seen from the gates, the back of the house fills the far side of the yard
+      with the plank back door and its single stone step in the middle; the pump and
+      trough stand against the right-hand wall; the gates are behind the camera
+loc:quill_back_room:
+- version: 1
+  look_hash: cc82a66dc3
+  first_needed: 12/p01
+  image: refsheets/loc-quill_back_room-v1.png
+  approved: false
+  look:
+    place: 'the cramped back room behind a pawnshop: a low smoke-darkened ceiling,
+      a big open hearth with an iron pot hung over the fire, one long scarred trestle
+      table with benches either side, shelves of stacked crockery and bundles, a straw
+      pallet on the floor in the far corner, a back door of grey planks with an iron
+      latch'
+    layout: the hearth is in the left wall; the long table runs down the middle of
+      the room from the hearth toward the camera; the back door is in the right wall;
+      the straw pallet lies in the far right corner; the door through to the shop
+      is behind the camera; exactly one back door
+loc:fenn_farm:
+- version: 1
+  look_hash: 0bd5a50fb7
+  first_needed: 12/p73
+  image: refsheets/loc-fenn_farm-v1.png
+  approved: false
+  look:
+    place: 'a small, hard-worked hill farm at Cobb''s Ford in late-winter grey: a
+      steep grassy lane climbing from a single crooked thorn tree with a flat stone
+      under it at the bottom of the hill to a low thatched stone farmhouse at the
+      top; a long drystone wall about 1.2 m high along the top of the lane; a muddy
+      yard with a slatted wooden hen-house and brown hens, a small stone barn behind
+      the house, a dark bramble patch behind the barn; bare hills all round'
+    layout: the lane runs straight up the hill away from the thorn tree at the bottom
+      to the yard gate at the top; the drystone wall runs along the left-hand side
+      of the top of the lane, beside the gate; the farmhouse stands at the top on
+      the right, facing down the lane; the hen-house is in the yard on the left; the
+      barn stands behind the farmhouse with the brambles behind it; exactly one thorn
+      tree
+prop:applewood_fox:
+- version: 1
+  look_hash: 8c4e384894
+  first_needed: 12/p76
+  image: refsheets/prop-applewood_fox-v1.png
+  approved: false
+  look:
+    object: 'a small hand-carved wooden fox about 10 cm high, carved from pale golden
+      applewood: sitting up on its haunches, ears pricked, its bushy tail curled round
+      its front feet; plainly made, the knife cuts still showing, a little lopsided,
+      unpainted'
+marta_fenn:
+- version: 1
+  look_hash: dc15e1b5a7
+  first_needed: 12/p77
+  image: refsheets/marta_fenn-v1.png
+  approved: false
+  look:
+    heritage: northern European-looking, fair skin weathered ruddy by hill wind
+    identity: 'Marta Fenn, a hill-farm widow at Cobb''s Ford: woman, about 48, broad,
+      strong and solid, a broad ruddy weathered face, small sharp grey eyes, a firm
+      mouth that doesn''t smile much'
+    outfit:
+      base: a faded brown wool work dress with the sleeves rolled to the elbow on
+        thick forearms, a coarse sacking apron, heavy wooden clogs
+      back: plain back of the faded brown work dress, the apron strings tied in a
+        knot
+    hair: grey hair scraped straight back into a tight knot at the nape

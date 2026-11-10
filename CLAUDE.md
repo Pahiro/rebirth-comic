@@ -76,6 +76,59 @@ which one is the third).
    should be about what she saw differently, not what she was too young to grasp.
 7. Lore stays off the page. Wren uses a custom (the sixth curtsy, a form of address) without
    explaining it; the explanation lives in `story/`.
+8. **Scene list, signed off before any prose.** Put a table in the arc outline under the chapter's
+   entry, one row per scene: *what changes* (what someone learns, decides, loses or gains), *what it
+   adds*, *what's lost if it's cut*. A scene that changes nothing is cut. Two scenes that change the
+   same thing are merged (ch 10 had two Quill visits and two bedtime nights). Each scene must follow
+   from the one before by "because" or "therefore", not "and then". Check the list against earlier
+   chapters too, so a scene the reader has already had isn't repeated.
+9. **Timeline and who-knows-what.** Under the scene list, give the chapter's days in order: where each
+   character is, and what each one knows and from whom. Keep gaps tight; a "three weeks later" needs a
+   reason. Every fact or expectation Wren acts on needs a source on the page (ch 10: she knew she'd
+   lose the braid only once Quill had said the brothers take the hair).
+
+Get Bennet's sign-off on 8 and 9 before writing the chapter.
+
+## Review the draft (before anything else is built from it)
+
+Run this over the finished prose, fix what it finds, then show Bennet:
+
+- **Repeats:** does any scene, beat or line do the same job as another, in this chapter or an earlier one?
+- **Sources:** does everything Wren knows, expects or plans for come from the page?
+- **Cost to others:** when Wren acts, who else is affected (family, servants, Rusk, the people she
+  leaves waiting), and does she weigh it? (Ch 10: Nurse on the market cross, her father waiting for a
+  ransom letter.)
+- **The other side's logic:** do villains and bystanders act sensibly from where they stand? Why
+  don't they notice, recognise or suspect her? (Fane didn't know her: the bruised face, the cropped
+  hair, her face turned away.)
+- **Canon:** search `story/` for the rules the chapter touches (hearts, the seal, ranks, customs,
+  what each character has been told) and check the prose against them and against earlier chapters.
+  (Ch 12 had Edric say "not one heart", contradicting ch 6, where Wren leaves the Greywood hearts.)
+- **Voice:** would this character say this, in these words? Edric never says a hard thing straight
+  out; he comes at it sideways and chooses not to know.
+- **The clock:** does each action take a believable time, given what's going on around it? Nobody
+  sits down to read a ledger with thirty children crying and the house across the yard (ch 11: she
+  scans it standing). Account for every gap: Rusk had the news at nine but met her before dawn,
+  because Quill told him to wait.
+- **Bodies and power:** can this body do this, at this stage? Check `power-and-seal.md` for what she
+  has. A girl doesn't drag a man twice her size; she drops him (the kick). If she does something only
+  her power explains (seeing in the dark), say so once on the page, without showing the power.
+- **Mechanics of things:** walk through doors, locks, pegs and bars step by step. If she breaks out
+  of a pen, the pen she later locks someone in has to still lock (ch 11: the forced door, a peg from
+  the next pen).
+- **Everyone accounted for:** at the end of a scene, where is every person who was in it, or near
+  it? Who finds the aftermath, when, and how the authorities hear (Fane's man; the Duke found at first
+  light; the Church's man from the inn).
+- **Who knows whom:** relationships the action depends on must be possible. Rusk and Quill know
+  each other through years of her scales; Quill, who thinks she's helpless, wants her to have backup.
+- **Ordinary behaviour:** do people do the obvious, sensible thing? Nurse waits until dark, then goes
+  home and tells Edric. Edric sends Rusk, and his men search the roads.
+
+## No part script until the prose is signed off
+
+Don't write `part-NN.yaml`, its ledger events, bible entries or sheet lists until Bennet has approved
+the chapter's prose. Every prose change after the script exists means renumbering panels, re-keying
+`state.yaml`, regenerating the refsheet entries and moving memory panels. Build each part once.
 
 ## After writing it
 

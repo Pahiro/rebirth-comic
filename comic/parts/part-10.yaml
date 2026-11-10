@@ -1,0 +1,1388 @@
+# Part 10: The Charity (source/ch-10.md, rewritten 2026-11-10; ch 11's opening moved in, one Quill meeting).
+# Winter at Ashgrove; Halden's letter in the drawer; Maribel lies like a sentry; Quill ("Little miss. No scales
+# today."), the grey wagon ("Fewer than went"), "Foxes"; "Where's Nib?", Tanner's Row and the closed cart, the
+# purse and the brass button; Rusk told nothing; the word in a bill for a girth ("Tomorrow"); the Duke at
+# Ashgrove that same evening, on his way to business in Wendle, with Master Fane, his hand on Maribel's hair,
+# "Lady Wren, you promised", his carriage away to the inn; that night "He touched my hair", the wrist,
+# the cold feet, what her going will cost them (Nurse on the market cross, the father waiting for a ransom letter), the old-life children in the ash, "Somebody was coming now."; the last braid on the Friday
+# morning; Nurse sent to the sweet-seller; Quill's soot ("Foxes, little miss."); barefoot in Tanner's Row; the
+# brothers; "I let him"; "Hair sells"; "My neck was cold."
+# Wren 15: day gown, cloak, nightdress, then market (cloak over her plainest dress), barefoot with soot, beaten
+# with the braid, beaten and cropped. Maribel 18; Isolde a little greyer; Quill half grey; Nurse ~45; Nib 12
+# (nib.age), seen only in Quill's telling (p34). Edric, Rusk and Merrow keep their part 9 looks. Master Fane
+# and the Tanner's Row brothers are new.
+#
+# MEMORY PANELS (made locally with memory_panel.py, never sent to Instinct; leave them out of `handoff.py panels`):
+#   p15  <- 06-p80 (Wren at ten asking Quill about the Church buyer)
+#   p62  <- 08-p09 (the steward's letter on thick paper)
+#   p72  <- 09-p101 (Merrow: "You must come and see them one day"; once 09-p101 is approved)
+# SHEETS: see the sheets list check_script writes (part-10.sheets.md). The --note sheets go alone:
+#   handoff.py comic 10 sheets --only nib --note "The same boy five years older: about 12, gangly and all knees and elbows, a head taller and much thinner in the face. From the attached sheet keep ONLY his ginger hair, freckles, eyes and the gap of the missing upper front tooth (his right, the viewer's left); NOT his small 7-year-old build."
+#   handoff.py comic 10 sheets --only maribel --note "She is 18 now, a young woman: taller, slimmer in the face, a grown woman's figure. From the attached earlier sheet keep ONLY her face, hair colour, eyes and the faded freckles; NOT her girlish build or proportions."
+#   handoff.py comic 10 sheets --only master_fane --note "The attached Cassian sheet is a STYLE reference only: draw a DIFFERENT man, tall, thin and narrow-shouldered, nothing like Cassian's face, build or clothes."
+#   handoff.py comic 10 sheets --only wren --note "Her hair is hacked off short and ragged at the nape with a blunt knife, the fringe left; the long braid is GONE. Keep her face, eyes and the mole on her right cheek exactly."   (for the cropped look)
+#   then everything else that is ready, in rounds as each chained look's predecessor is approved.
+# Mirrors (redrawn compositions, not memories): p75 Maribel's back turned in bed, like p07;
+# p90 the braid like 09-p01; p91 Isolde's temple like 09-p02; p89 Wren's eyes in the dark like 09-p128;
+# p30 the empty end of the counter answers 06-p86 (Nib on it at seven); p114 "My neck was cold" closes the
+# braid begun at p90.
+part: 10
+part_title: The Charity
+cover: p68
+panels:
+
+  # ---- Winter (Ashgrove) ----
+  - id: p01
+    frame: full
+    scene_break: true
+    location: ashgrove_manor
+    characters: []
+    shot: wide establishing shot of the manor in deep snow
+    action: the old grey manor house stands under deep winter snow, its roofs white, smoke rising thinly from only one chimney, the bell tower dark against a heavy grey sky
+    lighting: flat grey winter daylight
+    style_ref: panels/08-p25.png
+    text:
+      - {type: narration, text: "I turned fifteen in the dead of winter, and nobody married me."}
+  - id: p02
+    frame: wide
+    location: edric_study
+    characters: [lord_edric]
+    props: [halden_letter]
+    pose: {lord_edric: 'sitting at his desk holding an opened letter in one hand, reading it without expression'}
+    shot: medium shot across the desk
+    action: the tired, greying lord sits at his cluttered desk reading a letter on fine white paper with a broken white wax seal
+    lighting: grey winter light from the narrow window, a candle burning on the desk
+    text:
+      - {type: speech, speaker: lord_edric, text: "One wedding at a time."}
+      - {type: narration, text: "...my father said, when Sir Halden's letter came at midwinter, asking very charmingly when he might call."}
+      - {type: narration, text: "He wrote back that it would be his honour after the spring."}
+  - id: p03
+    frame: inset
+    overlap: 0.15
+    location: edric_study
+    characters: [lord_edric]
+    props: [halden_letter, accounts_book]
+    pose: {lord_edric: 'only his hand in frame, laying the folded letter into an open desk drawer'}
+    shot: close-up of an open desk drawer from above; only the lord's hand and cuff in frame
+    action: a man's hand lays the folded white letter into an open desk drawer on top of a stack of account books
+    lighting: candlelight
+    text:
+      - {type: narration, text: "Then he put the letter in the drawer of his desk with the account books,"}
+      - {type: narration, text: "which was where he kept the things that were going to save us."}
+  - id: p04
+    frame: wide
+    location: nursery
+    characters: [lady_isolde, sewing_woman]
+    props: [ivory_silk]
+    pose: {lady_isolde: 'sitting very upright by the fire, sewing, a length of ivory silk across her lap', sewing_woman: 'sitting beside her, pinning a hem of the same silk'}
+    blocking: the two women sit side by side by the small fireplace on the left; the dark window on the right
+    shot: medium-wide shot
+    action: late at night two women sew by the small nursery fire, a long length of shining ivory silk spread across both their laps
+    lighting: night, warm low firelight, the rest of the room dark
+    text:
+      - {type: narration, text: "The wedding that came first was Maribel's."}
+      - {type: narration, text: "The silk came from Solmere, ivory, enough for one gown and not one hand's breadth over,"}
+      - {type: narration, text: "and my mother and the sewing woman sat up with it every night by the nursery fire,"}
+      - {type: narration, text: "because the nursery fire was the one we could spare."}
+  - id: p05
+    frame: wide
+    location: ashgrove_stables
+    characters: [lord_edric]
+    pose: {lord_edric: 'standing beside a tall bay horse with one hand resting on its neck, his head a little bowed'}
+    extras: a tall, well-kept bay horse in its stall
+    shot: medium-wide shot from behind the stall partition
+    action: the lord stands alone in the cold stables with one hand on his bay horse's neck, very still, his breath misting
+    lighting: cold dim winter light from the open doors
+    text:
+      - {type: narration, text: "Merrow's settlement came in a leather case with three seals on it. My father read it twice and went out to the stables"}
+      - {type: narration, text: "and stood there for a long time with his hand on his horse's neck,"}
+      - {type: narration, text: "which was the nearest thing to joy I ever saw him do."}
+  - id: p06
+    frame: full
+    location: nursery
+    characters: [maribel, sewing_woman, wren]
+    pose: {maribel: 'standing on a low wooden stool with her arms held out to the sides and her chin up, perfectly still', sewing_woman: 'kneeling at her feet with pins in her mouth, measuring the hem of the skirt', wren: 'sitting on the edge of the bed, watching'}
+    blocking: the elder sister stands on the stool in the middle of the room; the sewing woman kneels at her feet on the left; the girl watches from the bed on the right
+    shot: medium-wide shot
+    action: the elder sister stands on a stool with her arms out for a fitting, chin up, while the sewing woman kneels pinning her hem; her younger sister watches from the bed
+    lighting: grey winter daylight from the window
+    text:
+      - {type: narration, text: "Maribel was perfect. She stood on the stool for the fittings with her arms out"}
+      - {type: narration, text: "and her chin up, and thanked the sewing woman for every pin,"}
+      - {type: narration, text: "and said the ivory was lovely, and it was."}
+  - id: p07
+    frame: full
+    location: nursery
+    characters: [maribel, wren]
+    props: [small_bed]
+    pose: {maribel: 'lying on her side with her back to her sister, very still, her eyes open', wren: 'lying on her back beside her, eyes open'}
+    blocking: the camera looks down on the bed from above its foot; the elder sister lies on the left, turned away toward the wall on the left, her back to her sister; the girl lies on the right on her back
+    shot: high-angle shot over the bed
+    action: in the dark the two sisters lie in the one bed; the elder lies rigid on her own side with her back turned, like a sentry; the younger lies awake beside her
+    lighting: night, faint cold moonlight
+    text:
+      - {type: narration, text: "At night, in the dark, she didn't say anything at all. She'd stopped putting her feet on my shins."}
+      - {type: narration, text: "She lay on her own side of the bed with her back to me,"}
+      - {type: narration, text: "very still, the way a sentry stands when he knows he's being watched."}
+  - id: p08
+    frame: inset
+    overlap: 0.15
+    location: nursery
+    characters: [maribel]
+    pose: {maribel: 'lying on her side facing the wall, eyes open in the dark'}
+    shot: close-up of her face on the pillow, the dark wall close in front of her
+    action: the elder sister's eyes are open in the dark, staring at the wall a hand's breadth from her face
+    lighting: night, faint moonlight
+    text:
+      - {type: narration, text: "*He's very kind.* I'd heard it under everything she'd said since the summer."}
+  - id: p09
+    frame: half
+    location: nursery
+    characters: [wren]
+    pose: {wren: 'lying on her back, eyes open, looking at the ceiling'}
+    shot: close shot of her face on the pillow
+    action: the girl lies awake looking up into the dark, thinking
+    lighting: night, faint moonlight
+    text:
+      - {type: narration, text: "I'd told her I was going to do something about it, and she'd let out a breath, as if I'd taken something heavy off her."}
+  - id: p10
+    frame: half
+    location: nursery
+    characters: [wren]
+    pose: {wren: 'lying on her back, eyes open, steady and grim'}
+    shot: extreme close-up of her eyes
+    action: the girl's eyes in the dark, steady, a captain's eyes in a girl's face
+    lighting: night, faint moonlight
+    text:
+      - {type: narration, text: "I'd been a captain. I knew what it was when people let out a breath like that."}
+      - {type: narration, text: "It meant the weight was mine now."}
+
+  # ---- Quill ----
+  - id: p11
+    frame: full
+    scene_break: true
+    location: wendle_lane
+    characters: [wren]
+    pose: {wren: 'walking down the lane toward the shop, her hood up'}
+    blocking: the girl walks away from the camera down the middle of the lane toward the little shop with the bow window on the right
+    shot: wide shot down the lane from behind her
+    action: the girl in a dark hooded cloak walks down the dingy, slushy back lane behind the tannery toward the pawnshop with three brass balls over its door
+    lighting: grey winter afternoon
+    text:
+      - {type: narration, text: "So I went to see Quill."}
+      - {type: narration, text: "His shop hadn't changed in five years: the narrow street behind the Wendle tannery,"}
+      - {type: narration, text: "the bell over the door, the smell of old wool and lamp oil, the goose-quill behind his ear."}
+  - id: p12
+    frame: wide
+    location: quill_shop
+    characters: [quill, wren]
+    props: [quill_ledger]
+    pose: {quill: 'behind the counter, looking up from his ledger, a dry half-smile', wren: 'standing at the counter, her hood down'}
+    blocking: the pawnbroker behind the counter on the right; the girl at the counter on the left, by the window light; the right-hand end of the counter is bare
+    shot: medium-wide shot across the shop
+    action: the thin pawnbroker looks up from his ledger behind the long counter; the girl stands at the counter in her cloak
+    lighting: thin greenish window light through the bow window
+    text:
+      - {type: narration, text: "He'd gone a little greyer. I'd gone a little taller. Not much."}
+      - {type: speech, speaker: quill, text: "Little miss. No scales today."}
+  - id: p13
+    frame: half
+    location: quill_shop
+    characters: [wren]
+    pose: {wren: 'standing at the counter, serious'}
+    shot: medium close-up
+    action: the girl answers him with a straight, serious face
+    lighting: thin window light from the left
+    text:
+      - {type: speech, speaker: wren, text: "No."}
+  - id: p14
+    frame: inset
+    location: quill_shop
+    characters: [wren]
+    props: [silver_coin]
+    pose: {wren: 'only her hand in frame, setting a single coin down on the counter'}
+    shot: insert close-up of the scarred wooden counter top; only a girl's small hand in frame
+    action: a girl's small hand sets a single silver coin down on the worn counter
+    lighting: thin window light
+    text:
+      - {type: narration, text: "I'd asked him a question once, when I was ten. For two years he'd told me every month,"}
+      - {type: narration, text: "and I'd listened for drakes, because drakes were what I was hunting then."}
+  - id: p15
+    frame: inset
+    location: quill_shop
+    characters: [wren, quill]
+    shot: memory panel (06-p80)
+    action: memory of the little girl asking the pawnbroker her question
+    lighting: faded memory tones
+    text:
+      - {type: narration, text: "What does the Church buyer pay for, in Wendle? Not just hearts. Everything. And who sells it to him."}
+  - id: p16
+    frame: full
+    location: quill_shop
+    characters: [quill, wren]
+    pose: {quill: 'behind the counter, very still, looking at her', wren: 'at the counter, looking up at him'}
+    blocking: the pawnbroker behind the counter on the right; the girl on the left
+    shot: medium two-shot across the counter
+    action: the girl asks her question quietly; the pawnbroker goes very still
+    lighting: thin window light from the left
+    text:
+      - {type: narration, text: "I put a silver on the counter, and asked it again, and this time I said what I meant."}
+      - {type: speech, speaker: wren, text: "The Duke of Merrow's people. What do they sell him?"}
+  - id: p17
+    frame: wide
+    location: quill_shop
+    characters: [quill]
+    pose: {quill: 'at the street door, turning the hanging sign round'}
+    shot: medium shot of the street door from inside
+    action: the pawnbroker goes to the street door and turns the hanging sign round in the window
+    lighting: grey light through the door glass
+    text:
+      - {type: narration, text: "Quill didn't pick the silver up. He looked at it for a while. Then he went to the door and turned the sign round,"}
+  - id: p18
+    frame: half
+    location: quill_shop
+    characters: [quill]
+    pose: {quill: 'standing behind the counter, turning the goose-quill pen over and over in his long fingers, not writing'}
+    shot: medium close-up
+    action: back behind the counter, the pawnbroker turns his white goose-quill pen over in his long stained fingers, thinking
+    lighting: thin window light from the left
+    text:
+      - {type: narration, text: "and came back, and took the pen from behind his ear and turned it over in his long stained fingers without writing anything."}
+  - id: p19
+    frame: full
+    location: quill_shop
+    characters: [quill]
+    pose: {quill: 'leaning on the counter on both forearms, speaking low, looking at the pen'}
+    shot: medium close-up from across the counter
+    action: the pawnbroker leans on the counter and speaks low, his eyes on the pen in his fingers
+    lighting: thin window light from the left, deep shadow behind him
+    text:
+      - {type: speech, speaker: quill, text: "There's a wagon. Grey canvas. Comes down off the ridges twice a year, spring and autumn,"}
+      - {type: speech, speaker: quill, text: "and goes out the east road to a place called Sallow Cross."}
+      - {type: speech, speaker: quill, text: "Old farm. The Duke's bought it for his charity. The Refuge, they call it."}
+  - id: p20
+    frame: wide
+    location: eastern_ridge_road
+    characters: []
+    props: [grey_wagon]
+    shot: wide shot of the ridge track from above
+    action: a grey canvas-covered wagon drawn by two mules creeps down a stony ridge track under a grey sky, small in the bare landscape
+    lighting: flat grey daylight
+    style_ref: panels/08-p25.png
+    text:
+      - {type: speech, speaker: offpanel, text: "And the week after the wagon, every time,"}
+      - {type: speech, speaker: offpanel, text: "our friend from the Church hires a horse at the inn and rides out the east road too."}
+      - {type: speech, speaker: offpanel, text: "Comes back the next day with a closed cart."}
+  - id: p21
+    frame: wide
+    location: quill_shop
+    characters: [quill, wren]
+    pose: {wren: 'at the counter, very level', quill: 'turning the pen over in his long fingers'}
+    blocking: the pawnbroker behind the counter on the right; the girl on the left
+    shot: medium two-shot across the counter
+    action: the girl asks, very level; the pawnbroker turns his pen over in his fingers
+    lighting: thin window light from the left
+    text:
+      - {type: speech, speaker: wren, text: "What's in the cart?"}
+      - {type: speech, speaker: quill, text: "I never looked, little miss. I'm a careful man."}
+  - id: p22
+    frame: full
+    location: quill_shop
+    characters: [quill]
+    pose: {quill: 'looking straight at her across the counter, grave, no smile'}
+    shot: close-up of his face
+    action: the pawnbroker meets her eyes, grave, with none of his usual slyness
+    lighting: thin window light from the left, half his face in shadow
+    text:
+      - {type: speech, speaker: quill, text: "Some of the children who go out to Sallow Cross come back down the road."}
+      - {type: speech, speaker: quill, text: "Clean, in grey, all in a row. I've seen them on their way to Solmere to be blessed. Some don't."}
+      - {type: speech, speaker: quill, text: "That's all I know. That's all I want to. That's a *duke*."}
+  - id: p23
+    frame: half
+    location: quill_shop
+    characters: [wren]
+    pose: {wren: 'at the counter, looking at him'}
+    shot: medium close-up
+    action: the girl asks
+    lighting: thin window light from the left
+    text:
+      - {type: speech, speaker: wren, text: "How many come back?"}
+  - id: p24
+    frame: half
+    location: quill_shop
+    characters: [quill]
+    pose: {quill: 'looking down at the counter'}
+    shot: medium close-up
+    action: the pawnbroker looks down
+    lighting: thin window light from the left
+    text:
+      - {type: speech, speaker: quill, text: "Fewer than went."}
+  - id: p25
+    frame: wide
+    location: quill_shop
+    characters: [quill, wren]
+    props: [silver_coin]
+    pose: {quill: 'looking at the coin and then at her, not touching it', wren: 'pushing the coin across the counter toward him with one finger'}
+    blocking: the pawnbroker behind the counter on the right; the girl on the left
+    shot: medium two-shot across the counter
+    action: the girl pushes the silver coin across the counter; the pawnbroker looks at it, and at her, and doesn't count it
+    lighting: thin window light from the left
+    text:
+      - {type: narration, text: "I pushed the silver across to him. He looked at it, and at me,"}
+      - {type: narration, text: "and for the first time since I'd known him, he didn't count it."}
+  - id: p26
+    frame: full
+    location: quill_shop
+    characters: [quill]
+    pose: {quill: 'leaning toward her over the counter, deadly serious'}
+    shot: close-up of his face
+    action: the pawnbroker leans over the counter toward her, deadly serious
+    lighting: thin window light from the left
+    text:
+      - {type: speech, speaker: quill, text: "Leave it alone. Whatever you're going to do. I mean it."}
+      - {type: speech, speaker: quill, text: "They'll hang a fence. They'll do worse to a little lady."}
+  - id: p27
+    frame: half
+    location: quill_shop
+    characters: [wren]
+    pose: {wren: 'at the counter, a faint calm smile'}
+    shot: medium close-up
+    action: the girl answers with a faint, calm smile
+    lighting: thin window light from the left
+    text:
+      - {type: speech, speaker: wren, text: "Foxes."}
+  - id: p28
+    frame: half
+    gap: pause
+    location: quill_shop
+    characters: [quill]
+    pose: {quill: 'not smiling, looking at her'}
+    shot: medium close-up
+    action: the pawnbroker does not laugh; he only looks at her
+    lighting: thin window light from the left
+    text:
+      - {type: narration, text: "He didn't laugh this time."}
+  - id: p29
+    frame: full
+    location: quill_shop
+    characters: [quill]
+    pose: {quill: 'behind the counter, the goose-quill pen still in his fingers, looking at her steadily, no smile'}
+    shot: medium close-up
+    action: the pawnbroker looks at her steadily across the counter, the pen still in his fingers
+    lighting: thin window light from the left
+    text:
+      - {type: speech, speaker: quill, text: "You've got the face on, little miss. I know the face."}
+  - id: p30
+    frame: wide
+    gap: pause
+    location: quill_shop
+    characters: []
+    props: [button_tin]
+    shot: medium shot of the empty right-hand end of the counter and the shelf behind it
+    action: the right-hand end of the long counter is bare; behind it on a crowded shelf the dented button tin sits with its lid shut
+    lighting: thin greenish window light
+    style_ref: panels/06-p85.png
+    text:
+      - {type: narration, text: "There was nobody on the end of the counter. The button tin was on the shelf behind him, with its lid on."}
+  - id: p31
+    frame: half
+    location: quill_shop
+    characters: [wren]
+    pose: {wren: 'at the counter, looking at the shelf, then at him'}
+    shot: medium close-up
+    action: the girl looks from the shelf to the pawnbroker
+    lighting: thin window light from the left
+    text:
+      - {type: speech, speaker: wren, text: "Where's Nib?"}
+  - id: p32
+    frame: inset
+    overlap: 0.15
+    location: quill_shop
+    characters: [quill]
+    pose: {quill: 'only his long ink-stained fingers in frame, laying the pen down on the counter and turning it to lie square with the edge'}
+    shot: insert close-up of the counter top; only his fingers in frame
+    action: long ink-stained fingers lay down and turn a white goose-quill pen until it lies exactly square with the edge of the counter
+    lighting: thin window light
+    text:
+      - {type: narration, text: "Quill didn't answer for a long time."}
+      - {type: narration, text: "He laid the pen down on the counter and turned it so that it lay square with the edge."}
+  - id: p33
+    frame: full
+    location: quill_shop
+    characters: [quill]
+    pose: {quill: 'leaning on the counter, looking down at the pen, his face very still'}
+    shot: close-up of his face, eyes lowered
+    action: the pawnbroker speaks to the pen, not to her, his face very still
+    lighting: thin window light from the left, half his face in shadow
+    text:
+      - {type: speech, speaker: quill, text: "Three since the autumn. Three of mine. A girl from the bridge in the autumn. A lad who ran for the carters, at midwinter."}
+      - {type: speech, speaker: quill, text: "Children go, little miss. They run off with a fair, they fall in the river, they find somebody kinder. I've lost them before."}
+  - id: p34
+    frame: wide
+    location: wendle_market
+    characters: [nib]
+    pose: {nib: 'running off through the market crowd away from the camera, a coin held up in one hand, looking back over his shoulder with his gap-toothed grin'}
+    extras: market folk and stalls, nobody looking at the boy
+    shot: medium-wide shot in the market crowd
+    action: the gangly ginger boy runs off into the market crowd with a coin held up in his fist, grinning back over his shoulder
+    lighting: grey winter day
+    text:
+      - {type: speech, speaker: offpanel, text: "Nib went for a pie on the Tuesday before last, and he had the money for it, and he never came back for the change."}
+  - id: p35
+    frame: half
+    location: quill_shop
+    characters: [quill]
+    pose: {quill: 'moving the pen a hair''s breadth with one fingertip, not looking up'}
+    shot: medium close-up
+    action: the pawnbroker nudges the pen a hair's breadth with one fingertip
+    lighting: thin window light from the left
+    text:
+      - {type: speech, speaker: quill, text: "Nib always comes back for the change."}
+  - id: p36
+    frame: wide
+    location: quill_shop
+    characters: [wren, quill]
+    pose: {wren: 'at the counter, cold and level', quill: 'looking up at her at last, flat'}
+    blocking: the girl on the left; the pawnbroker behind the counter on the right
+    shot: medium two-shot across the counter
+    action: the girl asks; the pawnbroker looks up at her, flat
+    lighting: thin window light from the left
+    text:
+      - {type: speech, speaker: wren, text: "Who takes them?"}
+      - {type: speech, speaker: quill, text: "I asked. I'm a careful man and I asked anyway. I've asked every rat in this town."}
+  - id: p37
+    frame: full
+    location: tanners_row
+    characters: [tanner_elder, tanner_younger]
+    props: [closed_cart]
+    pose: {tanner_elder: 'lounging in a doorway halfway down the alley, arms folded, face in shadow', tanner_younger: 'leaning on the wall beside him'}
+    blocking: the two big men lounge in a doorway halfway along the alley on the left; the closed cart waits in the dark yard at the far end
+    shot: wide shot down the alley toward the yard at its end
+    action: at dusk a closed cart waits in the dark yard at the end of a filthy alley behind the tannery; two big men lounge in a doorway halfway along
+    lighting: winter dusk, one smoky lantern
+    text:
+      - {type: speech, speaker: offpanel, text: "Two brothers in Tanner's Row. They don't keep what they catch."}
+      - {type: speech, speaker: offpanel, text: "They'll have the hair off a girl first, if it's long enough to sell."}
+      - {type: speech, speaker: offpanel, text: "There's a closed cart that comes to the end of the row at dusk,"}
+      - {type: speech, speaker: offpanel, text: "and goes away again with whatever they've got, a silver a head."}
+  - id: p38
+    frame: half
+    location: quill_shop
+    characters: [quill]
+    pose: {quill: 'leaning on the counter, low-voiced'}
+    shot: medium close-up
+    action: the pawnbroker leans in and lowers his voice
+    lighting: thin window light from the left
+    text:
+      - {type: speech, speaker: quill, text: "The Duke's grey, they say, but not on the cart. Grey gets remembered."}
+  - id: p39
+    frame: wide
+    location: east_road
+    characters: []
+    props: [closed_cart]
+    shot: wide shot of the road at night from a low bank
+    action: the closed cart goes away along a dark empty road at night, its one lamp small, the bare ridges black against the stars ahead of it
+    lighting: night, starlight, one small swinging cart lamp
+    style_ref: panels/08-p90.png
+    text:
+      - {type: speech, speaker: offpanel, text: "Most of the year, it comes now and then."}
+      - {type: speech, speaker: offpanel, text: "But once a year it comes empty, and goes out the east road the same night, full."}
+  - id: p40
+    frame: half
+    location: quill_shop
+    characters: [quill]
+    pose: {quill: 'looking at the pen, grim'}
+    shot: close-up of his face
+    action: the pawnbroker looks at the pen, grim
+    lighting: thin window light from the left
+    text:
+      - {type: speech, speaker: quill, text: "And that's the night His Grace's carriage changes horses at the inn."}
+  - id: p41
+    frame: wide
+    location: quill_shop
+    characters: [wren, quill]
+    pose: {wren: 'at the counter, very still', quill: 'behind the counter, looking up at her'}
+    blocking: the girl on the left; the pawnbroker behind the counter on the right
+    shot: medium two-shot across the counter
+    action: the girl asks; the pawnbroker looks up at her
+    lighting: thin window light from the left
+    text:
+      - {type: speech, speaker: wren, text: "Every year?"}
+      - {type: speech, speaker: quill, text: "Every spring. The ostler at the inn owes me money. He always knows the day before."}
+  - id: p42
+    frame: full
+    location: quill_shop
+    characters: [quill]
+    pose: {quill: 'looking straight up at her across the counter, grave, no smile'}
+    shot: close-up of his face
+    action: the pawnbroker meets her eyes, grave
+    lighting: thin window light from the left, deep shadow behind him
+    text:
+      - {type: speech, speaker: quill, text: "A duke doesn't ride out to a barn at night to count his charity, little miss. Not himself. Not in the dark."}
+  - id: p43
+    frame: half
+    location: quill_shop
+    characters: [wren]
+    pose: {wren: 'at the counter, her eyes gone hard and old'}
+    shot: close-up of her face
+    action: the girl's eyes go hard and old, a captain's eyes in a girl's face
+    lighting: thin window light from the left
+    text:
+      - {type: narration, text: "No. A man who rides somewhere himself, at night, wants no other hand in it."}
+      - {type: narration, text: "I'd sent men like that out of my tents in the old life, and been sorry I hadn't hanged them."}
+  - id: p44
+    frame: full
+    location: quill_shop
+    characters: [wren]
+    pose: {wren: 'standing at the counter, looking down at her own small hands on the wood'}
+    shot: close shot
+    action: the girl looks down at her own small hands on the counter, thinking
+    lighting: thin window light from the left
+    text:
+      - {type: narration, text: "I'd been a man for thirty-three years, and a big one."}
+      - {type: narration, text: "I'd never once in that life been anything that somebody else might want to take."}
+      - {type: narration, text: "But I was fifteen in this one, and small for it."}
+  - id: p45
+    frame: wide
+    location: tanners_row
+    characters: []
+    shot: low shot down the empty alley at ground level
+    action: an empty, filthy alley behind the tannery at winter dusk, cold brown water in the gutter between broken cobbles, nobody in sight
+    lighting: winter dusk, cold blue light
+    style_ref: panels/07-p58.png
+    text:
+      - {type: narration, text: "In a plain dress, with soot on my face and no cloak and no shoes,"}
+      - {type: narration, text: "in the alleys behind the tannery on a winter evening, I could pass for twelve."}
+      - {type: narration, text: "A thin, barefoot, common-born girl with nobody to ask after her. In winter, a girl without shoes is a girl that nobody owns."}
+  - id: p46
+    frame: inset
+    location: tanners_row
+    characters: []
+    props: [closed_cart]
+    shot: insert close-up of the back of the closed cart
+    action: the shut back of the closed cart in the dusk, its iron bar down across it
+    lighting: winter dusk, cold blue light
+    style_ref: panels/07-p58.png
+    text:
+      - {type: narration, text: "They'd take me out the east road in the back of that cart."}
+      - {type: narration, text: "And that same night, a kind man would come to wherever they kept us,"}
+      - {type: narration, text: "and stop in front of me, and put a price on me out loud."}
+  - id: p47
+    frame: full
+    location: quill_shop
+    characters: [wren]
+    pose: {wren: 'at the counter, her face hard and calm'}
+    shot: close-up of her face
+    action: the girl's face hardens, calm
+    lighting: thin window light from the left, deep shadow on one side
+    text:
+      - {type: narration, text: "I couldn't catch a duke for what he'd done. I'd never caught anybody for what they'd done, not in this life."}
+      - {type: narration, text: "I'd made myself that rule in the cradle, because the only other kind of justice I'd ever seen was a pyre."}
+      - {type: narration, text: "But I could catch him doing it. I could stand where he kept them and let him choose."}
+  - id: p48
+    frame: full
+    location: quill_shop
+    characters: [wren, quill]
+    props: [coin_purse]
+    pose: {wren: 'setting a heavy leather purse down on the counter', quill: 'behind the counter, looking at the purse, not touching it'}
+    blocking: the girl on the left sets the purse on the counter; the pawnbroker behind the counter on the right
+    shot: medium two-shot across the counter
+    action: the girl sets a heavy leather purse down on the counter; the pawnbroker looks at it and doesn't touch it
+    lighting: thin window light from the left
+    text:
+      - {type: speech, speaker: wren, text: "Send me word, the day the ostler knows."}
+      - {type: speech, speaker: wren, text: "I'll leave my cloak and my shoes with you, behind your counter. Keep them till I come back for them."}
+      - {type: narration, text: "I put my purse on the counter. It was heavy. It was most of what five years of drake scales had made me."}
+      - {type: speech, speaker: wren, text: "And then forget I ever asked."}
+  - id: p49
+    frame: half
+    location: quill_shop
+    characters: [quill]
+    pose: {quill: 'looking up from the purse at her, quiet'}
+    shot: close-up of his face
+    action: the pawnbroker looks up from the purse at her
+    lighting: thin window light from the left
+    text:
+      - {type: speech, speaker: quill, text: "And when they've got you? What then, little miss?"}
+  - id: p50
+    frame: half
+    location: quill_shop
+    characters: [wren]
+    pose: {wren: 'looking straight at him, quite calm'}
+    shot: medium close-up
+    action: the girl answers him, quite calm
+    lighting: thin window light from the left
+    text:
+      - {type: speech, speaker: wren, text: "Then they'll have made a mistake."}
+  - id: p51
+    frame: inset
+    location: quill_shop
+    characters: [quill]
+    props: [coin_purse, brass_button]
+    pose: {quill: 'only his long ink-stained fingers in frame, laying a single brass button down on top of the purse'}
+    shot: insert close-up of the purse on the counter; only his fingers in frame
+    action: long ink-stained fingers lay one brass soldier's coat button down on top of the heavy leather purse
+    lighting: thin window light
+    text:
+      - {type: narration, text: "He picked up the pen. He put it back behind his ear. Then he reached under the counter"}
+      - {type: narration, text: "and took out a button, a brass one off a soldier's coat, and put it down on the purse."}
+  - id: p52
+    frame: full
+    location: quill_shop
+    characters: [quill]
+    pose: {quill: 'behind the counter, looking away at the shelf, not at her'}
+    shot: close-up of his face, turned aside
+    action: the pawnbroker speaks with his face turned away toward the shelf, not looking at her
+    lighting: thin window light from the left
+    text:
+      - {type: speech, speaker: quill, text: "You know him. You'd know him anywhere."}
+      - {type: speech, speaker: quill, text: "That's all. That's all I want."}
+  - id: p53
+    frame: inset
+    overlap: 0.15
+    location: quill_shop
+    characters: [wren]
+    props: [brass_button]
+    pose: {wren: 'only her hand in frame, closing round the brass button'}
+    shot: insert close-up; only a girl's small hand in frame
+    action: a girl's small hand closes round the brass button
+    lighting: thin window light
+    text:
+      - {type: narration, text: "I picked up the button and put it in my pocket."}
+  - id: p54
+    frame: wide
+    location: ashgrove_stables
+    characters: [rusk, wren]
+    pose: {rusk: 'in a stall grooming a grey horse with a brush, his back half turned, not looking round', wren: 'standing in the open double doors in her cloak, her hood down, watching him, not going in'}
+    blocking: the old knight in a stall on the left brushing down the grey; the girl in the open doorway on the right, watching him
+    shot: medium-wide shot down the stables from inside
+    action: the old knight brushes down the grey horse in its stall without looking round; the girl stands in the open doorway watching him, and doesn't go in
+    lighting: late-winter afternoon, the light going, dusty light through the open doors
+    text:
+      - {type: narration, text: "I didn't tell Master Rusk. He'd have said no first, so I'd know he meant it,"}
+      - {type: narration, text: "and then he'd have come with me, and held the horses,"}
+      - {type: narration, text: "and there was no holding the horses for this. A girl who's being looked for doesn't get taken."}
+      - {type: narration, text: "A girl with an old knight waiting at the end of the alley doesn't either."}
+
+  # ---- The word; the Duke at Ashgrove ----
+  - id: p55
+    frame: inset
+    scene_break: true
+    location: nursery
+    characters: [wren]
+    pose: {wren: 'only her hands in frame, unfolding a small slip of paper from inside a larger folded bill'}
+    shot: insert close-up from above; only a girl's hands in frame
+    action: a girl's small hands open a folded saddler's bill and find a slip of paper folded very small inside it, one short word on it, too small to read
+    lighting: grey daylight from a window
+    text:
+      - {type: narration, text: "The word came on a Thursday, folded inside a bill for a girth I hadn't bought."}
+      - {type: narration, text: "*Tomorrow*, it said. Nothing else."}
+  - id: p56
+    frame: full
+    scene_break: true
+    location: manor_front
+    characters: []
+    extras: a plain black carriage drawn by four black horses pulling up at the foot of the front steps, four outriders in plain grey cloaks on grey horses around it
+    shot: wide shot of the front of the manor from the drive
+    action: a plain black carriage with four outriders in grey draws up at the front steps of the old manor house; the snow is melting into slush and patches of brown grass
+    lighting: low evening sun, long shadows across the slush, the first lit windows
+    style_ref: panels/08-p25.png
+    text:
+      - {type: narration, text: "The Duke came that same evening. He had business in Wendle, his letter said, and couldn't stay the night,"}
+      - {type: narration, text: "but he wouldn't pass so close without seeing his bride's home before the wedding."}
+      - {type: narration, text: "He came in a plain black carriage with only four outriders, which everybody said was very modest of him,"}
+  - id: p57
+    frame: wide
+    location: great_hall
+    characters: [duke_merrow, lady_isolde, lord_edric, maribel]
+    props: [merrow_gifts]
+    pose: {duke_merrow: 'holding out a small red book with both hands to the lady', lady_isolde: 'accepting the book', lord_edric: 'holding a horn-handled hunting knife in its sheath', maribel: 'holding a little silver hairbrush, smiling'}
+    blocking: the duke stands in the middle; the lady on his right accepting the book; the lord on the left with the knife; the elder sister on the far right with the brush
+    shot: medium-wide shot
+    action: in the great hall the gentle silver-haired duke hands out his presents; the lady takes a little red book of hours, the lord holds a horn-handled hunting knife, the elder sister a silver hairbrush
+    lighting: low golden evening light from the tall windows, the first candles lit
+    text:
+      - {type: narration, text: "and he brought presents for all of us: a book of hours for my mother,"}
+      - {type: narration, text: "a hunting knife for my father with a horn handle, a little silver brush for Maribel's hair."}
+  - id: p58
+    frame: full
+    location: great_hall
+    characters: [duke_merrow, wren]
+    props: [almond_box]
+    pose: {duke_merrow: 'bending down a little, holding out a small round box with both hands', wren: 'taking the box with both hands'}
+    blocking: the duke on the left bending toward her; the girl on the right
+    shot: medium two-shot
+    action: the duke bends and gives the girl a small round box of sugared almonds himself, with both hands, smiling kindly
+    lighting: low golden evening light from the tall windows, the first candles lit
+    text:
+      - {type: narration, text: "He'd brought me a box of sugared almonds. He gave it to me himself, with both hands."}
+      - {type: speech, speaker: duke_merrow, text: "The champion of the forms. My little ones still talk about you."}
+  - id: p59
+    frame: wide
+    location: great_hall
+    characters: [master_fane, lord_edric, duke_merrow]
+    pose: {master_fane: 'standing a pace behind the duke, bowing precisely to the lord', lord_edric: 'standing, receiving the bow', duke_merrow: 'standing in front, smiling'}
+    blocking: the lord on the left; the duke in the middle facing him; the thin man in black a pace behind the duke on the right, bowing
+    shot: medium-wide shot
+    action: a pace behind the duke a thin man in a long black coat bows to the lord, exactly as low as a baron is owed
+    lighting: low golden evening light from the tall windows, the first candles lit
+    text:
+      - {type: narration, text: "A thin man in black had got down from the carriage after him,"}
+      - {type: narration, text: "and stood a pace behind him the whole time, the way a good steward does."}
+      - {type: narration, text: "He had a long, careful face and ink on his second finger,"}
+      - {type: narration, text: "and he bowed to my father exactly as low as a baron is owed and not a hair lower."}
+  - id: p60
+    frame: inset
+    overlap: 0.15
+    location: great_hall
+    characters: [master_fane]
+    pose: {master_fane: 'only his clasped hands in frame, held in front of his black coat'}
+    shot: insert close-up of his clasped hands; legs and face out of frame
+    action: a thin man's long pale hands clasped in front of a black coat, a smudge of black ink on the second finger of the right hand
+    lighting: low golden evening light from the tall windows, the first candles lit
+  - id: p61
+    frame: half
+    location: great_hall
+    characters: [wren]
+    pose: {wren: 'watching him, her eyes narrowing very slightly'}
+    shot: close-up of her face
+    action: the girl watches the thin man, her eyes narrowing very slightly
+    lighting: low golden evening light from the tall windows, the first candles lit
+    text:
+      - {type: narration, text: "I knew his hand before I knew his face."}
+  - id: p62
+    frame: inset
+    location: edric_study
+    characters: [lord_edric]
+    props: [merrow_letter]
+    shot: memory panel (08-p09)
+    action: memory of the lord reading the thick cream letter
+    lighting: faded memory tones
+    text:
+      - {type: narration, text: "I'd seen it on a letter, three summers ago, on paper so thick it barely folded."}
+  - id: p63
+    frame: half
+    location: great_hall
+    characters: [duke_merrow]
+    pose: {duke_merrow: 'smiling modestly, one hand lifted a little toward the man behind him'}
+    shot: medium close-up
+    action: the duke smiles modestly and half turns toward the steward behind him
+    lighting: low golden evening light from the tall windows, the first candles lit
+    text:
+      - {type: speech, speaker: duke_merrow, text: "Master Fane. He keeps my house, and my Refuge, and me. I'm only the purse."}
+  - id: p64
+    frame: half
+    gap: pause
+    location: great_hall
+    characters: [master_fane]
+    pose: {master_fane: 'standing straight with his hands clasped, his pale eyes moving from one face to the next'}
+    shot: close-up of his face
+    action: the thin steward's watchful pale eyes pass over each of them once, measuring, with a thin patient smile
+    lighting: low golden evening light from the tall windows, the first candles lit
+    text:
+      - {type: narration, text: "Master Fane looked at each of us once, the way my father looked at a column of figures, and then not again."}
+  - id: p65
+    frame: wide
+    location: great_hall
+    characters: [duke_merrow, lord_edric, lady_isolde, maribel, wren]
+    pose: {duke_merrow: 'sitting at the table, listening attentively to the lord', lord_edric: 'talking', lady_isolde: 'sitting upright', maribel: 'sitting beside the duke', wren: 'sitting at the end of the table, watching'}
+    blocking: the long table runs across the frame; the lord sits at the head on the left talking; the duke beside him listening; the elder sister beside the duke; the lady across from them; the girl at the far right end watching
+    shot: medium-wide shot down the table
+    action: at dinner in the great hall the duke listens attentively to the lord, his head inclined; the family eats; candles on the table
+    lighting: evening candlelight, firelight from the great fireplace
+    text:
+      - {type: narration, text: "He was kind at dinner. He asked my father about the hunting and listened to the answers."}
+      - {type: narration, text: "He asked my mother about the roof and didn't pretend he hadn't heard it leaked."}
+  - id: p66
+    frame: half
+    location: great_hall
+    characters: [duke_merrow, maribel]
+    pose: {duke_merrow: 'looking at her, gently and simply pleased', maribel: 'laughing'}
+    blocking: the duke on the left, the elder sister on the right
+    shot: medium two-shot
+    action: the elder sister laughs at something he said; the duke looks at her so gently and simply pleased
+    lighting: candlelight
+    text:
+      - {type: narration, text: "When the steward came in with a question about the horses, the Duke thanked him by name."}
+      - {type: narration, text: "When Maribel laughed at something he said, he looked so pleased, so gently and simply pleased,"}
+  - id: p67
+    frame: half
+    location: great_hall
+    characters: [lady_isolde]
+    pose: {lady_isolde: 'sitting at the table, her shoulders easing down, her face softening a little'}
+    shot: medium close-up
+    action: the lady's shoulders ease down for the first time in a month; her face softens very slightly
+    lighting: candlelight
+    text:
+      - {type: narration, text: "that I saw my mother's shoulders go down for the first time in a month."}
+  - id: p68
+    frame: full
+    location: great_hall
+    characters: [duke_merrow, maribel]
+    pose: {duke_merrow: 'walking past behind her chair, his right hand resting lightly on the top of her head for a moment, smiling vaguely ahead', maribel: 'sitting upright at the table, smiling straight ahead, very still'}
+    blocking: the elder sister sits at the table facing the camera; the duke passes behind her chair from left to right, his hand resting on the crown of her head
+    shot: medium shot across the table
+    action: passing behind her chair after the toast, the duke lays his hand on the elder sister's hair for a moment, very gently, the way you'd touch a child's head going along a row; she goes on smiling
+    lighting: evening candlelight, firelight
+    text:
+      - {type: narration, text: "On his way back to his chair after the toast, he passed behind Maribel's,"}
+      - {type: narration, text: "and put his hand on her hair. Just for a moment. Very gently."}
+      - {type: narration, text: "The way you'd touch a child's head, going along a row."}
+  - id: p69
+    frame: inset
+    overlap: 0.15
+    location: great_hall
+    characters: [maribel]
+    pose: {maribel: 'smiling a fixed, perfect smile, her eyes not smiling at all'}
+    shot: extreme close-up of her face
+    action: the elder sister's perfect smile holds; her grey eyes above it are perfectly still
+    lighting: candlelight
+    text:
+      - {type: narration, text: "Maribel went on smiling."}
+  - id: p70
+    frame: half
+    gap: pause
+    location: great_hall
+    characters: [wren]
+    pose: {wren: 'sitting at the end of the table, a cup in front of her, watching without moving'}
+    shot: close-up of her face over the candles
+    action: from the end of the table the younger sister watches, her face perfectly still, the candle flames in her eyes
+    lighting: candlelight from below
+  - id: p71
+    frame: full
+    location: manor_front
+    characters: [duke_merrow, wren]
+    pose: {duke_merrow: 'standing by the open carriage door, holding the girl''s right hand in both of his, smiling down warmly', wren: 'looking up at him, polite'}
+    extras: the plain black carriage at the foot of the steps behind them, its door open
+    blocking: the duke on the left by the carriage door; the girl on the right
+    shot: medium two-shot
+    action: at the carriage door the duke takes the girl's hand in both of his and smiles down at her
+    lighting: night, flaring torchlight by the carriage, the dark drive behind
+    text:
+      - {type: narration, text: "At the carriage door, under the torches, he took my hand in both of his."}
+      - {type: speech, speaker: duke_merrow, text: "And after the wedding, you must all come out to Sallow Cross and see them. Lady Wren, you promised."}
+  - id: p72
+    frame: inset
+    location: palace_gallery
+    characters: [duke_merrow, wren]
+    shot: memory panel (09-p101)
+    action: memory of the duke and the girl at the feast
+    lighting: faded memory tones
+    text:
+      - {type: narration, text: "I had. I'd promised in the Hall of the Dawn, with my hand in both of his, just like this."}
+  - id: p73
+    frame: half
+    location: manor_front
+    characters: [wren]
+    pose: {wren: 'curtsying slightly, smiling politely'}
+    shot: medium close-up
+    action: the girl smiles politely and curtsies
+    lighting: night, flaring torchlight by the carriage, the dark drive behind
+    text:
+      - {type: speech, speaker: wren, text: "I'd like that very much, Your Grace."}
+  - id: p74
+    frame: wide
+    gap: pause
+    location: manor_front
+    characters: []
+    shot: wide shot from the top of the front steps looking away down the dark drive
+    action: a plain black carriage with four outriders goes away down the dark gravel drive between the two stone gateposts, its lamps swinging, toward the faint far lights of a town
+    lighting: night, the carriage lamps and torchlight on the wet gravel
+    style_ref: panels/08-p90.png
+    text:
+      - {type: narration, text: "His carriage went away down the drive, toward Wendle and the inn."}
+
+  # ---- Maribel, at night ----
+  - id: p75
+    frame: full
+    scene_break: true
+    location: nursery
+    characters: [maribel, wren]
+    props: [small_bed]
+    pose: {maribel: 'lying on her side with her back to her sister, very still, her eyes open', wren: 'lying on her back beside her, eyes open'}
+    blocking: the camera looks down on the bed from above its foot; the elder sister lies on the left, turned away toward the wall on the left, her back to her sister; the girl lies on the right on her back
+    shot: high-angle shot over the bed
+    action: in the dark the two sisters lie in the one bed, the elder rigid on her own side with her back turned
+    lighting: night, faint cold moonlight
+    text:
+      - {type: narration, text: "That night Maribel lay on her own side of the bed for a long time. Then she said, to the wall,"}
+      - {type: speech, speaker: maribel, text: "He touched my hair."}
+  - id: p76
+    frame: half
+    location: nursery
+    characters: [wren]
+    pose: {wren: 'lying on her back, eyes open, looking at the ceiling'}
+    shot: close shot of her face on the pillow
+    action: the younger sister answers quietly, looking up into the dark
+    lighting: night, faint moonlight
+    text:
+      - {type: speech, speaker: wren, text: "I saw."}
+  - id: p77
+    frame: full
+    location: nursery
+    characters: [maribel]
+    pose: {maribel: 'lying on her side facing the wall, eyes open in the dark, speaking very low'}
+    shot: close-up of her face on the pillow, the dark wall close in front of her
+    action: the elder sister talks to the wall a hand's breadth from her face, her eyes open
+    lighting: night, faint moonlight
+    text:
+      - {type: speech, speaker: maribel, text: "At the Trials, he patted their heads. All along the row. I watched him do it."}
+      - {type: speech, speaker: maribel, text: "He does it the same. Exactly the same. As if I were one of them."}
+  - id: p78
+    frame: half
+    location: nursery
+    characters: [maribel]
+    pose: {maribel: 'lying on her side facing the wall, not turning, her jaw tight'}
+    shot: close shot from behind her shoulder, her face in profile against the pillow
+    action: the elder sister doesn't turn over; her jaw is tight
+    lighting: night, faint moonlight
+    text:
+      - {type: speech, speaker: maribel, text: "It's a kind thing to do. Isn't it. Everybody says it's a kind thing to do."}
+  - id: p79
+    frame: half
+    gap: pause
+    location: nursery
+    characters: [wren]
+    pose: {wren: 'lying on her back, eyes open, steady'}
+    shot: extreme close-up of her eyes
+    action: the younger sister's eyes in the dark, open and steady
+    lighting: night, faint moonlight
+    text:
+      - {type: narration, text: "I didn't answer that. She hadn't asked me to."}
+  - id: p80
+    frame: half
+    location: nursery
+    characters: [maribel]
+    pose: {maribel: 'lying on her side facing the wall, her eyes closing'}
+    shot: close-up of her face on the pillow
+    action: the elder sister speaks to the wall, very quietly
+    lighting: night, faint moonlight
+    text:
+      - {type: speech, speaker: maribel, text: "You said you'd do something."}
+      - {type: speech, speaker: offpanel, text: "I am."}
+  - id: p81
+    frame: wide
+    location: nursery
+    characters: [maribel, wren]
+    props: [small_bed]
+    pose: {maribel: 'lying turned away on her side, one arm reaching back behind her across the sheet, her hand closed round her sister''s wrist', wren: 'lying on her back, her arm at her side, her wrist held'}
+    shot: close shot of the sheet between them, both girls' faces out of frame
+    action: on the sheet between the sisters the elder's hand has reached back in the dark without turning and closed round the younger's wrist
+    lighting: night, faint moonlight
+    text:
+      - {type: narration, text: "She let out a breath, the way she had in the summer. She still didn't turn over."}
+      - {type: narration, text: "But she reached back in the dark, without looking, and found my wrist, and held it."}
+  - id: p82
+    frame: wide
+    location: nursery
+    characters: [maribel, wren]
+    props: [small_bed]
+    pose: {maribel: 'lying curled on her side, her feet stretched under the quilt against her sister''s shins, eyes closed', wren: 'lying on her back, eyes open'}
+    blocking: the elder sister on the left, curled toward the wall but with her legs stretched back under the quilt so her feet rest against her sister's shins; the girl on the right
+    shot: medium-wide shot of the bed from the foot
+    action: under the quilt the elder sister has stretched her cold feet back against her younger sister's shins and left them there; neither says anything
+    lighting: night, faint moonlight
+    text:
+      - {type: narration, text: "After a long time she moved, without saying anything,"}
+      - {type: narration, text: "and put her cold feet on my shins, the way she used to, and left them there."}
+      - {type: narration, text: "I lay still and didn't feel the cold, with a brass button under my pillow,"}
+      - {type: narration, text: "and thought about a closed cart going out the east road."}
+  - id: p83
+    frame: wide
+    gap: pause
+    location: wendle_market
+    characters: [nurse]
+    pose: {nurse: 'sitting alone on the bottom step of the stone market cross, a basket on her knees, looking out across the square, waiting'}
+    extras: the last stallholders taking down their awnings; the square nearly empty
+    shot: wide shot across the emptying square, the nurse small at its centre
+    action: at dusk in the emptying market square the plump grey-haired nurse sits alone on the step of the stone market cross with her basket on her knees, waiting, looking out at the lanes
+    lighting: grey dusk, the first lamps lit round the square
+    text:
+      - {type: narration, text: "Tomorrow Nurse would sit on the market cross with her basket and wait for me, and I wouldn't come."}
+      - {type: narration, text: "At dark she'd go home without me, and then the whole house would know. My mother would sit up."}
+      - {type: narration, text: "Maribel would lie on her own side of this bed and not sleep at all."}
+  - id: p84
+    frame: full
+    location: nursery
+    characters: [wren]
+    pose: {wren: 'lying on her back in bed, eyes open, looking up into the dark, her face grave and old'}
+    shot: close shot of her face on the pillow from above
+    action: the girl lies awake looking up into the dark, her face grave and much older than her years
+    lighting: night, faint cold moonlight
+    text:
+      - {type: narration, text: "I'd thought about that longer than I'd thought about the brothers."}
+      - {type: narration, text: "I'd sent men over a river once knowing which of them wouldn't come back, and I'd known their names."}
+      - {type: narration, text: "This was one night of being afraid, for people who'd have me back the next day."}
+      - {type: narration, text: "The children in that barn had nobody being afraid for them at all."}
+  - id: p85
+    frame: wide
+    location: edric_study
+    characters: [lord_edric]
+    pose: {lord_edric: 'sitting very upright at his desk, his hands flat on a closed account book, looking at nothing, waiting'}
+    shot: medium-wide shot across the desk
+    action: late at night the lord sits upright at his desk by one candle, his hands flat on the closed account books, perfectly still, waiting
+    lighting: night, a single candle on the desk, the room in deep shadow
+    text:
+      - {type: narration, text: "And my father would wait for a letter. A baron's daughter who goes missing on a market day is a ransom; everybody knows that."}
+      - {type: narration, text: "He'd send men out along the roads, and sit at his desk with the account books, and wait to be told what I cost."}
+      - {type: narration, text: "Nobody would look for a lady in a cart full of strays. Nobody ever has."}
+  - id: p86
+    frame: full
+    location: cinder_ridges
+    characters: []
+    extras: three small, thin, filthy children in rags standing alone in the grey ash of a burnt-out village, a few blackened stumps of walls around them, no adults anywhere
+    shot: wide shot from a little above, the children small in the frame
+    action: in the burnt-out ruin of a village three small children stand alone in the drifted grey ash among blackened stumps of walls, looking at nothing
+    lighting: flat grey daylight through a sky of drifting ash
+    style_ref: panels/01-p02.png
+    text:
+      - {type: narration, text: "In the old life, I'd come east with the war, when everything here was already burning. I'd seen the children in the ash"}
+      - {type: narration, text: "and never once asked where the others had gone, the ones who weren't standing there. Fewer than went."}
+      - {type: narration, text: "I'd have said it was the war. I'd have been right, and it wouldn't have been the whole of it."}
+  - id: p87
+    frame: wide
+    location: nursery
+    characters: []
+    shot: shot of the dark nursery window from the bed
+    action: the tall narrow nursery window at night, a few cold stars over the dark countryside
+    lighting: night, faint starlight
+    style_ref: panels/08-p90.png
+    text:
+      - {type: narration, text: "Somewhere out there, this spring, a girl with pale eyes was four years old. I didn't know where. I never had."}
+      - {type: narration, text: "I asked about every one of them, as if one day the answer would be different."}
+  - id: p88
+    frame: wide
+    gap: pause
+    location: east_road
+    characters: []
+    shot: very wide shot of the empty road at night
+    action: the empty east road runs away under the stars toward the black ridges, nobody on it
+    lighting: night, starlight
+    style_ref: panels/08-p90.png
+    text:
+      - {type: narration, text: "Nobody had come for any of them. Not in that life."}
+  - id: p89
+    frame: full
+    gap: pause
+    location: nursery
+    characters: [wren]
+    pose: {wren: 'lying still in the dark, eyes open, perfectly steady'}
+    shot: extreme close-up of her eyes in the dark
+    action: the girl's eyes in the dark, wide open and perfectly steady, a faint ember-orange glint deep in them
+    lighting: darkness, a faint ember glint in her eyes
+    text:
+      - {type: narration, text: "Somebody was coming now."}
+
+  # ---- The last braid ----
+  - id: p90
+    frame: full
+    scene_break: true
+    location: nursery
+    characters: [lady_isolde, wren]
+    pose: {wren: 'sitting on the low wooden stool by the window with her back to her mother, her hands folded in her lap', lady_isolde: 'standing upright behind the stool, braiding the girl''s long dark hair, looking down at her work'}
+    blocking: the girl sits on the stool by the window on the right, facing the window; her mother stands behind her on the left, her head and shoulders well above the girl's
+    shot: medium shot from the side
+    action: a mother braids her daughter's long dark hair in the nursery, the girl sitting very still on a low stool by the window
+    lighting: pale cold late-winter morning light through the window
+    text:
+      - {type: narration, text: "My mother braided my hair in the morning, the way she always did."}
+      - {type: narration, text: "She stood behind me, because she still had to, and her fingers were cold, and quick, and she didn't say anything."}
+  - id: p91
+    frame: inset
+    overlap: 0.15
+    location: nursery
+    characters: [lady_isolde]
+    pose: {lady_isolde: 'looking down, intent on the braid, hands out of frame'}
+    shot: close-up of the side of her face and her temple, hands out of the frame
+    action: close on the mother's face in profile as she braids, a streak of grey in the dark chestnut hair at her temple, her face showing nothing
+    lighting: soft cold morning light on her face
+    text:
+      - {type: narration, text: "In the glass there was the grey at her temple, a little more of it than in the summer,"}
+      - {type: narration, text: "and her face, which never had anything on it at all."}
+  - id: p92
+    frame: half
+    location: nursery
+    characters: [wren]
+    pose: {wren: 'sitting still on the stool, her eyes lifted to watch something in front of her'}
+    shot: close-up of her face
+    action: the girl sits very still, watching her mother's hands in the glass
+    lighting: soft cold morning light
+    text:
+      - {type: narration, text: "I watched her hands in the glass. I knew it would be the last time for a long while,"}
+      - {type: narration, text: "and I watched them carefully, all the way down, so that I'd have it."}
+  - id: p93
+    frame: inset
+    location: nursery
+    characters: [wren]
+    props: [red_ribbon]
+    pose: {wren: 'seen from behind, only the end of her long braid in frame'}
+    facing: {wren: back}
+    shot: insert close-up of the end of the long dark braid against her back
+    action: a narrow black ribbon is pulled tight round the end of a long, neat dark braid
+    lighting: soft morning light
+    text:
+      - {type: narration, text: "She tied it off with the black ribbon, and pulled hard enough to make my eyes water."}
+  - id: p94
+    frame: full
+    location: nursery
+    characters: [lady_isolde, wren]
+    pose: {lady_isolde: 'stepping back from the stool, her hands dropping to her sides, her face blank', wren: 'sitting on the stool, not turning round'}
+    blocking: the mother on the left steps back; the girl sits on the stool on the right
+    shot: medium two-shot from the side
+    action: the mother steps back from the finished braid, her face blank; the girl doesn't turn round
+    lighting: pale cold morning light
+    text:
+      - {type: speech, speaker: lady_isolde, text: "There."}
+      - {type: narration, text: "It was the only word she'd said to me in a week."}
+      - {type: speech, speaker: wren, text: "Thank you, Mother."}
+
+  # ---- Nurse; Quill; Tanner's Row ----
+  - id: p95
+    frame: full
+    scene_break: true
+    location: wendle_market
+    characters: [wren, nurse]
+    pose: {wren: 'walking beside the nurse through the ribbon stalls, her cloak closed over her dress', nurse: 'peering at a tray of seed pearls on a stall, a basket on her arm'}
+    extras: ribbon and lace stalls under patched awnings; market folk
+    blocking: the nurse on the left bending over a stall of pearls and lace; the girl beside her on the right in her charcoal cloak
+    shot: medium-wide shot at the ribbon stalls
+    action: on market day the plump grey-haired nurse peers at seed pearls and lace at a ribbon stall; the girl stands beside her with her cloak closed
+    lighting: grey early-spring day
+    text:
+      - {type: narration, text: "That afternoon I went to Wendle with Nurse to buy trimmings for Maribel's gown:"}
+      - {type: narration, text: "seed pearls, and a yard of lace the sewing woman swore she couldn't do without."}
+      - {type: narration, text: "I'd worn my plainest dress under my cloak. Nurse didn't notice. Nurse had stopped noticing what I wore when I was eight."}
+  - id: p96
+    frame: half
+    location: wendle_market
+    characters: [wren, nurse]
+    props: [silver_coin]
+    pose: {wren: 'pressing a silver coin into the nurse''s hand', nurse: 'taking the coin, looking down at her fondly'}
+    blocking: the girl on the left, the nurse on the right
+    shot: medium two-shot
+    action: the girl presses a silver coin into the nurse's hand
+    lighting: grey day
+    text:
+      - {type: speech, speaker: wren, text: "Go and get us something from the sweet-seller. And see if they've the green ribbon Mother wanted."}
+      - {type: speech, speaker: wren, text: "I'll meet you at the market cross at four."}
+      - {type: narration, text: "She went. She was old, and her feet hurt, and the sweet-seller had a bench."}
+  - id: p97
+    frame: wide
+    scene_break: true
+    location: quill_shop
+    characters: [quill, wren]
+    pose: {quill: 'standing just inside the door by the sign, holding out both hands, saying nothing', wren: 'unclasping her charcoal cloak at the throat'}
+    blocking: the pawnbroker on the right by the street door, hands out; the girl on the left unclasping her cloak
+    shot: medium-wide shot
+    action: the pawnbroker has turned the sign; without a word he holds out both hands, and the girl unclasps her cloak to give it to him
+    lighting: thin greenish window light
+    text:
+      - {type: narration, text: "Quill didn't say anything when I came in. He turned the sign on the door and held out his hands,"}
+      - {type: narration, text: "and I put my cloak in them, and then my shoes, and then my stockings."}
+      - {type: narration, text: "He put them all behind the counter, under the second ledger's loose board, without looking at them."}
+  - id: p98
+    frame: inset
+    location: quill_shop
+    characters: [quill]
+    pose: {quill: 'only his hand in frame, holding out his thumb black with soot'}
+    shot: insert close-up of a hand; a smoky lamp chimney behind it
+    action: a long thumb held out, black with a pinch of soot from the lamp chimney behind it
+    lighting: lamplight
+    text:
+      - {type: narration, text: "Then he took a pinch of soot off the lamp chimney and held it out on his thumb."}
+  - id: p99
+    frame: full
+    location: quill_shop
+    characters: [wren, quill]
+    pose: {wren: 'standing barefoot on the boards, rubbing soot into her cheeks with both hands', quill: 'behind the counter, watching her, arms folded'}
+    blocking: the barefoot girl in the middle in front of the counter; the pawnbroker behind it on the right, watching
+    shot: medium shot
+    action: barefoot on the shop boards in her plain brown dress, the girl rubs soot into her face and neck; the pawnbroker watches with his arms folded
+    lighting: thin window light from the left
+    text:
+      - {type: narration, text: "I rubbed it into my face and my hands and my neck. He watched me do it."}
+  - id: p100
+    frame: wide
+    location: quill_shop
+    characters: [quill, wren]
+    pose: {quill: 'behind the counter, unsmiling, looking at her', wren: 'sooty-faced, looking back at him, calm'}
+    blocking: the pawnbroker on the right; the sooty girl on the left
+    shot: medium two-shot across the counter
+    action: the pawnbroker looks at the sooty barefoot girl; she looks back, calm
+    lighting: thin window light from the left
+    text:
+      - {type: speech, speaker: quill, text: "Foxes, little miss."}
+      - {type: speech, speaker: wren, text: "Foxes."}
+  - id: p101
+    frame: tall
+    scene_break: true
+    location: tanners_row
+    characters: [wren]
+    facing: {wren: back}
+    pose: {wren: 'walking away down the alley barefoot through the brown slush, hugging herself, small'}
+    shot: tall shot down the alley from behind her
+    action: a small barefoot girl in a thin brown dress walks away down the filthy alley through ankle-deep brown slush, hugging herself against the cold
+    lighting: grey late afternoon, the light going
+    text:
+      - {type: narration, text: "The alleys behind the tannery stank of lime and old hides, and the slush in them was brown and came over my ankles."}
+      - {type: narration, text: "I'd forgotten what cold was like. I hadn't felt it properly since I was eight."}
+      - {type: narration, text: "I let myself feel it now, the way you let a horse feel the spur,"}
+      - {type: narration, text: "and by the end of the first alley my feet had gone from aching to burning to nothing at all,"}
+      - {type: narration, text: "and I was shivering hard enough for anybody to see."}
+  - id: p102
+    frame: full
+    location: tanners_row
+    characters: [wren]
+    pose: {wren: 'sitting hunched on a low doorstep with her arms round her knees and her bare feet tucked up, shivering, sooty'}
+    blocking: the girl sits on a doorstep at the far end of the alley, by the opening into the dark yard
+    shot: medium-wide shot along the alley
+    action: the sooty barefoot girl sits hunched on a doorstep at the end of the row with her arms round her knees, shivering, as the dusk comes down
+    lighting: dusk, cold blue light
+    text:
+      - {type: narration, text: "I didn't talk like a lady. I talked like a smith's boy from Ember Cross,"}
+      - {type: narration, text: "the way I'd talked for twenty years before anyone made me a sergeant."}
+      - {type: narration, text: "I sat down on a step at the end of Tanner's Row, where the cart would come,"}
+      - {type: narration, text: "and put my arms round my knees, and waited for it to get dark."}
+  - id: p103
+    frame: full
+    location: tanners_row
+    characters: [tanner_elder, tanner_younger, wren]
+    pose: {tanner_elder: 'walking unhurried down the alley toward the camera', tanner_younger: 'walking beside him, hands in his coat pockets', wren: 'small in the near foreground on the doorstep, seen from behind, looking up the alley at them'}
+    blocking: the two big men come down the middle of the alley toward the camera from the lantern; the small girl sits on the step in the near right foreground with her back to the camera
+    facing: {wren: back}
+    shot: medium-wide shot past her shoulder up the alley
+    action: two big men with tanner's arms and the same flat nose come down the alley in no hurry under the newly lit lantern; the small girl on the step watches them come
+    lighting: dusk, the one smoky lantern just lit
+    text:
+      - {type: narration, text: "The brothers came just after the lamps were lit. Big, both of them, with tanner's arms and the same flat nose,"}
+      - {type: narration, text: "and they didn't hurry, because nobody had ever given them a reason to."}
+  - id: p104
+    frame: full
+    location: tanners_row
+    characters: [tanner_elder, tanner_younger]
+    pose: {tanner_elder: 'standing over the camera, looking down, hands on his knees, grinning', tanner_younger: 'standing beside him, leering down'}
+    shot: low-angle shot from the girl's eye level on the step, the two men looming
+    action: the two big men loom over the camera, looking down at a stray
+    lighting: dusk, the lantern behind them
+    text:
+      - {type: speech, speaker: tanner_younger, text: "Look at this. Look what's come home."}
+      - {type: speech, speaker: tanner_elder, text: "Where's your mam, little one?"}
+  - id: p105
+    frame: half
+    location: tanners_row
+    characters: [wren]
+    pose: {wren: 'hunched on the step, looking up, sooty and shivering, her face a stray''s'}
+    shot: high-angle close shot looking down at her
+    action: the sooty girl looks up from the step, small and shivering
+    lighting: dusk
+    text:
+      - {type: speech, speaker: wren, text: "Haven't got one."}
+      - {type: narration, text: "They looked at each other. I saw them see it: a stray, a girl,"}
+      - {type: narration, text: "thin, no shoes, nobody's. One silver a head. I watched them not believe their luck."}
+  - id: p106
+    frame: wide
+    location: tanners_row
+    characters: [tanner_elder, wren]
+    pose: {tanner_elder: 'hauling the girl up off the step by one arm', wren: 'clawing at his face with her free hand, kicking at his shins with her bare heels, her mouth open'}
+    blocking: the big man on the left drags her up by her arm; the girl on the right fights, scratching and kicking
+    shot: medium shot
+    action: the big man hauls the girl up by one arm; she fights him like a frightened child, nails and bare heels, all wild and useless
+    lighting: dusk, smoky lantern light
+    text:
+      - {type: narration, text: "When the first one took my arm, I fought him. I fought him the way a frightened girl fights,"}
+      - {type: narration, text: "with my nails and my teeth and my bare heels, and nothing behind it."}
+      - {type: narration, text: "It's harder to do badly than you'd think. I kept my hands open and my weight wrong."}
+  - id: p107
+    frame: half
+    location: tanners_row
+    characters: [tanner_elder, wren]
+    pose: {tanner_elder: 'jerking back his thick forearm, his face twisting in pain and anger', wren: 'biting down on his forearm'}
+    shot: close shot
+    action: the girl sinks her teeth into the big man's forearm; his face twists with pain and anger
+    lighting: smoky lantern light
+    text:
+      - {type: narration, text: "I bit him, because a frightened girl would, and he hit me."}
+  - id: p108
+    frame: half
+    gap: pause
+    location: tanners_row
+    characters: [wren]
+    pose: {wren: 'her face perfectly calm for an instant, her eyes steady, not flinching'}
+    shot: extreme close-up of her eyes, a blurred big fist coming in at the very edge of the frame
+    action: for one instant the girl's sooty face is perfectly calm, her eyes steady, as a big fist comes in from the edge of the frame
+    lighting: smoky lantern light
+    text:
+      - {type: narration, text: "I let him."}
+  - id: p109
+    frame: wide
+    location: tanners_row
+    characters: [wren]
+    pose: {wren: 'lying on her side in the slush on the cobbles, her cheek on the stones, dazed, her lip bleeding'}
+    shot: ground-level close shot, the alley tilted
+    action: the girl lies with her cheek in the cold brown slush on the cobbles, her lip split and bleeding, the alley tilted behind her
+    lighting: smoky lantern light, cold blue dusk
+    text:
+      - {type: narration, text: "I felt my lip split against my teeth, and the alley go sideways, and the slush come up cold against my cheek."}
+  - id: p110
+    frame: full
+    location: tanners_row
+    characters: [wren]
+    pose: {wren: 'lying in the slush, one eye open, holding very still'}
+    fx:
+      - {power: wren, from: deep in her open eye, to: nowhere, flow: hold, shape: 'the faintest ember-orange glint deep in the pupil, almost smothered, dimming as she holds it down'}
+    shot: extreme close-up of her open eye at ground level
+    action: one open eye in a sooty, bleeding face lying in the slush; deep in it the faintest ember glint rises, and is held down
+    lighting: dusk, a faint ember glint in her eye
+    text:
+      - {type: narration, text: "Something in me lifted its head, the way it always did when I was hurt, like a dog at a sound in the yard."}
+      - {type: narration, text: "I held it down. I held it the way you hold an edge on a blade, so it's there and doesn't show."}
+      - {type: narration, text: "There were other blows. I didn't count them. I'd rather not."}
+  - id: p111
+    frame: full
+    location: tanners_row
+    characters: [tanner_younger, wren]
+    props: [kitchen_knife]
+    pose: {tanner_younger: 'crouching over her, her long braid wound round his left fist, a knife in his right hand', wren: 'lying face down in the slush, her head pulled up a little by the braid'}
+    shot: medium close shot from low on the cobbles
+    action: the younger brother crouches over the girl lying face down in the slush, her long dark braid wound in his fist and a blunt knife in his other hand
+    lighting: smoky lantern light
+    text:
+      - {type: narration, text: "When I could see again, the other one had my braid in his fist, and a knife in the other hand."}
+      - {type: speech, speaker: tanner_younger, text: "Hair sells."}
+  - id: p112
+    frame: inset
+    location: tanners_row
+    characters: [tanner_younger, wren]
+    props: [kitchen_knife]
+    pose: {tanner_younger: 'only his hands in frame, sawing the knife through the thick braid close to her neck', wren: 'only the back of her neck and the base of her braid in frame'}
+    facing: {wren: back}
+    shot: insert close-up of the nape of her neck; faces out of frame
+    action: a blunt knife saws through a thick dark braid close against the back of a girl's thin neck
+    lighting: smoky lantern light
+    text:
+      - {type: narration, text: "...he said, to his brother, as if that settled something, and he sawed through it close to my neck."}
+      - {type: narration, text: "It took him a while. The knife was blunt."}
+  - id: p113
+    frame: full
+    location: tanners_row
+    characters: [tanner_younger, tanner_elder]
+    props: [cut_braid]
+    pose: {tanner_younger: 'standing, holding the long cut braid up in the lantern light by its ragged end, laughing', tanner_elder: 'beside him, sucking his bitten forearm, grinning'}
+    shot: low-angle medium shot
+    action: the younger brother holds the long cut braid up in the lantern light, the black ribbon swinging at its end, and laughs; his brother grins beside him
+    lighting: smoky lantern light from above
+    text:
+      - {type: narration, text: "He held it up in the lamplight, the whole long dark length of it, with my mother's black ribbon still tied tight at the end,"}
+      - {type: narration, text: "and laughed, and stuffed it inside his coat."}
+  - id: p114
+    frame: full
+    gap: pause
+    location: tanners_row
+    characters: [wren]
+    pose: {wren: 'lying in the slush on her side, looking at the stones in front of her face, her hacked hair ragged at the neck'}
+    shot: ground-level close shot of her face and the bare stones
+    action: the girl lies in the slush looking at the bare stones in front of her face; her dark hair is hacked off ragged at the neck
+    lighting: cold blue dusk
+    text:
+      - {type: narration, text: "I lay in the slush and looked at the place on the stones where it had been."}
+      - {type: narration, text: "My neck was cold. That was the thing I noticed. My neck was cold."}

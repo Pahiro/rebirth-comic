@@ -1,9 +1,10 @@
-# Arc 1 outline: Ninth Grade (DRAFT v0.3, 13 chapters)
+# Arc 1 outline: Ninth Grade (DRAFT v0.4, 14 chapters)
 
 Narration is first person, past tense, from Cassian, who becomes Wren. The prologue (chapters 1
 and 2) is pure Cassian. From chapter 3 the "I" is a man in a girl's life, and it softens as she grows.
-Arc 1 is chapters 1–13 of Season 1 (see `ending-and-arcs.md`). Chapters 1–10 are written
-(`comic/source/ch-01.md` to `ch-10.md`).
+Arc 1 is chapters 1–14 of Season 1 (see `ending-and-arcs.md`). Chapters 1–12 are written
+(`comic/source/ch-01.md` to `ch-12.md`). Ch 11 was split in two on 2026-11-10 (the capture, then
+the aftermath), so Ashfall is now ch 13 and The Gate ch 14.
 
 ## Decisions (resolving the concept's open questions)
 
@@ -55,7 +56,7 @@ Arc 1 is chapters 1–13 of Season 1 (see `ending-and-arcs.md`). Chapters 1–10
    hair ribbon for the dance lessons and hates it (plant: it becomes the cloth on Rook's spear in
    arc 5). Master Tobin Rusk arrives, and his first lesson goes wrong for him. He keeps her secret.
    Every lesson starts with **his salute**, an old knight's habit she finds ridiculous (plant: she
-   gives it at his grave). Give Rusk at least one funny scene: he has to be loved before ch 12.
+   gives it at his grave). Give Rusk at least one funny scene: he has to be loved before ch 14.
 5. **First Blood.** Age 8. A drake raids the estate's hunting grounds (or she slips away during a
    hunt). She kills it alone, cuts out the heart, and the shard drinks it. The Wyrmheart awakens.
    Far to the east, Vharoth opens one eye.
@@ -79,75 +80,10 @@ Arc 1 is chapters 1–13 of Season 1 (see `ending-and-arcs.md`). Chapters 1–10
    Church examiner is puzzled, and Halden is fascinated. At the victors' feast **Halden pours her
    wine** with the same easy smile as chapter 2; she drinks from a different cup (mirror the ch 2
    panel, no narration). His proposal to Lord Edric, who is delighted.
-10. **The Charity.** *(Written, 2026-11-10: not in Solmere but the Eastmarch. Quill names the grey wagon and the Refuge at Sallow Cross; Merrow's tour ("Lady Wren, you promised") and the locked tithe barn; Rusk holds the horses; alone in the barn: the ledger, the Church seal, "black trials", Lantern Hill; Rook turns to her in the dark, the eyebrow scar; "Not tonight." The honeypot: Wren as a stray from Wendle market, to be sold at the Duke's private sale. Rook is not freed yet.)* Age 15. Wren digs into Merrow to free Maribel, and finds his "refugee charity":
-   the cages, the ledger, the Church buyer's seal. Then, in a cage, a 4-year-old with Rook's eyes.
-   The realisation that Cassian never knew. She builds the honeypot, using herself as bait.
-11. **Caught in the Act.** *(Plan revised with Bennet, 2026-11-10.)* Late winter, Wren 15, Rook 4.
-    - **The market.** Wren goes to Wendle with Nurse to buy trimmings for her wedding gown, sends Nurse to
-      the sweet-seller and the ribbon stalls ("meet me at the market cross at four"), and goes to Quill.
-      The ostler has sent word: today the Duke's carriage changed horses. She leaves her coat and shoes
-      behind his counter, rubs soot on her face, and walks barefoot into the alleys behind the tannery
-      at dusk, talking in Cassian's Ember Cross voice.
-    - **Taken.** The two Tanner's Row brothers can't believe their luck. She fights back badly, like a
-      frightened girl, and lets them beat her (one blow on the page; the rest is aftermath: the split lip,
-      her hair on the alley stones). They hack her braid off with a knife: strays are cropped, and hair
-      sells. The cart goes out the east road. In the cart and the pen she holds down her healing (as
-      Tempered she'd mend by midnight) the way she holds down an edge. The bruises and the cropped hair
-      get her past Fane, who showed her round the Refuge.
-    - **The pen.** A few hours beside Rook, who feels her warmth and knows her: "the soldier".
-    - **The sale, the same night** (so nobody can warn him). Merrow sent the house to bed: only Fane with
-      the lantern and the ledger, a hooded buyer and the buyer's man. Merrow stops at her pen and names
-      a price out loud. Before the lantern goes out Wren sees one thing of the buyer: a ring, or the
-      Ironhills' red mud on his boots (he's **Baron Voss's agent**, buying plain children; she sees him
-      again at Voss's elbow in arc 3). She lifts her face; Merrow knows her: his one moment of
-      self-knowledge, under the lantern. The lantern goes out. Sounds in the dark. **The buyer's man draws
-      a knife and she kills him** without thinking: her first kill in this life, private, a soldier's
-      reflex; only by candlelight does she see what she's done (one panel). Fane and the buyer are down;
-      Merrow is in his own pen. No ember eyes, no power on show: Cassian's captain's voice. **She takes
-      the ledger.** Then she lets Rook out in front of him.
-    - **At home.** Nurse waits at the cross until dark, then runs home. Isolde does **not** run: she sends
-      Rusk, and sits at the window all night in her good gown without moving. Her armour holds (it gives
-      way only in ch 12). Edric organises the search.
-    - **The convoy, the same night.** She loads the children into the cart that brought her and the
-      buyer's closed carriage (an older stray, a stable boy of twelve or so, drives it) and takes them west
-      down the east road, Rook beside her on the box: about six hours to Wendle.
-    - **Rusk works it out**: her coat behind Quill's counter, and what he knows she can do (no two alley
-      men take her unless she lets them), and the Refuge. He rides east and **meets the convoy on the east
-      road before dawn**: a cart of children with a battered, cropped girl at the reins. He takes the
-      reins. He's furious: "You could have told me. I'd have gone to the reeve." / "And the reeve would have gone to
-      the Duke." No lie is spent: she tells him the truth, that it had to be this way to end the trade.
-    - **Quill takes the children** at his back door behind the tannery at dawn. Her purse from ch 10 pays
-      for it, a silver a child: the ridge children go home with a carter he trusts, with word that the kind
-      man in grey was the Church's supplier; the town strays split up, some to their own towns with street
-      orphans in tow, some to a widow and to farms that need hands, **never to a Church house**. The ledger
-      goes under Quill's floor beside his own second ledger (arc 9: Maribel reads it at the Sun Altar).
-      The Tanner's Row brothers live; they only ever saw a soft stray.
-    - **Rusk takes the credit.** The family's story is true with a hole in it: Merrow's men took her
-      towards the Refuge, there was a fight, and her old knight found her on the east road. It's also the story the
-      Church believes; Merrow's raving that the girl did it is easy to dismiss, but someone writes it down.
-      Edric, who thought Rusk a thief, now owes him his daughter.
-    - **Edric breaks the betrothal himself**: the settlement and the royal petition, the house's way out of
-      debt. He burns it, says "There will be no wedding," doesn't ask how she got out, and never says
-      Merrow's name again.
-    - **The Church.** At dawn Merrow's own household lets him out of the pen. It isn't the pen that ruins
-      him; it's the book. He has an empty barn, a dead man, thirty children gone into the countryside, and
-      the Church's seal on every page of a ledger he no longer has. Fane sends to Wendle; the Church buyer
-      rides out the same day. Within the week the Duke is "taken ill" and goes to a house of the Dawn to
-      recover, and never comes out; Fane leaves his service and isn't seen again. Merrow says the girl did
-      it; the Church believes the knight, so **if anyone has its book, it's Rusk**: a quiet shadow over
-      him until the Ashfall (a Church man at Ashgrove asking after Master Rusk?).
-    - **Isolde sees the hair.** The first thing she sees when Wren is carried in.
-    - **Rook (Bennet, 2026-11-10): kept away until Wren is stronger.** On the box of the cart Rook asks to go
-      with her, the girl from her own pen, and Wren can't take her: a pale-eyed child near Ashgrove, with
-      the Church asking after Rusk, would be found. Wren hides her with a foster family on a hill farm she
-      pays for in secret through Quill (the Fenns, placeholder; the hen woman is dropped) and visits as "the
-      soldier"; Rook never learns her name. This time the promise holds: "Not tonight" (ch 10) becomes "I'm
-      coming back", and she does. First visit: a crudely carved wooden animal (plant: the animals in Rook's
-      bunk, arc 4). Farm life and the waiting make her the Rook Cassian knew: wiry, self-reliant, used to
-      being left and hating it. (Ch 12: the farm must lie off the dragon's path.)
-    - The Vales are got out of Ember Cross through Quill. The empty barn and children turning up all over
-      the Eastmarch start the rumour of a ghost.
-12. **Ashfall.** Vharoth's first attack: the war begins, a year early in places, because the world is
+10. **The Charity.** *(Rewritten with Bennet, 2026-11-10: the Refuge tour and the night in the barn moved out, so the barn is seen once, in ch 11; then the two Quill visits merged into one and ch 11's opening moved in, so ch 10 ends on the cut braid.)* Age 15. One visit to Quill, before the Duke comes: the grey wagon and the Refuge at Sallow Cross ("Fewer than went"), "Leave it alone", "Foxes." / "He didn't laugh this time."; "You've got the face on, little miss"; the empty end of the counter and the button tin: "Where's Nib?" **Nib is gone** (Bennet, 2026-11-10: Nib isn't on the page in ch 10, only in Quill's telling), three of his runners since the autumn; the Tanner's Row brothers ("They'll have the hair off a girl first"), the closed cart, the night the Duke's carriage changes horses. The honeypot, her cloak and shoes to be left behind his counter, the purse, and Quill's one ask: a brass button, "You know him." Rusk is told nothing *(the tack-room scene was cut, Bennet 2026-11-10: Rusk mustn't suspect anything)*. The word comes on a Thursday, inside a bill for a girth: "*Tomorrow*." *(Retimed with Bennet, 2026-11-10: the Duke comes that same evening, on his way to business in Wendle, and Maribel speaks that night.)* The Duke at Ashgrove, for dinner only: the gifts, the almonds, **Master Fane** a pace behind him (Wren knows his hand from the ch 8 letter), his hand on Maribel's hair "the way you'd touch a child's head, going along a row", and at the carriage door "after the wedding, you must all come out to Sallow Cross and see them. Lady Wren, you promised." / "I'd like that very much, Your Grace."; his carriage goes away toward Wendle and the inn. That night: Maribel, "He touched my hair." / "You said you'd do something." / "I am."; she finds Wren's wrist, then her cold feet; the brass button under the pillow; Wren weighs what her going will cost them (Nurse waiting on the market cross, her mother sitting up, her father waiting for a ransom letter; "Nobody would look for a lady in a cart full of strays"); the old-life children in the ash; "Somebody was coming now." The last braid on the Friday morning, and this time Wren knows it is the last for a long while. Wendle with Nurse ("the market cross at four"); Quill takes her cloak, shoes and stockings and gives her the soot: "Foxes, little miss." / "Foxes." Tanner's Row barefoot in the slush, in Cassian's Ember Cross voice; she fights badly and lets them beat her ("I let him"; one blow on the page); "Hair sells": the braid hacked off with the black ribbon on it. Ends: "My neck was cold."
+11. **Caught in the Act.** *(Written, 2026-11-10.)* Late winter, Wren 15, Rook 4. *(Its opening, Nurse to the cut braid, moved to ch 10 on 2026-11-10.)* Opens in the closed cart at full dark; she holds down her healing; **Fane counts her in and doesn't know her.** The barn: the smell, the pens, thirty children; "Nib?" / "Who's asking?" / "He wants his change." **Rook finds her in the dark**, for the warmth ("You're warm"); the eyebrow scar, "which wall"; the mask breaks; "You talk like a soldier." / "Are you a soldier?" / "Yes." / "Are you taking me?" / **"Tonight."** The sale after midnight: Fane, the hooded buyer (gold ring, **red Ironhills mud on his boots**), the buyer's man, the Duke touching heads through the bars. "Ten gold. For this one, ten." She lifts her face; his one moment of self-knowledge: "Lady Wren." / "You said I should come and see them, Your Grace. So I came." She puts the lantern out. Fane and the buyer down; **she kills the buyer's man** by reflex, sees him by candlelight ("I'd never killed one with these hands"). Wren sees in the dark ("It wasn't dark to me") and forces her pen door. Rook walks out past the Duke; he sees her eyes; then his kind-man voice: "Lady Wren. Let us be sensible. Think of your sister. Think of your father's roof." She kicks him into the pen, rolls Fane and the buyer in after him, still breathing, and drops a peg from the next pen into the hasp; he kneels at the bars and doesn't call again. **The ledger by candlelight**, scanned standing, like a dispatch, with the children crying and Rook at her elbow: the seal, *black trials, per W.*, the cathedral boy, Rook's line, "Four silver, for her keep." She takes it. The convoy west, Nib driving the buyer's carriage, Rook asleep against her on the box. **Rusk on the road before dawn** ("He didn't look at the sky"): he went to Quill first, and Quill told him everything, including that going in before the Duke came would waste it, so he waited at the end of the thorn woods and held the horses; "Nobody takes you, my lady. Not unless you let them." / "You could have told me. I'd have gone to the reeve." / "And the reeve would have gone to the Duke." No lie spent. "Is she here?" / "Yes." He doesn't sing. **Quill's back door at dawn:** Nib holds out a copper and two buttons, "Your change." Quill doesn't count it. The ledger goes under his floor.
+12. **The Soldier.** *(Written, 2026-11-10: the aftermath chapter, split from ch 11.)* Quill feeds the thirty-four himself; by the end of the week Quill has heard that Merrow's people found him at first light in his own pen with his steward and buyer, Fane sent to Wendle, and the Church's man from the inn took the Duke away in a closed carriage; Quill writes them all down in an honest ledger and sends them out (the ridge children home with a carter and the word about the kind man in grey; the town strays to farms and towns, never a Church house), a silver a child from her purse, the first time he doesn't cheat her. **Rook on the back step:** "Are you taking me?" / "Not yet." / "I'm coming back." She turns her face to the wall. Home on the grey: "It's true with a hole in it." **Isolde at the nursery window all night in her good green gown (the moss-green, the one she wore to the Hall of the Dawn); the first thing she sees is the hair**; her hand comes up and stops; "Heat water"; the gown creased in straight lines from her fists. From the third stair: Rusk's story ("Merrow's men… I found her on the east road"); Edric, who sat up all night with the strongbox counted: "I was waiting for a letter. There's always a letter." Then, never saying *thief* (Bennet, 2026-11-10): "The first drakes you brought me, not one of them had a heart in it. And then, after I'd spoken to you, they did. I told you I didn't want to know where the others had gone. Should I have asked?" / "No, my lord." / "Then I won't. Whatever you are, you brought her home. Thank you, Tobin." **Edric burns the settlement and the petition: "There will be no wedding."** He never asks, and never says the Duke's name again; Maribel's hands shake. Maribel's candle: "I don't want to know. I just want you to come back." / "You look like a boy." The Duke "taken ill"; Fane gone; **a Church clerk asks Rusk about a book**: "I said I'd picked up a girl." / "Frost by morning" in the first week of spring. Hob: the ghost of the east road, "a soldier, with no hair". The Vales get an offer through Quill and go south before the summer. **The Fenns at Cobb's Ford:** Rusk at the bottom of the lane ("Go on. I'll be here."), the applewood fox ("Foxes are clever. They always get out."), "You came back." / "Are you coming back?" / "Yes." She doesn't turn to the wall. "The next time I came, she was waiting at the gate."
+13. **Ashfall.** Vharoth's first attack: the war begins, a year early in places, because the world is
     already different. News comes that the Iron Company is cut off at the place where, in the old
     life, Captain Gage died. Ashgrove is on the dragon's path too, and so is Ember Cross, where Cassian's parents died in
     the old life. She has already got the Vales out, weeks earlier, through her fence, and they never
@@ -155,9 +91,9 @@ Arc 1 is chapters 1–13 of Season 1 (see `ending-and-arcs.md`). Chapters 1–10
     and leaves Rusk to hold the estate. She reaches the Iron Company and saves Gage, a grizzled
     sellsword who has no idea who she is. **At home:** while she's "lost in the evacuation", Isolde goes
     out into the ash herself, in her good gown, the only time anyone sees her run. She finds nothing.
-13. **The Gate.** She rides home through the ash and finds the Ashgrove gate held, and Rusk dead in
+14. **The Gate.** She rides home through the ash and finds the Ashgrove gate held, and Rusk dead in
     it. The house survived because he stayed. She buries her teacher and gives his salute over the grave,
-    properly this time. The next morning Isolde comes in with the black ribbon, as she always has, and there's nothing to braid: Wren's hair is still short from ch 11. She stands there with the ribbon in her hands, and her hands shake. Gage's company moves on,
+    properly this time. The next morning Isolde comes in with the black ribbon, as she always has, and there's nothing to braid: Wren's hair is still short from ch 10. She stands there with the ribbon in her hands, and her hands shake. Gage's company moves on,
     and he tells her that if she ever wants work, she knows where to find them. Wren stops chasing
     Cassian's ghosts and starts choosing as Wren. *Arc 1 ends; Arc 2 opens with her joining the Iron
     Company in disguise.*

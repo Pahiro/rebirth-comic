@@ -217,8 +217,8 @@ LoRA matters. Later chapters could be leaner, at 40–60 panels like most webtoo
 
 | Season | Arc | Chapters | Wren's age | Core | Elder |
 |---|---|---|---|---|---|
-| **1** | 1. Ninth Grade | 1–13 | 0–15 | Rebirth, the bargain, the first drake, the trials, Merrow's charity and **finding Rook (4)**, Rusk's death. | Vharoth wakes |
-| | 2. The Iron Company | 13–28 | 15–17 | Mercenary in disguise in the war's first campaigns. Gage and the brothers who don't know her. Rook (4–6) is hidden with a foster family; Wren visits as "the soldier", with a carved animal each time. Brenna forges her sword. Her first true dragon. **Old Tam dies, ten years early, because she saved Gage.** Ends on **Rook's Kindling Rite** (6), Wren holding her hand at the stone; the priest records a Ninth Grade, pale-eyed child, and the Church now knows where she is. | — |
+| **1** | 1. Ninth Grade | 1–14 | 0–15 | Rebirth, the bargain, the first drake, the trials, Merrow's charity and **finding Rook (4)**, Rusk's death. | Vharoth wakes |
+| | 2. The Iron Company | 15–28 | 15–17 | Mercenary in disguise in the war's first campaigns. Gage and the brothers who don't know her. Rook (4–6) is hidden with a foster family; Wren visits as "the soldier", with a carved animal each time. Brenna forges her sword. Her first true dragon. **Old Tam dies, ten years early, because she saved Gage.** Ends on **Rook's Kindling Rite** (6), Wren holding her hand at the stone; the priest records a Ninth Grade, pale-eyed child, and the Church now knows where she is. | — |
 | | 3. The Marriage Market | 29–42 | 17–18 | Ashgrove's debts; Baron Voss. She fixes the finances with future knowledge, catches Voss in the act, and is **cast out**. Her enemies come asking at the Fenns' door; Marta: "Take her." She takes Rook (7), who has already packed, and **founds her own company, the Ninth.** The Fenns live. *Season 1 ends.* | — |
 | **2** | 4. The Drowned Queen | 43–58 | 18–19 | The Saltreach sea war and the Church hatchery. **Rook is lost at sea** (see below). Sarneth dies in Wren's grief. | **Sarneth** (battle) |
 | | 5. The Living Mountain | 59–74 | 19–21 | The tribal war. Halden's village order; **Joren is branded** and drifts into the Ninth. Rook (8–10) takes up the spear. | **Ostrakar** (willing) |
@@ -334,7 +334,7 @@ Kindling Rite "as a sum that wouldn't come out right".
 ### Arc 1 (to 15): sneaking out
 - Night drills with Rusk, night drake hunts, a day "out riding". Absences of hours, or a night at
   most. Rusk and Maribel cover for her.
-- **Ashfall (ch 12–13):** the attack throws the region into chaos. The household flees to the
+- **Ashfall (ch 13–14):** the attack throws the region into chaos. The household flees to the
   keep, and in the confusion she is "lost in the evacuation" for three days. Maribel swears she
   saw her sheltering at the chapel. She comes back filthy and silent, and everyone believes she
   hid. Rusk is dead, so the lie never has to hold up for long.
@@ -505,7 +505,7 @@ It has to be Edric's only choice, and it's secretly the one way he can save her 
   letters were the only home he had left, and he always answered too late. The last one arrived
   the winter before the Throat, and he never answered it at all. In chapter 2 she was in the crowd
   at the Sun Altar, or she wasn't. He never found out, and neither do we.
-- **The new timeline (ch 11; not yet in ch 10).** Wren knows the date. Before the Ashfall, she gets the Vales out
+- **The new timeline (ch 12: through Quill, a stranger's offer, and they go south before the summer).** Wren knows the date. Before the Ashfall, she gets the Vales out
   without them ever knowing why: a stranger's generous offer for the smithy's stock and a contract
   in a town to the south, arranged through her fence. They take it grumbling. The smithy burns
   empty. They'll never know who saved them, and it's the first time a Cassian ghost is saved

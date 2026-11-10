@@ -24,7 +24,7 @@ repeating it: this time it's one of the people she was trying to save.
 
 | Name | Role | Stage | Old life | This life |
 |---|---|---|---|---|
-| **Captain Brannoc Gage** | Founder and captain. Gruff, patient, a pipe he never lights. Calls everyone "lad", including Wren. | Tempered | Died in the war's first year; Cassian's mentor | Saved in ch 11. Works out "Ash" within a month and says nothing. When she's disowned, he stays with his company but sends Dagny and the twins with her. **Arc 9:** he brings the Iron Company to the rescue: "We knew where to find you." Lives to Rook's wedding, old and grey; he's the one who walks her to Joren. |
+| **Captain Brannoc Gage** | Founder and captain. Gruff, patient, a pipe he never lights. Calls everyone "lad", including Wren. | Tempered | Died in the war's first year; Cassian's mentor | Saved in ch 13. Works out "Ash" within a month and says nothing. When she's disowned, he stays with his company but sends Dagny and the twins with her. **Arc 9:** he brings the Iron Company to the rescue: "We knew where to find you." Lives to Rook's wedding, old and grey; he's the one who walks her to Joren. |
 | **Dagny** | Axewoman, loud, red braids | Tempered | Died at the Throat | See `ending-and-arcs.md`: the Ninth's sergeant, dies at the Sun Altar. |
 | **Old Tam** | The oldest sellsword, cook and storyteller; knows a song for everything and remembers none of the words | Channelled | Died at the Throat | **Dies in arc 2**, ten years early, because of Wren's change (above). His pot and ladle go with the Ninth; Joren ends up at that cook-fire in arc 5. |
 | **Bram and Corin Hessel** | Twin crossbowmen and sappers. Finish each other's insults; nobody can tell them apart except by which one is lying. | Channelled | Both died at the Throat | Follow Wren into the Ninth. **Corin dies in Morvaine's plague city (arc 7)**; Joren carries him out of the sick-house too late. Bram, alone for the first time, stays. |
@@ -35,7 +35,7 @@ repeating it: this time it's one of the people she was trying to save.
 | Name | Joins | Who | Why they matter |
 |---|---|---|---|
 | Wren, Rook, Dagny, Bram and Corin Hessel | arc 3 | Founders | — |
-| **Quill** (placeholder) | arc 3 (known since arc 1) | The market-town fence from Wren's information network (ch 6). Sharp, greedy, more loyal than he'll admit. | Quartermaster and spymaster. He arranges the Vales' rescue (ch 10–11) and the Ashgrove money (arc 3), so he's how the family's truth is proven in arc 10. |
+| **Quill** (placeholder) | arc 3 (known since arc 1) | The market-town fence from Wren's information network (ch 6). Sharp, greedy, more loyal than he'll admit. **No wife or family** (Bennet, 2026-11-10). He runs street children as informants; **Nib** (12) is one of his runners, not his son: Quill gave him the name and cares more than he shows. On the counter from Wren's first visit (ch 6, aged about 7), Quill's runner to the Ashgrove kitchen door; out on an errand when she asks after him, then gone (ch 10, never on the page); freed (ch 11). | Quartermaster and spymaster. He arranges the Vales' rescue (ch 12), hides Merrow's ledger under his floor beside his own (ch 11), and sends the freed children home (ch 12) and the Ashgrove money (arc 3), so he's how the family's truth is proven in arc 10. |
 | **Wick** (placeholder) | arc 4 | One of the children freed from Merrow's cages alongside Rook (ch 11). Possibly the pale-eyed loft baby from ch 7, now about 5; Wren never recognises him (Bennet, 2026-11-10: he was too ordinary to know again). Finds Wren at 12 and won't leave. | A runner and scout, and Rook's age-mate and friend. The living proof that the first honeypot mattered. |
 | **Kesh** (placeholder) | arc 5 | A tribal girl from the village Halden ordered burned. She was led out in the dark and never saw her rescuer's face. | **She's the survivor who tells Wren Joren's story in arc 7**, when she recognises his voice in the sick-house. |
 | **Joren** | arc 5 | The branded "coward", secretly Pell | See `ending-and-arcs.md` |
@@ -63,14 +63,15 @@ The Ninth stays small, about thirty at its largest. It's a family the world wrot
   fails Wren. Her arc is the day she stops using form as armour and uses it as a weapon: her name and
   rank as the Lady of Ashgrove are the one sword she has.
   1. **Arc 1, the armour tightens (ch 8–13).** As Wren grows, she drills the forms harder: a Ninth Grade
-     daughter needs perfect manners to survive at court. **The Ashfall (ch 12–13):** while Wren is "lost in
+     daughter needs perfect manners to survive at court. **The Ashfall (ch 13–14):** while Wren is "lost in
      the evacuation" for three days, Isolde goes out into the ash herself, in her good gown, the only time
      anyone sees her run. She finds nothing. The morning after Wren comes back, she comes in with the
-     black ribbon and there's nothing to braid (the hair was cut in ch 11); she stands with the ribbon in
+     black ribbon and there's nothing to braid (the hair was cut in ch 10); she stands with the ribbon in
      her hands, and her hands shake (it mirrors Rusk's shaking hands at the stitching, ch 6; Wren notices
-     both). **Ch 11, the armour holds:** when Wren goes missing in Wendle, Isolde sends Rusk and sits at
-     the window all night in her good gown without moving; the first thing she sees when Wren is carried
-     in is the hacked-off hair.
+     both). **Ch 12, the armour holds:** when Wren goes missing in Wendle, Isolde sends Rusk and sits at
+     the nursery window all night in her good green gown without moving; the first thing she sees when Wren
+     is brought home is the hacked-off hair. Her hand comes up towards it and stops; "Heat water"; the gown
+     is creased in straight lines where she held it in her fists all night.
   2. **Arc 3, the armour fails.** She fights the Voss match the only way she knows: proper channels,
      private pleas to Edric, hunting for any other match. She loses. Then the disowning bind (begs in
      private, silent in public; see `ending-and-arcs.md`). **The ribbon:** the night Wren leaves, Isolde's
@@ -99,7 +100,7 @@ The Ninth stays small, about thirty at its largest. It's a family the world wrot
   Altar, and it would cost the arc 10 braid.
 
 ### Maribel Ashgrove
-- **Arcs 1–2:** she covers for Wren. Her betrothal to Merrow collapses in ch 11. In ch 10 she holds Wren's hand under the carriage rug all the way home from the Refuge, smiling out of the window, and puts her cold feet on Wren's shins again.
+- **Arcs 1–2:** she covers for Wren. Her betrothal to Merrow collapses in ch 12, when Edric burns the settlement; her hands shake. In ch 10 she tells Wren "He touched my hair", the way he touches the orphans' heads, finds Wren's wrist in the dark and puts her cold feet on Wren's shins again, the night before Wren goes; in ch 12 she lights the candle and looks at all of her ("I just want you to come back").
 - **Arc 3: her own choice.** She marries **Tomas Reyne** (placeholder), a merchant's son with honest
   money and no title. It's a scandal Edric tolerates because the house needs the money. It's the first
   thing Maribel ever chooses for herself, and Wren is the one who tells her to.
@@ -130,18 +131,16 @@ See `ending-and-arcs.md` (the son he wanted) and `antagonists.md` (Roderic).
   what she is. "If your father knew, he'd lock you up. If the Church knew, they'd do worse."
 - **The ritual:** the salute that starts every lesson (see `pacing-review.md`).
 - **He needs one funny scene:** the first lesson that goes wrong for him (ch 4) is the obvious place.
-- **Ch 11, the credit (Bennet, 2026-11-10):** he works out that she let herself be taken, rides to the
-  Refuge, and arrives at the end. He's furious with her, and then takes the credit for rescuing her, because
+- **Ch 11–12, the credit (Bennet, 2026-11-10):** in ch 10 he suspects nothing; she doesn't tell him, and he's grooming the grey when she comes home from Quill's (the tack-room scene was cut, Bennet 2026-11-10). Rusk and Quill have known each other for years, through her scales (Bennet, 2026-11-10), so when she vanishes (Nurse comes home at dark without her, and Edric sends Rusk to find her) Rusk goes to Quill first, and Quill, who has waited for him since dark, breaks his promise and tells him everything: he trusts Rusk with her, and since he has never asked how she gets the scales, he thinks she is a little lady about to get her throat cut and wants somebody at her back. He also tells him that going in before the Duke came would waste it; Rusk waits on the east road and holds the horses. In ch 11 he finds her cloak at Quill's, works out that she let herself be taken, rides east, and meets the convoy on the road before dawn. He's furious with her, and then takes the credit for rescuing her, because
   it's the only story that hides her. The man Edric thought a thief brings his daughter home: some of the
   honour he gave up in ch 6 comes back, just before the gate. The Church and Merrow's people now know an
   Ashgrove knight has seen the barn.
 - **Stage:** Cored. He holds the gate on courage, not power.
 
 ### Rook's foster family (arcs 1–3)
-- **Decided (Bennet, 2026-11-10):** Rook is kept away from Ashgrove until Wren is stronger, and must grow into the Rook Cassian knew, not a manor servant. The hen woman option is dropped; the Fenns stand. It rhymes with the old life, where she was sold at 4 to a farming family as a field hand: this time a farm again, but chosen, paid for and loved. The waiting for "the soldier" is what builds her wound (being left behind). The farm must lie off Vharoth's path in ch 12.
+- **Decided (Bennet, 2026-11-10):** Rook is kept away from Ashgrove until Wren is stronger, and must grow into the Rook Cassian knew, not a manor servant. The hen woman option is dropped; the Fenns stand. It rhymes with the old life, where she was sold at 4 to a farming family as a field hand: this time a farm again, but chosen, paid for and loved. The waiting for "the soldier" is what builds her wound (being left behind). The farm (Cobb's Ford, in the hills) must lie off Vharoth's path in ch 13.
 - **Not the old life's family.** In the old timeline Rook was sold on at 4 from Merrow's charity to an unnamed borderfolk farming family as a field hand: bought labour, nothing known of how they treated her, presumably dead when their village burned when she was 9 (`ending-and-arcs.md`). She never told Cassian any of it, so Wren can't know who they were. The hen woman's bible note ("very likely" that family) is an old guess, not canon. The Fenns are this timeline only.
-- **The Fenns** (placeholder): Widow Marta Fenn and her teenage son on a hill farm, paid by "the
-  soldier". Marta is warm, practical and asks no questions.
+- **The Fenns** (placeholder): Widow Marta Fenn (broad, grey hair scraped back, sleeves rolled) and her son **Davy**, 15, frightened of "the soldier", on a hill farm at Cobb's Ford, paid every quarter through Quill (ch 12). Marta is warm, practical and asks no questions: "She watches the road."
 - **Arc 3: why she leaves (decided, Bennet, 2026-11-10). The Fenns live.** Rook's Kindling Rite at 6 (end of arc 2) grades her Ninth with pale eyes, and the village priest writes it down: the Church now knows of a Ninth Grade child on that farm, the kind it paid Merrow to collect, and it already suspects the Ashgrove house of holding Merrow's ledger. Holding her hand at the stone is the arc's tender peak and the moment Wren puts her in danger. In arc 3, when Wren brings Voss down (his man was the buyer in the barn) and is cast out, her enemies look into "the soldier" and the child she visits. Someone comes asking at the Fenns' door. Marta says "They came asking. Take her." Rook has already packed her own bag (her wound: she won't be left behind). Rook leaves *to keep the Fenns safe*.
   - A real goodbye and Rook's first lost home, but a door that still exists, not a grave. Deliberately unlike the old life, where her farm family died when the village burned. It feeds "a room with a door that locks from the inside".
   - Wren's lesson: hiding someone only works while nobody's looking; once she has enemies, everyone near Rook pays. That's why the Ninth must be a family that can defend itself.

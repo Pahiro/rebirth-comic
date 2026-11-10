@@ -770,8 +770,8 @@ panels:
     action: in the morning, three hunters lead a mule cart down a woodland track, a whole dead grey drake lashed across the cart, its chest unopened
     lighting: hazy morning light
     text:
-      - {type: narration, text: "I didn't stop. Some nights I left them for the hunters, and some nights I didn't.", at: [0.278, -0.105]}
-      - {type: narration, text: "I couldn't always have told you why.", at: [0.215, 0.729]}
+      - {type: narration, text: "I didn't stop. The ones in the Greywood, where the hunters would find them and my father would pay for them, I left whole.", at: [0.278, -0.105]}
+      - {type: narration, text: "The ones further out, over the ridge where nobody went looking, I mostly didn't.", at: [0.215, 0.729]}
       - {type: narration, text: "The ones I left went to the Church buyer in Wendle, and into the Church's elixirs. I tried not to think about that either.", at: [0.656, 1.087]}
   - id: p63
     frame: full
@@ -892,6 +892,25 @@ panels:
     text:
       - {type: narration, text: "The man I sold them to was called Quill. He kept a pawnshop in Wendle, an hour's ride west,"}
       - {type: narration, text: "in a narrow street behind the tannery where nobody went who didn't need to."}
+  - id: p86
+    frame: inset
+    location: quill_shop
+    characters:
+      - nib
+      - quill
+    props:
+      - button_tin
+    pose:
+      nib: sitting on the end of the counter, bare heels swinging, counting buttons into a small tin in his lap, grinning
+      quill: behind the counter, writing in his ledger, not looking up
+    blocking: the small boy sits on the left end of the counter, nearest the camera; the pawnbroker stands behind the counter on the right, head bent over his ledger
+    shot: medium shot from the shop door, at a small child's eye level
+    action: a skinny ginger-haired boy of about seven sits on the end of the long counter swinging his bare dirty heels, a little tin of buttons in his lap, and grins straight at the viewer with a gap where a front tooth should be; behind him the pawnbroker writes in his ledger without looking up
+    lighting: thin greenish light from the bow window
+    text:
+      - type: speech
+        speaker: quill
+        text: Nib. Out.
   - id: p73
     frame: full
     location: quill_shop
@@ -1030,7 +1049,30 @@ panels:
     lighting: thin window light
     text:
       - {type: speech, speaker: quill, text: "Come back any time, little miss.", to: [0.652, 0.107]}
-      - {type: narration, text: "I came back every month for two years. He cheated me every time, a little, and I let him, a little."}
+  - id: p87
+    frame: wide
+    location: manor_kitchen
+    characters:
+      - nib
+      - wren
+    pose:
+      nib: standing on the outside step of the kitchen door, holding up a tiny folded scrap of paper
+      wren: inside the doorway, back to the camera, reaching out a hand for the paper, a heel of bread in her other hand
+    facing:
+      wren: back
+    blocking: the camera is inside the kitchen looking out through the low arched back door; the small boy stands on the step outside on the right; the little girl stands just inside the doorway on the left, her back to the camera
+    shot: medium shot through the open back door from inside the kitchen
+    action: through the open low arched back door of the manor kitchen, a skinny ginger-haired boy of about seven on the step outside holds up a scrap of paper folded very small; a little girl inside the doorway, seen from behind, reaches out to take it and holds out a heel of bread to him
+    lighting: cold early-morning light from the yard outside, the kitchen dim behind the camera
+    text:
+      - type: narration
+        text: Between market days, if there was something that wouldn't keep,
+      - type: narration
+        text: a small boy would turn up at the kitchen door at Ashgrove with a scrap of paper folded very small.
+      - type: narration
+        text: He never came to the front. He never once got a message wrong.
+      - type: narration
+        text: I came back every month for two years. He cheated me every time, a little, and I let him, a little.
   - id: p85
     frame: inset
     overlap: 0.15

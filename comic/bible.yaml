@@ -11,6 +11,7 @@ site:
   url: https://rebirth.vdgryp.co.za   # absolute links for link previews
   hero: 01-p23                      # panel behind the title
   epigraph: Not yet, little king.
+  prose: all                        # the prose section at /read/: all of source/ch-NN.md, or a list like [1, 2]
   blurb: >-
     Cassian Vale killed the dragon Vharoth, and the king he saved burned him for it. Now he is Wren
     Ashgrove, a lord's unwanted ninth-grade daughter, fifteen years before the war that killed
@@ -45,6 +46,10 @@ families:
   borderfolk:
     heritage: East Asian-looking, warm sun-browned light-brown skin   # story/geography.md; dragon-touched children among them are born pale
 
+  tanner:
+    heritage: northern European-looking, coarse ruddy skin, the hands and forearms stained brown from the tan pits   # derived; the Tanner's Row brothers
+  fenn:
+    heritage: northern European-looking, fair skin weathered ruddy by hill wind   # derived; Marta and Davy Fenn at Cobb's Ford
 characters:
   cassian:
     heritage: northern European-looking, fair skin weathered to a ruddy tan by years of sun and fire   # derived
@@ -408,6 +413,17 @@ characters:
     outfit:
       base: a rusty-black wool coat a size too big at the shoulders, worn over a faded mustard-yellow waistcoat with mismatched horn buttons, a grey linen shirt with ink-spotted cuffs, a narrow black neckcloth, dark-grey breeches, black shoes   # derived
       back: plain back of the rusty-black coat, a little shiny at the shoulders
+  nib:
+    aka: [boy, runner, small boy]   # names the blocking may use (autoplace matches tails to faces by them)
+    # Quill's street runner, not his son (Bennet, 2026-11-10). Added to ch 6 so he's known before he's taken (ch 10-11).
+    # About 7 in part 6; about 12 from part 10 (nib.age in the ledger). The gap in his teeth is his mark at both ages.
+    heritage: northern European-looking, pale freckled skin, grubby   # derived
+    age: about 7 years old, small and skinny for it   # derived
+    identity: "Nib, Quill's street runner: boy, a sharp-chinned grubby face with a spray of freckles across the nose, quick pale-blue eyes, a wide cheeky grin with one upper front tooth missing (his right, the viewer's left)"   # derived; the gap is in the prose
+    hair: a thatch of dirty ginger hair hacked short with a knife, sticking up at the crown   # derived; ginger so he reads apart from Hob (straw-blond)
+    outfit:
+      base: a man's grey linen shirt far too big for him, sleeves rolled to the elbows, belted at the waist with a length of knotted rope; patched brown wool breeches cut off below the knee; bare, dirty feet   # derived
+      back: plain back of the oversized grey shirt, the rope belt knotted at his left hip
   hen_woman:
     aka: [woman, older woman]
     family: borderfolk
@@ -507,6 +523,106 @@ characters:
 
 
 # How each kind of mana looks (story/mana-visuals.md). Panels use these ids in fx: [{power: ...}].
+
+  # ---- Chapter 10: The Charity (all derived unless the prose says otherwise) ----
+  master_fane:
+    aka: [thin man, man in black]
+    heritage: northern European-looking, pale indoor skin   # derived
+    identity: "Master Fane, Duke Merrow's steward: man, about 45, tall and thin, a long, careful, clean-shaven face with hollow cheeks, a narrow straight nose, thin lips held in a patient, practised smile, watchful pale-grey eyes; a smudge of black ink on the second finger of his right hand"   # "a long, careful face and ink on his second finger" (prose)
+    hair: thin, straight dark-brown hair, neatly cut and combed flat to his head, greying a little at the temples
+    outfit:   # "a thin man in black" (prose)
+      base: a long, plain, close-buttoned black wool coat to the knee with a high collar and a row of small black buttons, a plain white linen band at the throat, black breeches, black stockings, plain black shoes with steel buckles; no jewellery
+      back: plain back of the long black coat
+  refuge_children:
+    aka: [children, orphans]
+    sheet: false
+    heritage: mixed northern European-looking, fair to ruddy skin, a few darker   # derived
+    identity: "the children of Merrow's Refuge: about twenty boys and girls between about 4 and 12, thin, scrubbed clean, close-cropped hair, brown, blue and grey eyes, careful frightened faces; none with pale eyes"
+    outfit: identical clean, plain grey wool smocks to the knee, grey stockings, wooden clogs
+  barn_children:
+    aka: [children]
+    sheet: false
+    heritage: a mix of ridge borderfolk children with East Asian-looking features and ivory skin, and northern European-looking children with fair grubby skin   # derived: bought from the ridge villages and swept from Wendle
+    identity: "the children in the pens: small, thin, dirty children of about 3 to 10, asleep in heaps in the straw, some with roughly cropped hair"
+    outfit: dirty undyed sacking shifts and ragged hand-me-down wool, bare feet
+  sewing_woman:
+    aka: [sewing woman]
+    sheet: false
+    heritage: northern European-looking, fair skin   # derived
+    identity: "the sewing woman: woman, about 50, plump and short-sighted, a round, patient face"
+    hair: grey hair under a plain white linen cap
+    outfit: a plain brown wool dress with a white apron, a pincushion strapped to her left wrist
+  # ── Parts 10-12 (chapters 10-12, 2026-11-10) ──
+  tanner_elder:
+    family: tanner
+    aka: [brother, big man, tanner, elder brother]
+    identity: "the elder Tanner's Row brother: man, about 35, big and heavy-shouldered with thick tanner's arms, a broad flat face with a flat, broken nose, small pale eyes, a heavy jaw dark with stubble"   # derived
+    hair: dark-brown hair shaved close to the scalp
+    outfit:
+      base: a greasy, blackened leather tanner's apron over a filthy grey wool shirt with the sleeves shoved past the elbows, a shapeless brown wool coat hanging open over it, dark breeches, heavy wooden-soled boots
+      back: plain back of the shapeless brown wool coat, the apron strings knotted over it
+  tanner_younger:
+    family: tanner
+    aka: [brother, big man, younger brother]
+    identity: "the younger Tanner's Row brother: man, about 30, as big as his brother, with the same thick tanner's arms and the same flat, broken nose, a fleshier face, a loose grinning mouth with one eye-tooth missing, small pale eyes"   # derived
+    hair: lank, greasy dark-brown hair to the jaw, tucked behind the ears
+    outfit:
+      base: a long, greasy dun-coloured wool coat with deep pockets, a dirty linen shirt open at the neck, a leather belt with an empty knife sheath on the right hip, dark breeches, heavy wooden-soled boots
+      back: plain back of the long dun-coloured coat
+  cart_strays:
+    aka: [children, strays]
+    count: 4   # a group: the head count says "exactly N people" with all four included
+    heritage: northern European-looking, fair grubby skin
+    identity: "the other four strays in the cart: two thin boys of about 8 and 9 from the bridge, a girl of about 7 with a cough, and a tiny child of about 4 who won't stop crying; dirty faces, frightened eyes"
+    outfit: ragged hand-me-down wool in browns and greys, bare feet, their wrists tied in front of them with cord
+    sheet: false
+  refuge_porter:
+    aka: [porter, Fane's man]
+    heritage: northern European-looking, sallow skin
+    identity: "Fane's man: man, about 40, stocky and slow, a pockmarked, bored face"   # derived
+    hair: thinning sandy hair cropped short
+    outfit:
+      base: a plain grey wool coat buttoned to the throat, grey breeches, black boots, a knife on his belt
+      back: plain back of the grey wool coat
+    sheet: false
+  hooded_buyer:
+    aka: [hooded man, buyer, man in a hooded cloak]
+    heritage: northern European-looking, fair skin weathered by wind   # derived
+    identity: "the buyer: man, about 45, tall and heavy-set, his face kept in the shadow of his hood: a square jaw, a close-trimmed greying beard, a thin hard mouth; a heavy plain gold ring on the third finger of his left hand"   # derived; comes back in arc 3 (story/antagonists.md)
+    hair: hidden under the hood
+    outfit:
+      base: a long, heavy hooded riding cloak of charcoal-grey oiled wool, the deep hood drawn up and forward, held shut at the chest by his left hand; under it dark-brown leather riding clothes; tall black riding boots caked to the ankle in dark brick-red mud
+      back: plain back of the long charcoal-grey cloak, the hood up
+  buyers_man:
+    aka: [buyer's man, broad man]
+    heritage: northern European-looking, fair skin
+    identity: "the buyer's man: young man, about 22, broad and quiet, thick-necked, a plain square clean-shaven face, flat watchful brown eyes"   # derived; "younger than I'd thought"
+    hair: light-brown hair cropped short
+    outfit:
+      base: a plain dark-brown leather jerkin over a grey wool shirt, a long knife sheathed on his belt, dark breeches, black riding boots splashed with brick-red mud
+      back: plain back of the dark-brown leather jerkin
+  church_clerk:
+    aka: [clerk]
+    heritage: northern European-looking, pale indoor skin
+    identity: "a clerk of the Church: man, about 30, thin, a pale scrubbed polite face, a narrow thin-lipped smile, careful light-brown eyes"   # derived
+    hair: neat mouse-brown hair cut short round the head
+    outfit: a long plain grey wool cassock to the ankles with a white collar band, a small embroidered gold sunburst on the left breast, a grey travelling cloak, dusty black boots
+    sheet: false
+  marta_fenn:
+    family: fenn
+    aka: [widow, broad woman, woman]
+    identity: "Marta Fenn, a hill-farm widow at Cobb's Ford: woman, about 48, broad, strong and solid, a broad ruddy weathered face, small sharp grey eyes, a firm mouth that doesn't smile much"   # derived
+    hair: grey hair scraped straight back into a tight knot at the nape
+    outfit:
+      base: a faded brown wool work dress with the sleeves rolled to the elbow on thick forearms, a coarse sacking apron, heavy wooden clogs
+      back: plain back of the faded brown work dress, the apron strings tied in a knot
+  davy_fenn:
+    family: fenn
+    aka: [boy, lad, Davy]
+    identity: "Davy Fenn: boy, 15, tall and gangly, a long, shy, freckled face, big ears, wary hazel eyes"   # derived
+    hair: untidy mouse-brown hair
+    outfit: a patched brown smock over a linen shirt, brown breeches, muddy boots
+    sheet: false
 powers:
   human:
     look: pale, cool white light like moonlight on steel, with small white sparks
@@ -622,6 +738,8 @@ props:
       grip wound with worn dark-brown leather, a plain round iron pommel; no scabbard, no decoration
   kitchen_knife:
     description: a plain kitchen knife with a worn wooden handle and a 20 cm steel blade
+  button_tin:   # Nib's, on the end of Quill's counter (ch 6, 10); on the shelf with its lid on once he's gone (ch 10)
+    description: a small round dented tin box, about 10 cm across, its painted lid worn down to bare metal, full of odd buttons of brass, horn and bone
   whetstone:
     description: a small grey kitchen whetstone, a worn flat bar of stone
   drake_heart:
@@ -678,7 +796,7 @@ props:
       straight pointed rays of alternating length, a plain pin on the back; bright polished gold, no
       jewels, no writing
   forms_book:
-    description: a small, thin book bound in faded pink cloth, open to pages of fine line drawings of a young lady in a wide skirt holding a sword in different positions, no writing on the pages
+    description: a small, thin book bound in faded pink cloth; on its front cover a faded gilt line drawing of a young lady in a wide skirt holding a sword upright, no title or lettering; inside, pages of fine line drawings of the same young lady holding a sword in different positions, no writing on the pages
   isolde_fan:
     description: a plain folding fan of dark-green silk on dark wooden sticks, closed
   herald_scroll:
@@ -687,6 +805,62 @@ props:
     description: a small greasy cloth rag
 
 
+
+  # ── Chapter 10 ──
+  halden_letter:
+    description: a folded letter on fine white paper sealed with white wax pressed with a small gold-leafed sunburst
+  settlement_case:
+    description: a flat document case of polished dark-brown leather the size of a large book, closed with a strap, three large discs of pale-blue wax seals hanging from it on ribbons
+  ivory_silk:
+    description: a length of heavy, lustrous ivory silk, folded and draped, shining softly in firelight
+  almond_box:
+    description: a small round box of pale wood painted with a gilt sunburst on the lid, full of white sugared almonds
+  merrow_gifts:
+    description: a small book of hours bound in red leather with gilt clasps, a hunting knife with a pale horn handle in a brown leather sheath, and a little silver-backed hairbrush
+  silver_coin:
+    description: a single worn silver coin
+  barn_lock:
+    description: a new, heavy black iron padlock hanging on a new black iron hasp screwed into the old, grey, weathered oak of a barn door; the screws bright and new in the old wood
+  pens:
+    sheet: true
+    # the old stalls of the tithe barn, closed with bars: "too close for a hand" (prose)
+    description: >-
+      a row of old wooden stalls in a stone barn, each closed across the front with close-set upright
+      wooden bars from floor to head height, the gaps between the bars narrower than a child's hand; a
+      plain wooden bar door in each front held shut with an iron hasp and a wooden peg; each stall about
+      2 m wide and 3 m deep with a low plank partition between stalls, dirty trampled straw on the floor;
+      exactly eight stalls along each side of the barn. They are pens with wooden bars, never iron cages,
+      never chained
+  merrow_ledger:
+    sheet: true
+    description: >-
+      a large, heavy account ledger bound in dark-grey cloth with a black leather spine, lying open: clean
+      cream pages ruled in thin red lines into neat columns, filled with tiny, very neat dark-brown clerk's
+      handwriting too small to read, and at the end of some lines a small round blot of white sealing wax
+      pressed with a wheel of eight spokes
+  clerk_table:
+    description: a plain, scrubbed wooden clerk's table with a three-legged stool, a stone inkwell with a quill pen in it
+  grey_wagon:
+    description: a long farm wagon with a hooped cover of faded grey canvas laced down at the back, drawn by two brown mules, the driver a man in a plain grey coat and hat
+  closed_cart:
+    description: a closed box cart of dark, unpainted planks with a plank roof and no windows, the back a tailboard that lets down on chains and is held shut by an iron bar, a narrow driver's box at the front, drawn by two shaggy brown cart-horses   # bigger than first planned: it carries half the thirty-four home (ch 11)
+  # ── Parts 10-12 ──
+  brass_button:
+    description: a single round brass button off a soldier's coat, about 2 cm across, dulled with age, a plain raised rim and a shank on the back
+  cut_braid:
+    description: a long, thick plait of very dark brown hair, almost black, about 60 cm long, hacked off raggedly at one end, a narrow black silk ribbon still tied tight at the other end
+  buyers_carriage:
+    description: a closed travelling carriage painted plain black with no crest, four black-spoked wheels, a high driver's box at the front, a small window in each door, drawn by two black horses
+    sheet: true
+  applewood_fox:
+    description: "a small hand-carved wooden fox about 10 cm high, carved from pale golden applewood: sitting up on its haunches, ears pricked, its bushy tail curled round its front feet; plainly made, the knife cuts still showing, a little lopsided, unpainted"
+    sheet: true
+  fane_lantern:
+    description: a tall square tin lantern with four horn panes and a ring handle on top, a single candle inside, the tin dented and blackened at the top
+  candle_stub:
+    description: a short stub of tallow candle in a plain tin dish
+  edric_strongbox:
+    description: a small, old oak strongbox about 40 cm long bound with black iron straps, its heavy lid standing open, a big iron padlock hanging open from the hasp, a worn red velvet lining   # derived; the household's money, brought up to the study the night Wren vanished (ch 12)
 locations:
   throat_slope:
     setting: exterior
@@ -1174,6 +1348,112 @@ locations:
       with burning torches along the walls, and in the far wall a dark round-headed arch leading through to
       the stables
 
+
+  # ---- Chapter 10 ----
+  refuge_yard:
+    setting: exterior
+    sheet: true
+    description: >-
+      the yard of the Duke of Merrow's Refuge at Sallow Cross, an old farm under bare grey ridges: a new,
+      high, smooth whitewashed wall all round with a wooden gate and a small porter's lodge; a two-storey
+      old farmhouse freshly whitewashed, with new small-paned windows and five stone steps up to a black
+      front door; a little square wooden bell-tower on the farmhouse roof topped with a gilded sunburst;
+      a neat garden of clipped box hedges; behind a kitchen garden of turnip rows, a long, old, grey stone
+      tithe barn with a steep stone-slate roof, tall double doors of grey weathered oak, small high windows
+      with their shutters nailed shut, and a deep rutted cart track worn into the turf from a small back
+      gate in the wall to the barn doors
+    layout: >-
+      seen from the front gate, the farmhouse stands across the far side of the yard with its steps in
+      the middle and the bell-tower on its roof; the box garden lies in front of it; the kitchen garden
+      and the long barn are on the right, the barn running from the farmhouse back toward the rear wall;
+      the back gate is in the rear wall behind the barn, joined to the barn doors by the cart track;
+      exactly one barn, exactly one bell-tower
+  refuge_dormitory:
+    setting: interior
+    description: >-
+      a long, clean, bare dormitory with whitewashed walls and scrubbed floorboards: twenty narrow iron
+      beds in two straight rows, a folded grey blanket on each; a painted gilt sunburst on the end wall;
+      tall plain windows letting in grey winter light
+  refuge_kitchen:
+    setting: interior
+    description: >-
+      a scrubbed farmhouse kitchen with whitewashed walls: a big stone sink, copper pots on hooks, a long
+      plain table, a range with a low fire
+  tithe_barn:
+    setting: interior
+    sheet: true
+    description: >-
+      the inside of a long, old stone tithe barn at night: rough grey stone walls, huge dark oak roof
+      beams high overhead lost in darkness, a straight aisle of trodden earth and straw down the middle,
+      and on both sides a row of old stalls closed across the front with close-set wooden bars (the pens);
+      at the far end a plain wooden clerk's table with a stool, an inkwell and a stub of candle, under a
+      small high window whose shutters are nailed shut; the near end has the tall double doors
+    layout: >-
+      looking down the barn from the doors, the aisle runs straight away from the viewer to the clerk's
+      table at the far end; exactly eight barred pens line the left side of the aisle and exactly eight
+      the right; the table stands across the far end under the one nailed window; there is no other
+      window and no other door. Never mirrored
+  thorn_stand:
+    setting: exterior
+    description: >-
+      a stand of low, gnarled black thorn trees on open sheep country at night, a fallen log among them,
+      the rough grass grey under the stars, low bare ridges black against the sky behind; far off across
+      the fields, a faint pale line of a long white wall
+  wendle_market:
+    setting: exterior
+    sheet: true
+    description: >-
+      the crowded market square of a small, grimy market town in late winter: trodden muddy cobbles, rows
+      of stalls under patched canvas awnings selling cabbages, cloth, pots and live hens in wicker cages,
+      timber-framed houses leaning over the square, a stone market cross in the middle, a low stone
+      bridge over a brown river at one side with beggars sitting along its parapet
+    layout: >-
+      the market cross stands in the middle of the square; the bridge is at the left side; the tall brick
+      chimney of the tannery rises over the roofs on the right, where a narrow lane leads off the square
+  tanners_row:
+    setting: exterior
+    sheet: true
+    description: >-
+      a narrow, filthy back alley behind a tannery at dusk in winter: high blank walls of soot-stained
+      brick close on both sides, stained hides hung over the walls, a muddy gutter of brown water down the
+      middle over broken cobbles, a few low doorways, one smoky lantern on a bracket, and at the far end
+      the alley opens onto a small dark yard where a cart could stand
+    layout: >-
+      the alley runs straight away from the viewer to the small yard at the far end; the lantern bracket
+      is on the left wall halfway along; the gutter runs down the middle
+
+  # ── Parts 10-12 ──
+  manor_front:
+    setting: exterior
+    sheet: true
+    description: "the front of an old grey-stone manor house, a little neglected: a wide cobbled forecourt; a flight of five worn stone steps up to a heavy arched oak front door in the middle of the house front; ivy on the walls; a stone mounting block at the foot of the steps; a gravel drive coming in between two weathered stone gateposts; an archway through to the stables"
+    layout: "seen from the drive, the house front runs left to right across the frame; the five steps and the arched front door are in the middle; on the upper floor, up and to the left of the door, the tall narrow mullioned nursery window; the stone mounting block stands at the foot of the steps on the right; the gateposts and the drive are behind the camera; the stable archway is in the right-hand wing; exactly one front door"
+  east_road:
+    setting: exterior
+    sheet: true
+    description: "the east road out of Wendle: a rutted dirt road running long and straight through bare, rolling late-winter sheep country, low drystone walls and black thorn hedges on either side, a dark wood of thorn trees along one side, the long bare line of the ridges on the eastern horizon"
+    layout: "the road runs straight away from the viewer toward the ridges on the horizon; the thorn wood lies along the left-hand side of the road; open sheep fields on the right"
+  closed_cart_inside:
+    setting: interior
+    description: "the cramped dark inside of a closed box cart: rough unpainted plank walls and roof a child's height apart, a plank floor with a little dirty straw, no window, thin lines of light through the gaps between the planks, the shut back of the cart at one end"
+  quill_back_room:
+    setting: interior
+    sheet: true
+    description: "the cramped back room behind a pawnshop: a low smoke-darkened ceiling, a big open hearth with an iron pot hung over the fire, one long scarred trestle table with benches either side, shelves of stacked crockery and bundles, a straw pallet on the floor in the far corner, a back door of grey planks with an iron latch"
+    layout: "the hearth is in the left wall; the long table runs down the middle of the room from the hearth toward the camera; the back door is in the right wall; the straw pallet lies in the far right corner; the door through to the shop is behind the camera; exactly one back door"
+  quill_yard:
+    setting: exterior
+    sheet: true
+    description: "the small muddy cobbled yard behind a pawnshop: high soot-stained brick walls on three sides, wide wooden double gates onto the back lane, a pump and a stone trough, and the back of the narrow house with its grey plank back door at the top of one worn stone step"
+    layout: "seen from the gates, the back of the house fills the far side of the yard with the plank back door and its single stone step in the middle; the pump and trough stand against the right-hand wall; the gates are behind the camera"
+  dawn_house:
+    setting: exterior
+    description: "a house of the Church of the Dawn in the country outside Solmere: a high, plain whitewashed wall with a single shut gate of grey oak under a small carved gilded sunburst, the slate roofs of a quiet cloister beyond, bare poplars along the road"
+  fenn_farm:
+    setting: exterior
+    sheet: true
+    description: "a small, hard-worked hill farm at Cobb's Ford in late-winter grey: a steep grassy lane climbing from a single crooked thorn tree with a flat stone under it at the bottom of the hill to a low thatched stone farmhouse at the top; a long drystone wall about 1.2 m high along the top of the lane; a muddy yard with a slatted wooden hen-house and brown hens, a small stone barn behind the house, a dark bramble patch behind the barn; bare hills all round"
+    layout: "the lane runs straight up the hill away from the thorn tree at the bottom to the yard gate at the top; the drystone wall runs along the left-hand side of the top of the lane, beside the gate; the farmhouse stands at the top on the right, facing down the lane; the hen-house is in the yard on the left; the barn stands behind the farmhouse with the brambles behind it; exactly one thorn tree"
 prompt_state_keys: [time, weather]
 
 constraints:

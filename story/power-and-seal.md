@@ -58,7 +58,7 @@ open, draconic mana, and the hearts.
 | 8 | ch 5 | **Tempered** | The first drake heart | The Wyrmheart wakes; Vharoth opens one eye |
 | 9–13 | ch 6–7 | Tempered | Drake hearts at night, each worth less than the last | The soldier's mask; Maribel sees it, and then sees it crack |
 | 14 | ch 9, the trials | Tempered, **shows as high Cored** | — | The top youths are Cored, so she wins by a fraction: one mark, a silk cut with an edge too faint in the noon sun to show its colour, and a stone that only flickers grey (ch 9) |
-| 15 | ch 11, the Ashfall | **Radiant** | She breaks through riding to Gage, too early and by force | Her channels bleed for weeks; she hides it at Rusk's funeral |
+| 15 | ch 13, the Ashfall | **Radiant** | She breaks through riding to Gage, too early and by force | Her channels bleed for weeks; she hides it at Rusk's funeral |
 | 15–17 | arc 2 | Radiant | Her first true dragon's heart, at the end of the arc | As "Ash" she fights at Tempered so no one asks questions |
 | 18–19 | arc 4 | **Sovereign** + sea | Sarneth's heart forces the breakthrough in the middle of her grief | She can't hold the dominion yet, so the seas go still for a season |
 | 19–22 | arcs 5–6 | Sovereign + nature, shadow | Ostrakar's and Hesk's hearts, given | The seas come back as she grows into them: the first proof that she is holding them |
@@ -71,6 +71,20 @@ open, draconic mana, and the hearts.
 must look Cored or less. A true dragon still nearly kills her. A Sovereign (the King's Champion, the
 Lance-Commander) could still kill her outright, which is why being found out is the real danger.
 
+## What the hearts have given her body (by ch 11; Bennet, 2026-11-10)
+
+All of it is the body only, with nothing to see: no ember eyes, no light, so she can use it in front of
+people as long as nobody looks too closely. It grows with each stage.
+- **Sight in the dark.** Since the first heart (ch 5: the stars "had colours"); she has hunted drakes
+  by night for seven years. By ch 11 a crack of moonlight is enough to fight by: "It wasn't dark to
+  me." On the page it's a faint colourless silver-grey.
+- **Hearing** (ch 6: the cook two floors down, her father adding up under his breath).
+- **No cold** (ch 6), unless she lets herself feel it (ch 10, the slush).
+- **Strength** well past her size, and **speed and agility**: enough to force a pen door with one
+  shoulder and kick a duke twice her size off his feet (ch 11). Not enough to make her a giant: she
+  doesn't wrestle big men, she drops them.
+- **Healing**, fast, which she can hold down so the bruises stay (ch 11).
+
 ## Heart rules
 
 - **Drake hearts:** a small surge, worth less each time. They help a child climb; they mean little to
@@ -81,7 +95,11 @@ Lance-Commander) could still kill her outright, which is why being found out is 
   - **The first one she leaves:** she kneels with the knife, the shard turning like a dog that smells
     meat, and puts the knife away. She walks back to Rusk with empty hands. He looks at her hands, then
     the sky, and says something about the weather; this time she can't answer him.
-  - **She doesn't stop.** She leaves some and takes some, and can't always say why. Some nights she wins,
+  - **She doesn't stop, but she chooses where (Bennet, 2026-11-10).** Drakes killed in the Greywood, where
+    the hunters find them and Edric is paid, she leaves whole; drakes further out, over the ridge where
+    nobody goes looking, she mostly still takes (their scales go to Quill, which is why Quill never sees a
+    heart). So the hearts start arriving at Ashgrove after Edric's warning, and he takes it that Rusk heard
+    him. Some nights she wins,
     some she doesn't. The hunger rule below stands, and season 2's reveal to Rook (she never stopped)
     stays true.
   - **It thins the pattern.** Hunters start finding whole drakes, so "every one missing its heart"

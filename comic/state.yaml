@@ -604,6 +604,14 @@ events:
         back: plain back of the brown riding dress, the white nightdress hem showing below it
       wren.hair: "long, straight, very dark brown hair, almost black, with a blunt fringe; the rest plaited into one braid that is looped up and tied tight at the back of her head with a narrow bright cardinal-red silk ribbon, out of the way"
       wren.holding: kitchen_knife
+  - at: 6/p87    # Nib at the kitchen door, a morning between market days (added 2026-11-10; panel inserted after p84)
+    set:
+      time: early morning
+      weather: a cold, damp grey morning
+      wren.outfit:
+        base: a high-necked dark slate-blue wool dress with long fitted sleeves and a knee-length full skirt, a small white linen collar, a pale grey linen pinafore apron over it, black wool stockings and black leather buckle shoes
+        back: plain back of the slate-blue dress, the pinafore tied in a neat bow at the small of her back
+      wren.hair: long, straight, very dark brown hair, almost black, with a blunt fringe; the rest plaited into one neat, tight braid that hangs down her back to between the shoulder blades, a small bow of narrow black ribbon tied at the top of the braid at the nape and another binding its end
   - at: 6/p72
     set:
       time: day
@@ -1118,3 +1126,362 @@ events:
         back: plain back of the cream nightdress
       maribel.hair: thick, wavy dark chestnut-brown hair grown long past her shoulders, tied back at the nape
         with a single dark-green ribbon
+  # ── Part 10 / chapter 10: The Charity ───────────────────────────────────────
+  - at: 10/p01
+    set:
+      time: midwinter day
+      weather: deep snow on the ground, a heavy grey sky
+      wren.outfit:
+        base: a long, plain, high-necked day gown of faded slate-blue wool reaching her ankles, made over from
+          her elder sister's old one, long fitted sleeves, a small white linen collar, a narrow black belt at
+          the waist, black leather shoes
+        back: plain back of the slate-blue gown, buttoned down the spine with small black buttons
+      maribel.outfit:
+        base: a long, plain dark-green wool day gown to the ankles, fitted to the waist, with long fitted sleeves,
+          a small cream linen collar, a narrow brown leather belt, plain brown leather shoes
+        back: plain back of the dark-green gown, laced closed with brown cord
+      wren.age: 'about 15 years old: slim and slight, still small for her age (she could pass for twelve in a
+        plain dress), her face a little longer and finer than at 14, a young lady''s figure only just beginning,
+        still a head shorter than her elder sister'
+      maribel.age: 'about 18 years old, a young woman about to be married: a head taller than her sister, slim
+        and graceful with a grown woman''s figure, a fine oval face that has lost all its childish roundness,
+        the freckles faded almost away, a composed, guarded, very still expression'
+      lady_isolde.hair: long dark chestnut-brown hair pinned up neatly at the back of the head, a few loose
+        strands at the temples, a streak of silver-grey at the left temple, wider than in the summer, and fine
+        threads of grey through the rest
+    note: '"I turned fifteen in the dead of winter" (prose). Maribel is 18 in her wedding year; Isolde has "a little more" grey than in the summer (p84).'
+  - at: 10/p04
+    set: {time: night}
+  - at: 10/p05
+    set: {time: winter day}
+  - at: 10/p07
+    set:
+      time: night
+      wren.outfit:
+        base: a plain long-sleeved white cotton nightdress to the ankles with a small frilled collar, bare feet
+        back: plain back of the white nightdress
+      maribel.outfit:
+        base: a plain long-sleeved cream linen nightdress to the ankles, bare feet
+        back: plain back of the cream nightdress
+  - at: 10/p11
+    set:
+      time: winter afternoon
+      weather: grey and raw, old snow turned to slush
+      wren.outfit:
+        base: a long, plain, high-necked day gown of faded slate-blue wool reaching her ankles with a small white
+          linen collar, under a hooded, ankle-length cloak of plain dark charcoal-grey wool fastened at the throat
+          with a plain round pewter clasp, black leather ankle boots
+        back: plain back of the charcoal-grey cloak, its hood hanging down behind
+      quill.hair: thin, straight dark hair gone half grey, more grey than dark at the temples, combed flat and
+        tied at the nape with a bit of string, a long white goose-quill pen tucked behind his right ear
+      nib.age: 'about 12 years old: gangly and all knees and elbows, grown tall and thin, a head taller than at
+        seven, his face longer and sharper, still a boy'
+    note: derived winter cloak for going out. Quill "had gone a little greyer" in five years; Nib is 12 now (five years on; derived, he is seen only in Quill's telling).
+  - at: 10/p37
+    set: {time: winter dusk}
+    note: Tanner's Row as Quill tells it.
+  - at: 10/p38
+    set: {time: winter afternoon}
+  - at: 10/p39
+    set: {time: night}
+    note: the cart on the east road, as Quill tells it.
+  - at: 10/p40
+    set: {time: winter afternoon}
+  - at: 10/p45
+    set: {time: winter dusk}
+    note: the alley and the cart she imagines.
+  - at: 10/p47
+    set: {time: winter afternoon}
+  - at: 10/p54
+    set: {time: 'winter afternoon, the light going'}
+    note: home at Ashgrove; Rusk in the stables, told nothing.
+  - at: 10/p55
+    set:
+      time: a Thursday at the end of the winter, afternoon
+      weather: a thaw, thin sunshine, the snow melting into slush and brown grass
+      wren.outfit:
+        base: a long, plain, high-necked day gown of faded slate-blue wool reaching her ankles, made over from
+          her elder sister's old one, long fitted sleeves, a small white linen collar, a narrow black belt at
+          the waist, black leather shoes
+        back: plain back of the slate-blue gown, buttoned down the spine with small black buttons
+    note: Quill's word, "Tomorrow"; the Duke comes the same evening.
+  - at: 10/p56
+    set: {time: 'evening, the sun going down'}
+    note: The Duke's visit, "that same evening", on his way to business in Wendle.
+  - at: 10/p65
+    set: {time: evening}
+  - at: 10/p71
+    set: {time: night}
+    note: '"At the carriage door, under the torches".'
+  - at: 10/p75
+    set:
+      time: night
+      weather: clear and cold, stars
+      wren.outfit:
+        base: a plain long-sleeved white cotton nightdress to the ankles with a small frilled collar, bare feet
+        back: plain back of the white nightdress
+      maribel.outfit:
+        base: a plain long-sleeved cream linen nightdress to the ankles, bare feet
+        back: plain back of the cream nightdress
+  - at: 10/p83
+    set:
+      time: dusk, tomorrow, as Wren imagines it
+      weather: grey and raw, old slush in the lanes
+      nurse.identity: 'the nurse: woman, about 45, plump and soft, a broad freckled face lined and tired now,
+        kind worried pale-blue eyes, a wide mouth'
+      nurse.hair: frizzy ginger hair faded and threaded with grey, pinned up under a white linen cap
+    note: 'Nurse waiting on the market cross (imagined, the night before). Nurse "was old, and her feet hurt", about 45 now, fifteen years after the birth.'
+  - at: 10/p84
+    set: {time: night, weather: clear and cold, stars}
+  - at: 10/p86
+    set:
+      time: day, in the old life
+      weather: grey ash drifting down from a dark sky
+    note: Cassian's war, remembered (never on the page before, so it is drawn, not a memory panel).
+  - at: 10/p87
+    set:
+      time: night
+      weather: clear and cold, stars
+  - at: 10/p90
+    set:
+      time: early morning, the Friday
+      weather: grey and raw, old slush in the lanes
+      wren.outfit:
+        base: a long, plain, high-necked day gown of faded slate-blue wool reaching her ankles, made over from
+          her elder sister's old one, long fitted sleeves, a small white linen collar, a narrow black belt at
+          the waist, black leather shoes
+        back: plain back of the slate-blue gown, buttoned down the spine with small black buttons
+  - at: 10/p95
+    set:
+      time: Friday, market day, early afternoon
+      wren.outfit:
+        base: her plainest dress, an old, faded dun-brown wool dress with a high round neck and no collar, long
+          sleeves a little short at the wrist, a skirt to mid-calf, a darn at one elbow; over it a hooded,
+          ankle-length cloak of plain dark charcoal-grey wool fastened at the throat with a plain round pewter
+          clasp; black wool stockings, black leather ankle boots
+        back: plain back of the charcoal-grey cloak, its hood hanging down behind
+    note: '"I''d worn my plainest dress under my cloak" (prose); the dress is derived.'
+  - at: 10/p99
+    set:
+      wren.outfit:
+        base: her plainest dress, an old, faded dun-brown wool dress with a high round neck and no collar, long
+          sleeves a little short at the wrist, a skirt to mid-calf, a darn at one elbow; no cloak, no stockings,
+          bare feet
+        back: plain back of the faded dun-brown dress, buttoned at the neck with two horn buttons
+      wren.injury: soot rubbed into her face, her neck and the backs of her hands, grimy as a street child
+    note: Quill takes her cloak, shoes and stockings and gives her the soot.
+  - at: 10/p101
+    set: {time: late afternoon, the light going}
+  - at: 10/p102
+    set: {time: dusk}
+  - at: 10/p103
+    set: {time: 'dusk, the lamps just lit'}
+  - at: 10/p109
+    set:
+      wren.outfit:
+        base: her plainest dress, an old, faded dun-brown wool dress with a high round neck, long sleeves a
+          little short at the wrist, a skirt to mid-calf, now torn open at the left shoulder seam and soaked
+          and filthy with brown slush; bare feet
+        back: back of the same torn, muddied brown dress
+      wren.injury: soot and slush on her face, neck and hands; her lower lip split and bleeding down her chin;
+        her left eye swollen half shut and darkening purple; bruises on her left cheekbone and jaw
+    note: '"I felt my lip split against my teeth ... the split lip and the swollen eye" (prose).'
+  - at: 10/p111
+    set:
+      tanner_younger.holding: kitchen_knife
+  - at: 10/p113
+    set:
+      tanner_younger.holding: cut_braid
+      wren.hair: very dark brown hair, almost black, hacked off short and ragged at the nape with a blunt knife,
+        uneven, the blunt fringe left; the long braid gone
+      wren.injury: soot and slush on her face, neck and hands; her lower lip split and bleeding down her chin;
+        her left eye swollen half shut and darkening purple; bruises on her left cheekbone and jaw; a shallow
+        knife cut in her scalp behind her right ear, bleeding into the cropped hair
+    note: '"Hair sells" ... "the cut on my scalp where the knife had slipped" (prose).'
+  - at: 10/p114
+    set:
+      tanner_younger.holding: ''
+  # ── Part 11 / chapter 11: Caught in the Act ─────────────────────────────────
+  - at: 11/p01
+    set: {time: full dark}
+  - at: 11/p04
+    set: {time: night}
+  - at: 11/p12
+    set:
+      nib.injury: filthy from a fortnight in the straw, hollow-eyed and pinched, a yellowing bruise on his left
+        cheekbone
+    note: derived; Nib has been in the barn since "the Tuesday before last".
+  - at: 11/p17
+    set:
+      time: the middle of the night
+      rook.identity: 'Rook: girl, 4 years old, tiny and starved thin, far smaller than a healthy four-year-old,
+        a small sharp face that is mostly eyes, hollow cheeks, a small pointed chin, striking pale silver-grey
+        eyes with no colour in the irises, the colour of new ice'
+      rook.hair: black hair hacked off short and ragged close to the head with something blunt, uneven tufts and
+        a ragged short fringe
+      rook.outfit:
+        base: a filthy, shapeless shift of undyed sacking to her shins, far too big, bare thin arms, bare feet
+        back: plain back of the sacking shift
+      rook.injury: a half-healed cut through her right eyebrow, the scab still dark; grime on her face and arms
+      rook.holding: ''
+    note: '"This one was four and starving ... the eyes were the colour of new ice. Her black hair had been cropped short with something blunt ... a cut through her right eyebrow. Half healed" (prose).'
+  - at: 11/p19
+    set: {time: 'the middle of the night, the moon come round'}
+  - at: 11/p31
+    set: {time: a little after midnight}
+  - at: 11/p74
+    set: {time: deep night}
+  - at: 11/p77
+    set:
+      rook.outfit:
+        base: the filthy sacking shift to her shins, and a big rough grey wool blanket wrapped round her
+          shoulders, far too big, dragging on the boards behind her; bare feet
+        back: the rough grey blanket wrapped round her, dragging behind
+    note: '"with a blanket round her shoulders that dragged on the boards" (prose).'
+  - at: 11/p79
+    set:
+      wren.injury: soot and dried blood on her face, neck and hands; the split lip scabbed over, dried blood
+        down her chin; the left eye still bruised purple but open now; bruises on her left cheekbone and jaw;
+        a scabbed knife cut in her scalp behind her right ear
+    note: '"I let my body mend a little ... enough to open the eye, not so much that anyone at home would wonder" (prose).'
+  - at: 11/p80
+    set:
+      time: an hour before dawn
+      rusk.outfit:
+        base: a big, heavy old brown wool riding coat to the knee with deep pockets and a wide collar turned up,
+          over his scuffed dark-brown leather jerkin and undyed linen shirt, faded dark-blue wool breeches, old
+          tall brown riding boots
+        back: plain back of the heavy brown riding coat, a long vent
+    note: derived riding coat for the night ride; Wren goes home in it (part 12).
+  - at: 11/p90
+    set: {time: the first grey before dawn}
+  - at: 11/p94
+    set: {time: 'early morning, just after dawn'}
+  # ── Part 12 / chapter 12: The Soldier ───────────────────────────────────────
+  - at: 12/p01
+    set:
+      time: early morning
+      weather: grey and mild, the first days of spring
+  - at: 12/p22
+    set:
+      time: late morning
+      rusk.outfit: ''
+      wren.outfit:
+        base: Master Rusk's big, heavy old brown wool riding coat to the knee on him and to her ankles on her,
+          the sleeves turned back twice, the wide collar up round her neck, over the torn and filthy dun-brown
+          dress; bare feet
+        back: plain back of the huge brown riding coat, the long vent, the hem near the ground
+    note: '"sitting in front of him in his coat" (prose).'
+  - at: 12/p25
+    set: {time: a little after noon}
+  - at: 12/p27
+    set:
+      lady_isolde.outfit:
+        base: a long, high-waisted gown of dark moss-green wool with long fitted sleeves and a square neckline
+          edged in plain cream lace, a narrow dark-brown leather belt, a small silver locket on a fine chain,
+          plain dark-brown leather shoes; the whole front of the skirt crushed into straight, hard creases from
+          the waist to the hem, as if gripped in both fists all night
+        back: plain back of the moss-green gown, laced closed down the spine with dark-green cord
+    note: '"her good gown, the green one, the one she''d worn to the Hall of the Dawn ... creased all the way down, in straight hard lines" (prose).'
+  - at: 12/p35
+    set: {time: afternoon}
+  - at: 12/p45
+    set:
+      time: evening
+      lady_isolde.outfit: ''
+      wren.outfit:
+        base: a long, plain, high-necked day gown of faded slate-blue wool reaching her ankles, made over from
+          her elder sister's old one, long fitted sleeves, a small white linen collar, a narrow black belt at
+          the waist, black leather shoes
+        back: plain back of the slate-blue gown, buttoned down the spine with small black buttons
+      wren.hair: very dark brown hair, almost black, hacked off short and ragged at the nape, mostly hidden
+        under a plain flat dark-grey wool cap pulled down to her ears, the blunt fringe showing
+      wren.injury: her face washed clean; the bruises on her left cheekbone and jaw and round her left eye
+        fading, yellow at the edges; the lower lip healing, a dark scab at the split; a scabbed cut in her
+        scalp behind her right ear
+      maribel.outfit:
+        base: a long, plain dark-green wool day gown to the ankles, fitted to the waist, with long fitted sleeves,
+          a small cream linen collar, a narrow brown leather belt, plain brown leather shoes
+        back: plain back of the dark-green gown, laced closed with brown cord
+    note: '"me in the doorway with a cap over what was left of my hair" (prose); "the bruises had gone yellow at the edges" that night.'
+  - at: 12/p52
+    set:
+      time: night
+      wren.outfit:
+        base: a plain long-sleeved white cotton nightdress to the ankles with a small frilled collar, bare feet
+        back: plain back of the white nightdress
+      wren.hair: very dark brown hair, almost black, hacked off short and ragged at the nape with a blunt knife,
+        uneven, the blunt fringe left; the long braid gone
+      maribel.outfit:
+        base: a plain long-sleeved cream linen nightdress to the ankles, bare feet
+        back: plain back of the cream nightdress
+  - at: 12/p59
+    set:
+      time: first light, the morning after the barn
+      weather: grey and raw
+    note: what Quill hears by the end of the week, told over the found Duke.
+  - at: 12/p60
+    set: {time: 'evening, the same day'}
+  - at: 12/p61
+    set:
+      time: a grey day, a week later
+  - at: 12/p62
+    set:
+      time: evening
+      maribel.outfit:
+        base: a long, plain dark-green wool day gown to the ankles, fitted to the waist, with long fitted sleeves,
+          a small cream linen collar, a narrow brown leather belt, plain brown leather shoes
+        back: plain back of the dark-green gown, laced closed with brown cord
+  - at: 12/p64
+    set:
+      time: midday, a Tuesday in the first week of spring
+      weather: clear, mild and blue, not a cloud
+      rusk.outfit:
+        base: 'his old good coat: a long, old-fashioned dark-green broadcloth coat to the knee, carefully brushed,
+          its cut thirty years out of date and worn shiny at the seams, a row of dull brass buttons, buttoned
+          to the throat, over a plain dark waistcoat, faded dark-blue wool breeches, old brown riding boots
+          polished as well as they will go'
+        front: a small gold sunburst brooch pinned over his heart on the left breast of the coat
+        back: plain back of the long dark-green coat, a single vent
+    note: '"his old good coat buttoned to the throat, the sunburst over his heart" (prose).'
+  - at: 12/p69
+    set:
+      time: day
+      weather: grey and mild
+      rusk.outfit: ''
+  - at: 12/p72
+    set:
+      kiln_lane.place: 'a narrow cobbled lane running downhill out of a small town, between low stone cottages,
+        to a village smithy at its bottom beside a shallow stream: a low stone forge with a thatched roof and a
+        tall soot-blackened stone chimney, an open front showing a cold forge and a black anvil, a wooden bench
+        by the door, a small muddy yard with chickens, a hand-cut wooden sign hanging over the door carved with
+        a hammer and a horseshoe; early spring, bare trees just budding, no autumn leaves'
+    note: the lane's description says autumn; the Vales leave in spring.
+  - at: 12/p73
+    set:
+      time: a mild grey morning, three weeks after the barn
+      kiln_lane.place: ''
+      wren.outfit:
+        base: the dark clothes she hunts in, close-fitting and plain, sized for her now - a dark-brown wool coat
+          to mid-thigh buttoned to the throat, a dark-grey linen shirt, dark-brown wool breeches, black leather
+          knee boots, a plain black leather belt with a short knife in a sheath on the right hip, a flat dark-grey
+          wool cap pulled low
+        back: plain back of the dark-brown coat, the flat grey cap
+      wren.hair: very dark brown hair, almost black, cropped short and ragged at the nape, a little evened out,
+        under the flat dark-grey cap, the blunt fringe showing
+      wren.injury: ''
+      rook.identity: 'Rook: girl, 4 years old, tiny and thin, far smaller than a healthy four-year-old, a little
+        less hollow in the cheeks than in the barn, a small sharp face that is mostly eyes, a small pointed chin,
+        striking pale silver-grey eyes with no colour in the irises, the colour of new ice; scrubbed clean'
+      rook.hair: black hair growing out a little from a ragged crop, short and uneven, a ragged fringe
+      rook.outfit:
+        base: a brown wool dress somebody has cut down for her, too long in the sleeves, the hem roughly turned
+          up, to her shins; bare feet
+        back: plain back of the cut-down brown wool dress
+      rook.injury: the cut through her right eyebrow closed to a thin pink line
+    note: '"in my cap and breeches" ... "a brown wool dress somebody had cut down for her ... Her hair had begun to grow out. The cut through her eyebrow had closed to a thin pink line" (prose).'
+  - at: 12/p91
+    set: {time: dusk}
+  - at: 12/p92
+    set:
+      time: a grey morning, weeks later

@@ -77,7 +77,7 @@
 | Solmere to the southern border | 5 days | 8 days |
 
 **Story logistics this settles:**
-- **Ch 11:** Ashgrove is two days from the pass, which is why it's on the dragon's path. The Iron
+- **Ch 13:** Ashgrove is two days from the pass, which is why it's on the dragon's path. The Iron
   Company is cut off near Cael Morrow, about half a day away. That's close enough that Wren can ride
   there and back in her three missing days.
 - **Arc 2:** the war's first campaigns are fought in the Eastmarch, and the Dawn Sisters' hospital
