@@ -119,7 +119,7 @@ panels:
     lighting: summer daylight
     text:
       - {type: narration, text: "He thought about the two silver. Then he went back to his papers.", at: [0.504, -0.067]}
-      - {type: speech, speaker: lord_edric, text: "Let her show her toy, then.", at: [0.311, 0.694]}
+      - {type: speech, speaker: lord_edric, text: "Let her show her toy, then.", at: [0.311, 0.694], to: [0.301, 0.393]}
     focus: [0, 0.5]
   - id: p09
     frame: full
@@ -222,7 +222,7 @@ panels:
     action: the old knight holds a small pink cloth book at arm's length and frowns into it with deep disgust; we see its pink front cover with the drawing of a young lady in a wide skirt holding a sword; the girl looks on
     lighting: dawn light
     text:
-      - {type: narration, text: "He'd opened a little book that Mistress Hollin had lent my mother, with drawings of a young lady in a wide skirt performing the Twelve.", at: [0.493, 0.409], wrap: 0.79}
+      - {type: narration, text: "He'd opened a little book that Mistress Hollin had lent my mother, with drawings of a young lady in a wide skirt performing the Twelve.", at: [0.492, 0.555], wrap: 0.79}
       - {type: speech, speaker: rusk, text: "The knights' Twelve is a drill. Cut, guard, step, cut. You do it a thousand times so you don't have to think when it counts.", at: [0.301, 0.822]}
   - id: p16
     frame: half
@@ -272,15 +272,16 @@ panels:
     action: the elder sister sits on the water trough with a hand clapped over her mouth, trying not to laugh
     lighting: dawn light
     text:
-      - {type: narration, text: "Maribel had come down to watch. She sat on the water trough with her hand over her mouth."}
+      - {type: narration, text: "Maribel had come down to watch. She sat on the water trough with her hand over her mouth.", at: [0.99, 0.721]}
   - id: p20
     frame: half
     location: river_yard
     characters: [rusk]
     props: [forms_book]
-    pose: {rusk: 'standing, consulting the open book held close to his nose'}
+    pose: {rusk: 'standing, holding the small open book close to his nose in his right hand, its pages turned toward his own face, squinting into it'}
+    blocking: the old knight holds the book up with its pages facing him and its faded pink cloth front cover facing the viewer, the gilt drawing of the young lady with the upright sword showing on the cover; we never see the inside pages
     shot: medium shot
-    action: the old knight, coming round from his turn, consults the little book again
+    action: the old knight, coming round from his turn, consults the little pink cloth book again; we see its pink front cover with the gilt drawing of a young lady in a wide skirt holding a sword
     lighting: dawn light
     text:
       - {type: speech, speaker: rusk, text: "And then you finish with the curtsy. To the King's dais.", at: [1.096, 0.261], to: [0.61, 0.187]}
@@ -447,8 +448,8 @@ panels:
     action: the old knight keeps rubbing at a spot on his wooden sword as he answers
     lighting: morning light
     text:
-      - {type: speech, speaker: rusk, text: "Of the forms? A sunburst, from the King's hand."}
-      - {type: speech, speaker: rusk, text: "And the name of the champion's master is read out in the Hall of the Dawn at the victors' feast."}
+      - {type: speech, speaker: rusk, text: "Of the forms? A sunburst, from the King's hand.", at: [1.087, 0.155], to: [0.51, 0.288]}
+      - {type: speech, speaker: rusk, text: "And the name of the champion's master is read out in the Hall of the Dawn at the victors' feast.", at: [-0.092, 0.765], to: [0.51, 0.288]}
   - id: p34
     frame: full
     location: river_yard
@@ -616,7 +617,7 @@ panels:
     location: tiltyard
     characters: [wren]
     props: [trials_sword]
-    extras: a row of girls of fourteen in pale gowns waiting at the rail behind her, each holding a sword
+    extras: a row of four other girls of fourteen waiting at the rail behind her, each holding a sword point-down, each in her own dress in a clear colour (one rose pink, one pale blue, one primrose yellow, one soft green), every one cut like a riding dress for the forms, ankle length, a fitted bodice and long fitted sleeves, a full skirt with no hoop, no petticoat bulk and no train, flat shoes, never a ball gown, with different hair (fair curls, a red braid, a dark knot, light brown loose); none of them wears the sand-coloured patterned dress, the white lace collar or the white sash, which belong to the dark-haired girl in front alone
     pose: {wren: 'standing at the rail holding her sword point-down, very calm'}
     shot: medium-wide shot along the rail
     action: the girl waits at the rail in a sand-coloured gown among the other daughters, calm and still
@@ -653,9 +654,9 @@ panels:
     location: tiltyard
     characters: []
     props: [silk_frame]
-    extras: a girl of fourteen in a pale pink gown dragging her sword through the strip of silk, which tears and twists on the frame instead of parting
+    extras: a girl of fourteen in a pale rose-pink dress cut like a riding dress for the forms, ankle length, a fitted bodice and long fitted sleeves, a full skirt with no hoop, no petticoat bulk and no train, flat shoes (never a ball gown), dragging her sword through the strip of silk, which tears and twists on the frame instead of parting
     shot: medium-wide shot
-    action: a girl in a pink gown drags her blade through the silk; it tears raggedly and twists on the frame
+    action: a girl in a pink riding dress drags her blade through the silk; it tears raggedly and twists on the frame
     lighting: bright summer sun
     style_ref: panels/08-p25.png
     text:
@@ -665,7 +666,7 @@ panels:
     frame: inset
     location: tiltyard
     characters: []
-    extras: a girl of fourteen in a pale yellow gown, both hands at her mouth, her sword lying dropped on the sand at her feet
+    extras: a girl of fourteen in a primrose-yellow dress cut like a riding dress for the forms, ankle length, a fitted bodice and long fitted sleeves, a full skirt with no hoop, no petticoat bulk and no train, flat shoes (never a ball gown), both hands at her mouth, her sword lying dropped on the sand at her feet
     shot: medium close-up
     action: a girl stands frozen with her hands at her mouth, her dropped sword lying in the sand at her feet
     lighting: bright summer sun
@@ -735,6 +736,7 @@ panels:
       - {type: narration, text: "I'd like to tell you I meant to do it. I'm not sure I did.", at: [0.711, 0.009]}
       - {type: narration, text: "I'd meant to do it badly, and I'd rehearsed doing it badly, and somewhere around the fourth movement I stopped.", at: [0.404, 1.018], wrap: 0.772}
   # p56: MEMORY, made locally once 09-p24 is approved: memory_panel.py comic/panels/09-p24.png comic/panels/09-p56.png
+  # p56: MEMORY, made locally: memory_panel.py comic/panels/09-p24.png comic/panels/09-p56.png
   - id: p56
     frame: inset
     location: river_yard
@@ -818,7 +820,7 @@ panels:
     lighting: white noon glare
     style_ref: panels/08-p25.png
     text:
-      - {type: narration, text: "I let the edge come. The thinnest I could hold."}
+      - {type: narration, text: "I let the edge come. The thinnest I could hold, down my arm and into the steel and not a hair further."}
       - {type: narration, text: "For one instant, in the full white noon, a line along the steel too faint to have a colour, and I cut.", at: [0.019, 0.979]}
   - id: p63
     frame: wide
@@ -1219,7 +1221,7 @@ panels:
     action: the young knight in white and gold comes along the champions' table with a golden goblet, making each of them laugh
     lighting: warm gold candlelight
     text:
-      - {type: narration, text: "The youngest knight of the King's household pours for the champions. It's tradition."}
+      - {type: narration, text: "The youngest knight of the King's household pours for the champions. It's tradition.", at: [0.705, 0.962]}
   - id: p95
     frame: full
     location: hall_of_dawn
@@ -1472,14 +1474,14 @@ panels:
     scene_break: true
     location: river_dining
     characters: [roderic, lord_edric, lady_isolde, maribel, wren]
-    pose: {roderic: 'sitting, lifting his wine glass toward the lord, smiling', lord_edric: 'sitting at the head of the table', lady_isolde: 'sitting very straight', maribel: 'sitting', wren: 'sitting'}
+    pose: {roderic: 'sitting, lifting his wine glass toward the lord, smiling', lord_edric: sitting at the head of the table, lady_isolde: sitting very straight, maribel: sitting, wren: sitting}
     blocking: the lord sits at the head of the table at the far end; the cousin sits on the left side raising his glass; the mother sits opposite him on the right, the two sisters beside her
     shot: wide shot down the length of the supper table
     action: the family at supper by candlelight; the handsome moustached cousin raises his glass toward the lord at the head of the table
     lighting: candlelight, the curtains drawn
     text:
       - {type: narration, text: "Cousin Roderic came to dinner that night. He was twenty-four, and had a wife now, and a great deal of advice."}
-      - {type: speech, speaker: roderic, text: "A champion for a son-in-law. You've got your son at last, uncle."}
+      - {type: speech, speaker: roderic, text: "A champion for a son-in-law. You've got your son at last, uncle.", at: [0.255, 0.861], to: [0.158, 0.194]}
   - id: p115
     frame: full
     location: river_dining
@@ -1512,8 +1514,8 @@ panels:
     action: the lord looks flatly at his nephew; the nephew touches his moustache
     lighting: candlelight
     text:
-      - {type: speech, speaker: lord_edric, text: "Pass the salt, Roderic."}
-      - {type: narration, text: "Roderic passed it, and touched his moustache."}
+      - {type: speech, speaker: lord_edric, text: "Pass the salt, Roderic.", at: [1.121, -0.045], to: [0.763, 0.236]}
+      - {type: narration, text: "Roderic passed it, and touched his moustache.", at: [0.229, 0.986]}
 
   # ---- The braid ----
   - id: p118
@@ -1605,8 +1607,7 @@ panels:
     lighting: very dark, faint blue light
     text:
       - {type: narration, text: "She let out a breath."}
-      - {type: narration, text: "Then she turned over and put her cold feet on my shins, and lay there, and I lay there, and neither of us slept."}
-    mirror: true
+      - {type: narration, text: "Then she turned over and put her cold feet on my shins, and lay there, and I lay there, and neither of us slept.", at: [0.352, 0.83]}
   - id: p125
     frame: full
     location: river_bedroom

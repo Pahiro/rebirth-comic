@@ -78,14 +78,50 @@
 
 **Story logistics this settles:**
 - **Ch 13:** Ashgrove is two days from the pass, which is why it's on the dragon's path. The Iron
-  Company is cut off near Cael Morrow, about half a day away. That's close enough that Wren can ride
-  there and back in her three missing days.
+  Company holds the **Millbeck bridge** over the river Corran, an hour's ride north of Ashgrove, where
+  the farm road crosses the river. Wren rides there and back in the one night of the attack (Bennet,
+  2026-11-12). Cael Morrow stays what the prose made it: the battlefield of ch 1, 2 and 5.
 - **Arc 2:** the war's first campaigns are fought in the Eastmarch, and the Dawn Sisters' hospital
   follows the army there. Wren is never more than a day or two from home, which makes the hospital
   cover believable.
+- **Tollard** (Bennet, 2026-11-12): a toll-bridge town on the southern road, "a long way south, on the
+  far side of the river" (ch 12), where the Vales went. The Iron Company's "lord down south" (ch 13) is
+  on that road, and the company winters there in arc 2 (the hospice winters with the army). Too far to
+  ride to Cobb's Ford, so the soldier's visits stop for the winter.
+- **Lowrie's Rake:** a dead silver claim in the Ironhills, bought through Quill in arc 2; it strikes in
+  arc 3. **Ashgrove's marsh:** the low wet ground Edric can't drain, sell or farm; a mana spring lies
+  under it (found by Wren's Radiant sense, arc 2; used in arc 3).
 - **Arc 4:** Varn is where Halden's levy is raised. As the Ninth arrives, a column of shaved-headed
   levy boys marches out. One carries a bow. No panel points at him. **(New plant:** readers who go
   back will find Joren a year before he's branded.)
+
+## After the Ashfall: the burned country (from ch 13)
+
+Bennet (2026-11-13): arc 2's location sheets must show the ash. The details below were signed off the
+same day. The funeral day in ch 14 (14/p34–p56) is the second stage; ch 14 records it in the ledger as
+`chapel_ground.aftermath` and `practice_yard.aftermath`. Per the prose, the fire never reached the hills:
+the Fenns' lane is "green all the way up".
+
+**Where it fell.** The ash fell over the Eastmarch, from the pass to west of Ashgrove: Ashgrove and its
+farms, the Millbeck bridge, the King's Road east, Ember Cross. Some hill farms were missed (the grain Wren
+buys in arc 2, M4, comes from them). Tollard, the southern road and Solmere are outside it: none fell
+there.
+
+**How it looks over time.** These stages are for the art bible. Each one is a different look.
+
+| When | Chapters | What the burned country looks like |
+|---|---|---|
+| The night and the morning after | 13–14 | Ash falling, then lying thick over everything "like a grey fleece" (ch 14). Hedges black, fields burned off grey to the roots, burned ricks and trees |
+| The days after: the funeral, the vigil | 14 | Still grey everywhere: ash on roofs, steps, sills and walls, drifted in corners and along hedge bottoms, trodden into mud on the paths. The fields black |
+| A few weeks on, late summer | 15 | Rain has washed the stone and the roads grey-clean, but ash lies in drifts in ditches, gutters, corners and under hedges. Black stubble fields, scorched trees, burned-out farms and ricks, charred timbers |
+| Autumn, year 1 | 16–19 | The ash is gone into the mud. Burned fields ploughed in, grey-black earth. Scorched trees stand black and bare. Ruins not yet rebuilt |
+| Winter | 20 (Tollard: none) | Snow over the Eastmarch; the black trunks and ruins show through |
+| Year 2 | 21–28 | Green again. Scorched trunks, new thatch and raw timber where farms are rebuilt, ruins left where nobody came back. The anniversary (ch 22) can show both |
+
+**In the comic.** When an arc 1 location comes back in arc 2, give it its after-the-Ashfall look as a
+ledger event (`<location>.aftermath`) at its first panel. That makes a new location sheet. Change it at
+each stage above, and each change gets a new sheet too. A new Eastmarch location written for arc 2 has
+the stage of its first scene in its bible description.
 
 ## Decisions
 

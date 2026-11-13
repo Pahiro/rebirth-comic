@@ -139,3 +139,11 @@ None of this copies a real court, but each piece has a real model.
 
 ## Open questions (Bennet's call)
 - Who is High Luminant before Crane (from now until arc 8) isn't set.
+
+## The forms at the King's Trials (derived 2026-11-10; Bennet to confirm)
+
+Daughters show the Twelve in their own dresses, each in her own colour, because the court comes to
+see them pretty as well as see them fight. The cut is a riding dress, the way the book of forms draws
+"a young lady in a wide skirt performing the Twelve" (ch 9): ankle length, a fitted bodice and long
+sleeves, a full skirt for the turn with no hoop and no train, and flat shoes. A ball gown would be
+laughed off the sand before the silk was. Wren's is sand-coloured (ch 9).

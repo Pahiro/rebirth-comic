@@ -11,6 +11,8 @@ The user triggers each batch with one message to the generator. See the folder's
                                 [--note "..."] [--dry-run]
   handoff.py COMIC PART panels [--only p30,p45] [--change "..."]      (needs sheets in refsheets/)
   handoff.py COMIC PART cancel --only r-0188,r-0190                 (withdraw requests still waiting)
+  sheets/panels ... --replace r-0188,r-0190   rebuild waiting requests in place: same ids, the request files on
+                                              Drive overwritten (for requests the generator hasn't started)
   handoff.py COMIC PART pull        # fetch results, file them under refsheets/ or panels/
   handoff.py COMIC PART status
 
@@ -58,19 +60,78 @@ def rclone(*args, quiet=True):
     return r.stdout
 
 
-def load_ledger(comic):
-    p = comic / "handoff.json"
+# Several handoff runs can overlap (a long pull or cancel from the editor while another command sends
+# requests). Each run loads the ledger at its start, so a plain overwrite at the end used to wipe the
+# other run's requests and wind "next" back, and the next request then reused an id (and overwrote
+# its request file on Drive). Now saves merge with the file on disk, and ids are reserved on disk
+# the moment they are handed out.
+_LEDGER_PATH = None
+_DRY_RUN = False     # a dry run hands out ids in memory only and reserves nothing on disk
+
+
+def _read_ledger(p):
     return json.loads(p.read_text(encoding="utf-8")) if p.exists() else {"next": 1, "requests": {}}
 
 
+def _locked(p):
+    import fcntl
+    f = open(p.with_suffix(".json.lock"), "w")
+    fcntl.flock(f, fcntl.LOCK_EX)
+    return f
+
+
+def load_ledger(comic):
+    global _LEDGER_PATH
+    _LEDGER_PATH = comic / "handoff.json"
+    return _read_ledger(_LEDGER_PATH)
+
+
+def _write(p, led):
+    tmp = p.with_suffix(".json.tmp")
+    tmp.write_text(json.dumps(led, indent=1, ensure_ascii=False), encoding="utf-8")
+    tmp.replace(p)
+
+
 def save_ledger(comic, led):
-    (comic / "handoff.json").write_text(json.dumps(led, indent=1, ensure_ascii=False), encoding="utf-8")
+    """Merge into the ledger on disk: a request only one side knows is kept, and for the same id a
+    settled state (received/failed/cancelled) beats a stale "requested"."""
+    p = comic / "handoff.json"
+    with _locked(p):
+        disk = _read_ledger(p)
+        for rid, q in led["requests"].items():
+            d = disk["requests"].get(rid)
+            if d is None or q.get("state") != "requested" or d.get("state") == "requested":
+                disk["requests"][rid] = q
+        disk["next"] = max(disk.get("next", 1), led.get("next", 1))
+        _write(p, disk)
+    led.update(disk)
 
 
 def new_id(led):
-    rid = f"r-{led['next']:04d}"
-    led["next"] += 1
-    return rid
+    """Hand out the next id and reserve it on disk at once, so an overlapping run can't take it too."""
+    p = _LEDGER_PATH
+    if p is None or _DRY_RUN:
+        rid = f"r-{led['next']:04d}"
+        led["next"] += 1
+        return rid
+    with _locked(p):
+        disk = _read_ledger(p)
+        n = max(led.get("next", 1), disk.get("next", 1))
+        disk["next"] = led["next"] = n + 1
+        _write(p, disk)
+    return f"r-{n:04d}"
+
+
+def take_id(a, led, target):
+    """The id for a new request: with --replace, the waiting request for this same target is overwritten in
+    place (same id, same file on Drive) instead of cancelled and re-sent."""
+    for rid in (getattr(a, "replace", None) or "").split(","):
+        q = led["requests"].get(rid)
+        if q and q.get("target") == target:
+            if q["state"] != "requested":
+                sys.exit(f"{rid} is {q['state']}, not waiting: it can't be replaced")
+            return rid
+    return new_id(led)
 
 
 def made_here(led, target):
@@ -163,7 +224,7 @@ def cmd_sheets(a, comic):
             continue
         if (comic / img).exists() and not a.change and not images:
             continue    # already drawn (approved or awaiting review): redo it only with --change or --image
-        rid = new_id(led)
+        rid = take_id(a, led, img)
         prompt = cs.sheet_prompt(bible, e["look"], None, None) + original_note(bible)
         attach = []
         prev = by_key.get(key)
@@ -179,19 +240,38 @@ def cmd_sheets(a, comic):
             prompt += (f" The attached {Path(earlier['image']).stem}.png is your earlier sheet of the "
                        f"same {('person' if ':' not in key else 'thing')}: keep everything identical to it except "
                        f"what the description changes.")
-        if ":" not in key:   # close-up crops of approved art for details a sheet can't hold (e.g. a maimed hand)
-            for d in bible["characters"].get(key, {}).get("details") or []:
-                if (comic / d["image"]).exists():
-                    attach.append((comic / d["image"], Path(d["image"]).name))
+        # `details`: approved images of things this sheet must draw exactly the same way. For a character,
+        # close-up crops of art a sheet can't hold (a maimed hand). For a place or prop, another approved
+        # sheet of something in it (the barn and the inside of a pen draw the pens from the pens sheet).
+        kind, _, name = key.rpartition(":")
+        section = {"": "characters", "loc": "locations", "prop": "props"}.get(kind, "characters")
+        for d in (bible.get(section) or {}).get(name, {}).get("details") or []:
+            if (comic / d["image"]).exists() and d["image"] != img:
+                attach.append((comic / d["image"], Path(d["image"]).name))
+                if section == "characters":
                     prompt += (f" The attached {Path(d['image']).name} is a close-up of this character's {d['note']}: "
                                f"draw it exactly like that close-up in every view where it shows, and add one "
                                f"close-up view of it on the sheet.")
+                elif d.get("instruction"):   # the default "same fittings" copied an outside lock onto the inside of a pen
+                    prompt += f" The attached {Path(d['image']).name} shows {d['note']}: {d['instruction']}"
+                else:
+                    prompt += (f" The attached {Path(d['image']).name} shows {d['note']}: wherever it appears on "
+                               f"this sheet, draw it exactly like that image, with the same construction and the "
+                               f"same fittings, never a variation of it.")
         style = bible.get("style_reference")
         if style and style != img and (comic / style).exists() and made_here(led, style):
             # the README promises it: every sheet after the first is drawn with the style sheet attached
             attach.append((comic / style, Path(style).name))
             prompt += (f" The attached {Path(style).name} is the style reference: match its art style exactly "
                        f"(linework, shading, palette, rendering), not its subject.")
+        if kind == "loc" and (bible.get("locations") or {}).get(name, {}).get("map"):
+            # the battle map: a top-down plan, so every view of the sheet agrees with the panels' cameras
+            plan = comic / "maps" / f"{name}.png"
+            plan.parent.mkdir(exist_ok=True)
+            cs.cam.draw_map(bible["locations"][name]["map"], plan, title=name)
+            attach.append((plan, plan.name))
+            prompt += (f" The attached {plan.name} is a top-down plan diagram of this place: use it only to place "
+                       f"the structures relative to each other. Do not draw the diagram itself.")
         last = made_here(led, img)
         if a.change and last and (comic / img).exists():
             attach.append((comic / img, f"{Path(img).stem}.{last}.png"))
@@ -242,7 +322,7 @@ def cmd_panels(a, comic):
         elif a.change:
             prompt += f" Make sure of this: {a.change}"
         files |= set(pairs)
-        rid = new_id(led)
+        rid = take_id(a, led, j["out"])
         body = {"request_id": rid, "kind": "panel", "panel": pid, "name": pid, "aspect": j["aspect"],
                 "prompt": prompt, "attach": [f"references/{n}" for _, n in pairs],
                 "change": a.change or "", "no_text": True}
@@ -350,9 +430,12 @@ def main():
     ap.add_argument("--fresh", action="store_true",
                     help="panels: don't attach the previous attempt (it anchors composition and mistakes); --change goes in as a plain instruction")
     ap.add_argument("--change", help="what must differ from the previous attempt (attached if the generator made it)")
+    ap.add_argument("--replace", help="sheets/panels: request ids still waiting to rebuild in place, e.g. r-0188,r-0190")
     ap.add_argument("--remote")
     ap.add_argument("--dry-run", action="store_true")
     a = ap.parse_args()
+    global _DRY_RUN
+    _DRY_RUN = bool(getattr(a, "dry_run", False))
     a.remote = a.remote or default_remote(a.comic_dir)
     {"sheets": cmd_sheets, "panels": cmd_panels, "pull": cmd_pull, "status": cmd_status, "cancel": cmd_cancel}[a.what](a, a.comic_dir)
 

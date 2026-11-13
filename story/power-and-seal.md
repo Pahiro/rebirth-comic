@@ -84,6 +84,13 @@ people as long as nobody looks too closely. It grows with each stage.
   shoulder and kick a duke twice her size off his feet (ch 11). Not enough to make her a giant: she
   doesn't wrestle big men, she drops them.
 - **Healing**, fast, which she can hold down so the bruises stay (ch 11).
+- **Mana through what she touches, never across the air (Bennet, 2026-11-10).** Below Radiant, mana
+  can't leave the body, but it runs into whatever she holds or touches: the edge on a blade (ch 9:
+  "down my arm and into the steel and not a hair further"), and, with Cassian's control, finer work
+  through wood and tin. She smothers a flame through its holder: the dinner candlestick with the Duke
+  at the table (ch 10), Fane's lantern through the bar it's pressed against (ch 11). No fire, no
+  shard and no light: the flame just lies down flat and goes out, and people put it down to a
+  draught. Not before ch 13 does her mana reach past her skin.
 
 ## Heart rules
 
@@ -106,6 +113,19 @@ people as long as nobody looks too closely. It grows with each stage.
     becomes an irregular pattern that reads more like luck than a thief.
   - **The irony:** the hearts she leaves go to the Church buyer and into the Church's elixirs, the trade
     she tears down in arc 9. Her restraint feeds the machine. Wren thinks it once; nobody says it.
+- **The dragon ladder (Bennet, 2026-11-12).** It follows the one-purpose rule (below): the stronger the
+  drive, the more dragon.
+
+  | Tier | What drives it | What it is | Its heart for Wren from arc 2 |
+  |---|---|---|---|
+  | **Drakes** | Hunger | Ash-drakes, wyverns, mire-serpents. Animals | Nothing |
+  | **Old drakes** | Hunger and cunning | Drakes that lived long enough to learn: twice the size, scarred, leading packs (the bridge and the gate in ch 13) | A trickle, a few weeks' worth |
+  | **True dragons** | One strong drive (a hoard, a grudge, a mate, a place, a herd) | Intelligent and territorial; they plan, but **don't speak in balloons**, which keeps the Elders' voices special. Their young are what the Church farms | A large surge, enough for a stage |
+  | **Ancient true dragons** | One drive, nearly a purpose | A few centuries old; the ground around them starts to bend (a lake that never freezes, a fog that never lifts). The step before an Elder; heirs or lieutenants in later arcs | A surge, and a faint trace of dominion |
+  | **Elders** | One purpose taken all the way | The Seven | A dominion and its will |
+
+  Arc 2's true dragon is **the Drover** (`outline-arc2.md`), whose drive is to gather: it herds the drake
+  packs in Vharoth's wake.
 - **True dragon hearts:** a large surge. No marks: hearts show only as tells while she uses their power
   (see "Tells, not marks" in `ending-and-arcs.md`).
 - **Elder hearts:** a dominion, and **the Elder's will comes with it.** The Elders aren't destroyed
@@ -206,7 +226,9 @@ with every Elder heart from arc 4 on (Season 1's drake hearts carry almost none 
    Rook. It comes out in Cassian's captain's voice, cold and exact, and it lands where it hurts most.
    - **The repair matters more than the outburst.** Apologising is hard for Cassian, and she's bad at
      it, but she does it. Those scenes build the relationships.
-   - **Ration it like the tears:** one real outburst an arc at most, escalating.
+   - **Ration it like the tears:** one real outburst an arc at most, escalating. **Arc 2's** is at Maribel,
+     at home on leave, while the Drover's heart is still too much to hold (`outline-arc2.md`, ch 28): words
+     only, no eyes.
    - **The worst is arc 7, just before the near-break.** Worn down by Morvaine's pull, she says something
      unforgivable to Rook about being left behind, which is Rook's own wound. Rook stays anyway. That's
      why Rook is the one who can stop her at the near-break: she's seen the worst of Wren, been on the

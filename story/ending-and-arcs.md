@@ -19,13 +19,14 @@ A proposal to argue with. The target is about 150 chapters in three seasons, wit
 - **From the pacing review** (`pacing-review.md`, accepted 2026-11-06):
   - **Old Tam dies in arc 2, ten years early, because of Wren's change.** Saving Gage reshuffles the
     company, and Tam stands where Gage would have stood. Every change costs someone, and she can't
-    see who until it's paid. (In the old life he died at the Throat.) Rook's Kindling Rite is arc 2's
-    tender peak.
+    see who until it's paid. (In the old life he died at the Throat.) Arc 2's tender peak is Rook's
+    first breath: she never goes to the Kindling stone (it's where the Church finds pale-eyed children), and
+    Wren teaches her the Ninefold Draw on the hill instead (Bennet, 2026-11-12).
   - **"Don't look away" is the series' last line.** Rook says it to Wren at the seal. The final
     narration is Wren watching Rook's wedding from outside space and time: "It was the last order she ever
     gave me, and the only one I ever obeyed."
-  - **Brenna**, Cassian's sister, forges Wren's sword at the Ember Cross smithy without knowing
-    whose it is (arc 2). Wren writes to her anonymously every winter of the war, and is never late.
+  - **Brenna**, Cassian's sister, forges Wren's sword without knowing whose it is (arc 2, at Tollard,
+    where the Vales went in ch 12). Wren writes to her anonymously every winter of the war, and is never late.
   - **Isolde's truth and Edric's "I was" move to the start of arc 10,** as the family reaching her
     too late. Arc 9 stays about the altar.
   - **Season 2 ends on Rook stepping back from Wren** when she sees Wren's shadow move wrong and finds
@@ -218,8 +219,8 @@ LoRA matters. Later chapters could be leaner, at 40–60 panels like most webtoo
 | Season | Arc | Chapters | Wren's age | Core | Elder |
 |---|---|---|---|---|---|
 | **1** | 1. Ninth Grade | 1–14 | 0–15 | Rebirth, the bargain, the first drake, the trials, Merrow's charity and **finding Rook (4)**, Rusk's death. | Vharoth wakes |
-| | 2. The Iron Company | 15–28 | 15–17 | Mercenary in disguise in the war's first campaigns. Gage and the brothers who don't know her. Rook (4–6) is hidden with a foster family; Wren visits as "the soldier", with a carved animal each time. Brenna forges her sword. Her first true dragon. **Old Tam dies, ten years early, because she saved Gage.** Ends on **Rook's Kindling Rite** (6), Wren holding her hand at the stone; the priest records a Ninth Grade, pale-eyed child, and the Church now knows where she is. | — |
-| | 3. The Marriage Market | 29–42 | 17–18 | Ashgrove's debts; Baron Voss. She fixes the finances with future knowledge, catches Voss in the act, and is **cast out**. Her enemies come asking at the Fenns' door; Marta: "Take her." She takes Rook (7), who has already packed, and **founds her own company, the Ninth.** The Fenns live. *Season 1 ends.* | — |
+| | 2. The Iron Company | 15–29 | 15–17 | Mercenary in disguise in the war's first campaigns. Gage and the brothers who don't know her. Rook (4–6) is hidden with a foster family; Wren visits as "the soldier", with a carved animal each time. Brenna forges her sword. Her first true dragon. **Old Tam dies, ten years early, because she saved Gage.** Ends on **Rook's first breath** (6): kept from the Kindling Rite, where the Church takes pale-eyed children, she's taught the Ninefold Draw by Wren on the hill the morning the village children go down to the stone. No Kindling on any register is one of the threads that lead to the Fenns' door in arc 3. | — |
+| | 3. The Marriage Market | 30–42 | 17–18 | Ashgrove's debts; Baron Voss. She fixes the finances with future knowledge, catches Voss in the act, and is **cast out**. Her enemies come asking at the Fenns' door; Marta: "Take her." She takes Rook (7), who has already packed, and **founds her own company, the Ninth.** The Fenns live. *Season 1 ends.* | — |
 | **2** | 4. The Drowned Queen | 43–58 | 18–19 | The Saltreach sea war and the Church hatchery. **Rook is lost at sea** (see below). Sarneth dies in Wren's grief. | **Sarneth** (battle) |
 | | 5. The Living Mountain | 59–74 | 19–21 | The tribal war. Halden's village order; **Joren is branded** and drifts into the Ninth. Rook (8–10) takes up the spear. | **Ostrakar** (willing) |
 | | 6. The Ghost of Solmere | 75–88 | 21–22 | Capital intrigue and honeypots. Hesk in the undercity. **Midpoint reveal:** the earlier regressors and what the Elders are. *Season 2 ends* on Rook seeing Wren's shadow move wrong, discovering the hearts Wren has hidden from her, and stepping back from her for the first time. | **Hesk** (willing) |
@@ -252,7 +253,7 @@ LoRA matters. Later chapters could be leaner, at 40–60 panels like most webtoo
 ### Together in this timeline
 - **Arc 1–2:** Rook (4–6) is hidden with a foster family on a farm Wren pays for in secret. Wren
   visits as "the soldier". Rook doesn't know her real name.
-- **Arc 3:** when Wren is disowned, and the Church and Voss's people come asking at the farm (the Kindling record), she takes Rook (7) with her to keep the Fenns safe (they live; see `supporting-cast.md`) and founds **the Ninth**, a mercenary
+- **Arc 3:** when Wren is disowned, and the Church and Voss's people come asking at the farm (a pale-eyed child with no Kindling on record, and an Ashgrove lady seen on that lane), she takes Rook (7) with her to keep the Fenns safe (they live; see `supporting-cast.md`) and founds **the Ninth**, a mercenary
   company of outcasts named for her own grade and Rook's. It's the Iron Company's mirror: a family
   of people the world has written off.
 - **The relationship.** Wren is 11 years older, and she refuses to be called mother or father. She
@@ -334,10 +335,13 @@ Kindling Rite "as a sum that wouldn't come out right".
 ### Arc 1 (to 15): sneaking out
 - Night drills with Rusk, night drake hunts, a day "out riding". Absences of hours, or a night at
   most. Rusk and Maribel cover for her.
-- **Ashfall (ch 13–14):** the attack throws the region into chaos. The household flees to the
-  keep, and in the confusion she is "lost in the evacuation" for three days. Maribel swears she
-  saw her sheltering at the chapel. She comes back filthy and silent, and everyone believes she
-  hid. Rusk is dead, so the lie never has to hold up for long.
+- **Ashfall (ch 13–14), one night:** the farms come up to Ashgrove; the women and children go down
+  into the cellars (Ashgrove has no keep), barred from inside; the men hold the gate. Wren is with
+  Rusk, drawing a drake off the family; he sends her down ("I will", the only lie), and she rides an
+  hour north to the Millbeck bridge instead. Isolde thinks she's with Rusk, Rusk thinks she's in the
+  cellar, Edric believes Rusk. At first light Rusk is dead in the breach with the last drake, and she "never came down"; Isolde runs
+  out into the ash; Wren walks up from the orchard in her dress within the hour, "lost in the smoke".
+  Rusk is dead, so nobody can say otherwise.
 
 ### Arc 2 (15–17): the hospice cover
 - In wartime, noble daughters are sent away from the front. Ashgrove can't afford to protect a
@@ -352,6 +356,15 @@ Kindling Rite "as a sum that wouldn't come out right".
   half-helm. The hospice really does follow the army, so she is never far from it.
 - Gage suspects within a month and says nothing as long as "Ash" keeps saving his men. She knows
   every man's stories before he tells them, and has to pretend to laugh for the first time.
+- **The chapter-by-chapter plan is `outline-arc2.md`** (draft, 2026-11-12). Settled there: Isolde
+  unmasks in private when Wren volunteers ("nearly lost you twice") and loses anyway; Maribel chooses to
+  stay with their mother; **Edric sends the Ashgrove levy under Petch the gamekeeper and stays to supply
+  the army from Ashgrove** (the light version: Halden's losses reach him as names in letters, and he
+  never meets Ash); the Iron Company winters at Tollard, where Brenna forges the sword; the arc's true
+  dragon is **the Drover**, who herds the drake packs, killed by Ash in the battle where Tam dies and
+  Halden takes the credit; the Rusk tears come at the knight carving, a year after the gate; Wren fills
+  out a little and binds her chest as Ash from year 2; and the money plants for arc 3 (Quill, the hill
+  grain, Lowrie's Rake, the marsh hum).
 
 ### Arc 3 (17–18): sold
 - **Halden drops her.** His star has risen on other men's deaths, and he gets a better offer: a
@@ -419,7 +432,8 @@ It has to be Edric's only choice, and it's secretly the one way he can save her 
    heir: he was tired, and wanted one last worthy fight before he rested. What happened next was an
    accident nobody intended.
 4. **The Kindling Rite measures human mana only,** so dragon-touched children like Rook are graded
-   Ninth and kept from power. The cover-up is older than the kingdom.
+   Ninth, and the Rite is where the Church finds them: a pale-eyed child who comes to the stone is taken
+   "into the Church's care". Families who love them keep them from it. The cover-up is older than the kingdom.
 
 ## Beats to hit (by theme)
 
@@ -519,11 +533,16 @@ It has to be Edric's only choice, and it's secretly the one way he can save her 
   (e.g. `brenna_sword.ribbon`), which triggers the second sheet. It replaces the `arming_sword`
   prop from Rusk's lessons. Design the sword before arc 2's panels; Cassian forged his own at his
   father's smithy, so Brenna's should echo the Vale forge's style without copying Cassian's blade.
-- **Brenna takes the forge.** With no son, Brenna becomes the smith herself, against everyone's
-  advice: a daughter doing a son's work, like Wren. She rebuilds the Ember Cross smithy after the
-  war's first year. In arc 2 she forges Wren's sword without knowing whose it is, the same plain
-  soldier's longsword Cassian forged at 19. Wren writes to her anonymously every winter after,
-  and is never late.
+- **Brenna at the forge (Bennet, 2026-11-12).** The parents live: in ch 12 the whole family went
+  south, Brenna (18, unmarried) with them, to **Tollard**, a toll-bridge town on the southern road
+  (`geography.md`). Cassian was erased, so the smith only ever had a daughter; Brenna works the forge
+  beside him because there's nobody else to learn it, and the army work Wren's contract brought needs
+  the hands: a daughter doing a son's work, like Wren. The Iron Company winters at Tollard in arc 2,
+  and there she forges Ash's sword without knowing whose it is, the same plain soldier's longsword
+  Cassian forged at 19. Wren writes to her anonymously every winter after, and is never late. **The
+  cost:** Brenna never meets her miller two valleys over; the four sons and the eldest named after
+  Cassian never exist. Only Wren knows. When the Eastmarch is safe again the Vales go home and rebuild
+  Ember Cross, which is where Brenna is in arc 10.
 - **Brenna in the ending.** She's one of the few people outside the Ninth whom Wren lets herself
   see in arc 10's last ordinary day, as a customer collecting a repaired blade. Brenna says,
   "Funny, you remind me of someone," and can't think who. There is no one.

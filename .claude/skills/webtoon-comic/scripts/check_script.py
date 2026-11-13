@@ -150,6 +150,16 @@ def prop_desc(bible, pid):
     return str((bible.get("props") or {})[pid]["description"]).strip()
 
 
+def prop_look(bible, pid):
+    """A prop's sheet look. `sheet_layout` replaces the generic front/side/back/top layout for a prop
+    those views confuse (a row of stalls came back as cutaways and bare boxes, rebirth 11 pens)."""
+    look = {"object": prop_desc(bible, pid)}
+    lay = (bible.get("props") or {})[pid].get("sheet_layout")
+    if lay:
+        look["sheet_layout"] = str(lay).strip()
+    return look
+
+
 def look_of(cid, char, state, bible):
     """Everything that defines how a character looks right now. A reference sheet is
     drawn for each distinct look; any change here needs a new sheet version."""
@@ -207,6 +217,8 @@ def location_look(lid, loc, state):
     look = {"place": str(loc["description"]).strip()}
     if loc.get("layout"):
         look["layout"] = str(loc["layout"]).strip()
+    if loc.get("sheet_layout"):   # replaces the generic three views (an inside-a-pen sheet came back as views from outside)
+        look["sheet_layout"] = str(loc["sheet_layout"]).strip()
     for k, v in sorted(state.items()):
         if k.startswith(lid + ".") and v:
             look[k.split(".", 1)[1]] = v
@@ -219,7 +231,7 @@ def location_text(lid, loc, state, with_layout=True):
     if look.get("layout") and with_layout:
         out += f". Fixed layout: {look['layout']}"
     for k, v in look.items():
-        if k not in ("place", "layout"):
+        if k not in ("place", "layout", "sheet_layout"):
             out += f". {k.capitalize()}: {v}"
     return out
 
@@ -357,10 +369,11 @@ def build_prompt(bible, panel, state, refs=(), style_ref=None):
         extras = f" plus {panel['extras']}" if panel.get("extras") else ""
         pieces.append(f"Featuring {people}{extras}: " + " | ".join(lines))
         # Two people in frame: the model lends one person's hat to the other unless told not to.
-        hat = re.compile(r"\b(cap|hat|beanie|helmet|hood|bandana)\b", re.I)
+        # "no cap" is not a cap (Wren's cropped hair says "no cap"); creatures have no hats to lend
+        hat = lambda l: any(find_unnegated(l, w) for w in ("cap", "hat", "beanie", "helmet", "hood", "bandana"))  # noqa: E731
         names = {c: str(bible["characters"][c]["identity"]).split(":")[0].strip() for c in chars}
-        hatted = [c for c, l in zip(chars, lines) if hat.search(l)]
-        bare = [c for c in chars if c not in hatted]
+        hatted = [c for c, l in zip(chars, lines) if hat(l)]
+        bare = [c for c in chars if c not in hatted and not bible["characters"][c].get("creature")]
         if hatted and bare:
             pieces.append(f"Only {' and '.join(names[c] for c in hatted)} wears headwear; "
                           f"{' and '.join(names[c] for c in bare)} is bareheaded, with no hat or cap")
@@ -619,7 +632,7 @@ PROP_LAYOUT = (
 
 
 def prop_sheet_prompt(bible, look, prev, style_ref):
-    pieces = [bible["style"].strip(), PROP_LAYOUT]
+    pieces = [bible["style"].strip(), look.get("sheet_layout") or PROP_LAYOUT]
     if prev:
         pieces.append("This is the same object as the attached reference sheet; only these details "
                       "change, as described below")
@@ -641,7 +654,7 @@ LOCATION_LAYOUT = (
 
 
 def location_sheet_prompt(bible, look, prev, style_ref):
-    pieces = [bible["style"].strip(), LOCATION_LAYOUT]
+    pieces = [bible["style"].strip(), look.get("sheet_layout") or LOCATION_LAYOUT]
     if prev:
         changed = [k for k in look if look.get(k) != prev["look"].get(k)]
         pieces.append("This is the same place as the attached reference sheet, with the same layout "
@@ -653,7 +666,7 @@ def location_sheet_prompt(bible, look, prev, style_ref):
     if look.get("layout"):
         pieces.append(f"Exact layout and counts: {look['layout']}")
     for k, v in look.items():
-        if k not in ("place", "layout"):
+        if k not in ("place", "layout", "sheet_layout"):
             pieces.append(f"{k.capitalize()}: {v}")
     pieces.append("neutral overcast daylight so every detail is visible")
     pieces.append(bible.get("negative", "no text").strip() + ", no labels on the floor plan, no arrows")
@@ -753,7 +766,7 @@ def resolve_sheets(comic, bible, ledger, part_no, entries):
             for k in PROP_KEYS:
                 used += prop_ids(state.get(f"{cid}.{k}"))
         lid = panel["location"]
-        items = [(f"prop:{i}", f"prop-{i}", {"object": prop_desc(bible, i)})
+        items = [(f"prop:{i}", f"prop-{i}", prop_look(bible, i))
                  for i in dict.fromkeys(used) if (bible.get("props") or {}).get(i, {}).get("sheet")]
         if bible["locations"][lid].get("sheet"):
             items.insert(0, (f"loc:{lid}", f"loc-{lid}", location_look(lid, bible["locations"][lid], state)))
@@ -882,10 +895,19 @@ def write_prompts(comic, bible, part_no, entries, per_panel):
         ref = panel_style_ref(comic, bible, part_no, pid, panel)
         if is_close(panel):   # a place sheet turns a close-up back into the establishing shot
             sheets = [e for e in sheets if not e["image"].startswith("refsheets/loc-")]
+        # skip_refs: [prop:buyers_carriage, loc, details, <character id>] leaves those images off a heavy
+        # request (rebirth 11/p81 and p95 timed out three times each with six sheets and a detail crop
+        # attached); the text description still goes in the prompt
+        skip = set(panel.get("skip_refs") or [])
+        def skipped(img):
+            name = Path(img).stem
+            return any(name == f"{k.replace(':', '-')}" or name.startswith(f"{k.replace(':', '-')}-v")
+                       or (k == "loc" and name.startswith("loc-")) for k in skip)
+        sheets = [e for e in sheets if not skipped(e["image"])]
         attach = list(dict.fromkeys([e["image"] for e in sheets] + ([ref] if ref else [])))
         prompt = build_prompt(bible, panel, state, refs=sheets, style_ref=ref)
         # detail crops (a hand, a scar) cut from approved art, for features the sheet doesn't show well
-        for cid in panel.get("characters") or []:
+        for cid in [] if "details" in skip else panel.get("characters") or []:
             for d in bible["characters"][cid].get("details") or []:
                 if (comic / d["image"]).exists():
                     attach.append(d["image"])

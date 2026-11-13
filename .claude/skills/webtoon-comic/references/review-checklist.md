@@ -18,6 +18,9 @@ Open every returned image with Read, alongside its panel entry and the state in 
    - weather
    - injuries and bandages present
 5. **Continuity props.** Objects a character is holding or has lost, damage to the location, and positions carried over from the previous panel.
+   - **The background matches the scene so far.** Put the panel beside the earlier panels at the same place. Everything established there is still in view: barricades, crowds, wreckage, bodies, a door broken in, ash or snow lying. If it's missing from the art, check that the ledger and `blocking` carry it before asking for a redraw.
+   - **Nothing is doubled.** No second bridge, gate or doorway behind the one the characters are standing on or in.
+   - **Props match their sheet**: shape, length and parts. A straight poker stays straight, never a blade. A prop seen in several panels with no sheet is a reason to make one.
 6. **Art style.** Compare against the `style_reference` panel and the previous approved panel:
    - line weight
    - shading (flat cel vs gradients)
@@ -30,6 +33,11 @@ Open every returned image with Read, alongside its panel entry and the state in 
 8. **Shot.** Framing roughly matches `shot`, and there is headroom for the balloons this panel needs.
 9. **No text.** No garbled letters, fake signage words or generated speech bubbles.
 10. **Anatomy and artefacts.** Hands, extra limbs, melted faces.
+    - Count the thumbs and fingers on every hand that holds something (a sword hand came back with two thumbs).
+    - Creatures keep their body plan and leg count: a four-legged beast stays low on four legs, and every leg joins the body where it should.
+11. **Physical sense.** People stand where they can: on the roadway, not on top of a 80 cm parapet. Sizes, heights and sides match the map and the previous panel.
+12. **Dead or spent things look it.** No glow on a dead creature, and no power light once the power has gone.
+13. **Power at the right strength.** Effects match the stage and direction in the project's mana rules: gathering flows in, striking flows out, and the tell (ember eyes) appears where the script asks. Eyes are their sheet colour when they aren't lit.
 
 ## Review file format (`parts/part-NN.review.md`)
 ```

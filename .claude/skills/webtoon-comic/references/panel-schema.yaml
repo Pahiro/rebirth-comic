@@ -25,6 +25,7 @@ panels:
     frame: full                 # manhwa framing, see below. Also sets the generated image's shape
     mirror: true                # optional: flip the art left-right when lettering (watch one-sided details: missing fingers, slings, scars)
     style_ref: false            # optional: skip the style swatch when the shot shares nothing with it (space, abstract); its content leaks in otherwise
+    skip_refs: [details, prop:buyers_carriage]   # optional: leave these images off a request that keeps timing out (detail crops, a prop, loc, a character id); the text stays
                                 # or a finished panel to attach as this panel's style reference, e.g. panels/06-p112.png
                                 # (a similar approved shot). Panels with no characters attach nothing else, and come back off-style
     pose: {mother: lying face-down and motionless on the carpet}   # optional per character; a body/unconscious pose is also called out in the head count

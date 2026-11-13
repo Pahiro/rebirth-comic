@@ -32,7 +32,7 @@ const POSITIONS = [['auto', 'auto: avoid faces'], 'top-left', 'top', 'top-right'
 const STORY_KEYS = ['shot', 'action', 'lighting', 'blocking', 'extras'];
 
 const S = {
-  part: 1, data: null, cur: null, edit: null, saved: null, sel: null, render: null,
+  part: 1, data: null, cur: null, edit: null, saved: null, sel: null, multi: new Set(), render: null,
   renderSeq: 0, renderTimer: null, jobsSeen: new Map(),
 };
 
@@ -44,7 +44,7 @@ async function boot() {
   try { const p = +localStorage.getItem('part'); if (parts.includes(p)) S.part = p; } catch {}
   $('#part').value = S.part;
   $('#part').onchange = async e => {
-    if (!confirmLeave()) { e.target.value = S.part; return; }
+    await flushSave();
     S.part = +e.target.value; try { localStorage.setItem('part', S.part); } catch {}
     S.cur = null; await load(); };
   $$('nav button').forEach(b => b.onclick = () => showTab(b.dataset.tab));
@@ -58,15 +58,20 @@ async function boot() {
   $('#clear-view').onclick = () => { S.clearView = !S.clearView; $('#clear-view').classList.toggle('primary', S.clearView); scheduleRender(0); };
   $('#clear-reset').onclick = () => { delete S.edit.clear; afterEdit(); };
   stageBoxDraw();
-  $('#revert').onclick = () => { if (S.saved) { S.edit = clone(S.saved); afterEdit(false); } };
+  $('#revert').onclick = () => { if (S.opened) { S.edit = clone(S.opened); selectOnly(null); afterEdit(); } };
   $('#prev-panel').onclick = () => step(-1);
   $('#approve-btn').onclick = () => { const e = S.cur && panelEntry(S.cur); if (e && e.status.state === 'approved' && !e.review) setStatus(null); else setStatus('approved'); };
   $('#next-panel').onclick = () => step(1);
+  $('#panel-up').onclick = () => movePanel(-1);
+  $('#panel-down').onclick = () => movePanel(1);
+  $('#panel-delete').onclick = deletePanel;
+  $('#show-deleted').onclick = showDeleted;
   $('#copy-msg').onclick = () => { navigator.clipboard.writeText($('#msg').value); toast('Copied'); };
   $('#pv-render').onclick = renderPart;
   $('#lightbox').onclick = () => $('#lightbox').hidden = true;
   $('#modal').onclick = e => { if (e.target.id === 'modal') closeModal(); };
-  window.addEventListener('beforeunload', e => { if (isDirty()) e.preventDefault(); });
+  window.addEventListener('beforeunload', e => { if (isDirty() || S.saving) { save(); e.preventDefault(); } });
+  setInterval(() => { if (isDirty() && !S.saving && !S.saveTimer) scheduleSave(0); }, 2000);   // safety net
   document.addEventListener('keydown', onKey);
   await load();
   setInterval(pollJobs, 2500);
@@ -102,7 +107,7 @@ function onKey(e) {
   if ((e.ctrlKey || e.metaKey) && e.key === 's') { e.preventDefault(); save(); }
   else if (e.altKey && e.key === 'ArrowDown') { e.preventDefault(); step(1); }
   else if (e.altKey && e.key === 'ArrowUp') { e.preventDefault(); step(-1); }
-  else if (e.key === 'Escape') { $('#lightbox').hidden = true; closeModal(); }
+  else if (e.key === 'Escape') { $('#lightbox').hidden = true; closeModal(); if (S.multi.size > 1 && !typing) { selectOnly(S.sel); drawInspector(); drawHandles(); } }
   else if (!typing && !e.ctrlKey && !e.metaKey && !e.altKey && (e.key === 'a' || e.key === 'A') && $('#tab-panels').classList.contains('on')) { e.preventDefault(); approveAndNext(); }
   else if (!typing && (e.key === 'Delete' || e.key === 'Backspace') && S.sel != null) { e.preventDefault(); removeItem(S.sel); }
 }
@@ -152,6 +157,9 @@ function drawPanelList() {
       drawPanelList(); drawInspector();
     } catch (err) { toast(`Approve all failed: ${err.message}`, 5000); }
   };
+  const del = $('#show-deleted'), nd = (S.data.deleted || []).length;
+  del.hidden = !nd;
+  del.textContent = `Deleted (${nd})`;
   const f = FILTERS[filt.value] || FILTERS.all;
   const shown = S.data.panels.filter(f);
   if (filt.value !== 'all' && !counts[filt.value]) list.append(h('p', { class: 'hint' }, 'Nothing here.'));
@@ -176,17 +184,77 @@ function step(d) {
   if (i >= 0 && i < ids.length) openPanel(ids[i]);
 }
 
-function isDirty() { return S.edit && JSON.stringify(S.edit) !== JSON.stringify(S.saved); }
-function confirmLeave() { return !isDirty() || confirm('Discard unsaved changes to this panel?'); }
+// ── whole panels: reorder, delete, restore (ids never change, so art and status stay with the panel) ──
+async function movePanel(d) {
+  if (!S.cur) return;
+  await flushSave();
+  try {
+    await api(`/api/panel-move/${S.part}/${S.cur}`, { dir: d });
+    await load();
+  } catch (e) { toast(e.message, 4000); }
+}
 
-function openPanel(pid, keepEdits = false) {
-  if (pid !== S.cur && !confirmLeave()) return;
+async function deletePanel() {
+  if (!S.cur) return;
+  const pid = S.cur;
+  if (!confirm(`Delete panel ${pid} from part ${S.part}? Its art moves to panels/deleted/, and you can restore it from "Deleted" in the panel list.`)) return;
+  await flushSave();
+  const ids = S.data.panels.map(e => e.panel.id), i = ids.indexOf(pid);
+  try {
+    await api(`/api/panel-delete/${S.part}/${pid}`, {});
+    S.cur = ids[i + 1] || ids[i - 1] || null; S.edit = null; S.saved = null;
+    await load();
+    toast(`Deleted ${pid}`, 2500);
+  } catch (e) { toast(e.message, 5000); }
+}
+
+function showDeleted() {
+  const rows = (S.data.deleted || []).map(d => h('div', { class: 'del-row' },
+    d.image ? h('img', { src: d.image, alt: '', onclick: () => lightbox(d.image) }) : h('div', { class: 'noimg' }),
+    h('div', { class: 'meta' },
+      h('div', { class: 'id' }, d.id),
+      h('div', { class: 'sub' }, `was after ${d.after || '(the start)'} · deleted ${d.at || ''}`),
+      h('div', { class: 'sub', title: d.summary }, d.summary)),
+    h('button', { onclick: async () => {
+      try {
+        await flushSave();
+        await api(`/api/panel-restore/${S.part}/${d.id}`, {});
+        closeModal(); S.cur = d.id; S.edit = null; S.saved = null;
+        await load();
+        toast(`Restored ${d.id}`, 2500);
+      } catch (e) { toast(e.message, 5000); }
+    } }, 'Restore')));
+  openModal(h('h2', {}, `Deleted panels · part ${S.part}`),
+    h('p', { class: 'muted' }, 'Restoring puts a panel back where it was, with its art.'),
+    h('div', { class: 'del-list' }, rows.length ? rows : h('div', { class: 'muted' }, 'Nothing deleted.')),
+    h('div', { class: 'btns' }, h('button', { onclick: closeModal }, 'Close')));
+}
+
+// Move the selected balloon(s) to the panel before or after this one.
+async function moveItemsToPanel(d) {
+  const ids = S.data.panels.map(e => e.panel.id), to = ids[ids.indexOf(S.cur) + d];
+  if (!to) return;
+  const idx = S.multi.size > 1 ? group() : [S.sel];
+  await flushSave();
+  try {
+    await api(`/api/text-move/${S.part}`, { from: S.cur, to, indexes: idx });
+    selectOnly(null);
+    await load();
+    toast(`Moved ${idx.length > 1 ? `${idx.length} balloons` : 'the balloon'} to ${to}`, 2500);
+  } catch (e) { toast(e.message, 5000); }
+}
+
+function isDirty() { return S.edit && JSON.stringify(S.edit) !== JSON.stringify(S.saved); }
+
+async function openPanel(pid, keepEdits = false) {
+  if (pid !== S.cur) await flushSave();
   const e = panelEntry(pid);
   if (!e) return;
   const same = pid === S.cur && keepEdits && isDirty();
   S.cur = pid;
   S.saved = clone(e.panel);
-  if (!same) { S.edit = clone(e.panel); S.sel = null; }
+  if (!same) { S.edit = clone(e.panel); selectOnly(null); }
+  if (`${S.part}/${pid}` !== S.opened_id) { S.opened = clone(e.panel); S.opened_id = `${S.part}/${pid}`; }
   $$('.p-item').forEach(el => el.classList.toggle('on', el.dataset.id === pid));
   $(`.p-item[data-id="${pid}"]`)?.scrollIntoView({ block: 'nearest' });
   afterEdit(false);
@@ -195,7 +263,11 @@ function openPanel(pid, keepEdits = false) {
 // ── editing ───────────────────────────────────────────────────────────────
 function afterEdit(rerender = true) {
   $('#stage-title').textContent = `${S.cur} · ${S.edit.frame || 'full'}`;
-  $('#dirty').hidden = !isDirty();
+  const ids = S.data.panels.map(e => e.panel.id), at = ids.indexOf(S.cur);
+  $('#panel-up').disabled = at <= 0;
+  $('#panel-down').disabled = at < 0 || at >= ids.length - 1;
+  showSaveState();
+  if (rerender) scheduleSave();
   const nb = (S.edit.clear || []).length;
   $('#clear-reset').hidden = !nb;
   $('#clear-reset').textContent = `× ${nb} box${nb === 1 ? '' : 'es'}`;
@@ -222,15 +294,17 @@ function addItem(type) {
   if (['speech', 'thought', 'shout', 'whisper', 'song'].includes(type)) t.speaker = (S.edit.characters || [])[0] || 'offpanel';
   t.text = type === 'sfx' ? 'BAM' : '…';
   items().push(t);
-  S.sel = items().length - 1;
+  selectOnly(items().length - 1);
   afterEdit();
   setTimeout(() => $('#it-text')?.select(), 0);
 }
 
 function removeItem(i) {
-  items().splice(i, 1);
+  // with several balloons selected, Delete removes them all
+  const gone = S.multi.size > 1 && S.multi.has(i) ? [...S.multi].sort((a, b) => b - a) : [i];
+  for (const j of gone) items().splice(j, 1);
   if (!items().length) delete S.edit.text;
-  S.sel = null;
+  selectOnly(null);
   afterEdit();
 }
 
@@ -238,21 +312,107 @@ function moveItem(i, d) {
   const a = items(), j = i + d;
   if (j < 0 || j >= a.length) return;
   [a[i], a[j]] = [a[j], a[i]];
-  S.sel = j;
+  selectOnly(j);
   afterEdit();
+}
+
+// ── selection: click picks one balloon, Shift/Ctrl-click adds or removes one ──
+function selectOnly(i) { S.sel = i; S.multi = new Set(i == null ? [] : [i]); }
+function pick(i, ev) {
+  if (ev && (ev.shiftKey || ev.ctrlKey || ev.metaKey)) {
+    if (S.sel != null) S.multi.add(S.sel);
+    if (S.multi.has(i) && S.multi.size > 1) { S.multi.delete(i); if (S.sel === i) S.sel = [...S.multi].pop(); }
+    else { S.multi.add(i); S.sel = i; }
+  } else selectOnly(i);
+  drawInspector(); drawHandles();
+}
+function group() { return [...S.multi].filter(i => items()[i]); }
+
+// Pin balloon i (a rendered item) with its centre at strip pixel (cx, cy), keeping its tail aimed at
+// the speaker that automatic placement found.
+function pinAt(it, cx, cy) {
+  const [x0, y0, x1, y1] = S.render.rect, pw = x1 - x0, ph = y1 - y0;
+  const t = items()[it.i];
+  t.at = [round((cx - x0) / pw), round((cy - y0) / ph)];
+  if (!t.to && it.target && it.kind !== 'narration' && t.speaker !== 'offpanel') {
+    const clamp = v => Math.max(-0.3, Math.min(1.3, v));
+    t.to = [round(clamp((it.target[0] - x0) / pw)), round(clamp((it.target[1] - y0) / ph))];
+  }
+  delete t.pos;
+}
+
+// Align or space out the selected balloons, using their rendered boxes.
+function arrange(how) {
+  const its = S.render.items.filter(it => S.multi.has(it.i));
+  if (its.length < 2) return;
+  const cx = r => (r[0] + r[2]) / 2, cy = r => (r[1] + r[3]) / 2, wd = r => r[2] - r[0];
+  const L = Math.min(...its.map(it => it.rect[0])), R = Math.max(...its.map(it => it.rect[2]));
+  const [x0, , x1] = S.render.rect;
+  for (const it of its) {
+    const r = it.rect;
+    const x = { left: L + wd(r) / 2, right: R - wd(r) / 2, centre: (L + R) / 2, panel: (x0 + x1) / 2 }[how];
+    if (x != null) pinAt(it, x, cy(r));
+  }
+  if (how === 'spread') {      // equal gaps between them; the top and bottom ones stay put
+    const byTop = [...its].sort((a, b) => a.rect[1] - b.rect[1]);
+    const top = byTop[0].rect[1], bottom = Math.max(...its.map(it => it.rect[3]));
+    const gap = (bottom - top - byTop.reduce((s, it) => s + it.rect[3] - it.rect[1], 0)) / (byTop.length - 1);
+    let y = top;
+    for (const it of byTop) { const hh = it.rect[3] - it.rect[1]; pinAt(it, cx(it.rect), y + hh / 2); y += hh + gap; }
+  }
+  afterEdit();
+}
+
+// Autosave: every change is written ~0.8 s after the last edit. A save is pinned to the part and panel
+// it was made for, and marks only what it actually sent as saved, so edits made while it is in flight
+// are saved next.
+function showSaveState() {
+  const el = $('#dirty');
+  el.hidden = !(isDirty() || S.saving);
+  el.textContent = 'saving…';
+}
+
+function scheduleSave(delay = 800) {
+  clearTimeout(S.saveTimer);
+  S.saveTimer = setTimeout(() => { S.saveTimer = null; save(); }, delay);
+  showSaveState();
+}
+
+async function flushSave() {
+  clearTimeout(S.saveTimer); S.saveTimer = null;
+  while (S.saving) await S.saving;
+  if (isDirty()) await save();
 }
 
 async function save() {
   if (!S.edit) return;
+  if (S.saving) { await S.saving; if (!isDirty()) return; }
+  clearTimeout(S.saveTimer); S.saveTimer = null;
+  if (!isDirty()) return;
+  const part = S.part, pid = S.cur, sent = clone(S.edit);
+  let done;
+  S.saving = new Promise(r => done = r);
+  showSaveState();
   try {
-    const r = await api(`/api/panel/${S.part}/${S.cur}`, S.edit);
-    panelEntry(S.cur).panel = clone(S.edit);
-    S.saved = clone(S.edit);
-    $('#dirty').hidden = true;
-    drawPanelList();
+    const r = await api(`/api/panel/${part}/${pid}`, sent);
+    if (part === S.part) {
+      const pe = panelEntry(pid);
+      if (pe) pe.panel = clone(sent);
+      if (pid === S.cur) S.saved = sent;
+      drawPanelList();
+    }
     const probs = [...r.errors.map(x => `⛔ ${x}`), ...r.warnings.map(x => `⚠ ${x}`)];
-    toast(probs.length ? `Saved. ${probs.join(' · ')}` : 'Saved', probs.length ? 7000 : 1500);
-  } catch (e) { toast(`Not saved: ${e.message}`, 6000); }
+    if (probs.length && JSON.stringify(probs) !== S.lastProbs) toast(probs.join(' · '), 7000);
+    S.lastProbs = JSON.stringify(probs);
+  } catch (e) {
+    toast(`Not saved: ${e.message}`, 6000);
+    S.saveFailed = true;
+  } finally {
+    S.saving = null; done();
+    showSaveState();
+    if (S.saveFailed) { S.saveFailed = false; return; }   // don't hammer a failing server; the safety net retries
+    if (isDirty()) scheduleSave(0);
+  }
 }
 
 // ── stage: real render + drag handles ────────────────────────────────────
@@ -309,28 +469,27 @@ function drawHandles() {
     el.querySelector('.h-why')?.remove();
     if (v) el.append(h('div', { class: 'h-why' }, v[1]));
   };
+  const els = {};
   for (const it of r.items) {
     const [a, b, c, d] = it.rect;
     // the first balloon in the list is drawn on top, so its handle sits on top too
-    const el = h('div', { class: `h-item${it.i === S.sel ? ' on' : ''}`, title: 'drag to move · click to edit',
+    const el = h('div', { class: `h-item${it.i === S.sel ? ' on' : S.multi.has(it.i) ? ' multi' : ''}`, title: 'drag to move · click to edit · Shift-click to select several',
       style: `left:${a * k}px;top:${b * k}px;width:${(c - a) * k}px;height:${(d - b) * k}px;z-index:${1000 - it.i}` });
     if (it.kind !== 'sfx') mark(el, verdict(it.rect, it));
+    els[it.i] = el;
+    // dragging one of several selected balloons moves them all
+    const movers = () => S.multi.size > 1 && S.multi.has(it.i) ? r.items.filter(o => S.multi.has(o.i)) : [it];
     drag(el, (dx, dy) => {
-        el.style.transform = `translate(${dx}px,${dy}px)`;
-        if (it.kind !== 'sfx') mark(el, verdict([a + dx / k, b + dy / k, c + dx / k, d + dy / k], it));
-      },
-      (dx, dy, moved) => {
-        if (!moved) { S.sel = it.i; drawInspector(); drawHandles(); return; }
-        const cx = (a + c) / 2 + dx / k, cy = (b + d) / 2 + dy / k;
-        const t = items()[it.i];
-        t.at = [round((cx - x0) / pw), round((cy - y0) / ph)];
-        // keep the tail where automatic placement aimed it (at the speaker), not the pinned default
-        if (!t.to && it.target && it.kind !== 'narration' && t.speaker !== 'offpanel') {
-          const clamp = v => Math.max(-0.3, Math.min(1.3, v));
-          t.to = [round(clamp((it.target[0] - x0) / pw)), round(clamp((it.target[1] - y0) / ph))];
+        for (const o of movers()) {
+          els[o.i].style.transform = `translate(${dx}px,${dy}px)`;
+          const q = o.rect;
+          if (o.kind !== 'sfx') mark(els[o.i], verdict([q[0] + dx / k, q[1] + dy / k, q[2] + dx / k, q[3] + dy / k], o));
         }
-        delete t.pos;
-        S.sel = it.i;
+      },
+      (dx, dy, moved, ev) => {
+        if (!moved) return pick(it.i, ev);
+        for (const o of movers()) pinAt(o, (o.rect[0] + o.rect[2]) / 2 + dx / k, (o.rect[1] + o.rect[3]) / 2 + dy / k);
+        if (!S.multi.has(it.i)) selectOnly(it.i); else S.sel = it.i;
         afterEdit();
       });
     box.append(el);
@@ -357,7 +516,7 @@ function drawHandles() {
           const tx = tgt[0] + dx / k, ty = tgt[1] + dy / k;
           const clamp = v => Math.max(-0.3, Math.min(1.3, v));
           items()[it.i].to = [round(clamp((tx - x0) / pw)), round(clamp((ty - y0) / ph))];
-          S.sel = it.i;
+          if (!S.multi.has(it.i)) selectOnly(it.i); else S.sel = it.i;
           afterEdit();
         });
       box.append(dot);
@@ -409,7 +568,7 @@ function drag(el, onMove, onUp) {
     const move = ev => { const dx = ev.clientX - sx, dy = ev.clientY - sy;
       if (Math.abs(dx) + Math.abs(dy) > 3) moved = true; if (moved) onMove(dx, dy); };
     const up = ev => { el.removeEventListener('pointermove', move); el.removeEventListener('pointerup', up);
-      el.classList.remove('dragging'); onUp(ev.clientX - sx, ev.clientY - sy, moved); };
+      el.classList.remove('dragging'); onUp(ev.clientX - sx, ev.clientY - sy, moved, ev); };
     el.addEventListener('pointermove', move);
     el.addEventListener('pointerup', up);
   });
@@ -434,6 +593,15 @@ function txt(value, onchange, rows = 0, attrs = {}) {
     : h('input', { value: value ?? '', ...attrs, onchange: e => onchange(e.target.value) });
 }
 
+// buttons that send the selected balloon(s) to the neighbouring panel
+function toPanelBtns() {
+  const ids = S.data.panels.map(e => e.panel.id), at = ids.indexOf(S.cur);
+  const prev = ids[at - 1], next = ids[at + 1];
+  return h('div', { class: 'btns' },
+    h('button', { onclick: () => moveItemsToPanel(-1), disabled: !prev, title: 'move to the end of the previous panel; a dragged position and tail aim are dropped' }, `← to ${prev || 'previous panel'}`),
+    h('button', { onclick: () => moveItemsToPanel(1), disabled: !next, title: 'move to the start of the next panel; a dragged position and tail aim are dropped' }, `to ${next || 'next panel'} →`));
+}
+
 function drawInspector() {
   drawApprove();
   const ins = $('#inspector'), p = S.edit, e = panelEntry(S.cur);
@@ -443,9 +611,24 @@ function drawInspector() {
 
   // lettering list
   const list = h('div', { class: 'items' }, its.length ? its.map((t, i) =>
-    h('div', { class: `it-row${i === S.sel ? ' on' : ''}`, onclick: () => { S.sel = i; drawInspector(); drawHandles(); } },
+    h('div', { class: `it-row${i === S.sel ? ' on' : S.multi.has(i) ? ' multi' : ''}`, title: 'Shift-click to select several', onclick: ev => pick(i, ev) },
       h('span', { class: 'k' }, t.type + (t.at ? ' 📌' : '')), h('span', { class: 't' }, t.text))) : h('div', { class: 'muted' }, 'Silent panel'));
   const add = h('div', { class: 'add-row' }, TYPES.map(t => h('button', { onclick: () => addItem(t) }, `+ ${t}`)));
+
+  // several selected: align and space them out
+  const n = group().length;
+  const arrangeBox = n > 1 ? h('div', { class: 'box' },
+    h('div', { class: 'hint' }, `${n} balloons selected. Drag one to move them all; Delete removes them all.`),
+    h('div', { class: 'btns' },
+      h('button', { onclick: () => arrange('left'), title: 'line up their left edges' }, '⇤ Left'),
+      h('button', { onclick: () => arrange('centre'), title: 'line up their centres' }, '↔ Centre'),
+      h('button', { onclick: () => arrange('right'), title: 'line up their right edges' }, 'Right ⇥'),
+      h('button', { onclick: () => arrange('panel'), title: 'centre each one in the panel' }, 'Centre in panel')),
+    h('div', { class: 'btns' },
+      h('button', { onclick: () => arrange('spread'), disabled: n < 3, title: 'equal space between them; the top and bottom ones stay put' }, '↕ Distribute vertically'),
+      h('span', { class: 'spacer' }),
+      h('button', { onclick: () => { selectOnly(S.sel); drawInspector(); drawHandles(); } }, 'Select one')),
+    toPanelBtns()) : null;
 
   // selected item
   let itemBox = null;
@@ -460,7 +643,7 @@ function drawInspector() {
         ['speech', 'shout', 'whisper'].includes(t.type) ? field('Style', sel(BALLOON_STYLES, t.style || '', v => { if (v) setItem(i, 'style', v); else { delete t.style; afterEdit(); } }, "speaker's default")) : null,
         ['speech', 'whisper'].includes(t.type) ? field('Impact', h('label', { title: "the style's ornament border (lightning, flowers...) without making it a shout" },
           h('input', { type: 'checkbox', checked: !!t.ornate, onchange: e => { if (e.target.checked) setItem(i, 'ornate', true); else { delete t.ornate; afterEdit(); } } }), ' Ornate border')) : null),
-      field('Text', txt(t.text, (v, done) => { t.text = v; if (done) afterEdit(); else { $('#dirty').hidden = !isDirty(); scheduleRender(500); } }, 3, { id: 'it-text' })),
+      field('Text', txt(t.text, (v, done) => { t.text = v; if (done) afterEdit(); else { scheduleSave(); scheduleRender(500); } }, 3, { id: 'it-text' })),
       h('div', { class: 'row' },
         field('Text size', h('div', { class: 'btns', style: 'margin:0' },
           h('button', { onclick: () => setItem(i, 'size', round(Math.max(0.5, (t.size || 1) / 1.15))) }, 'A−'),
@@ -484,7 +667,8 @@ function drawInspector() {
         t.to ? h('button', { onclick: () => setItem(i, 'to', null) }, 'Default tail') : null,
         t.at ? h('button', { onclick: () => setItem(i, 'at', null) }, 'Unpin') : null,
         h('span', { class: 'spacer' }),
-        h('button', { class: 'danger', onclick: () => removeItem(i) }, 'Delete')));
+        h('button', { class: 'danger', onclick: () => removeItem(i) }, 'Delete')),
+      toPanelBtns());
   }
 
   // framing
@@ -554,7 +738,7 @@ function drawInspector() {
 
   ins.replaceChildren(
     altBanner,
-    h('h3', {}, 'Lettering'), list, add, itemBox,
+    h('h3', {}, 'Lettering'), list, add, arrangeBox, itemBox,
     h('h3', {}, 'Art'), e.image ? h('img', { src: e.image, style: 'width:100%;border-radius:6px;cursor:zoom-in' + (p.mirror ? ';transform:scaleX(-1)' : ''), onclick: () => lightbox(e.image), alt: '' }) : null,
     reviewBox,
     h('h3', {}, 'Framing'), framing,
@@ -750,7 +934,7 @@ async function approveSheet(s, approved) {
 // ── preview ───────────────────────────────────────────────────────────────
 async function renderPart() {
   const btn = $('#pv-render');
-  if (isDirty() && confirm('Save the open panel first?')) await save();
+  await flushSave();
   btn.disabled = true; btn.textContent = 'Rendering…';
   try {
     const r = await api(`/api/render/${S.part}`, { pdf: $('#pv-pdf').checked, png: $('#pv-png').checked, title: $('#pv-title').value, credit: $('#pv-credit').value });

@@ -12,6 +12,9 @@ site:
   hero: 01-p23                      # panel behind the title
   epigraph: Not yet, little king.
   prose: all                        # the prose section at /read/: all of source/ch-NN.md, or a list like [1, 2]
+  arcs:                             # groups the parts and the prose chapters on the site (story/outline-arcN.md)
+    - {n: 1, title: Ninth Grade, chapters: [1, 14]}
+    - {n: 2, title: The Iron Company, chapters: [15, 29]}
   blurb: >-
     Cassian Vale killed the dragon Vharoth, and the king he saved burned him for it. Now he is Wren
     Ashgrove, a lord's unwanted ninth-grade daughter, fifteen years before the war that killed
@@ -68,6 +71,9 @@ characters:
       front: plain breastplate, no crest, no emblem; a long scorched gouge across its left side
       back: plain tattered charcoal-grey cloak over the back, no emblem
   rook:
+    details:   # crops of approved art
+      - image: refsheets/details/rook-scar-11p21.png   # 11-p21, Bennet's pick 2026-11-11 (fresh at 4; later the thin white scar)
+        note: "scar through her right eyebrow: its exact place, length and angle, a short diagonal cut through the outer half of the right eyebrow, slanting down toward the eye (here at four a half-healed cut with a dark scab; draw only its place, length and angle from this crop, and its state from the description: a thin pink line once closed, a thin white line when she is grown)"
     heritage: East Asian-looking, pale ivory skin   # derived: a foundling, parents unknown
     identity: >-
       Rook: girl, 16, small (158 cm), wiry and lean with a fighter's build, sharp narrow face,
@@ -623,6 +629,60 @@ characters:
     hair: untidy mouse-brown hair
     outfit: a patched brown smock over a linen shirt, brown breeches, muddy boots
     sheet: false
+  # ---- Part 13-14: the Ashfall (ch 13, 14) ----
+  gage:
+    aka: [captain, old sellsword, man]
+    heritage: northern European-looking, fair skin weathered to brown leather by years outdoors   # derived
+    identity: >-
+      Captain Brannoc Gage of the Iron Company: man, about 50, of middle height (178 cm), thick-set and
+      solid as a barrel, a broad square weathered face, a grizzled grey beard cropped close, a nose broken
+      long ago, deep-set patient brown eyes under heavy grey brows, deep lines across the forehead
+    hair: grizzled grey hair cropped very short
+    outfit:   # derived: a captain who dresses like his men; no company emblem (like Dagny)
+      base: >-
+        a battered round steel cap with a short brim, a long sleeveless buff leather coat to the knee over a
+        dull steel breastplate and a faded brown quilted gambeson, steel vambraces, a broad brown leather belt
+        with a plain sword on the left hip, dark-brown wool trousers, heavy scuffed black boots; a short black
+        pipe, never lit, in the corner of his mouth
+      back: plain back of the long buff leather coat, no emblem
+  iron_company:
+    aka: [sellswords, company, mercenaries]
+    sheet: false
+    heritage: mostly northern European-looking, skin weathered by sun and smoke, one or two darker southerners among them
+    identity: a handful of hard-bitten sellswords of the Iron Company, men and women of mixed ages, grey with ash and soot
+    outfit: mismatched battered kit - quilted gambesons, odd pieces of plate and mail, steel caps, spears and crossbows, no emblem or livery anywhere
+  farm_folk:
+    aka: [farmers, cottagers, farm folk, farmers' wives]
+    sheet: false
+    heritage: northern European-looking, fair skin weathered ruddy
+    identity: the farm families from round Ashgrove, men and women of every age, in their working clothes
+    outfit: plain brown, grey and undyed wool and linen working clothes, smocks and aprons, shawls, caps and kerchiefs, boots and clogs
+  petch:
+    aka: [gamekeeper]
+    sheet: false
+    heritage: northern European-looking, weathered ruddy skin
+    identity: "Petch, the Ashgrove gamekeeper: man, about 45, lean and leathery, a narrow weathered face"   # derived (named ch 13)
+    hair: short brown hair under a battered felt hat
+    outfit: a long green-brown waxed coat, leather gaiters, a boar-spear with a crossbar below the blade
+  north_rider:
+    aka: [rider]
+    sheet: false
+    heritage: northern European-looking, fair skin
+    identity: a frightened young farmer on a horse white with sweat, a small child in front of him on the saddle
+    outfit: a sweat-soaked undyed linen shirt with the sleeves rolled, a brown leather jerkin hanging open, dark breeches, muddy boots, no hat
+  bay_mare:
+    aka: [bay, horse, mare]
+    creature: true
+    identity: "a riding horse from the Ashgrove stables: a sturdy bay mare of about 15 hands, a rich red-brown coat, black mane, tail and lower legs, a narrow white blaze down her face; a plain worn brown leather saddle and bridle"   # derived
+  old_drake:
+    aka: [drake, big drake, beast]
+    creature: true
+    identity: >-
+      an old, huge ash-drake: the same kind of long, low, heavy, wingless reptilian beast as a common
+      ash-drake but twice the size, as big as two plough horses, about 7 m long and 2 m high at the shoulder;
+      four thick bowed legs with long hooked black claws on the forefeet; a long heavy tail; overlapping
+      scales like grey roof-slate gone black at the edges, old and scarred; a broad blunt head, small deep-set
+      eyes glowing dull orange, a mouth glowing red-orange at the back like a banked fire
 powers:
   human:
     look: pale, cool white light like moonlight on steel, with small white sparks
@@ -823,12 +883,33 @@ props:
     description: a new, heavy black iron padlock hanging on a new black iron hasp screwed into the old, grey, weathered oak of a barn door; the screws bright and new in the old wood
   pens:
     sheet: true
-    # the old stalls of the tithe barn, closed with bars: "too close for a hand" (prose)
+    sheet_layout: >-
+      Object reference sheet on a plain light-grey background with soft studio lighting, fully rendered:
+      exactly three views of the SAME short row of three closed pens standing side by side, with no barn
+      around them. View 1, the large top view: straight-on from the front at eye level, the three barred
+      fronts side by side, the flat plank ceiling closing the top of all three, the bars running from the
+      floor right up to that ceiling. View 2: a three-quarter view from the front left and a little above,
+      so the flat plank roof over the three pens, the barred fronts and the solid plank side wall at the
+      left end all show at once; the back is a plain plank wall; the roof is FLAT, a level plank floor,
+      never pitched or gabled. View 3: a close-up from the aisle side of one door's lock: the solid upright
+      latch plank, the flat iron hasp strap hinged on it folded across onto the iron staple on the post
+      beside it, and the short wooden peg standing upright, dropped down through the staple. No cutaways,
+      no views from inside, no view from directly above, no open tops, no other lock, nothing pushed
+      through the plank. No people, no hands
+    # the old stalls of the tithe barn, closed with bars "a hand's breadth apart"; the peg on a solid plank "where no arm through the bars could bend back to it" (prose)
     description: >-
-      a row of old wooden stalls in a stone barn, each closed across the front with close-set upright
-      wooden bars from floor to head height, the gaps between the bars narrower than a child's hand; a
-      plain wooden bar door in each front held shut with an iron hasp and a wooden peg; each stall about
-      2 m wide and 3 m deep with a low plank partition between stalls, dirty trampled straw on the floor;
+      a row of old wooden stalls in a stone barn, each closed across the front with upright wooden
+      bars from the floor up to the low plank ceiling, the gaps between the bars a hand's breadth wide, room for a man's
+      hand and forearm but never a child's head; a plain wooden bar door in each front, its latch edge one
+      solid upright plank about 30 cm wide; the lock is all on the outside (aisle) face: a flat iron hasp
+      strap hinged on the latch plank folds across onto an iron staple (a closed loop) fixed on the post
+      beside the door, and a short wooden peg is dropped DOWN vertically through the staple from above so
+      the strap can't lift; nothing passes through the plank, and from inside the pen the plank is plain
+      solid wood with no hole, no peg end and no fitting; each stall about
+      2 m wide and 3 m deep, fully closed: solid partition walls of old dark planks between the stalls
+      from floor to ceiling, the barn's stone wall at the back, and overhead a low ceiling of dark planks
+      and joists about 2.2 m up (the floor of the hayloft that runs over the stalls), the front bars running
+      from the floor right up to that ceiling, so nothing can climb out over the top; dirty trampled straw on the floor;
       exactly eight stalls along each side of the barn. They are pens with wooden bars, never iron cages,
       never chained
   merrow_ledger:
@@ -843,7 +924,8 @@ props:
   grey_wagon:
     description: a long farm wagon with a hooped cover of faded grey canvas laced down at the back, drawn by two brown mules, the driver a man in a plain grey coat and hat
   closed_cart:
-    description: a closed box cart of dark, unpainted planks with a plank roof and no windows, the back a tailboard that lets down on chains and is held shut by an iron bar, a narrow driver's box at the front, drawn by two shaggy brown cart-horses   # bigger than first planned: it carries half the thirty-four home (ch 11)
+    description: "a long closed box wagon of dark, unpainted planks bound with iron straps, a low rounded plank roof and no windows, on four big spoked wheels, its floor about a metre off the ground; a narrow driver's box at the front, with the two shaggy brown cart-horses harnessed side by side in front of it, always in front of the wagon, never beside it; the back is a plank door held shut by a heavy iron bar across it; below the door a tailboard lets down LEVEL on two short chains at floor height, like a step, and never reaches the ground (never a ramp); one small iron lamp hung at a back corner"   # bigger than first planned: it carries half the thirty-four home (ch 11). Matches the approved sheet (2026-11-11): four wheels, barred back door with the tailboard step below.
+    sheet: true   # 11/p01 came back with the horses beside it and a ramp for a tailboard
   # ── Parts 10-12 ──
   brass_button:
     description: a single round brass button off a soldier's coat, about 2 cm across, dulled with age, a plain raised rim and a shank on the back
@@ -861,6 +943,30 @@ props:
     description: a short stub of tallow candle in a plain tin dish
   edric_strongbox:
     description: a small, old oak strongbox about 40 cm long bound with black iron straps, its heavy lid standing open, a big iron padlock hanging open from the hasp, a worn red velvet lining   # derived; the household's money, brought up to the study the night Wren vanished (ch 12)
+  # ---- Part 13-14 ----
+  applewood_hare:
+    sheet: true
+    description: a small hand-carved wooden hare about 10 cm long, carved from pale golden applewood, crouched with its legs bunched under it ready to run and its long ears laid back flat along its spine; plainly made, the knife cuts still showing, a little better than the fox
+  farm_cart:
+    sheet: true
+    description: a heavy two-wheeled wooden farm cart of weathered grey planks, a flat bed with low slatted sides, two big iron-rimmed wooden wheels with twelve spokes, long shafts; no canvas, no horse
+  hall_poker:
+    sheet: true
+    description: a long black iron fire poker about 1 m long, one straight rigid round iron rod as thick as a thumb, a plain ring handle at one end and a short side hook beside the point at the other; old, soot-blackened, plainly made
+  edric_sword:
+    sheet: true
+    description: an old-fashioned nobleman's longsword in a scabbard of faded dark-red leather with tarnished silver fittings; a straight double-edged blade, a plain silver crossguard, a grip wound with dark-red cord, a round silver pommel; handsome but plainly long unused
+  rusk_sword:
+    sheet: true
+    description: "Master Rusk's old knight's sword: a plain straight double-edged arming sword about 90 cm long, a narrow blade of grey steel scratched and honed thin, a simple straight iron crossguard, a grip of worn brown leather, a round iron pommel; no decoration"
+  gage_pipe:
+    description: a short black briar pipe with a straight stem, the bowl cold, never lit
+  house_lantern:
+    description: a tall brass house lantern with glass panes and a ring handle, the candle inside gone out
+  coffin:
+    description: a plain coffin of pale new-sawn elm boards, with rope handles; no decoration
+  black_ribbon:
+    description: a narrow black silk hair ribbon about 60 cm long
 locations:
   throat_slope:
     setting: exterior
@@ -1076,6 +1182,24 @@ locations:
       looking from the doors at the near end, the dais and its carved chair are at the far end, the
       fireplace is in the left wall and the tall windows are in the right wall; the long table stands along
       the left wall near the fireplace
+    map:
+      # Battle map for the ch 13 hall fight (2026-11-12). x east, y north, metres. The doors are at the
+      # south end (out to the entrance and the front door); the kitchen passage is at the north end beside
+      # the dais, in the west wall, so the drake lands between the women and the passage.
+      size: [10, 26]
+      depth_scale: 0.7
+      landmarks:
+        hall_doors: {at: [5, 0.3], size: [3, 0.6], aliases: [doors], desc: "the tall double doors at the near end of the hall, out to the entrance and the front door"}
+        dais: {at: [5, 24.5], size: [7, 2.5], desc: "the low wooden dais at the far end, with its one tall carved chair"}
+        fireplace: {at: [0.3, 15], size: [0.6, 3], desc: "the huge stone fireplace in the west wall, a fire burning in it"}
+        long_table: {at: [2.6, 9], size: [1.4, 9], aliases: [table], desc: "the long oak table along the west wall, between the doors and the fireplace, with chairs down both sides"}
+        windows: {line: [[10, 3], [10, 22]], aliases: [window], desc: "the row of tall leaded windows along the east wall, the garden side"}
+        passage_door: {at: [0.3, 21.5], desc: "the low door to the kitchen passage, in the west wall near the dais end"}
+      viewpoints:
+        doors_in: {at: [5, 1.5], desc: "camera just inside the hall doors, looking up the length of the hall"}
+        fire_side: {at: [1.2, 10], desc: "camera against the west wall by the long table, looking across the hall at the windows"}
+        window_side: {at: [8.8, 13], desc: "camera by the east windows, looking across the hall at the fireplace wall"}
+        dais_end: {at: [5, 23], desc: "camera at the dais end, looking back down the hall toward the doors"}
   greywood_ravine:
     # Where the drake lies, and where she kills it (ch 5). Night scenes; the dry year has emptied the stream.
     setting: exterior
@@ -1382,10 +1506,14 @@ locations:
   tithe_barn:
     setting: interior
     sheet: true
+    details:   # draw the pens exactly as on the approved pens sheet (11/p08 sheets disagreed on the lock)
+      - {image: refsheets/prop-pens-v3.png, note: "the pens: their upright bars running from the floor up to the low plank ceiling, the solid plank partitions, and on each door the one solid upright latch plank with its iron hasp strap folded onto a staple on the post and the wooden peg dropped down through the staple, all on the outside - never chains, never a wooden cross-bar, never a peg through the plank, never any other lock"}
     description: >-
       the inside of a long, old stone tithe barn at night: rough grey stone walls, huge dark oak roof
       beams high overhead lost in darkness, a straight aisle of trodden earth and straw down the middle,
-      and on both sides a row of old stalls closed across the front with close-set wooden bars (the pens);
+      and on both sides a row of old stalls closed across the front with wooden bars a hand's breadth apart (the pens),
+      roofed over by the low plank floor of a hayloft about 2.2 m up that runs the length of the barn on each side,
+      so each pen is a closed box with a plank ceiling while the aisle between stays open up to the high roof beams;
       at the far end a plain wooden clerk's table with a stool, an inkwell and a stub of candle, under a
       small high window whose shutters are nailed shut; the near end has the tall double doors
     layout: >-
@@ -1393,6 +1521,38 @@ locations:
       table at the far end; exactly eight barred pens line the left side of the aisle and exactly eight
       the right; the table stands across the far end under the one nailed window; there is no other
       window and no other door. Never mirrored
+  barn_pen:   # derived 2026-11-11: shots from inside a pen got the whole barn as background (11/p13-p15)
+    setting: interior
+    sheet: true
+    sheet_layout: >-
+      Environment reference sheet of the INSIDE of ONE pen, with no people in it, on a single page: three
+      views separated by clear gutters, EVERY view taken from inside the pen, the camera always within its
+      four walls and under its low plank ceiling, never outside it. View 1, the large view: from the back
+      corner of the pen near the stone wall, looking out toward the front: the upright bars filling the
+      frame from the straw floor up to the plank ceiling, the door with its solid latch plank (plain wood on
+      this side), and through the bars the dark aisle of trodden earth and, across it, the barred fronts of
+      the pens opposite under their own low loft. View 2: from just inside the bars, looking the other way
+      at the back: the rough grey stone wall, the plank side walls and the plank ceiling closing in, straw
+      on the floor. View 3: from one side of the pen looking across it: one solid plank partition wall
+      filling the far side, the bars running along the front edge of the frame, the stone wall at the back,
+      the low ceiling overhead. No view from the aisle, no view from outside the pen, no close-up of the lock
+    details:   # the pens' construction, seen from inside: the lock is on the aisle side and never shows in here
+      - image: refsheets/prop-pens-v3.png
+        note: "the pens from outside"
+        instruction: "draw this pen's construction exactly like it: the same upright bars running from the floor right up to the flat plank ceiling, the same solid plank partitions and the same door with its one solid upright latch plank. But every view on this sheet is from INSIDE the pen, and the hasp, staple and peg are all on the outside face of the latch plank: from in here they are completely hidden. Seen from inside, the latch plank is plain, bare wood with no iron, no hasp, no staple, no peg, no hole and no fitting of any kind."
+    description: >-
+      the inside of one pen in an old stone tithe barn at night, a closed box about 2 m wide, 3 m deep and
+      2.2 m high: the back wall is the barn's rough grey stone outer wall; on both sides solid partition
+      walls of old dark planks from floor to ceiling; overhead a low ceiling of dark planks and joists;
+      the front is upright wooden bars a hand's breadth apart from the floor up to the ceiling, with the bar
+      door and its one solid upright latch plank; dirty trampled straw on the floor; through the bars, the
+      dark aisle of trodden earth and, across it, the barred fronts of the pens opposite
+    layout: >-
+      exactly one barred front, the stone wall facing it at the back, a plank partition wall on the left
+      and one on the right, the plank ceiling low overhead; no window and no other opening in the pen. A
+      shot from inside the pen looking toward the back or sides shows only stone, planks, ceiling and straw,
+      never the aisle or the rest of the barn; only a shot toward the front shows the bars, the dark aisle
+      and the pens opposite. Never mirrored
   thorn_stand:
     setting: exterior
     description: >-
@@ -1428,6 +1588,34 @@ locations:
     sheet: true
     description: "the front of an old grey-stone manor house, a little neglected: a wide cobbled forecourt; a flight of five worn stone steps up to a heavy arched oak front door in the middle of the house front; ivy on the walls; a stone mounting block at the foot of the steps; a gravel drive coming in between two weathered stone gateposts; an archway through to the stables"
     layout: "seen from the drive, the house front runs left to right across the frame; the five steps and the arched front door are in the middle; on the upper floor, up and to the left of the door, the tall narrow mullioned nursery window; the stone mounting block stands at the foot of the steps on the right; the gateposts and the drive are behind the camera; the stable archway is in the right-hand wing; exactly one front door"
+    map: &forecourt
+      # Battle map of the Ashgrove forecourt (ch 13, 14), shared by manor_front and manor_gate (2026-11-12).
+      # x east, y north, metres. The house front is the north side, the gates the south side; the kitchen
+      # wing and cellar steps are on the west, the stable wing and archway on the east.
+      size: [44, 50]
+      landmarks:
+        house_front: {line: [[4, 46], [40, 46]], desc: "the grey-stone house front"}
+        front_steps: {at: [22, 44.5], size: [5, 3], aliases: [front steps], desc: "the five worn stone steps up to the front door"}
+        front_door: {at: [22, 46.2], desc: "the heavy arched oak front door, at the top of the steps"}
+        mounting_block: {at: [25.5, 42.5], desc: "the stone mounting block at the foot of the steps, on its east side"}
+        kitchen_wing: {line: [[4, 46], [4, 20]], desc: "the low kitchen wing along the west side of the forecourt"}
+        kitchen_window: {at: [4.3, 30], desc: "the single kitchen window in the kitchen wing"}
+        cellar_steps: {at: [6, 26], size: [2, 3], aliases: [cellar door, cellar], desc: "the worn stone steps going down beside the kitchen wing to the low cellar door"}
+        stable_wing: {line: [[40, 46], [40, 20]], desc: "the stable wing along the east side of the forecourt"}
+        stable_arch: {at: [40, 32], aliases: [stable archway], desc: "the archway through the stable wing to the stable yard"}
+        wall: {line: [[0, 12], [19.5, 12]], desc: "the chest-high fieldstone wall along the bottom of the forecourt, west of the gates"}
+        wall_east: {line: [[24.5, 12], [44, 12]], desc: "the chest-high fieldstone wall along the bottom of the forecourt, east of the gates"}
+        gatepost_west: {at: [19.5, 12], desc: "the west gatepost, a weathered square stone post about 2.5 m tall"}
+        gatepost_east: {at: [24.5, 12], desc: "the east gatepost, a weathered square stone post about 2.5 m tall"}
+        gates: {at: [22, 12], size: [5, 0.6], aliases: [gate, gateway], desc: "the pair of heavy wooden plank gates between the two posts"}
+        drive: {line: [[22, 11], [22, 0]], desc: "the gravel drive running away south between hedges toward the road"}
+      viewpoints:
+        steps_top: {at: [22, 43], desc: "camera at the top of the front steps, looking down the forecourt"}
+        forecourt_mid: {at: [22, 28], desc: "camera in the middle of the forecourt"}
+        behind_gates: {at: [22, 17], desc: "camera inside the forecourt a few strides behind the gates, looking out"}
+        drive_out: {at: [22, 4], desc: "camera out on the drive beyond the gates, looking back at them"}
+        kitchen_corner: {at: [9, 23], desc: "camera by the kitchen wing near the cellar steps"}
+        stable_side: {at: [36, 30], desc: "camera by the stable wing on the east side of the forecourt"}
   east_road:
     setting: exterior
     sheet: true
@@ -1454,6 +1642,59 @@ locations:
     sheet: true
     description: "a small, hard-worked hill farm at Cobb's Ford in late-winter grey: a steep grassy lane climbing from a single crooked thorn tree with a flat stone under it at the bottom of the hill to a low thatched stone farmhouse at the top; a long drystone wall about 1.2 m high along the top of the lane; a muddy yard with a slatted wooden hen-house and brown hens, a small stone barn behind the house, a dark bramble patch behind the barn; bare hills all round"
     layout: "the lane runs straight up the hill away from the thorn tree at the bottom to the yard gate at the top; the drystone wall runs along the left-hand side of the top of the lane, beside the gate; the farmhouse stands at the top on the right, facing down the lane; the hen-house is in the yard on the left; the barn stands behind the farmhouse with the brambles behind it; exactly one thorn tree"
+  # ---- Part 13-14: the Ashfall ----
+  manor_gate:
+    setting: exterior
+    sheet: true
+    description: "the forecourt of an old grey-stone manor seen from the house steps, looking down to the gates: a wide cobbled forecourt; at its far end two weathered square stone gateposts about 2.5 m tall, set in a chest-high wall of grey fieldstone that runs left and right along the bottom of the forecourt; between the posts a pair of heavy wooden plank gates; beyond the gates the gravel drive running away between hedges toward the road; on the left side of the forecourt the stable archway in the stable wing; on the right side the low kitchen wing with a single kitchen window and, beside it, worn stone steps going down to a low cellar door"
+    layout: "looking from the house steps toward the gates: the two gateposts and the gates are at the far end, in the middle; the stable archway is on the left; the kitchen wing with its window and the cellar steps is on the right; exactly two gateposts and one pair of gates; the mounting block stands near the camera on the left at the foot of the steps"
+    map: *forecourt
+  millbeck_bridge:
+    setting: exterior
+    sheet: true
+    description: "the Millbeck bridge: an old humped bridge of grey stone with exactly three round arches over a broad, slow, dark river, the Corran; a single cart's width of cobbled roadway between low stone parapets about 80 cm high; at the near end the road comes down a steep grassy bank to the bridge; reed beds along both banks; flat farmland on the far side"
+    layout: "seen from the near bank: the bridge runs straight away from the camera across the river; the near arch is closest, under the near end of the roadway; the river flows from left to right under it; exactly three arches"
+    map:
+      # Battle map for the ch 13 bridge (2026-11-12). x east, y north, metres. The Corran flows west to east
+      # (left to right seen from the near bank). The near end is the south end, toward Ashgrove; carts cross
+      # southward and turn down the road. The barricade of two overturned wagons guards the east side of the
+      # south bridgehead, against drakes coming along the bank in the smoke. The big drake rises from the
+      # water under the near arch, on its east side, and comes over the east parapet.
+      size: [60, 60]
+      landmarks:
+        river: {line: [[0, 23], [60, 23], [60, 34], [0, 34], [0, 45], [60, 45]], aliases: [corran, water], desc: "the broad dark river"}
+        bridge: {at: [30, 34], size: [5, 28], desc: "the old grey-stone bridge, one cart wide, low parapets"}
+        near_arch: {at: [30, 25], size: [5, 4], desc: "the near arch, under the south end of the roadway"}
+        middle_arch: {at: [30, 34], size: [5, 4], desc: "the middle arch"}
+        far_arch: {at: [30, 43], size: [5, 4], desc: "the far arch, under the north end of the roadway"}
+        east_parapet: {line: [[32.5, 20], [32.5, 48]], aliases: [parapet], desc: "the low stone parapet along the east side of the roadway, about 80 cm high"}
+        bridgehead: {at: [30, 17], size: [10, 6], desc: "the cobbled bridgehead at the south end, where the road comes off the bridge"}
+        barricade: {line: [[33, 20], [41, 15]], aliases: [wagons], desc: "the barricade of two overturned wagons along the east side of the bridgehead, one of them burning"}
+        bank: {line: [[0, 8], [60, 8]], desc: "the top of the steep grassy south bank above the bridgehead"}
+        road_south: {line: [[28, 14], [20, 0]], desc: "the road running south away from the bridge up the bank"}
+        smoke_east: {at: [52, 14], size: [12, 10], desc: "the smoke along the south bank east of the barricade, where the drakes come and go"}
+        reeds: {line: [[0, 21], [26, 21]], desc: "reed beds along the south bank"}
+      viewpoints:
+        bank_top: {at: [22, 8], desc: "camera high at the top of the south bank, looking down onto the bridge"}
+        bridgehead_south: {at: [29, 12], desc: "camera at the foot of the bank behind the bridgehead, looking north along the bridge"}
+        water_east: {at: [37, 23], desc: "camera down at the water's edge east of the near arch, looking up at the bridge"}
+        on_bridge: {at: [30, 31], desc: "camera on the roadway out on the bridge, looking back south at the bridgehead"}
+        inside_barricade: {at: [31, 16], desc: "camera in the bridgehead behind the barricade, looking east over the wagons"}
+        west_parapet: {at: [27.6, 21], desc: "camera at the west parapet at the south end of the bridge, looking east across the roadway"}
+  ford_hill_road:
+    setting: exterior
+    description: "a dusty track running along a hillside high above a broad green valley in high summer: golden grass and gorse on the slope, a river winding through the valley floor, small stone villages and fields far below; on the far horizon a long line of low black ridges with tall columns of smoke standing up off them into a hazy sky"
+  ashgrove_rise:
+    setting: exterior
+    description: "the view from the top of a low rise down onto an old grey-stone manor house among trees: steep slate roofs, tall chimneys, a squat square bell tower at the right-hand end; the burned fields round it black right up to an orchard wall, green inside it; one thin thread of smoke going up from behind the stables"
+  dry_stream:
+    setting: exterior
+    description: "a dry stream bed below an orchard: a narrow channel of pale dry stones and cracked mud between steep earth banks about 1.5 m high, tree roots hanging out from under an overhang of the bank, the gnarled trunks of an orchard above the top of the bank"
+  chapel_ground:
+    setting: exterior
+    sheet: true
+    description: "the small burial ground beside a manor's chapel of pale grey stone: rough grass, a few old leaning headstones, a low wall of grey fieldstone round it, and one huge ancient yew tree with a dark spreading crown; the chapel's arched side door opening onto the grass"
+    layout: "the chapel wall with its arched side door runs along the left side; the great yew stands at the far right; the graves lie between them under the yew; exactly one yew"
 prompt_state_keys: [time, weather]
 
 constraints:

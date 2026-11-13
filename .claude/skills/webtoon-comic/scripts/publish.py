@@ -18,6 +18,9 @@ remembers each visitor's place (localStorage) and the title page offers to conti
 
 Optional settings, all with fallbacks:
   bible.yaml   site: {hero: 01-p23, tagline: "...", epigraph: "...", blurb: "..."}   hero = panel behind the title
+  bible.yaml   site: {arcs: [{n: 1, title: "...", chapters: [1, 14]}, ...]}   groups the parts and the
+               prose chapters by arc (a part belongs to the arc of its first chapter, via `mapping`); an
+               arc with nothing ready yet is listed as coming soon. Without arcs, one flat list
   part-NN.yaml cover: p34          the panel used for the part's card (default: first slice)
                part_title: "..."   default: the "# Chapter N: Title" heading of its source chapter
 
@@ -96,6 +99,19 @@ img{display:block;max-width:100%}
 .part.soon{aspect-ratio:auto;padding:22px 20px;background:transparent;box-shadow:inset 0 0 0 1px var(--line)}
 .part.soon .cap{position:static;padding:0;background:none}
 .part.soon b{color:var(--ash)}
+.arc-nav{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 6px}
+.arc-nav a{padding:7px 14px;border-radius:999px;text-decoration:none;font-size:15px;color:#cfc7b8;
+  box-shadow:inset 0 0 0 1px var(--line)}
+.arc-nav a:hover,.arc-nav a:focus-visible{background:var(--char);color:var(--bone)}
+.arc-nav a b{font-weight:500;color:var(--ember);margin-right:6px}
+.arc{display:grid;gap:22px;scroll-margin-top:16px}
+.arc+.arc{margin-top:26px;padding-top:30px;border-top:1px solid var(--line)}
+.arc-head .n{display:block;font:400 15px/1 var(--text);color:var(--ember);letter-spacing:.06em;
+  text-transform:uppercase;margin-bottom:8px}
+.arc-head h2{font:400 clamp(30px,7vw,42px)/1.05 var(--display);margin:0;color:var(--bone)}
+.arc-head .meta{display:block;margin-top:8px;color:var(--ash);font-size:15px}
+.end .arc-done{font:400 15px/1 var(--text);font-style:normal;color:var(--ember);letter-spacing:.06em;
+  text-transform:uppercase;margin:0 0 10px}
 footer{max-width:760px;margin:0 auto;padding:10px 20px 48px;color:var(--ash);font-size:14px}
 
 /* ---- reader ---- */
@@ -132,6 +148,9 @@ footer{max-width:760px;margin:0 auto;padding:10px 20px 48px;color:var(--ash);fon
 .prose-index .len{color:var(--ash);font-size:15px;margin:0 0 28px}
 .prose-index .back{margin-top:32px;color:var(--ash);font-size:16px}
 .chapters{display:grid;gap:12px}
+.prose-index .arc{gap:12px}
+.prose-index .arc+.arc{margin-top:22px;padding-top:26px}
+.prose-index .arc-head{margin-bottom:4px}
 .chapter{display:flex;align-items:baseline;gap:14px;padding:16px 18px;border-radius:6px;text-decoration:none;
   box-shadow:inset 0 0 0 1px var(--line)}
 .chapter:hover,.chapter:focus-visible{background:var(--char)}
@@ -281,6 +300,44 @@ def main():
         parts.append({"n": n, "name": name, "slices": slices, "script": script})
     ready = [p for p in parts if p["slices"]]
 
+    arcs = [dict(x, n=int(x["n"]), chapters=[int(c) for c in x["chapters"]]) for x in cfg.get("arcs") or []]
+
+    def arc_of_ch(ch):
+        return next((x for x in arcs if x["chapters"][0] <= ch <= x["chapters"][1]), None)
+
+    def arc_of_part(n):
+        return arc_of_ch(int(((bible.get("mapping") or {}).get(n) or [n])[0]))
+
+    def arc_label(x):
+        return f"Arc {x['n']}: {x['title']}"
+
+    def arc_size(x):
+        return x["chapters"][1] - x["chapters"][0] + 1
+
+    def grouped(items, arc_of):
+        """[(arc or None, items)] in arc order; every configured arc is listed, even with nothing in it yet."""
+        if not arcs:
+            return [(None, items)]
+        out = [(x, [i for i in items if arc_of(i) is x]) for x in arcs]
+        loose = [i for i in items if arc_of(i) is None]
+        return out + ([(None, loose)] if loose else [])
+
+    def arc_head(x, count, unit, done_word):
+        if x is None:
+            return ""
+        size = arc_size(x)
+        meta = (f"{count} {unit}s" if count >= size else
+                f"{count} of {size} {unit}s {done_word}" if count else f"Coming soon")
+        return (f"<header class=arc-head><span class=n>Arc {x['n']}</span><h2>{html.escape(x['title'])}</h2>"
+                f"<span class=meta>{meta}</span></header>")
+
+    def arc_end(cur_arc, nxt_arc, unit, n):
+        """The 'End of ...' line, naming the arc when this is its last item."""
+        if cur_arc and nxt_arc is not cur_arc and n == cur_arc["chapters"][1]:
+            return (f"<p class=arc-done>End of {html.escape(arc_label(cur_arc))}</p>"
+                    f"<p>End of {unit} {n}.</p>")
+        return f"<p>End of {unit} {n}.</p>"
+
     def card(p, tag="a"):
         nn = f"{p['n']:02d}"
         cover = p["script"].get("cover")
@@ -312,13 +369,17 @@ def main():
             imgs.append(f"<img src='{j:02d}.jpg?v={stamp}' width={w} height={h} alt='' "
                         f"{'loading=lazy ' if j > 2 else ''}decoding=async>")
         later = [q for q in parts if q["n"] > p["n"]]
+        here = arc_of_part(p["n"])
         if i + 1 < len(ready):
-            nxt = f"<p>End of Part {p['n']}.</p>{card(ready[i + 1])}"
+            nxt = arc_end(here, arc_of_part(ready[i + 1]["n"]), "Part", p["n"]) + card(ready[i + 1])
         elif later:
-            nxt = (f"<p>End of Part {p['n']}. Part {later[0]['n']}, {html.escape(later[0]['name'])}, "
-                   f"is still being drawn.</p>")
+            nxt = (arc_end(here, arc_of_part(later[0]["n"]), "Part", p["n"]) +
+                   f"<p>Part {later[0]['n']}, {html.escape(later[0]['name'])}, is still being drawn.</p>")
         else:
-            nxt = f"<p>End of Part {p['n']}.</p>"
+            coming = next((x for x in arcs if here and x["n"] == here["n"] + 1), None)
+            nxt = arc_end(here, coming, "Part", p["n"]) + (
+                f"<p>Arc {coming['n']}, {html.escape(coming['title'])}, is still being drawn.</p>" if coming and here
+                and p["n"] == here["chapters"][1] else "")
         body = (f"<div class=thread></div><header class=bar><a href='/'>{html.escape(title)}</a>"
                 f"<span>Part {p['n']}: {html.escape(p['name'])}</span></header>"
                 f"<main class=strip>{''.join(imgs)}</main>"
@@ -350,10 +411,18 @@ def main():
         nn = f"{c['n']:02d}"
         d = site / "read" / f"ch-{nn}"
         d.mkdir(parents=True)
-        nxt = f"<p>End of Chapter {c['n']}.</p>" + (chapter_link(chapters[i + 1]) if i + 1 < len(chapters) else "")
+        here = arc_of_ch(c["n"])
+        if i + 1 < len(chapters):
+            nxt = arc_end(here, arc_of_ch(chapters[i + 1]["n"]), "Chapter", c["n"]) + chapter_link(chapters[i + 1])
+        else:
+            coming = next((x for x in arcs if here and x["n"] == here["n"] + 1), None)
+            nxt = arc_end(here, coming, "Chapter", c["n"]) + (
+                f"<p>Arc {coming['n']}, {html.escape(coming['title'])}, is still being written.</p>" if coming and here
+                and c["n"] == here["chapters"][1] else "")
+        kicker = f"Arc {here['n']} · Chapter {c['n']}" if here else f"Chapter {c['n']}"
         body = (f"<div class=thread></div><header class=bar><a href='/read/'>{html.escape(title)}</a>"
                 f"<span>Chapter {c['n']}: {html.escape(c['name'])}</span></header>"
-                f"<article class=prose><span class=kicker>Chapter {c['n']}</span><h1>{html.escape(c['name'])}</h1>"
+                f"<article class=prose><span class=kicker>{kicker}</span><h1>{html.escape(c['name'])}</h1>"
                 f"<p class=len>{c['words']:,} words, about {c['mins']} minutes</p>{c['html']}</article>"
                 f"<section class=end>{nxt}<a class=home href='/read/'>All chapters</a></section>"
                 f"<script src='/reader.js?v={stamp}'></script>")
@@ -367,7 +436,9 @@ def main():
         body = (f"<header class=bar><a href='/'>{html.escape(title)}</a><span>The story in prose</span></header>"
                 f"<section class=prose-index><span class=kicker>The story in prose</span>"
                 f"<h1>{html.escape(title)}</h1><p class=len>{len(chapters)} chapters, {words:,} words</p>"
-                f"<div class=chapters>{''.join(chapter_link(c) for c in chapters)}</div>"
+                + "".join(f"<section class='arc chapters' id=arc-{x['n'] if x else 'more'}>"
+                          + arc_head(x, len(cs), "chapter", "written") + "".join(chapter_link(c) for c in cs)
+                          + "</section>" for x, cs in grouped(chapters, lambda c: arc_of_ch(c["n"]))) +
                 f"<p class=back><a href='/'>Back to the comic</a></p></section>")
         (site / "read" / "index.html").write_text(
             page(f"The story in prose · {title}", body, "reader", "",
@@ -391,16 +462,25 @@ def main():
            if cfg.get("epigraph") else "")
     blurb = f"<p class=blurb>{html.escape(' '.join(str(cfg['blurb']).split()))}</p>" if cfg.get("blurb") else ""
     start = (f"<a class=go href='/part-{ready[0]['n']:02d}/'>Start reading</a>" if ready else "")
+    def soon(p):
+        return (f"<div class='part soon'><span class=cap><span class=n>Part {p['n']}</span>"
+                f"<b>{html.escape(p['name'])}</b><span class=meta>Coming soon</span></span></div>")
     cards = []
-    for p in parts:
-        if p["slices"]:
-            cards.append(card(p))
+    groups = grouped(parts, lambda p: arc_of_part(p["n"]))
+    if len([x for x, _ in groups if x]) > 1:
+        cards.append("<nav class=arc-nav aria-label=Arcs>" + "".join(
+            f"<a href='#arc-{x['n']}'><b>Arc {x['n']}</b>{html.escape(x['title'])}</a>" for x, _ in groups if x)
+            + "</nav>")
+    for x, ps in groups:
+        inner = "".join(card(p) if p["slices"] else soon(p) for p in ps)
+        if x is None and not arcs:
+            cards.append(inner)
         else:
-            cards.append(f"<div class='part soon'><span class=cap><span class=n>Part {p['n']}</span>"
-                         f"<b>{html.escape(p['name'])}</b><span class=meta>Coming soon</span></span></div>")
+            head = arc_head(x, len([p for p in ps if p["slices"]]), "part", "drawn")
+            cards.append(f"<section class=arc id=arc-{x['n'] if x else 'more'}>{head}{inner}</section>")
     names = json.dumps({f"{p['n']:02d}": f"Part {p['n']}" for p in ready})
     body = (f"<section class=hero>{hero_img}<div class=hero-in><h1>{h1}</h1>{tag}{epi}{blurb}{start}{prose_link}</div></section>"
-            f"<section class=parts id=parts><h2>Parts</h2>{''.join(cards)}</section>" +
+            f"<section class=parts id=parts>{'' if arcs else '<h2>Parts</h2>'}{''.join(cards)}</section>" +
             f"<footer>Updated {time.strftime('%-d %B %Y')}</footer><script src='/index.js?v={stamp}'></script>")
     (site / "index.html").write_text(page(title, body, "", f"data-parts='{html.escape(names)}'",
                                           og_meta(cfg, title, cfg.get("blurb"), "/img/hero.jpg", "/")), encoding="utf-8")

@@ -157,6 +157,13 @@ the chapter's prose. Every prose change after the script exists means renumberin
 
 ## Comic pipeline notes
 
+### Chapter length and action planning (from arc 2)
+Aim for **85–100 panels a chapter** (Bennet, 2026-11-12). The extra length goes into action that is
+planned, not padded: every fight location gets a `map` in bible.yaml, every action panel gets
+`positions` and `camera`, and each fight gets a beat sheet (who moves where, in order) so frames follow
+on from each other (`references/action-staging.md`). Plan this when the chapter's scene list is made,
+so the prose carries enough distinct moves.
+
 ### Flashback / memory panels
 A panel that shows something the reader has already seen is **the earlier panel itself, faded**, not
 a redraw: `python3 .claude/skills/webtoon-comic/scripts/memory_panel.py comic/panels/02-pNN.png

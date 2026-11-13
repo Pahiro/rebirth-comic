@@ -146,6 +146,140 @@ def save_panel(part, panel):
     path.write_text(out, encoding="utf-8")
 
 
+# ── panel delete / restore / reorder: move whole panel blocks, keep comments and ids ──
+# Panel ids never change, so art, status, requests and ledger keys stay attached to their panel.
+def deleted_path(part):
+    return COMIC / "parts" / f"part-{part:02d}.deleted.json"
+
+
+def order_of(lines):
+    return [p["id"] for p in (yaml.safe_load("\n".join(lines)) or {}).get("panels") or []]
+
+
+def write_lines(part, lines, expect_ids):
+    """Write the part file, but only if it parses and has exactly the panels expected, in that order."""
+    out = "\n".join(lines)
+    got = order_of(lines)
+    if got != expect_ids:
+        raise ValueError("the part file didn't read back as expected; nothing was saved")
+    path = part_path(part)
+    shutil.copy(path, path.with_suffix(".yaml.bak"))
+    path.write_text(out, encoding="utf-8")
+
+
+def cut_block(lines, pid):
+    """Remove a panel's block; returns (new lines, block lines, index it was cut at)."""
+    start, end = panel_block(lines, pid)
+    block = lines[start:end]
+    rest = lines[:start] + lines[end:]
+    # don't leave two blank lines where the panel was
+    if 0 < start < len(rest) and not rest[start - 1].strip() and not rest[start].strip():
+        del rest[start]
+    return rest, block, start
+
+
+def art_files(part, pid, folder=None):
+    d = COMIC / "panels" / (folder or "")
+    return [f for ext in ("png", "jpg", "jpeg", "webp") if (f := d / f"{part:02d}-{pid}.{ext}").exists()]
+
+
+def delete_panel(part, pid):
+    lines = part_path(part).read_text(encoding="utf-8").split("\n")
+    ids = order_of(lines)
+    if pid not in ids:
+        raise KeyError(pid)
+    i = ids.index(pid)
+    rest, block, _ = cut_block(lines, pid)
+    write_lines(part, rest, ids[:i] + ids[i + 1:])
+    moved = []
+    gone = COMIC / "panels" / "deleted"
+    for f in art_files(part, pid):
+        gone.mkdir(exist_ok=True)
+        dest = gone / f.name
+        if dest.exists():      # an older deletion of the same id: keep it, under a dated name
+            dest.rename(gone / f"{f.stem}.{time.strftime('%Y%m%d-%H%M%S')}{f.suffix}")
+        shutil.move(f, dest)
+        moved.append(f.name)
+    store = load_json(deleted_path(part), [])
+    store = [d for d in store if d["id"] != pid]
+    store.append({"id": pid, "after": ids[i - 1] if i else None, "before": ids[i + 1] if i + 1 < len(ids) else None,
+                  "at": time.strftime("%Y-%m-%d %H:%M:%S"), "art": moved, "lines": block})
+    deleted_path(part).write_text(json.dumps(store, indent=1, ensure_ascii=False), encoding="utf-8")
+
+
+def restore_panel(part, pid):
+    store = load_json(deleted_path(part), [])
+    entry = next((d for d in store if d["id"] == pid), None)
+    if not entry:
+        raise KeyError(pid)
+    lines = part_path(part).read_text(encoding="utf-8").split("\n")
+    ids = order_of(lines)
+    if pid in ids:
+        raise ValueError(f"part {part} already has a panel {pid}")
+    block = entry["lines"]
+    # back where it was: after its old predecessor, else before its old successor, else at the end
+    if entry.get("after") in ids:
+        at = panel_block(lines, entry["after"])[1]
+        new_ids = ids[:ids.index(entry["after"]) + 1] + [pid] + ids[ids.index(entry["after"]) + 1:]
+    elif entry.get("before") in ids:
+        at = panel_block(lines, entry["before"])[0]
+        new_ids = ids[:ids.index(entry["before"])] + [pid] + ids[ids.index(entry["before"]):]
+    elif ids:
+        at = panel_block(lines, ids[-1])[1]
+        new_ids = ids + [pid]
+    else:
+        raise ValueError("the part has no panels to put it next to")
+    write_lines(part, lines[:at] + block + lines[at:], new_ids)
+    for name in entry.get("art") or []:
+        src, dest = COMIC / "panels" / "deleted" / name, COMIC / "panels" / name
+        if src.exists() and not dest.exists():
+            shutil.move(src, dest)
+    deleted_path(part).write_text(json.dumps([d for d in store if d["id"] != pid], indent=1, ensure_ascii=False),
+                                  encoding="utf-8")
+
+
+def move_panel(part, pid, d):
+    lines = part_path(part).read_text(encoding="utf-8").split("\n")
+    ids = order_of(lines)
+    i = ids.index(pid)
+    j = i + d
+    if not 0 <= j < len(ids):
+        raise ValueError("already at the end")
+    new_ids = list(ids)
+    new_ids[i], new_ids[j] = new_ids[j], new_ids[i]
+    rest, block, _ = cut_block(lines, pid)
+    if d < 0:
+        at = panel_block(rest, ids[j])[0]
+    else:
+        at = panel_block(rest, ids[j])[1]
+    write_lines(part, rest[:at] + block + rest[at:], new_ids)
+
+
+def move_text(part, src_id, dst_id, indexes):
+    """Move balloons from one panel to another. Dragged pins and tail aims belong to the old
+    panel's picture, so they're dropped. Moving forward puts them first, moving back puts them last."""
+    script = load_part(part)
+    ids = [p["id"] for p in script["panels"]]
+    src = next(p for p in script["panels"] if p["id"] == src_id)
+    dst = next(p for p in script["panels"] if p["id"] == dst_id)
+    texts = src.get("text") or []
+    indexes = sorted(set(indexes))
+    if not indexes or any(not 0 <= k < len(texts) for k in indexes):
+        raise ValueError("no such balloon")
+    moving = [texts[k] for k in indexes]
+    for t in moving:
+        t.pop("at", None)
+        t.pop("to", None)
+    src["text"] = [t for k, t in enumerate(texts) if k not in indexes]
+    if not src["text"]:
+        del src["text"]
+    forward = ids.index(dst_id) > ids.index(src_id)
+    dst["text"] = moving + (dst.get("text") or []) if forward else (dst.get("text") or []) + moving
+    save_panel(part, src)
+    save_panel(part, dst)
+    return len(moving)
+
+
 # ── rendering ───────────────────────────────────────────────────────────────
 def fonts():
     global FONTS
@@ -342,7 +476,50 @@ def state(part):
                     "characters": sorted((bible.get("characters") or {}).keys()),
                     "frames": list(letter.FRAMES), "gaps": list(letter.GAPS),
                     "auto_place": bool(script.get("auto_place", True)),
+                    "deleted": [{"id": d["id"], "after": d.get("after"), "at": d.get("at"),
+                                 "image": url(f"panels/deleted/{d['art'][0]}") if d.get("art") else None,
+                                 "summary": deleted_summary(d)}
+                                for d in reversed(load_json(deleted_path(part), []))],
                     "jobs": [public(j) for j in JOBS]})
+
+
+def deleted_summary(d):
+    try:
+        p = yaml.safe_load("panels:\n" + "\n".join(d["lines"]))["panels"][0]
+    except Exception:      # noqa: BLE001
+        return ""
+    words = " / ".join(t.get("text", "") for t in p.get("text") or [])
+    return f"{p.get('shot', '')}: {words or p.get('action', '')}"
+
+
+def panel_op(part, fn, *args):
+    with LOCK:
+        try:
+            out = fn(part, *args)
+        except (KeyError, ValueError, StopIteration) as e:
+            return jsonify({"error": str(e) or "no such panel"}), 400
+    return jsonify({"ok": True, "result": out})
+
+
+@app.post("/api/panel-delete/<int:part>/<pid>")
+def api_delete_panel(part, pid):
+    return panel_op(part, delete_panel, pid)
+
+
+@app.post("/api/panel-restore/<int:part>/<pid>")
+def api_restore_panel(part, pid):
+    return panel_op(part, restore_panel, pid)
+
+
+@app.post("/api/panel-move/<int:part>/<pid>")
+def api_move_panel(part, pid):
+    return panel_op(part, move_panel, pid, -1 if request.get_json().get("dir", 1) < 0 else 1)
+
+
+@app.post("/api/text-move/<int:part>")
+def api_move_text(part):
+    b = request.get_json()
+    return panel_op(part, move_text, b["from"], b["to"], b["indexes"])
 
 
 @app.post("/api/render/<int:part>/<pid>")

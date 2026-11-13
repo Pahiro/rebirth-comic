@@ -1210,10 +1210,10 @@ events:
     note: The Duke's visit, "that same evening", on his way to business in Wendle.
   - at: 10/p65
     set: {time: evening}
-  - at: 10/p71
+  - at: 10/p72
     set: {time: night}
     note: '"At the carriage door, under the torches".'
-  - at: 10/p75
+  - at: 10/p76
     set:
       time: night
       weather: clear and cold, stars
@@ -1223,7 +1223,7 @@ events:
       maribel.outfit:
         base: a plain long-sleeved cream linen nightdress to the ankles, bare feet
         back: plain back of the cream nightdress
-  - at: 10/p83
+  - at: 10/p84
     set:
       time: dusk, tomorrow, as Wren imagines it
       weather: grey and raw, old slush in the lanes
@@ -1231,18 +1231,18 @@ events:
         kind worried pale-blue eyes, a wide mouth'
       nurse.hair: frizzy ginger hair faded and threaded with grey, pinned up under a white linen cap
     note: 'Nurse waiting on the market cross (imagined, the night before). Nurse "was old, and her feet hurt", about 45 now, fifteen years after the birth.'
-  - at: 10/p84
+  - at: 10/p85
     set: {time: night, weather: clear and cold, stars}
-  - at: 10/p86
+  - at: 10/p87
     set:
       time: day, in the old life
       weather: grey ash drifting down from a dark sky
     note: Cassian's war, remembered (never on the page before, so it is drawn, not a memory panel).
-  - at: 10/p87
+  - at: 10/p88
     set:
       time: night
       weather: clear and cold, stars
-  - at: 10/p90
+  - at: 10/p91
     set:
       time: early morning, the Friday
       weather: grey and raw, old slush in the lanes
@@ -1251,7 +1251,7 @@ events:
           her elder sister's old one, long fitted sleeves, a small white linen collar, a narrow black belt at
           the waist, black leather shoes
         back: plain back of the slate-blue gown, buttoned down the spine with small black buttons
-  - at: 10/p95
+  - at: 10/p96
     set:
       time: Friday, market day, early afternoon
       wren.outfit:
@@ -1261,7 +1261,7 @@ events:
           clasp; black wool stockings, black leather ankle boots
         back: plain back of the charcoal-grey cloak, its hood hanging down behind
     note: '"I''d worn my plainest dress under my cloak" (prose); the dress is derived.'
-  - at: 10/p99
+  - at: 10/p100
     set:
       wren.outfit:
         base: her plainest dress, an old, faded dun-brown wool dress with a high round neck and no collar, long
@@ -1270,13 +1270,13 @@ events:
         back: plain back of the faded dun-brown dress, buttoned at the neck with two horn buttons
       wren.injury: soot rubbed into her face, her neck and the backs of her hands, grimy as a street child
     note: Quill takes her cloak, shoes and stockings and gives her the soot.
-  - at: 10/p101
-    set: {time: late afternoon, the light going}
   - at: 10/p102
-    set: {time: dusk}
+    set: {time: late afternoon, the light going}
   - at: 10/p103
+    set: {time: dusk}
+  - at: 10/p104
     set: {time: 'dusk, the lamps just lit'}
-  - at: 10/p109
+  - at: 10/p110
     set:
       wren.outfit:
         base: her plainest dress, an old, faded dun-brown wool dress with a high round neck, long sleeves a
@@ -1286,10 +1286,10 @@ events:
       wren.injury: soot and slush on her face, neck and hands; her lower lip split and bleeding down her chin;
         her left eye swollen half shut and darkening purple; bruises on her left cheekbone and jaw
     note: '"I felt my lip split against my teeth ... the split lip and the swollen eye" (prose).'
-  - at: 10/p111
+  - at: 10/p112
     set:
       tanner_younger.holding: kitchen_knife
-  - at: 10/p113
+  - at: 10/p114
     set:
       tanner_younger.holding: cut_braid
       wren.hair: very dark brown hair, almost black, hacked off short and ragged at the nape with a blunt knife,
@@ -1298,7 +1298,7 @@ events:
         her left eye swollen half shut and darkening purple; bruises on her left cheekbone and jaw; a shallow
         knife cut in her scalp behind her right ear, bleeding into the cropped hair
     note: '"Hair sells" ... "the cut on my scalp where the knife had slipped" (prose).'
-  - at: 10/p114
+  - at: 10/p115
     set:
       tanner_younger.holding: ''
   # ── Part 11 / chapter 11: Caught in the Act ─────────────────────────────────
@@ -1353,7 +1353,7 @@ events:
           tall brown riding boots
         back: plain back of the heavy brown riding coat, a long vent
     note: derived riding coat for the night ride; Wren goes home in it (part 12).
-  - at: 11/p90
+  - at: 11/p91
     set: {time: the first grey before dawn}
   - at: 11/p94
     set: {time: 'early morning, just after dawn'}
@@ -1385,7 +1385,7 @@ events:
     note: '"her good gown, the green one, the one she''d worn to the Hall of the Dawn ... creased all the way down, in straight hard lines" (prose).'
   - at: 12/p35
     set: {time: afternoon}
-  - at: 12/p45
+  - at: 12/p50
     set:
       time: evening
       lady_isolde.outfit: ''
@@ -1404,7 +1404,7 @@ events:
           a small cream linen collar, a narrow brown leather belt, plain brown leather shoes
         back: plain back of the dark-green gown, laced closed with brown cord
     note: '"me in the doorway with a cap over what was left of my hair" (prose); "the bruises had gone yellow at the edges" that night.'
-  - at: 12/p52
+  - at: 12/p57
     set:
       time: night
       wren.outfit:
@@ -1415,24 +1415,24 @@ events:
       maribel.outfit:
         base: a plain long-sleeved cream linen nightdress to the ankles, bare feet
         back: plain back of the cream nightdress
-  - at: 12/p59
+  - at: 12/p64
     set:
       time: first light, the morning after the barn
       weather: grey and raw
     note: what Quill hears by the end of the week, told over the found Duke.
-  - at: 12/p60
+  - at: 12/p65
     set: {time: 'evening, the same day'}
-  - at: 12/p61
+  - at: 12/p66
     set:
       time: a grey day, a week later
-  - at: 12/p62
+  - at: 12/p67
     set:
       time: evening
       maribel.outfit:
         base: a long, plain dark-green wool day gown to the ankles, fitted to the waist, with long fitted sleeves,
           a small cream linen collar, a narrow brown leather belt, plain brown leather shoes
         back: plain back of the dark-green gown, laced closed with brown cord
-  - at: 12/p64
+  - at: 12/p69
     set:
       time: midday, a Tuesday in the first week of spring
       weather: clear, mild and blue, not a cloud
@@ -1444,12 +1444,12 @@ events:
         front: a small gold sunburst brooch pinned over his heart on the left breast of the coat
         back: plain back of the long dark-green coat, a single vent
     note: '"his old good coat buttoned to the throat, the sunburst over his heart" (prose).'
-  - at: 12/p69
+  - at: 12/p74
     set:
       time: day
       weather: grey and mild
       rusk.outfit: ''
-  - at: 12/p72
+  - at: 12/p77
     set:
       kiln_lane.place: 'a narrow cobbled lane running downhill out of a small town, between low stone cottages,
         to a village smithy at its bottom beside a shallow stream: a low stone forge with a thatched roof and a
@@ -1457,7 +1457,7 @@ events:
         by the door, a small muddy yard with chickens, a hand-cut wooden sign hanging over the door carved with
         a hammer and a horseshoe; early spring, bare trees just budding, no autumn leaves'
     note: the lane's description says autumn; the Vales leave in spring.
-  - at: 12/p73
+  - at: 12/p78
     set:
       time: a mild grey morning, three weeks after the barn
       kiln_lane.place: ''
@@ -1480,8 +1480,255 @@ events:
         back: plain back of the cut-down brown wool dress
       rook.injury: the cut through her right eyebrow closed to a thin pink line
     note: '"in my cap and breeches" ... "a brown wool dress somebody had cut down for her ... Her hair had begun to grow out. The cut through her eyebrow had closed to a thin pink line" (prose).'
-  - at: 12/p91
+  - at: 12/p88
+    set: {rook.holding: applewood_fox}
+    note: she takes the carved fox from Wren and keeps it (p88 on; p97 at the gate)
+  - at: 12/p96
     set: {time: dusk}
-  - at: 12/p92
+  - at: 12/p97
     set:
       time: a grey morning, weeks later
+
+    # ── Part 13 / chapter 13: Ashfall ──
+  - at: 13/p01
+    set:
+      time: mid-morning, high summer, about four months after the barn
+      weather: hot, hazy and still
+      rook.holding: ''
+      fenn_farm.place: 'a small, hard-worked hill farm at Cobb''s Ford in high summer: a steep lane of green grass
+        climbing from a single crooked thorn tree in full dark-green leaf with a flat stone under it at the bottom
+        of the hill to a low thatched stone farmhouse at the top; a long drystone wall about 1.2 m high along the
+        top of the lane; a dusty yard with a slatted wooden hen-house and brown hens, a small stone barn behind the
+        house, a dark bramble patch in leaf behind the barn; the hills all round golden with dry summer grass'
+    note: '"She was waiting at the gate, the way she had been the time before" (prose); summer, so a summer sheet
+      of the farm.'
+  - at: 13/p10
+    set:
+      time: late afternoon
+      fenn_farm.place: ''
+  - at: 13/p14
+    set:
+      time: night, about midnight
+      weather: clear and warm, a glow low in the east
+      wren.outfit:
+        base: a long, plain, high-necked day gown of faded slate-blue wool reaching her ankles, made over from her
+          elder sister's old one, long fitted sleeves, a small white linen collar, a narrow black belt at the waist,
+          black leather shoes
+        back: plain back of the slate-blue gown, buttoned down the spine with small black buttons
+      wren.hair: very dark brown hair, almost black, hacked off short and ragged at the nape, mostly hidden under
+        a plain flat dark-grey wool cap pulled down to her ears, the blunt fringe showing
+    note: at home in the evening she is in the made-over slate-blue day gown and cap (12/p50 look); she climbs the
+      roof ledge in it.
+  - at: 13/p20
+    set:
+      weather: warm night, smoke drifting, the eastern sky glowing orange low down
+      lord_edric.outfit:
+        base: 'shirt-sleeves: a plain ivory linen shirt open at the throat with the sleeves pushed up, no coat, no
+          waistcoat, charcoal breeches, tall black riding boots'
+        back: plain back of the linen shirt, braces crossing over it
+    note: '"My father stood on the steps in his shirt" (prose).'
+  - at: 13/p23
+    set:
+      lord_edric.carrying: edric_sword
+    note: his father's sword buckled on over his shirt, "buckled on wrong" (prose).
+  - at: 13/p30
+    set:
+      rusk.holding: rusk_sword
+  - at: 13/p31
+    set:
+      wren.holding: hall_poker
+  - at: 13/p37
+    set:
+      manor_front.door: 'the front door smashed out: the heavy arched oak door and its whole frame torn out of the doorway,
+        splintered planks and a twisted iron hinge hanging from the stonework, broken wood strewn down the five steps, the
+        stone round the arch cracked; the dark hall gaping beyond the empty doorway'
+    note: '"It came out through the front door after me, taking the frame with it" (ch 13). Shown broken in p37 itself.'
+  - at: 13/p60
+    set:
+      wren.holding: ''
+      wren.carrying: arming_sword
+      wren.outfit:
+        base: the dark clothes she hunts in, close-fitting and plain, sized for her now - a dark-brown wool coat to
+          mid-thigh buttoned to the throat, a dark-grey linen shirt, dark-brown wool breeches, black leather knee
+          boots, a plain black leather belt with a short knife in a sheath on the right hip, a flat dark-grey wool
+          cap pulled low
+        back: plain back of the dark-brown coat, the flat grey cap
+      wren.hair: very dark brown hair, almost black, cropped short and ragged at the nape, a little evened out, under
+        the flat dark-grey cap, the blunt fringe showing
+    note: the cap and breeches from the tack room; her sword from under the nursery hearth board.
+  - at: 13/p62
+    set:
+      weather: ashfall
+  - at: 13/p64
+    set:
+      rusk.outfit:
+        base: 'his old good coat: a long, old-fashioned dark-green broadcloth coat to the knee, carefully brushed,
+          its cut thirty years out of date and worn shiny at the seams, a row of dull brass buttons, buttoned to the
+          throat, over a plain dark waistcoat, faded dark-blue wool breeches, old brown riding boots polished as well
+          as they will go'
+        front: a small gold sunburst brooch pinned over his heart on the left breast of the coat
+        back: plain back of the long dark-green coat, a single vent
+    note: 'he has put his old good coat on for the gate (ch 14: "He''d put the coat on. Of course he had."); seen
+      in the cross-cut.'
+  - at: 13/p67
+    set:
+      wren.injury: her face and clothes grey-black with ash, a smear of blood at the corner of her mouth and down
+        her chin
+    note: 'the forced breakthrough tears her channels: blood in her mouth from here (power-and-seal.md).'
+  - at: 13/p70
+    set:
+      time: the last hour before first light
+      dagny.identity: 'Dagny: woman, about 24, very tall (188 cm) and powerfully built, broad shoulders and heavy
+        arms, a broad, strong, weather-reddened face dusted with freckles, a wide mouth made for laughing and shouting,
+        pale blue eyes, a short pale scar through the point of her chin; young, the face smoother and fuller than
+        in later years'
+      dagny.hair: ''
+      dagny.outfit:
+        base: a brigandine of small riveted steel plates, worn but sound, over a rust-red quilted gambeson, steel
+          vambraces, a wide brown leather belt with an iron axe-ring at the left hip, dark-brown wool trousers, heavy
+          black boots; grey with ash
+        back: plain back of the riveted brigandine, no emblem
+      wren.holding: arming_sword
+      wren.carrying: ''
+    note: 'Dagny twelve years before the Throat: the living look, braids restored (Bennet 2026-11-12; chain from dagny-v1).'
+  - at: 13/p91
+    set:
+      time: first grey light
+      gage.injury: his left arm strapped across his chest in a dirty linen sling, a bloody graze down that cheek
+    note: '"with his arm strapped up" (prose).'
+
+    # ── Part 14 / chapter 14: The Gate ──
+  - at: 14/p01
+    set:
+      time: early morning, the sun just up behind the smoke
+      weather: still and grey, a thin haze of ash in the air, ash lying thick on the ground
+      rusk.holding: ''
+      wren.holding: ''
+      wren.carrying: arming_sword
+  - at: 14/p06
+    set:
+      wren.carrying: ''
+      wren.outfit:
+        base: a long, plain, high-necked day gown of faded slate-blue wool reaching her ankles, made over from her
+          elder sister's old one, long fitted sleeves, a small white linen collar, a narrow black belt at the waist,
+          black leather shoes
+        back: plain back of the slate-blue gown, buttoned down the spine with small black buttons
+      wren.hair: very dark brown hair, almost black, cropped short and ragged at the nape, a little evened out, the
+        blunt fringe; no cap
+    note: the dress from the saddlebag, over the ash and blood; the cap hidden with the breeches (prose). Injury from
+      13/p59 still on her.
+  - at: 14/p09
+    set:
+      orchard.place: 'an old walled orchard behind a manor, burned: gnarled apple trees in rows, their lower leaves
+        scorched brown, the grass between them burned off to grey ash right to the roots, a high wall of grey fieldstone
+        along the far side; grey ash lying everywhere'
+      lady_isolde.hair: long dark chestnut-brown hair streaked with grey, completely loose and hanging down her back,
+        tangled, with ash in it
+      lady_isolde.outfit:
+        base: a long, high-waisted gown of dark moss-green wool with long fitted sleeves and a square neckline edged
+          in plain cream lace, a narrow dark-brown leather belt, a small silver locket on a fine chain, plain dark-brown
+          leather shoes; the skirt grey with ash from the hem to the knees and torn at the hem
+        back: plain back of the moss-green gown, laced closed down the spine with dark-green cord, ash-grey at the
+          hem
+      lady_isolde.injury: her face black with ash except where tears have run through it
+    note: '"her good gown, the green one ... grey to the knees with ash, and torn at the hem. Her hair was down."
+      (prose).'
+  - at: 14/p20
+    set:
+      orchard.place: ''
+      manor_gate.place: 'the forecourt of an old grey-stone manor seen from the house steps, looking down to the gateway,
+        the morning after a fight: a wide cobbled forecourt; at its far end the left-hand square stone gatepost cracked
+        through and leaning out over the drive, the right-hand post standing; the heavy plank gates smashed to pieces
+        and strewn across the cobbles; two farm carts thrown over on their sides; a deep furrow gouged down the gravel
+        drive beyond; a chest-high wall of grey fieldstone along the bottom of the forecourt; on the left the stable
+        archway; on the right the low kitchen wing with its window and the cellar steps; ash over everything'
+      lord_edric.outfit:
+        base: 'shirt-sleeves: a plain ivory linen shirt open at the throat with the sleeves pushed up, black with
+          soot and dried blood all down the left side, no coat, no waistcoat, charcoal breeches, tall black riding
+          boots grey with ash'
+        back: plain back of the filthy linen shirt, braces crossing over it
+      rusk.outfit:
+        base: 'his old good coat: a long, old-fashioned dark-green broadcloth coat to the knee, carefully brushed,
+          its cut thirty years out of date and worn shiny at the seams, a row of dull brass buttons, buttoned to the
+          throat, over a plain dark waistcoat, faded dark-blue wool breeches, old brown riding boots polished as well
+          as they will go'
+        front: a small gold sunburst brooch pinned over his heart on the left breast of the coat
+        back: plain back of the long dark-green coat, a single vent
+    note: '"The gate was down ... His shirt was black down one side." Rusk "had put the coat on" for the gate.'
+  - at: 14/p28
+    set:
+      time: dusk
+  - at: 14/p29
+    set:
+      time: night
+      wren.injury: ''
+    note: the vigil in the chapel (silent beat); she has washed.
+  - at: 14/p34
+    set:
+      time: morning, the day after
+      weather: clear summer sun
+      chapel_ground.aftermath: 'the day after the Ashfall: grey ash lying over everything like a grey fleece - on the grass, the paths, the roofs, sills, walls and steps, drifted in the corners and along the hedge bottoms, trodden into grey mud where people have walked; the hedges and nearby fields burned black, the leaves of the trees singed brown and dusted grey; the far hills beyond untouched'
+      practice_yard.aftermath: 'the day after the Ashfall: grey ash lying over everything like a grey fleece - on the grass, the paths, the roofs, sills, walls and steps, drifted in the corners and along the hedge bottoms, trodden into grey mud where people have walked; the hedges and nearby fields burned black, the leaves of the trees singed brown and dusted grey; the far hills beyond untouched'
+      manor_gate.place: ''
+      manor_front.door: ''
+      lady_isolde.injury: ''
+      wren.injury: ''
+      lord_edric.carrying: ''
+      lady_isolde.hair: long dark chestnut-brown hair pinned up neatly at the back of the head, a few loose strands
+        at the temples, a streak of silver-grey at the left temple, wider than in the summer, and fine threads of
+        grey through the rest
+      lady_isolde.outfit:
+        base: 'mourning: a long, high-waisted gown of plain black wool with long fitted sleeves and a high plain neck,
+          no lace, a narrow black belt, the small silver locket on its fine chain, black leather shoes'
+        back: plain back of the black gown, laced closed down the spine with black cord
+      wren.outfit:
+        base: 'mourning: a long, plain, high-necked gown of black wool reaching her ankles, long fitted sleeves, no
+          collar, a narrow black belt, black stockings and black leather shoes'
+        back: plain back of the black gown, buttoned down the spine with small black buttons
+    note: '"My mother came in to dress me for the burying" (prose): both in black from here.'
+  - at: 14/p40
+    set:
+      time: midday
+      lord_edric.outfit:
+        base: 'mourning: a long, fitted black wool frock coat, a black waistcoat, a plain white linen shirt with a
+          black neckcloth, black breeches, polished black riding boots'
+        back: plain back of the black frock coat
+      maribel.outfit:
+        base: 'mourning: a long, plain black wool gown to the ankles, fitted to the waist, with long fitted sleeves
+          and a high neck, a narrow black belt, black leather shoes'
+        back: plain back of the black gown, laced closed with black cord
+      old_mags.outfit: 'her best black: an old-fashioned black wool dress, clean and pressed, a white linen cap, no
+        apron'
+  - at: 14/p46
+    set:
+      time: late afternoon
+  - at: 14/p53
+    set:
+      time: evening, the day of the burial
+  - at: 14/p54
+    set:
+      time: night, two nights later
+  - at: 14/p57
+    set:
+      chapel_ground.aftermath: ''
+      practice_yard.aftermath: ''
+      time: mid-morning, a week later
+      weather: hot, hazy and still
+      wren.outfit:
+        base: the dark clothes she hunts in, close-fitting and plain, sized for her now - a dark-brown wool coat to
+          mid-thigh buttoned to the throat, a dark-grey linen shirt, dark-brown wool breeches, black leather knee
+          boots, a plain black leather belt with a short knife in a sheath on the right hip, a flat dark-grey wool
+          cap pulled low
+        back: plain back of the dark-brown coat, the flat grey cap
+      wren.hair: very dark brown hair, almost black, cropped short and ragged at the nape, a little evened out, under
+        the flat dark-grey cap, the blunt fringe showing
+      lord_edric.outfit: ''
+      maribel.outfit: ''
+      lady_isolde.outfit: ''
+      old_mags.outfit: ''
+      fenn_farm.place: 'a small, hard-worked hill farm at Cobb''s Ford in high summer: a steep lane of green grass
+        climbing from a single crooked thorn tree in full dark-green leaf with a flat stone under it at the bottom
+        of the hill to a low thatched stone farmhouse at the top; a long drystone wall about 1.2 m high along the
+        top of the lane; a dusty yard with a slatted wooden hen-house and brown hens, a small stone barn behind the
+        house, a dark bramble patch in leaf behind the barn; the hills all round golden with dry summer grass'
+    note: Cobb's Ford on the grey, in her cap and breeches (she took them up again from the stream bank).

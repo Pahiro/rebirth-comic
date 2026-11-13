@@ -1,0 +1,748 @@
+# Part 14: The Gate (source/ch-14.md). The empty road home through the ash; the house still standing from
+# the last rise; the dry stream: the dress back on over the ash and blood, the cap, breeches and sword under
+# the bank, the bay turned loose. Her mother in the burned orchard: hair down, the gown grey to the knees,
+# the dead lantern; she runs, falls, gets up; counts Wren by face, hair and arms; on her knees in the ash,
+# wordless (Bennet 2026-11-12). The gate down: Edric on the broken post with his father's sword; the splash:
+# Rusk on his knees in the gateway, the last drake's claws through him, his sword to the hilt in its heart,
+# the sunburst; "He'd put the coat on. Of course he had."; "I'd have wanted mine left where they were."
+# The ribbon: nothing to braid, her hands shake, the brush. The burial under the yew: "It went in with
+# him."; Mags kisses him; blood in Wren's mouth through the hymn, Maribel's hand. The salute with his old
+# waster, "Properly." / "I held it until bidden. Nobody bid me."; Edric in the chapel door. Cobb's Ford on
+# the grey, alone and quiet; Rook doesn't ask, takes her sleeve; "Are you coming back?" / "Yes."; the list;
+# the thorn tree and the stone. "There was nobody on it."
+# Looks: Wren 15 in the slate-blue gown over ash and blood (no cap), mourning black, hunting clothes and
+# cap. Isolde in the ash-grey green gown with her hair down; mourning black. Edric's shirt black down one
+# side; mourning black. Maribel and Old Mags in black. Rusk dead in his good coat with the sunburst.
+# Silent beats for Rusk (Bennet 2026-11-12): Maribel by the kitchen wing, the drake hauled off at dusk,
+# the night vigil in the chapel (Maribel: "You haven't blinked." / "No." / "You will."; eyes brimming, not
+# falling, angry; the clenched hands), the grave dug, the coffin carried, earth on the lid, the waster back on
+# the rack and the empty practice yard, the grey in its stall. The retrieval at the dry stream is new prose.
+# The gate broken (manor_gate v2). The orchard burned (orchard.place). The farm in summer (as part 13).
+# Mirrors: p23 Rusk on his knees in the gateway answers the stable-yard curtsy (part 9); p43 the salute
+# answers 13/p48 and Rusk's first salute (part 4); p63 the empty stone answers 12/p95 and 13/p08.
+part: 14
+part_title: The Gate
+cover: p23
+panels:
+
+  # ---- The road home ----
+  - id: p01
+    frame: bleed
+    scene_break: true
+    location: country_road
+    characters: [wren, bay_mare]
+    pose: {wren: 'riding at a walk, slumped a little in the saddle'}
+    blocking: the empty road runs away from the camera; Wren small on the bay in the middle of it
+    shot: wide shot down the empty road
+    action: an empty road between hedges burned black on both sides, a thick grey fleece of ash lying over everything; a lone rider in a cap walks a bay mare along it
+    lighting: grey early morning, the sun a pale disc behind smoke
+    text:
+      - {type: narration, text: "There was nobody on the road going home. Everybody who was going had gone."}
+  - id: p02
+    frame: wide
+    location: country_road
+    characters: [ash_drake]
+    pose: {ash_drake: 'lying dead on its side, motionless'}
+    extras: three crows standing on the dead drake; a burned hay rick beside it
+    shot: wide shot across a black field from the road
+    action: in a burned field a dead drake lies on its side beside a burned rick with three crows on it
+    lighting: grey morning, ash haze
+  - id: p03
+    frame: inset
+    location: country_road
+    extras: a farm cart standing tipped in the ditch with its shafts up and nobody near it; a scruffy brown dog sitting beside it, watching, not barking
+    shot: medium shot from the road
+    action: a dog sits beside an abandoned cart in the ditch and watches the road, silent
+    lighting: grey morning
+    style_ref: panels/12-p77.png
+  - id: p04
+    frame: bleed
+    gap: pause
+    location: ashgrove_rise
+    shot: wide view from the top of the rise down onto the manor
+    action: the grey-stone manor among its trees with its roof and chimneys whole and the bell tower standing; the fields round it burned black right up to the orchard wall; one thin thread of smoke behind the stables
+    lighting: sun just up behind the smoke, grey and pale gold
+    style_ref: panels/12-p77.png
+    text:
+      - {type: narration, text: "The house was there."}
+  - id: p05
+    frame: inset
+    location: ashgrove_rise
+    characters: [wren]
+    pose: {wren: 'sitting the horse with her eyes closed, breathing out for the first time in hours'}
+    shot: close-up of her ash-black face under the cap
+    action: the rider closes her eyes and breathes out
+    lighting: pale gold
+    text:
+      - {type: narration, text: "I sat on the bay at the top of the rise and breathed. I hadn't, I think, the whole way home."}
+
+  # ---- The dry stream ----
+  - id: p06
+    frame: full
+    scene_break: true
+    location: dry_stream
+    characters: [wren]
+    pose: {wren: 'standing in the dry stream bed pulling a grey-blue gown down over her head and shoulders'}
+    shot: medium shot in the stream bed under the bank
+    action: down in the dry stream bed under the overhang of the bank, the girl drags a grey-blue gown on over her ash-black clothes
+    lighting: grey morning in the shade of the bank
+    text:
+      - {type: narration, text: "The dress went on over everything: the ash, and the blood down the front of my shirt that I'd coughed up on the road."}
+  - id: p07
+    frame: inset
+    location: dry_stream
+    props: [arming_sword]
+    shot: close insert under the overhang of the bank
+    action: two small hands push a bundle of dark clothes and a cap and a short sword wrapped in sacking up under the overhang of the bank, behind the hanging roots
+    lighting: shade
+    text:
+      - {type: narration, text: "I'd come back for them."}
+  - id: p08
+    frame: wide
+    location: dry_stream
+    characters: [bay_mare]
+    pose: {bay_mare: 'trotting away up the dry stream bed with no saddle or bridle'}
+    shot: wide shot along the stream bed
+    action: the bay mare, unsaddled, trots away up the dry stream bed
+    lighting: grey morning
+    text:
+      - {type: narration, text: "Horses run in a fire. Nobody counts them till after."}
+
+  # ---- The orchard ----
+  - id: p09
+    frame: full
+    scene_break: true
+    location: orchard
+    characters: [wren]
+    pose: {wren: 'climbing up out of the stream into the orchard, stopping, her head turning toward a sound'}
+    shot: medium shot among the burned trees
+    action: the cropped-haired girl in the grey-blue gown climbs up into the burned orchard and stops, listening
+    lighting: grey morning, ash in the air
+    text:
+      - {type: narration, text: "I heard her before I saw her. I didn't know the voice."}
+      - {type: shout, speaker: offpanel, text: "Wren!"}
+  - id: p10
+    frame: bleed
+    gap: pause
+    location: orchard
+    characters: [lady_isolde]
+    props: [house_lantern]
+    pose: {lady_isolde: 'standing in the burned grass holding a dead lantern up high, calling, her loose hair hanging down her back'}
+    blocking: Isolde alone at the top of the burned slope, small in the frame among black trees
+    shot: wide shot up the slope of the orchard
+    action: at the top of the burned orchard a lady in a ruined green gown, her long hair down, stands in the grey grass holding up a lantern that has gone out, calling
+    lighting: grey morning, ash drifting
+    text:
+      - {type: narration, text: "I had never in my life seen my mother's hair down."}
+  - id: p11
+    frame: inset
+    location: orchard
+    props: [house_lantern]
+    shot: close insert at ground level
+    action: a brass lantern falls into the grey ash
+    lighting: grey
+  - id: p12
+    frame: wide
+    location: orchard
+    characters: [lady_isolde]
+    pose: {lady_isolde: 'running down the slope, her skirts gathered up in both fists, elbows out, head forward, hair flying'}
+    shot: wide side-on shot down the slope
+    action: the lady runs down the burned slope, badly, the way someone runs who has never been let, skirts up in her fists
+    lighting: grey morning
+    text:
+      - {type: narration, text: "I'd never seen her run. I don't think anybody had.", at: [0.736, 0.927]}
+    focus: [0.5, 0]
+  - id: p13
+    frame: half
+    location: orchard
+    characters: [lady_isolde]
+    pose: {lady_isolde: 'fallen full length in the ash'}
+    beat: impact
+    react: [a burst of grey ash thrown up round her]
+    shot: low wide shot
+    action: her foot goes into a hole and she falls full length in the ash
+    lighting: grey
+  - id: p14
+    frame: half
+    location: orchard
+    characters: [lady_isolde]
+    pose: {lady_isolde: 'scrambling up out of the ash and coming on without stopping'}
+    shot: medium shot
+    action: she gets up, grey with ash, and comes on
+    lighting: grey
+  - id: p15
+    frame: full
+    location: orchard
+    characters: [lady_isolde, wren]
+    pose: {lady_isolde: 'stopped close in front of her daughter, not touching her, her face black with ash streaked where tears have run', wren: 'standing still, looking up at her'}
+    blocking: Isolde on the left, Wren on the right, close
+    shot: medium two-shot from the side
+    action: the mother stops in front of the girl, close enough to touch, and doesn't touch her
+    lighting: grey morning
+  - id: p16
+    frame: inset
+    location: orchard
+    characters: [wren]
+    pose: {wren: 'her face held, looking up, very still'}
+    extras: a woman's two ash-grey hands holding the girl's face from both sides, the woman herself out of frame
+    shot: tight close-up of the girl's face held between two hands
+    action: two ash-grey hands take the girl's face and turn it to the light
+    lighting: grey
+  - id: p17
+    frame: inset
+    location: orchard
+    characters: [wren]
+    extras: a woman's hand resting on the back of the girl's cropped hair, shaking
+    shot: close-up from behind on the girl's cropped hair at the nape
+    facing: {wren: back}
+    action: a woman's hand rests on the girl's hacked-short hair at the nape and shakes
+    lighting: grey
+  - id: p18
+    frame: tall
+    gap: pause
+    location: orchard
+    characters: [lady_isolde, wren, farm_folk]
+    pose: {lady_isolde: 'on her knees in the ash with her arms round her daughter''s waist and her face pressed against her, shaking with sobs', wren: 'standing, her arms coming round her mother''s shoulders'}
+    blocking: the mother kneeling and the girl standing in the foreground; far up at the top of the orchard a few farm women standing watching, none of them coming closer
+    shot: full shot from slightly above
+    action: the lady is on her knees in the ash with her arms round the girl's waist and her face against her; far up the slope the farm women stand and watch
+    lighting: grey morning, ash
+    text:
+      - {type: narration, text: "She didn't say anything. Not one word."}
+  - id: p19
+    location: orchard
+    characters: [wren]
+    pose: {wren: 'holding her mother''s head against her, looking out over it, her face quite still'}
+    shot: close-up of the girl's face over her mother's loose hair
+    action: the girl holds her mother, looking out over her head
+    lighting: grey
+    text:
+      - {type: narration, text: "I put my arms round her. I'd never done that either.", at: [0.271, 0.034]}
+      - {type: narration, text: "I'd thought it was the armour. I'd thought that was all there was.", at: [0.656, 1.009]}
+
+  # ---- The gate ----
+  - id: p20
+    frame: wide
+    scene_break: true
+    location: manor_gate
+    characters: [farm_folk]
+    props: [farm_cart]
+    extras: farmers standing back in a silent half-ring with their caps in their hands
+    shot: wide shot down the forecourt to the gateway
+    action: the gateway is down - one gatepost cracked through and leaning, the gates in pieces across the cobbles, the carts on their sides; farmers stand back in a half-ring with their caps off
+    lighting: grey morning
+    text:
+      - {type: narration, text: "The gate was down.", at: [0.212, 0.014]}
+  - id: p21
+    frame: full
+    location: manor_gate
+    characters: [lord_edric, rusk, old_drake, farm_folk]
+    props: [edric_sword, rusk_sword, farm_cart]
+    pose: {lord_edric: 'sitting on the stump of the broken gatepost with the drawn sword across his knees, looking up at someone, not getting up', rusk: 'dead, motionless, kneeling slumped back against the side of the dead drake in the broken gateway, head bowed, both hands still clasped on the hilt of his upright sword', old_drake: 'dead, motionless, lying on its side in the broken gateway, its eyes dull and dark, its mouth cold and dark, no glow anywhere on it'}
+    shot: medium shot, the dead knight and drake behind him in the gateway
+    action: the baron sits on the stump of the broken post with his father's sword across his knees and looks up at his daughter, and doesn't get up
+    lighting: grey morning
+    extras: farmers standing back in a silent half-ring with their caps in their hands
+    blocking: 'Edric in the foreground sitting on the stump of the cracked left-hand gatepost; just behind him in the broken gateway the dead old knight kneels against the huge dead drake; the cracked left-hand gatepost leaning, the gates smashed to pieces across the cobbles, the two farm carts thrown over on their sides; farmers standing back beyond them. His daughter is off-panel: no girl in the picture'
+  - id: p22
+    frame: inset
+    location: manor_gate
+    characters: [lord_edric, rusk, old_drake]
+    pose: {lord_edric: turning his head away to look at the gateway, rusk: 'dead, motionless, kneeling slumped back against the side of the dead drake in the broken gateway, head bowed, both hands still clasped on the hilt of his upright sword', old_drake: 'dead, motionless, lying on its side in the broken gateway, its eyes dull and dark, its mouth cold and dark, no glow anywhere on it'}
+    shot: close-up of his face in profile
+    action: the baron looks away, back at the gateway
+    lighting: grey
+    blocking: Edric's face in profile close in the foreground; behind him, softer, the dead old knight kneeling against the huge dead drake in the broken gateway, the cracked left-hand gatepost leaning, the gates smashed to pieces across the cobbles, the two farm carts thrown over on their sides
+  - id: p23
+    frame: bleed
+    gap: pause
+    location: manor_gate
+    characters: [rusk, old_drake]
+    props: [rusk_sword, champion_sunburst]
+    pose: {rusk: 'dead, motionless, kneeling upright in the gateway with his head bowed, both hands still on the hilt of his sword', old_drake: 'dead, motionless, slumped on its side against him, its eyes dull and dark, its mouth cold and dark, no glow anywhere on it'}
+    blocking: in the broken gateway the huge dead drake lies slumped against the kneeling old knight; one of its forelegs is driven forward so that its long hooked claws go straight through his chest and out through his back; his sword is buried to the hilt in its chest just behind the shoulder, his hands still on the grip; the gold sunburst is pinned on his coat a hand's breadth from where the claws go in
+    shot: full shot of both, from a little to one side, at eye level
+    action: in the broken gateway the old knight and the huge drake are dead together, locked - its claws through him and out of his back, his sword to the hilt in its heart, his hands still on it; nothing has gone past him
+    lighting: grey morning light, ash settling on both; the drake's fire has gone out, no orange or red glow in its mouth, eyes or scales
+  - id: p24
+    frame: inset
+    location: manor_gate
+    characters: [rusk]
+    props: [champion_sunburst]
+    shot: close-up insert of the front of the old green coat
+    action: the small gold sunburst pinned on the old green coat, very close to a dark torn wound
+    lighting: grey
+    text:
+      - {type: narration, text: "He'd put the coat on. Of course he had."}
+  - id: p25
+    frame: full
+    location: manor_gate
+    characters: [wren, rusk, old_drake]
+    props: [rusk_sword, champion_sunburst]
+    style_ref: panels/14-p23.png
+    pose: {wren: 'standing over him looking down at him, her hands at her sides, not touching him', rusk: 'dead, motionless, kneeling slumped back against the dead drake''s side exactly as in the attached reference image, head bowed, both hands still clasped on the hilt of his upright sword in front of his chest', old_drake: 'dead, motionless, lying on its side behind him, its eyes dull and dark, its mouth cold and dark, no glow anywhere on it'}
+    facing: {wren: back}
+    blocking: the same tableau as in the attached reference image, closer - the dead knight kneels slumped back against the side of the huge dead drake lying across the broken gateway; Wren stands in the foreground on the left with her back half to us, looking down at him
+    shot: medium-wide shot from just behind Wren's shoulder, looking down at the knight against the drake
+    action: the girl stands over the dead old knight where he kneels against the dead drake, and doesn't touch his hands on the hilt
+    lighting: grey morning light, ash settling; no glow on the drake
+    text:
+      - {type: narration, text: "I didn't take his hands off the hilt. I'd have wanted mine left where they were.", at: [0.677, 0.046]}
+  - id: p26
+    frame: full
+    location: manor_gate
+    characters: [wren, lord_edric, rusk, old_drake, farm_folk]
+    props: [edric_sword, rusk_sword, farm_cart]
+    pose: {wren: 'standing very still beside the dead old knight, her back to us', lord_edric: 'behind her, getting up off the post and putting his sword back in its scabbard very slowly', rusk: 'dead, motionless, kneeling slumped back against the side of the dead drake in the broken gateway, head bowed, both hands still clasped on the hilt of his upright sword', old_drake: 'dead, motionless, lying on its side in the broken gateway, its eyes dull and dark, its mouth cold and dark, no glow anywhere on it'}
+    facing: {wren: back}
+    blocking: Wren in the foreground on the right with her back to the camera, standing beside the dead old knight where he kneels against the huge dead drake in the broken gateway; Edric on the left getting up off the stump of the cracked left-hand gatepost; the cracked left-hand gatepost leaning, the gates smashed to pieces across the cobbles, the two farm carts thrown over on their sides; farmers standing back
+    shot: medium-wide shot
+    action: behind the still girl, the baron gets up off the post at last and slides his father's sword back into its scabbard, very slowly
+    lighting: grey
+    text:
+      - {type: narration, text: "My father put his father's sword back in its scabbard, very slowly, as if it had become heavy.", at: [0.328, 0.02]}
+    extras: farmers standing back in a silent half-ring with their caps in their hands
+
+  # ---- The ribbon ----
+  - id: p27
+    frame: inset
+    location: manor_gate
+    characters: [maribel]
+    pose: {maribel: 'standing by the kitchen wing with both hands pressed over her mouth, looking across at her sister'}
+    shot: medium close-up across the forecourt
+    action: by the kitchen wing the elder sister stands with her hands over her mouth, looking at her sister by the gateway
+    lighting: grey morning
+  - id: p28
+    frame: wide
+    location: manor_gate
+    characters: [farm_folk, rusk_horse]
+    extras: farm men hauling on ropes tied round a huge dead grey drake, the old grey horse in harness straining with them; a hurdle laid on the cobbles nearby
+    shot: wide shot of the gateway at dusk
+    action: at dusk the farm men and the old grey horse haul on ropes to drag the huge dead drake out of the gateway
+    lighting: dusk, red sun low through smoke
+  - id: p29
+    frame: tall
+    gap: pause
+    location: ashgrove_chapel
+    characters: [rusk, wren]
+    props: [champion_sunburst]
+    pose: {rusk: 'laid out on a trestle bier before the altar in his long green coat, his hands folded on his chest, eyes closed', wren: 'sitting alone on the front pew, very straight, hands in her lap'}
+    extras: candles burning at the head and foot of the bier
+    blocking: the bier before the altar at the far end; Wren small and alone on the front pew in the foreground, her back half to us
+    shot: wide shot down the nave from behind the pews
+    action: at night the old knight lies on a bier before the altar between candles, and the girl sits alone on the front pew with him
+    lighting: candlelight, the sun-wheel window dark above
+    text:
+      - {type: narration, text: "That night they laid him in the chapel. I sat with him on the front pew. Nobody told me to go to bed.", at: [0.347, 0.023]}
+  - id: p30
+    frame: full
+    location: ashgrove_chapel
+    characters: [maribel, wren]
+    pose: {maribel: 'sitting down on the pew beside her sister, close, not touching, looking ahead at the bier', wren: 'sitting very straight, looking ahead'}
+    blocking: the two sisters side by side on the front pew, Maribel on the left, Wren on the right; the candlelit bier soft beyond them
+    shot: medium two-shot from the front, slightly low, the candles behind them
+    action: after midnight the elder sister comes and sits beside the younger on the front pew, and for a long time neither says anything
+    lighting: low candlelight from behind them, faces half in shadow
+    text:
+      - {type: speech, speaker: maribel, text: "You haven't blinked.", to: [0.297, 0.166]}
+  - id: p31
+    frame: wide
+    location: ashgrove_chapel
+    characters: [wren]
+    pose: {wren: 'staring straight ahead at the bier, her eyes brimming with tears that do not fall, her jaw clenched hard, brows drawn down, furious with herself'}
+    shot: tight close-up of her face, body out of frame
+    action: the girl stares ahead with her eyes brimming and not one tear falling, jaw clenched, angry
+    lighting: candlelight on one side of her face, the brimming eyes catching it
+    text:
+      - {type: speech, speaker: wren, text: "No."}
+  - id: p32
+    frame: full
+    location: ashgrove_chapel
+    characters: [maribel, wren]
+    pose: {maribel: 'leaning her head against her sister''s shoulder, eyes closed', wren: 'sitting rigid, letting her'}
+    blocking: Maribel on the left leaning on Wren's shoulder; Wren on the right; the candles burned low on the bier beyond
+    shot: medium shot from slightly behind and to the side, the bier and its guttering candles in the background
+    action: the elder sister leans against the younger's shoulder and stays, while the candles at the bier burn down
+    lighting: candles guttering low, the chapel going dark
+    text:
+      - {type: speech, speaker: maribel, text: "You will.", at: [0.739, 0.27], to: [0.688, 0.378]}
+    mirror: true
+  - id: p33
+    frame: inset
+    location: ashgrove_chapel
+    characters: [wren]
+    pose: {wren: 'her two hands clenched together in her lap, knuckles white, gripping so hard they hurt'}
+    shot: extreme close-up of her hands in her lap, nothing else
+    action: two hands in a lap, clenched together so hard the knuckles are white
+    lighting: last of the candlelight
+    text:
+      - {type: narration, text: "I'd promised her once never to look at things the way Father looks at the accounts."}
+      - {type: narration, text: "I'd stood in the forecourt and counted him, and looked at the number, and gone.", at: [0.748, 1.038]}
+  - id: p34
+    frame: full
+    scene_break: true
+    location: nursery
+    characters: [wren, lady_isolde]
+    props: [black_ribbon]
+    pose: {wren: sitting on the low stool by the window with her back to the room, lady_isolde: coming up behind her with a black ribbon in her hands}
+    blocking: Wren on the stool by the window on the right; Isolde coming up behind her from the left
+    shot: medium shot
+    action: the next morning the lady, in black, comes up behind the girl on the stool by the nursery window with a black ribbon in her hands
+    lighting: pale clear morning through the window
+    text:
+      - {type: narration, text: "My mother came in to dress me for the burying, the next morning, the way she always came in to braid my hair.", at: [0.371, 0.005], wrap: 0.812}
+  - id: p35
+    frame: inset
+    location: nursery
+    characters: [lady_isolde]
+    pose: {lady_isolde: 'her hands lifted to begin, stopped in the air'}
+    shot: close shot of her hands raised behind the girl's cropped head
+    action: the lady's hands lift to begin, over hair too short to braid, and stop
+    lighting: morning
+    text:
+      - {type: narration, text: "There was nothing to braid."}
+  - id: p36
+    frame: inset
+    location: nursery
+    props: [black_ribbon]
+    shot: extreme close-up of two hands holding a narrow black ribbon
+    action: a woman's hands holding the black ribbon, trembling
+    lighting: morning
+    text:
+      - {type: narration, text: "They were shaking."}
+  - id: p37
+    frame: full
+    location: nursery
+    characters: [lady_isolde, wren]
+    pose: {lady_isolde: 'slowly brushing the girl''s short hair with a hairbrush, her face composed', wren: 'sitting still on the stool'}
+    blocking: Isolde standing behind on the left, Wren on the stool on the right
+    shot: medium shot
+    action: the lady brushes the girl's short hair, what there is of it, slowly, for a long time
+    lighting: morning
+    text:
+      - {type: narration, text: "She brushed my hair, what there was of it, for a long time, much longer than it needed."}
+
+  # ---- The burial ----
+  - id: p38
+    frame: wide
+    scene_break: true
+    location: chapel_ground
+    characters: [farm_folk]
+    extras: two farm men digging a grave in the grass under the great yew, a heap of brown earth beside it, spades
+    shot: wide shot under the yew
+    action: in the morning two farm men dig the grave under the great yew
+    lighting: morning sun slanting under the yew
+  - id: p39
+    frame: full
+    location: chapel_ground
+    characters: [groom, petch, farm_folk]
+    props: [coffin]
+    extras: four farm men helping carry the coffin on their shoulders
+    blocking: the plain coffin carried shoulder-high out of the chapel's arched side door toward the yew on the right
+    shot: medium-wide shot
+    action: the groom, the gamekeeper and the farm men carry the plain coffin out of the chapel door on their shoulders toward the yew
+    lighting: sun and shade
+  - id: p40
+    frame: bleed
+    scene_break: true
+    location: chapel_ground
+    characters: [chaplain, lady_isolde, lord_edric, maribel, wren, old_mags, farm_folk]
+    props: [coffin]
+    extras: the farm families standing round in their working clothes, caps in hand
+    blocking: the open grave under the great yew on the right; the chaplain at its head; the family in black on the left side of it; the farm folk standing behind
+    shot: wide shot of the burial ground
+    action: under the great yew the household and the farm families stand round a plain coffin by an open grave while the old chaplain reads; the sun is out
+    lighting: bright summer sun, the yew's deep shade
+    text:
+      - {type: narration, text: "We buried him in the chapel ground, under the yew, with the farms all there and the sun out as if nothing had happened.", wrap: 0.824, at: [0.414, 0.022]}
+  - id: p41
+    frame: inset
+    location: chapel_ground
+    characters: [rusk]
+    props: [champion_sunburst, coffin]
+    pose: {rusk: 'lying in the open coffin, eyes closed, at peace'}
+    shot: close-up looking down into the coffin at his chest
+    action: the gold sunburst pinned on the old green coat of the knight lying in his coffin
+    lighting: dappled shade
+    text:
+      - {type: narration, text: "It went in with him.", at: [0.053, 0.046]}
+  - id: p42
+    frame: full
+    location: chapel_ground
+    characters: [old_mags, rusk]
+    props: [coffin]
+    pose: {old_mags: 'leaning down over the open coffin to kiss him on the cheek', rusk: 'lying in the coffin, eyes closed'}
+    shot: medium shot
+    action: a short round old laundress in her best black leans down into the coffin and kisses the old knight on both cheeks
+    lighting: dappled shade
+  - id: p43
+    frame: half
+    location: chapel_ground
+    characters: [old_mags]
+    pose: {old_mags: 'standing back blowing her nose very loudly into a big handkerchief'}
+    shot: medium shot
+    action: the old laundress stands back and blows her nose very loudly
+    lighting: sun
+    text:
+      - {type: narration, text: "Nobody minded."}
+  - id: p44
+    frame: full
+    location: chapel_ground
+    characters: [wren, maribel]
+    pose: {wren: 'standing very straight in black, singing with her lips pressed closed, her throat working as she swallows', maribel: 'beside her in black, her hand finding Wren''s and holding on'}
+    blocking: Wren on the left, Maribel on the right, their hands between them
+    shot: medium two-shot
+    action: in the hymn the girl stands with her lips pressed shut and swallows; beside her the elder sister's hand finds hers and holds on
+    lighting: sun and shade
+    text:
+      - {type: narration, text: "In the middle of the hymn my mouth filled with blood."}
+      - {type: narration, text: "I sang the rest with my lips closed, and Maribel's hand found mine and held on, and didn't know why.", at: [0.636, 0.95]}
+
+  # ---- The salute ----
+  - id: p45
+    frame: inset
+    location: chapel_ground
+    props: [coffin]
+    shot: close shot looking down into the grave
+    action: a spadeful of brown earth falls onto the lid of the plain coffin in the grave
+    lighting: shade under the yew
+  - id: p46
+    frame: full
+    scene_break: true
+    location: practice_yard
+    characters: [wren]
+    props: [rusk_waster]
+    pose: {wren: taking the old wooden practice sword down from the rack}
+    shot: medium shot at the sword rack
+    action: alone, the girl in black takes the old knight's worn wooden practice sword down from the rack
+    lighting: late afternoon sun
+    text:
+      - {type: narration, text: "When they'd all gone in, I went to the practice yard.", at: [0.267, 0.019]}
+  - id: p47
+    frame: tall
+    gap: pause
+    location: chapel_ground
+    characters: [wren]
+    props: [rusk_waster]
+    pose: {wren: 'standing at the end of the new grave, the hilt of the wooden sword raised to her lips and the flat of the blade touched to her brow, the old knight''s salute, held'}
+    blocking: Wren at the foot of the fresh grave mound under the yew, facing the camera across it
+    shot: low full-figure shot across the grave
+    action: at the end of the fresh grave the girl in black gives the old salute, all the way, hilt to her lips and blade to her brow, and holds it
+    lighting: long gold evening light under the yew
+    text:
+      - {type: narration, text: "All the way, this time. Properly.", at: [0.311, 0.006]}
+  - id: p48
+    frame: wide
+    location: chapel_ground
+    characters: [wren]
+    props: [rusk_waster]
+    pose: {wren: eyes closed behind the wooden blade at her brow}
+    shot: tight close-up of her face behind the blade
+    action: the girl's face behind the wooden blade, eyes closed, holding the salute
+    lighting: gold
+    text:
+      - {type: narration, text: "I held it until bidden. Nobody bid me.", at: [-0.074, 0.065]}
+    ratio: 1
+  - id: p49
+    frame: full
+    location: chapel_ground
+    characters: [lord_edric]
+    pose: {lord_edric: 'standing in the chapel''s arched side door in black, looking across at her'}
+    shot: medium shot of the chapel door across the grass
+    action: the baron stands in the chapel's side door in black and looks at his daughter with the wooden sword
+    lighting: gold evening, the doorway dark behind him
+  - id: p50
+    frame: half
+    location: chapel_ground
+    characters: [lord_edric]
+    facing: {lord_edric: back}
+    pose: {lord_edric: turning away into the dark of the chapel doorway}
+    shot: medium shot
+    action: the baron turns and goes in
+    lighting: gold, dark doorway
+    text:
+      - {type: narration, text: "Then he turned and went in, and didn't say anything, and never did.", at: [-0.031, 0.097]}
+
+  # ---- Cobb's Ford ----
+  - id: p51
+    frame: inset
+    location: practice_yard
+    characters: [wren]
+    props: [rusk_waster]
+    pose: {wren: 'hanging the old wooden practice sword back on the rack, in black'}
+    shot: close shot of the sword rack and her hands
+    action: the girl in black hangs the old knight's wooden sword back in its place on the rack
+    lighting: dusk
+  - id: p52
+    frame: wide
+    gap: pause
+    location: practice_yard
+    shot: wide shot of the empty practice yard
+    action: the practice yard empty at dusk - the packed earth, the rack of wooden swords, the training dummy, the trough; nobody there
+    lighting: last gold light, long shadows
+    style_ref: panels/12-p77.png
+  - id: p53
+    frame: full
+    scene_break: true
+    location: ashgrove_stables
+    characters: [groom, bay_mare]
+    pose: {groom: 'at the stable door looking at the mare''s bare back, saying nothing', bay_mare: 'standing at the stable door with no saddle or bridle'}
+    shot: medium shot at the stable door
+    action: in the evening the bay mare stands at the stable door with no saddle; the young groom looks at her bare back and says nothing
+    lighting: evening
+    text:
+      - {type: narration, text: "The bay came home on her own the second evening, the way horses do."}
+      - {type: narration, text: "Nobody asked where her saddle had gone."}
+  - id: p54
+    frame: full
+    location: dry_stream
+    characters: [wren]
+    pose: {wren: kneeling in the dry stream bed pulling stones away from under the bank}
+    shot: medium shot in the stream bed
+    action: at night the girl kneels in the dry stream bed and pulls the stones away from under the overhang of the bank
+    lighting: moonlight, dark
+    text:
+      - {type: narration, text: "On the fourth night, when the house was asleep, I went down to the stream.", at: [0.27, 0.02]}
+  - id: p55
+    frame: full
+    gap: pause
+    location: dry_stream
+    characters: [wren]
+    props: [arming_sword]
+    pose: {wren: 'sitting in the stream bed with a bundle of dark clothes and a short sword in sacking in her lap, not moving'}
+    shot: medium-wide shot, a little above
+    action: the girl sits in the dark stream bed with the cap, the breeches and the sword in her lap, for a long time
+    lighting: moonlight
+    text:
+      - {type: narration, text: "I sat in the dark in the stream bed with them in my lap for a long time."}
+  - id: p56
+    frame: inset
+    location: tack_room
+    characters: [wren]
+    pose: {wren: pushing a folded bundle of dark clothes and a cap back in behind the saddles}
+    shot: close shot behind the saddle rack
+    action: the girl pushes the folded clothes and the cap back in behind the saddles
+    lighting: moonlight through the dusty window
+    text:
+      - {type: narration, text: "Then I took them back up to where they'd always been.", at: [1.088, 0.061]}
+  - id: p57
+    frame: full
+    location: ashgrove_stables
+    characters: [rusk_horse, wren]
+    pose: {rusk_horse: looking out over its stall door, wren: standing in front of the stall with a saddle over her arm}
+    shot: medium shot
+    action: the old grey horse looks out over its stall door at the girl in her cap, who stands there with a saddle over her arm
+    lighting: morning through the stable door
+    text:
+      - {type: narration, text: "I took the grey. There was nobody left to say she was his.", at: [0.323, 0.022]}
+  - id: p58
+    frame: wide
+    scene_break: true
+    location: ford_hill_road
+    characters: [wren, rusk_horse]
+    pose: {wren: riding the old grey alone at a walk}
+    shot: wide shot along the hillside track
+    action: the girl in her cap rides the old grey horse alone along the hillside track above the green valley
+    lighting: hot still summer morning
+    text:
+      - {type: narration, text: "I went up to Cobb's Ford a week later, on my own. I took the grey.", at: [0.337, -0.028]}
+      - {type: narration, text: "It was very quiet on the road. I hadn't noticed, all those years, how much noise he made.", at: [0.681, 0.911]}
+    focus: [0, 0]
+    ratio: 1
+  - id: p59
+    frame: full
+    location: fenn_farm
+    characters: [marta_fenn]
+    pose: {marta_fenn: 'standing in the yard with her sleeves rolled, looking down the lane past someone, not asking'}
+    shot: medium shot in the yard
+    action: the broad farm widow looks down the empty lane behind her visitor and doesn't ask
+    lighting: summer sun
+    text:
+      - {type: narration, text: "The fire hadn't come up into the hills. Not this far.", at: [0.278, 0.025]}
+  - id: p60
+    frame: full
+    location: fenn_farm
+    characters: [rook]
+    props: [applewood_fox, applewood_hare]
+    pose: {rook: 'sitting on the top bar of the gate between the carved fox and the carved hare, watching'}
+    shot: medium shot of the gate
+    action: the tiny pale-eyed girl sits on the gate between the fox and the hare, watching someone come up the lane
+    lighting: summer sun
+    text:
+      - {type: narration, text: "I hadn't brought her anything. I'd sat up every night with my knife and a piece of applewood, and nothing had come out of it."}
+  - id: p61
+    frame: inset
+    location: fenn_farm
+    characters: [rook]
+    pose: {rook: 'looking past the camera, down the hill'}
+    shot: tight close-up of her pale silver-grey eyes
+    action: the little girl's pale eyes look past her visitor, down the hill toward the bottom of the lane
+    lighting: sun
+  - id: p62
+    frame: full
+    gap: pause
+    location: fenn_farm
+    characters: [rook]
+    pose: {rook: 'looking straight at the viewer for a long time, unsmiling'}
+    shot: medium close-up from below the gate
+    action: the little girl looks back at her visitor for a long time, and doesn't ask
+    lighting: sun
+  - id: p63
+    frame: wide
+    location: fenn_farm
+    characters: [wren, rook]
+    pose: {wren: standing by the brambles, rook: holding on to Wren's sleeve}
+    blocking: Wren on the left, Rook on the right beside her, by the bramble patch behind the barn
+    shot: wide side-on shot
+    action: by the brambles behind the barn the little girl takes hold of the older girl's sleeve, and keeps it
+    lighting: summer noon
+    text:
+      - {type: narration, text: "She took hold of my sleeve, and kept it.", at: [0.762, 0.072]}
+    focus: [0, 0]
+    ratio: 1
+  - id: p64
+    frame: full
+    location: fenn_farm
+    characters: [rook]
+    props: [applewood_fox, applewood_hare]
+    pose: {rook: 'sitting on the gate between the fox and the hare'}
+    shot: medium shot
+    action: the little girl back on the gate between the two carvings
+    lighting: afternoon sun
+    text:
+      - {type: speech, speaker: rook, text: "Are you coming back?"}
+      - {type: speech, speaker: offpanel, text: "Yes."}
+  - id: p65
+    frame: full
+    location: fenn_farm
+    characters: [wren, rusk_horse]
+    facing: {wren: back}
+    pose: {wren: 'walking down the lane leading the grey by the reins'}
+    shot: medium-wide shot from behind, down the lane
+    action: the girl walks down the green lane away from the camera, leading the old grey horse
+    lighting: afternoon sun
+    text:
+      - {type: narration, text: "I'd made a list, the night after Ember Cross, of everybody I was going to save."}
+      - {type: narration, text: "Brannoc Gage. Dagny. Pell. Old Tam. Brother Odo. Rook. I'd crossed off two of them now."}
+  - id: p66
+    frame: wide
+    location: fenn_farm
+    characters: [wren]
+    pose: {wren: 'walking, looking down the hill ahead'}
+    shot: close-up in profile under the cap
+    action: the girl walks on down the lane, looking ahead
+    lighting: afternoon sun
+    text:
+      - {type: narration, text: "I'd never once put Master Rusk on it. He hadn't been in the old life. He'd only ever been in this one.", at: [0.757, 0.093]}
+    ratio: 1
+  - id: p67
+    frame: bleed
+    gap: pause
+    location: fenn_farm
+    shot: wide shot of the bottom of the lane
+    action: at the bottom of the green lane the single crooked thorn tree in full leaf, and under it the flat stone with nobody on it
+    lighting: afternoon summer sun, the tree's shade on the stone
+    style_ref: panels/12-p95.png
+    text:
+      - {type: narration, text: "At the bottom of the lane the thorn tree was in full leaf, and under it was the stone."}
+      - {type: narration, text: "There was nobody on it."}

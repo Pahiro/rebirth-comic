@@ -1,0 +1,92 @@
+[
+ {
+  "id": "p29",
+  "after": "p28",
+  "before": "p30",
+  "at": "2026-11-13 08:08:28",
+  "art": [
+   "13-p29.png"
+  ],
+  "lines": [
+   "  - id: p29",
+   "    frame: half",
+   "    location: great_hall",
+   "    characters:",
+   "    - rusk",
+   "    props:",
+   "    - house_lantern",
+   "    pose:",
+   "      rusk: bending to set the lamp down on the flagstones, carefully, the way you put down a cup",
+   "    shot: close-up, the lamp and his three-fingered hand",
+   "    action: the old knight sets the lamp down on the floor, carefully",
+   "    lighting: the lamp from below"
+  ]
+ },
+ {
+  "id": "p46",
+  "after": "p45",
+  "before": "p47",
+  "at": "2026-11-13 08:11:17",
+  "art": [
+   "13-p46.png"
+  ],
+  "lines": [
+   "  - id: p46",
+   "    frame: inset",
+   "    location: manor_gate",
+   "    shot: close-up of the low cellar door at the bottom of the stone steps",
+   "    action: the low cellar door at the foot of the steps swings shut",
+   "    lighting: kitchen-window light",
+   "    text:",
+   "    - type: narration",
+   "      text: She went down. I heard the bar go across.",
+   "    - type: sfx",
+   "      text: KLUNK"
+  ]
+ },
+ {
+  "id": "p45",
+  "after": "p44",
+  "before": "p47",
+  "at": "2026-11-13 08:11:28",
+  "art": [
+   "13-p45.png"
+  ],
+  "lines": [
+   "  - id: p45",
+   "    frame: full",
+   "    location: manor_gate",
+   "    characters:",
+   "    - lady_isolde",
+   "    - maribel",
+   "    - rusk",
+   "    facing:",
+   "      rusk: back",
+   "    pose:",
+   "      lady_isolde: standing on the top of the cellar steps holding Maribel's hand, looking straight at Rusk",
+   "      rusk: in the foreground with his back to us, nodding once",
+   "    blocking: Rusk large in the foreground with his back to the camera; across the forecourt, by the lit kitchen window, Isolde at the top of the cellar steps with",
+   "      Maribel's hand in hers",
+   "    positions:",
+   "      rusk:",
+   "      - 24.6",
+   "      - 37.4",
+   "      lady_isolde:",
+   "      - 6",
+   "      - 26.6",
+   "      maribel:",
+   "      - 6.6",
+   "      - 26.2",
+   "    camera:",
+   "      at:",
+   "      - 26",
+   "      - 38",
+   "      look_at: cellar_steps",
+   "      lens: normal",
+   "      height: eye",
+   "    shot: over-the-shoulder shot across the forecourt",
+   "    action: across the forecourt, at the top of the cellar steps by the kitchen window, the lady looks at the old knight; he nods to her once",
+   "    lighting: the kitchen window's light on her, orange sky"
+  ]
+ }
+]

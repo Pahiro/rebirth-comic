@@ -109,7 +109,7 @@ doesn't, he never looks at in daylight.
   seal on every page, along with thirty children who could talk. Fane sends to Wendle, the Church buyer
   rides out the same day, and within the week Merrow is "taken ill" and goes to a house of the Dawn to
   recover, and never comes out. Fane leaves his service and vanishes. The ledger goes under Quill's floor
-  for arc 9. **The buyer's man** is the one she kills, in the dark (her first kill in this life, private);
+  for arc 9. **What Edric is told (ch 12):** only the stray trade, from Rusk, who has it from the children: the Wendle tanners, the steward, the pens at Sallow Cross, the yearly sale, and "Ten gold" for Wren. Nothing about the Church. It is the price that makes him burn the settlement. **The buyer's man** is the one she kills, in the dark (her first kill in this life, private);
   Voss (arc 3) stays her first killing in front of witnesses.
 - **The buyer** is Baron Voss's agent, a mine-company factor from the Ironhills buying plain children.
   She sees only a ring, or the red Ironhills mud on his boots, before the lantern goes out; in arc 3 she

@@ -17,3 +17,20 @@ training/
 
 # derived keep-clear maps (keepclear)
 comic/panels/clear/
+
+# images live on Google Drive, not in git (GitHub can't hold them): panels, sheets, maps, renders
+comic/panels/**/*.png
+comic/panels/**/*.jpg
+comic/panels/**/*.jpeg
+comic/panels/**/*.webp
+comic/refsheets/**/*.png
+comic/refsheets/**/*.jpg
+comic/refsheets/**/*.webp
+comic/maps/**/*.png
+comic/out/**/*.png
+comic/out/**/*.jpg
+comic/out/**/*.pdf
+story/samples/**/*.png
+story/samples/**/*.jpg
+# handoff lock file
+comic/handoff.json.lock

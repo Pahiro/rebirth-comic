@@ -2,7 +2,7 @@
 # Winter at Ashgrove; Halden's letter in the drawer; Maribel lies like a sentry; Quill ("Little miss. No scales
 # today."), the grey wagon ("Fewer than went"), "Foxes"; "Where's Nib?", Tanner's Row and the closed cart, the
 # purse and the brass button; Rusk told nothing; the word in a bill for a girth ("Tomorrow"); the Duke at
-# Ashgrove that same evening, on his way to business in Wendle, with Master Fane, his hand on Maribel's hair,
+# Ashgrove that same evening, on his way to business in Wendle, with Master Fane, his hand on Maribel's hair, the candle that goes out under Wren's hand (p70),
 # "Lady Wren, you promised", his carriage away to the inn; that night "He touched my hair", the wrist,
 # the cold feet, what her going will cost them (Nurse on the market cross, the father waiting for a ransom letter), the old-life children in the ash, "Somebody was coming now."; the last braid on the Friday
 # morning; Nurse sent to the sweet-seller; Quill's soot ("Foxes, little miss."); barefoot in Tanner's Row; the
@@ -15,17 +15,17 @@
 # MEMORY PANELS (made locally with memory_panel.py, never sent to Instinct; leave them out of `handoff.py panels`):
 #   p15  <- 06-p80 (Wren at ten asking Quill about the Church buyer)
 #   p62  <- 08-p09 (the steward's letter on thick paper)
-#   p72  <- 09-p101 (Merrow: "You must come and see them one day"; once 09-p101 is approved)
+#   p73  <- 09-p101 (Merrow: "You must come and see them one day"; once 09-p101 is approved)
 # SHEETS: see the sheets list check_script writes (part-10.sheets.md). The --note sheets go alone:
 #   handoff.py comic 10 sheets --only nib --note "The same boy five years older: about 12, gangly and all knees and elbows, a head taller and much thinner in the face. From the attached sheet keep ONLY his ginger hair, freckles, eyes and the gap of the missing upper front tooth (his right, the viewer's left); NOT his small 7-year-old build."
 #   handoff.py comic 10 sheets --only maribel --note "She is 18 now, a young woman: taller, slimmer in the face, a grown woman's figure. From the attached earlier sheet keep ONLY her face, hair colour, eyes and the faded freckles; NOT her girlish build or proportions."
 #   handoff.py comic 10 sheets --only master_fane --note "The attached Cassian sheet is a STYLE reference only: draw a DIFFERENT man, tall, thin and narrow-shouldered, nothing like Cassian's face, build or clothes."
 #   handoff.py comic 10 sheets --only wren --note "Her hair is hacked off short and ragged at the nape with a blunt knife, the fringe left; the long braid is GONE. Keep her face, eyes and the mole on her right cheek exactly."   (for the cropped look)
 #   then everything else that is ready, in rounds as each chained look's predecessor is approved.
-# Mirrors (redrawn compositions, not memories): p75 Maribel's back turned in bed, like p07;
-# p90 the braid like 09-p01; p91 Isolde's temple like 09-p02; p89 Wren's eyes in the dark like 09-p128;
-# p30 the empty end of the counter answers 06-p86 (Nib on it at seven); p114 "My neck was cold" closes the
-# braid begun at p90.
+# Mirrors (redrawn compositions, not memories): p76 Maribel's back turned in bed, like p07;
+# p91 the braid like 09-p01; p92 Isolde's temple like 09-p02; p90 Wren's eyes in the dark like 09-p128;
+# p30 the empty end of the counter answers 06-p86 (Nib on it at seven); p115 "My neck was cold" closes the
+# braid begun at p91.
 part: 10
 part_title: The Charity
 cover: p68
@@ -53,9 +53,9 @@ panels:
     action: the tired, greying lord sits at his cluttered desk reading a letter on fine white paper with a broken white wax seal
     lighting: grey winter light from the narrow window, a candle burning on the desk
     text:
-      - {type: speech, speaker: lord_edric, text: "One wedding at a time."}
-      - {type: narration, text: "...my father said, when Sir Halden's letter came at midwinter, asking very charmingly when he might call."}
-      - {type: narration, text: "He wrote back that it would be his honour after the spring."}
+      - {type: speech, speaker: lord_edric, text: "One wedding at a time.", at: [0.335, 0.646], to: [0.449, 0.214]}
+      - {type: narration, text: "...my father said, when Sir Halden's letter came at midwinter, asking very charmingly when he might call.", at: [0.365, 0.965]}
+      - {type: narration, text: "He wrote back that it would be his honour after the spring.", at: [0.323, 1.258]}
   - id: p03
     frame: inset
     overlap: 0.15
@@ -68,7 +68,7 @@ panels:
     lighting: candlelight
     text:
       - {type: narration, text: "Then he put the letter in the drawer of his desk with the account books,"}
-      - {type: narration, text: "which was where he kept the things that were going to save us."}
+      - {type: narration, text: "which was where he kept the things that were going to save us.", at: [0.465, 0.89]}
   - id: p04
     frame: wide
     location: nursery
@@ -80,10 +80,10 @@ panels:
     action: late at night two women sew by the small nursery fire, a long length of shining ivory silk spread across both their laps
     lighting: night, warm low firelight, the rest of the room dark
     text:
-      - {type: narration, text: "The wedding that came first was Maribel's."}
-      - {type: narration, text: "The silk came from Solmere, ivory, enough for one gown and not one hand's breadth over,"}
-      - {type: narration, text: "and my mother and the sewing woman sat up with it every night by the nursery fire,"}
-      - {type: narration, text: "because the nursery fire was the one we could spare."}
+      - {type: narration, text: "The wedding that came first was Maribel's.", at: [0.749, 0.135]}
+      - {type: narration, text: "The silk came from Solmere, ivory, enough for one gown and not one hand's breadth over,", at: [0.676, 0.899]}
+      - {type: narration, text: "and my mother and the sewing woman sat up with it every night by the nursery fire,", at: [0.304, 1.24]}
+      - {type: narration, text: "because the nursery fire was the one we could spare.", at: [0.291, 1.561]}
   - id: p05
     frame: wide
     location: ashgrove_stables
@@ -94,9 +94,9 @@ panels:
     action: the lord stands alone in the cold stables with one hand on his bay horse's neck, very still, his breath misting
     lighting: cold dim winter light from the open doors
     text:
-      - {type: narration, text: "Merrow's settlement came in a leather case with three seals on it. My father read it twice and went out to the stables"}
-      - {type: narration, text: "and stood there for a long time with his hand on his horse's neck,"}
-      - {type: narration, text: "which was the nearest thing to joy I ever saw him do."}
+      - {type: narration, text: "Merrow's settlement came in a leather case with three seals on it. My father read it twice and went out to the stables", at: [0.317, 0.764]}
+      - {type: narration, text: "and stood there for a long time with his hand on his horse's neck,", at: [0.338, 1.135]}
+      - {type: narration, text: "which was the nearest thing to joy I ever saw him do.", at: [0.285, 1.406]}
   - id: p06
     frame: full
     location: nursery
@@ -107,9 +107,9 @@ panels:
     action: the elder sister stands on a stool with her arms out for a fitting, chin up, while the sewing woman kneels pinning her hem; her younger sister watches from the bed
     lighting: grey winter daylight from the window
     text:
-      - {type: narration, text: "Maribel was perfect. She stood on the stool for the fittings with her arms out"}
-      - {type: narration, text: "and her chin up, and thanked the sewing woman for every pin,"}
-      - {type: narration, text: "and said the ivory was lovely, and it was."}
+      - {type: narration, text: "Maribel was perfect. She stood on the stool for the fittings with her arms out", at: [0.292, 0.014]}
+      - {type: narration, text: "and her chin up, and thanked the sewing woman for every pin,", at: [0.32, 0.738]}
+      - {type: narration, text: "and said the ivory was lovely, and it was.", at: [0.242, 0.829]}
   - id: p07
     frame: full
     location: nursery
@@ -122,7 +122,7 @@ panels:
     lighting: night, faint cold moonlight
     text:
       - {type: narration, text: "At night, in the dark, she didn't say anything at all. She'd stopped putting her feet on my shins."}
-      - {type: narration, text: "She lay on her own side of the bed with her back to me,"}
+      - {type: narration, text: "She lay on her own side of the bed with her back to me,", at: [0.288, 0.642]}
       - {type: narration, text: "very still, the way a sentry stands when he knows he's being watched."}
   - id: p08
     frame: inset
@@ -135,6 +135,7 @@ panels:
     lighting: night, faint moonlight
     text:
       - {type: narration, text: "*He's very kind.* I'd heard it under everything she'd said since the summer."}
+    mirror: true
   - id: p09
     frame: half
     location: nursery
@@ -144,7 +145,7 @@ panels:
     action: the girl lies awake looking up into the dark, thinking
     lighting: night, faint moonlight
     text:
-      - {type: narration, text: "I'd told her I was going to do something about it, and she'd let out a breath, as if I'd taken something heavy off her."}
+      - {type: narration, text: "I'd told her I was going to do something about it, and she'd let out a breath, as if I'd taken something heavy off her.", at: [0.518, 0.854]}
   - id: p10
     frame: half
     location: nursery
@@ -154,7 +155,7 @@ panels:
     action: the girl's eyes in the dark, steady, a captain's eyes in a girl's face
     lighting: night, faint moonlight
     text:
-      - {type: narration, text: "I'd been a captain. I knew what it was when people let out a breath like that."}
+      - {type: narration, text: "I'd been a captain. I knew what it was when people let out a breath like that.", at: [0.487, 0.105]}
       - {type: narration, text: "It meant the weight was mine now."}
 
   # ---- Quill ----
@@ -164,7 +165,7 @@ panels:
     location: wendle_lane
     characters: [wren]
     pose: {wren: 'walking down the lane toward the shop, her hood up'}
-    blocking: the girl walks away from the camera down the middle of the lane toward the little shop with the bow window on the right
+    blocking: the girl walks away from the camera down the middle of the lane toward the little shop with the bow window on the right; her hood is up and her braid and ribbon are tucked away inside it and under the cloak, so from behind we see only the plain charcoal-grey hood and cloak, no hair at all
     shot: wide shot down the lane from behind her
     action: the girl in a dark hooded cloak walks down the dingy, slushy back lane behind the tannery toward the pawnshop with three brass balls over its door
     lighting: grey winter afternoon
@@ -183,8 +184,8 @@ panels:
     action: the thin pawnbroker looks up from his ledger behind the long counter; the girl stands at the counter in her cloak
     lighting: thin greenish window light through the bow window
     text:
-      - {type: narration, text: "He'd gone a little greyer. I'd gone a little taller. Not much."}
-      - {type: speech, speaker: quill, text: "Little miss. No scales today."}
+      - {type: narration, text: "He'd gone a little greyer. I'd gone a little taller. Not much.", at: [0.69, 0.013]}
+      - {type: speech, speaker: quill, text: "Little miss. No scales today.", at: [0.238, 0.932], to: [0.593, 0.244]}
   - id: p13
     frame: half
     location: quill_shop
@@ -206,7 +207,7 @@ panels:
     lighting: thin window light
     text:
       - {type: narration, text: "I'd asked him a question once, when I was ten. For two years he'd told me every month,"}
-      - {type: narration, text: "and I'd listened for drakes, because drakes were what I was hunting then."}
+      - {type: narration, text: "and I'd listened for drakes, because drakes were what I was hunting then.", at: [0.307, 0.888]}
   - id: p15
     frame: inset
     location: quill_shop
@@ -215,7 +216,8 @@ panels:
     action: memory of the little girl asking the pawnbroker her question
     lighting: faded memory tones
     text:
-      - {type: narration, text: "What does the Church buyer pay for, in Wendle? Not just hearts. Everything. And who sells it to him."}
+      - {type: narration, text: "What does the Church buyer pay for, in Wendle? Not just hearts. Everything. And who sells it to him.", at: [0.834, 0.894]}
+    focus: [0.5, 0]
   - id: p16
     frame: full
     location: quill_shop
@@ -227,7 +229,7 @@ panels:
     lighting: thin window light from the left
     text:
       - {type: narration, text: "I put a silver on the counter, and asked it again, and this time I said what I meant."}
-      - {type: speech, speaker: wren, text: "The Duke of Merrow's people. What do they sell him?"}
+      - {type: speech, speaker: wren, text: "The Duke of Merrow's people. What do they sell him?", at: [0.604, 0.757], to: [0.307, 0.357]}
   - id: p17
     frame: wide
     location: quill_shop
@@ -237,7 +239,7 @@ panels:
     action: the pawnbroker goes to the street door and turns the hanging sign round in the window
     lighting: grey light through the door glass
     text:
-      - {type: narration, text: "Quill didn't pick the silver up. He looked at it for a while. Then he went to the door and turned the sign round,"}
+      - {type: narration, text: "Quill didn't pick the silver up. He looked at it for a while. Then he went to the door and turned the sign round,", at: [0.3, 0.152]}
   - id: p18
     frame: half
     location: quill_shop
@@ -247,7 +249,7 @@ panels:
     action: back behind the counter, the pawnbroker turns his white goose-quill pen over in his long stained fingers, thinking
     lighting: thin window light from the left
     text:
-      - {type: narration, text: "and came back, and took the pen from behind his ear and turned it over in his long stained fingers without writing anything."}
+      - {type: narration, text: "and came back, and picked up a pen and turned it over in his long stained fingers without writing anything.", at: [0.184, 0.919], wrap: 0.95}
   - id: p19
     frame: full
     location: quill_shop
@@ -257,8 +259,8 @@ panels:
     action: the pawnbroker leans on the counter and speaks low, his eyes on the pen in his fingers
     lighting: thin window light from the left, deep shadow behind him
     text:
-      - {type: speech, speaker: quill, text: "There's a wagon. Grey canvas. Comes down off the ridges twice a year, spring and autumn,"}
-      - {type: speech, speaker: quill, text: "and goes out the east road to a place called Sallow Cross."}
+      - {type: speech, speaker: quill, text: "There's a wagon. Grey canvas. Comes down off the ridges twice a year, spring and autumn,", at: [0.389, 0.53], to: [0.516, 0.333]}
+      - {type: speech, speaker: quill, text: "and goes out the east road to a place called Sallow Cross.", at: [0.519, 0.812], to: [0.516, 0.333]}
       - {type: speech, speaker: quill, text: "Old farm. The Duke's bought it for his charity. The Refuge, they call it."}
   - id: p20
     frame: wide
@@ -271,19 +273,19 @@ panels:
     style_ref: panels/08-p25.png
     text:
       - {type: speech, speaker: offpanel, text: "And the week after the wagon, every time,"}
-      - {type: speech, speaker: offpanel, text: "our friend from the Church hires a horse at the inn and rides out the east road too."}
-      - {type: speech, speaker: offpanel, text: "Comes back the next day with a closed cart."}
+      - {type: speech, speaker: offpanel, text: "our friend from the Church hires a horse at the inn and rides out the east road too.", at: [0.258, 1.104]}
+      - {type: speech, speaker: offpanel, text: "Comes back the next day with a closed cart.", at: [0.699, 1.205]}
   - id: p21
     frame: wide
     location: quill_shop
     characters: [quill, wren]
-    pose: {wren: 'at the counter, very level', quill: 'turning the pen over in his long fingers'}
+    pose: {wren: 'at the counter, very level', quill: turning the pen over in his long fingers}
     blocking: the pawnbroker behind the counter on the right; the girl on the left
     shot: medium two-shot across the counter
     action: the girl asks, very level; the pawnbroker turns his pen over in his fingers
     lighting: thin window light from the left
     text:
-      - {type: speech, speaker: wren, text: "What's in the cart?"}
+      - {type: speech, speaker: wren, text: "What's in the cart?", at: [0.269, 0.607], to: [0.262, 0.298]}
       - {type: speech, speaker: quill, text: "I never looked, little miss. I'm a careful man."}
   - id: p22
     frame: full
@@ -294,9 +296,9 @@ panels:
     action: the pawnbroker meets her eyes, grave, with none of his usual slyness
     lighting: thin window light from the left, half his face in shadow
     text:
-      - {type: speech, speaker: quill, text: "Some of the children who go out to Sallow Cross come back down the road."}
-      - {type: speech, speaker: quill, text: "Clean, in grey, all in a row. I've seen them on their way to Solmere to be blessed. Some don't."}
-      - {type: speech, speaker: quill, text: "That's all I know. That's all I want to. That's a *duke*."}
+      - {type: speech, speaker: quill, text: "Some of the children who go out to Sallow Cross come back down the road.", at: [0.292, 0.676], to: [0.518, 0.472]}
+      - {type: speech, speaker: quill, text: "Clean, in grey, all in a row. I've seen them on their way to Solmere to be blessed. Some don't.", at: [0.718, 0.888], to: [0.521, 0.5]}
+      - {type: speech, speaker: quill, text: "That's all I know. That's all I want to. That's a *duke*.", to: [0.517, 0.498], at: [0.241, 0.986]}
   - id: p23
     frame: half
     location: quill_shop
@@ -311,12 +313,12 @@ panels:
     frame: half
     location: quill_shop
     characters: [quill]
-    pose: {quill: 'looking down at the counter'}
+    pose: {quill: looking down at the counter}
     shot: medium close-up
     action: the pawnbroker looks down
     lighting: thin window light from the left
     text:
-      - {type: speech, speaker: quill, text: "Fewer than went."}
+      - {type: speech, speaker: quill, text: "Fewer than went.", at: [0.502, 0.661], to: [0.553, 0.3]}
   - id: p25
     frame: wide
     location: quill_shop
@@ -371,7 +373,7 @@ panels:
     action: the pawnbroker looks at her steadily across the counter, the pen still in his fingers
     lighting: thin window light from the left
     text:
-      - {type: speech, speaker: quill, text: "You've got the face on, little miss. I know the face."}
+      - {type: speech, speaker: quill, text: "You've got the face on, little miss. I know the face.", at: [0.36, 0.508], to: [0.499, 0.283]}
   - id: p30
     frame: wide
     gap: pause
@@ -383,7 +385,7 @@ panels:
     lighting: thin greenish window light
     style_ref: panels/06-p85.png
     text:
-      - {type: narration, text: "There was nobody on the end of the counter. The button tin was on the shelf behind him, with its lid on."}
+      - {type: narration, text: "There was nobody on the end of the counter. The button tin was on the shelf behind him, with its lid on.", at: [0.352, -0.025]}
   - id: p31
     frame: half
     location: quill_shop
@@ -393,7 +395,7 @@ panels:
     action: the girl looks from the shelf to the pawnbroker
     lighting: thin window light from the left
     text:
-      - {type: speech, speaker: wren, text: "Where's Nib?"}
+      - {type: speech, speaker: wren, text: "Where's Nib?", at: [-0.126, 0.029], to: [0.403, 0.307]}
   - id: p32
     frame: inset
     overlap: 0.15
@@ -405,7 +407,7 @@ panels:
     lighting: thin window light
     text:
       - {type: narration, text: "Quill didn't answer for a long time."}
-      - {type: narration, text: "He laid the pen down on the counter and turned it so that it lay square with the edge."}
+      - {type: narration, text: "He laid the pen down on the counter and turned it so that it lay square with the edge.", at: [0.224, 0.901]}
   - id: p33
     frame: full
     location: quill_shop
@@ -437,7 +439,7 @@ panels:
     action: the pawnbroker nudges the pen a hair's breadth with one fingertip
     lighting: thin window light from the left
     text:
-      - {type: speech, speaker: quill, text: "Nib always comes back for the change."}
+      - {type: speech, speaker: quill, text: "Nib always comes back for the change.", at: [0.964, 0.64], to: [0.586, 0.312]}
   - id: p36
     frame: wide
     location: quill_shop
@@ -455,14 +457,14 @@ panels:
     location: tanners_row
     characters: [tanner_elder, tanner_younger]
     props: [closed_cart]
-    pose: {tanner_elder: 'lounging in a doorway halfway down the alley, arms folded, face in shadow', tanner_younger: 'leaning on the wall beside him'}
+    pose: {tanner_elder: 'lounging in a doorway halfway down the alley, arms folded, face in shadow', tanner_younger: leaning on the wall beside him}
     blocking: the two big men lounge in a doorway halfway along the alley on the left; the closed cart waits in the dark yard at the far end
     shot: wide shot down the alley toward the yard at its end
     action: at dusk a closed cart waits in the dark yard at the end of a filthy alley behind the tannery; two big men lounge in a doorway halfway along
     lighting: winter dusk, one smoky lantern
     text:
       - {type: speech, speaker: offpanel, text: "Two brothers in Tanner's Row. They don't keep what they catch."}
-      - {type: speech, speaker: offpanel, text: "They'll have the hair off a girl first, if it's long enough to sell."}
+      - {type: speech, speaker: offpanel, text: "They'll have the hair off a girl first, if it's long enough to sell.", at: [0.658, 0.257]}
       - {type: speech, speaker: offpanel, text: "There's a closed cart that comes to the end of the row at dusk,"}
       - {type: speech, speaker: offpanel, text: "and goes away again with whatever they've got, a silver a head."}
   - id: p38
@@ -474,7 +476,7 @@ panels:
     action: the pawnbroker leans in and lowers his voice
     lighting: thin window light from the left
     text:
-      - {type: speech, speaker: quill, text: "The Duke's grey, they say, but not on the cart. Grey gets remembered."}
+      - {type: speech, speaker: quill, text: "The Duke's grey, they say, but not on the cart. Grey gets remembered.", at: [-0.09, 0.151], to: [0.69, 0.393]}
   - id: p39
     frame: wide
     location: east_road
@@ -551,9 +553,9 @@ panels:
     lighting: winter dusk, cold blue light
     style_ref: panels/07-p58.png
     text:
-      - {type: narration, text: "In a plain dress, with soot on my face and no cloak and no shoes,"}
-      - {type: narration, text: "in the alleys behind the tannery on a winter evening, I could pass for twelve."}
-      - {type: narration, text: "A thin, barefoot, common-born girl with nobody to ask after her. In winter, a girl without shoes is a girl that nobody owns."}
+      - {type: narration, text: "In a plain dress, with soot on my face and no cloak and no shoes,", at: [0.321, 0.857]}
+      - {type: narration, text: "in the alleys behind the tannery on a winter evening, I could pass for twelve.", at: [0.399, 1.18]}
+      - {type: narration, text: "A thin, barefoot, common-born girl with nobody to ask after her. In winter, a girl without shoes is a girl that nobody owns.", at: [0.646, 1.581]}
   - id: p46
     frame: inset
     location: tanners_row
@@ -565,8 +567,8 @@ panels:
     style_ref: panels/07-p58.png
     text:
       - {type: narration, text: "They'd take me out the east road in the back of that cart."}
-      - {type: narration, text: "And that same night, a kind man would come to wherever they kept us,"}
-      - {type: narration, text: "and stop in front of me, and put a price on me out loud."}
+      - {type: narration, text: "And that same night, a kind man would come to wherever they kept us,", at: [1.129, 0.604]}
+      - {type: narration, text: "and stop in front of me, and put a price on me out loud.", at: [1.077, 0.85]}
   - id: p47
     frame: full
     location: quill_shop
@@ -584,14 +586,14 @@ panels:
     location: quill_shop
     characters: [wren, quill]
     props: [coin_purse]
-    pose: {wren: 'setting a heavy leather purse down on the counter', quill: 'behind the counter, looking at the purse, not touching it'}
+    pose: {wren: setting a heavy leather purse down on the counter, quill: 'behind the counter, looking at the purse, not touching it'}
     blocking: the girl on the left sets the purse on the counter; the pawnbroker behind the counter on the right
     shot: medium two-shot across the counter
     action: the girl sets a heavy leather purse down on the counter; the pawnbroker looks at it and doesn't touch it
     lighting: thin window light from the left
     text:
-      - {type: speech, speaker: wren, text: "Send me word, the day the ostler knows."}
-      - {type: speech, speaker: wren, text: "I'll leave my cloak and my shoes with you, behind your counter. Keep them till I come back for them."}
+      - {type: speech, speaker: wren, text: "Send me word, the day the ostler knows.", at: [0.368, 0.115], to: [0.291, 0.34]}
+      - {type: speech, speaker: wren, text: "I'll leave my cloak and my shoes with you, behind your counter. Keep them till I come back for them.", at: [0.693, 0.477], to: [0.291, 0.34]}
       - {type: narration, text: "I put my purse on the counter. It was heavy. It was most of what five years of drake scales had made me."}
       - {type: speech, speaker: wren, text: "And then forget I ever asked."}
   - id: p49
@@ -603,7 +605,7 @@ panels:
     action: the pawnbroker looks up from the purse at her
     lighting: thin window light from the left
     text:
-      - {type: speech, speaker: quill, text: "And when they've got you? What then, little miss?"}
+      - {type: speech, speaker: quill, text: "And when they've got you? What then, little miss?", at: [0.438, 0.816], to: [0.568, 0.388]}
   - id: p50
     frame: half
     location: quill_shop
@@ -624,8 +626,8 @@ panels:
     action: long ink-stained fingers lay one brass soldier's coat button down on top of the heavy leather purse
     lighting: thin window light
     text:
-      - {type: narration, text: "He picked up the pen. He put it back behind his ear. Then he reached under the counter"}
-      - {type: narration, text: "and took out a button, a brass one off a soldier's coat, and put it down on the purse."}
+      - {type: narration, text: "He reached under the counter", at: [0.001, 0.075]}
+      - {type: narration, text: "and took out a button, a brass one off a soldier's coat, and put it down on the purse.", at: [-0.013, 0.901]}
   - id: p52
     frame: full
     location: quill_shop
@@ -660,8 +662,8 @@ panels:
     lighting: late-winter afternoon, the light going, dusty light through the open doors
     text:
       - {type: narration, text: "I didn't tell Master Rusk. He'd have said no first, so I'd know he meant it,"}
-      - {type: narration, text: "and then he'd have come with me, and held the horses,"}
-      - {type: narration, text: "and there was no holding the horses for this. A girl who's being looked for doesn't get taken."}
+      - {type: narration, text: "and then he'd have come with me, and held the horses,", at: [0.686, 1.047]}
+      - {type: narration, text: "and there was no holding the horses for this. A girl who's being looked for doesn't get taken.", at: [0.5, 1.352]}
       - {type: narration, text: "A girl with an old knight waiting at the end of the alley doesn't either."}
 
   # ---- The word; the Duke at Ashgrove ----
@@ -696,7 +698,7 @@ panels:
     location: great_hall
     characters: [duke_merrow, lady_isolde, lord_edric, maribel]
     props: [merrow_gifts]
-    pose: {duke_merrow: 'holding out a small red book with both hands to the lady', lady_isolde: 'accepting the book', lord_edric: 'holding a horn-handled hunting knife in its sheath', maribel: 'holding a little silver hairbrush, smiling'}
+    pose: {duke_merrow: holding out a small red book with both hands to the lady, lady_isolde: accepting the book, lord_edric: holding a horn-handled hunting knife in its sheath, maribel: 'holding a little silver hairbrush, smiling'}
     blocking: the duke stands in the middle; the lady on his right accepting the book; the lord on the left with the knife; the elder sister on the far right with the brush
     shot: medium-wide shot
     action: in the great hall the gentle silver-haired duke hands out his presents; the lady takes a little red book of hours, the lord holds a horn-handled hunting knife, the elder sister a silver hairbrush
@@ -704,6 +706,7 @@ panels:
     text:
       - {type: narration, text: "and he brought presents for all of us: a book of hours for my mother,"}
       - {type: narration, text: "a hunting knife for my father with a horn handle, a little silver brush for Maribel's hair."}
+    focus: [0.5, 0]
   - id: p58
     frame: full
     location: great_hall
@@ -727,10 +730,11 @@ panels:
     action: a pace behind the duke a thin man in a long black coat bows to the lord, exactly as low as a baron is owed
     lighting: low golden evening light from the tall windows, the first candles lit
     text:
-      - {type: narration, text: "A thin man in black had got down from the carriage after him,"}
-      - {type: narration, text: "and stood a pace behind him the whole time, the way a good steward does."}
+      - {type: narration, text: "A thin man in black had got down from the carriage after him,", at: [0.666, -0.051]}
+      - {type: narration, text: "and stood a pace behind him the whole time, the way a good steward does.", at: [0.254, 0.797]}
       - {type: narration, text: "He had a long, careful face and ink on his second finger,"}
-      - {type: narration, text: "and he bowed to my father exactly as low as a baron is owed and not a hair lower."}
+      - {type: narration, text: "and he bowed to my father exactly as low as a baron is owed and not a hair lower.", at: [0.253, 1.409]}
+    focus: [0.5, 0]
   - id: p60
     frame: inset
     overlap: 0.15
@@ -769,7 +773,7 @@ panels:
     action: the duke smiles modestly and half turns toward the steward behind him
     lighting: low golden evening light from the tall windows, the first candles lit
     text:
-      - {type: speech, speaker: duke_merrow, text: "Master Fane. He keeps my house, and my Refuge, and me. I'm only the purse."}
+      - {type: speech, speaker: duke_merrow, text: "Master Fane. He keeps my house, and my Refuge, and me. I'm only the purse.", at: [0.433, 0.773], to: [0.634, 0.251]}
   - id: p64
     frame: half
     gap: pause
@@ -780,31 +784,31 @@ panels:
     action: the thin steward's watchful pale eyes pass over each of them once, measuring, with a thin patient smile
     lighting: low golden evening light from the tall windows, the first candles lit
     text:
-      - {type: narration, text: "Master Fane looked at each of us once, the way my father looked at a column of figures, and then not again."}
+      - {type: narration, text: "Master Fane looked at each of us once, the way my father looked at a column of figures, and then not again.", at: [0.489, 0.955]}
   - id: p65
     frame: wide
     location: great_hall
     characters: [duke_merrow, lord_edric, lady_isolde, maribel, wren]
-    pose: {duke_merrow: 'sitting at the table, listening attentively to the lord', lord_edric: 'talking', lady_isolde: 'sitting upright', maribel: 'sitting beside the duke', wren: 'sitting at the end of the table, watching'}
+    pose: {duke_merrow: 'sitting at the table, listening attentively to the lord', lord_edric: talking, lady_isolde: sitting upright, maribel: sitting beside the duke, wren: 'sitting at the end of the table, watching'}
     blocking: the long table runs across the frame; the lord sits at the head on the left talking; the duke beside him listening; the elder sister beside the duke; the lady across from them; the girl at the far right end watching
     shot: medium-wide shot down the table
     action: at dinner in the great hall the duke listens attentively to the lord, his head inclined; the family eats; candles on the table
     lighting: evening candlelight, firelight from the great fireplace
     text:
-      - {type: narration, text: "He was kind at dinner. He asked my father about the hunting and listened to the answers."}
-      - {type: narration, text: "He asked my mother about the roof and didn't pretend he hadn't heard it leaked."}
+      - {type: narration, text: "He was kind at dinner. He asked my father about the hunting and listened to the answers.", at: [0.327, 0.096]}
+      - {type: narration, text: "He asked my mother about the roof and didn't pretend he hadn't heard it leaked.", at: [0.498, 0.972]}
   - id: p66
     frame: half
     location: great_hall
     characters: [duke_merrow, maribel]
-    pose: {duke_merrow: 'looking at her, gently and simply pleased', maribel: 'laughing'}
+    pose: {duke_merrow: 'looking at her, gently and simply pleased', maribel: laughing}
     blocking: the duke on the left, the elder sister on the right
     shot: medium two-shot
     action: the elder sister laughs at something he said; the duke looks at her so gently and simply pleased
     lighting: candlelight
     text:
-      - {type: narration, text: "When the steward came in with a question about the horses, the Duke thanked him by name."}
-      - {type: narration, text: "When Maribel laughed at something he said, he looked so pleased, so gently and simply pleased,"}
+      - {type: narration, text: "When the steward came in with a question about the horses, the Duke thanked him by name.", at: [0.506, 0.84]}
+      - {type: narration, text: "When Maribel laughed at something he said, he looked so pleased, so gently and simply pleased,", at: [0.448, 1.192]}
   - id: p67
     frame: half
     location: great_hall
@@ -814,7 +818,7 @@ panels:
     action: the lady's shoulders ease down for the first time in a month; her face softens very slightly
     lighting: candlelight
     text:
-      - {type: narration, text: "that I saw my mother's shoulders go down for the first time in a month."}
+      - {type: narration, text: "that I saw my mother's shoulders go down for the first time in a month.", at: [0.494, 0.925]}
   - id: p68
     frame: full
     location: great_hall
@@ -840,6 +844,18 @@ panels:
     text:
       - {type: narration, text: "Maribel went on smiling."}
   - id: p70
+    frame: inset
+    gap: pause
+    location: great_hall
+    characters: [wren]
+    pose: {wren: 'only her small hand in frame, resting still round the foot of a pewter candlestick on the table'}
+    shot: insert close-up on the dinner table, low and level with the cloth
+    action: a small hand rests round the foot of a pewter candlestick on the white tablecloth; above it the candle flame lies over flat, as if pressed down, and goes out, a thin thread of smoke rising from the wick
+    lighting: candlelight from the other candles on the table, this one going out
+    text:
+      - {type: narration, text: "I had my hand round the foot of the candlestick in front of me. Its flame lay down flat, and went out.", at: [0.304, -0.055]}
+      - {type: narration, text: "A footman came and lit it again, and nobody looked at me.", at: [0.532, 0.955]}
+  - id: p71
     frame: half
     gap: pause
     location: great_hall
@@ -848,7 +864,7 @@ panels:
     shot: close-up of her face over the candles
     action: from the end of the table the younger sister watches, her face perfectly still, the candle flames in her eyes
     lighting: candlelight from below
-  - id: p71
+  - id: p72
     frame: full
     location: manor_front
     characters: [duke_merrow, wren]
@@ -859,9 +875,9 @@ panels:
     action: at the carriage door the duke takes the girl's hand in both of his and smiles down at her
     lighting: night, flaring torchlight by the carriage, the dark drive behind
     text:
-      - {type: narration, text: "At the carriage door, under the torches, he took my hand in both of his."}
-      - {type: speech, speaker: duke_merrow, text: "And after the wedding, you must all come out to Sallow Cross and see them. Lady Wren, you promised."}
-  - id: p72
+      - {type: narration, text: "At the carriage door, under the torches, he took my hand in both of his.", at: [0.716, 0.001]}
+      - {type: speech, speaker: duke_merrow, text: "And after the wedding, you must all come out to Sallow Cross and see them. Lady Wren, you promised.", at: [0.308, 0.655], to: [0.42, 0.162]}
+  - id: p73
     frame: inset
     location: palace_gallery
     characters: [duke_merrow, wren]
@@ -869,8 +885,8 @@ panels:
     action: memory of the duke and the girl at the feast
     lighting: faded memory tones
     text:
-      - {type: narration, text: "I had. I'd promised in the Hall of the Dawn, with my hand in both of his, just like this."}
-  - id: p73
+      - {type: narration, text: "I had. I'd promised in the Hall of the Dawn, with my hand in both of his, just like this.", at: [1.077, 0.012]}
+  - id: p74
     frame: half
     location: manor_front
     characters: [wren]
@@ -879,8 +895,8 @@ panels:
     action: the girl smiles politely and curtsies
     lighting: night, flaring torchlight by the carriage, the dark drive behind
     text:
-      - {type: speech, speaker: wren, text: "I'd like that very much, Your Grace."}
-  - id: p74
+      - {type: speech, speaker: wren, text: "I'd like that very much, Your Grace.", at: [1.114, 0.54], to: [0.484, 0.281]}
+  - id: p75
     frame: wide
     gap: pause
     location: manor_front
@@ -893,7 +909,7 @@ panels:
       - {type: narration, text: "His carriage went away down the drive, toward Wendle and the inn."}
 
   # ---- Maribel, at night ----
-  - id: p75
+  - id: p76
     frame: full
     scene_break: true
     location: nursery
@@ -906,8 +922,8 @@ panels:
     lighting: night, faint cold moonlight
     text:
       - {type: narration, text: "That night Maribel lay on her own side of the bed for a long time. Then she said, to the wall,"}
-      - {type: speech, speaker: maribel, text: "He touched my hair."}
-  - id: p76
+      - {type: speech, speaker: maribel, text: "He touched my hair.", at: [0.386, 0.201], to: [0.341, 0.384]}
+  - id: p77
     frame: half
     location: nursery
     characters: [wren]
@@ -917,7 +933,7 @@ panels:
     lighting: night, faint moonlight
     text:
       - {type: speech, speaker: wren, text: "I saw."}
-  - id: p77
+  - id: p78
     frame: full
     location: nursery
     characters: [maribel]
@@ -928,7 +944,8 @@ panels:
     text:
       - {type: speech, speaker: maribel, text: "At the Trials, he patted their heads. All along the row. I watched him do it."}
       - {type: speech, speaker: maribel, text: "He does it the same. Exactly the same. As if I were one of them."}
-  - id: p78
+    mirror: true
+  - id: p79
     frame: half
     location: nursery
     characters: [maribel]
@@ -937,8 +954,9 @@ panels:
     action: the elder sister doesn't turn over; her jaw is tight
     lighting: night, faint moonlight
     text:
-      - {type: speech, speaker: maribel, text: "It's a kind thing to do. Isn't it. Everybody says it's a kind thing to do."}
-  - id: p79
+      - {type: speech, speaker: maribel, text: "It's a kind thing to do. Isn't it. Everybody says it's a kind thing to do.", at: [0.356, 0.88], to: [0.228, 0.448]}
+    mirror: true
+  - id: p80
     frame: half
     gap: pause
     location: nursery
@@ -949,7 +967,7 @@ panels:
     lighting: night, faint moonlight
     text:
       - {type: narration, text: "I didn't answer that. She hadn't asked me to."}
-  - id: p80
+  - id: p81
     frame: half
     location: nursery
     characters: [maribel]
@@ -960,7 +978,8 @@ panels:
     text:
       - {type: speech, speaker: maribel, text: "You said you'd do something."}
       - {type: speech, speaker: offpanel, text: "I am."}
-  - id: p81
+    mirror: true
+  - id: p82
     frame: wide
     location: nursery
     characters: [maribel, wren]
@@ -970,9 +989,9 @@ panels:
     action: on the sheet between the sisters the elder's hand has reached back in the dark without turning and closed round the younger's wrist
     lighting: night, faint moonlight
     text:
-      - {type: narration, text: "She let out a breath, the way she had in the summer. She still didn't turn over."}
-      - {type: narration, text: "But she reached back in the dark, without looking, and found my wrist, and held it."}
-  - id: p82
+      - {type: narration, text: "She let out a breath, the way she had in the summer. She still didn't turn over.", at: [0.307, 0.023]}
+      - {type: narration, text: "But she reached back in the dark, without looking, and found my wrist, and held it.", at: [0.697, 0.964]}
+  - id: p83
     frame: wide
     location: nursery
     characters: [maribel, wren]
@@ -984,10 +1003,10 @@ panels:
     lighting: night, faint moonlight
     text:
       - {type: narration, text: "After a long time she moved, without saying anything,"}
-      - {type: narration, text: "and put her cold feet on my shins, the way she used to, and left them there."}
+      - {type: narration, text: "and put her cold feet on my shins, the way she used to, and left them there.", at: [0.273, 0.862]}
       - {type: narration, text: "I lay still and didn't feel the cold, with a brass button under my pillow,"}
       - {type: narration, text: "and thought about a closed cart going out the east road."}
-  - id: p83
+  - id: p84
     frame: wide
     gap: pause
     location: wendle_market
@@ -998,10 +1017,10 @@ panels:
     action: at dusk in the emptying market square the plump grey-haired nurse sits alone on the step of the stone market cross with her basket on her knees, waiting, looking out at the lanes
     lighting: grey dusk, the first lamps lit round the square
     text:
-      - {type: narration, text: "Tomorrow Nurse would sit on the market cross with her basket and wait for me, and I wouldn't come."}
-      - {type: narration, text: "At dark she'd go home without me, and then the whole house would know. My mother would sit up."}
+      - {type: narration, text: "Tomorrow Nurse would sit on the market cross with her basket and wait for me, and I wouldn't come.", at: [0.342, 0.096]}
+      - {type: narration, text: "At dark she'd go home without me, and then the whole house would know. My mother would sit up.", at: [0.642, 0.853]}
       - {type: narration, text: "Maribel would lie on her own side of this bed and not sleep at all."}
-  - id: p84
+  - id: p85
     frame: full
     location: nursery
     characters: [wren]
@@ -1012,9 +1031,9 @@ panels:
     text:
       - {type: narration, text: "I'd thought about that longer than I'd thought about the brothers."}
       - {type: narration, text: "I'd sent men over a river once knowing which of them wouldn't come back, and I'd known their names."}
-      - {type: narration, text: "This was one night of being afraid, for people who'd have me back the next day."}
-      - {type: narration, text: "The children in that barn had nobody being afraid for them at all."}
-  - id: p85
+      - {type: narration, text: "This was one night of being afraid, for people who'd have me back the next day.", at: [0.488, 1.163]}
+      - {type: narration, text: "The children at that refuge had nobody being afraid for them at all.", at: [0.752, 1.28]}
+  - id: p86
     frame: wide
     location: edric_study
     characters: [lord_edric]
@@ -1023,10 +1042,10 @@ panels:
     action: late at night the lord sits upright at his desk by one candle, his hands flat on the closed account books, perfectly still, waiting
     lighting: night, a single candle on the desk, the room in deep shadow
     text:
-      - {type: narration, text: "And my father would wait for a letter. A baron's daughter who goes missing on a market day is a ransom; everybody knows that."}
-      - {type: narration, text: "He'd send men out along the roads, and sit at his desk with the account books, and wait to be told what I cost."}
-      - {type: narration, text: "Nobody would look for a lady in a cart full of strays. Nobody ever has."}
-  - id: p86
+      - {type: narration, text: "And my father would wait for a letter. A baron's daughter who goes missing on a market day is a ransom; everybody knows that.", at: [0.334, 0.937]}
+      - {type: narration, text: "He'd send men out along the roads, and sit at his desk with the account books, and wait to be told what I cost.", at: [0.483, 1.374]}
+      - {type: narration, text: "Nobody would look for a lady in a cart full of strays. Nobody ever had.", at: [0.728, 1.761]}
+  - id: p87
     frame: full
     location: cinder_ridges
     characters: []
@@ -1039,7 +1058,7 @@ panels:
       - {type: narration, text: "In the old life, I'd come east with the war, when everything here was already burning. I'd seen the children in the ash"}
       - {type: narration, text: "and never once asked where the others had gone, the ones who weren't standing there. Fewer than went."}
       - {type: narration, text: "I'd have said it was the war. I'd have been right, and it wouldn't have been the whole of it."}
-  - id: p87
+  - id: p88
     frame: wide
     location: nursery
     characters: []
@@ -1048,9 +1067,11 @@ panels:
     lighting: night, faint starlight
     style_ref: panels/08-p90.png
     text:
-      - {type: narration, text: "Somewhere out there, this spring, a girl with pale eyes was four years old. I didn't know where. I never had."}
-      - {type: narration, text: "I asked about every one of them, as if one day the answer would be different."}
-  - id: p88
+      - {type: narration, text: "Somewhere out there, this spring, a girl with pale eyes was four years old. I didn't know where. I never had.", at: [0.291, 0.019], wrap: 0.83}
+      - {type: narration, text: "I asked about every one of them, as if one day the answer would be different.", at: [0.698, 1.012]}
+    zoom: 1.2
+    focus: [0.5, 0]
+  - id: p89
     frame: wide
     gap: pause
     location: east_road
@@ -1060,8 +1081,8 @@ panels:
     lighting: night, starlight
     style_ref: panels/08-p90.png
     text:
-      - {type: narration, text: "Nobody had come for any of them. Not in that life."}
-  - id: p89
+      - {type: narration, text: "Nobody had come for any of them. Not in that life.", at: [0.269, 0.001]}
+  - id: p90
     frame: full
     gap: pause
     location: nursery
@@ -1074,7 +1095,7 @@ panels:
       - {type: narration, text: "Somebody was coming now."}
 
   # ---- The last braid ----
-  - id: p90
+  - id: p91
     frame: full
     scene_break: true
     location: nursery
@@ -1085,9 +1106,9 @@ panels:
     action: a mother braids her daughter's long dark hair in the nursery, the girl sitting very still on a low stool by the window
     lighting: pale cold late-winter morning light through the window
     text:
-      - {type: narration, text: "My mother braided my hair in the morning, the way she always did."}
-      - {type: narration, text: "She stood behind me, because she still had to, and her fingers were cold, and quick, and she didn't say anything."}
-  - id: p91
+      - {type: narration, text: "My mother braided my hair in the morning, the way she always did.", at: [0.329, 0.002]}
+      - {type: narration, text: "She stood behind me, because she still had to, and her fingers were cold, and quick, and she didn't say anything.", at: [0.682, 0.601]}
+  - id: p92
     frame: inset
     overlap: 0.15
     location: nursery
@@ -1097,9 +1118,9 @@ panels:
     action: close on the mother's face in profile as she braids, a streak of grey in the dark chestnut hair at her temple, her face showing nothing
     lighting: soft cold morning light on her face
     text:
-      - {type: narration, text: "In the glass there was the grey at her temple, a little more of it than in the summer,"}
-      - {type: narration, text: "and her face, which never had anything on it at all."}
-  - id: p92
+      - {type: narration, text: "In the glass there was the grey at her temple, a little more of it than in the summer,", at: [0.508, 0.837]}
+      - {type: narration, text: "and her face, which never had anything on it at all.", at: [-0.11, 1.07]}
+  - id: p93
     frame: half
     location: nursery
     characters: [wren]
@@ -1108,9 +1129,9 @@ panels:
     action: the girl sits very still, watching her mother's hands in the glass
     lighting: soft cold morning light
     text:
-      - {type: narration, text: "I watched her hands in the glass. I knew it would be the last time for a long while,"}
-      - {type: narration, text: "and I watched them carefully, all the way down, so that I'd have it."}
-  - id: p93
+      - {type: narration, text: "I watched her hands in the glass. I knew it would be the last time for a long while,", at: [1.143, 0.117], wrap: 0.425}
+      - {type: narration, text: "and I watched them carefully, all the way down, so that I'd have it.", at: [-0.023, 0.869]}
+  - id: p94
     frame: inset
     location: nursery
     characters: [wren]
@@ -1122,7 +1143,7 @@ panels:
     lighting: soft morning light
     text:
       - {type: narration, text: "She tied it off with the black ribbon, and pulled hard enough to make my eyes water."}
-  - id: p94
+  - id: p95
     frame: full
     location: nursery
     characters: [lady_isolde, wren]
@@ -1134,10 +1155,10 @@ panels:
     text:
       - {type: speech, speaker: lady_isolde, text: "There."}
       - {type: narration, text: "It was the only word she'd said to me in a week."}
-      - {type: speech, speaker: wren, text: "Thank you, Mother."}
+      - {type: speech, speaker: wren, text: "Thank you, Mother.", at: [0.729, 0.549], to: [0.728, 0.46]}
 
   # ---- Nurse; Quill; Tanner's Row ----
-  - id: p95
+  - id: p96
     frame: full
     scene_break: true
     location: wendle_market
@@ -1152,35 +1173,36 @@ panels:
       - {type: narration, text: "That afternoon I went to Wendle with Nurse to buy trimmings for Maribel's gown:"}
       - {type: narration, text: "seed pearls, and a yard of lace the sewing woman swore she couldn't do without."}
       - {type: narration, text: "I'd worn my plainest dress under my cloak. Nurse didn't notice. Nurse had stopped noticing what I wore when I was eight."}
-  - id: p96
+  - id: p97
     frame: half
     location: wendle_market
     characters: [wren, nurse]
     props: [silver_coin]
-    pose: {wren: 'pressing a silver coin into the nurse''s hand', nurse: 'taking the coin, looking down at her fondly'}
+    pose: {wren: pressing a silver coin into the nurse's hand, nurse: 'taking the coin, looking down at her fondly'}
     blocking: the girl on the left, the nurse on the right
     shot: medium two-shot
     action: the girl presses a silver coin into the nurse's hand
     lighting: grey day
     text:
-      - {type: speech, speaker: wren, text: "Go and get us something from the sweet-seller. And see if they've the green ribbon Mother wanted."}
-      - {type: speech, speaker: wren, text: "I'll meet you at the market cross at four."}
+      - {type: speech, speaker: wren, text: "Go and get us something from the sweet-seller. And see if they've the green ribbon Mother wanted.", at: [-0.145, 0.824], to: [0.3, 0.312]}
+      - {type: speech, speaker: wren, text: "I'll meet you at the market cross at four.", at: [0.798, 1.081], to: [0.3, 0.312]}
       - {type: narration, text: "She went. She was old, and her feet hurt, and the sweet-seller had a bench."}
-  - id: p97
+  - id: p98
     frame: wide
     scene_break: true
     location: quill_shop
     characters: [quill, wren]
-    pose: {quill: 'standing just inside the door by the sign, holding out both hands, saying nothing', wren: 'unclasping her charcoal cloak at the throat'}
+    pose: {quill: 'standing just inside the door by the sign, holding out both hands, saying nothing', wren: unclasping her charcoal cloak at the throat}
     blocking: the pawnbroker on the right by the street door, hands out; the girl on the left unclasping her cloak
     shot: medium-wide shot
     action: the pawnbroker has turned the sign; without a word he holds out both hands, and the girl unclasps her cloak to give it to him
     lighting: thin greenish window light
     text:
-      - {type: narration, text: "Quill didn't say anything when I came in. He turned the sign on the door and held out his hands,"}
-      - {type: narration, text: "and I put my cloak in them, and then my shoes, and then my stockings."}
-      - {type: narration, text: "He put them all behind the counter, under the second ledger's loose board, without looking at them."}
-  - id: p98
+      - {type: narration, text: "Quill didn't say anything when I came in. He turned the sign on the door and held out his hands,", at: [0.34, -0.1]}
+      - {type: narration, text: "and I put my cloak in them, and then my shoes, and then my stockings.", at: [0.663, 0.564], wrap: 0.493}
+      - {type: narration, text: "He put them all behind the counter, under the second ledger's loose board, without looking at them.", at: [0.384, 0.99]}
+    focus: [0.5, 0]
+  - id: p99
     frame: inset
     location: quill_shop
     characters: [quill]
@@ -1190,7 +1212,7 @@ panels:
     lighting: lamplight
     text:
       - {type: narration, text: "Then he took a pinch of soot off the lamp chimney and held it out on his thumb."}
-  - id: p99
+  - id: p100
     frame: full
     location: quill_shop
     characters: [wren, quill]
@@ -1201,7 +1223,7 @@ panels:
     lighting: thin window light from the left
     text:
       - {type: narration, text: "I rubbed it into my face and my hands and my neck. He watched me do it."}
-  - id: p100
+  - id: p101
     frame: wide
     location: quill_shop
     characters: [quill, wren]
@@ -1211,9 +1233,9 @@ panels:
     action: the pawnbroker looks at the sooty barefoot girl; she looks back, calm
     lighting: thin window light from the left
     text:
-      - {type: speech, speaker: quill, text: "Foxes, little miss."}
+      - {type: speech, speaker: quill, text: "Foxes, little miss.", at: [0.714, 0.518], to: [0.662, 0.192]}
       - {type: speech, speaker: wren, text: "Foxes."}
-  - id: p101
+  - id: p102
     frame: tall
     scene_break: true
     location: tanners_row
@@ -1224,12 +1246,12 @@ panels:
     action: a small barefoot girl in a thin brown dress walks away down the filthy alley through ankle-deep brown slush, hugging herself against the cold
     lighting: grey late afternoon, the light going
     text:
-      - {type: narration, text: "The alleys behind the tannery stank of lime and old hides, and the slush in them was brown and came over my ankles."}
-      - {type: narration, text: "I'd forgotten what cold was like. I hadn't felt it properly since I was eight."}
-      - {type: narration, text: "I let myself feel it now, the way you let a horse feel the spur,"}
-      - {type: narration, text: "and by the end of the first alley my feet had gone from aching to burning to nothing at all,"}
-      - {type: narration, text: "and I was shivering hard enough for anybody to see."}
-  - id: p102
+      - {type: narration, text: "The alleys behind the tannery stank of lime and old hides, and the slush in them was brown and came over my ankles.", at: [0.325, -0.015]}
+      - {type: narration, text: "I'd forgotten what cold was like. I hadn't felt it properly since I was eight.", at: [0.555, 0.081]}
+      - {type: narration, text: "I let myself feel it now, the way you let a horse feel the spur,", at: [0.672, 0.157]}
+      - {type: narration, text: "and by the end of the first alley my feet had gone from aching to burning to nothing at all,", at: [0.332, 0.898]}
+      - {type: narration, text: "and I was shivering hard enough for anybody to see.", at: [0.608, 0.985]}
+  - id: p103
     frame: full
     location: tanners_row
     characters: [wren]
@@ -1240,14 +1262,14 @@ panels:
     lighting: dusk, cold blue light
     text:
       - {type: narration, text: "I didn't talk like a lady. I talked like a smith's boy from Ember Cross,"}
-      - {type: narration, text: "the way I'd talked for twenty years before anyone made me a sergeant."}
-      - {type: narration, text: "I sat down on a step at the end of Tanner's Row, where the cart would come,"}
-      - {type: narration, text: "and put my arms round my knees, and waited for it to get dark."}
-  - id: p103
+      - {type: narration, text: "the way I'd talked for twenty years before anyone made me a sergeant.", at: [0.451, 0.152]}
+      - {type: narration, text: "I sat down on a step at the end of Tanner's Row, where the cart would come,", at: [0.706, 0.257]}
+      - {type: narration, text: "and put my arms round my knees, and waited for it to get dark.", at: [0.37, 0.869]}
+  - id: p104
     frame: full
     location: tanners_row
     characters: [tanner_elder, tanner_younger, wren]
-    pose: {tanner_elder: 'walking unhurried down the alley toward the camera', tanner_younger: 'walking beside him, hands in his coat pockets', wren: 'small in the near foreground on the doorstep, seen from behind, looking up the alley at them'}
+    pose: {tanner_elder: walking unhurried down the alley toward the camera, tanner_younger: 'walking beside him, hands in his coat pockets', wren: 'small in the near foreground on the doorstep, seen from behind, looking up the alley at them'}
     blocking: the two big men come down the middle of the alley toward the camera from the lantern; the small girl sits on the step in the near right foreground with her back to the camera
     facing: {wren: back}
     shot: medium-wide shot past her shoulder up the alley
@@ -1255,8 +1277,8 @@ panels:
     lighting: dusk, the one smoky lantern just lit
     text:
       - {type: narration, text: "The brothers came just after the lamps were lit. Big, both of them, with tanner's arms and the same flat nose,"}
-      - {type: narration, text: "and they didn't hurry, because nobody had ever given them a reason to."}
-  - id: p104
+      - {type: narration, text: "and they didn't hurry, because nobody had ever given them a reason to.", at: [0.711, 0.913]}
+  - id: p105
     frame: full
     location: tanners_row
     characters: [tanner_elder, tanner_younger]
@@ -1267,7 +1289,7 @@ panels:
     text:
       - {type: speech, speaker: tanner_younger, text: "Look at this. Look what's come home."}
       - {type: speech, speaker: tanner_elder, text: "Where's your mam, little one?"}
-  - id: p105
+  - id: p106
     frame: half
     location: tanners_row
     characters: [wren]
@@ -1276,33 +1298,33 @@ panels:
     action: the sooty girl looks up from the step, small and shivering
     lighting: dusk
     text:
-      - {type: speech, speaker: wren, text: "Haven't got one."}
-      - {type: narration, text: "They looked at each other. I saw them see it: a stray, a girl,"}
+      - {type: speech, speaker: wren, text: "Haven't got one.", at: [0.977, 0.089], to: [0.504, 0.519]}
+      - {type: narration, text: "They looked at each other. I saw them see it: a stray, a girl,", at: [-0.016, 0.769]}
       - {type: narration, text: "thin, no shoes, nobody's. One silver a head. I watched them not believe their luck."}
-  - id: p106
+  - id: p107
     frame: wide
     location: tanners_row
     characters: [tanner_elder, wren]
-    pose: {tanner_elder: 'hauling the girl up off the step by one arm', wren: 'clawing at his face with her free hand, kicking at his shins with her bare heels, her mouth open'}
+    pose: {tanner_elder: hauling the girl up off the step by one arm, wren: 'clawing at his face with her free hand, kicking at his shins with her bare heels, her mouth open'}
     blocking: the big man on the left drags her up by her arm; the girl on the right fights, scratching and kicking
     shot: medium shot
     action: the big man hauls the girl up by one arm; she fights him like a frightened child, nails and bare heels, all wild and useless
     lighting: dusk, smoky lantern light
     text:
-      - {type: narration, text: "When the first one took my arm, I fought him. I fought him the way a frightened girl fights,"}
-      - {type: narration, text: "with my nails and my teeth and my bare heels, and nothing behind it."}
+      - {type: narration, text: "When the first one took my arm, I fought him. I fought him the way a frightened girl fights,", at: [0.336, 0.79]}
+      - {type: narration, text: "with my nails and my teeth and my bare heels, and nothing behind it.", at: [0.658, 1.097]}
       - {type: narration, text: "It's harder to do badly than you'd think. I kept my hands open and my weight wrong."}
-  - id: p107
+  - id: p108
     frame: half
     location: tanners_row
     characters: [tanner_elder, wren]
-    pose: {tanner_elder: 'jerking back his thick forearm, his face twisting in pain and anger', wren: 'biting down on his forearm'}
+    pose: {tanner_elder: 'jerking back his thick forearm, his face twisting in pain and anger', wren: biting down on his forearm}
     shot: close shot
     action: the girl sinks her teeth into the big man's forearm; his face twists with pain and anger
     lighting: smoky lantern light
     text:
-      - {type: narration, text: "I bit him, because a frightened girl would, and he hit me."}
-  - id: p108
+      - {type: narration, text: "I bit him, because a frightened girl would, and he hit me.", at: [0.432, 0.941]}
+  - id: p109
     frame: half
     gap: pause
     location: tanners_row
@@ -1312,8 +1334,8 @@ panels:
     action: for one instant the girl's sooty face is perfectly calm, her eyes steady, as a big fist comes in from the edge of the frame
     lighting: smoky lantern light
     text:
-      - {type: narration, text: "I let him."}
-  - id: p109
+      - {type: narration, text: "I let him.", at: [0.204, 0.984]}
+  - id: p110
     frame: wide
     location: tanners_row
     characters: [wren]
@@ -1322,22 +1344,22 @@ panels:
     action: the girl lies with her cheek in the cold brown slush on the cobbles, her lip split and bleeding, the alley tilted behind her
     lighting: smoky lantern light, cold blue dusk
     text:
-      - {type: narration, text: "I felt my lip split against my teeth, and the alley go sideways, and the slush come up cold against my cheek."}
-  - id: p110
+      - {type: narration, text: "I felt my lip split against my teeth, and the alley go sideways, and the slush come up cold against my cheek.", at: [0.691, 0.152]}
+  - id: p111
     frame: full
     location: tanners_row
     characters: [wren]
-    pose: {wren: 'lying in the slush, one eye open, holding very still'}
-    fx:
-      - {power: wren, from: deep in her open eye, to: nowhere, flow: hold, shape: 'the faintest ember-orange glint deep in the pupil, almost smothered, dimming as she holds it down'}
+    pose: {wren: 'lying on her right cheek in the slush, her right eye open, holding very still'}
+    blocking: as in the panel before, her head lies on its right side with her right cheek pressed into the slush and the top of her head toward the viewer's left; her open eye is her right eye, the LOWER eye, just above the slush, with the tiny mole on the cheek just under it; her swollen-shut, purple-bruised left eye is the UPPER eye, above and to the viewer's right of the open one, at the top edge of the frame, away from the ground
+    fx: [{power: wren, from: deep in her open eye, to: nowhere, flow: hold, shape: 'the faintest ember-orange glint deep in the pupil, almost smothered, dimming as she holds it down'}]
     shot: extreme close-up of her open eye at ground level
     action: one open eye in a sooty, bleeding face lying in the slush; deep in it the faintest ember glint rises, and is held down
     lighting: dusk, a faint ember glint in her eye
     text:
       - {type: narration, text: "Something in me lifted its head, the way it always did when I was hurt, like a dog at a sound in the yard."}
-      - {type: narration, text: "I held it down. I held it the way you hold an edge on a blade, so it's there and doesn't show."}
-      - {type: narration, text: "There were other blows. I didn't count them. I'd rather not."}
-  - id: p111
+      - {type: narration, text: "I held it down. I held it the way you hold an edge on a blade, so it's there and doesn't show.", at: [0.328, 0.811]}
+      - {type: narration, text: "There were other blows. I didn't count them. I'd rather not.", at: [0.609, 0.89]}
+  - id: p112
     frame: full
     location: tanners_row
     characters: [tanner_younger, wren]
@@ -1348,21 +1370,22 @@ panels:
     lighting: smoky lantern light
     text:
       - {type: narration, text: "When I could see again, the other one had my braid in his fist, and a knife in the other hand."}
-      - {type: speech, speaker: tanner_younger, text: "Hair sells."}
-  - id: p112
+      - {type: speech, speaker: tanner_younger, text: "Hair sells.", to: [0.455, 0.096]}
+  - id: p113
     frame: inset
     location: tanners_row
     characters: [tanner_younger, wren]
     props: [kitchen_knife]
-    pose: {tanner_younger: 'only his hands in frame, sawing the knife through the thick braid close to her neck', wren: 'only the back of her neck and the base of her braid in frame'}
+    pose: {tanner_younger: 'only his hands and forearms in frame: his left fist pulling the braid up taut, his right hand sawing the knife through it close to her neck', wren: 'lying face down in the slush, still, her head lifted a little by the braid pulled taut in his fist'}
     facing: {wren: back}
-    shot: insert close-up of the nape of her neck; faces out of frame
-    action: a blunt knife saws through a thick dark braid close against the back of a girl's thin neck
+    blocking: she lies flat on her front in the wet slush, seen from above and behind; the back of her head and her thin nape fill the middle of the frame, her shoulders and the torn back of her dress below, wet slush and cobbles all round her; his left fist above her head pulls the braid up and back taut, and the blunt knife saws through it just above her nape
+    shot: insert close-up looking down at the nape of her neck as she lies prone in the slush; faces out of frame
+    action: a blunt knife saws through a thick dark braid, pulled taut by a man's fist, close against the back of a girl's thin neck as she lies face down in the slush
     lighting: smoky lantern light
     text:
-      - {type: narration, text: "...he said, to his brother, as if that settled something, and he sawed through it close to my neck."}
-      - {type: narration, text: "It took him a while. The knife was blunt."}
-  - id: p113
+      - {type: narration, text: "...he said, to his brother, as if that settled something, and he sawed through it close to my neck.", at: [0.998, 0.788]}
+      - {type: narration, text: "It took him a while. The knife was blunt.", at: [1.043, 1.032]}
+  - id: p114
     frame: full
     location: tanners_row
     characters: [tanner_younger, tanner_elder]
@@ -1372,9 +1395,9 @@ panels:
     action: the younger brother holds the long cut braid up in the lantern light, the black ribbon swinging at its end, and laughs; his brother grins beside him
     lighting: smoky lantern light from above
     text:
-      - {type: narration, text: "He held it up in the lamplight, the whole long dark length of it, with my mother's black ribbon still tied tight at the end,"}
+      - {type: narration, text: "He held it up in the lamplight, the whole long dark length of it, with my mother's black ribbon still tied tight at the end,", at: [0.655, 0.048]}
       - {type: narration, text: "and laughed, and stuffed it inside his coat."}
-  - id: p114
+  - id: p115
     frame: full
     gap: pause
     location: tanners_row
