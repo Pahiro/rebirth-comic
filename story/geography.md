@@ -88,6 +88,14 @@
   far side of the river" (ch 12), where the Vales went. The Iron Company's "lord down south" (ch 13) is
   on that road, and the company winters there in arc 2 (the hospice winters with the army). Too far to
   ride to Cobb's Ford, so the soldier's visits stop for the winter.
+- **Arc 2 places (drafts, ch 15–29; Bennet to confirm):**
+  - **Brindle**: the Dawn Sisters' hospice, in a tithe barn a day east of Ashgrove. It's Wren's cover from ch 16, and the levy is held there over the second winter (ch 28).
+  - **Ketter's Ford**: a ford on the Corran where the Black Wethers die (ch 18).
+  - **Thorley's End**: a forage farm at the end of a sunken lane (ch 17).
+  - **Fallow Mill**: where Odo's supplies come from (ch 16).
+  - **The Scarrow valley**: a green trough a mile wide and three long, with a beck down the middle. Its western neck is a quarter of a mile wide between two shoulders of hill. This is where the Drover dies (ch 25–27), and the five are buried under a rowan on the north shoulder.
+  - **The old barracks at Wendle**: the free companies' winter quarters in year 3 (ch 28–29), when the army winters in the Eastmarch.
+  - **A crossroads barn** where the hospice moves for a time (ch 24).
 - **Lowrie's Rake:** a dead silver claim in the Ironhills, bought through Quill in arc 2; it strikes in
   arc 3. **Ashgrove's marsh:** the low wet ground Edric can't drain, sell or farm; a mana spring lies
   under it (found by Wren's Radiant sense, arc 2; used in arc 3).

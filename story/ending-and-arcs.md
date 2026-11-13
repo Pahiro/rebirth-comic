@@ -534,7 +534,8 @@ It has to be Edric's only choice, and it's secretly the one way he can save her 
   prop from Rusk's lessons. Design the sword before arc 2's panels; Cassian forged his own at his
   father's smithy, so Brenna's should echo the Vale forge's style without copying Cassian's blade.
 - **Brenna at the forge (Bennet, 2026-11-12).** The parents live: in ch 12 the whole family went
-  south, Brenna (18, unmarried) with them, to **Tollard**, a toll-bridge town on the southern road
+  south, Brenna (19, unmarried; she is 4 years older than Wren — Cassian was 6 years older, Brenna 2
+  years younger than him) with them, to **Tollard**, a toll-bridge town on the southern road
   (`geography.md`). Cassian was erased, so the smith only ever had a daughter; Brenna works the forge
   beside him because there's nobody else to learn it, and the army work Wren's contract brought needs
   the hands: a daughter doing a son's work, like Wren. The Iron Company winters at Tollard in arc 2,

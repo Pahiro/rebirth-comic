@@ -30,6 +30,14 @@ repeating it: this time it's one of the people she was trying to save.
 | **Bram and Corin Hessel** | Twin crossbowmen and sappers. Finish each other's insults; nobody can tell them apart except by which one is lying. | Channelled | Both died at the Throat | Follow Wren into the Ninth. **Corin dies in Morvaine's plague city (arc 7)**; Joren carries him out of the sick-house too late. Bram, alone for the first time, stays. |
 | **Brother Odo** | The company's priest of the Dawn. Gentle, stubborn, believes every word of the scripture that Crane uses as a business. | Awakened | Died at the Throat, with nobody left to pray over him | Proof that not all of the Church is rotten. Stays with the Iron Company, then joins the Ninth in arc 6. **Arc 9:** chooses Wren over the Church in front of the crowd. **Epilogue:** he marries Rook and Joren. The man who prayed over everyone's dead finally gets a wedding. |
 
+### Arc 2 minor cast (drafts, ch 15–29)
+- **Mother Hild**: the abbess of the Dawn Sisters' hospice. She sells stolen dawnmilk at night to a buyer in a red-lantern sleeve. In exchange she keeps Wren's cover: Wren's rolls are signed, her letters sent, the grey kept ready. She thinks Wren has a lover (ch 16). She sends word by **Lem the carter** on a stopper token marked "S.H.B." (ch 24).
+- **Sister Agnet**: a hospice Sister. She doses Wren's bleeding with horehound syrup for "a lung fever" (ch 16), and hands her a nail-brush after the night ride (ch 24). She notices, and doesn't ask. *(She could return.)*
+- **Hew**: a levy boy who dies on the wards (ch 16). Wren wears his jerkin as Ash.
+- **The Ashgrove levy under Petch**: 20 men. **Will Carrow** and **Jem Hatch** die; **Ned Coster** lives, dragged out of the river by Wren at Ketter's Ford (ch 18). Bess asks after Ned (ch 28).
+- **Iron Company additions:** **Dick Sallow**, the carter (dies at Thorley's End, ch 17); **Hodge**, who thought Ash was his cousin (dies at Scarrow, ch 26). **Annis** is Tam's wife, dead, and the source of his hedge stew (ch 23). Gage has run the company for 22 years (ch 25). He keeps good southern tobacco in a tin for the day he's paid off for good, which is why the pipe is never lit (ch 25).
+- **At Tollard:** **Brenna**, who forges Wren's sword (ch 20); the old smith, past fifty, with a cough; Brenna's mother; **Sim Duckett**, whose spare sword Wren borrows.
+
 ## The Ninth (from arc 3)
 
 | Name | Joins | Who | Why they matter |

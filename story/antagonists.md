@@ -65,6 +65,8 @@ Each antagonist also mirrors something about Wren or her people, so they're more
   hand, and sends him out into the world with it. He doesn't die. He becomes nothing, which is the
   one thing he can't survive.
 
+**Arc 2 (drafts, ch 18–27).** Halden commands the King's vanguard. At Ketter's Ford he holds back his men and lets the Black Wethers die, and his dispatch credits "a stratagem" without naming them (ch 18). At Scarrow he sends the free companies in first, to wear the Drover down for his Radiants. He takes its head after Wren kills it, and he is named **champion of the realm**, to be honoured in Solmere at midwinter (ch 26–27). The Church man present says the dragon's own fire took the heart (ch 26). Hild's dawnmilk buyer wears a red-lantern sleeve (ch 16), a plant for the Red Lanterns.
+
 ## Arc antagonists
 
 | Arc | Antagonist | Who | Mirror | Caught in the act | Fate |
@@ -78,6 +80,7 @@ Each antagonist also mirrors something about Wren or her people, so they're more
 | 5, 7, 9 | **Captain Sefton Marr** (placeholder) | Captain of the **Red Lanterns**, a rival mercenary company: a sellsword with no code | The Ninth's opposite | **Arc 9:** sells Wren's location to the Church | Killed in the rescue (by Joren's arrow?) |
 | 7 | **War-Marshal Isaura Venn** (placeholder) | A Sovereign; she leads the Ardent Empire's invasion through the plague-weakened border | The honourable enemy, set against the dishonourable allies at home | — | Wren beats her and spares her. A treaty ends the invasion. She becomes a respected foe, perhaps an ally later. |
 | 9 | **Ser Corwin Holm, the King's Champion** (placeholder) | A Sovereign, loyal and honest. He believes he's guarding justice. | A good man serving bad masters | — | **He kills Dagny** while she holds the line. After seeing the ledgers, he lays down his sword. Tragic, not villainous. |
+
 
 ### Duke Merrow: the kind man with one locked door (arc 1; Bennet, 2026-11-10)
 Merrow doesn't think he's a villain. He thinks he's kind, and most of the court agrees. What makes him

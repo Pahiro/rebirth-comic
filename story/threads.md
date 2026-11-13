@@ -10,13 +10,13 @@ already in the ledger aren't repeated here (Rook's last words, "old man", "home 
 salute, the braiding, the cold feet as a ritual, the red ribbon on Rook's spear, Rusk's singing,
 the Dawnday hymn, Vharoth's eye).
 
-Seeded from chapters 1–8; updated through ch 14.
+Seeded from chapters 1–8; updated through ch 14. Arc 2 threads (ch 15–29) are from the unsigned drafts, and are listed in their own section below.
 
 ## Loose plants: on the page, no payoff yet
 
 | Thread | Where | *(idea)* for a payoff |
 |---|---|---|
-| **Captain**, Maribel's wooden horse: "That's Captain. He's brave. You can have him until you can talk." Wren talked; she never gave him back | ch 3 | **Arc 2 (Bennet, 2026-11-12):** Wren gives him to Rook before the first winter, "You can have him until I come back"; Maribel, visiting the farm that winter, cries when she sees him (`outline-arc2.md`) |
+| **Captain**, Maribel's wooden horse: "That's Captain. He's brave. You can have him until you can talk." Wren talked; she never gave him back | ch 3 | **Arc 2 (Bennet, 2026-11-12):** Wren gives him to Rook before the first winter, "You can have him until I come back"; Maribel, visiting the farm that winter, cries when she sees him (`outline-arc2.md`) *(draft: given ch 19; Maribel cries, ch 21. Move to the ledger on sign-off)* |
 | **"Something with jewels in it."** Maribel: "You owe me the most enormous favour. Something with jewels in it." | ch 7 | Wren pays it at Maribel's wedding to Tomas Reyne (arc 3), out of drake money. No narration, just the box |
 | **The door Isolde never opens.** Every night of the fever lie she stood at the door with her candle; "She never opened the door." | ch 7 | She opens it, at last, in arc 10, when the truth comes out. Mirror the ch 7 framing |
 | **Isolde's touches**, each rarer than the last: the braiding; the back of her hand on Wren's forehead (ch 5); her hands on Wren's shoulders "the way they never did" (ch 6); having to stand to reach the braid (ch 8) | ch 5, 6, 8 | Count them. The next one should cost something. ch 9: her fingers stop halfway down the braid the morning after the proposal, then go on |
@@ -32,7 +32,7 @@ Seeded from chapters 1–8; updated through ch 14.
 | **The Lantern Hill headwoman**, whose face "closed, the way a door closes" at the words "pale eyes" | ch 7 | She hid a child once. Lantern Hill burns in the old life; does it this time? |
 | **Wat Fenner**, dead at seventeen at Wyle Crossing. In the old life he opened an inn in Varn and named his first son Cass | ch 8 | Wren passes through Varn (where Cassian found Pell) and there's no inn. Silent panel |
 | **The Lord of Harlow Reach**, holding the lordship that should have been Rusk's. "Draughty place. The roof leaks." ch 9: he turns in his chair to see who Sir Tobin Rusk is | ch 8, 9 | After Rusk dies, Wren meets him again. Or Harlow Reach's roof comes up in arc 6 |
-| **"The Dawn Sisters"**: Maribel wants Wren to have a dowry "so you don't have to go to the Dawn Sisters and shave your head" | ch 8 | Arc 2: Wren goes to the Dawn Sisters' hospice by choice. Maribel's horror is funny and sad |
+| **"The Dawn Sisters"**: Maribel wants Wren to have a dowry "so you don't have to go to the Dawn Sisters and shave your head" | ch 8 | Arc 2: Wren goes to the Dawn Sisters' hospice by choice. Maribel's horror is funny and sad *(draft: paid ch 15 — "You'll shave your head." / "They don't shave. Short, for under the coif. That's all. … It's done." Move to the ledger on sign-off)* |
 | **"I want Mother to stop counting the candles."** | ch 8 | Maribel's marriage, or Wren's money, and the candles in Isolde's room |
 | **The Iron Company on the bridge**, heard not seen: "I knew every voice on that bridge: who was laughing, who was swearing, who was already asking where the pot was" (Tam, the twins, Odo unnamed). Dagny's braids in the light of a burning wagon: "I looked away. I had to." | ch 13 | Arc 2: the first time she lets herself look at them |
 | **Gage's unlit pipe**; "He didn't ask me anything. He never did, the first time either. He waited for you to tell him." Going "down south" with the carts for "a lord" | ch 13 | Arc 2: he waits for Ash to tell him, and she doesn't |
@@ -57,9 +57,9 @@ Seeded from chapters 1–8; updated through ch 14.
 | **Merrow's children in grey smocks**, "high up at the back where the seats were cheapest". She looked for pale eyes and saw none | ch 9 | Paid ch 11: the ledger's *Shown, Solmere*, "the ones in grey, who sang"; the pale ones go *to Wendle* |
 | **The court smiles.** Maribel gives "the second one my mother had taught us, the one for ladies of higher rank who had just insulted you" | ch 8 | The smiles are numbered like the curtsies. Write them into `court.md` when they're needed |
 | **Fane's look**: "the way my father looked at a column of figures" (ch 10, 11). He counts her in, "Five", and doesn't know her (ch 11): her face half turned from his lantern, "a braid down my back and a face nobody had hit" the night before, an eye swollen shut and the hair hacked off now. That was the night after he stood a pace behind the Duke at Ashgrove and looked at each of them once "and then not again" (ch 10). Leaves Merrow's service "and went nobody knew where" (ch 12) | ch 10–12 | He kept the ledger and knows what's missing from it. *(idea)* He turns up in Church service in arc 6, or at Voss's (arc 3) |
-| **Quill's honest ledger** of the thirty-four, "ruled the same way, and nothing like the other one at all" (ch 12) | ch 12 | The children Wren saved can be found again: Wick (arc 4), witnesses in arc 9 |
+| **Quill's honest ledger** of the thirty-four, "ruled the same way, and nothing like the other one at all" (ch 12) | ch 12 | The children Wren saved can be found again: Wick (arc 4), witnesses in arc 9 *(draft ch 19: the Fenns' money and the forward grain are written in it)* |
 | **Davy Fenn**, 15, frightened of the soldier (ch 12) | ch 12 | Grown, at Rook's wedding beside Marta |
-| **The ghost of the east road**: "a soldier", a ghost; Hob: "I said that's very likely." (ch 12) | ch 12 | The ghost rumour follows "Ash" into the war (arc 2), and the slums of Solmere (arc 6) |
+| **The ghost of the east road**: "a soldier", a ghost; Hob: "I said that's very likely." (ch 12) | ch 12 | The ghost rumour follows "Ash" into the war (arc 2), and the slums of Solmere (arc 6) *(draft ch 19: Quill, "gone for a soldier... ghosts don't draw pay")* |
 | **The buyer's man**, "younger than I'd thought. His eyes were open." Her first kill in this life: "I'd never killed one with these hands." (ch 11) | ch 11 | Someone in Voss's company asks after him in arc 3 |
 
 ## Repeated lines
@@ -70,7 +70,7 @@ Lines the prose has already said more than once, so the next use will read as a 
 |---|---|---|
 | **"Again."** | Vharoth: "Again, little smith!" (ch 1). Rusk: "Again. And this time, don't fall over." (ch 4), "Again. Footwork." (ch 5), "Again. From the first cut. And this time don't laugh at your master." (ch 9). Isolde: "Again." … "Again." (ch 8) | Three people who trained her, one word. *(idea)* Wren says it to Rook (arc 5), and Vharoth says it at the rematch |
 | **"Lost?"** | Cassian's mother: "Lost, love?" (ch 3). Quill: "Lost, little miss?" (ch 6) | People who see through a little girl alone |
-| **"Foxes."** | Rusk to the hunter (ch 5); Wren to Quill (ch 6); Wren to Quill again (ch 10), and "He didn't laugh this time." Quill says it first, with the soot on his thumb: "Foxes, little miss." (ch 10, the same chapter). The applewood fox for Rook: "Foxes are clever. They always get out." (ch 12) | What it means: the straight-faced excuse for a drake whose heart is missing ("foxes got it"), first Rusk's answer to the senior hunter, with Edric looking at him, covering for her (ch 5). Between the three of them it now means "don't ask, you know exactly what took it, and I won't say": a lie both sides agree to, offered as trust. Their private joke. Whoever says it next is in on the secret. Rook, who has the fox, could say it in arc 3 without knowing where it came from |
+| **"Foxes."** | Rusk to the hunter (ch 5); Wren to Quill (ch 6); Wren to Quill again (ch 10), and "He didn't laugh this time." Quill says it first, with the soot on his thumb: "Foxes, little miss." (ch 10, the same chapter). The applewood fox for Rook: "Foxes are clever. They always get out." (ch 12) | What it means: the straight-faced excuse for a drake whose heart is missing ("foxes got it"), first Rusk's answer to the senior hunter, with Edric looking at him, covering for her (ch 5). Between the three of them it now means "don't ask, you know exactly what took it, and I won't say": a lie both sides agree to, offered as trust. Their private joke. Whoever says it next is in on the secret. Rook, who has the fox, could say it in arc 3 without knowing where it came from. Ch 6's narration now names the pact once in prose ("a lie nobody was being asked to believe … only to keep", 2026-11-13); on the comic page it stays unexplained |
 | **"You've got the face on. I know the face."** | Quill (ch 10, "You've got the face on, little miss. I know the face.") | The tack-room scene where Rusk said it first was cut (2026-11-10). Rusk could say it word for word later, without knowing Quill did |
 | **"Tonight." / "Not yet." / facing the wall** | "Are you taking me?" / "Tonight." (ch 11, the pen). "Are you taking me?" / "Not yet." Rook turns her face to the wall on Quill's pallet (ch 12). At the Fenns' she doesn't (ch 12) | In the ledger |
 | **The weather instead of a question** | Rusk looks at her hands, then the sky: "Frost by morning." (ch 6). Roderic explains the inheritance "the way you'd explain the weather to a child" (ch 4); Vharoth mentions killing them "the way you might mention the weather" (ch 1) | Rusk's way of not asking. ch 9, to Edric: "Fine weather for it, my lord." ch 11, on the east road: "He didn't look at the sky." ch 12, after the Church clerk: "Frost by morning, I shouldn't wonder", in the first week of spring. Hob tells her the ghost story "as if it were the weather too" (ch 12). *(idea)* after ch 14 someone else talks about the weather, and it's wrong |
@@ -85,7 +85,7 @@ Lines the prose has already said more than once, so the next use will read as a 
 | **"He's very kind."** | Maribel about Merrow (ch 8); Wren about Halden, to Maribel's own question (ch 9) | Both sisters now wear the mask. Maribel: "Don't. Not you as well." |
 | **"I hear you ride."** | Halden (ch 8); "I'd heard you ride. Nobody told me you did anything else." (ch 9) | His line for her |
 | **"Fell over."** | Wren: "Oh! I fell over." Rusk: "*Fell over.*" (ch 4) | |
-| **"So you do blink." / "Just later than the rest of us."** | Maribel (ch 7); at Rusk's vigil: "You haven't blinked." / "No." / "You will." Eyes brimming, nothing falling, the hands clenched; "I'd promised her once never to look at things the way Father looks at the accounts. I'd stood in the forecourt and counted him, and looked at the number, and gone." (ch 14) | **Open plant: the tears for Rusk are owed.** They come later, behind a shut door or in Maribel's arms (arc 2), and pay "You will." Don't spend them sooner |
+| **"So you do blink." / "Just later than the rest of us."** | Maribel (ch 7); at Rusk's vigil: "You haven't blinked." / "No." / "You will." Eyes brimming, nothing falling, the hands clenched; "I'd promised her once never to look at things the way Father looks at the accounts. I'd stood in the forecourt and counted him, and looked at the number, and gone." (ch 14) | **Open plant: the tears for Rusk are owed.** They come later, behind a shut door or in Maribel's arms (arc 2), and pay "You will." Don't spend them sooner *(draft: paid ch 22, silent tears at the gate, Rook takes her sleeve)* |
 | **"That was the year I learned…"** | Wren's narration, ch 7 (twice) | Chapter-closing line. Use rarely |
 
 ## Habits and tells
@@ -140,3 +140,39 @@ What makes Wren's narration sound like her. Keep these, but don't lean on them.
 - **Plain sentences after a big feeling**: "I didn't say anything." "I went home. I didn't find her."
 - **Cassian as a third person** when she measures herself against him: "*Cassian would have seen
   that coming.*" "I wasn't sure any more that I was Cassian." (ch 5, 8)
+
+## Arc 2 threads (drafts, ch 15–29; not signed off)
+
+| Thread | Where | *(idea)* for a payoff |
+|---|---|---|
+| **The red-lantern sleeve**: Hild's night buyer of dawnmilk | ch 16 | The Red Lanterns (Marr) are buying Church stock; the same sleeve in arc 5 |
+| **Sister Agnet**: horehound syrup for "a lung fever" she hasn't got; the nail-brush after the night ride | ch 16, 24 | She notices and never asks. A witness beside Hild in arc 9, or nurses the Ninth *(idea)* |
+| **Lem the carter and the stopper token** "S.H.B." | ch 24 | Hild's way of calling her back; reuse once in arc 3 when the cover fails |
+| **Hew's jerkin and the dented half-helm** from the dead men's kit; the sleeve burned away at Scarrow | ch 17, 26–27 | The jerkin is retired after Scarrow; a burned sleeve is something Gage has seen |
+| **The twins**: Corin knocked out his own tooth so they'd match, so you ask, and one lies; the bets ("I'll take it off your body") | ch 17, 25 | Corin's death in arc 7: Bram with no one to bet against |
+| **Dagny rolls her left shoulder** before the big blow | ch 17 | Wren reads it in a spar years later, or watches for it at the Sun Altar |
+| **Tam's songs**: *The Miller's Grey Mare*; *The Bold Lancer of Ostmere* (Wren walks out of the firelight); the slow wordless hill tune the night before | ch 17, 23, 25 | Somebody hums the hill tune at Tam's fire in arc 5 (Joren?) |
+| **Tam's pot and ladle**; hedge stew, nettles first; "You always break them"; Annis | ch 23, 25, 27 | Ledger: to the Ninth (arc 3), Joren at that fire (arc 5) |
+| **Gage's unlit pipe and the tobacco tin**, kept for the day he's paid off for good | ch 25 | He lights it at Rook's wedding *(idea)* |
+| **Odo's hand on each head**: "The Dawn keep you, child. Whoever you are." | ch 25 | He says "whoever you are" again in arc 9, when he knows |
+| **Ned Coster**, dragged out of the ford; Bess asks after him | ch 18, 28 | He comes home with Petch in arc 3 and can't say who pulled him out |
+| **Petch saw Lady Wren at the hospice** | ch 18 | Her alibi in arc 3, or what breaks it |
+| **Halden's dispatch**: "a stratagem", the Wethers unnamed; champion of the realm | ch 18, 27 | The Black Wethers' survivors in arc 5 |
+| **"Its own fire took the heart."** The Church man at Scarrow | ch 26 | Crane reads that report in arc 6, beside "Remarkable silk" |
+| **Brenna**: "You talk like Da."; the miller who will never be; the bellows "My father's... It burned."; the days marked on the barn beam; the hammer mark | ch 20 | Brenna meets Wren again with the sword in arc 3+ *(idea)* |
+| **Sim Duckett's spare**: the sword borrowed at Tollard | ch 20 | |
+| **The four on the gate bar**: fox, hare, Captain with his red saddle, the knight with his hilt at his lips | ch 19–29 | Ledger: the carved animals lined up in Rook's bunk (arc 4) |
+| **Rook's sleeve, then her hand**: she keeps the sleeve all day (ch 22); holds the hand all the way down (ch 29) | ch 22, 29 | |
+| **Rook laughs for the first time** in this life, on the hill | ch 29 | Don't spend it again soon |
+| **"A door that locks from the inside... You can come in."** (her want, in `supporting-cast.md`, now spoken) | ch 29 | Her house in the epilogue, with the door |
+| **Maribel's green ribbons**; she plaits Rook's hair, which Rook lets nobody do | ch 29 | Rook's wedding plaits: Dagny's braids and Maribel's ribbon *(idea)* |
+| **Mags's cup**: "Tell Mags thank you for the cup." | ch 22, 28 | |
+| **Edric's spectacles**; Grandmother's silver sold; "It will all come right when you're married" | ch 27, 28 | Arc 3 jilting: the sum that never comes right |
+| **Hob: "like sitting next to a stove"** (her heat after the Drover) | ch 28 | The heat as a tell people feel before they see |
+| **"I chose you."**; the cold feet: "Don't you dare burn me." | ch 28 | Variation on the ledger's cold-feet ritual, for the disowning night |
+| **Not hungry for the first time since she was eight** | ch 26 | The hunger comes back before the next heart; mark the date |
+| **Perhaps there was no Drover the first time** (or someone killed it early) | ch 23 | Open question for Bennet: does the old life have a Drover? |
+| **Quill's girth bills**: "You're mad, little miss." / "I'd not call it mad." | ch 19, 27 | Quill says it once more when the Rake strikes (arc 3) |
+| **Nib: "Nobody ever came back for him before."** | ch 19 | |
+| **"Was it wrong about you?" / "Yes."** Rook, on the hill, about the stone. Nobody ever asked Cassian that, in two lives | ch 29 | *(idea)* Echoed when Rook learns what Wren is (end of Season 2), or reversed at the seal |
+| **"I'll count it." / "You'll count it." / "I'm good at counting, Mother."** The terms with Hild: the wards supplied first | ch 16 | *(idea)* Arc 9, Hild's testimony: "She counted it." The small corruption that kept the wards fed |

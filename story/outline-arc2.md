@@ -20,7 +20,7 @@ the hospice wears **a red lantern on his sleeve**, a plant for Sefton Marr's Red
 ## Decisions (Bennet, 2026-11-12)
 
 - **The Vales live.** In ch 12 the smith took the southern contract, and the family went south together,
-  Brenna (18, unmarried) with them. Cassian was erased, so the smith only ever had a daughter: Brenna
+  Brenna (19, unmarried; 4 years older than Wren) with them. Cassian was erased, so the smith only ever had a daughter: Brenna
   works the forge beside him because there's nobody else, and the army work Wren's contract brought
   needs the hands. They live at **Tollard**, a toll-bridge town on the southern road. The Iron
   Company winters there. After the war's first years, when the Eastmarch is safe, the Vales go home and
@@ -162,9 +162,10 @@ twins, Odo and the Vales are meeting her for the first time.
 ### 15. The Novice
 Late summer, a few weeks after the burying. The war is real now: the King's Road full of soldiers, the
 Crown's call for levies. Noble daughters are sent away from the front, and the house can't afford to keep
-a Ninth Grade one safe. Wren proposes novice service with the Dawn Sisters' field hospitals: pious, cheap,
-and it puts Halden's wedding after the war. Maribel's horror ("you'll shave your head", ch 8) is funny and
-sad. Isolde fights it with forms, then says the true thing: she has nearly lost Wren twice. The mask comes
+a Ninth Grade one safe. Wren proposes novice service with the Dawn Sisters' field hospitals: pious, paid (the Dawn's call, read
+at Dawnday, asks for ladies particularly — her source on the page), and Halden's own letter has already put
+the wedding after the war. Maribel's horror ("you'll shave your head", ch 8) is funny and sad, and Wren
+corrects it: no shaving, short for under the coif. Isolde fights it with forms, then says the true thing: she has nearly lost Wren twice. The mask comes
 off in front of both daughters. She loses the argument anyway. Edric accepts, because it costs nothing;
 Halden's letter agrees (a devout bride looks well on him). Edric sends the levy under Petch and stays to
 supply the army. Maribel wants to come; she looks at their mother and stays. The night Wren leaves: the
@@ -175,7 +176,7 @@ the window: "Come back."
 | # | Scene | What changes | What it adds | Lost if cut |
 |---|---|---|---|---|
 | 1 | **The levy.** A Crown rider reads the call at the gate; the yard full of farm men; Edric names Petch to lead them and says he'll stay to supply the army. The levy marches east (the rusty halberd) | The war comes to the house; Edric chooses paper over the field | Petch's men on the page, so the ford (ch 18) has faces; the burned country, a few weeks on | The Ashgrove dead at the ford are strangers |
-| 2 | **Halden's letter**, therefore the problem: the wedding must wait, and his bride must be kept "safe and suitable" off a road full of soldiers. Edric can't afford either. Wren proposes the Dawn Sisters. Maribel: "You'll shave your head." Wren touches her cropped hair. Isolde fights it with forms; Edric accepts because it costs nothing (the grey for the fee) | Wren gets her cover | The cover's logic on the page; the joke that's sad | No reason for the hospice |
+| 2 | **Halden's letter**, therefore the problem: his own letter puts the wedding after the war, and asks that his bride be kept "safe and suitable" off a road full of soldiers. Edric can't afford either. Wren proposes the Dawn Sisters, citing the Dawnday call (planted in scene 1's road section: fed, clothed, paid; ladies asked for particularly): "I could be of use." The narration lays the columns; **Edric** does the sums out loud, to the steward: "There's the wage. Such as it is. And a mouth fewer on the stores till spring" (`wartime-logistics.md`, Bennet 2026-11-13). Maribel: "You'll shave your head" (the ch 8 echo); Wren corrects her: they don't shave, short for under the coif, "It's done." Isolde fights it with forms and loses | Wren gets her cover | The cover's logic on the page; the joke that's sad | No reason for the hospice |
 | 3 | **That night, Isolde comes to their room**, therefore: she asks Wren not to go and says the true thing, nearly lost you twice. Wren says she's going. Maribel says she'll go too; Isolde turns to her and can't speak; Maribel looks at her and says somebody has to stay. Isolde goes. In the dark Wren tells Maribel about the child at Cobb's Ford: "I don't want to know." / "You don't have to. Just go." | Isolde unmasks in private and loses; Maribel chooses to stay; Maribel gets the one secret | The arc's Maribel–Rook thread; the mother–eldest bond | The thread with no start; Isolde's turn missing |
 | 4 | **Leaving**, therefore: before dawn twelve days later, the cap, breeches and sword into the bottom of her box, and Captain. Edric at the door: "Take the grey." Maribel at the window: "Come back." Past the marsh, the ground hums (M2) | She goes; the arc's money plant laid | The hidden clothes paid; "Come back." | M2; the window |
 
@@ -238,14 +239,14 @@ Maribel's letter: Father read the names at the chapel door (M5).
 | 1 | **The camp at Ketter's Ford.** The army gathers on the Corran; the drakes hold the burned willows on the far bank. The Ashgrove levy is in the line: Petch, Ned Coster, Will Carrow. Helm down. The company bathes in the river; Gage sends Ash to watch the horses before anyone can tease, without looking at her: she knows he knows. The quartermaster signs for grain (M3) | Gage knows, and she knows he knows; the stakes have faces | M3; the Ashgrove men | The ford's dead are strangers; M3 |
 | 2 | **The ford**, therefore: Halden sends the Black Wethers in alone and holds his own Radiants on the rise. The Iron Company watches them die. The levy is sent in after them and caught midstream; then the company. Ash at Tempered: drags Ned Coster out from under a drake by the collar (Wat Fenner's river, ch 8), and her old arming sword snaps | Halden's first victory; Ash saves an Ashgrove man; she needs a sword | Action (map, beat sheet) | The arc's first proof of Halden's method |
 | 3 | **The dispatch**, therefore: Halden rides down onto a clear bank; the herald reads his dispatch to the army that night; the Black Wethers aren't in it. Gage listens and puts his pipe away | Halden takes the credit; Wren takes the measure | Sets the Drover's forlorn hope | Halden's crime unseen |
-| 4 | **Maribel's letter** at Brindle a week later: Father read the names at the chapel door, Will Carrow and Jem Hatch; the levy's horses and harness, billets unpaid (M5). Wren writes back about the wards | The cover costs her a lie to Maribel | M5; Edric's paper war | M5; the cost of the cover |
+| 4 | **Maribel's letter** at Brindle a week later: Father read the names at the chapel door, Will Carrow and Jem Hatch; the levy's horses and harness, billets unpaid (M5); Wren's novice wage the one silver line in a book of paper (`wartime-logistics.md`). Wren writes back about the wards | The cover costs her a lie to Maribel | M5; Edric's paper war | M5; the cost of the cover |
 
 **Timeline.** Day 1 (a month after ch 17, mid-autumn): camp. Day 2, dawn: the ford; the dispatch that night.
 Day 3: Wren back at Brindle with the wounded. Day 6: Edric reads the names (a Dawnday). Day 9: the letter
 reaches her. **Who knows what:** Gage knows Ash is a girl (since about the second week). Petch has not
 seen her face. Ned Coster never knew who pulled him out.
 
-### 19. The Soldier
+### 19. Until I Come Back
 Autumn leave: the first visit to Rook since the gate. Rook on the gate, the stone empty, Wren's hands empty
 again, except for Captain: "You can have him until I come back." Then to Quill (M4, M7): the wages, the grain, Lowrie's Rake, "You're mad, little miss." The ghost of
 the east road has followed her into the war; Quill has heard it. (Dagny finding her rebinding at the
