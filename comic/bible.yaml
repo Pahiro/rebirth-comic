@@ -295,12 +295,13 @@ characters:
         a long plain white linen robe with wide sleeves and a white rope belt, sandals
       front: a gold eight-spoked sun wheel stitched on the chest of the robe
       back: plain white back of the robe
-  steward:
-    sheet: false
+  steward:   # sheet from part 15
     heritage: northern European-looking, sallow skin   # derived
-    identity: "the steward: man, about 55, thin and stooped, a long anxious face, small round spectacles"
+    identity: "the steward: man, about 55, thin and stooped, a long anxious face, small round wire-rimmed spectacles always perched on the end of his long nose"
     hair: thin grey hair
-    outfit: a plain black wool coat, a ledger book under his arm
+    outfit:
+      base: a plain black wool coat, a ledger book under his arm
+      back: plain back of the black wool coat
   vale_smith:
     sheet: false   # seen across the yard
     family: vale
@@ -360,12 +361,13 @@ characters:
       - image: refsheets/details/rusk-left-hand.png   # from 04-p67 (mirrored), Bennet's pick 2026-11-07
         note: "maimed left hand, the ring finger and little finger gone, healed to old stumps at the knuckles; the thumb, index and middle finger whole"
   groom:
-    aka: [groom, stable boy]   # names the blocking may use (autoplace matches tails to faces by them)
-    sheet: false
+    aka: [groom, stable boy, Hob]   # names the blocking may use (autoplace matches tails to faces by them); sheet from part 15
     heritage: northern European-looking, fair freckled skin
     identity: "Hob, the young stable groom: young man, about 20, lanky, a long freckled face"   # named in ch 5
     hair: untidy straw-blond hair
-    outfit: a brown wool smock with rolled sleeves, a leather apron, muddy boots
+    outfit:
+      base: a brown wool smock with rolled sleeves, a leather apron, muddy boots
+      back: plain back of the brown smock, the leather apron tied behind
   # ---- Part 5 / chapter 5: First Blood (all derived) ----
   ash_drake:
     aka: [drake, beast]   # names the blocking may use (autoplace matches tails to faces by them)
@@ -657,13 +659,15 @@ characters:
     sheet: false
     heritage: northern European-looking, fair skin weathered ruddy
     identity: the farm families from round Ashgrove, men and women of every age, in their working clothes
-    outfit: plain brown, grey and undyed wool and linen working clothes, smocks and aprons, shawls, caps and kerchiefs, boots and clogs
+    outfit:
+      base: plain brown, grey and undyed wool and linen working clothes, smocks and aprons, shawls, caps and kerchiefs, boots and clogs
+      back: plain backs of their working clothes, shawls and smocks
   petch:
-    aka: [gamekeeper]
-    sheet: false
+    aka: [gamekeeper]   # sheet from part 15: he leads the levy and recurs through arc 2
     heritage: northern European-looking, weathered ruddy skin
-    identity: "Petch, the Ashgrove gamekeeper: man, about 45, lean and leathery, a narrow weathered face"   # derived (named ch 13)
-    hair: short brown hair under a battered felt hat
+    # redrawn 2026-11-15: v1 drifted to Cassian (square jaw, stubble, athletic). Ch 15: "a short, brown, quiet man"
+    identity: "Petch, the Ashgrove gamekeeper: man, about 45, short (165 cm) and wiry-thin, stringy rather than muscular, a narrow, deeply lined, nut-brown weathered face with hollow cheeks, a long thin nose, a drooping grey-brown moustache over a clean-shaven chin, small dark eyes creased from a lifetime of squinting, a quiet, patient, closed expression"   # derived (named ch 13)
+    hair: thin, straggly grey-brown hair hanging to his collar under a battered, shapeless felt hat
     outfit: a long green-brown waxed coat, leather gaiters, a boar-spear with a crossbar below the blade
   north_rider:
     aka: [rider]
@@ -684,6 +688,140 @@ characters:
       four thick bowed legs with long hooked black claws on the forefeet; a long heavy tail; overlapping
       scales like grey roof-slate gone black at the edges, old and scarred; a broad blunt head, small deep-set
       eyes glowing dull orange, a mouth glowing red-orange at the back like a banked fire
+  # ---- Part 15 / chapter 15: The Novice (all derived) ----
+  crown_rider:
+    aka: [rider, King's rider]
+    sheet: false
+    heritage: northern European-looking, fair skin burned red-brown by the road
+    identity: "the King's rider: young man, about 25, lean, a sunburned, clean-shaven, tired face, pale-blue eyes"
+    hair: short fair hair flattened with sweat and dust
+    outfit: a short tabard quartered crimson and gold with a gold sunburst on the crimson quarters, white with road dust, over a mail shirt; a crimson riding cloak thrown back; tall brown riding boots
+  ned_coster:
+    aka: [Ned]
+    heritage: northern European-looking, fair skin weathered ruddy
+    # redrawn 2026-11-15: v1 drifted to Cassian (square jaw, stubble, tall)
+    identity: "Ned Coster, a tenant farmer from the Ashgrove home farm: man, about 35, short (168 cm) and stocky with a round belly, a broad, round, cheerful moon face with apple cheeks and a snub nose, a full, curly sandy-red beard covering his chin and jaw completely, small kind blue eyes with deep laughter lines"
+    hair: thinning sandy hair cut short, a bald patch on the crown
+    outfit:
+      base: a patched brown wool coat over an undyed linen smock, brown wool breeches, grey wool stockings, heavy brown boots, a rolled grey blanket tied across his back with cord
+      back: the rolled grey blanket tied across the back of the brown coat with cord
+  will_carrow:
+    aka: [Will]
+    heritage: northern European-looking, fair skin
+    identity: "Will Carrow, a farm lad from Ashgrove: young man, 19, tall and gangly, a long boyish face with a few spots on the chin, big ears, eager brown eyes"
+    hair: a mop of curly dark-brown hair
+    outfit:
+      base: a patched grey wool coat too short in the sleeves over a cream linen shirt, brown breeches, grey stockings, old brown boots, a red wool scarf knotted at the throat
+      back: plain back of the grey coat, the end of the red scarf hanging over one shoulder
+  jem_hatch:
+    aka: [Jem]
+    heritage: northern European-looking, fair skin weathered ruddy
+    # redrawn 2026-11-15: v1 copied Cassian (same face, cropped dark hair, stubble, build). Kept far from him on purpose
+    identity: "Jem Hatch, a hedger from the Ashgrove farms: man, about 50, big and heavy rather than athletic (178 cm), barrel-chested with a thick soft belly and sloping shoulders, a broad, round, weather-reddened face with heavy cheeks, a big bulbous nose broken long ago and bent to one side, small pale-blue eyes under bushy ginger brows, a full, bushy, untrimmed ginger beard streaked with grey that hides his jaw and mouth, a slow, heavy, silent expression"
+    hair: bald on top and sunburned, a ring of short ginger-grey hair round the back and sides of his head
+    outfit:
+      base: a long sleeveless jerkin of greasy undyed sheepskin worn fleece side out, over a faded blue linen shirt with the sleeves rolled to the elbow, scarred leather hedging gauntlets tucked into a rope belt, brown wool breeches tied at the knee with twine, heavy brown boots
+      back: the shaggy fleece back of the sleeveless sheepskin jerkin
+  bess:
+    aka: [laundry girl]
+    heritage: northern European-looking, fair freckled skin
+    identity: "Bess, the Ashgrove laundry girl: young woman, about 18, small and round-faced, a snub nose, freckles, red-rimmed blue eyes"
+    hair: frizzy ginger hair escaping from a white linen kerchief
+    outfit:
+      base: a faded blue linen work dress with the sleeves rolled up, a white apron, red hands, wooden clogs
+      back: the white apron tied in a bow at the back of the blue dress
+  levy_men:
+    aka: [levy, the men, farm men]
+    sheet: false
+    heritage: northern European-looking, fair skin weathered ruddy
+    identity: the other men of the Ashgrove levy, farm men of every age from eighteen to fifty, plain and work-worn
+    outfit:
+      base: their own working coats and smocks in brown, grey and undyed wool, boots and gaiters, blanket rolls tied across their backs; carrying old spears, pitchforks with the tines hammered straight, and one woodsman's axe
+      back: plain backs of their working coats, rolled blankets tied across them with cord
+  cart_horse:
+    aka: [cart horse]
+    creature: true
+    identity: "the Ashgrove cart horse: a heavy, patient, middle-aged draught horse, about 16 hands, a dark chestnut coat, a pale flaxen mane and tail, white feathering on all four lower legs, a wide white blaze, a plain black working collar and harness"
+  # ---- Part 16 / chapter 16: Mother Hild (all derived) ----
+  mother_hild:
+    aka: [abbess, Mother Hild, big woman]
+    heritage: northern European-looking, fair skin with a high colour
+    identity: "Mother Hild, abbess of the Dawn Sisters' hospice at Brindle: woman, about 50, big and tall (175 cm), broad-shouldered and heavy-boned rather than fat, a handsome heavy square face with a strong jaw and full cheeks, very clear pale grey eyes, straight dark brows, a small closed smiling mouth"   # derived (ch 16)
+    hair: hidden completely under her coif and veil
+    outfit:
+      base: "the Dawn Sisters' habit, better cut than the others: a fitted ankle-length habit of fine mid-grey wool, a crisp white linen coif covering her hair and ears under a short mid-grey veil, a silver eight-spoked sun wheel on a fine chain at her breast, a broad black leather belt, the heavy iron ring of keys hanging from the belt at her right hip, black leather shoes"
+      back: "plain back of the fitted grey habit, the short grey veil hanging to her shoulder blades, the iron key ring at her right hip"
+  sister_agnet:
+    aka: [Sister Agnet, old sister, tall sister]
+    heritage: northern European-looking, pale grey-toned skin
+    identity: "Sister Agnet, an old nursing sister: woman, about 60, very tall (180 cm) and bony, long-limbed and flat-chested, a long gaunt face with a big jaw and hollow cheeks, deep lines, deep-set tired pale-blue eyes with heavy dark bags under them, thin pale lips; big raw red hands with swollen knuckles"   # derived (ch 16)
+    hair: hidden completely under her coif and veil
+    outfit:
+      base: "a Dawn Sister's ankle-length habit of plain mid-grey wool with the sleeves rolled to the elbows, a white linen coif covering her hair and ears under a short mid-grey veil, a long stained white linen apron, a small brass eight-spoked sun wheel on a cord, plain black shoes"
+      back: "plain back of the grey habit, the white apron strings tied in a knot behind, the short grey veil"
+  brother_odo:
+    aka: [monk, Brother Odo, round man]
+    heritage: northern European-looking, fair skin that goes pink in the sun
+    identity: "Brother Odo, the Iron Company's priest of the Dawn: man, 35, short (163 cm) and round, soft and plump, a round gentle face with pink cheeks, a soft short brown beard, mild round brown eyes, an apologetic little smile"   # derived (ch 16)
+    hair: completely bald on top, the bald head sunburned pink, a thin fringe of brown hair round the back of his head
+    outfit:
+      base: "a monk's ankle-length habit of brown wool gone grey at the hem, mended badly at one elbow with a patch sewn in pale blue thread, a knotted rope belt, a plain wooden eight-spoked sun wheel on a leather cord round his neck, worn leather sandals"
+      back: "plain back of the brown habit, the knotted rope belt"
+  hew:
+    aka: [boy, levy boy, Hew]
+    heritage: northern European-looking, pale freckled skin
+    identity: "Hew, a levy boy from the Southmarch: boy, 16, thin and gangly, a narrow freckled face gone grey and sunken with fever, big frightened brown eyes, cracked lips"   # derived (ch 16)
+    hair: short, sweat-damp carroty-red hair
+    outfit:
+      base: "lying in a cot under a grey wool blanket pulled up to his chest, bare thin shoulders and arms, a broad linen bandage round his belly stained dark brown, a string with a little wooden sun wheel round his neck"
+      back: "the grey blanket over him"
+  burned_knight:
+    aka: [knight, young knight, burned man]
+    heritage: northern European-looking, fair skin
+    identity: "a young knight of an eastern house, badly burned: young man, about 22, a fine-boned, clean-shaven, boyish face untouched by the fire, light-blue eyes, a cleft chin, a thin nose"   # derived (ch 16)
+    hair: short curly golden-blond hair
+    outfit:
+      base: "lying on a cot, his neck, chest, arms, hands and legs all wrapped in yellowed linen bandages, a grey wool blanket over his legs; his face bare and unhurt"
+      back: "the bandages round his back and shoulders"
+  red_lantern_man:
+    aka: [buyer, man, hooded man]
+    heritage: southern European-looking, sallow olive skin
+    # kept far from Cassian on purpose (thin, pockmarked, moustache, hood): see memory men-drift-to-cassian
+    identity: "the night buyer: man, about 40, lean and narrow-shouldered with a slight stoop, a long sallow pockmarked face, a thin hooked nose, a thin black moustache, heavy-lidded dark eyes, a small gold ring in his left ear"   # derived (ch 16)
+    hair: lank black hair, mostly hidden by his hood
+    outfit:
+      base: "a sellsword's buff leather coat to the thigh, worn and scuffed, a dark-brown wool hood up over his head, an open leather satchel on a strap at his right hip, dark breeches, scuffed boots"
+      front: "a patch of bright red cloth sewn onto the upper RIGHT sleeve of the buff coat, cut in the shape of a lantern; his left sleeve is plain, with no patch"
+      back: "plain back of the buff coat and the hood; the bright red lantern patch shows on the upper right sleeve"
+  dawn_sisters:
+    aka: [Sisters, sisters, women in grey]
+    sheet: false
+    heritage: northern European-looking, mixed ages
+    identity: the nursing Sisters of the Dawn at the hospice, women of every age from twenty to sixty, tired and plain
+    outfit:
+      base: "ankle-length habits of plain mid-grey wool with long sleeves, white linen coifs covering the hair and ears under short mid-grey wool veils, a small brass eight-spoked sun wheel on a cord at the breast, plain black shoes, white aprons on the wards"
+      back: plain backs of their grey habits and short grey veils, white apron strings tied behind
+  novices:
+    aka: [novices, girls, the other girls]
+    sheet: false
+    heritage: northern European-looking, sunburned country faces
+    identity: five farm girls from 15 to 18, sturdy and plain, round sunburned faces, rough hands
+    outfit:
+      base: "a Dawn Sisters' novice's habit: an ankle-length loose gown of undyed mid-grey wool with long plain sleeves, a grey cord belt, a close white linen coif covering all the hair and the ears, tied under the chin; no veil; plain black shoes"
+      back: plain backs of the grey habits, the white coifs hanging to the shoulders
+  wounded_men:
+    aka: [wounded, soldiers, the men in the cots]
+    sheet: false
+    heritage: northern European-looking, pale and unshaven
+    identity: wounded soldiers of the King's army and the levies, men from sixteen to fifty, pale, unshaven, hollow-eyed
+    outfit:
+      base: bandaged and in their shirts or bare-chested on cots under grey wool blankets, dirty linen bandages on heads, arms and legs
+      back: their backs on the cots under grey blankets
+  odo_mule:
+    aka: [mule]
+    creature: true
+    sheet: false
+    identity: "Brother Odo's mule: a small, shaggy, patient brown mule with a pale nose and long ears, a plain rope halter and a lead rope, two empty canvas panniers"
 powers:
   human:
     look: pale, cool white light like moonlight on steel, with small white sparks
@@ -695,6 +833,17 @@ powers:
       edges, orange sparks and heat shimmer around it
 
 props:
+  manor_bell:
+    # derived from 03-p42, the first time it was drawn (2026-11-15): the rope hangs from the clapper
+    description: >-
+      the Ashgrove bell: one big old bronze bell about 90 cm across the mouth, dark and plain, worn
+      greenish-brown with age, with no decoration, no lettering and never a cross or any symbol on it,
+      hung by its crown from iron straps on a heavy dark timber beam; inside it an iron clapper, and
+      tied to the clapper a single thick, frayed hemp rope that hangs straight down out of the middle
+      of the bell's mouth to about a grown man's waist height above the floor, its end unravelled. The
+      rope is never tied to the beam, a wheel or a lever; ringing it means pulling the rope so the
+      clapper strikes the rim, while the bell itself hangs still
+    sheet: true
   cassian_sword:
     sheet: true
     description: >-
@@ -968,6 +1117,81 @@ props:
     description: a plain coffin of pale new-sawn elm boards, with rope handles; no decoration
   black_ribbon:
     description: a narrow black silk hair ribbon about 60 cm long
+  # ---- Part 15 / chapter 15 (derived) ----
+  rusty_halberd:
+    description: >-
+      an old halberd about 2 m long: a straight ash-wood haft gone grey and split near the foot, bound with
+      a twist of iron wire; at the top an axe blade with a curved edge on one side, a short hooked spike on
+      the other and a long straight spike above, all three dark and pitted with orange rust; two rusted iron
+      strips running down the haft from the head
+    sheet: true
+  levy_pitchfork:
+    description: >-
+      a farm pitchfork about 1.6 m long made over into a weapon: a plain worn wooden shaft, three long iron
+      tines hammered out straight and parallel and filed to points, the iron dark and newly scraped bright
+      at the points
+    sheet: true
+  armoury_spear:
+    description: >-
+      an old infantry spear from a manor armoury, about 2 m long: a plain dark ash-wood shaft, a narrow
+      leaf-shaped iron head with a short socket, the head dull and freshly greased, a small iron butt cap
+    sheet: true
+  wren_box:
+    description: >-
+      a small travelling box: a plain wooden chest about 70 cm long, 40 cm wide and 40 cm deep, of dark oak
+      bound with blackened iron straps, a flat lid on two iron hinges, an iron hasp with a small iron padlock,
+      an iron carrying handle on each end; inside, a plain unlined wooden bottom
+    sheet: true
+  sisters_bed:
+    description: >-
+      a plain old wooden bed for two of dark-stained oak, about 140 cm wide and 200 cm long, a plain panelled
+      headboard and a low footboard with two round knobbed posts each; a thick white quilt with a faint
+      stitched diamond pattern and two plain white pillows side by side. In the nursery it stands under the
+      window with its head against the far wall
+    sheet: true
+  chamber_candle:
+    description: >-
+      a brass chamberstick: a shallow round brass dish about 15 cm across with a curled ring handle on one
+      side, a short brass socket in the middle holding a tall white wax candle
+    sheet: true
+  hild_letter:
+    description: a folded letter on coarse cream paper written in a small square black hand, sealed with plain brown wax pressed with a small eight-spoked sun wheel
+  hild_keys:
+    description: >-
+      Mother Hild's keys: a heavy round iron ring about 12 cm across holding a dozen big, long, old iron
+      keys of different sizes, black with age and worn bright at the bits, hung from a broad black leather
+      belt on an iron hook at the right hip
+    sheet: true
+  dawnmilk_jar:
+    description: >-
+      a jar of dawnmilk: a squat round jar of white glazed earthenware about 10 cm high and 9 cm across,
+      with a short neck and a cork stopper sealed over with pale yellow wax, an eight-spoked sun wheel
+      pressed into the wax; plain, no label, no writing
+    sheet: true
+  elixir_flask:
+    description: >-
+      a flask of elixir: a small slim flask of deep cobalt-blue glass no longer than a finger, about 8 cm,
+      with a narrow neck and a cork stopper sealed with pale yellow wax pressed with a tiny eight-spoked
+      sun wheel; no label, no writing
+    sheet: true
+  hospice_lamp:
+    description: >-
+      a hospice hand lantern: a small square tin lantern about 20 cm high with four panes of yellowed horn,
+      a pierced conical tin top with a ring handle, a candle burning inside; a hinged tin shutter on one
+      side that can be swung across to shade the light
+    sheet: true
+  horn_spoon:
+    description: a long-handled spoon of pale horn
+  syrup_cup:
+    description: a small dented pewter cup filled with a thick, dark-brown syrup
+  wash_basin:
+    description: a wide shallow basin of grey glazed earthenware with water in it
+  name_slate:
+    description: a small dark slate in a wooden frame hung on a nail at the end of a row of cots, names chalked on it in white one under another
+  lint_and_oil:
+    description: a fat roll of white linen lint and a small stoppered brown earthenware jar of lamp oil
+  silver_coins:
+    description: a small heap of worn silver coins
 locations:
   throat_slope:
     setting: exterior
@@ -1259,10 +1483,16 @@ locations:
   # ---- Chapter 6 ----
   belfry:
     setting: exterior
+    sheet: true   # from part 15 (day and night); the time of day comes from the ledger, not the description
     description: >-
-      the open belfry at the top of an old square stone bell tower at night: a single big bronze bell
-      hanging on a beam, a waist-high stone parapet with weathered pillars, and beyond it the dark open
-      countryside rolling away under the stars
+      the open belfry at the top of an old square stone bell tower: four weathered stone corner
+      pillars carrying a pointed slate roof, a heavy dark timber beam across the middle under the
+      roof, a single big plain bronze bell hanging from the beam with a frayed rope tied to its
+      clapper hanging straight down out of the bell's mouth, a waist-high stone parapet between the
+      pillars, a bare stone-flagged floor, and beyond it open green farm country rolling away down a
+      broad river valley, the King's Road running along the valley floor, low ridges on the far
+      eastern horizon. Nothing else in the belfry: no banners, no cloth, no crates, no lamps, no
+      cross anywhere; no castle, no town and no mountains in the view
   ashgrove_stables:
     setting: interior
     description: >-
@@ -1696,6 +1926,93 @@ locations:
     sheet: true
     description: "the small burial ground beside a manor's chapel of pale grey stone: rough grass, a few old leaning headstones, a low wall of grey fieldstone round it, and one huge ancient yew tree with a dark spreading crown; the chapel's arched side door opening onto the grass"
     layout: "the chapel wall with its arched side door runs along the left side; the great yew stands at the far right; the graves lie between them under the yew; exactly one yew"
+  # ---- Part 15 / chapter 15 (derived) ----
+  valley_road:
+    setting: exterior
+    sheet: true
+    description: >-
+      the King's Road where it runs east along the Ashgrove valley: a broad, rutted, well-made dirt road
+      with a stone kerb along each side, running straight away east along the floor of a wide green valley
+      between hedges, a river glinting along the valley bottom on the right; low rolling hills on both
+      sides, the fields along the road burned black to stubble in patches; a grey stone bridge over a
+      beck in the middle distance
+    layout: looking east along the road, the river is always on the right of the road and the hills of the Ashgrove side on the left; the road runs straight to the horizon
+  brindle_rise:
+    setting: exterior
+    description: >-
+      the top of a grassy rise on the King's Road at evening, looking down into a broad valley filled
+      from side to side with an army in camp: rows of grey and brown tents and tents in no rows at all,
+      horse lines, wagon parks, the smoke of a thousand cook-fires going straight up into the evening
+      air; a small grey stone village with a church tower in the middle of the camp; beyond the village
+      the road going on east, and on its far side a long stone barn among rows of square brown tents
+    layout: the road comes over the rise in the foreground and runs down into the camp; the camp fills the whole valley floor; the village is in the middle distance; the long barn and its tents are small and far off on the far side, where the road goes on east
+  hospice:
+    setting: exterior
+    sheet: true
+    description: >-
+      the Dawn Sisters' hospice at Brindle: a long, old, grey stone tithe barn with a steep slate roof,
+      about 30 m long, its tall double plank doors in the near gable end painted with a big yellow
+      eight-spoked sun wheel; round it, in straight rows on trodden grass, about thirty big square tents
+      of brown canvas with their sides rolled up, cots in rows inside them; a trodden yard of mud and straw
+      in front of the barn doors where carts unload; a stream and a line of willows beyond the barn
+    layout: seen from the yard, the barn's gable end with the painted doors faces the viewer in the middle distance and the long barn runs away from the viewer behind it; the rows of brown tents spread out on both sides of the yard in front of it; exactly one pair of big doors, in the gable end
+  hospice_ward:
+    setting: interior
+    sheet: true
+    description: >-
+      the inside of the long stone tithe barn turned into a hospital ward: rough grey stone walls, huge dark
+      oak roof beams high overhead, a trodden earth floor strewn with straw, and two long straight rows of
+      low wooden cots with grey blankets down both side walls, a wide aisle between them; a small dark slate
+      hung at the end of each row of cots; at the far end a room built into the right-hand corner with
+      stone walls and a heavy oak door bound in black iron (the stillroom); in the far left-hand corner a
+      grey canvas curtain on a rope screening off the washing place; light from the open doors at the near end
+      and from lamps hung on the posts
+    layout: looking from the big doors at the near end, the cots run away in two rows along the left and right walls; the aisle runs straight down the middle; the iron-bound stillroom door is in the far right-hand corner and the canvas curtain in the far left-hand corner; a small low back door in the right-hand wall near the far end; exactly one stillroom door
+  ward_tent:
+    setting: interior
+    sheet: true
+    description: >-
+      the inside of a big square hospital tent of brown canvas at night, its sides let down, a ridge pole
+      overhead, two rows of low wooden cots with grey blankets on a floor of trodden grass and straw, lamps
+      hung from the tent poles, wounded men in the cots
+    layout: the tent is about 8 m square; the cots stand in two rows along the left and right sides with an aisle between them; the tent door flap is at the near end
+  stillroom:
+    setting: interior
+    sheet: true
+    description: >-
+      a small windowless store room with stone walls, lined from floor to roof with plain wooden shelves:
+      rolls of white lint, jars of salve, a big brown crock of honey, bundles of willow bark tied with string;
+      and at the back, in neat rows, squat white jars with yellow wax stoppers and small cobalt-blue glass
+      flasks with yellow wax stoppers; a heavy oak door bound in black iron; no window
+    layout: the door is behind the viewer; the shelves line the left wall, the right wall and the back wall; the rows of white jars and blue flasks are on the shelves of the back wall at chest height
+  novice_tent:
+    setting: interior
+    sheet: true
+    description: >-
+      the novices' tent at the end of the last row: a small tent of brown canvas, its sides down, six narrow
+      low wooden cots in two rows of three with a grey blanket and a flat straw pillow each, a plain wooden
+      box under each cot, a tin lamp hung on the centre pole, a trodden grass floor
+    layout: three cots along the left side and three along the right, heads to the canvas walls; the centre pole with the lamp between the rows; the door flap at the near end
+  barn_back:
+    setting: exterior
+    sheet: true
+    description: >-
+      behind the long stone tithe barn: the long rough grey stone back wall of the barn, a small low plank
+      back door in it, a narrow trodden path running along the foot of the wall beside a stream, the stream
+      running past in the dark with willows on its far bank, a midden heap of straw and muck against the wall
+      near the corner
+    layout: looking along the back wall from its corner, the wall runs away from the viewer on the left, the small back door in it partway along; the path runs beside the wall; the stream runs along on the right of the path; the midden is in the near foreground by the wall
+  marsh_road:
+    setting: exterior
+    sheet: true
+    description: >-
+      the low ground below a home farm, where a beck spreads out into a marsh before it finds the river:
+      a wide flat stretch of tall dead-brown reeds and rushes and pools of still black water with a smell
+      of iron, a few dead grey alder trees standing in it, flat and lifeless; the dirt road running along
+      a low bank on its near edge, a broken hedge and a ditch between the road and the reeds; never a
+      lake, never open water, never a boat or a jetty
+    layout: the road runs along the near edge of the marsh on its low bank, from left to right across the frame; the reeds and the black pools fill the ground beyond it out to the dead alders; the river is out of sight beyond the marsh
+
 prompt_state_keys: [time, weather]
 
 constraints:

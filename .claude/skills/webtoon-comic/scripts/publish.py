@@ -24,6 +24,7 @@ Optional settings, all with fallbacks:
                prose chapters by arc (a part belongs to the arc of its first chapter, via `mapping`); an
                arc with nothing ready yet is listed as coming soon. Without arcs, one flat list
   part-NN.yaml cover: p34          the panel used for the part's card (default: first slice)
+               cover_focus: 0.1    where the card's 2:1 crop sits in that panel, 0 top .. 1 bottom (default 0.35)
                part_title: "..."   default: the "# Chapter N: Title" heading of its source chapter
 
 --deploy TARGET copies the site with tar over ssh. TARGET is either user@host:/path, or
@@ -251,14 +252,14 @@ def chapter_title(comic, bible, n):
     return None
 
 
-def web_image(src, dst, width, crop=None):
+def web_image(src, dst, width, crop=None, focus=0.35):
     im = Image.open(src).convert("RGB")
-    if crop:   # crop to an aspect ratio (w/h), keeping the upper-middle of the picture
+    if crop:   # crop to an aspect ratio (w/h); focus = where the window sits, 0 top .. 1 bottom (or left .. right)
         w, h = im.size
         if w / h > crop:
-            nw = int(h * crop); x = (w - nw) // 2; im = im.crop((x, 0, x + nw, h))
+            nw = int(h * crop); x = int((w - nw) * (focus if focus != 0.35 else 0.5)); im = im.crop((x, 0, x + nw, h))
         else:
-            nh = int(w / crop); y = int((h - nh) * 0.35); im = im.crop((0, y, w, y + nh))
+            nh = int(w / crop); y = int((h - nh) * focus); im = im.crop((0, y, w, y + nh))
     if im.width > width:
         im = im.resize((width, round(im.height * width / im.width)), Image.LANCZOS)
     im.save(dst, quality=84, optimize=True, progressive=True)
@@ -386,10 +387,12 @@ def main():
         if not src.exists():
             src = p["slices"][0]
         dst = site / "img" / f"cover-{nn}.jpg"
-        stale = dst.exists() and dst.with_suffix(".src").exists() and dst.with_suffix(".src").read_text() != str(src)
+        focus = float(p["script"].get("cover_focus", 0.35))
+        key = f"{src}@{focus}"
+        stale = dst.exists() and dst.with_suffix(".src").exists() and dst.with_suffix(".src").read_text() not in (key, str(src) if focus == 0.35 else None)
         if not dst.exists() or stale:
-            dst.with_suffix(".src").write_text(str(src))
-            web_image(src, dst, 1200, crop=2.0)
+            dst.with_suffix(".src").write_text(key)
+            web_image(src, dst, 1200, crop=2.0, focus=focus)
         panels = len(p["script"].get("panels") or [])
         return (f"<a class=part href='/part-{nn}/'><img src='/img/cover-{nn}.jpg?v={stamp}' alt='' loading=lazy>"
                 f"<span class=cap><span class=n>Part {p['n']}</span><b>{html.escape(p['name'])}</b>"

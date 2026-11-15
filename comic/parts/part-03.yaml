@@ -47,7 +47,7 @@ panels:
     action: the baby has dropped off to sleep mid-frown, mouth open, milk on her lips
     lighting: soft warm candlelight
     text:
-      - {type: narration, text: "When I was fed, it slept while I was still thinking.", pos: top}
+      - {type: narration, text: "When I was fed, I fell asleep in the middle of a thought.", pos: top}
   - id: p05
     frame: wide
     location: birth_chamber
@@ -204,8 +204,8 @@ panels:
     lighting: the soft silver-gold glow of the drifting motes against blue darkness
     text:
       - {type: narration, text: "And around it, the world was full of mana.", pos: top-left}
-      - {type: narration, text: "This body had never been told anything. Its channels were as fine as hairs and completely open,", at: [0.627, 0.401]}
-      - {type: narration, text: "and mana poured into it the way light pours into a room when you pull the curtain.", pos: bottom-left}
+      - {type: narration, text: "This time nobody had told me anything. My channels were as fine as hairs and completely open,", at: [0.627, 0.401]}
+      - {type: narration, text: "and mana poured into me the way light pours into a room when you pull the curtain.", pos: bottom-left}
   - id: p18
     frame: full
     location: nursery

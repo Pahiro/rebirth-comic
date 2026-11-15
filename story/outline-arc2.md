@@ -132,7 +132,7 @@ she's gone. Arc 2 answers the reader's question (why not sooner?) and lays the s
 | # | Plant | Chapter | What it sets up |
 |---|---|---|---|
 | M1 | **Why she couldn't before.** Cassian was a sellsword, not a merchant: what he knows of money is what soldiers know. Which army starved, which quartermaster sold its grain, what the men were paid in. A child with no name and no purse can't trade on any of it. One line of narration, when the war starts to look like the one she remembers | 17 | That the knowledge is a soldier's, and comes back to her inside the war |
-| M2 | **The marsh hums.** The night she leaves, riding past Ashgrove's low marsh (the land Edric can't drain, sell or farm), the ground under the bay hums against her, the way nothing has since she broke through. She doesn't know what it is yet. No narration explains it | 15 | The mana spring (arc 3). It's her Radiant sense that finds it, not memory |
+| M2 | **The marsh hums.** The night she leaves, riding past Ashgrove's low marsh (the land Edric can't drain, sell or farm), the ground under the grey hums against her (the prose rides the grey; the bay is the company's, ch 18), the way nothing has since she broke through. She doesn't know what it is yet. No narration explains it | 15 | The mana spring (arc 3). It's her Radiant sense that finds it, not memory |
 | M3 | **The hungry winter.** In camp she watches a Crown quartermaster sign for grain at a price she remembers as a joke, and remembers the second winter of the old war, when that grain wasn't there and the company ate its horses. Soldier's comparison ("quartermasters stealing grain"), not a lecture | 18 | The grain contracts |
 | M4 | **The stake.** She takes her Ash wages and the last of the scale money to Quill, and tells him to buy forward grain from the hill farms the fire didn't reach, at today's price, and a dead silver claim in the Ironhills called **Lowrie's Rake**, which a ruined prospector is selling for the price of a mule. "You're mad, little miss." He does it anyway. Quill's ledger gets a new page | 19 | The silver strike and the grain (arc 3). Quill becomes the keeper of the money |
 | M5 | **Maribel's letters count the debt.** The burned fields, the levy's horses and harness, the billeting the Crown hasn't paid for, Father up at night with the accounts again. The debts climbing on the page, in her sister's hand, through the Church post | 18, 22, 27 | Arc 3's doubled debts and the Voss sale. Also: Wren can't answer any of it honestly |
@@ -160,6 +160,7 @@ twins, Odo and the Vales are meeting her for the first time.
 ## Chapters
 
 ### 15. The Novice
+*(Prose signed off by Bennet 2026-11-15; part 15 script built the same day, 99 panels.)*
 Late summer, a few weeks after the burying. The war is real now: the King's Road full of soldiers, the
 Crown's call for levies. Noble daughters are sent away from the front, and the house can't afford to keep
 a Ninth Grade one safe. Wren proposes novice service with the Dawn Sisters' field hospitals: pious, paid (the Dawn's call, read
@@ -171,14 +172,14 @@ Halden's letter agrees (a devout bride looks well on him). Edric sends the levy 
 supply the army. Maribel wants to come; she looks at their mother and stays. The night Wren leaves: the
 cap, breeches and sword from the tack room and the nursery board; riding past the marsh, the hum (M2).
 Before she goes, she tells Maribel about the child at Cobb's Ford (see "Maribel and Rook"). Maribel at
-the window: "Come back."
+the window: "Come home." (a deliberate variation on "Come back", Bennet 2026-11-15)
 
 | # | Scene | What changes | What it adds | Lost if cut |
 |---|---|---|---|---|
 | 1 | **The levy.** A Crown rider reads the call at the gate; the yard full of farm men; Edric names Petch to lead them and says he'll stay to supply the army. The levy marches east (Jem Hatch at the back with the rusty halberd) | The war comes to the house; Edric chooses paper over the field | Petch's men on the page, so the ford (ch 18) has faces; the burned country, a few weeks on | The Ashgrove dead at the ford are strangers |
 | 2 | **Halden's letter**, therefore the problem: his own letter puts the wedding after the war, and asks that his bride be kept "safe and suitable" off a road full of soldiers. Edric can't afford either. Wren proposes the Dawn Sisters, citing the Dawnday call (planted in scene 1's road section: fed, clothed, paid; ladies asked for particularly): "I could be of use." The narration lays the columns; **Edric** does the sums out loud, to the steward: "There's the wage. Such as it is. And a mouth fewer on the stores till spring" (`wartime-logistics.md`, Bennet 2026-11-13). Maribel: "You'll shave your head" (the ch 8 echo); Wren corrects her: they don't shave, short for under the coif, "It's done." Isolde fights it with forms and loses | Wren gets her cover | The cover's logic on the page; the joke that's sad | No reason for the hospice |
 | 3 | **That night, Isolde comes to their room**, therefore: she asks Wren not to go and says the true thing, nearly lost you twice. Wren says she's going. Maribel says she'll go too; Isolde turns to her and can't speak; Maribel looks at her and says somebody has to stay. Isolde goes. In the dark Wren tells Maribel about the child at Cobb's Ford: "I don't want to know." / "You don't have to. Just go." | Isolde unmasks in private and loses; Maribel chooses to stay; Maribel gets the one secret | The arc's Maribel–Rook thread; the mother–eldest bond | The thread with no start; Isolde's turn missing |
-| 4 | **Leaving**, therefore: before dawn twelve days later, the cap, breeches and sword into the bottom of her box, and Captain. Edric at the door: "Take the grey." Maribel at the window: "Come back." Past the marsh, the ground hums (M2) | She goes; the arc's money plant laid | The hidden clothes paid; "Come back." | M2; the window |
+| 4 | **Leaving**, therefore: before dawn twelve days later, the cap, breeches and sword into the bottom of her box, and Captain. Edric at the door: "Take the grey." Maribel at the window: "Come home." Past the marsh, the ground hums (M2) | She goes; the arc's money plant laid | The hidden clothes paid; "Come back." | M2; the window |
 
 **Timeline.** Day 1, four weeks after the burying (late summer, year 1): the call in the morning, the
 letter at dinner, Isolde at night. Day 6: the levy marches. Day 2–10: Edric writes to Halden and to the
@@ -189,6 +190,7 @@ him (ch 13); the Crown's call says it is hiring companies. Maribel knows there's
 why. Isolde and Edric know only the hospice.
 
 ### 16. Mother Hild
+*(Prose signed off by Bennet 2026-11-15; part 16 script built the same day, 97 panels.)*
 The hospice, a hospital in tents and a requisitioned tithe barn behind the army in the Eastmarch. Wren on
 the wards: real work, real dying. Her torn channels still bleed; **Sister Agnet** (placeholder), a tired
 older nursing sister, notices blood on her pillow and doses her for a lung fever she hasn't got, and asks
@@ -415,6 +417,8 @@ the debts again (M5, sets arc 3).
 | 3 | **Tam's burying.** Odo prays over him. The pot and the ladle: Gage gives them to Ash, "He said you could cook." The list: Old Tam | The first name she loses by changing something | The pot and ladle (arc 3) | The aftermath chapter |
 | 4 | **Brindle**, therefore (she has to be seen): the herald cries Halden the kingdom's champion; the company's name is in no dispatch. Quill's bill for a girth she hasn't bought: grain dear and rising, the farms holding, and he doesn't call her mad (M6). Maribel's letter: Ser Halden has written to Father; the debts (M5) | Halden named; the stake starts to pay | M5, M6 | Arc 3 unset |
 
+**To add (Bennet, 2026-11-15): Hild's bargain has a cost.** At Brindle the wounded from Scarrow are in the wards and the stillroom is short of dawnmilk, the white Hild sold on the red-lantern nights. A man Wren knows (a company man burned at Scarrow; who is still open) dies of a burn the white could have eased. She counted the stock in ch 16 and kept the bargain, so the debt is partly hers; she can't break Hild without breaking her cover, and Hild knows it. Ch 27's prose draft needs this scene before sign-off.
+
 **Timeline.** Day 1 night: the water. Day 2 dawn: Gage; noon: the burying. Day 5: Brindle. **Who knows
 what:** Gage has seen a kill nobody else saw and doesn't ask. Halden's dispatch names only himself.
 
@@ -471,7 +475,7 @@ that she isn't allowed.
 
 ## Plants this arc pays, and plants it lays
 
-**Pays:** the Dawn Sisters (ch 8); "Come back." (ch 5, 7, 13); the hidden clothes and sword (ch 14); "Ash"
+**Pays:** the Dawn Sisters (ch 8); "Come back." (ch 5, 7, 13), varied to "Come home." (ch 15) and "Come home at midwinter" (ch 21); the hidden clothes and sword (ch 14); "Ash"
 (ch 13); Gage waits for you to tell him (ch 13); the lilies (ch 2); "You will." (ch 14, paid ch 22);
 the blank applewood (ch 14); the ch 3 list, Old Tam (ch 14); Brenna's sword (ch 3); the ghost of the east
 road (ch 12); "Somebody I owe." (ch 7); the Kindling stone and the Ninefold Draw (ch 3).

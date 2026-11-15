@@ -480,13 +480,13 @@ panels:
     pose: {cassian: 'standing upright with his back pressed against the white stone pillar, both arms raised straight up above his head, the wrists crossed and locked together in one pale grey manacle chained to an iron ring set high in the pillar; standing in the pyre: a low, untidy heap of brushwood bundles and split logs piled round the base of the pillar exactly up to his knees, so his bare feet and shins are buried in the wood and his legs show from the knees up'}
     positions: {cassian: pillar, halden: [52.5, 46.5]}
     camera: {at: [44, 44], look_at: [51, 48], lens: normal, height: eye}
-    blocking: 'Halden stands on the platform just outside the edge of the heaped firewood, a step in front of the chained man'
+    blocking: Halden stands on the platform just outside the edge of the heaped firewood, a step in front of the chained man
     shot: medium-wide two-shot
-    action: 'Halden has come down from the dais and stands just outside the edge of the heaped firewood, freshly shaved, looking tired and almost sorry; Cassian hangs from the chain at the pillar'
+    action: Halden has come down from the dais and stands just outside the edge of the heaped firewood, freshly shaved, looking tired and almost sorry; Cassian hangs from the chain at the pillar
     lighting: cold dawn light
     props: [church_chains, pyre]
     text:
-      - {type: speech, speaker: cassian, text: "Halden.", pos: top-right, to: [0.75, 0.3]}
+      - {type: speech, speaker: cassian, text: "Halden.", to: [0.142, 0.223], at: [0.406, 0.027]}
       - {type: narration, text: "He looked tired. He looked, I thought, almost sorry.", pos: bottom-left}
   - id: p40
     frame: full
@@ -734,11 +734,11 @@ panels:
     pose: {cassian: 'standing upright with his back pressed against the white stone pillar, both arms raised straight up above his head, the wrists crossed and locked together in one pale grey manacle chained to an iron ring set high in the pillar; standing in the pyre: a low, untidy heap of brushwood bundles and split logs piled round the base of the pillar exactly up to his knees, so his bare feet and shins are buried in the wood and his legs show from the knees up'}
     positions: {cassian: pillar}
     camera: {at: before_pillar, look_at: pillar, lens: tele, height: eye}
-    shot: 'extreme close-up of the mark on his chest, the pillar behind him'
-    action: 'the dragon-scale mark over his heart glows brighter than the firelight around it and begins to beat like a second heart, sparks drifting past'
-    lighting: 'the red pulse of the mark, warm orange firelight from below'
+    shot: extreme close-up of the mark on his chest, the pillar behind him
+    action: the dragon-scale mark over his heart glows brighter than the firelight around it and begins to beat like a second heart, sparks drifting past
+    lighting: the red pulse of the mark, warm orange firelight from below
     text:
-      - {type: sfx, text: "THUM.", pos: top-left, angle: -4}
+      - {type: sfx, text: "THUM.", angle: -4, at: [0.704, 0.643]}
       - {type: sfx, text: "THUM.", pos: bottom-right, angle: 4}
   - id: p59
     frame: tall
@@ -774,6 +774,8 @@ panels:
     text:
       - {type: narration, text: "Cold. Then light, too bright.", pos: top-left}
       - {type: narration, text: "My whole body was wrong. Small. Soft. Weak.", pos: bottom-right}
+      - {type: speech, speaker: offpanel, text: "Come on. Come on, little one.", at: [0.66, 0.5], to: [0.84, 0.24]}
+      - {type: speech, speaker: offpanel, text: "breathe..", at: [0.718, 0.615]}
   - id: p62
     frame: wide
     location: birth_chamber

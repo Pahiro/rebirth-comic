@@ -186,8 +186,9 @@ panels:
     scene_break: true
     location: belfry
     characters: [wren]
+    props: [manor_bell]
     pose: {wren: 'sitting behind the big bell with her knees drawn up, looking out east over the parapet'}
-    shot: medium shot from inside the belfry, the bell's dark curve on one side
+    shot: medium shot from inside the belfry, the bell's dark curve and its hanging rope on one side
     action: at night the girl sits in the open belfry behind the bell, looking out at the dark countryside
     lighting: starlight, a faint dull glow very low on the eastern horizon
     text:
@@ -196,7 +197,8 @@ panels:
     frame: bleed
     gap: pause
     location: belfry
-    shot: extreme wide view east from the belfry over the dark countryside to the horizon
+    props: [manor_bell]
+    shot: extreme wide view east from the belfry over the dark countryside to the horizon, the edge of the plain bell hanging at one side of the frame
     action: the whole long line of the distant ridges lights at once from end to end, and a red-orange glow rises under the smoke and turns it the colour of the inside of a forge
     lighting: night, the horizon blazing orange
     style_ref: panels/12-p77.png
@@ -206,6 +208,7 @@ panels:
     frame: inset
     location: belfry
     characters: [wren]
+    props: [manor_bell]
     pose: {wren: 'very still, staring, her face lit orange from one side'}
     shot: tight close-up of her face, legs and body out of frame
     action: the girl's face lit orange by the far glow, eyes wide and fixed
@@ -213,7 +216,8 @@ panels:
   - id: p17
     frame: tall
     location: belfry
-    shot: high wide view down from the tower over the near fields and the river valley
+    props: [manor_bell]
+    shot: high wide view down from the tower over the near fields and the river valley, the edge of the plain bell hanging at one side of the frame
     action: the fire is spreading west along the near side of the river, field by field, toward the tower, the way fire runs along a hedge; dark fields between, burning lines of hedges
     lighting: night, lines of orange fire across the dark land
     style_ref: panels/12-p77.png
@@ -232,12 +236,13 @@ panels:
     frame: full
     location: belfry
     characters: [wren]
-    pose: {wren: 'standing, hauling down on the bell rope with both hands, her whole weight on it'}
-    shot: medium shot, the bell swinging above her
-    action: the girl hauls on the bell rope with her whole weight and the great bell swings
+    props: [manor_bell]
+    pose: {wren: 'standing under the bell, hauling down on the bell rope with both hands, her whole weight on it'}
+    shot: medium shot, the bell hanging above her with its rope coming straight down out of its mouth into her hands
+    action: the girl stands under the bell and hauls on the rope tied to its clapper with her whole weight; the clapper swings and strikes the rim while the bell itself hangs still on its beam
     lighting: orange glow and starlight
     text:
-      - {type: sfx, text: "DONNNG"}
+      - {type: sfx, text: "DONNNG", at: [0.763, 0.253]}
 
   # ---- The farms come in ----
   - id: p20

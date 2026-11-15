@@ -1527,6 +1527,11 @@ events:
           waistcoat, charcoal breeches, tall black riding boots'
         back: plain back of the linen shirt, braces crossing over it
     note: '"My father stood on the steps in his shirt" (prose).'
+  - at: 13/p21
+    set:
+      steward.identity: "the steward: man, about 70, thin and badly stooped, a long anxious face deeply lined, small round wire-rimmed spectacles always perched on the end of his long nose"
+      groom.identity: "Hob, the stable groom: man, about 28, lanky, a long freckled face"
+    note: Hob and the steward aged to the timeline (Wren 15; Hob was 21 when she was 8). One look for parts 13-15.
   - at: 13/p23
     set:
       lord_edric.carrying: edric_sword
@@ -1688,6 +1693,7 @@ events:
     note: '"My mother came in to dress me for the burying" (prose): both in black from here.'
   - at: 14/p40
     set:
+      chaplain.identity: "the chaplain: man, about 85, very small and frail, bent with age, a gentle, deeply wrinkled face, watery pale eyes, a thin wispy white beard"
       time: midday
       lord_edric.outfit:
         base: 'mourning: a long, fitted black wool frock coat, a black waistcoat, a plain white linen shirt with a
@@ -1732,3 +1738,268 @@ events:
         top of the lane; a dusty yard with a slatted wooden hen-house and brown hens, a small stone barn behind the
         house, a dark bramble patch in leaf behind the barn; the hills all round golden with dry summer grass'
     note: Cobb's Ford on the grey, in her cap and breeches (she took them up again from the stream bank).
+
+    # ── Part 15 / chapter 15: The Novice ──
+  - at: 15/p01
+    set:
+      time: morning
+      weather: clear and bright late summer, the air rain-washed
+      wren.outfit:
+        base: "a long, plain, high-necked day gown of faded slate-blue wool reaching her ankles, made over from her elder sister's old one, long fitted sleeves, a small white linen collar, a narrow black belt at the waist, black leather shoes"
+        back: "plain back of the slate-blue gown, buttoned down the spine with small black buttons"
+      wren.hair: "very dark brown hair, almost black, cropped short and ragged at the nape, a little evened out, the blunt fringe; no cap"
+      wren.carrying: ''
+      wren.holding: ''
+      maribel.outfit:
+        base: "a long, plain dark-green wool day gown to the ankles, fitted to the waist, with long fitted sleeves, a small cream linen collar, a narrow brown leather belt, plain brown leather shoes"
+        back: "plain back of the dark-green gown, laced closed with brown cord"
+      maribel.hair: "thick, wavy dark chestnut-brown hair grown long past her shoulders, tied back at the nape with a single dark-green ribbon"
+      orchard.place: 'an old walled orchard behind a manor, a month after a fire: gnarled apple trees in rows, about half of them burned black and leafless, standing up like bare posts, the rest with scorched brown leaves; long new green grass grown up between them over the grey ash; a high wall of grey fieldstone along the far side'
+      manor_gate.place: 'the forecourt of an old grey-stone manor seen from the house steps, looking down to the gateway, a month after a fight, washed clean by rain: a wide cobbled forecourt with grey ash drifted only in its corners; at its far end the left-hand square stone gatepost cracked through and leaning, with a heavy raw timber beam propped upright against it; the right-hand post standing whole; between them a pair of new plank gates of raw, still-yellow timber, the right-hand leaf hung on the stone post and the left-hand leaf hung on the timber beam; a chest-high wall of grey fieldstone along the bottom of the forecourt; beyond the gates the gravel drive running away between hedges with grey ash along their bottoms; on the left the stable archway; on the right the low kitchen wing with its window and the cellar steps'
+      manor_front.aftermath: 'a month after a fire, washed by rain: the stone clean, but grey ash still lying in drifts along the bottoms of the hedges, in the ditches and in the corners of the forecourt; the gateposts at the end of the drive mended with a raw timber beam and new raw yellow plank gates'
+    note: 'Four weeks after the burying (ch 15). Wren back in the slate-blue gown, Maribel in her day gown (14/p57 had cleared both). The gates: "Raw timber, still yellow, hung on the one good post and a beam propped against the broken one."'
+  - at: 15/p04
+    set:
+      time: afternoon
+      weather: hot and hazy, dust standing in the air over the road
+  - at: 15/p05
+    set:
+      time: night
+      weather: clear and warm, stars
+  - at: 15/p06
+    set:
+      time: morning, Dawnday
+      weather: grey and overcast
+    note: The Dawnday after the first columns passed (before the call).
+  - at: 15/p09
+    set:
+      time: morning, the twenty-eighth day after the burying
+      weather: hot late-summer sun, dust on the road
+      orchard.place: ''
+  - at: 15/p17
+    set:
+      time: noon
+  - at: 15/p18
+    set:
+      time: afternoon
+  - at: 15/p19
+    set:
+      time: evening, candlelight
+      weather: still summer evening
+  - at: 15/p37
+    set:
+      time: night, candlelight
+      lady_isolde.outfit:
+        base: "a long, plain white linen nightgown to the ankles with long sleeves and a high gathered neck, a dark-green knitted wool shawl round her shoulders, bare feet"
+        back: "the dark-green shawl over the back of the white nightgown, the night plait hanging over her left shoulder in front"
+      lady_isolde.hair: "long dark chestnut-brown hair with a streak of silver-grey at the left temple and fine threads of grey through the rest, let down and plaited into one long loose night plait hanging forward over her left shoulder"
+      maribel.outfit:
+        base: "a plain long-sleeved cream linen nightdress to the ankles, bare feet"
+        back: "plain back of the cream nightdress"
+      maribel.hair: "thick, wavy dark chestnut-brown hair grown long past her shoulders, untied and hanging loose down her back for the night"
+      wren.outfit:
+        base: "a plain long-sleeved white cotton nightdress to the ankles with a small frilled collar, bare feet"
+        back: "plain back of the white nightdress"
+      lady_isolde.holding: chamber_candle
+    note: '"with the candle in her hand and her hair in its night plait over her shoulder" (prose). Nightgown and shawl derived.'
+  - at: 15/p54
+    set:
+      time: night, dark, faint moonlight
+      lady_isolde.holding: ''
+  - at: 15/p64
+    set:
+      time: morning, the sixth day
+      weather: clear, cool late-summer morning, a breeze
+      wren.outfit:
+        base: "a long, plain, high-necked day gown of faded slate-blue wool reaching her ankles, made over from her elder sister's old one, long fitted sleeves, a small white linen collar, a narrow black belt at the waist, black leather shoes"
+        back: "plain back of the slate-blue gown, buttoned down the spine with small black buttons"
+      maribel.outfit:
+        base: "a long, plain dark-green wool day gown to the ankles, fitted to the waist, with long fitted sleeves, a small cream linen collar, a narrow brown leather belt, plain brown leather shoes"
+        back: "plain back of the dark-green gown, laced closed with brown cord"
+      maribel.hair: "thick, wavy dark chestnut-brown hair grown long past her shoulders, tied back at the nape with a single dark-green ribbon"
+      lady_isolde.outfit: ''
+      lady_isolde.hair: "long dark chestnut-brown hair pinned up neatly at the back of the head, a few loose strands at the temples, a streak of silver-grey at the left temple, wider than in the summer, and fine threads of grey through the rest"
+      petch.outfit:
+        base: his father's old coat of heavy brown leather to the knee, cracked and dark with age, belted with a strap, over a green-brown wool shirt; leather gaiters, heavy boots, a battered felt hat; a rolled blanket tied across his back; a boar-spear with a crossbar below the blade
+        back: the rolled blanket tied across the back of the cracked brown leather coat
+      jem_hatch.holding: rusty_halberd
+      ned_coster.holding: levy_pitchfork
+      will_carrow.holding: armoury_spear
+    note: '"Petch stood in front of them with his boar-spear, in a leather coat that had been his father''s." Jem carries the halberd (Bennet 2026-11-15).'
+  - at: 15/p75
+    set:
+      time: morning, the tenth day
+  - at: 15/p77
+    set:
+      time: night, candlelight, the eleventh day
+      wren.outfit:
+        base: "a plain long-sleeved white cotton nightdress to the ankles with a small frilled collar, bare feet"
+        back: "plain back of the white nightdress"
+  - at: 15/p78
+    set:
+      wren.outfit:
+        base: "a plain long-sleeved white cotton nightdress to the ankles with a small frilled collar, a dark-grey knitted wool shawl wrapped round her shoulders and crossed over her chest, black wool stockings, no shoes"
+        back: "the dark-grey shawl over the back of the white nightdress"
+    note: '"I went down to the tack room in my stockings" (prose); the shawl derived. Kept on back in the nursery.'
+  - at: 15/p83
+    set:
+      time: before dawn, the twelfth day, dark
+      weather: cold, still and clear
+      wren.outfit:
+        base: "a long, plain travelling gown of dark-brown wool reaching her ankles, long fitted sleeves, a high plain neck, a narrow black belt; over it a hooded dark-grey wool riding cloak fastened at the throat with a plain pewter clasp, the hood down; brown leather riding boots"
+        back: "the plain dark-grey riding cloak hanging to her calves, the hood down on her shoulders"
+      maribel.outfit:
+        base: "a plain long-sleeved cream linen nightdress to the ankles, bare feet"
+        back: "plain back of the cream nightdress"
+      maribel.hair: "thick, wavy dark chestnut-brown hair grown long past her shoulders, untied and hanging loose down her back for the night"
+    note: 'One of the "two dark wool gowns" her mother packed, and a riding cloak (derived). Maribel at the window "in her nightgown, with her hair down".'
+  - at: 15/p93
+    set:
+      time: before dawn, dark
+      weather: cold, white mist lying flat on the low ground
+  - at: 15/p99
+    set:
+      time: the first grey light before dawn
+      weather: cold and clear, mist in the valley bottom
+  # ---- Part 16 / chapter 16: Mother Hild ----
+  - at: 16/p01
+    set:
+      time: evening, an hour before dark, the first day
+      weather: clear late-summer evening, smoke haze hanging over the valley
+      wren.outfit:
+        base: a long, plain travelling gown of dark-brown wool reaching her ankles, long fitted sleeves, a high plain neck, a narrow black belt; over it a hooded dark-grey wool riding cloak fastened at the
+          throat with a plain pewter clasp, the hood UP over her head, the edge of her short dark fringe showing under it; brown leather riding boots
+        back: the plain dark-grey riding cloak hanging to her calves, the hood up over the back of her head
+      wren.hair: very dark brown hair, almost black, cropped short and ragged at the nape, a little evened out, the blunt fringe; no cap
+      wren.holding: ''
+      wren.carrying: ''
+    note: 'Ch 16 day 1 (the evening of ch 15''s day 12). "my hair, where it showed under my hood" (prose): the hood up for the arrival.'
+  - at: 16/p13
+    set:
+      time: early morning, the second day, grey light
+      weather: grey and still, a little mist
+      wren.outfit: &id001
+        base: 'the habit of a Dawn Sisters'' novice: an ankle-length loose gown of undyed mid-grey wool with long plain sleeves and a high round neck, a plain grey wool cord tied at the waist, black wool
+          stockings and plain black leather shoes; nothing on her head; no veil, no jewellery'
+        back: plain back of the grey novice's habit, the cord knotted at the waist
+      wren.hair: very dark brown hair, almost black, cropped short and ragged at the nape, a little evened out, the blunt fringe; no cap
+    note: She has the habit from the first night ("lay down on my cot in my habit"); the coif is learned this morning (p20).
+  - at: 16/p18
+    set:
+      time: the first morning
+      wren.outfit: &id002
+        base: 'the habit of a Dawn Sisters'' novice: an ankle-length loose gown of undyed mid-grey wool with long plain sleeves and a high round neck, a plain grey wool cord tied at the waist; a close white
+          linen coif covering all her hair and her ears and coming down over her shoulders, tied under the chin with white strings, so only her face shows; black wool stockings and plain black leather shoes;
+          no veil, no jewellery'
+        back: plain back of the grey novice's habit, the white linen coif hanging over the back of her shoulders
+      wren.hair: very dark brown hair, almost black, cropped short, hidden completely under the white linen coif; only the edge of the dark fringe shows at her forehead
+    note: '"I learned the coif the first morning: a white linen hood that covered your hair and your ears and came down to your shoulders, tied under the chin."'
+  - at: 16/p20
+    set:
+      time: night, the first night
+      weather: dark and still
+      wren.outfit: *id001
+      wren.hair: very dark brown hair, almost black, cropped short and ragged at the nape, a little evened out, the blunt fringe; no cap
+    note: '"On the first night" (prose, told after the coif): the night of day 1, so the habit without the coif.'
+  - at: 16/p24
+    set:
+      wren.holding: hospice_lamp
+  - at: 16/p32
+    set:
+      mother_hild.holding:
+      - dawnmilk_jar
+      - horn_spoon
+  - at: 16/p35
+    set:
+      mother_hild.holding: horn_spoon
+  - at: 16/p36
+    set:
+      mother_hild.holding: ''
+  - at: 16/p40
+    set:
+      wren.holding: ''
+  - at: 16/p41
+    set:
+      time: day, the first week
+      weather: warm late-summer days, dusty
+      wren.outfit: *id002
+      wren.hair: very dark brown hair, almost black, cropped short, hidden completely under the white linen coif; only the edge of the dark fringe shows at her forehead
+  - at: 16/p42
+    set:
+      wren.holding: wash_basin
+  - at: 16/p43
+    set:
+      wren.holding: ''
+  - at: 16/p48
+    set:
+      time: the fourth day, morning
+    note: 'Day 4: Hew dies a little after noon.'
+  - at: 16/p55
+    set:
+      time: night, the fourth night
+      weather: dark and still
+      wren.outfit: *id001
+      wren.hair: very dark brown hair, almost black, cropped short and ragged at the nape, a little evened out, the blunt fringe; no cap
+    note: Asleep in the habit, the coif off for the night.
+  - at: 16/p57
+    set:
+      time: morning, the fifth day
+      weather: grey morning
+  - at: 16/p60
+    set:
+      time: the sixth day
+      weather: warm late summer
+      wren.outfit: *id002
+      wren.hair: very dark brown hair, almost black, cropped short, hidden completely under the white linen coif; only the edge of the dark fringe shows at her forehead
+      sister_agnet.holding: syrup_cup
+  - at: 16/p62
+    set:
+      sister_agnet.holding: ''
+      wren.holding: syrup_cup
+  - at: 16/p64
+    set:
+      time: the eleventh day, midday
+      weather: bright and warm
+      wren.holding: ''
+      brother_odo.holding: ''
+  - at: 16/p65
+    set:
+      wren.holding: wash_basin
+  - at: 16/p70
+    set:
+      brother_odo.holding: lint_and_oil
+  - at: 16/p71
+    set:
+      time: night, the sixteenth night
+      weather: dark, no moon, still
+      wren.holding: ''
+      brother_odo.holding: ''
+      wren.outfit: *id001
+      wren.hair: very dark brown hair, almost black, cropped short and ragged at the nape, a little evened out, the blunt fringe; no cap
+  - at: 16/p74
+    set:
+      wren.outfit:
+        base: 'the habit of a Dawn Sisters'' novice: an ankle-length loose gown of undyed mid-grey wool with long plain sleeves and a high round neck, a plain grey wool cord tied at the waist, black wool
+          stockings and NO shoes; nothing on her head; no veil, no jewellery'
+        back: plain back of the grey novice's habit, the cord knotted at the waist, black stockinged feet
+    note: '"I got up and went out in my stockings."'
+  - at: 16/p75
+    set:
+      mother_hild.holding: hospice_lamp
+  - at: 16/p78
+    set:
+      mother_hild.holding: dawnmilk_jar
+      red_lantern_man.holding: ''
+  - at: 16/p79
+    set:
+      mother_hild.holding: silver_coins
+  - at: 16/p82
+    set:
+      mother_hild.holding: hospice_lamp
+  - at: 16/p95
+    set:
+      mother_hild.holding: ''
+  - at: 16/p97
+    set:
+      time: the grey before dawn
+      weather: cold and still, mist on the stream

@@ -332,8 +332,26 @@ breaks her rule, and Rook steps between them. It's played out in the real world,
   the love of battle and take the fire. He never imagined a girl, and he never meant anyone to eat hearts.
 - **Three forces collided on the Sun Altar.** The Church's rite erased Cassian Vale from the world. But
   Vharoth's shard is fire, and you can't burn out fire with fire: the pyre fed it. The thread pulled
-  anyway, and with no Cassian left to return to, it reached for the nearest life about to begin: a baby
-  being born at Ashgrove. (Pure chance, which is lonelier, and it means her family is truly hers.)
+  anyway, and with no Cassian left to return to, it took the nearest life just beginning (the rule is
+  below). Not fate and not a hidden tie, which is lonelier, and it means her family is truly hers.
+- **Where the thread lands (Bennet, 2026-11-15).** The thread always throws a regressor back to the
+  **year of their Kindling**, the year their mana first wakes (every child is tested the year they turn
+  six). An ordinary regressor wakes in their own six-year-old body. Hesk, arc 6: "Every time, I woke at
+  the stone." For Cassian it aimed at Ember Cross in the year he would have been six, and found no one
+  there. So it took the nearest life just beginning: Ashgrove, **a day's ride away**. That is why Wren
+  is born in the year Cassian "should have been six" (ch 3), and why she grows up next door to the life
+  she lost. Nobody chose it; Hesk is the one who says so.
+- **Rebirth, not possession (Bennet, 2026-11-15).** The Ashgrove baby was going to be **stillborn**. A
+  hard birth: the midwife working on a silent child (ch 2), Isolde told there would be no more children
+  (ch 4, ch 7) and a month in bed (ch 3). No soul was ever in that body, and nobody was pushed out: the
+  first breath was Cassian's. Wren is Cassian's soul, with his memories, in a life that is wholly new
+  and wholly hers, and over arc 1 she becomes Wren ("I was," arc 10). Never on the page as lore. The
+  reader has the silent room in ch 2. Isolde and the midwife may remember the girl who didn't breathe
+  at first. Wren never learns more than that, and doesn't need to.
+- **Wren's wrong theory.** Until arc 6 she believes Vharoth chose this ("Not yet, little king") and
+  that the girl, the house and the timing are his game. One quiet arc 1 beat should show her asking
+  "why here?" and settling on that answer, so the reader knows it's a question the story is holding.
+  Hesk corrects her in arc 6: nobody chose it.
 - **Why no one has done what Wren is doing:**
   1. **She's the only regressor ever born with the shard.** Her body grew around it, so she can take
      hearts willingly. Every earlier regressor went back into a grown body with a shard forced into it.

@@ -94,6 +94,11 @@ keeps that face on to be a blade of revenge: calm, precise, unreadable.
 - **It stays dormant** through Cassian's last days: the feast, the betrayal, the pyre. It wakes only
   when he dies. That's the regression power: it carries his soul back and puts him into a newborn.
   The price is that Cassian Vale is erased from the world.
+- **Rebirth, not possession.** The newborn was going to be stillborn, so no one was displaced: Cassian's
+  soul is what made her breathe. He is born again as Wren, not hiding inside her. **Narration owns the body:** "I cried", "my channels", never "it slept" or "this body" as a thing apart from her. Contrasting with the old body is fine ("I'd never done it in this body"). The thread aimed for
+  Cassian at six, the year of his Kindling, at Ember Cross. He wasn't there, so it took the nearest life
+  just beginning, at Ashgrove, a day's ride away. The full rule is in `power-and-seal.md` ("Where the
+  thread lands").
 - **In Wren** the shard sits at the heart of her mana core and lets her **devour dragon hearts.** A
   drake's heart gives a surge of power. An elder's heart gives that dragon's dominion.
 - **The cost:** no heart scars her or changes who she is. Using a heart's power shows on her for a

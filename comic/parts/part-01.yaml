@@ -115,7 +115,7 @@ panels:
     action: a wave of heat rolls down the slope from the caldera; the falling ash ignites into a swirl of sparks around the two small figures
     lighting: a sudden flare of orange light from the rim
     text:
-      - {type: sfx, text: "RRRMMMM", pos: top, angle: -4}
+      - {type: sfx, text: "RRRMMMM", angle: -4, at: [0.695, 0.621]}
       - {type: narration, text: "He was awake. He was waiting.", pos: bottom-left}
   - id: p12
     frame: full
