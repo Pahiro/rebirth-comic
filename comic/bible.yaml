@@ -10,6 +10,7 @@ handoff_folder: Rebirth Comic
 site:
   url: https://rebirth.vdgryp.co.za   # absolute links for link previews
   hero: 01-p23                      # panel behind the title
+  deploy: root@192.168.1.219:/var/www/rebirth   # publish.py target; the editor's Publish button uses it
   epigraph: Not yet, little king.
   prose: all                        # the prose section at /read/: all of source/ch-NN.md, or a list like [1, 2]
   arcs:                             # groups the parts and the prose chapters on the site (story/outline-arcN.md)

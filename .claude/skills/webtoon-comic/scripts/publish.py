@@ -14,7 +14,9 @@ writes DIR (default COMIC/site/):
   part-NN/NN.jpg      the slices
 The site is plain static files, so any web server can host it. Parts without slices are listed as
 "coming soon". Pages carry noindex, so search engines leave a family site alone. The reader
-remembers each visitor's place (localStorage) and the title page offers to continue from it.
+remembers each visitor's place (localStorage) and the title page offers to continue from it. An arc
+that is fully out and that the visitor has read to the end of every part (or chapter) folds shut on the
+contents pages, behind a "Show parts" toggle; opening one is remembered.
 
 Optional settings, all with fallbacks:
   bible.yaml   site: {hero: 01-p23, tagline: "...", epigraph: "...", blurb: "..."}   hero = panel behind the title
@@ -110,6 +112,12 @@ img{display:block;max-width:100%}
   text-transform:uppercase;margin-bottom:8px}
 .arc-head h2{font:400 clamp(30px,7vw,42px)/1.05 var(--display);margin:0;color:var(--bone)}
 .arc-head .meta{display:block;margin-top:8px;color:var(--ash);font-size:15px}
+.arc-items{display:contents}
+.arc.shut .arc-items{display:none}
+.arc-head .read{color:var(--ember)}
+.arc-toggle{justify-self:start;margin-top:12px;padding:7px 14px;border:0;border-radius:999px;background:none;
+  font:400 15px/1 var(--text);color:#cfc7b8;box-shadow:inset 0 0 0 1px var(--line);cursor:pointer}
+.arc-toggle:hover,.arc-toggle:focus-visible{background:var(--char);color:var(--bone)}
 .end .arc-done{font:400 15px/1 var(--text);font-style:normal;color:var(--ember);letter-spacing:.06em;
   text-transform:uppercase;margin:0 0 10px}
 footer{max-width:760px;margin:0 auto;padding:10px 20px 48px;color:var(--ash);font-size:14px}
@@ -183,6 +191,25 @@ INDEX_JS = r"""
   if(!nx)return;a.href='/part-'+nx+'/';a.innerHTML='Start '+parts[nx];return}
  a.href='/part-'+s.part+'/';a.innerHTML='Continue '+parts[s.part]+' <small>'+Math.round(s.f*100)+'% read</small>';
  const b=document.createElement('a');b.className='go';b.href='#parts';b.textContent='All parts';a.after(b)}catch(e){}})();
+"""
+
+
+ARCS_JS = r"""
+(()=>{const done=k=>{try{const s=JSON.parse(localStorage.getItem('pos:'+k)||'null');return!!s&&s.f>0.97}catch(e){return false}};
+ const mem=id=>'arc-open:'+location.pathname+id;
+ document.querySelectorAll('.arc[data-keys]').forEach(sec=>{
+  const keys=JSON.parse(sec.dataset.keys);
+  if(!sec.dataset.full||!keys.length||!keys.every(done))return;
+  const head=sec.querySelector('.arc-head'),meta=head.querySelector('.meta'),b=document.createElement('button');
+  b.type='button';b.className='arc-toggle';b.setAttribute('aria-controls',sec.id+'-items');
+  meta.insertAdjacentHTML('beforeend',' · <span class=read>read</span>');head.appendChild(b);
+  const set=(open,keep)=>{sec.classList.toggle('shut',!open);b.setAttribute('aria-expanded',open);
+   b.textContent=(open?'Hide ':'Show ')+sec.dataset.unit;
+   if(keep)try{open?localStorage.setItem(mem(sec.id),'1'):localStorage.removeItem(mem(sec.id))}catch(e){}};
+  let open=false;try{open=localStorage.getItem(mem(sec.id))==='1'}catch(e){}
+  set(open||location.hash==='#'+sec.id);
+  b.onclick=()=>set(sec.classList.contains('shut'),true);
+  addEventListener('hashchange',()=>{if(location.hash==='#'+sec.id)set(true)});});})();
 """
 
 
@@ -286,6 +313,7 @@ def main():
     (site / "style.css").write_text(CSS, encoding="utf-8")
     (site / "reader.js").write_text(READER_JS, encoding="utf-8")
     (site / "index.js").write_text(INDEX_JS, encoding="utf-8")
+    (site / "arcs.js").write_text(ARCS_JS, encoding="utf-8")
     stamp = int(time.time())
     wanted = {int(x) for x in a.parts.split(",")} if a.parts else None
 
@@ -330,6 +358,15 @@ def main():
                 f"{count} of {size} {unit}s {done_word}" if count else f"Coming soon")
         return (f"<header class=arc-head><span class=n>Arc {x['n']}</span><h2>{html.escape(x['title'])}</h2>"
                 f"<span class=meta>{meta}</span></header>")
+
+    def arc_section(x, head, inner, keys, unit, cls="arc"):
+        """An arc's block. Once every item in a finished arc has been read, arcs.js folds it shut."""
+        sid = f"arc-{x['n'] if x else 'more'}"
+        data = ""
+        if x:
+            full = " data-full=1" if len(keys) >= arc_size(x) else ""
+            data = f" data-keys='{html.escape(json.dumps(keys))}' data-unit={unit}{full}"
+        return f"<section class='{cls}' id={sid}{data}>{head}<div class=arc-items id={sid}-items>{inner}</div></section>"
 
     def arc_end(cur_arc, nxt_arc, unit, n):
         """The 'End of ...' line, naming the arc when this is its last item."""
@@ -436,10 +473,12 @@ def main():
         body = (f"<header class=bar><a href='/'>{html.escape(title)}</a><span>The story in prose</span></header>"
                 f"<section class=prose-index><span class=kicker>The story in prose</span>"
                 f"<h1>{html.escape(title)}</h1><p class=len>{len(chapters)} chapters, {words:,} words</p>"
-                + "".join(f"<section class='arc chapters' id=arc-{x['n'] if x else 'more'}>"
-                          + arc_head(x, len(cs), "chapter", "written") + "".join(chapter_link(c) for c in cs)
-                          + "</section>" for x, cs in grouped(chapters, lambda c: arc_of_ch(c["n"]))) +
-                f"<p class=back><a href='/'>Back to the comic</a></p></section>")
+                + "".join(arc_section(x, arc_head(x, len(cs), "chapter", "written"),
+                                      "".join(chapter_link(c) for c in cs), [f"ch-{c['n']:02d}" for c in cs],
+                                      "chapters", "arc chapters")
+                          for x, cs in grouped(chapters, lambda c: arc_of_ch(c["n"]))) +
+                f"<p class=back><a href='/'>Back to the comic</a></p></section>"
+                f"<script src='/arcs.js?v={stamp}'></script>")
         (site / "read" / "index.html").write_text(
             page(f"The story in prose · {title}", body, "reader", "",
                  og_meta(cfg, f"{title}: the story in prose", cfg.get("blurb"), "/img/hero.jpg", "/read/")),
@@ -476,12 +515,12 @@ def main():
         if x is None and not arcs:
             cards.append(inner)
         else:
-            head = arc_head(x, len([p for p in ps if p["slices"]]), "part", "drawn")
-            cards.append(f"<section class=arc id=arc-{x['n'] if x else 'more'}>{head}{inner}</section>")
+            drawn = [f"{p['n']:02d}" for p in ps if p["slices"]]
+            cards.append(arc_section(x, arc_head(x, len(drawn), "part", "drawn"), inner, drawn, "parts"))
     names = json.dumps({f"{p['n']:02d}": f"Part {p['n']}" for p in ready})
     body = (f"<section class=hero>{hero_img}<div class=hero-in><h1>{h1}</h1>{tag}{epi}{blurb}{start}{prose_link}</div></section>"
             f"<section class=parts id=parts>{'' if arcs else '<h2>Parts</h2>'}{''.join(cards)}</section>" +
-            f"<footer>Updated {time.strftime('%-d %B %Y')}</footer><script src='/index.js?v={stamp}'></script>")
+            f"<footer>Updated {time.strftime('%-d %B %Y')}</footer><script src='/index.js?v={stamp}'></script><script src='/arcs.js?v={stamp}'></script>")
     (site / "index.html").write_text(page(title, body, "", f"data-parts='{html.escape(names)}'",
                                           og_meta(cfg, title, cfg.get("blurb"), "/img/hero.jpg", "/")), encoding="utf-8")
     print(f"built {site}: {len(ready)} part(s) ready of {len(parts)}, {len(chapters)} prose chapter(s)")

@@ -1,5 +1,5 @@
 {
- "next": 2042,
+ "next": 2044,
  "requests": {
   "r-0001": {
    "kind": "sheet",
@@ -14589,7 +14589,6 @@
    "target": "panels/14-p23.png",
    "state": "received",
    "file": "r-1988_p23.png",
-   "fresh": true,
    "bytes": 3392160
   },
   "r-1989": {
@@ -14598,7 +14597,6 @@
    "target": "panels/14-p25.png",
    "state": "received",
    "file": "r-1989_p25.png",
-   "fresh": true,
    "bytes": 3191610
   },
   "r-1990": {
@@ -14607,7 +14605,6 @@
    "target": "panels/13-p32.png",
    "state": "received",
    "file": "r-1990_p32.png",
-   "fresh": true,
    "bytes": 2861326
   },
   "r-1991": {
@@ -14616,7 +14613,6 @@
    "target": "panels/13-p31.png",
    "state": "received",
    "file": "r-1991_p31.png",
-   "fresh": true,
    "bytes": 2549963
   },
   "r-1992": {
@@ -14625,7 +14621,6 @@
    "target": "panels/13-p33.png",
    "state": "received",
    "file": "r-1992_p33.png",
-   "fresh": true,
    "bytes": 3223901
   },
   "r-1993": {
@@ -14634,7 +14629,6 @@
    "target": "panels/13-p34.png",
    "state": "received",
    "file": "r-1993_p34.png",
-   "fresh": true,
    "bytes": 3258390
   },
   "r-1994": {
@@ -14643,7 +14637,6 @@
    "target": "panels/13-p37.png",
    "state": "received",
    "file": "r-1994_p37.png",
-   "fresh": true,
    "bytes": 3345937
   },
   "r-1995": {
@@ -14652,7 +14645,6 @@
    "target": "panels/13-p38.png",
    "state": "received",
    "file": "r-1995_p38.png",
-   "fresh": true,
    "bytes": 3104013
   },
   "r-1996": {
@@ -14661,7 +14653,6 @@
    "target": "panels/13-p40.png",
    "state": "received",
    "file": "r-1996_p40.png",
-   "fresh": true,
    "bytes": 2928526
   },
   "r-1997": {
@@ -14670,7 +14661,6 @@
    "target": "panels/13-p43.png",
    "state": "received",
    "file": "r-1997_p43.png",
-   "fresh": true,
    "bytes": 3356495
   },
   "r-1998": {
@@ -14683,7 +14673,9 @@
    "kind": "panel",
    "key": "p52",
    "target": "panels/13-p52.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-1999_p52.png",
+   "bytes": 3047932
   },
   "r-2000": {
    "kind": "panel",
@@ -14695,247 +14687,345 @@
    "kind": "panel",
    "key": "p32",
    "target": "panels/13-p32.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2001_p32.png",
+   "bytes": 2831183
   },
   "r-2002": {
    "kind": "panel",
    "key": "p67",
    "target": "panels/13-p67.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2002_p67.png",
+   "bytes": 2875858
   },
   "r-2003": {
    "kind": "panel",
    "key": "p68",
    "target": "panels/13-p68.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2003_p68.png",
+   "bytes": 2474140
   },
   "r-2004": {
    "kind": "panel",
    "key": "p69",
    "target": "panels/13-p69.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2004_p69.png",
+   "bytes": 2730457
   },
   "r-2005": {
    "kind": "panel",
    "key": "p79",
    "target": "panels/13-p79.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2005_p79.png",
+   "bytes": 2460517
   },
   "r-2006": {
    "kind": "panel",
    "key": "p83",
    "target": "panels/13-p83.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2006_p83.png",
+   "bytes": 3169381
   },
   "r-2007": {
    "kind": "panel",
    "key": "p88",
    "target": "panels/13-p88.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2007_p88.png",
+   "bytes": 2529662
   },
   "r-2008": {
    "kind": "panel",
    "key": "p90",
    "target": "panels/13-p90.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2008_p90.png",
+   "bytes": 2897405
   },
   "r-2009": {
    "kind": "panel",
    "key": "p92",
    "target": "panels/13-p92.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2009_p92.png",
+   "bytes": 2868162
   },
   "r-2010": {
    "kind": "panel",
    "key": "p93",
    "target": "panels/13-p93.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2010_p93.png",
+   "bytes": 3148147
   },
   "r-2011": {
    "kind": "panel",
    "key": "p50",
    "target": "panels/13-p50.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2011_p50.png",
+   "bytes": 3131683
   },
   "r-2012": {
    "kind": "panel",
    "key": "p56",
    "target": "panels/13-p56.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2012_p56.png",
+   "bytes": 3306037
   },
   "r-2013": {
    "kind": "panel",
    "key": "p58",
    "target": "panels/13-p58.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2013_p58.png",
+   "bytes": 2684996
   },
   "r-2014": {
    "kind": "panel",
    "key": "p21",
    "target": "panels/14-p21.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2014_p21.png",
+   "bytes": 3681863
   },
   "r-2015": {
    "kind": "panel",
    "key": "p22",
    "target": "panels/14-p22.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2015_p22.png",
+   "bytes": 3395933
   },
   "r-2016": {
    "kind": "panel",
    "key": "p26",
    "target": "panels/14-p26.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2016_p26.png",
+   "bytes": 3611042
   },
   "r-2017": {
    "kind": "panel",
    "key": "p40",
    "target": "panels/13-p40.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2017_p40.png",
+   "bytes": 2751794
   },
   "r-2018": {
    "kind": "sheet",
    "key": "loc:manor_front",
    "target": "refsheets/loc-manor_front-v2.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2018_loc-manor_front-v2.png",
+   "bytes": 3458936
   },
   "r-2019": {
    "kind": "panel",
    "key": "p39",
    "target": "panels/13-p39.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2019_13-p39.png",
+   "bytes": 2938555
   },
   "r-2020": {
    "kind": "panel",
    "key": "p41",
    "target": "panels/13-p41.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2020_13-p41.png",
+   "bytes": 2859895
   },
   "r-2021": {
    "kind": "panel",
    "key": "p42",
    "target": "panels/13-p42.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2021_13-p42.png",
+   "bytes": 3242712
   },
   "r-2022": {
    "kind": "panel",
    "key": "p59",
    "target": "panels/13-p59.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2022_13-p59.png",
+   "bytes": 3191738
   },
   "r-2023": {
    "kind": "panel",
    "key": "p38",
    "target": "panels/13-p38.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2023_13-p38.png",
+   "bytes": 3345598
   },
   "r-2024": {
    "kind": "panel",
    "key": "p44",
    "target": "panels/13-p44.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2024_13-p44.png",
+   "bytes": 3155266
   },
   "r-2025": {
    "kind": "panel",
    "key": "p55",
    "target": "panels/13-p55.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2025_13-p55.png",
+   "bytes": 2900893
   },
   "r-2026": {
    "kind": "panel",
    "key": "p43",
    "target": "panels/13-p43.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2026_13-p43.png",
+   "bytes": 3220182
   },
   "r-2027": {
    "kind": "sheet",
    "key": "loc:chapel_ground",
    "target": "refsheets/loc-chapel_ground-v2.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2027_loc-chapel_ground-v2.png",
+   "bytes": 3497078
   },
   "r-2028": {
    "kind": "sheet",
    "key": "loc:practice_yard",
    "target": "refsheets/loc-practice_yard-v2.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2028_loc-practice_yard-v2.png",
+   "bytes": 3474003
   },
   "r-2029": {
    "kind": "panel",
    "key": "p38",
    "target": "panels/14-p38.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2029_14-p38.png",
+   "bytes": 3583609
   },
   "r-2030": {
    "kind": "panel",
    "key": "p39",
    "target": "panels/14-p39.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2030_14-p39.png",
+   "bytes": 3711748
   },
   "r-2031": {
    "kind": "panel",
    "key": "p40",
    "target": "panels/14-p40.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2031_14-p40.png",
+   "bytes": 3715481
   },
   "r-2032": {
    "kind": "panel",
    "key": "p42",
    "target": "panels/14-p42.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2032_14-p42.png",
+   "bytes": 3122086
   },
   "r-2033": {
    "kind": "panel",
    "key": "p43",
    "target": "panels/14-p43.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2033_14-p43.png",
+   "bytes": 3738461
   },
   "r-2034": {
    "kind": "panel",
    "key": "p44",
    "target": "panels/14-p44.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2034_14-p44.png",
+   "bytes": 3510169
   },
   "r-2035": {
    "kind": "panel",
    "key": "p46",
    "target": "panels/14-p46.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2035_14-p46.png",
+   "bytes": 3170928
   },
   "r-2036": {
    "kind": "panel",
    "key": "p47",
    "target": "panels/14-p47.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2036_14-p47.png",
+   "bytes": 3211007
   },
   "r-2037": {
    "kind": "panel",
    "key": "p48",
    "target": "panels/14-p48.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2037_14-p48.png",
+   "bytes": 2811409
   },
   "r-2038": {
    "kind": "panel",
    "key": "p49",
    "target": "panels/14-p49.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2038_14-p49.png",
+   "bytes": 3482191
   },
   "r-2039": {
    "kind": "panel",
    "key": "p50",
    "target": "panels/14-p50.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2039_14-p50.png",
+   "bytes": 3588473
   },
   "r-2040": {
    "kind": "panel",
    "key": "p51",
    "target": "panels/14-p51.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2040_14-p51.png",
+   "bytes": 2852231
   },
   "r-2041": {
    "kind": "panel",
    "key": "p52",
    "target": "panels/14-p52.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2041_14-p52.png",
+   "bytes": 3562369
+  },
+  "r-2042": {
+   "kind": "panel",
+   "key": "p86",
+   "target": "panels/06-p86.png",
+   "state": "received",
+   "file": "r-2042_p86.png",
+   "bytes": 2747664
+  },
+  "r-2043": {
+   "kind": "panel",
+   "key": "p87",
+   "target": "panels/06-p87.png",
+   "state": "received",
+   "file": "r-2043_p87.png",
+   "bytes": 2613720
   }
  }
 }

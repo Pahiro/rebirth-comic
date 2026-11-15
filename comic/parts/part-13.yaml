@@ -705,7 +705,7 @@ panels:
     action: the drake lies dead on the cobbles; the old knight stands bent with his hands on his knees and the girl stands beside him, both breathing hard
     lighting: lanterns, orange sky
     text:
-      - {type: narration, text: "It was the first time in eight years we'd ever fought anything side by side. It had been very easy.", at: [0.595, -0.069]}
+      - {type: narration, text: "It was the first time in eight years we'd ever fought anything side by side. It had been very easy.", at: [0.537, 0.013]}
     focus: [0.5, 0]
     ratio: 0.6
     tilt: 0
@@ -778,7 +778,7 @@ panels:
     action: the baron at the gate shouts for the old knight
     lighting: orange glow
     text:
-      - {type: shout, speaker: lord_edric, text: "Master Rusk!", at: [0.496, 0.633], to: [0.505, 0.196]}
+      - {type: shout, speaker: lord_edric, text: "Master Rusk!", at: [0.733, 0.652], to: [0.505, 0.196]}
     focus: [0.5, 0]
     extras: farm men with pitchforks lined along the two carts behind him
     blocking: Edric in front, a few strides inside the gate, turned back toward us shouting; behind him the two farm carts dragged across inside the shut gates and the farm men with pitchforks lined along them, looking out; the orange sky beyond the wall
@@ -804,7 +804,7 @@ panels:
     action: the old knight turns to the girl and tells her plainly
     lighting: orange glow and lantern
     text:
-      - {type: speech, speaker: rusk, text: "Go down to your mother. Go on. I'll hold the gate.", to: [0.516, 0.126]}
+      - {type: speech, speaker: rusk, text: "Go down to your mother. Go on. I'll hold the gate.", to: [0.516, 0.126], at: [0.257, 0.01]}
   - id: p53
     frame: inset
     location: manor_gate
@@ -1032,7 +1032,7 @@ panels:
     action: riding flat out, the girl forces the next stage; ember light tears along her arms and blood comes to her mouth; the ash round her blows away in a ring
     lighting: lit from below by the ember light along her arms and face, her eyes glowing, everything else dark
     text:
-      - {type: narration, text: "So I did the thing I'd promised myself I'd never do again, in either life. I pushed.", at: [0.304, 0.034]}
+      - {type: narration, text: "So I did the thing I'd promised myself I'd never do again, in either life. I pushed.", at: [0.647, 0.025], wrap: 0.53}
   - id: p68
     frame: inset
     location: country_road
@@ -1531,7 +1531,7 @@ panels:
     action: the captain comes and stands beside the lad with his arm strapped up and looks at the river for a while, not asking anything
     lighting: grey dawn
     text:
-      - {type: narration, text: "He didn't ask me anything. He never did, the first time either. He waited for you to tell him.", at: [0.31, 0.556]}
+      - {type: narration, text: "He didn't ask me anything. He never did, the first time either. He waited for you to tell him.", at: [0.332, 0.804]}
     blocking: 'on the bridge roadway: Wren sitting sideways on the low east parapet; Gage standing on the cobbles beside her, his good hand resting on the parapet, both looking out over the river; beyond the parapet the wide dark river and the grey dawn; seen from the roadway, a little behind them'
   - id: p94
     frame: full

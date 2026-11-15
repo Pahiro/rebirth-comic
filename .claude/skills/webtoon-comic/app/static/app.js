@@ -49,13 +49,14 @@ async function boot() {
     S.cur = null; await load(); };
   $$('nav button').forEach(b => b.onclick = () => showTab(b.dataset.tab));
   $('#pull').onclick = async () => trackJob(await api('/api/pull', { part: S.part }));
+  $('#publish').onclick = async () => trackJob(await api('/api/publish', {}));
   $('#save').onclick = save;
   $('#auto-place').onclick = () => {
     for (const t of items()) if (['speech', 'shout', 'whisper', 'song', 'thought', 'narration'].includes(t.type)
         && !String(t.pos || '').match(/^(above|below)/)) { delete t.at; t.pos = 'auto'; }
     afterEdit();
   };
-  $('#clear-view').onclick = () => { S.clearView = !S.clearView; $('#clear-view').classList.toggle('primary', S.clearView); scheduleRender(0); };
+  $('#clear-view').onclick = () => { S.clearView = !S.clearView; $('#clear-view').classList.toggle('primary', S.clearView); $('#stage').classList.toggle('clearing', S.clearView); scheduleRender(0); };
   $('#clear-reset').onclick = () => { delete S.edit.clear; afterEdit(); };
   stageBoxDraw();
   $('#revert').onclick = () => { if (S.opened) { S.edit = clone(S.opened); selectOnly(null); afterEdit(); } };

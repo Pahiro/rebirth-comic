@@ -172,3 +172,25 @@ button.small { font-size: 11px; padding: 2px 8px; }
 .del-row img, .del-row .noimg { width: 72px; height: 72px; object-fit: cover; border-radius: 4px; flex: none; background: var(--panel-2); }
 .del-row .meta { flex: 1; min-width: 0; font-size: 12px; }
 .del-row .meta .sub { color: var(--muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+/* touch: a drag on a balloon, tail or grip must not scroll the page */
+.h-item, .h-tail, .h-grip { touch-action: none; }
+#stage.clearing { touch-action: none; }   /* keep-clear boxes are drawn by dragging on the art */
+
+/* phones: stack the desktop columns and grow the touch targets */
+@media (max-width: 760px) {
+  header { flex-wrap: wrap; gap: 6px 10px; padding: 8px 10px; }
+  nav { order: 3; width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  nav button { padding: 8px 12px; white-space: nowrap; }
+  .actions { margin-left: auto; }
+  .actions button, .stage-bar button, .btns button { padding: 8px 12px; }
+  button.small, .ver button { padding: 4px 8px; }
+  .tab.on { flex-direction: column; overflow-y: auto; }
+  #panel-side { width: 100%; max-height: 32vh; border-right: 0; border-bottom: 1px solid var(--line); }
+  #stage-wrap { flex: none; overflow: visible; padding: 10px; }
+  .stage-bar { position: static; flex-wrap: wrap; gap: 6px; }
+  #inspector { width: 100%; border-left: 0; border-top: 1px solid var(--line); padding: 8px 10px 40px; }
+  #tab-requests .cols { grid-template-columns: 1fr; gap: 18px; }
+  .preview-body { flex-direction: column; overflow-y: visible; }
+  .phone { width: 100%; max-width: 400px; margin: 0 auto; height: 70vh; }
+}

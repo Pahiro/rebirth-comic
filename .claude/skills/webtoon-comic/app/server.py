@@ -12,6 +12,7 @@ import argparse
 import base64
 import io
 import json
+import os
 import queue
 import re
 import shutil
@@ -386,9 +387,9 @@ def worker():
         job["finished"] = time.time()
 
 
-def enqueue(title, args):
+def enqueue(title, args, script="handoff.py"):
     job = {"id": len(JOBS) + 1, "title": title, "state": "queued", "log": "", "message": "",
-           "cmd": [sys.executable, str(SCRIPTS / "handoff.py"), str(COMIC), *map(str, args)]}
+           "cmd": [sys.executable, str(SCRIPTS / script), str(COMIC), *map(str, args)]}
     JOBS.append(job)
     JOBQ.put(job)
     return job
@@ -666,6 +667,17 @@ def pull():
     return jsonify(public(enqueue("Pull results from Drive", [int(request.get_json()["part"]), "pull"])))
 
 
+@app.post("/api/publish")
+def publish_site():
+    """Rebuild the reader site from the lettered parts and deploy it.
+    Target comes from site.deploy (or top-level deploy) in bible.yaml, or COMIC_DEPLOY_TARGET."""
+    b = cs.load(COMIC / "bible.yaml") or {}
+    target = os.environ.get("COMIC_DEPLOY_TARGET") or (b.get("site") or {}).get("deploy") or b.get("deploy")
+    args = ["--deploy", str(target)] if target else []
+    title = f"Publish site → {target}" if target else "Publish site (build only: no deploy target in bible.yaml)"
+    return jsonify(public(enqueue(title, args, script="publish.py")))
+
+
 @app.get("/api/jobs")
 def jobs():
     return jsonify([public(j) for j in JOBS])
@@ -698,11 +710,14 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("comic_dir", type=Path)
     ap.add_argument("--port", type=int, default=8780)
+    ap.add_argument("--host", default="127.0.0.1",
+                    help="bind address; 0.0.0.0 for LAN/tailnet access, or a Tailscale IP for tailnet-only")
     a = ap.parse_args()
     COMIC = a.comic_dir.expanduser().resolve()
     threading.Thread(target=worker, daemon=True).start()
-    print(f"Comic editor for {COMIC} on http://127.0.0.1:{a.port}")
-    app.run(host="127.0.0.1", port=a.port, threaded=True)
+    shown = "127.0.0.1" if a.host == "127.0.0.1" else a.host
+    print(f"Comic editor for {COMIC} on http://{shown}:{a.port}")
+    app.run(host=a.host, port=a.port, threaded=True)
 
 
 if __name__ == "__main__":

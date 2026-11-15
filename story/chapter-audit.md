@@ -55,14 +55,14 @@ late and in paper. The ch 29 exposition trim was applied the same day. Items 4�
    Sisters; the lady differential and the courts line go into narration or get cut. Bennet's call.
 3. **Where the novice pay goes** — and two other money questions — are in `wartime-logistics.md`
    under "Open questions". If the income thread should be visible, it costs one line in ch 16 or 18.
-4. **Jem Hatch's death (ch 18)** is only in Petch's report; on the page we see "the rusty halberd go
+4. *(Resolved, Bennet 2026-11-15: Jem carries the halberd. Ch 15 now reads "Jem Hatch, with the halberd", so ch 18's "I saw the rusty halberd go down" is his death on the page; the part scripts keep the halberd in his hands.)* **Jem Hatch's death (ch 18)** is only in Petch's report; on the page we see "the rusty halberd go
    down", which may or may not be him (ch 15 put a pitchfork in his hands at the gate). If his death
    should register, the part script can put the halberd in Jem's hands in the levy-arrival panel.
    No prose change needed.
 5. **Ch 29, "He'd never asked me anything, not in two years"** — Ash joined in early autumn year 1;
    it's now the start of spring year 3 (≈18 months). "Two campaigns" would be exact; "two years" is
    a defensible rounding. Cosmetic.
-6. **"The grey" does triple duty** in arc 2 (the mare, the novice gown, Hild's "find you a grey").
+6. *(Resolved, Bennet 2026-11-15: the gown is now "habit" in ch 16–28, as a noun — "find you a habit and a coif", "in my habit"; "the grey" is only ever the mare, and "grey gown" stays where grey is just its colour.)* **"The grey" does triple duty** in arc 2 (the mare, the novice gown, Hild's "find you a grey").
    Always clear in context in prose; the letterer should watch it in captions.
 
 ## A: chapter-by-chapter
@@ -157,7 +157,7 @@ Verdict and rules going forward (for arc 2 revisions and arc 3 writing):
 | Motif | Count | Verdict |
 |---|---|---|
 | "Are you coming back?" / "Yes." + the gate, the animals, the thorn tree | 7 chapters | **Keep all.** This is a ritual in the pacing-review sense, not a callback: repetition *is* the content, and ch 29 closing on it is the arc. |
-| Cold feet on shins | 13 mentions, 9 chapters | **Keep the ritual, trim the scene-enders.** It works where it marks something (stopped in ch 10, restarted the night before the barn; "Don't you dare burn me" in 28). It's wallpaper where it just closes a scene — ch 5 and ch 7 each carry one trimmable instance. Arc 1 trims mean touching published prose: list them for the next re-letter pass rather than editing now. |
+| Cold feet on shins | 13 mentions, 9 chapters | **Keep the ritual, trim the scene-enders.** It works where it marks something (stopped in ch 10, restarted the night before the barn; "Don't you dare burn me" in 28). **Trims applied 2026-11-13:** ch 5 ("beside Maribel"), ch 7 post-crying scene-ender, plus two never-asked tags (ch 6 "where the hearts went", ch 7 "She never asked where I went"); parts 6 and 7 updated and relettered — p40's caption removed (the sky line carries it), p01's caption now matches the new prose. |
 | The braiding / the black ribbon | arc-long | **Keep.** Fully ledgered, pays in 10/12/14 and again in arc 10. |
 | The shard as a dog | ~10 | **Watch.** The 25→26→27 run (pointing → fed → asleep) is the best writing the motif has done; the cost is that it appears in nearly every arc 2 chapter. In arc 3, use it only when its state *changes*. |
 | Edric's sums / bills / columns | ~12 | **Keep but vary** (it mostly does). The letter-then-in-person pair in 27/28 ("it will all come right when you're married") is deliberate and lands. |

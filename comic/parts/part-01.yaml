@@ -14,7 +14,7 @@ panels:
     action: the vast black caldera rises out of a burnt wasteland under a churning sky of ash clouds; the slope below it is a battlefield of the dead slowly being buried by falling ash; leave empty sky at the top of the frame
     lighting: dim orange glow from the slag rivers lighting the ash clouds from below
     text:
-      - {type: narration, text: "Ash had been falling for twelve years."}
+      - {type: narration, text: "Ash had been falling for twelve years.", at: [0.277, 0.055]}
   - id: p02
     frame: wide
     location: throat_slope

@@ -502,7 +502,6 @@ panels:
     lighting: night, the first grey of dawn in the sky
     text:
       - {type: speech, speaker: rusk, text: "Wind's going round to the east. We'll have a frost.", at: [0.592, 0.323], to: [0.618, 0.215]}
-      - {type: narration, text: "He never asked where the hearts went."}
   - id: p41
     frame: full
     scene_break: true
@@ -1050,29 +1049,21 @@ panels:
     text:
       - {type: speech, speaker: quill, text: "Come back any time, little miss.", to: [0.652, 0.107]}
   - id: p87
-    frame: wide
+    frame: tall
     location: manor_kitchen
-    characters:
-      - nib
-      - wren
-    pose:
-      nib: standing on the outside step of the kitchen door, holding up a tiny folded scrap of paper
-      wren: inside the doorway, back to the camera, reaching out a hand for the paper, a heel of bread in her other hand
-    facing:
-      wren: back
+    characters: [nib, wren]
+    pose: {nib: 'standing on the outside step of the kitchen door, holding up a tiny folded scrap of paper', wren: 'inside the doorway, back to the camera, reaching out a hand for the paper, a heel of bread in her other hand'}
+    facing: {wren: back}
     blocking: the camera is inside the kitchen looking out through the low arched back door; the small boy stands on the step outside on the right; the little girl stands just inside the doorway on the left, her back to the camera
     shot: medium shot through the open back door from inside the kitchen
     action: through the open low arched back door of the manor kitchen, a skinny ginger-haired boy of about seven on the step outside holds up a scrap of paper folded very small; a little girl inside the doorway, seen from behind, reaches out to take it and holds out a heel of bread to him
     lighting: cold early-morning light from the yard outside, the kitchen dim behind the camera
     text:
-      - type: narration
-        text: Between market days, if there was something that wouldn't keep,
-      - type: narration
-        text: a small boy would turn up at the kitchen door at Ashgrove with a scrap of paper folded very small.
-      - type: narration
-        text: He never came to the front. He never once got a message wrong.
-      - type: narration
-        text: I came back every month for two years. He cheated me every time, a little, and I let him, a little.
+      - {type: narration, text: "Between market days, if there was something that wouldn't keep,"}
+      - {type: narration, text: "a small boy would turn up at the kitchen door at Ashgrove with a scrap of paper folded very small."}
+      - {type: narration, text: "He never came to the front. He never once got a message wrong.", at: [0.51, 0.546]}
+      - {type: narration, text: "I came back every month for two years. He cheated me every time, a little, and I let him, a little."}
+    focus: [0.6, 0.5]
   - id: p85
     frame: inset
     overlap: 0.15

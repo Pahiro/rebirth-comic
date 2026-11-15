@@ -115,7 +115,7 @@ everyone's position planned. So each action chapter gets, before its part script
     rebinding. Dagny turns her back, waits, and says it out loud at the fire the next night: "Ash is a
     girl, and if anybody's got something to say about it, they can say it to my axe." She's the first to
     say it and the first to decide she doesn't care. Gage already knew and said nothing.
-  - **At the hospice it's the other way round.** In novice grey she's unbound and the gown fits a young
+  - **At the hospice it's the other way round.** In the novice's grey habit she's unbound and the gown fits a young
     woman. In ch 24 Halden looks at her properly for the first time, as a man looks at a bride. It
     lands differently now.
   - **Sister Agnet** (ch 16) sees the linen strips among her things and says nothing, like the blood.
@@ -175,7 +175,7 @@ the window: "Come back."
 
 | # | Scene | What changes | What it adds | Lost if cut |
 |---|---|---|---|---|
-| 1 | **The levy.** A Crown rider reads the call at the gate; the yard full of farm men; Edric names Petch to lead them and says he'll stay to supply the army. The levy marches east (the rusty halberd) | The war comes to the house; Edric chooses paper over the field | Petch's men on the page, so the ford (ch 18) has faces; the burned country, a few weeks on | The Ashgrove dead at the ford are strangers |
+| 1 | **The levy.** A Crown rider reads the call at the gate; the yard full of farm men; Edric names Petch to lead them and says he'll stay to supply the army. The levy marches east (Jem Hatch at the back with the rusty halberd) | The war comes to the house; Edric chooses paper over the field | Petch's men on the page, so the ford (ch 18) has faces; the burned country, a few weeks on | The Ashgrove dead at the ford are strangers |
 | 2 | **Halden's letter**, therefore the problem: his own letter puts the wedding after the war, and asks that his bride be kept "safe and suitable" off a road full of soldiers. Edric can't afford either. Wren proposes the Dawn Sisters, citing the Dawnday call (planted in scene 1's road section: fed, clothed, paid; ladies asked for particularly): "I could be of use." The narration lays the columns; **Edric** does the sums out loud, to the steward: "There's the wage. Such as it is. And a mouth fewer on the stores till spring" (`wartime-logistics.md`, Bennet 2026-11-13). Maribel: "You'll shave your head" (the ch 8 echo); Wren corrects her: they don't shave, short for under the coif, "It's done." Isolde fights it with forms and loses | Wren gets her cover | The cover's logic on the page; the joke that's sad | No reason for the hospice |
 | 3 | **That night, Isolde comes to their room**, therefore: she asks Wren not to go and says the true thing, nearly lost you twice. Wren says she's going. Maribel says she'll go too; Isolde turns to her and can't speak; Maribel looks at her and says somebody has to stay. Isolde goes. In the dark Wren tells Maribel about the child at Cobb's Ford: "I don't want to know." / "You don't have to. Just go." | Isolde unmasks in private and loses; Maribel chooses to stay; Maribel gets the one secret | The arc's Maribel–Rook thread; the mother–eldest bond | The thread with no start; Isolde's turn missing |
 | 4 | **Leaving**, therefore: before dawn twelve days later, the cap, breeches and sword into the bottom of her box, and Captain. Edric at the door: "Take the grey." Maribel at the window: "Come back." Past the marsh, the ground hums (M2) | She goes; the arc's money plant laid | The hidden clothes paid; "Come back." | M2; the window |
@@ -345,7 +345,7 @@ Nobody knows anything else. Gage has known since autumn of year 1.
 
 ### 24. The Bride
 Halden visits the hospice to see his betrothed. Hild has a day's warning; Wren rides back through the
-night with drake blood under her nails and is on the ward in her novice grey when he walks in. He is
+night with drake blood under her nails and is on the ward in her novice's habit when he walks in. He is
 charming, devout for the Sisters, warm to her, and she knows what his dispatch left out at the ford. He
 mentions, kindly, that a mercenary company will have the honour of leading the attack on the Drover.
 She smiles and thanks him (the third curtsy or whichever form fits, unexplained).
@@ -420,7 +420,7 @@ what:** Gage has seen a kill nobody else saw and doesn't ask. Halden's dispatch 
 
 ### 28. Leave
 Midwinter, year 2, the first time home since she left (Maribel's "Come home at midwinter", ch 21). The
-hospice gives its novices leave; Wren comes home in novice grey, with the Drover's heart in her. It's the
+hospice gives its novices leave; Wren comes home in her novice's habit, with the Drover's heart in her. It's the
 first big surge since the bridge and she can barely hold it down: she sleeps badly, can't sit in silence,
 her hands shake, and when Maribel touches her there's a snap of heat. **The arc's one outburst (Bennet,
 2026-11-12: her power's volatility, at home, at Maribel).** Maribel notices, worries, won't let it go; Wren
@@ -434,7 +434,7 @@ waster on the rack; Mags. Petch's levy isn't home yet.
 
 | # | Scene | What changes | What it adds | Lost if cut |
 |---|---|---|---|---|
-| 1 | **Home.** Hob brings her up the drive in novice grey through the snow. The house: Isolde at the door without her mask, for a moment; Edric with Halden's letter (the champion asks after his devout bride) and the accounts; Mags with the cup; the empty practice yard and the waster on the rack | She's home, and can't rest in it | The whole house on the page | No home to come back to |
+| 1 | **Home.** Hob brings her up the drive in her novice's habit through the snow. The house: Isolde at the door without her mask, for a moment; Edric with Halden's letter (the champion asks after his devout bride) and the accounts; Mags with the cup; the empty practice yard and the waster on the rack | She's home, and can't rest in it | The whole house on the page | No home to come back to |
 | 2 | **Days of it**, therefore: she can't sleep, can't sit in silence, her hands shake at table; when Maribel touches her wrist there's a snap of heat. Maribel notices, worries, won't let it go | The pressure builds | Showing the burden | The outburst has no build |
 | 3 | **The outburst.** In the old nursery, Maribel pushes once more. Wren cuts her down in the captain's voice, cold and exact, words only, and leaves the room. No eyes | The arc's one outburst | The shard's hunger at home | Arc 2's outburst |
 | 4 | **The repair**, that night, in their old bed: Maribel's cold feet on her shins, Wren's bad apology, Maribel answering back, and staying | They're closer for it | The arc 1 ritual | — |
