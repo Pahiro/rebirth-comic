@@ -34,7 +34,6 @@ panels:
     lighting: night, cold starlight, silver on the water
     text:
       - {type: narration, text: 'By the middle of autumn I had two lives again, and I was good at both of them.'}
-      - {type: narration, text: 'Four days with the company, then a night ride down the beck,'}
   - id: p02
     frame: full
     location: hospice_ward
@@ -46,8 +45,8 @@ panels:
     action: in the ward the novice in her white coif holds a roll of paper across a small table; the old Mother signs it with her pen without looking up
     lighting: grey morning light from the high doors
     text:
-      - {type: narration, text: "and a morning on the wards in my habit with my coif tied under my chin, where everybody could see me."}
-      - {type: narration, text: "Mother Hild signed my rolls on Fridays without looking up. Sister Agnet gave me the worst jobs and never asked where I'd been.", at: [0.655, 0.92]}
+      - {type: narration, text: 'A morning on the wards, where everybody could see me.'}
+      - {type: narration, text: Mother Hild signed my rolls without looking up. Sister Agnet never asked where I'd been., at: [0.655, 0.92]}
   - id: p03
     frame: full
     location: novice_tent
@@ -59,9 +58,7 @@ panels:
     action: the novice sits on her cot reading a folded letter, her back turned to the other novices talking on their cots under the lamp
     lighting: warm lamplight in the tent
     text:
-      - {type: narration, text: "My letters went home under the hospice seal, and Maribel's came back the same way,"}
-      - {type: narration, text: "and I read them in the novices' tent with my back to the others", at: [0.673, 0.735]}
-      - {type: narration, text: "and answered them with the truth about the wards and nothing else."}
+      - {type: narration, text: 'I answered her with the truth about the wards, and nothing else.'}
   - id: p04
     frame: bleed
     location: fallow_mill
@@ -74,9 +71,7 @@ panels:
     lighting: grey morning light
     style_ref: panels/16-p01.png
     text:
-      - {type: narration, text: "Then a Brindle carter came up to Fallow with a sack of oats"}
-      - {type: narration, text: "and the news that the whole vanguard was moving down to the Corran,", at: [0.689, 0.794]}
-      - {type: narration, text: "and the company struck its tents and went too."}
+      - {type: narration, text: 'Then a carter''s news: the vanguard was moving down to the Corran.'}
   - id: p05
     frame: bleed
     scene_break: true
@@ -87,10 +82,7 @@ panels:
     lighting: hazy warm afternoon light, very still
     style_ref: panels/16-p01.png
     text:
-      - {type: narration, text: "Ketter's Ford is the last place the Corran can be crossed for twenty miles before it goes into the gorge."}
-      - {type: narration, text: "The road comes down to it through what was farmland, before the Ashfall: long black fields running down to the water,", at: [0.341, 0.158]}
-      - {type: narration, text: "and on our side a stand of alders, still green, where the ground was too wet to burn.", at: [0.66, 0.761]}
-      - {type: narration, text: "The ford itself is forty yards across, gravel under a slow brown current that comes up to a man's waist."}
+      - {type: narration, text: 'Ketter''s Ford, the last crossing of the Corran for twenty miles.'}
   - id: p06
     frame: bleed
     location: ketter_ford
@@ -100,9 +92,6 @@ panels:
     lighting: hazy warm light, heat shimmer over the far bank
     style_ref: panels/16-p01.png
     text:
-      - {type: narration, text: "On the far side the bank goes up steep, six feet of earth and roots, and above it there had been a willow brake,"}
-      - {type: narration, text: "a whole hillside of willows grown up round an old mill-race.", wrap: 0.321, at: [0.174, 0.313]}
-      - {type: narration, text: "It had burned. The willows were black stumps and tangled roots now, and the mill-race had fallen in, and the whole bank was holes.", at: [0.656, 0.82]}
       - {type: narration, text: "You couldn't see anything moving in it."}
     ratio: 1
   - id: p07
@@ -115,7 +104,7 @@ panels:
     action: the lad's face under the brim of the helm, very still, scenting the air
     lighting: warm hazy light
     text:
-      - {type: narration, text: "You could smell it, though. The air came across the river warm and still.", at: [0.331, 0.046]}
+      - {type: narration, text: 'You could smell it, though.', at: [0.331, 0.046]}
   - id: p08
     frame: full
     location: ketter_ford
@@ -130,8 +119,7 @@ panels:
     lighting: warm hazy light
     text:
       - {type: speech, speaker: gage, text: "How many?", to: [0.321, 0.118]}
-      - {type: narration, text: "He didn't look at me when he said it. He'd stopped looking at me when he asked things,", at: [0.692, 0.748]}
-      - {type: narration, text: "the way you stop looking at the dog when you want to know if someone's at the door."}
+      - {type: narration, text: He didn't look at me when he asked. You don't look at the dog when you want to know if someone's at the door., at: [0.692, 0.748]}
   - id: p09
     frame: inset
     location: ketter_ford
@@ -159,8 +147,6 @@ panels:
     shot: medium shot of the captain walking away along the bank
     action: the captain walks away along the near bank toward the alders, his cold pipe back in his teeth
     lighting: warm hazy light
-    text:
-      - {type: narration, text: 'He nodded, and put his pipe back in his teeth, and went to see about the tents.'}
   - id: p11
     frame: bleed
     location: ketter_ford
@@ -171,7 +157,7 @@ panels:
     action: 'the army fills the black fields down to the river: white-surcoated knights, tents going up, long columns still coming down the road; the river and the black far bank beyond'
     lighting: hazy afternoon light
     text:
-      - {type: narration, text: 'The army came down to the ford over two days, and filled the black fields on our side of the river.'}
+      - {type: narration, text: The army came down to the ford over two days.}
   - id: p12
     frame: wide
     location: ford_camp
@@ -181,9 +167,6 @@ panels:
     shot: wide shot of the knights' pavilions and horses
     action: knights in long white surcoats with the gold sunburst stand by white pavilions while squires lead their tall horses past
     lighting: hazy afternoon light
-    text:
-      - {type: narration, text: "The vanguard first:"}
-      - {type: narration, text: "Sir Halden's own knights, a hundred and fifty of them in white surcoats with the sunburst, and their squires and their horses,", at: [0.656, 1.052]}
   - id: p13
     frame: full
     location: ford_camp
@@ -192,10 +175,6 @@ panels:
     shot: medium shot of the Church's warrior-priests standing apart
     action: a dozen warrior-priests in white and gold stand apart from everyone in a quiet group; round the edges of the nearest one, who is frowning, there is a faint warm white-gold light, like a lamp behind a curtain
     lighting: hazy afternoon light; a faint warm white-gold glow at the edge of one man
-    text:
-      - {type: narration, text: "and a dozen of the Church's men in white and gold who stood a little apart from everyone and didn't eat with anybody."}
-      - {type: narration, text: "Radiants. You could see it when one of them was angry: a faint warm light round the edges, like a lamp behind a curtain.", at: [0.661, 0.818]}
-      - {type: narration, text: "Then the free companies, three of us. Then the levies, a long straggling tail of men in their own coats with whatever they'd brought.", at: [0.627, 0.964]}
   - id: p14
     frame: full
     location: ford_camp
@@ -205,7 +184,7 @@ panels:
     action: the lad rubs down a plain dark-bay mare on the horse line with a twist of straw, back turned to the road
     lighting: low gold evening light
     text:
-      - {type: narration, text: I was at the horse lines on the second evening when the Ashgrove levy came down the road.}
+      - {type: narration, text: On the second evening the Ashgrove levy came down the road.}
   - id: p15
     frame: wide
     location: ford_camp
@@ -216,8 +195,7 @@ panels:
     action: a column of farm men in their own coats walks down the road with spears and pitchforks; a thin wiry man in a long leather coat leads with a boar-spear; a halberd sticks up at the back
     lighting: low gold evening light, long shadows
     text:
-      - {type: narration, text: "I knew them before I could see their faces. The halberd at the back.", at: [0.359, -0.021]}
-      - {type: narration, text: "Petch in front, in his father's leather coat, with the boar-spear over his shoulder.", at: [0.68, 0.972]}
+      - {type: narration, text: I knew them before I could see their faces., at: [0.359, -0.021]}
   - id: p16
     frame: full
     location: ford_camp
@@ -228,8 +206,7 @@ panels:
     action: in the foreground the lad keeps on rubbing down the mare with her back to the road; behind, twenty yards off, the farm men walk past without looking
     lighting: low gold evening light
     text:
-      - {type: narration, text: "I turned my back and went on rubbing down the bay mare I'd been given from the company's string."}
-      - {type: narration, text: "I'd left the grey at Brindle. Petch had walked beside Master Rusk's grey for thirty years. He'd have known him in the dark.", at: [0.672, 0.993]}
+      - {type: narration, text: I'd left the grey at Brindle. Petch would have known him in the dark., at: [0.672, 0.993]}
   - id: p17
     frame: full
     location: ford_camp
@@ -240,7 +217,6 @@ panels:
     action: the stout red-bearded farmer walks along talking and waving a hand; the gangly young farm lad beside him is eating an apple
     lighting: low gold evening light
     text:
-      - {type: narration, text: "They went past twenty yards off, to the levies' ground behind the alders. Ned Coster was talking. Will Carrow was eating an apple.", at: [0.328, 0.023]}
       - {type: narration, text: "Nobody looked at the lad at the horse lines with his helm on.", at: [0.67, 1.001]}
   - id: p18
     frame: inset
@@ -251,7 +227,7 @@ panels:
     action: the lad's face, half shadowed by the helm, stays turned to the mare
     lighting: low gold evening light
     text:
-      - {type: narration, text: I didn't watch them go. I didn't need to. I'd known them all my life.}
+      - {type: narration, text: I'd known them all my life.}
   - id: p19
     frame: bleed
     scene_break: true
@@ -264,12 +240,7 @@ panels:
     lighting: warm gold evening light on the water
     style_ref: panels/16-p01.png
     text:
-      - {type: narration, text: "That evening the company went down to the river to wash."}
       - {type: narration, text: "It was the last warm evening, and tomorrow there'd be a fight, and they knew it."}
-      - {type: narration, text: "They went down below the alders where the bank was shallow and stripped off on the gravel and went in, all of them,", at: [0.371, 0.645]}
-      - {type: narration, text: "shouting at the cold,", at: [0.268, 0.724]}
-      - {type: narration, text: "Dagny with her braids pinned up on her head and the twins trying to drown each other,", at: [0.697, 0.917]}
-      - {type: narration, text: "and Tam standing up to his knees in it like a heron, complaining.", at: [0.663, 0.995]}
   - id: p20
     frame: full
     location: ketter_ford
@@ -282,9 +253,7 @@ panels:
     action: the lad stands alone at the top of the gravel bank, fully dressed, the helm on, looking down at the river
     lighting: warm gold evening light
     text:
-      - {type: narration, text: "I stayed on the bank."}
       - {type: speech, speaker: offpanel, text: "Ash! Get in, lad, you stink!", at: [0.757, 0.448]}
-      - {type: narration, text: "Dagny bellowed from the water.", at: [0.335, 0.623]}
   - id: p21
     frame: wide
     location: ketter_ford
@@ -318,8 +287,6 @@ panels:
     lighting: warm gold evening light
     text:
       - {type: speech, speaker: gage, text: "Ash."}
-      - {type: narration, text: "He was sitting on a rock at the top of the bank with his boots off and his feet in the river,"}
-      - {type: narration, text: "and his pipe in his teeth, and he didn't look round.", at: [0.698, 0.827]}
   - id: p24
     frame: inset
     location: ketter_ford
@@ -332,7 +299,6 @@ panels:
     text:
       - {type: speech, speaker: gage, text: "Somebody's got to watch the horses.", at: [-0.129, 0.11], to: [0.427, 0.341]}
       - {type: speech, speaker: gage, text: "Go on.", at: [-0.267, 0.527], to: [0.544, 0.319]}
-      - {type: narration, text: "I went.", at: [0.082, 0.793]}
   - id: p25
     frame: full
     location: ford_camp
@@ -343,9 +309,7 @@ panels:
     lighting: blue dusk
     style_ref: panels/16-p94.png
     text:
-      - {type: narration, text: "I walked back up through the alders to the horse lines in the dusk, and stood with my hand on the bay's neck,"}
-      - {type: narration, text: "and listened to them shouting in the river behind me."}
-      - {type: narration, text: "He hadn't looked at me. He hadn't said it any differently from anything else he said.", at: [0.678, 0.966]}
+      - {type: narration, text: He hadn't looked at me. He hadn't said it any differently., at: [0.678, 0.966]}
   - id: p26
     frame: tall
     location: ford_camp
@@ -355,9 +319,7 @@ panels:
     action: close on the lad's face under the helm beside the mare's dark neck, eyes wide, understanding
     lighting: blue dusk
     text:
-      - {type: narration, text: "He'd put me at the end of the tent row next to Tam, the first week, and I'd thought nothing of it."}
-      - {type: narration, text: "He'd given me the first watch every night, so I was awake when the others weren't."}
-      - {type: narration, text: "He'd sent me to see about water every time the company stopped by a river.", at: [0.409, 0.992]}
+      - {type: narration, text: 'The tent next to Tam''s. The first watch, every night. Sent for water whenever we stopped by a river.'}
       - {type: narration, text: "He knew.", at: [0.779, 1.011]}
   - id: p27
     frame: tall
@@ -369,10 +331,7 @@ panels:
     lighting: dark night, faint starlight
     style_ref: panels/16-p94.png
     text:
-      - {type: narration, text: "I don't know how long he'd known. A month, maybe. Maybe from the bridge."}
-      - {type: narration, text: "He knew, and he hadn't said a word, and he wasn't going to,"}
-      - {type: narration, text: "and he'd just sent me up to watch the horses so that I'd never have to stand on that bank and find a reason.", at: [0.69, 0.903]}
-      - {type: narration, text: "I stood with my face against the bay's warm neck in the dark for a while.", at: [0.692, 1.007]}
+      - {type: narration, text: So I'd never have to stand on that bank and find a reason.}
   - id: p28
     frame: bleed
     scene_break: true
@@ -385,11 +344,6 @@ panels:
     action: in a square of covered wagons with lamps hanging from their tailboards, a fat man in very good boots sits at a trestle table and signs a paper without reading it; a thin merchant bows
     lighting: night, warm lamplight in a dark camp
     text:
-      - {type: narration, text: "On my way back down I passed the supply wagons.", at: [0.269, -0.039]}
-      - {type: narration, text: "The Crown's quartermaster had them drawn up in a square behind the alders,", at: [0.277, 0.109]}
-      - {type: narration, text: "with lamps hung from the tailboards and a table set out in the middle,", at: [0.758, 0.392], wrap: 0.262}
-      - {type: narration, text: "and a merchant from Brindle was selling him grain.", at: [0.739, 0.595], wrap: 0.301}
-      - {type: narration, text: "The quartermaster was a fat man in very good boots, and he signed the merchant's paper without reading it, and the merchant bowed.", at: [0.349, 0.865]}
       - {type: speech, speaker: grain_merchant, text: "Four coppers the bushel. And a pleasure to serve the Crown, my lord.", to: [0.137, 0.52]}
     ratio: 1
   - id: p29
@@ -402,7 +356,6 @@ panels:
     lighting: night, dim lamplight at the edge of shadow
     text:
       - {type: narration, text: "Four coppers.", at: [0.248, 0.776]}
-      - {type: narration, text: "I stopped in the shadow of the wagons.", at: [0.377, 0.943]}
   - id: p30
     frame: bleed
     location: ashgate_road
@@ -413,8 +366,8 @@ panels:
     style_ref: panels/16-p94.png
     text:
       - {type: narration, text: "In the second winter of the old war, the first time,"}
-      - {type: narration, text: "I'd stood in the snow above the Ashgate road with sixty men who hadn't eaten for four days,"}
-      - {type: narration, text: "and watched the captain we had then go from wagon to wagon looking for grain, and there wasn't any.", at: [0.635, 0.889]}
+      - {type: narration, text: 'sixty of us above the Ashgate road, four days without food,'}
+      - {type: narration, text: and the wagons were empty., at: [0.635, 0.889]}
       - {type: narration, text: "Not at two silver the bushel. Not at any price.", at: [0.735, 0.966]}
   - id: p31
     frame: bleed
@@ -425,8 +378,7 @@ panels:
     lighting: cold grey winter light, the colours drained almost to grey
     style_ref: panels/16-p94.png
     text:
-      - {type: narration, text: "It had all been sold the autumn before, by men in very good boots, to whoever would give the most for it,", at: [-0.085, 0.103]}
-      - {type: narration, text: "and the most hadn't been the Crown.", at: [0.249, 0.85]}
+      - {type: narration, text: 'It had all been sold the autumn before, by men in very good boots.', at: [-0.085, 0.103]}
       - {type: narration, text: "We ate the horses that winter. I'd held mine while the farrier did it.", at: [0.364, 0.97]}
   - id: p32
     frame: full
@@ -438,9 +390,6 @@ panels:
     shot: medium shot over the quartermaster's shoulder into the dark
     action: the fat quartermaster looks up from his table and frowns into the dark at a small lad in a helm standing in the shadow of the wagons, who turns away
     lighting: night, warm lamplight in the foreground, darkness behind
-    text:
-      - {type: narration, text: Four coppers.}
-      - {type: narration, text: 'The quartermaster looked up and saw a lad in a helm standing in the dark watching him, and frowned, and I went on.'}
   - id: p33
     frame: bleed
     scene_break: true
@@ -452,9 +401,6 @@ panels:
     style_ref: panels/16-p94.png
     text:
       - {type: narration, text: They sent the Black Wethers in at dawn.}
-      - {type: narration, text: There was mist on the river.}
-      - {type: narration, text: 'It lay along the water in a white sheet with the black bank showing over it on the far side,'}
-      - {type: narration, text: 'and the sun not up yet, and everything very quiet.'}
   - id: p34
     frame: bleed
     location: ketter_ford
@@ -466,10 +412,6 @@ panels:
     shot: wide shot from behind the company at the edge of the alders, over their backs to the ford
     action: the company stands in a ragged line at the edge of the alders, backs to us, looking across the misty ford; more of the army stands to the right in the black field
     lighting: grey-blue dawn light, white mist
-    text:
-      - {type: narration, text: "The army was drawn up on our side in the black fields.", at: [0.293, 0.036]}
-      - {type: narration, text: "The Iron Company was on the left, at the edge of the alders, where we could see straight across the ford.", at: [0.711, 0.835]}
-      - {type: narration, text: "The levies were behind the centre.", at: [0.664, 1.087]}
   - id: p35
     frame: bleed
     location: ketter_ford
@@ -479,10 +421,6 @@ panels:
     shot: long-lens shot up the black field to the rise behind the army
     action: up on the rise above the black field the knights sit their tall horses in a long white line, the sunburst banners hanging limp in the still air; the Church's warrior-priests sit their white horses beside them
     lighting: grey dawn light, still air
-    text:
-      - {type: narration, text: "And up on the rise behind all of us, where the road came down,", at: [0.324, -0.021]}
-      - {type: narration, text: "Sir Halden's knights sat their horses in a long white line with the sunburst banners hanging limp in the still air,", at: [0.683, 0.879]}
-      - {type: narration, text: "and the Radiants beside them.", at: [0.687, 1.125]}
   - id: p36
     frame: full
     location: ketter_ford
@@ -493,9 +431,6 @@ panels:
     shot: long-lens medium shot of the young commander in the middle of the line
     action: in the middle of the white line a handsome golden-haired young knight in silver-white armour sits a tall bay bareheaded, turned to the man beside him, talking and smiling
     lighting: grey dawn light
-    text:
-      - {type: narration, text: "I could see him."}
-      - {type: narration, text: "He was in the middle of the line, bare-headed, on a tall bay, talking to the man beside him and smiling.", at: [0.353, 0.862]}
   - id: p37
     frame: bleed
     location: ketter_ford
@@ -509,8 +444,7 @@ panels:
     action: a small company of eighty men in black sheepskin coats with long spears stands at the river's edge under a black banner with a white ram's head; their grey-bearded captain walks down alone to the edge of the water
     lighting: grey dawn light, mist on the water
     text:
-      - {type: narration, text: "The Black Wethers were a small company out of the Southmarch sheep country, eighty men, with a black ram's head on their banner.", wrap: 0.885, at: [0.421, 0.025]}
-      - {type: narration, text: "Their captain walked down to the edge of the water in front of them and looked across at the far bank for a long time.", at: [0.584, 0.929], wrap: 0.836}
+      - {type: narration, text: 'The Black Wethers: eighty men out of the Southmarch sheep country.', wrap: 0.885, at: [0.421, 0.025]}
   - id: p38
     frame: inset
     location: ketter_ford
@@ -519,8 +453,6 @@ panels:
     shot: close-up of the grey-bearded captain looking back over his shoulder
     action: the gaunt grey-bearded captain looks back over his shoulder, up toward the rise, calm and tired
     lighting: grey dawn light
-    text:
-      - {type: narration, text: "Then he looked back up the rise at the white line of knights.", at: [0.459, 0.985]}
   - id: p39
     frame: full
     location: ketter_ford
@@ -532,8 +464,6 @@ panels:
     shot: medium shot as the captain walks into the river
     action: the grey-bearded captain draws his sword and walks into the river; his men in black sheepskin follow him in
     lighting: grey dawn light, mist on the water
-    text:
-      - {type: narration, text: "Then he drew his sword and walked into the river, and his company went in after him.", wrap: 0.721, at: [0.3, 0.021]}
   - id: p40
     frame: full
     location: ketter_ford
@@ -546,7 +476,6 @@ panels:
     lighting: grey dawn light
     text:
       - {type: speech, speaker: dagny, text: 'Where''s the rest of it?'}
-      - {type: narration, text: Nobody answered her. Gage had taken his pipe out of his mouth.}
   - id: p41
     frame: bleed
     location: ketter_ford
@@ -557,10 +486,7 @@ panels:
     action: the Black Wethers wade into the ford in a long double line, waist-deep, holding their spears up out of the water, the mist round their chests
     lighting: grey dawn light, white mist
     text:
-      - {type: narration, text: "The Wethers went in up to their thighs, then their waists, in a long double line, holding their spears up out of the water.", at: [0.321, 0.059]}
       - {type: narration, text: "They went slowly. You can't go fast in a river."}
-      - {type: narration, text: "They were halfway across, in the deepest part, with the current pulling at them and the mist round their chests,", at: [0.696, 0.944]}
-      - {type: narration, text: "when the drakes came out of the bank.", at: [0.752, 1.244]}
   - id: p42
     frame: bleed
     gap: pause
@@ -574,8 +500,7 @@ panels:
     lighting: grey dawn light, ember-red glow in the drakes' throats
     text:
       - {type: narration, text: 'They came out all at once, the way they do.'}
-      - {type: narration, text: 'Out of the holes under the willow roots, out of the fallen mill-race, down the bank in a grey slide like earth giving way,'}
-      - {type: narration, text: 'thirty of them, more, and into the water.'}
+      - {type: narration, text: Thirty of them. More.}
   - id: p43
     frame: bleed
     location: ketter_ford
@@ -586,9 +511,7 @@ panels:
     action: 'the drakes hit the front rank in the river: spears go up, men go down, the brown water closes over them'
     lighting: grey dawn light, churning water
     text:
-      - {type: narration, text: "A drake in a river is slower than a drake on land. A man in a river is a great deal slower than that.", at: [0.329, 0.06]}
-      - {type: narration, text: "The first ones hit the Wethers' front rank and went through it.", at: [0.666, 0.99]}
-      - {type: narration, text: "I saw spears go up and men go down, and the river close over them.", at: [0.737, 1.241]}
+      - {type: narration, text: "A man in a river is a great deal slower than a drake.", at: [0.329, 0.06]}
   - id: p44
     frame: bleed
     location: ketter_ford
@@ -600,9 +523,7 @@ panels:
     action: drakes standing in the water spit jets of burning black tar across it; the tar burns on the water, the mist turns orange, and the river boils up in white steam round the men in the middle so you can't see who is standing; no fire breath, no streams of flame from the mouths
     lighting: orange light of burning tar through white steam and mist
     text:
-      - {type: narration, text: "Then the tar: they can't spit under water, but they can stand in it and spit across it, and they did,"}
-      - {type: narration, text: "and the mist went orange, and then the river was steam, white,", at: [0.675, 0.85]}
-      - {type: narration, text: "boiling up round the men in the middle of the ford so you couldn't see who was standing and who wasn't, only hear it.", at: [0.674, 0.941]}
+      - {type: narration, text: You couldn't see who was standing and who wasn't. You could only hear it., at: [0.674, 0.941]}
   - id: p45
     frame: full
     location: ketter_ford
@@ -612,8 +533,6 @@ panels:
     shot: medium shot of the grey-bearded captain in the steam, sword up
     action: waist-deep in the boiling white steam the grey-bearded captain holds his sword up high, shouting, trying to pull his men back into a line
     lighting: orange glow through white steam
-    text:
-      - {type: narration, text: The Wethers' captain was still on his feet. I could see his sword. He was trying to get them back into a line.}
   - id: p46
     frame: inset
     location: ketter_ford
@@ -636,9 +555,7 @@ panels:
     action: the white line of knights on the rise hasn't moved; the banners still hang limp; the Church's men sit their horses a little apart, very still, faintly glowing
     lighting: grey dawn light; faint warm white-gold glow at the edges of the Church's men
     text:
-      - {type: narration, text: "I looked up the rise."}
-      - {type: narration, text: "The white line hadn't moved. The banners still hung limp.", at: [0.714, 0.686]}
-      - {type: narration, text: "The Radiants sat their horses a little apart, very still, with the faint warm light round them,", at: [0.326, 1.014]}
+      - {type: narration, text: The white line hadn't moved., at: [0.714, 0.686]}
   - id: p48
     frame: full
     location: ketter_ford
@@ -648,8 +565,7 @@ panels:
     action: the golden-haired young knight sits his horse with his chin on his gauntleted hand, watching the ford below as calmly as a man watching a game of chess
     lighting: grey dawn light
     text:
-      - {type: narration, text: "and in the middle of the line Sir Halden Brask had stopped smiling and was watching the ford with his chin on his hand,", at: [0.306, 0.024], wrap: 0.828}
-      - {type: narration, text: "the way you'd watch a game of chess.", at: [0.218, 0.613]}
+      - {type: narration, text: The way you'd watch a game of chess., at: [0.218, 0.613]}
   - id: p49
     frame: inset
     location: ketter_ford
@@ -660,7 +576,6 @@ panels:
     lighting: grey dawn light
     text:
       - {type: speech, speaker: gage, text: "He's holding them.", at: [-0.153, 0.144], to: [0.403, 0.222]}
-      - {type: narration, text: "He said it quite quietly. He put his pipe away in his coat.", at: [-0.061, 0.971]}
   - id: p50
     frame: inset
     location: ketter_ford
@@ -671,7 +586,7 @@ panels:
     lighting: grey morning light
     text:
       - {type: narration, text: "The Wethers lasted a long time. Longer than they should have.", at: [1.033, 0.045]}
-      - {type: narration, text: "Then a horn went on the rise, and I thought it was the knights at last. It wasn't. It was the levies.", at: [1.026, 0.983]}
+      - {type: narration, text: Then a horn. I thought it was the knights at last. It was the levies., at: [1.026, 0.983]}
   - id: p51
     frame: bleed
     location: ketter_ford
@@ -682,8 +597,6 @@ panels:
     action: a long untidy mass of farm men with pitchforks and old spears goes past down through the black field and into the steaming river
     lighting: grey morning light, steam on the river
     text:
-      - {type: narration, text: "They went past us on our right, down through the black field into the water,", at: [0.285, 0.022]}
-      - {type: narration, text: "a long untidy mass of men in their own coats with pitchforks and old spears and woodsmen's axes,", at: [0.364, 0.552]}
       - {type: narration, text: "sent in to hold up what was left of the Wethers until the drakes were tired.", at: [0.708, 0.99]}
   - id: p52
     frame: full
@@ -695,10 +608,7 @@ panels:
     action: 'the Ashgrove men wade into the river: the thin gamekeeper first with his boar-spear, the stout farmer holding his pitchfork over his head with both hands as if the water were the danger, the gangly lad with his spear, the big man with the halberd behind'
     lighting: grey morning light, steam ahead of them
     text:
-      - {type: narration, text: "At the back of them, with the rusty halberd, were the men of Ashgrove."}
-      - {type: narration, text: "I saw Petch go into the river with his boar-spear.", at: [0.277, 0.836]}
-      - {type: narration, text: "I saw Ned Coster behind him, holding his pitchfork over his head with both hands as if the water were the danger.", at: [0.304, 0.957]}
-      - {type: narration, text: "I saw Will Carrow.", at: [0.765, 0.984]}
+      - {type: narration, text: 'At the back of them, the men of Ashgrove.'}
   - id: p53
     frame: full
     location: ketter_ford
@@ -710,9 +620,6 @@ panels:
     lighting: grey morning light
     text:
       - {type: speech, speaker: wren, text: Captain.}
-      - {type: narration, text: Gage didn't answer for a moment.}
-      - {type: narration, text: 'He was looking up at the rise, at the white line,'}
-      - {type: narration, text: at the one man in the middle of it with his chin on his hand.}
   - id: p54
     frame: full
     location: ketter_ford
@@ -722,7 +629,7 @@ panels:
     action: the captain turns to the river with a spear in his hand, the company gathering behind him
     lighting: grey morning light
     text:
-      - {type: narration, text: "A second horn went. Two notes. Free companies."}
+      - {type: narration, text: A second horn. Two notes. Free companies.}
       - {type: speech, speaker: gage, text: "Iron Company.", to: [0.569, 0.418], at: [0.739, 0.238]}
       - {type: speech, speaker: gage, text: "With me.", to: [0.551, 0.415], at: [0.346, 0.343]}
   - id: p55
@@ -753,10 +660,8 @@ panels:
     action: the lad wades waist-deep through white steam, the current pulling at her, the sword held up out of the water
     lighting: white steam lit orange from burning tar
     text:
-      - {type: narration, text: "I went in with the company at a run, down off the bank and into the shallows and then up to my waist,"}
-      - {type: narration, text: "the current pulling my legs sideways and the gravel rolling under my boots."}
-      - {type: narration, text: "There was steam everywhere. Men were shouting in it. The smell was burned hair and wet scales and blood.", at: [0.69, 0.884]}
-      - {type: narration, text: "I knew where the levy was. I'd watched them go in. I went for them.", at: [0.628, 1.011]}
+      - {type: narration, text: The smell was burned hair and wet scales and blood., at: [0.69, 0.884]}
+      - {type: narration, text: I knew where the levy was. I went for them., at: [0.628, 1.011]}
   - id: p57
     frame: wide
     location: ketter_ford
@@ -767,8 +672,6 @@ panels:
     shot: wide low shot across the water
     action: a drake comes at the lad out of the steam, low in the water with only its head and grey back showing, like a log
     lighting: white steam, orange glow
-    text:
-      - {type: narration, text: 'A drake came at me out of the steam, low in the water with just its head and back showing, like a log.'}
   - id: p58
     frame: full
     location: ketter_ford
@@ -777,9 +680,6 @@ panels:
     shot: medium shot as the sword goes down into the drake's head
     action: the lad drives the sword straight down through the top of the drake's flat head with both hands; water explodes up round them
     lighting: white steam, orange glow
-    text:
-      - {type: narration, text: "I put the sword into the top of its head and felt it go through the bone, and pulled it out,"}
-      - {type: narration, text: "and it rolled over in the current and went away downstream, and I didn't watch it go.", at: [0.668, 0.948]}
   - id: p59
     frame: inset
     location: ketter_ford
@@ -789,8 +689,8 @@ panels:
     action: the lad's face under the helm, jaw clenched, straining against something inside
     lighting: white steam, orange glow
     text:
-      - {type: narration, text: "I held what came up into my arms at Tempered. I held it there and didn't let it go a hair further,", at: [-0.031, 0.1]}
-      - {type: narration, text: "and in the water, in the steam, with the cold, it was like running uphill with a sack on my back.", at: [-0.046, 0.982]}
+      - {type: narration, text: I held it at Tempered., at: [-0.031, 0.1]}
+      - {type: narration, text: 'In the water, with the cold, it was like running uphill with a sack on my back.', at: [-0.046, 0.982]}
   - id: p60
     frame: bleed
     location: ketter_ford
@@ -802,9 +702,8 @@ panels:
     action: in the middle of the ford the levy men stand in a tight knot with their backs to the deep water, spears and pitchforks out all round, while drakes circle them, darting in and dragging a man out
     lighting: white steam lit orange
     text:
-      - {type: narration, text: "The levy was in the middle of the ford, where the Wethers had been. There were not many Wethers left."}
-      - {type: narration, text: "The levy had got itself into a knot with its back to the deepest water, spears and pitchforks out all round,", at: [0.703, 0.857]}
-      - {type: narration, text: "and the drakes were going round it the way dogs go round sheep, darting in, pulling a man out, going back.", at: [0.681, 0.966]}
+      - {type: narration, text: There were not many Wethers left.}
+      - {type: narration, text: The drakes went round the levy the way dogs go round sheep., at: [0.681, 0.966]}
   - id: p61
     frame: inset
     gap: pause
@@ -814,8 +713,6 @@ panels:
     action: a rusty old halberd topples sideways and falls into the churning brown water, nobody's hand on it
     lighting: white steam, orange glow
     style_ref: panels/16-p94.png
-    text:
-      - {type: narration, text: I saw the rusty halberd go down.}
   - id: p62
     frame: full
     location: ketter_ford
@@ -825,9 +722,7 @@ panels:
     action: the gangly farm lad has his old spear in a drake's neck; the thrashing drake drags him off his feet and the two of them go under together
     lighting: white steam, orange glow
     text:
-      - {type: narration, text: "I saw Will Carrow. He had a spear, an old one from our armoury."}
-      - {type: narration, text: "He'd got it into a drake's neck, and it had pulled him off his feet with it,", at: [0.608, 0.898]}
-      - {type: narration, text: "and the two of them went under together.", at: [0.731, 0.989]}
+      - {type: narration, text: Will Carrow.}
   - id: p63
     frame: full
     location: ketter_ford
@@ -837,7 +732,7 @@ panels:
     action: the lad drives through the waist-deep water toward the place, spray flying, too slow
     lighting: white steam, orange glow
     text:
-      - {type: narration, text: 'I was twenty yards off. I went for him through the water as fast as Tempered goes, and it wasn''t fast enough.'}
+      - {type: narration, text: As fast as Tempered goes. It wasn't fast enough.}
   - id: p64
     frame: full
     location: ketter_ford
@@ -849,7 +744,7 @@ panels:
     lighting: white steam, the glow gone
     style_ref: panels/16-p94.png
     text:
-      - {type: narration, text: "When I got there the drake was dead, floating, with the spear in it. There was nobody holding the spear.", at: [0.289, 0.226]}
+      - {type: narration, text: There was nobody holding the spear., at: [0.289, 0.226]}
   - id: p65
     frame: inset
     location: ketter_ford
@@ -859,7 +754,7 @@ panels:
     action: the lad stares down into the moving brown water, searching it
     lighting: white steam
     text:
-      - {type: narration, text: "I looked for him in the water for a breath. Two. I couldn't see him. The current had him.", at: [-0.054, 0.689]}
+      - {type: narration, text: The current had him., at: [-0.054, 0.689]}
       - {type: narration, text: "There's a thing you learn in a line. You don't stop for the one you've lost. You go to the next one.", at: [0.022, 0.955]}
   - id: p66
     frame: full
@@ -873,10 +768,6 @@ panels:
     lighting: white steam, orange glow
     text:
       - {type: narration, text: "The next one was Ned Coster."}
-      - {type: narration, text: "He was in the shallows at the edge of the knot, on his back in a foot of water,", at: [0.705, 0.137]}
-      - {type: narration, text: "and a drake was standing over him with its front feet on his chest, holding him under.", at: [0.659, 0.772]}
-      - {type: narration, text: "He still had the pitchfork.", at: [0.698, 0.866]}
-      - {type: narration, text: "He was jabbing it up at the drake's belly with both hands, blind, and it was doing nothing at all.", at: [0.627, 0.965]}
   - id: p67
     frame: full
     location: ketter_ford
@@ -886,8 +777,7 @@ panels:
     action: the lad comes in from the side and kicks the drake in the ribs; it goes off the farmer sideways into the deeper water
     lighting: white steam, spray
     text:
-      - {type: narration, text: I came in from the side and kicked the drake in the ribs with everything Tempered allowed.}
-      - {type: narration, text: It went off him sideways into the deeper water.}
+      - {type: narration, text: Everything Tempered allowed.}
   - id: p68
     frame: full
     location: ketter_ford
@@ -896,9 +786,6 @@ panels:
     shot: medium shot of the lad dragging the farmer up by the collar
     action: the small lad drags the stout choking farmer up out of the river by the collar of his coat and throws him back toward the knot of spears
     lighting: white steam
-    text:
-      - {type: narration, text: "I got Ned by the collar of his coat and dragged him up out of the river, choking,"}
-      - {type: narration, text: "and threw him behind me towards the knot of spears, and turned round with the sword up as the drake came back at me.", at: [0.665, 0.975]}
   - id: p69
     frame: full
     location: ketter_ford
@@ -909,7 +796,6 @@ panels:
     action: the drake comes at the lad with its mouth wide open and the red glow deep in its throat; she drives the sword into its mouth to make it bite
     lighting: ember-red glow from the drake's throat through steam
     text:
-      - {type: narration, text: It came with its mouth open and the glow at the back of it.}
       - {type: narration, text: I put my sword into its mouth to make it bite.}
   - id: p70
     frame: inset
@@ -920,8 +806,6 @@ panels:
     shot: extreme close-up of the drake's jaws clamping on the sword blade
     action: the drake's black teeth clamp shut on the narrow blade and it snaps
     lighting: ember-red glow
-    text:
-      - {type: narration, text: It bit.}
   - id: p71
     frame: bleed
     location: ketter_ford
@@ -932,10 +816,8 @@ panels:
     action: a small hand in a leather cuff holds the hilt of a sword with only a hand's breadth of jagged blade left on it
     lighting: white steam
     text:
-      - {type: narration, text: "The sword snapped a hand's breadth above the hilt."}
-      - {type: narration, text: "It was the arming sword I'd learned on at eight, and it had been a little short for me since I was twelve,", at: [0.695, 0.205]}
-      - {type: narration, text: "and I'd known all summer it wouldn't last.", at: [0.728, 0.948]}
-      - {type: narration, text: "The blade went down the drake's throat. I had the hilt and a hand's breadth of steel.", at: [0.673, 1.096]}
+      - {type: narration, text: The arming sword I'd learned on at eight., at: [0.695, 0.205]}
+      - {type: narration, text: I'd known all summer it wouldn't last., at: [0.728, 0.948]}
   - id: p72
     frame: full
     location: ketter_ford
@@ -946,9 +828,6 @@ panels:
     shot: medium shot as she grabs the floating pitchfork
     action: the drake chokes and shakes its head and comes on again; the lad has dropped the hilt and snatches up a pitchfork floating at her knee
     lighting: white steam, ember glow
-    text:
-      - {type: narration, text: 'The drake choked, and backed, and shook its head, and came on again.'}
-      - {type: narration, text: I dropped the hilt. Ned's pitchfork was floating at my knee.}
   - id: p73
     frame: full
     location: ketter_ford
@@ -959,8 +838,7 @@ panels:
     action: the lad drives all three tines of the pitchfork into the drake's eye and leans her weight on the shaft until it stops moving
     lighting: white steam, the glow fading
     text:
-      - {type: narration, text: "I picked it up and put all three tines into the drake's eye, and leaned on it, the way he should have,", at: [0.281, -0.017]}
-      - {type: narration, text: "until it stopped."}
+      - {type: narration, text: The way he should have., at: [0.281, -0.017]}
   - id: p74
     frame: bleed
     gap: pause
@@ -974,10 +852,6 @@ panels:
     lighting: white steam lit orange
     text:
       - {type: narration, text: "After that it was ordinary."}
-      - {type: narration, text: "Dagny came through the steam on my left with her axe going like a woodsman's, roaring,"}
-      - {type: narration, text: "and the twins were on the bank behind us shooting into the willow roots,", at: [0.274, 0.802]}
-      - {type: narration, text: "and Gage was everywhere, the way he always had been, with a spear in one hand and the other one,", at: [0.343, 0.896]}
-      - {type: narration, text: "the one that had been broken, holding a man up by the belt.", at: [0.309, 0.972]}
   - id: p75
     frame: bleed
     location: ketter_ford
@@ -988,9 +862,7 @@ panels:
     action: sellswords and farm men stand shoulder to shoulder in one straight line across the water, spears out; the drakes break against it and turn back
     lighting: the steam thinning, grey light
     text:
-      - {type: narration, text: "The knot of levy men opened and let us in, and closed again, and we were a line instead of a knot,"}
-      - {type: narration, text: "and the drakes broke against it.", at: [0.64, 0.819]}
-      - {type: narration, text: "A line is all a drake is afraid of. It's just men, standing together, not moving. They can't get round it.", at: [0.616, 1.053]}
+      - {type: narration, text: 'A line is all a drake is afraid of. Men standing together, not moving.', at: [0.616, 1.053]}
   - id: p76
     frame: full
     location: ketter_ford
@@ -1001,9 +873,7 @@ panels:
     action: the lad stands in the line thrusting with a long spear taken off a dead man
     lighting: grey light, thinning steam
     text:
-      - {type: narration, text: "I fought with the pitchfork, and then with a spear I took off a dead Wether,"}
-      - {type: narration, text: "and I held myself at Tempered the whole time and didn't once let it slip,", at: [0.712, 0.845]}
-      - {type: narration, text: "and I saved some men and didn't save others, the way you do.", at: [0.658, 0.948]}
+      - {type: narration, text: 'I saved some men and didn''t save others, the way you do.', at: [0.658, 0.948]}
   - id: p77
     frame: bleed
     location: ketter_ford
@@ -1014,8 +884,6 @@ panels:
     action: the drakes go back up the far bank into the holes, and the sellswords climb after them up through the black roots with spears, digging them out
     lighting: grey late-morning light, smoke
     text:
-      - {type: narration, text: "When the drakes broke they went back up the far bank into the holes, and we went after them, up through the black roots,", at: [0.334, 0.053]}
-      - {type: narration, text: "and dug them out one at a time.", at: [0.635, 0.939]}
       - {type: narration, text: "It took until noon.", at: [0.736, 1.1]}
   - id: p78
     frame: bleed
@@ -1039,8 +907,6 @@ panels:
     lighting: grey noon light, drifting smoke
     text:
       - {type: narration, text: Sir Halden's knights came down when it was over.}
-      - {type: narration, text: 'We were sitting on the far bank by then, in the mud, the ones who were left. The ford was very quiet.'}
-      - {type: narration, text: 'Bodies had come to rest against the gravel bar at the bottom of it, men and drakes together, and the current went round them.'}
   - id: p79
     frame: bleed
     location: ketter_ford
@@ -1052,8 +918,6 @@ panels:
     action: the knights ride into the ford at a walk in a long white column two by two with the banners up, their horses picking their way between the dead men and the dead wingless grey ash-drakes (long, low and lizard-like, no wings); the young commander rides at the front in his silver helm
     lighting: grey noon light
     text:
-      - {type: narration, text: "They came down the rise in a long white column, two by two, with the banners up,", at: [0.284, 0.017]}
-      - {type: narration, text: "and rode into the ford at a walk, and their horses picked their way between the dead.", at: [0.688, 0.927]}
       - {type: narration, text: "Sir Halden was at the front. He'd put his helmet on.", at: [0.705, 1.171]}
   - id: p80
     frame: bleed
@@ -1065,10 +929,6 @@ panels:
     action: up in the burned willows two of the Church's men fling out their arms and great arcs of warm white-gold light pour off them into the holes, burning them out; the light is huge and beautiful over the black roots
     lighting: dazzling warm white-gold light with a faint sunburst shape in its flare against grey sky
     text:
-      - {type: narration, text: "When they reached the far bank, two of the Radiants went up into the burned willows,"}
-      - {type: narration, text: "where two or three drakes were still hiding in the holes,", at: [0.669, 0.496]}
-      - {type: narration, text: "and the light came off them warm and white-gold, in great arcs that you could see from a mile off,", at: [0.637, 0.573]}
-      - {type: narration, text: "and burned the holes out.", at: [0.292, 0.918]}
       - {type: narration, text: "It was very beautiful. Everybody on the rise behind us cheered.", at: [0.344, 0.976]}
   - id: p81
     frame: full
@@ -1081,10 +941,8 @@ panels:
     action: the young knight in his silver helm rides past close enough to touch, looks down at the men sitting in the mud and nods to them kindly; the lad in the foreground keeps her head down
     lighting: grey noon light
     text:
-      - {type: narration, text: "Sir Halden rode past me close enough to touch."}
-      - {type: narration, text: "He looked down at the company sitting in the mud, and nodded to us, kindly,"}
-      - {type: narration, text: "the way you'd nod to men who'd held your horse.", at: [0.701, 0.838]}
-      - {type: narration, text: "I kept my head down. I didn't need to. He'd never once in two lives looked twice at a man sitting in the mud.", at: [0.675, 0.959]}
+      - {type: narration, text: 'He nodded to us kindly, the way you''d nod to men who''d held your horse.'}
+      - {type: narration, text: 'He''d never once, in two lives, looked twice at a man sitting in the mud.', at: [0.675, 0.959]}
   - id: p82
     frame: bleed
     scene_break: true
@@ -1097,8 +955,7 @@ panels:
     action: under the tall standard in the middle of the camp a herald in a crimson-and-gold tabard reads from a long scroll by torchlight to the whole army crowded round in the dark
     lighting: night, flickering torchlight
     text:
-      - {type: narration, text: 'They read his dispatch that night, at the standard in the middle of the camp, so the whole army could hear.'}
-      - {type: narration, text: 'A herald read it, a young man with a good voice, by torchlight.'}
+      - {type: narration, text: 'They read his dispatch that night, so the whole army could hear.'}
       - {type: narration, text: '*Sir Halden Brask, commanding the King''s vanguard in the Eastmarch, to His Majesty, greeting.*'}
   - id: p83
     frame: full
@@ -1112,10 +969,7 @@ panels:
     text:
       - {type: narration, text: "Sir Halden had forced the crossing at Ketter's Ford against a great pack of drakes,", at: [0.322, -0.034]}
       - {type: narration, text: "having first drawn the beasts into the water by a stratagem,", at: [0.304, 0.068]}
-      - {type: narration, text: "and then, when they were spent, crossed with his knights and cleared the far bank.", at: [0.652, 0.43]}
-      - {type: narration, text: "The levies of the Eastmarch had done their duty bravely. The free companies had given good service.", at: [0.627, 0.554]}
-      - {type: narration, text: "Sir Halden commended to His Majesty's notice the Radiants of the Dawn, by whose fire the enemy had been destroyed.", at: [0.322, 0.884]}
-      - {type: narration, text: "The herald rolled it up.", at: [0.258, 0.99]}
+      - {type: narration, text: 'The Radiants of the Dawn, by whose fire the enemy had been destroyed.', at: [0.322, 0.884]}
   - id: p84
     frame: bleed
     location: ford_camp
@@ -1128,8 +982,8 @@ panels:
     style_ref: panels/16-p94.png
     text:
       - {type: narration, text: "The Black Wethers had gone into the river eighty strong."}
-      - {type: narration, text: "There were nineteen of them sitting round their fire on the far side of the camp that night,"}
-      - {type: narration, text: "with their captain's sword laid across the empty place where he should have sat.", at: [0.7, 0.937]}
+      - {type: narration, text: 'Nineteen sat round their fire that night,'}
+      - {type: narration, text: with their captain's sword across the empty place., at: [0.7, 0.937]}
       - {type: narration, text: "Their name hadn't been in it.", at: [0.713, 1.058]}
     ratio: 1
   - id: p85
@@ -1142,12 +996,8 @@ panels:
     action: round the fire the captain sits on his stool with his hands between his knees, looking at the flames; the big woman scowls; the old cook spits in the fire and turns away to his pot
     lighting: night, firelight
     text:
-      - {type: narration, text: "I looked across at Gage. He was sitting on his stool with his hands between his knees, looking at the fire."}
-      - {type: narration, text: "He didn't say anything."}
       - {type: speech, speaker: dagny, text: "A stratagem.", to: [0.29, 0.331], at: [0.423, 0.266]}
-      - {type: narration, text: "She said it as if she were tasting it.", at: [0.296, 0.437], wrap: 0.381}
       - {type: speech, speaker: old_tam, text: "Eighty men.", at: [0.739, 0.511], to: [0.83, 0.369]}
-      - {type: narration, text: "He spat in the fire, and went to see about the pot.", at: [0.753, 0.628], wrap: 0.35}
   - id: p86
     frame: full
     location: ford_camp
@@ -1158,9 +1008,7 @@ panels:
     action: the lad sits at the edge of the firelight, turning a broken sword hilt over in her lap
     lighting: night, the edge of the firelight
     text:
-      - {type: narration, text: 'I sat at the edge of the light with the hilt of the arming sword in my lap,'}
-      - {type: narration, text: and the hand's breadth of blade on it.}
-      - {type: narration, text: I'd fished it out of the shallows in the afternoon. I turned it over.}
+      - {type: narration, text: I'd fished it out of the shallows.}
   - id: p87
     frame: inset
     location: ford_camp
@@ -1170,7 +1018,6 @@ panels:
     action: the captain looks across the fire at the broken hilt
     lighting: night, firelight
     text:
-      - {type: narration, text: "Gage looked across at it."}
       - {type: speech, speaker: gage, text: "We'll get you a proper one,", at: [-0.223, 0.685], to: [0.365, 0.3]}
       - {type: speech, speaker: gage, text: "when we're paid.", at: [0.372, 1.068], to: [0.372, 0.316]}
   - id: p88
@@ -1183,10 +1030,8 @@ panels:
     action: the thin gamekeeper in his long leather coat stands just inside the big barn doors, his cap in his hands, looking along the rows of cots
     lighting: grey daylight from the open doors
     text:
-      - {type: narration, text: "I went back to Brindle on the third day, with the carts, in my habit, with my coif on.", at: [0.288, -0.012]}
-      - {type: narration, text: "The carts were full. I'd been on the wards for two hours when Petch walked into the barn.", at: [0.323, 0.112]}
-      - {type: narration, text: "He'd brought two of his men down in a borrowed cart:", at: [0.675, 0.85]}
-      - {type: narration, text: "a boy from the home farm with his arm burned to the elbow, and old Wat Kersey with a bite in his thigh.", at: [0.626, 0.96]}
+      - {type: narration, text: 'Brindle, on the third day, in my habit.', at: [0.288, -0.012]}
+      - {type: narration, text: I'd been on the wards two hours when Petch walked in., at: [0.323, 0.112]}
   - id: p89
     frame: full
     location: hospice_ward
@@ -1198,9 +1043,6 @@ panels:
     action: 'the gamekeeper stands at the end of the cot and looks down at the kneeling novice for a long moment: at her coif, her habit, the basin'
     lighting: grey daylight
     text:
-      - {type: narration, text: "He came down the row and stopped at the end of the cot I was kneeling by,"}
-      - {type: narration, text: "and looked at me for a long moment."}
-      - {type: narration, text: "At my coif, and my habit, and the basin."}
       - {type: speech, speaker: petch, text: "My lady.", to: [0.626, 0.19], at: [0.53, 0.248]}
       - {type: speech, speaker: wren, text: "Petch."}
   - id: p90
@@ -1249,7 +1091,7 @@ panels:
     action: the gamekeeper gives an awkward, stiff bow with his cap held to his chest
     lighting: grey daylight
     text:
-      - {type: narration, text: 'He gave me a bow, an awkward one, the bow of a man who''d never had to give many, and went out.'}
+      - {type: narration, text: The bow of a man who'd never had to give many.}
   - id: p94
     frame: inset
     location: hospice_ward
@@ -1260,8 +1102,7 @@ panels:
     action: a girl's hands in grey sleeves wring a cloth slowly over a basin of water
     lighting: grey daylight
     text:
-      - {type: narration, text: "I knelt by the cot with the basin and finished what I'd been doing, very carefully,", at: [-0.09, 0.101]}
-      - {type: narration, text: "and didn't look up until my hands had stopped.", at: [-0.075, 1.021]}
+      - {type: narration, text: I didn't look up until my hands had stopped., at: [-0.09, 0.101]}
   - id: p95
     frame: full
     scene_break: true
@@ -1285,10 +1126,9 @@ panels:
     action: the tall gaunt lord stands at the chapel's arched side door reading names from a paper; the farm people stand on the grass in front of him; a young woman in an apron is crying
     lighting: grey morning light
     text:
-      - {type: narration, text: "*All the levy's people were there, and the farms.*"}
       - {type: narration, text: "*He read them out without once stopping, and then he folded the paper up and went in.*"}
       - {type: narration, text: "*Will Carrow and Jem Hatch. Bess from the laundry hasn't stopped crying.*", at: [0.705, 0.235]}
-      - {type: narration, text: "*Petch wrote that he'd seen you at the hospice and you looked well, and Mother made Father read that part twice.*", at: [0.671, 0.335]}
+      - {type: narration, text: '*Petch wrote that you looked well. Mother made Father read that part twice.*', at: [0.671, 0.335]}
   - id: p97
     frame: bleed
     location: edric_study
@@ -1299,10 +1139,6 @@ panels:
     style_ref: panels/16-p94.png
     text:
       - {type: narration, text: "*Father is up every night with the accounts.*"}
-      - {type: narration, text: "*The Crown took the two cart horses and all the spare harness for the levy and gave him a paper for them.*"}
-      - {type: narration, text: "*The Crown's commissary has had forty men billeted in the long barn since the army came through, and pays for them in more paper.*", at: [0.644, 0.376]}
-      - {type: narration, text: "*He says paper is what the Crown pays in, in a war. He says it the way he says everything.*", at: [0.673, 0.528]}
-      - {type: narration, text: "*The candles are counted again.*"}
       - {type: narration, text: "*Your wage came at quarter-day, under the hospice seal. Father entered it in the book himself.*", at: [0.32, 0.913]}
       - {type: narration, text: "*It is the only line in silver; the rest is paper.*", at: [0.257, 1.027]}
     ratio: 1.2
@@ -1318,7 +1154,6 @@ panels:
     text:
       - {type: narration, text: "*Tell me about the wards. Tell me something true. I know you won't.*"}
       - {type: narration, text: "*M.*"}
-      - {type: narration, text: "I read it in the novices' tent, with my back to the others, twice.", at: [0.716, 0.968]}
   - id: p99
     frame: full
     location: novice_tent
@@ -1329,9 +1164,8 @@ panels:
     action: the novice writes a letter on a sheet of paper on her knee by the lamp
     lighting: warm lamplight
     text:
-      - {type: narration, text: "Then I took out my pen and wrote back to her about the boy from the home farm, and his arm, which would mend,"}
-      - {type: narration, text: "and about Sister Agnet's horehound, which was vile, and about the way the light came into the barn in the mornings.", at: [0.654, 0.887]}
-      - {type: narration, text: "All of it was true. I didn't write about the river, or the steam, or a spear with nobody holding it.", at: [0.634, 1.023]}
+      - {type: narration, text: 'I wrote back about the boy''s arm, which would mend, and Agnet''s horehound, which was vile.'}
+      - {type: narration, text: 'All of it true. Nothing about the river, or a spear with nobody holding it.', at: [0.634, 1.023]}
   - id: p100
     frame: tall
     location: hospice_ward
@@ -1341,6 +1175,4 @@ panels:
     shot: medium shot of the novice handing the letter to the Mother
     action: the novice hands a sealed letter across the little table; the old Mother takes it without looking up
     lighting: grey morning light
-    text:
-      - {type: narration, text: 'I sealed it with the hospice seal, and gave it to Mother Hild, and she sent it on.'}
 
