@@ -373,6 +373,27 @@ rook:
     hair: black hair growing out a little from a ragged crop, short and uneven, a
       ragged fringe
     injury: the cut through her right eyebrow closed to a thin pink line
+- version: 8
+  look_hash: fa085d4171
+  first_needed: 19/p09
+  image: refsheets/rook-v8.png
+  approved: true
+  look:
+    heritage: East Asian-looking, pale ivory skin
+    identity: 'Rook: girl, nearly 5 years old, small and slight but no longer starved,
+      longer in the leg than in the summer, a little colour in her cheeks, a small
+      sharp face that is mostly eyes, a small pointed chin, striking pale silver-grey
+      eyes with no colour in the irises, the colour of new ice'
+    outfit:
+      base: a brown wool dress let down to fit her, the hem at her shins, under a
+        grey knitted wool shawl crossed over her chest and tied in a knot at the back;
+        dark wool stockings and a pair of small scuffed brown leather boots a little
+        too big for her
+      back: the grey knitted shawl crossed over her back and tied in a knot at the
+        small of her back, the brown dress below it
+    hair: straight black hair grown down to her jaw and cut level, with a straight
+      black fringe
+    injury: the cut through her right eyebrow healed to a thin pink line
 prop:rook_spear:
 - version: 1
   look_hash: 8036ceef30
@@ -2574,6 +2595,94 @@ wren:
       pass for twelve in a plain dress), her face a little longer and finer than at
       14, a young lady''s figure only just beginning, still a head shorter than her
       elder sister'
+- version: 49
+  look_hash: befe6ba2e3
+  first_needed: 19/p02
+  image: refsheets/wren-v49.png
+  approved: true
+  look:
+    heritage: northern European-looking, fair skin with cool undertones
+    identity: 'Wren Ashgrove: girl, small and slight for her age, a soft round face
+      with a small pointed chin, large expressive eyes of a mid-toned sage green with
+      a little grey in it, clearly green and never pale, silvery or icy, with long
+      dark lashes and a gaze far too steady and knowing for a child, a small straight
+      nose, a tiny pale mole high on her right cheek, just under her right eye (on
+      the viewer''s left when she faces the viewer)'
+    outfit:
+      base: 'dressed as a young sellsword lad: an old pot-shaped steel half-helm with
+        a single nose-guard and a hammered-out dent in the crown, worn low over her
+        brows so its brim shades her eyes; a man''s sleeved jerkin of brown leather
+        worn soft and dark at the seams, laced at the front, too big for her across
+        the shoulders and hanging loose to mid-thigh, the stitching gone at the left
+        cuff; under it a plain undyed linen shirt; dark-brown wool breeches; a plain
+        black leather belt with a short knife in a sheath on the right hip and a leather
+        sword frog on the left hip; good black leather knee boots, too fine for a
+        sellsword'
+      back: the plain back of the loose brown leather jerkin, too wide across her
+        shoulders; the back of the steel half-helm
+    hair: very dark brown hair, almost black, cropped short, hidden under the steel
+      half-helm; only a few short dark strands show at the nape
+    age: 'about 15 years old: slim and slight, still small for her age (she could
+      pass for twelve in a plain dress), her face a little longer and finer than at
+      14, a young lady''s figure only just beginning, still a head shorter than her
+      elder sister'
+- version: 50
+  look_hash: 10e49f117b
+  first_needed: 19/p04
+  image: refsheets/wren-v50.png
+  approved: true
+  look:
+    heritage: northern European-looking, fair skin with cool undertones
+    identity: 'Wren Ashgrove: girl, small and slight for her age, a soft round face
+      with a small pointed chin, large expressive eyes of a mid-toned sage green with
+      a little grey in it, clearly green and never pale, silvery or icy, with long
+      dark lashes and a gaze far too steady and knowing for a child, a small straight
+      nose, a tiny pale mole high on her right cheek, just under her right eye (on
+      the viewer''s left when she faces the viewer)'
+    outfit:
+      base: 'the habit of a Dawn Sisters'' novice: an ankle-length loose gown of undyed
+        mid-grey wool with long plain sleeves and a high round neck, a plain grey
+        wool cord tied at the waist; a close white linen coif covering all her hair
+        and her ears and coming down over her shoulders, tied under the chin with
+        white strings, so only her face shows; black wool stockings and plain black
+        leather shoes; no veil, no jewellery'
+      back: plain back of the grey novice's habit, the white linen coif hanging over
+        the back of her shoulders
+    hair: very dark brown hair, almost black, cropped short, hidden completely under
+      the white linen coif; only the edge of the dark fringe shows at her forehead
+    age: 'about 15 years old: slim and slight, still small for her age (she could
+      pass for twelve in a plain dress), her face a little longer and finer than at
+      14, a young lady''s figure only just beginning, still a head shorter than her
+      elder sister'
+- version: 51
+  look_hash: f0465f6257
+  first_needed: 19/p11
+  image: refsheets/wren-v51.png
+  approved: true
+  look:
+    heritage: northern European-looking, fair skin with cool undertones
+    identity: 'Wren Ashgrove: girl, small and slight for her age, a soft round face
+      with a small pointed chin, large expressive eyes of a mid-toned sage green with
+      a little grey in it, clearly green and never pale, silvery or icy, with long
+      dark lashes and a gaze far too steady and knowing for a child, a small straight
+      nose, a tiny pale mole high on her right cheek, just under her right eye (on
+      the viewer''s left when she faces the viewer)'
+    outfit:
+      base: 'dressed as a young sellsword lad, bareheaded (the half-helm is off):
+        a man''s sleeved jerkin of brown leather worn soft and dark at the seams,
+        laced at the front, too big for her across the shoulders and hanging loose
+        to mid-thigh, the stitching gone at the left cuff; under it a plain undyed
+        linen shirt; dark-brown wool breeches; a plain black leather belt with a short
+        knife in a sheath on the right hip and a leather sword frog on the left hip;
+        good black leather knee boots, too fine for a sellsword'
+      back: the plain back of the loose brown leather jerkin, too wide across her
+        shoulders
+    hair: very dark brown hair, almost black, cropped short and ragged at the nape,
+      a little evened out, the blunt fringe; no cap
+    age: 'about 15 years old: slim and slight, still small for her age (she could
+      pass for twelve in a plain dress), her face a little longer and finer than at
+      14, a young lady''s figure only just beginning, still a head shorter than her
+      elder sister'
 loc:ashgrove_manor:
 - version: 1
   look_hash: 56bd2fc326
@@ -3478,6 +3587,25 @@ nib:
       a head taller than at seven, his face longer and sharper, still a boy'
     injury: filthy from a fortnight in the straw, hollow-eyed and pinched, a yellowing
       bruise on his left cheekbone
+- version: 4
+  look_hash: e15dbffa0f
+  first_needed: 19/p55
+  image: refsheets/nib-v4.png
+  approved: true
+  look:
+    heritage: northern European-looking, pale freckled skin, grubby
+    identity: 'Nib, Quill''s street runner: boy, a sharp-chinned face with a spray
+      of freckles across the nose, quick pale-blue eyes, a wide mouth with a full
+      set of teeth (the old gap has grown in)'
+    outfit:
+      base: a short brown wool coat he has grown out of, the sleeves well short of
+        his bony wrists and the buttons strained, over a grey linen shirt; patched
+        brown wool breeches to the knee; grey wool stockings and old black shoes
+      back: plain back of the too-small brown coat, tight across his shoulders
+    hair: a thatch of dirty ginger hair hacked short with a knife, sticking up at
+      the crown
+    age: 'about 12 years old: gangly and all knees and elbows, grown tall and thin,
+      a head taller than at seven, his face longer and sharper, still a boy'
 loc:wendle_market:
 - version: 1
   look_hash: b66a723a36
@@ -3780,6 +3908,28 @@ loc:fenn_farm:
       top of the lane; a dusty yard with a slatted wooden hen-house and brown hens,
       a small stone barn behind the house, a dark bramble patch in leaf behind the
       barn; the hills all round golden with dry summer grass'
+    layout: the lane runs straight up the hill away from the thorn tree at the bottom
+      to the yard gate at the top; the drystone wall runs along the left-hand side
+      of the top of the lane, beside the gate; the farmhouse stands at the top on
+      the right, facing down the lane; the hen-house is in the yard on the left; the
+      barn stands behind the farmhouse with the brambles behind it; exactly one thorn
+      tree
+- version: 3
+  look_hash: e9a60f6baf
+  first_needed: 19/p08
+  image: refsheets/loc-fenn_farm-v3.png
+  approved: true
+  look:
+    place: 'a small, hard-worked hill farm at Cobb''s Ford in late autumn: a steep
+      lane of brown-green grass climbing from a single crooked thorn tree with half
+      its leaves gone, yellow leaves scattered on the flat stone under it at the bottom
+      of the hill, to a low thatched stone farmhouse at the top with a plain wooden
+      bench against its wall by the door; a long drystone wall about 1.2 m high along
+      the top of the lane beside a five-bar wooden yard gate; a muddy yard with a
+      slatted wooden hen-house and brown hens, a small stone barn behind the house
+      with an old gnarled apple tree beside it, a dark bramble patch going brown behind
+      the barn; the hedges brown and gold with red berries; the hills all round brown
+      and gold'
     layout: the lane runs straight up the hill away from the thorn tree at the bottom
       to the yard gate at the top; the drystone wall runs along the left-hand side
       of the top of the lane, beside the gate; the farmhouse stands at the top on
@@ -5137,3 +5287,102 @@ prop:quartermaster_table:
       one quill pen to the right of the ledger, one brass lantern at the left end,
       and one small heap of notched wooden tally sticks at the right end; no food,
       no cups, no coins'
+prop:sim_spare:
+- version: 1
+  look_hash: 92ad7450c5
+  first_needed: 19/p02
+  image: refsheets/prop-sim_spare-v1.png
+  approved: true
+  look:
+    object: 'a plain old soldier''s sword about 95 cm long: a straight double-edged
+      blade of dull grey steel with a few nicks along the edges, a plain straight
+      iron crossguard, a grip wound with cracked dark-brown leather, a round iron
+      pommel; in a scuffed dark-brown leather scabbard with a long plain brown leather
+      strap, worn slung across the back so the hilt stands up behind the right shoulder;
+      no decoration'
+loc:tollard_valley:
+- version: 1
+  look_hash: 812e9dccb6
+  first_needed: 19/p86
+  image: refsheets/loc-tollard_valley-v1.png
+  approved: true
+  look:
+    place: 'a wide brown river valley in the south: a slow green river winding across
+      the valley floor, a small grey stone town of slate roofs on both banks, the
+      two halves joined by one long low stone bridge of seven arches with a square
+      stone toll-house standing up in the middle of the bridge like a tooth; at the
+      near end of the bridge, on the near bank, a low smithy with a smoking chimney;
+      downstream on the near bank three long low barns by the river with a railed
+      horse field beside them; at the far end of the town a small chapel with a squat
+      square tower; all round, ploughed brown fields, green pasture with sheep, trees
+      still in yellow leaf; no snow, no ash'
+    layout: 'seen from the hills to the north where the road comes down: the river
+      runs from left to right across the middle of the valley; the bridge crosses
+      it in the centre with the toll-house at its midpoint; the smithy is at the near
+      end of the bridge just right of the road; the long barns are on the near bank
+      to the right, downstream; the chapel tower is on the far bank at the far left;
+      exactly one bridge, one toll-house, one chapel tower'
+loc:tollard_barns:
+- version: 1
+  look_hash: 0953b1fd42
+  first_needed: 19/p88
+  image: refsheets/loc-tollard_barns-v1.png
+  approved: true
+  look:
+    place: 'the lord of Tollard''s long barns by the river: three long low timber
+      barns with steep thatched roofs side by side, their big double plank doors standing
+      open, straw trodden into the mud in front of them, a railed horse field beside
+      them, the slow green river behind; the Iron Company''s wagons drawn up at the
+      end, a few upturned crates and barrels by the nearest door'
+    layout: 'seen from the track in front: the three barns stand side by side facing
+      the viewer, the nearest on the left; the river runs behind them; the horse field
+      is on the right; the wagons at the left end; exactly three barns'
+sim_duckett:
+- version: 1
+  look_hash: ad14b5833e
+  first_needed: 19/p89
+  image: refsheets/sim_duckett-v1.png
+  approved: true
+  look:
+    heritage: northern European-looking, pink fair skin with ruddy cheeks
+    identity: 'Sim Duckett of the Iron Company: man, about 40, big and heavy (185
+      cm), round-shouldered and slow-moving, a soft belly, a broad flat moon face,
+      a nose broken flat and bent to his left, small mild pale-blue eyes set close
+      together, heavy pink jowls, a weak chin, sandy stubble'
+    outfit:
+      base: a stained grey quilted gambeson stretched over his belly, a brown wool
+        cloak pinned at the left shoulder with a horn toggle, brown wool trousers,
+        scuffed brown boots, a plain sword on his left hip; no helmet
+      back: plain back of the grey gambeson under the brown cloak
+    hair: thinning sandy-fair hair cropped short, the crown of his head bald and pink
+loc:tollard_smithy:
+- version: 1
+  look_hash: 30366cb49e
+  first_needed: 19/p94
+  image: refsheets/loc-tollard_smithy-v1.png
+  approved: true
+  look:
+    place: 'a smithy at the near end of a long stone bridge: a low grey stone forge
+      with a grey slate roof and one squat stone chimney trailing smoke, a wide open
+      plank door with the forge glowing orange in the dark inside, and over the door
+      one new raw-pine plank board with a dark scorched band across it; in front,
+      a small yard full of iron: cartwheel tyres leaning on the wall, a rusty plough-share,
+      a stack of pike-heads tied with wire; the cobbled road running past in front
+      and on onto the long low stone bridge, with the square stone toll-house in the
+      middle of the bridge beyond'
+    layout: 'seen from the road: the smithy stands on the left with its open door
+      facing the road and the yard in front; the road runs past it to the right and
+      onto the bridge in the right background; exactly one door, one chimney, one
+      board over the door'
+prop:vale_board:
+- version: 1
+  look_hash: 90e5e73767
+  first_needed: 19/p95
+  image: refsheets/prop-vale_board-v1.png
+  approved: true
+  look:
+    object: 'a new plank board about 1 m long and 30 cm high nailed flat over a smithy
+      door: raw pale pine not yet weathered, two iron nails at each end, with one
+      smooth band scorched dark brown across its middle where letters have been burned
+      in with a hot iron; draw the band as plain dark scorching with no letters or
+      marks in it; no hammer, no horseshoe, no paint'

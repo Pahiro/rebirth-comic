@@ -237,6 +237,30 @@ characters:
         skirt, a small white linen collar, a pale grey linen pinafore apron over it, black wool
         stockings and black leather buckle shoes
       back: plain back of the slate-blue dress, the pinafore tied in a neat bow at the small of her back
+    # PLANNED LOOK, arc 3 (Bennet, 2026-11-17): "Ash, no longer hiding". From the disowning / the founding of the
+    # Ninth she fights openly as a woman under the name Ash (story/ending-and-arcs.md). Design image:
+    # refsheets/design/wren-arc3-ash.png (Bennet's, approved). Set these through the ledger at the first panel
+    # of the look, with wren.age "about 18"; request her sheet with the design image attached and a --note to keep
+    # her face and slight build from her latest sheet. Corrections to the design image, already in the strings:
+    # the sword sits in a scabbard on her back (the image shows it bare). Bennet, 2026-11-17: keep the off-hand blade on
+    # the left hip (fighting, gutting drakes) beside the small knife on the right (whittling, the carvings), and keep
+    # the ribbon long: in action panels write it into the pose/action as trailing in the motion (a cheap motion line).
+    #   wren.hair: "very dark brown hair, almost black, grown a little past the old crop: shaggy and layered, the
+    #     ends at her jaw and the nape of her neck, a ragged fringe over her brows; no braid, no cap"
+    #   wren.outfit.base: "a fitted shirt of dark olive-green wool with a high stand collar, sleeves rolled to the
+    #     forearm; over it a close-fitting dark-brown leather corset-vest laced at the sides and fastened down the
+    #     front with small iron buckles, covering her from the collarbone to the hips; a plain leather cross-strap
+    #     from her right shoulder to her left hip carrying the scabbard on her back; one wide dark-brown leather belt
+    #     with an iron buckle; on her RIGHT hip a small plain whittling knife in a short sheath; on her LEFT hip a
+    #     long plain single-edged fighting knife (a blade about 30 cm, a plain iron guard, a black grip) in a
+    #     dark-brown leather sheath, its grip forward for her left hand;
+    #     dark-brown leather bracers with buckles and fingerless dark leather gloves; close-fitting dark-brown wool
+    #     trousers with dark leather knee cops; flat, worn, mid-calf brown leather lace-up boots with a buckled cuff"
+    #   wren.outfit.back: "the leather corset-vest laced up the back, the cross-strap over it, and Brenna's sword in
+    #     its plain dark-brown leather scabbard slung diagonally across her back, the hilt above her right shoulder,
+    #     a long black silk ribbon tied round the grip just under the cross, its two ends hanging past her shoulder
+    #     blade and streaming out behind the hilt whenever she moves"
+    #   wren.carrying: brenna_sword (the with-ribbon version; prop sheets per supporting-cast.md)
   toddler_wren:
     sheet: false   # two panels at one year old
     family: ashgrove
@@ -932,6 +956,27 @@ characters:
     outfit:
       base: "a sober brown wool coat with good silver buttons, a brown felt hat held to his chest as he bows"
       back: plain back of the brown coat
+  sim_duckett:   # derived (ch 19): kept far from Cassian's face - heavy, moon-faced, balding (men-drift-to-cassian)
+    aka: [big man, Sim, heavy man]
+    heritage: northern European-looking, pink fair skin with ruddy cheeks
+    identity: "Sim Duckett of the Iron Company: man, about 40, big and heavy (185 cm), round-shouldered and slow-moving, a soft belly, a broad flat moon face, a nose broken flat and bent to his left, small mild pale-blue eyes set close together, heavy pink jowls, a weak chin, sandy stubble"
+    hair: thinning sandy-fair hair cropped short, the crown of his head bald and pink
+    outfit:
+      base: "a stained grey quilted gambeson stretched over his belly, a brown wool cloak pinned at the left shoulder with a horn toggle, brown wool trousers, scuffed brown boots, a plain sword on his left hip; no helmet"
+      back: plain back of the grey gambeson under the brown cloak
+  hild_mule:   # derived (ch 19)
+    aka: [mule]
+    creature: true
+    sheet: false
+    identity: "Mother Hild's mule: a big, sleek dark-brown mule with a pale muzzle and long ears, a good leather saddle and bridle"
+  toll_keeper:   # derived (ch 19)
+    aka: [toll-keeper]
+    sheet: false
+    heritage: northern European-looking
+    identity: "the Tollard toll-keeper: man, about 55, stout and red-faced, shouting, a leather satchel of coins on his hip"
+    outfit:
+      base: "a green wool coat, a brown felt hat, a long staff he uses as a bar across the bridge"
+      back: plain back of the green coat
 powers:
   human:
     look: pale, cool white light like moonlight on steel, with small white sparks
@@ -1364,6 +1409,22 @@ props:
     description: "a letter of two sheets of good cream paper, close-written in a neat, slanting dark-brown hand, folded in three, the broken seal of yellow wax pressed with an eight-spoked sun wheel (the hospice seal)"
   wethers_sword:
     description: "a plain broadsword with a worn black leather grip and a simple iron crossguard, its blade notched"
+  sim_spare:   # derived (ch 19): Sim Duckett's spare, off the company's rack; Wren carries it till Brenna's sword (ch 20)
+    sheet: true
+    description: "a plain old soldier's sword about 95 cm long: a straight double-edged blade of dull grey steel with a few nicks along the edges, a plain straight iron crossguard, a grip wound with cracked dark-brown leather, a round iron pommel; in a scuffed dark-brown leather scabbard with a long plain brown leather strap, worn slung across the back so the hilt stands up behind the right shoulder; no decoration"
+  vale_board:   # derived (ch 19): the Tollard sign, the ch 3 sign mirrored (letters lettered, never drawn)
+    sheet: true
+    description: "a new plank board about 1 m long and 30 cm high nailed flat over a smithy door: raw pale pine not yet weathered, two iron nails at each end, with one smooth band scorched dark brown across its middle where letters have been burned in with a hot iron; draw the band as plain dark scorching with no letters or marks in it; no hammer, no horseshoe, no paint"
+  orders_paper:
+    description: "a single folded sheet of paper with a broken red wax seal"
+  farm_bread:
+    description: "a hunk of coarse brown bread and a wedge of pale yellow cheese"
+  marta_bowl:
+    description: "a wide plain turned-wood bowl, dark with use, with a wooden spoon in it"
+  milk_pail:
+    description: "a plain wooden pail with two iron hoops and a rope handle"
+  quill_daybook:
+    description: "the pawnshop's daybook: a long narrow book bound in scuffed grey canvas, columns of small cramped figures in brown-black ink"
 locations:
   throat_slope:
     setting: exterior
@@ -2312,6 +2373,64 @@ locations:
       in the middle of the camp a tall standard pole flying the King's crimson-and-gold sunburst banner
     layout: "the horse line runs along the front; the wagon square is on the left behind the alders; the tents spread back across the black fields behind; the tall standard pole stands in the middle of the camp; exactly one standard"
 
+  ploughed_country:   # derived (ch 19)
+    setting: exterior
+    description: >-
+      a narrow country road running west through burned country that has been ploughed: long straight grey-black
+      furrows of ash-dark turned earth to the horizon on both sides, no hedges, a few scorched trees standing up bare
+      and black out of the furrows, a pale cold late-autumn sky
+  hill_lane:   # derived (ch 19)
+    setting: exterior
+    description: >-
+      a winding lane through small hill fields the fire never reached: high hedges turned brown and gold and thick
+      with red haws and blackberries, small green-and-brown fields beyond, low rounded hills, and beyond one hedge a
+      thin line of white smoke going straight up from a bonfire of leaves
+  south_road:   # derived (ch 19-20)
+    setting: exterior
+    description: >-
+      a rutted muddy road running south over bare rolling brown hills, puddles in the ruts, low drystone walls along
+      it, no buildings
+  tollard_valley:   # derived (ch 19): seen from the road coming down out of the hills
+    setting: exterior
+    sheet: true
+    description: >-
+      a wide brown river valley in the south: a slow green river winding across the valley floor, a small grey
+      stone town of slate roofs on both banks, the two halves joined by one long low stone bridge of seven arches
+      with a square stone toll-house standing up in the middle of the bridge like a tooth; at the near end of the
+      bridge, on the near bank, a low smithy with a smoking chimney; downstream on the near bank three long low
+      barns by the river with a railed horse field beside them; at the far end of the town a small chapel with a
+      squat square tower; all round, ploughed brown fields, green pasture with sheep, trees still in yellow leaf; no
+      snow, no ash
+    layout: >-
+      seen from the hills to the north where the road comes down: the river runs from left to right across the middle
+      of the valley; the bridge crosses it in the centre with the toll-house at its midpoint; the smithy is at the near
+      end of the bridge just right of the road; the long barns are on the near bank to the right, downstream; the
+      chapel tower is on the far bank at the far left; exactly one bridge, one toll-house, one chapel tower
+  tollard_barns:   # derived (ch 19-21): the lord's long barns, the Iron Company's winter quarters
+    setting: exterior
+    sheet: true
+    description: >-
+      the lord of Tollard's long barns by the river: three long low timber barns with steep thatched roofs side by
+      side, their big double plank doors standing open, straw trodden into the mud in front of them, a railed
+      horse field beside them, the slow green river behind; the Iron Company's wagons drawn up at the end, a few
+      upturned crates and barrels by the nearest door
+    layout: >-
+      seen from the track in front: the three barns stand side by side facing the viewer, the nearest on the left;
+      the river runs behind them; the horse field is on the right; the wagons at the left end; exactly three barns
+  tollard_smithy:   # derived (ch 19-20): the Vale forge at the near end of Tollard bridge
+    setting: exterior
+    sheet: true
+    description: >-
+      a smithy at the near end of a long stone bridge: a low grey stone forge with a grey slate roof and one squat
+      stone chimney trailing smoke, a wide open plank door with the forge glowing orange in the dark inside, and over
+      the door one new raw-pine plank board with a dark scorched band across it; in front, a small yard full of iron:
+      cartwheel tyres leaning on the wall, a rusty plough-share, a stack of pike-heads tied with wire; the cobbled road
+      running past in front and on onto the long low stone bridge, with the square stone toll-house in the middle of
+      the bridge beyond
+    layout: >-
+      seen from the road: the smithy stands on the left with its open door facing the road and the yard in front; the
+      road runs past it to the right and onto the bridge in the right background; exactly one door, one chimney, one
+      board over the door
 prompt_state_keys: [time, weather]
 
 constraints:

@@ -185,6 +185,9 @@ What makes Wren's narration sound like her. Keep these, but don't lean on them.
 | **The rings in the dust** on the stillroom's white shelf | ch 27 | Arc 9: Hild's testimony, or an inspector counting the shelves *(idea)* |
 | **Two lives a quarter of an hour apart**: the noon bell, the woodshed, "There are no outlying stations in a town" | ch 20 | Any later posting where the hospice and the company share a town |
 | **The four on the gate bar**: fox, hare, Captain with his red saddle, the knight with his hilt at his lips | ch 19–29 | Ledger: the carved animals lined up in Rook's bunk (arc 4) |
+| **"How many days is spring?" / "More than twenty."** Rook counts in what Davy taught her; she puts the bread down and walks to the brambles, "I knew that walk" (Brenna at twelve) | ch 19 | The first day of spring at the gate; Rook counts the days on her fingers again *(idea)* |
+| **Rook lifts one hand** from the gate as Wren goes down the lane: "She'd never done that before." | ch 19 | Rook's hand: the sleeve (ch 22), the hand on the hill (ch 29) |
+| **Sim Duckett's spare**: the borrowed sword from the rack, oiled at the barn door; "Sim Duckett wants it back." Sim is the man who dies (see `supporting-cast.md`) | ch 19, 20 | Sim seen in the line in the ch 26 herd panels (comic only) |
 | **Rook's sleeve, then her hand**: she keeps the sleeve all day (ch 22); holds the hand all the way down (ch 29) | ch 22, 29 | |
 | **Rook laughs for the first time** in this life, on the hill | ch 29 | Don't spend it again soon |
 | **"A door that locks from the inside... You can come in."** (her want, in `supporting-cast.md`, now spoken) | ch 29 | Her house in the epilogue, with the door |

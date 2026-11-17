@@ -442,7 +442,14 @@ It has to be Edric's only choice, and it's secretly the one way he can save her 
 - Lord Edric sells Wren's hand to Baron Voss. Wren fixes the debts with future knowledge: a silver
   claim that strikes, grain contracts that pay out when the war comes, a mana spring under the
   family's worthless marsh.
-- Cast out (arc 3), she lives as a mercenary under another name. Lady Isolde learns the truth late
+- Cast out (arc 3), she lives as a mercenary. **She stops passing as a man** (Bennet, 2026-11-17):
+  Ash was only ever there to keep anyone from finding Lady Wren Ashgrove, and once she's disowned
+  there's nothing left to hide. From the disowning on she fights openly as a woman, with no binding
+  and no lad's jerkin, and her combat outfit is cut for her (the arc 3 look, from the founding of
+  the Ninth). **She keeps the name Ash** (Bennet, 2026-11-17): the company has known Ash is a girl
+  since Dagny's "Ash is a girl" at Tam's fire (ch 23), and by the end of arc 2 "Ash" already
+  carries weight in the mercenary world as a fighter. The name was never what hid her; the lad was.
+  Lady Isolde learns the truth late
   (start of arc 10).
 - Halden's proposal, rejection and slow rivalry. He rises as the kingdom's champion on other
   people's deaths: he sends companies into hopeless fights, then claims their victories, and he is
