@@ -181,7 +181,9 @@ What makes Wren's narration sound like her. Keep these, but don't lean on them.
 | **"Four coppers the bushel."** The quartermaster in very good boots; the old life's Ashgate road, the horses eaten (M3) | ch 18 | The hungry winter (arc 3): she knows the price before anyone |
 | **"Its own fire took the heart."** The Church man at Scarrow | ch 26 | Crane reads that report in arc 6, beside "Remarkable silk" |
 | **Brenna**: "You talk like Da."; the miller who will never be; the bellows "My father's... It burned."; the days marked on the barn beam; the hammer mark | ch 20 | Brenna meets Wren again with the sword in arc 3+ *(idea)* |
-| **Sim Duckett's spare**: the sword borrowed at Tollard | ch 20 | |
+| **Hild's kindness**: she straightens Wren's coif with both hands, "There'll be another one, child", and puts her down for the night ward | ch 22 | Arc 9, Hild as witness: the same hands, the same "child" *(idea)* |
+| **The rings in the dust** on the stillroom's white shelf | ch 27 | Arc 9: Hild's testimony, or an inspector counting the shelves *(idea)* |
+| **Two lives a quarter of an hour apart**: the noon bell, the woodshed, "There are no outlying stations in a town" | ch 20 | Any later posting where the hospice and the company share a town |
 | **The four on the gate bar**: fox, hare, Captain with his red saddle, the knight with his hilt at his lips | ch 19–29 | Ledger: the carved animals lined up in Rook's bunk (arc 4) |
 | **Rook's sleeve, then her hand**: she keeps the sleeve all day (ch 22); holds the hand all the way down (ch 29) | ch 22, 29 | |
 | **Rook laughs for the first time** in this life, on the hill | ch 29 | Don't spend it again soon |

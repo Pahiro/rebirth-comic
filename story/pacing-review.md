@@ -38,6 +38,12 @@ scroll. Each major beat should get the following:
    framing, angle and pose with the new people in it. Readers who remember feel it; readers who
    don't still get a good panel. No inset flashbacks, no "remember when" narration.
 7. **Light before dark.** Give a character a warm or funny chapter just before they're hurt.
+8. **Captions carry only what the picture can't (Bennet, 2026-11-17).** The comic is more visual than
+   the prose. When the prose becomes panels, every line that describes the setting, someone's looks or
+   what they do is dropped: the panel shows it. A caption keeps Wren's head (what she knows, judges,
+   remembers), what can't be drawn (time, offstage sound, a number), and the odd dry line in her voice.
+   Most panels carry none; a part averages under 10 narration words a panel (parts 16–18 ran 23–36).
+   The rules and the cut list are in the skill's `references/webtoon-lettering.md`.
 
 ## Callback ledger
 
@@ -109,8 +115,9 @@ reader recognises it: an echoed line, an object, or a mirrored panel.
 | **(new)** Halden's levy archer in the dark leading villagers out, face unseen | arc 5 | Revealed as Joren in arc 7. Readers who noticed the bow feel clever. | Hidden in plain sight |
 | **(new)** The money plants M1–M7 (`outline-arc2.md`): the soldier's knowledge, the marsh hum, the hungry winter, the stake through Quill (hill grain, Lowrie's Rake), Maribel's letters counting the debt, the grain price rising | arc 2 | Arc 3: she fixes the finances in secret through Quill and Maribel; the money arrives after she's gone; the house is saved at the start of arc 10 | Plants for a payoff (planted ch 15–27 *(draft)*; M1 planted ch 17: Tam's short bread, "You can't trade on what you remember") |
 | **(new)** The blank applewood (ch 14: "nothing had come out of it") and Maribel's "You will." | ch 14 | Arc 2 (ch 22 in the draft): a little knight with his hilt at his lips; Rook: "Who's that?"; the tears for Rusk | Object; echoed line unspoken (ch 17: blank again at Tam's fire; paid ch 22 *(draft)*) |
-| **(new)** The binding: Wren fills out a little and binds her chest as Ash from year 2; Dagny sees her rebinding at the river | arc 2 | Dagny's "Ash is a girl" at the fire; the binding as daily ritual, mirroring Isolde's braiding | Ritual (planted ch 21, paid ch 23 *(draft)*) |
-| Mother Hild's elixir racket | arc 2 | Ch 27: the stillroom is short after Scarrow and a man Wren knows dies of a burn the white could have eased (Bennet, 2026-11-15). Arc 9: she's a witness against the Church, and it costs her the habit, the house and her liberty | Character returns (planted ch 16: the red-lantern buyer; ch 24 *(draft)*: Hild "I'd not keep the other one waiting") |
+| **(new)** The binding: Wren fills out a little and binds her chest as Ash from year 2; Dagny sees her rebinding at the river | arc 2 | Dagny's "Ash is a girl" at the fire; the binding as daily ritual, mirroring Isolde's braiding | Ritual (planted ch 20 *(draft; moved from ch 21, 2026-11-17)*, paid ch 23 *(draft)*) |
+| Mother Hild's elixir racket | arc 2 | Ch 27: the stillroom is short after Scarrow and a man Wren knows dies of a burn the white could have eased (Bennet, 2026-11-15). Arc 9: she's a witness against the Church, and it costs her the habit, the house and her liberty | Character returns (planted ch 16: the red-lantern buyer; ch 22 *(draft)*: Hild straightens the coif, "There'll be another one, child"; ch 24 *(draft)*: Hild "I'd not keep the other one waiting"; paid ch 27 *(draft)*: Sim Duckett dies in the burns row, "You said you'd count it, child") |
+| **(new)** Sim Duckett: his spare sword ("Sim Duckett wants it back"), the winter fever on the Tollard ward where he nearly knows the novice ("You've a look of a lad we've got"; Agnet: "They all see somebody, in the fever") | ch 19, 20 | Burned at Scarrow, he dies at the hospice for want of the white; he asks if she's his sister and never knows her | Character pays (planted ch 19–20 *(draft)*, paid ch 27 *(draft)*) |
 | Sarneth's young save Rook | arc 4 | The freed young recognise Rook in the dragons' realm (arc 10) | Character returns |
 | Each heart's tell (shown only while she uses it) | arcs 4–10 | All of them at once when Rook finds out (end of Season 2), and her ember eyes at the Sun Altar (arc 9) | Visual |
 | **(new)** Dagny promises to teach Rook to braid "when you've hair worth braiding" | arc 3–8 | Rook's hair is in Dagny's braids at her wedding (epilogue) | Object |

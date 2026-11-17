@@ -64,6 +64,13 @@ everyone's position planned. So each action chapter gets, before its part script
   be reworked for length when each chapter is planned; the chapter shapes below are the story, not the
   final panel budget.
 
+**Re-cut for length (Bennet, 2026-11-17): about 3,400 words a chapter.** Chapters 19–29 were re-cut on
+scene breaks: ch 19 ends on the VALE board; the binding closes ch 20; ch 25 ends as the herd comes out of the
+mist; ch 26 ends on the ring; ch 27 opens on Tam and ends on Sim Duckett's death; ch 28 opens on Maribel's
+letter. New scenes: two lives at Tollard and Sim on the ward (ch 20), Hild at the stillroom door (ch 22),
+the burns row (ch 27). Ch 22, 23, 24 and 29 stay short (2,600–2,900): quiet chapters whose panels come
+from silent beats. Moved scenes are marked *(moved … 2026-11-17)* in the tables below.
+
 ## Through-lines
 
 - **The cover and its costs.** Mother Hild signs her duty rolls and forwards her letters home through
@@ -265,11 +272,14 @@ river could sit here or in 21, once the binding has started; see "Her figure, an
 |---|---|---|---|---|
 | 1 | **Leave, and the gate.** The campaign closes for the year; the companies go south. Rook on the gate, the stone empty. Wren tells her she'll be away until spring; "Are you coming back?" She gives her Captain: "You can have him until I come back." She tells Marta a lady may come on her rounds, and to let her in | Rook has a pledge; the winter's waiting is set up | Captain paid; Maribel's winter visits sourced | Captain unpaid; the winter has no weight |
 | 2 | **Quill**, therefore: she has to pay the Fenns through the winter, so she goes to Wendle with her wages and the last scale money. She pays the quarter twice, then the rest: forward grain from the unburned hill farms and Lowrie's Rake for the price of a mule. "You're mad, little miss." An Ironhills factor was sniffing at the Rake too (M7). Quill has heard of the ghost: it's gone for a soldier. Nib on the counter | The stake is laid; Quill keeps the money | M4, M7; Nib; the ghost | The arc 3 rescue has no stake |
+| 3 | **The march to Tollard** *(moved from ch 20, 2026-11-17)*. "Tollard. I knew the name" at the orders (she bought the Vales' contract there herself, ch 12). Six days south, the snow a grey wall behind them every afternoon; the green south; the toll-house like a tooth; the barns and the chapel a quarter of an hour apart. Gage: Sim Duckett wants his spare back; get yourself measured for a proper one at the smithy by the bridge, "an old man and his girl" | She has to walk into her family's forge | The march as wide silent panels; Sim planted | No reason to meet them |
+| 4 | **The board**, therefore: VALE over the smithy door, the A too big. She stops in the road and can't go on. **Chapter ends here** | The cliffhanger | Mirror of ch 3 | Ch 20 opens cold |
 
 **Timeline.** Day 1 (late autumn): the company paid off at Wendle for the season, two days' leave. Day 1:
-Cobb's Ford. Day 2: Wendle. Day 4: the company marches south. **Who knows what:** Wren knows the hungry
-winter and the Rake strike from the old life (soldier's knowledge, M1/M3). Quill knows only that she's
-"mad".
+Cobb's Ford. Day 2: Wendle. Day 4: the company marches south (six days). Day 10: Tollard. Day 11: Gage's
+order and the board. **Who knows what:** Wren knows the hungry winter and the Rake strike from the old life
+(soldier's knowledge, M1/M3). Quill knows only that she's "mad". Wren has known the Vales are at Tollard
+since she bought the contract (ch 12); the orders tell her the company is going there.
 
 ### 20. Tollard
 First winter. The company goes south into winter quarters at Tollard, and the hospice winters with the
@@ -281,14 +291,18 @@ late. Too far to ride to Rook: the ritual breaks, and Wren counts the weeks.
 
 | # | Scene | What changes | What it adds | Lost if cut |
 |---|---|---|---|---|
-| 1 | **Tollard.** The company comes down to the toll bridge; the hospice sets up at the town chapel. Over the forge at the bridge end, a new board: VALE, burned in by a man who can't spell anything else (the ch 3 sign, mirrored). Gage: get yourself a proper sword | She has to walk into her family's forge | Mirror of ch 3 | No reason to meet them |
+| 1 | *(moved to ch 19 as scenes 3–4, 2026-11-17; ch 20 opens on her mother with the bucket, "Want something, love?")* | | | |
 | 2 | **The forge**, therefore: the smith grumbling, the mother on the bench, Brenna at the anvil. Wren orders the sword and answers Brenna's questions the way Cassian would; "You talk like my father." The mother teases Brenna about lads; there's no time for lads. Wren thinks of the miller two valleys over, once, and says nothing | Brenna takes the work; Wren knows what saving them cost | The miller she'll never meet | The cost of ch 12 never felt |
-| 3 | **The forging**, over weeks: Ash works the bellows; her hands know the forge, and she has to be clumsier. The weeks counted on the toll-house wall; snow on the road north; the ritual broken | The sword exists; Rook waits | `brenna_sword` built on the page | The sword arrives from nowhere |
-| 4 | **Midwinter**, therefore: she writes Brenna a letter she can't sign and sends it to arrive on the day. When she collects the sword, it's pinned over the bellows: "Somebody's sweet on me and too shy to say. Or mad." The sword in her hand | The first letter, on time | The anonymous letters ritual | Brenna's letters unpaid |
+| 2b | **Two lives in one town** *(new, 2026-11-17)*: Hild, "There are no outlying stations in a town, child." Matins to noon on the chapel-hall ward; the woodshed at the noon bell; afternoons the forge, nights the barn. Week 2: the winter fever brings **Sim Duckett** to the end cot; Wren nurses him in her habit; "You've a look of a lad we've got." Agnet: "They all see somebody, in the fever." Back in the barn he shakes it off | The cover tested from the company's side; Wren learns how near a quarter of an hour is | The clock of the double life; Sim set up for ch 27 | The winter's double life unexplained; Sim's death lands on a stranger |
+| 3 | **The forging**, over weeks: Ash works the bellows; her hands know the forge, and she has to be clumsier. The weeks counted on the barn beam; snow on the road north; the ritual broken | The sword exists; Rook waits | `brenna_sword` built on the page | The sword arrives from nowhere |
+| 4 | **Midwinter**, therefore: she writes Brenna a letter she can't sign and sends it to arrive on the day. When she collects the sword, it's pinned over the bellows: "Somebody's sweet on me and too shy to say. Or mad." The sword in her hand; Sim's spare given back | The first letter, on time | The anonymous letters ritual | Brenna's letters unpaid |
+| 5 | **The binding** *(moved from ch 21, 2026-11-17)*: the morning they march north, in the last stall of the long barn; she turned sixteen in the straw; the linen from the hospice stores, three times round | The disguise gets a daily cost | The ritual frame, to repeat | The binding has no start |
 
-**Timeline.** Week 1 of winter: the march south (6 days). Weeks 2–8: the forging. Midwinter: the letter.
-The week after: the sword. Late winter: the thaw. **Who knows what:** the Vales know a lad called Ash who
-pays in silver and talks like the smith. Nobody knows the letter's writer.
+**Timeline.** Day 1 at Tollard (the day after the board): the forge. Week 2: Sim's fever (four days). Weeks
+3–4: the forging. Midwinter: the letter. The new year: the sword. Last week of winter: her sixteenth birthday.
+The thaw: the binding, the march north. **Who knows what:** the Vales know a lad called Ash who pays in silver
+and talks like the smith. Nobody knows the letter's writer. Sim half-saw Ash in a novice's coif and put it down
+to the fever; Agnet said so first.
 
 ### 21. The Gate in Spring
 Year 2. Back to the Eastmarch; the second campaign. The first visit to Rook after the winter: Rook waited
@@ -305,7 +319,7 @@ battlefield, Maribel's in the courts (it's why the money rescue in arc 3 is thei
 
 | # | Scene | What changes | What it adds | Lost if cut |
 |---|---|---|---|---|
-| 1 | **The binding.** Before dawn on the morning they march north, alone, back to the camera: the linen pulled and tucked. She's filled out over the winter; the jerkin doesn't do it any more | The disguise gets a daily cost | The ritual frame, to repeat | The binding has no start |
+| 1 | *(moved to the end of ch 20, 2026-11-17; ch 21 opens on the march north)* | | | |
 | 2 | **The old drake**, therefore: the hill farms pay the company to clear the drakes that wintered in the burned country. An old drake leads a pack out of a quarry; the bound ribs cost her breath for the first time; she makes the kill at Tempered in the confusion and takes the heart at night: crumbs. The hunger | She learns what the binding costs in a fight; the hunger has nothing to eat | Action (map, beat sheet) | The hunger never on the page |
 | 3 | **The gate**, therefore: Cobb's Ford is two hours from the contract, so she takes her first day. Rook on the gate won't come down. Maribel comes out of the farmhouse with Marta: she's on her round, with Hob at the horses. Rook climbs down and runs to the lady, with Captain | Maribel sees the soldier; Rook's wound shows | The thread's turn | The sisters' partnership has no start |
 | 4 | **Behind the barn.** Maribel looks at the breeches and the sword a long time. "I don't want to know." Then: "Come home at midwinter." Rook comes to Wren last, and tells her the lady cried when she saw Captain. "Are you coming back?" / "Yes." | The sisters become partners; Rook forgives a little | "Come home at midwinter" (ch 28) | Ch 28 has no promise to keep |
@@ -326,12 +340,13 @@ letter that week (M5): Mags still sets out a cup; the debts.
 
 | # | Scene | What changes | What it adds | Lost if cut |
 |---|---|---|---|---|
-| 1 | **Maribel's letter**, the day before the anniversary, at Brindle: Mags still sets out his cup on Dawndays; the billets still unpaid, Father up with the accounts (M5). Wren writes back about the wards | The day can't be ignored | M5 | The carving has no trigger |
+| 1 | **Maribel's letter**, the day before the anniversary, in the novices' tent (the hospice is with the army near Millbeck that summer; the prose never says Brindle): Mags still sets out his cup on Dawndays; the billets still unpaid, Father up with the accounts (M5). Wren writes back about the wards | The day can't be ignored | M5 | The carving has no trigger |
 | 2 | **The parapet**, therefore: the company is camped at Millbeck, guarding the road. She sits on the bridge parapet all night with the applewood. Gage sits beside her a while and doesn't ask. By first light it's a little knight with his hilt at his lips | The carving comes out of her | The Millbeck parapet thread; Gage waiting | No knight |
 | 3 | **The gate.** She brings it up the lane. Rook puts it on the bar by the fox and the hare. "Who's that?" Wren can't answer, and it comes out of her, silently, in front of the one person she can't explain it to. Rook takes her sleeve and keeps it | The tears for Rusk are paid | The arc's quiet peak before Tam | The Rusk thread never closes |
+| 4 | **Hild at the stillroom door** *(new, 2026-11-17)*: Wren comes in after dark with her face still swollen. Hild doesn't ask; she straightens Wren's coif, "There'll be another one, child," and puts her down for the night ward. She has decided the squire left her | Hild's lover story hardens (ch 16), and Hild is kind | Hild human before ch 27's cost; the source of "the other one" (ch 24) | Ch 24's line rests on ch 16 alone |
 
-**Timeline.** High summer, year 2. Day 1: the letter at Brindle. Night 1: the parapet. Day 2: Cobb's Ford
-(an hour and a half from Millbeck). **Who knows what:** Rook knows nothing of Rusk except the empty stone.
+**Timeline.** High summer, year 2. Day 1: the letter in the novices' tent. Night 1: the parapet. Day 2: Cobb's Ford
+(an hour and a half from Millbeck); after dark, the hospice and Hild; the letter to Maribel. **Who knows what:** Rook knows nothing of Rusk except the empty stone.
 
 ### 23. Tam's Fire
 Light before dark (comic rule 7). Tam's warmest chapter: a long night in camp, Tam's songs with the words
@@ -382,9 +397,10 @@ and she doesn't. The company's last whole night (a quiet panel before the hit).
 | 2 | **The order.** Gage reads it aloud at the wagons: the companies go in first to break the herd and draw the dragon down; the Radiants follow "when it's spent". He knows what it is. "It's the contract." Dagny swears; the twins bet; Tam goes to see about the pot | The company takes the forlorn hope | Gage's code | No choice made |
 | 3 | **What she can't do.** Wren weighs it, on the ridge at night, looking down at the dragon: tell Gage (what?), go alone (into hundreds), refuse (desertion, the noose, and the company goes anyway). She chooses the smoke: when the herd breaks, she'll go for the dragon where nobody can see | Her plan | The cost counted, the soldier's way | Ch 26's choice unprepared |
 | 4 | **The last fire.** Quieter. Tam's song. Then Ash and Gage on watch: he waits for her to tell him, and she doesn't. His unlit pipe: he'll light it the day he's paid off for good | The last whole night | The quiet panel before the hit | No held breath before ch 26 |
+| 5 | **Dawn at the valley mouth** *(moved from ch 26, 2026-11-17)*: the mist; the wedge across the beck; Gage at the corner, Tam behind him with the spare spears and his ladle ("You'll break it"). The Drover calls; the herd stands; the charge felt through the boots; "Spears." **Chapter ends on "Then they came out of it."** | Positions fixed for the beat sheet | The quiet before, and the cliffhanger | The reshuffle can't be followed |
 
 **Timeline.** Autumn, year 2, about three weeks after ch 24. Day 1: the ridge at noon; the order at dusk.
-Night 1: the ridge, the fire, the watch. Day 2, dawn: ch 26.
+Night 1: the ridge, the fire, the watch. Day 2, dawn: the valley mouth, to the charge.
 
 ### 26. The Drover
 The battle. The herd breaks on the company; the Drover comes down. The reshuffle: because Gage is alive,
@@ -399,14 +415,13 @@ dies because Gage is alive *and* because she went; she sees it only afterwards.
 
 | # | Scene | What changes | What it adds | Lost if cut |
 |---|---|---|---|---|
-| 1 | **Dawn at the valley mouth.** The companies in a wedge across the beck; the Iron Company on the left; Gage at the left corner, Tam behind him with the spare spears. The quiet before | Positions fixed for the beat sheet | Map and camera continuity | The reshuffle can't be followed |
-| 2 | **The herd**, therefore: the line holds, breaks, holds. The Drover comes down out of its own smoke; fire along the beck; the line burning | The battle turns | Action | — |
+| 1 | *(moved to the end of ch 25, 2026-11-17; ch 26 opens on "A grey wall.")* | | | |
+| 2 | **The herd**, therefore (comic only: **Sim Duckett** seen in the line to the right of the corner, where the fire comes along it; Bennet, 2026-11-17): the line holds, breaks, holds. The Drover comes down out of its own smoke; fire along the beck; the line burning | The battle turns | Action | — |
 | 3 | **The smoke.** Ash goes into it. Gage sees the lad go and leaves the corner to follow; Tam steps up into it | The reshuffle | The cost, set up on the page | Tam's death is random |
 | 4 | **Radiant.** Out of sight, she opens the door for the first time since the bridge. The fight: the dragon nearly kills her; the binding won't let her breathe and she cuts it; the killing stroke. The heart, taken where nobody can see | First true dragon | Action peak | — |
-| 5 | **The corner.** She comes back out of the smoke. The company on its knees round someone. Gage alive, standing. Tam | Tam dies | The beat, nearly silent | The arc's peak |
-| 6 | **Halden's Radiants** ride down onto a dead dragon, and Halden stands on it. The Church's man: its fire took the heart, it happens with the old ones | Halden takes it | The arc 9 image laid | Halden's climb |
+| 5 | **The ring.** She comes back out of the smoke. The company isn't standing in a line any more: a ring, some kneeling. **Chapter ends here** (the rest moved to ch 27, 2026-11-17) | Tam's death held over the break | The cliffhanger | — |
 
-**Timeline.** One day, autumn, year 2: dawn to noon.
+**Timeline.** One day, autumn, year 2: the charge to the end of the fighting.
 
 ### 27. The Pot and the Ladle
 Aftermath (the rule after a major peak). Tam buried; Odo prays over him; his pot and ladle (they go with
@@ -418,15 +433,17 @@ the debts again (M5, sets arc 3).
 
 | # | Scene | What changes | What it adds | Lost if cut |
 |---|---|---|---|---|
+| 0 | **The corner** *(moved from ch 26, 2026-11-17)*: "The Iron Company was standing in a ring." Tam at the corner, eyes open, ladle in his belt; Dagny: "He took the corner. When you went." Gage doesn't ask. Halden's Radiants ride down; Halden stands on the dragon; "Its own fire took the heart." Odo closes Tam's eyes; Wren keeps her helm down, not knowing her eyes' colour | Tam dies; Halden takes it | The beat, nearly silent; the arc 9 image laid | The arc's peak |
 | 1 | **The water.** That night the heart rises; she gets away to the beck below the valley and sits in it until the tells fade (the ch 5 pool, mirrored) | The heart's surge; she nearly can't hide it | Mirror of ch 5 | Ch 28's volatility has no root |
 | 2 | **Gage at first light**, therefore: he finds her coming back up. "Who taught you to fight like that?" / "Somebody I owe." He nods as if that answered it | He's seen enough; he still doesn't ask | The ch 7 line, now Rusk | — |
 | 3 | **Tam's burying.** Odo prays over him. The pot and the ladle: Gage gives them to Ash, "He said you could cook." The list: Old Tam | The first name she loses by changing something | The pot and ladle (arc 3) | The aftermath chapter |
-| 4 | **Brindle**, therefore (she has to be seen): the herald cries Halden the kingdom's champion; the company's name is in no dispatch. Quill's bill for a girth she hasn't bought: grain dear and rising, the farms holding, and he doesn't call her mad (M6). Maribel's letter: Ser Halden has written to Father; the debts (M5) | Halden named; the stake starts to pay | M5, M6 | Arc 3 unset |
+| 4 | **Brindle**, therefore (she has to be seen): the herald cries Halden the kingdom's champion; the company's name is in no dispatch. Quill's bill for a girth she hasn't bought: grain dear and rising, the farms holding, and he doesn't call her mad (M6). (Maribel's letter moved to ch 28) | Halden named; the stake starts to pay | M5, M6 | Arc 3 unset |
+| 5 | **The burns row** *(written 2026-11-17; Bennet, 2026-11-15)*, therefore (she's at the hospice): **Sim Duckett** is the fourth cot, burned at Scarrow. No white: "Mother gave them to the knights." The stillroom: rings in the dust on the bare shelf. Hild: "You said you'd count it, child. You haven't been here to count." Write to the Luminant, and he'll ask for the rolls. Wren sits with Sim through the night; he asks if she's his sister; "Yes." He dies before light, and never knew whose hand it was. **Chapter ends here.** Maribel's letter moves to ch 28 | Hild's bargain costs a man Wren knows; the debt is partly hers, and she can't pay it without losing the cover | Hild's cost; Sim (ch 19, 20) paid | Hild's bargain is free |
 
-**To add (Bennet, 2026-11-15): Hild's bargain has a cost.** At Brindle the wounded from Scarrow are in the wards and the stillroom is short of dawnmilk, the white Hild sold on the red-lantern nights. A man Wren knows (a company man burned at Scarrow; who is still open) dies of a burn the white could have eased. She counted the stock in ch 16 and kept the bargain, so the debt is partly hers; she can't break Hild without breaking her cover, and Hild knows it. Ch 27's prose draft needs this scene before sign-off.
-
-**Timeline.** Day 1 night: the water. Day 2 dawn: Gage; noon: the burying. Day 5: Brindle. **Who knows
-what:** Gage has seen a kill nobody else saw and doesn't ask. Halden's dispatch names only himself.
+**Timeline.** Day 1 night: the water. Day 2 dawn: Gage; noon: the burying. Day 5: Brindle, the herald,
+Quill's bill, the burns row; Sim dies before light on day 6. **Who knows what:** Gage has seen a kill nobody
+else saw and doesn't ask. Halden's dispatch names only himself. Hild knows Wren can't report her without her
+rolls being read; Wren knows it too.
 
 ### 28. Leave
 Midwinter, year 2, the first time home since she left (Maribel's "Come home at midwinter", ch 21). The
@@ -444,6 +461,7 @@ waster on the rack; Mags. Petch's levy isn't home yet.
 
 | # | Scene | What changes | What it adds | Lost if cut |
 |---|---|---|---|---|
+| 0 | **The letter** *(moved from ch 27, 2026-11-17)*: a fortnight after Scarrow, Maribel's letter at the hospice: Halden has written to Father; the moneylender; Grandmother's silver; "Come home at midwinter. You said you would." Wren's reply: *I'm coming home.* | The promise is answered | M5; the bridge into leave | Ch 28 opens cold |
 | 1 | **Home.** Hob brings her up the drive in her novice's habit through the snow. The house: Isolde at the door without her mask, for a moment; Edric with Halden's letter (the champion asks after his devout bride) and the accounts; Mags with the cup; the empty practice yard and the waster on the rack | She's home, and can't rest in it | The whole house on the page | No home to come back to |
 | 2 | **Days of it**, therefore: she can't sleep, can't sit in silence, her hands shake at table; when Maribel touches her wrist there's a snap of heat. Maribel notices, worries, won't let it go | The pressure builds | Showing the burden | The outburst has no build |
 | 3 | **The outburst.** In the old nursery, Maribel pushes once more. Wren cuts her down in the captain's voice, cold and exact, words only, and leaves the room. No eyes | The arc's one outburst | The shard's hunger at home | Arc 2's outburst |

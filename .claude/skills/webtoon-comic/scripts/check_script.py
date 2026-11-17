@@ -51,6 +51,7 @@ SETTING_CONFLICTS = {
 # Ethnicity/skin words that must live only in `heritage`, never in `identity`.
 SKIN_WORDS = [" skin", "skinned", "complexion", "caucasian", "asian",
               "african", "latina", "latino", "hispanic", "european", "indian", "arab"]
+NARRATION_BUDGET = 10     # narration words a panel, averaged over the part (lettering guide)
 HARD_SETTING_WORDS = {"outdoors", "indoors", "open sky", "inside the room", "in the street"}
 # Medium/style words that cause art-style drift if they appear per panel.
 STYLE_WORDS = ["photorealistic", "hyperrealistic", "realistic style", "3d render", "cgi",
@@ -406,6 +407,7 @@ def check(comic, part_no):
     ledger = load(comic / "state.yaml")
     script = load(comic / "parts" / f"part-{part_no:02d}.yaml")
     errors, warns, prompts = [], [], []
+    narr_words, narr_panels = 0, set()
 
     for field in ("style", "characters", "locations"):
         if not bible.get(field):
@@ -616,8 +618,19 @@ def check(comic, part_no):
             if t.get("type") not in ("speech", "shout", "whisper", "song", "thought", "narration", "sfx"):
                 errors.append(f"{tag}: text type '{t.get('type')}' unknown")
 
+            if t.get("type") == "narration":
+                narr_words += len(words.split())
+                narr_panels.add(pid)
+
         if not any(e.startswith(tag + ":") for e in errors):
             prompts.append((pid, panel, state))
+
+    n_panels = len(script.get("panels") or [])
+    if n_panels and narr_words / n_panels > NARRATION_BUDGET:
+        warns.append(f"part: {narr_words} narration words over {n_panels} panels "
+                     f"({narr_words / n_panels:.0f} a panel, {len(narr_panels)} panels captioned); "
+                     f"budget is under {NARRATION_BUDGET} a panel — keep only what the picture can't show "
+                     f"(references/webtoon-lettering.md, 'Narration carries only what the picture can't')")
 
     return errors, warns, prompts
 

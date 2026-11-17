@@ -27,6 +27,25 @@
   - `narration`: caption box, top-left inside the panel it introduces; keep it short
   - `sfx`: big coloured lettering placed on the art, kept to a word or two
 
+## Narration carries only what the picture can't
+The prose is a source, not a caption track. When a line of prose becomes a panel, the picture has
+already said everything it describes, so cut those words from the caption. Keep a caption only for:
+- **what's inside her head:** a judgement, a decision, a memory, what she knows that the people around her don't
+- **what can't be drawn:** time passing ("Six days."), a sound or smell offstage, a number, a name the reader needs
+- **the voice:** the one dry line that is Wren, kept short ("He'd never been able to do an A.")
+
+Cut, every time:
+- setting and appearance ("a low stone place with a slate roof"): that's the panel
+- action and blocking ("He came and leaned on the parapet"; "Dagny bellowed from the water"): that's the panel, and the balloon's tail
+- speech tags and stage directions ("he said, not looking round")
+- feelings the face already shows, and feelings at a beat (comic rule 4)
+- explanations of lore, customs or callbacks
+
+**Budget:** most panels carry no caption. A part averages under 10 narration words a panel (about
+1,000 for a 100-panel part; parts 16–18 ran 23–36). One caption to a panel, rarely two; a run of silent
+panels is the point, not a gap. Shorten what you keep: "Six days to Tollard, and the snow behind us all the
+way" becomes "Six days. The snow came after us." `check_script.py` warns when a part runs over the budget.
+
 ## What never goes in an image prompt
 Dialogue, captions, signs with words, sound effects. Image models garble text, and baked-in text can't be fixed. Describe a sign as "a hand-painted warning sign" and letter it as `sfx` if the words matter.
 
