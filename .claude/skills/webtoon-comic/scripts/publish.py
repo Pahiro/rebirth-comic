@@ -14,9 +14,9 @@ writes DIR (default COMIC/site/):
   part-NN/NN.jpg      the slices
 The site is plain static files, so any web server can host it. Parts without slices are listed as
 "coming soon". Pages carry noindex, so search engines leave a family site alone. The reader
-remembers each visitor's place (localStorage) and the title page offers to continue from it. An arc
-that is fully out and that the visitor has read to the end of every part (or chapter) folds shut on the
-contents pages, behind a "Show parts" toggle; opening one is remembered.
+remembers each visitor's place (localStorage) and the title page offers to continue from it. On the
+contents pages, the parts (or chapters) a visitor has read to the end are hidden in every arc, finished or
+not, behind a "Show N read parts" toggle under the arc's heading; opening one is remembered.
 
 Optional settings, all with fallbacks:
   bible.yaml   site: {hero: 01-p23, tagline: "...", epigraph: "...", blurb: "..."}   hero = panel behind the title
@@ -114,7 +114,7 @@ img{display:block;max-width:100%}
 .arc-head h2{font:400 clamp(30px,7vw,42px)/1.05 var(--display);margin:0;color:var(--bone)}
 .arc-head .meta{display:block;margin-top:8px;color:var(--ash);font-size:15px}
 .arc-items{display:contents}
-.arc.shut .arc-items{display:none}
+.arc.fold .arc-items>.is-read{display:none}
 .arc-head .read{color:var(--ember)}
 .arc-toggle{justify-self:start;margin-top:12px;padding:7px 14px;border:0;border-radius:999px;background:none;
   font:400 15px/1 var(--text);color:#cfc7b8;box-shadow:inset 0 0 0 1px var(--line);cursor:pointer}
@@ -197,19 +197,22 @@ INDEX_JS = r"""
 
 ARCS_JS = r"""
 (()=>{const done=k=>{try{const s=JSON.parse(localStorage.getItem('pos:'+k)||'null');return!!s&&s.f>0.97}catch(e){return false}};
+ const keyOf=a=>{const h=a.getAttribute('href')||'',m=h.match(/\/part-(\d+)\/|\/read\/(ch-\d+)\//);return m?(m[1]||m[2]):null};
  const mem=id=>'arc-open:'+location.pathname+id;
  document.querySelectorAll('.arc[data-keys]').forEach(sec=>{
-  const keys=JSON.parse(sec.dataset.keys);
-  if(!sec.dataset.full||!keys.length||!keys.every(done))return;
+  const read=[...sec.querySelectorAll('.arc-items>a[href]')].filter(a=>{const k=keyOf(a);return k&&done(k)});
+  if(!read.length)return;
+  read.forEach(a=>a.classList.add('is-read'));
+  const all=!sec.querySelector('.arc-items>:not(.is-read)'),unit=sec.dataset.unit||'parts',n=read.length;
   const head=sec.querySelector('.arc-head'),meta=head.querySelector('.meta'),b=document.createElement('button');
   b.type='button';b.className='arc-toggle';b.setAttribute('aria-controls',sec.id+'-items');
-  meta.insertAdjacentHTML('beforeend',' · <span class=read>read</span>');head.appendChild(b);
-  const set=(open,keep)=>{sec.classList.toggle('shut',!open);b.setAttribute('aria-expanded',open);
-   b.textContent=(open?'Hide ':'Show ')+sec.dataset.unit;
+  meta.insertAdjacentHTML('beforeend',' · <span class=read>'+(all&&sec.dataset.full?'read':n+' read')+'</span>');head.appendChild(b);
+  const set=(open,keep)=>{sec.classList.toggle('fold',!open);b.setAttribute('aria-expanded',open);
+   b.textContent=open?'Hide the '+unit+' you\u2019ve read':'Show '+(all?'all '+n:n+' read')+' '+(n===1?unit.replace(/s$/,''):unit);
    if(keep)try{open?localStorage.setItem(mem(sec.id),'1'):localStorage.removeItem(mem(sec.id))}catch(e){}};
   let open=false;try{open=localStorage.getItem(mem(sec.id))==='1'}catch(e){}
   set(open||location.hash==='#'+sec.id);
-  b.onclick=()=>set(sec.classList.contains('shut'),true);
+  b.onclick=()=>set(sec.classList.contains('fold'),true);
   addEventListener('hashchange',()=>{if(location.hash==='#'+sec.id)set(true)});});})();
 """
 
@@ -374,7 +377,7 @@ def main():
                 f"<span class=meta>{meta}</span></header>")
 
     def arc_section(x, head, inner, keys, unit, cls="arc"):
-        """An arc's block. Once every item in a finished arc has been read, arcs.js folds it shut."""
+        """An arc's block. arcs.js hides the parts (or chapters) the visitor has read, behind a toggle."""
         sid = f"arc-{x['n'] if x else 'more'}"
         data = ""
         if x:

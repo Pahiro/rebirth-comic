@@ -612,6 +612,46 @@ def restore():
     return jsonify({"ok": True})
 
 
+@app.post("/api/panel-image/<int:part>/<pid>")
+def paste_panel_image(part, pid):
+    """A fixed panel drawn elsewhere (Gemini, ChatGPT, a paint-over): pasted or dropped in the editor.
+    Scaled and centre-cropped to the current art's size, saved as panels/NN-pid.png; the old art moves to
+    replaced/; a request still waiting for that panel is cancelled; the panel is marked approved."""
+    from PIL import Image
+    script = load_part(part)
+    panel = next((p for p in script.get("panels") or [] if p["id"] == pid), None)
+    if not panel:
+        return jsonify({"error": f"no panel {pid} in part {part}"}), 404
+    data = (request.get_json() or {}).get("data", "")
+    try:
+        img = Image.open(io.BytesIO(base64.b64decode(data.split(",", 1)[-1]))).convert("RGB")
+    except Exception:      # noqa: BLE001
+        return jsonify({"error": "that isn't an image I can read"}), 400
+    target = COMIC / "panels" / f"{part:02d}-{pid}.png"
+    rel = str(target.relative_to(COMIC))
+    with LOCK:
+        old = letter.find_art(COMIC, part, panel)
+        size = Image.open(old).size if old else img.size
+        r = max(size[0] / img.width, size[1] / img.height)
+        img = img.resize((max(size[0], round(img.width * r)), max(size[1], round(img.height * r))), Image.LANCZOS)
+        left, top = (img.width - size[0]) // 2, (img.height - size[1]) // 2
+        img = img.crop((left, top, left + size[0], top + size[1]))
+        stamp = time.strftime("%Y%m%d-%H%M%S")
+        for f in art_files(part, pid):
+            (f.parent / "replaced").mkdir(exist_ok=True)
+            shutil.move(f, f.parent / "replaced" / f"{f.stem}.before-paste-{stamp}{f.suffix}")
+        img.save(target)
+        st = load_json(status_path(part), {})
+        st[pid] = {"state": "approved", "note": "fixed art pasted in the editor",
+                   "at": time.strftime("%Y-%m-%d %H:%M:%S", time.localtime(time.time() + 2))}
+        status_path(part).write_text(json.dumps(st, indent=1, ensure_ascii=False), encoding="utf-8")
+    req = last_request(ledger(), rel)
+    job = None
+    if req and req["state"] == "requested":
+        job = public(enqueue(f"Cancel {req['id']} (part {part} {pid}: fixed art pasted)", [part, "cancel", "--only", req["id"]]))
+    return jsonify({"ok": True, "size": list(size), "cancelled": req["id"] if job else None, "job": job})
+
+
 @app.get("/api/overview")
 def overview():
     """Per part: panels waiting for Instinct, redraws that failed, and new versions not yet reviewed."""

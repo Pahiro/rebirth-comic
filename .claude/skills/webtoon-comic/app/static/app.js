@@ -74,6 +74,7 @@ async function boot() {
   window.addEventListener('beforeunload', e => { if (isDirty() || S.saving) { save(); e.preventDefault(); } });
   setInterval(() => { if (isDirty() && !S.saving && !S.saveTimer) scheduleSave(0); }, 2000);   // safety net
   document.addEventListener('keydown', onKey);
+  document.addEventListener('paste', onPaste);
   await load();
   setInterval(pollJobs, 2500);
 }
@@ -740,7 +741,15 @@ function drawInspector() {
   ins.replaceChildren(
     altBanner,
     h('h3', {}, 'Lettering'), list, add, arrangeBox, itemBox,
-    h('h3', {}, 'Art'), e.image ? h('img', { src: e.image, style: 'width:100%;border-radius:6px;cursor:zoom-in' + (p.mirror ? ';transform:scaleX(-1)' : ''), onclick: () => lightbox(e.image), alt: '' }) : null,
+    h('h3', {}, 'Art'),
+    h('div', { class: 'art-drop', title: 'Drop a fixed panel here, or press Ctrl+V with one copied',
+      ondragover: ev => { ev.preventDefault(); ev.currentTarget.classList.add('over'); },
+      ondragleave: ev => ev.currentTarget.classList.remove('over'),
+      ondrop: ev => { ev.preventDefault(); ev.currentTarget.classList.remove('over');
+        const f = [...ev.dataTransfer.files].find(f => f.type.startsWith('image/')); if (f) pasteArt(f); } },
+      e.image ? h('img', { src: e.image, style: 'width:100%;border-radius:6px;cursor:zoom-in' + (p.mirror ? ';transform:scaleX(-1)' : ''), onclick: () => lightbox(e.image), alt: '' })
+        : h('div', { class: 'muted' }, 'No art yet. Drop or paste an image here.')),
+    h('div', { class: 'btns' }, h('button', { onclick: pasteFromClipboard, title: 'Or press Ctrl+V on the Panels tab, or drop a file on the art' }, 'Paste fixed art')),
     reviewBox,
     h('h3', {}, 'Framing'), framing,
     h('h3', {}, 'Story'), story,
@@ -782,6 +791,49 @@ async function approveAndNext() {
 async function restore(target, file) {
   if (!confirm(`Make ${file.split('/').pop()} the current image? The current one is kept in replaced/.`)) return;
   try { await api('/api/restore', { target, file }); await load(); toast('Restored'); } catch (e) { toast(e.message, 5000); }
+}
+
+// ── fixed art drawn elsewhere (Gemini, ChatGPT): paste or drop it in as the panel ──
+function onPaste(ev) {
+  if (!$('#tab-panels').classList.contains('on') || !S.cur) return;
+  const f = [...(ev.clipboardData?.items || [])].find(i => i.type.startsWith('image/'))?.getAsFile();
+  if (!f) return;            // plain text pastes into fields as usual
+  ev.preventDefault();
+  pasteArt(f);
+}
+
+async function pasteFromClipboard() {
+  try {
+    for (const item of await navigator.clipboard.read()) {
+      const type = item.types.find(t => t.startsWith('image/'));
+      if (type) return pasteArt(await item.getType(type));
+    }
+    toast('No image on the clipboard. Copy the picture itself, not its file.', 4000);
+  } catch (e) { toast(`Can't read the clipboard here: press Ctrl+V instead (${e.message})`, 5000); }
+}
+
+async function pasteArt(blob) {
+  const pid = S.cur, e = panelEntry(pid);
+  if (!pid) return;
+  const url = URL.createObjectURL(blob);
+  const ok = h('button', { class: 'approve' }, `✓ Use as ${pid}`);
+  openModal(h('h3', {}, `Replace the art for part ${S.part} ${pid}?`),
+    h('div', { class: 'pair' },
+      h('div', {}, h('img', { src: url, alt: '' }), h('div', { class: 'cap' }, 'pasted')),
+      e?.image ? h('div', {}, h('img', { src: e.image, alt: '' }), h('div', { class: 'cap' }, 'current')) : null),
+    h('div', { class: 'hint' }, "It's scaled and centre-cropped to the current panel's size. The current art is kept in replaced/, any request still waiting for this panel is cancelled, and the panel is marked approved."),
+    h('div', { class: 'btns' }, ok, h('button', { onclick: () => { closeModal(); URL.revokeObjectURL(url); } }, 'Cancel')));
+  ok.onclick = async () => {
+    ok.disabled = true;
+    try {
+      const data = await new Promise((res, rej) => { const r = new FileReader(); r.onload = () => res(r.result); r.onerror = rej; r.readAsDataURL(blob); });
+      const j = await api(`/api/panel-image/${S.part}/${pid}`, { data });
+      closeModal(); URL.revokeObjectURL(url);
+      if (j.job) trackJob(j.job);
+      await load();
+      toast(`${pid}: fixed art in (${j.size.join('×')})${j.cancelled ? `, ${j.cancelled} cancelled` : ''}`, 3500);
+    } catch (err) { ok.disabled = false; toast(err.message, 5000); }
+  };
 }
 
 // ── requests to Instinct ──────────────────────────────────────────────────
