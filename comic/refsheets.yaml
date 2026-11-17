@@ -487,6 +487,46 @@ halden:
       back: the short white half-cape hanging from the left shoulder over the plain
         white back of the doublet
     hair: wavy golden-blond hair, a little long and untidy, falling over his forehead
+- version: 4
+  from: 3
+  look_hash: d821c9353e
+  first_needed: 18/p36
+  image: refsheets/halden-v4.png
+  approved: true
+  look:
+    heritage: northern European-looking, fair pale skin
+    identity: 'Halden Brask: young man, 21, tall (184 cm), lean and athletic, handsome,
+      an open, charming, clean-shaven face with a strong chin, a little leaner and
+      harder than at 18, warm bright-blue eyes, an easy, pleasant smile'
+    outfit:
+      base: polished, spotless silver-white full plate armour with gold trim along
+        every edge, a white surcoat over it, a white leather sword belt, a longsword
+        at the left hip in a white scabbard with a gold-capped hilt; bareheaded, no
+        helmet
+      front: a gold embroidered sunburst on the chest of the white surcoat
+      back: plain white back of the surcoat, no emblem
+    hair: wavy golden-blond hair, a little long, swept back from his forehead to the
+      collar
+- version: 5
+  look_hash: 4b99aeaf8e
+  first_needed: 18/p79
+  image: refsheets/halden-v5.png
+  approved: true
+  look:
+    heritage: northern European-looking, fair pale skin
+    identity: 'Halden Brask: young man, 21, tall (184 cm), lean and athletic, handsome,
+      an open, charming, clean-shaven face with a strong chin, a little leaner and
+      harder than at 18, warm bright-blue eyes, an easy, pleasant smile'
+    outfit:
+      base: polished, spotless silver-white full plate armour with gold trim along
+        every edge, a white surcoat over it, a white leather sword belt, a longsword
+        at the left hip in a white scabbard with a gold-capped hilt; a polished silver-white
+        knight's helm with a gold crest-ridge and its visor raised, so his face shows
+      front: a gold embroidered sunburst on the chest of the white surcoat
+      back: plain white back of the surcoat, no emblem; the back of the silver-white
+        helm
+    hair: wavy golden-blond hair, a little long, swept back from his forehead to the
+      collar
 loc:kings_road:
 - version: 1
   look_hash: 73981e361c
@@ -2476,6 +2516,64 @@ wren:
       pass for twelve in a plain dress), her face a little longer and finer than at
       14, a young lady''s figure only just beginning, still a head shorter than her
       elder sister'
+- version: 47
+  look_hash: 0e87515b21
+  first_needed: 17/p11
+  image: refsheets/wren-v47.png
+  approved: true
+  look:
+    heritage: northern European-looking, fair skin with cool undertones
+    identity: 'Wren Ashgrove: girl, small and slight for her age, a soft round face
+      with a small pointed chin, large expressive grey-green eyes with long dark lashes
+      and a gaze far too steady and knowing for a child, a small straight nose, a
+      tiny pale mole high on her right cheek, just under her right eye (on the viewer''s
+      left when she faces the viewer)'
+    outfit:
+      base: 'dressed as a young sellsword lad: an old pot-shaped steel half-helm with
+        a single nose-guard and a hammered-out dent in the crown, worn low over her
+        brows so its brim shades her eyes; a man''s sleeved jerkin of brown leather
+        worn soft and dark at the seams, laced at the front, too big for her across
+        the shoulders and hanging loose to mid-thigh, the stitching gone at the left
+        cuff; under it a plain undyed linen shirt; dark-brown wool breeches; a plain
+        black leather belt with a short knife in a sheath on the right hip and a leather
+        sword frog on the left hip; good black leather knee boots, too fine for a
+        sellsword'
+      back: the plain back of the loose brown leather jerkin, too wide across her
+        shoulders; the back of the steel half-helm
+    hair: very dark brown hair, almost black, cropped short, hidden under the steel
+      half-helm; only a few short dark strands show at the nape
+    age: 'about 15 years old: slim and slight, still small for her age (she could
+      pass for twelve in a plain dress), her face a little longer and finer than at
+      14, a young lady''s figure only just beginning, still a head shorter than her
+      elder sister'
+- version: 48
+  look_hash: 2e7bae5c34
+  first_needed: 17/p90
+  image: refsheets/wren-v48.png
+  approved: true
+  look:
+    heritage: northern European-looking, fair skin with cool undertones
+    identity: 'Wren Ashgrove: girl, small and slight for her age, a soft round face
+      with a small pointed chin, large expressive grey-green eyes with long dark lashes
+      and a gaze far too steady and knowing for a child, a small straight nose, a
+      tiny pale mole high on her right cheek, just under her right eye (on the viewer''s
+      left when she faces the viewer)'
+    outfit:
+      base: 'dressed as a young sellsword lad, bareheaded (the half-helm is off):
+        a man''s sleeved jerkin of brown leather worn soft and dark at the seams,
+        laced at the front, too big for her across the shoulders and hanging loose
+        to mid-thigh, the stitching gone at the left cuff; under it a plain undyed
+        linen shirt; dark-brown wool breeches; a plain black leather belt with a short
+        knife in a sheath on the right hip and a leather sword frog on the left hip;
+        good black leather knee boots, too fine for a sellsword'
+      back: the plain back of the loose brown leather jerkin, too wide across her
+        shoulders
+    hair: very dark brown hair, almost black, cropped short and ragged at the nape,
+      a little evened out, the blunt fringe; no cap
+    age: 'about 15 years old: slim and slight, still small for her age (she could
+      pass for twelve in a plain dress), her face a little longer and finer than at
+      14, a young lady''s figure only just beginning, still a head shorter than her
+      elder sister'
 loc:ashgrove_manor:
 - version: 1
   look_hash: 56bd2fc326
@@ -4320,7 +4418,7 @@ petch:
   look_hash: 11fd2401db
   first_needed: 13/p22
   image: refsheets/petch-v3.png
-  approved: false
+  approved: true
   look:
     heritage: northern European-looking, weathered ruddy skin
     identity: 'Petch, the Ashgrove gamekeeper: man, about 45, short (165 cm) and wiry-thin,
@@ -4513,6 +4611,21 @@ loc:novice_tent:
     layout: three cots along the left side and three along the right, heads to the
       canvas walls; the centre pole with the lamp between the rows; the door flap
       at the near end
+- version: 2
+  look_hash: 156a71e928
+  first_needed: 16/p16
+  image: refsheets/loc-novice_tent-v2.png
+  approved: true
+  look:
+    place: 'the novices'' tent at the end of the last row: a long tent of brown canvas,
+      its sides down, six full-length hospice cots (each 190 cm long and 70 cm wide,
+      a grown man lies on one whole with room to spare; long and narrow, never short
+      or square), in two rows of three with a grey blanket and a flat linen-covered
+      straw pillow each, a small plain wooden box under the head end of each cot,
+      a tin lamp hung on the centre pole, a trodden grass floor'
+    layout: three cots along the left side and three along the right, heads to the
+      canvas walls; the centre pole with the lamp between the rows; the door flap
+      at the near end
 burned_knight:
 - version: 1
   look_hash: dfe02db3a5
@@ -4543,6 +4656,21 @@ loc:ward_tent:
     layout: the tent is about 8 m square; the cots stand in two rows along the left
       and right sides with an aisle between them; the tent door flap is at the near
       end
+- version: 2
+  look_hash: 6aff50f9cb
+  first_needed: 16/p21
+  image: refsheets/loc-ward_tent-v2.png
+  approved: true
+  look:
+    place: the inside of a big square hospital tent of brown canvas at night, its
+      sides let down, a ridge pole overhead, two rows of full-length hospice cots
+      (each 190 cm long and 70 cm wide, a grown man lies on one whole with room to
+      spare; long and narrow, never short or square) with grey blankets on a floor
+      of trodden grass and straw, lamps hung from the tent poles, wounded men in the
+      cots
+    layout: the tent is about 8 m square; the cots stand in two rows along the left
+      and right sides with an aisle between them; the tent door flap is at the near
+      end
 prop:hospice_lamp:
 - version: 1
   look_hash: 700abd2bfb
@@ -4570,6 +4698,27 @@ loc:hospice_ward:
       in the far left-hand corner a grey canvas curtain on a rope screening off the
       washing place; light from the open doors at the near end and from lamps hung
       on the posts'
+    layout: looking from the big doors at the near end, the cots run away in two rows
+      along the left and right walls; the aisle runs straight down the middle; the
+      iron-bound stillroom door is in the far right-hand corner and the canvas curtain
+      in the far left-hand corner; a small low back door in the right-hand wall near
+      the far end; exactly one stillroom door
+- version: 2
+  look_hash: b71c80cb92
+  first_needed: 16/p25
+  image: refsheets/loc-hospice_ward-v2.png
+  approved: true
+  look:
+    place: 'the inside of the long stone tithe barn turned into a hospital ward: rough
+      grey stone walls, huge dark oak roof beams high overhead, a trodden earth floor
+      strewn with straw, and two long straight rows of full-length hospice cots (each
+      190 cm long and 70 cm wide, a grown man lies on one whole with room to spare;
+      long and narrow, never short or square) with grey blankets down both side walls,
+      a wide aisle between them; a small dark slate hung at the end of each row of
+      cots; at the far end a room built into the right-hand corner with stone walls
+      and a heavy oak door bound in black iron (the stillroom); in the far left-hand
+      corner a grey canvas curtain on a rope screening off the washing place; light
+      from the open doors at the near end and from lamps hung on the posts'
     layout: looking from the big doors at the near end, the cots run away in two rows
       along the left and right walls; the aisle runs straight down the middle; the
       iron-bound stillroom door is in the far right-hand corner and the canvas curtain
@@ -4703,3 +4852,288 @@ red_lantern_man:
       back: plain back of the buff coat and the hood; the bright red lantern patch
         shows on the upper right sleeve
     hair: lank black hair, mostly hidden by his hood
+prop:hospice_cot:
+- version: 1
+  look_hash: eb7a64cc15
+  first_needed: 16/p16
+  image: refsheets/prop-hospice_cot-v1.png
+  approved: true
+  look:
+    object: 'a hospice cot: a long, narrow camp bed 190 cm long, 70 cm wide and 45
+      cm high, a frame of plain pale wooden poles on four straight legs, coarse sacking
+      laced tight between the side rails, a thin straw mattress in coarse linen, a
+      grey wool blanket, a flat pillow in a smooth beige linen cover at the head end
+      (stuffed with straw, no straw showing); no headboard, no footboard, nothing
+      under it. Long and narrow like a stretcher on legs, never short, square or box-like.
+      For scale, a plain featureless grey artist''s mannequin of a grown man lies
+      full length on it in one view, head on the pillow, feet a hand''s breadth short
+      of the foot end; panels never draw the mannequin'
+loc:dead_lean_to:
+- version: 1
+  look_hash: 388723225d
+  first_needed: 17/p01
+  image: refsheets/loc-dead_lean_to-v1.png
+  approved: true
+  look:
+    place: 'a lean-to of grey weathered planks against the rough grey stone back wall
+      of the hospice barn, by the midden heap: an open front, a sloping plank roof
+      on two posts, a trodden muddy floor; inside it the dead men''s things in heaps:
+      boots in pairs, coiled belts, coats and jerkins folded in piles, a broken pike
+      leaning in the corner, a heap of old helmets in the middle as they came off'
+    layout: seen from the front, the open side of the lean-to faces the viewer; the
+      boots are along the left, the coats on the right, the heap of helmets in the
+      middle at the back against the stone wall; the midden heap is outside on the
+      right
+prop:half_helm:
+- version: 1
+  look_hash: 16971cb0ac
+  first_needed: 17/p03
+  image: refsheets/prop-half_helm-v1.png
+  approved: true
+  look:
+    object: 'an old pot-shaped steel half-helm: a plain rounded skull-cap of dull
+      grey steel with a narrow brim, a single straight nose-guard coming down at the
+      front, a shallow dent in the crown that someone has tried to hammer out, a worn
+      leather lining and chin strap; no visor, no cheek pieces, no crest, no decoration'
+old_tam:
+- version: 1
+  look_hash: d002fad407
+  first_needed: 17/p13
+  image: refsheets/old_tam-v1.png
+  approved: true
+  look:
+    heritage: northern European-looking, skin weathered brown and deeply wrinkled
+    identity: 'Old Tam, the Iron Company''s cook: man, about 62, short (160 cm), thick-set
+      and bow-legged, a barrel chest and a round belly, a brown, deeply wrinkled face
+      like a walnut, a big flattened nose, white stubble on his cheeks and chin, very
+      bright blue eyes in deep creases, two front teeth missing'
+    outfit:
+      base: a faded oxblood-red wool tunic with the sleeves rolled to the elbows,
+        a long stained leather cook's apron over it, brown wool trousers tucked into
+        old cracked boots, a knife in a sheath on his belt
+      back: plain back of the oxblood-red tunic, the apron strings tied behind
+    hair: a shapeless old knitted brown wool cap pulled down to his ears, tufts of
+      white hair sticking out from under it
+loc:fallow_mill:
+- version: 1
+  look_hash: 05bc493c7c
+  first_needed: 17/p13
+  image: refsheets/loc-fallow_mill-v1.png
+  approved: true
+  look:
+    place: 'the Iron Company''s camp at Fallow Mill: a burned stone mill house by
+      a beck, its grey stone walls standing black with soot and no roof on it, its
+      big wooden water-wheel standing up black and charred in the beck with the water
+      running through it; beside it on the flat ground by the water about twenty patched
+      brown and grey canvas tents in two straight rows; supply wagons at the far end
+      of the rows; a horse line under the willows along the beck; a cook fire in the
+      middle of the camp with a big iron pot on a tripod over it; in front of the
+      mill house a wide yard of beaten bare earth where the miller''s yard had been'
+    layout: 'seen from the open ground on the far side from the beck: the burned mill
+      house is on the right with the black wheel in the beck beside it and the beaten
+      yard in front of it; the two rows of tents run away to the left along the flat
+      ground, the cook fire between them, the wagons at their far end; the beck and
+      its willows run along the back with the horse line under them; exactly one water-wheel'
+prop:tam_pot:
+- version: 1
+  look_hash: 3b68361f02
+  first_needed: 17/p13
+  image: refsheets/prop-tam_pot-v1.png
+  approved: true
+  look:
+    object: a big round-bellied cast-iron cooking pot about 60 cm across, black and
+      crusted with a hundred years of fires, hanging by its iron bail from a chain
+      under a tripod of three tall iron rods over an open fire
+bram_hessel:
+- version: 1
+  look_hash: 9b544886bc
+  first_needed: 17/p16
+  image: refsheets/bram_hessel-v1.png
+  approved: true
+  look:
+    heritage: northern European-looking, fair skin, freckled across the nose
+    identity: 'Bram Hessel, a crossbowman, one of a pair of identical twins: young
+      man, about 20, of slight height (165 cm), lean and wiry, a narrow clever fox-like
+      face, clean-shaven, quick hazel eyes, a sharp nose, a wide grin with a gap where
+      the upper left eye-tooth should be'
+    outfit:
+      base: a faded mustard-yellow quilted jack to mid-thigh, buttoned up the front,
+        a brown leather belt with a crossbowman's iron belt-hook at the front and
+        a quiver of short bolts on the right hip, brown wool breeches, scuffed brown
+        knee boots; no helmet
+      back: plain back of the faded mustard-yellow quilted jack, the quiver of bolts
+        on the right hip
+    hair: straw-blond hair cut short all over, the same length on both brothers
+loc:thorley_end:
+- version: 1
+  look_hash: 334d6ba9a1
+  first_needed: 17/p61
+  image: refsheets/loc-thorley_end-v1.png
+  approved: true
+  look:
+    place: 'Thorley''s End, a burned farm at the bottom of a sunken lane: the lane
+      runs down between steep earth banks about 3 m high topped with burned black
+      hedges, too narrow for a cart to turn, into a farmyard of trodden mud and ash;
+      at the bottom, on the left, the farmhouse burned to its grey stone walls, its
+      roof gone, a black empty doorway and black empty windows; on the right a big
+      timber barn, whole, its double doors shut; black stubble fields beyond'
+    layout: 'looking down the lane from its top: the lane runs straight away from
+      the viewer between the two high banks; at its foot the farmyard opens out; the
+      burned house stands on the left side of the yard with its black doorway facing
+      the lane; the whole barn stands on the right side of the yard with its doors
+      shut; exactly one house and one barn'
+prop:applewood_block:
+- version: 1
+  look_hash: 102375f608
+  first_needed: 17/p93
+  image: refsheets/prop-applewood_block-v1.png
+  approved: true
+  look:
+    object: 'a small rough block of pale golden applewood about 10 cm long, the bark
+      gone, roughly rounded at the corners with shallow knife cuts all over it but
+      no shape in it at all: just a piece of wood, nothing carved'
+prop:hessel_crossbow:
+- version: 1
+  look_hash: 3d3234a018
+  first_needed: 17/p16
+  image: refsheets/prop-hessel_crossbow-v1.png
+  approved: true
+  look:
+    object: 'an antique medieval crossbow, about 90 cm long, plain, old and worn:
+      a straight stock of dark oiled walnut like a narrow plank with a flat top, a
+      short curved bow of dull grey steel about 70 cm wide set straight across the
+      front end, a twisted hemp cord running straight between the bow''s tips, a round
+      iron ring at the very front tip of the stock; the bow is one smooth even curve,
+      both arms the same length; dull metal and darkened wood; no sights, no scope,
+      no pulleys, no decoration'
+    sheet_layout: 'Prop reference picture, a single painted still-life scene, not
+      a multi-view sheet: one old wooden crossbow hanging by its cord from an iron
+      peg on the weathered plank side of a camp supply wagon, seen straight on and
+      whole, filling the middle of the picture, the bow across the top and the stock
+      hanging down; beside it on other pegs a leather quiver, a rolled grey wool cloak
+      and a waterskin, all smaller and to the sides; soft grey overcast daylight so
+      every part of the wood and metal is clearly visible. One view only, no close-ups,
+      no diagrams, no cutaways. No people, no hands'
+loc:ketter_ford:
+- version: 1
+  look_hash: 81f0e58bb1
+  first_needed: 18/p05
+  image: refsheets/loc-ketter_ford-v1.png
+  approved: true
+  look:
+    place: 'Ketter''s Ford on the river Corran: a broad slow river of brown water
+      about 40 m across, flowing from right to left as seen from the near bank, a
+      gravel ford under it; on the near side long black burned fields running down
+      to the water and a stand of green alders on the left where the ground is too
+      wet to burn, the bank there shallow and gravelly; on the far side a steep bank
+      of earth and roots about 2 m high, and above it a whole hillside of burned willow
+      brake: black willow stumps and tangled black roots, the bank full of dark holes,
+      and the fallen-in stone channel of an old mill-race; a low gravel bar in the
+      river at the downstream edge of the ford'
+    layout: 'seen from the near bank: the river runs across the picture from right
+      to left; the alders stand on the left on our side; the ford crosses straight
+      away from the viewer to the far bank; the steep far bank with the burned willow
+      brake and its holes rises behind the water, the fallen mill-race on its left
+      side; the gravel bar is in the water on the left, downstream; exactly one river,
+      no bridge, no boats'
+- version: 2
+  look_hash: 1f28c4ffac
+  first_needed: 18/p78
+  image: refsheets/loc-ketter_ford-v2.png
+  approved: true
+  look:
+    place: 'Ketter''s Ford on the river Corran: a broad slow river of brown water
+      about 40 m across, flowing from right to left as seen from the near bank, a
+      gravel ford under it; on the near side long black burned fields running down
+      to the water and a stand of green alders on the left where the ground is too
+      wet to burn, the bank there shallow and gravelly; on the far side a steep bank
+      of earth and roots about 2 m high, and above it a whole hillside of burned willow
+      brake: black willow stumps and tangled black roots, the bank full of dark holes,
+      and the fallen-in stone channel of an old mill-race; a low gravel bar in the
+      river at the downstream edge of the ford'
+    layout: 'seen from the near bank: the river runs across the picture from right
+      to left; the alders stand on the left on our side; the ford crosses straight
+      away from the viewer to the far bank; the steep far bank with the burned willow
+      brake and its holes rises behind the water, the fallen mill-race on its left
+      side; the gravel bar is in the water on the left, downstream; exactly one river,
+      no bridge, no boats'
+    aftermath: 'after the fight at noon: dead men and dead grey drakes lying together
+      against the gravel bar at the downstream edge of the ford, the current going
+      round them; black scorch marks of burned tar on the far bank; smoke drifting
+      from the holes in the burned willows; no steam, no mist'
+loc:ford_camp:
+- version: 1
+  look_hash: 2d84c352c1
+  first_needed: 18/p12
+  image: refsheets/loc-ford_camp-v1.png
+  approved: true
+  look:
+    place: 'an army''s camp spread over burned black fields beside a river: rows of
+      brown and grey tents and white pavilions, cook fires, a long horse line of tethered
+      horses along a rope between stakes, a square of covered supply wagons drawn
+      up behind a stand of alders with lamps hanging from their tailboards and a trestle
+      table in the middle, and in the middle of the camp a tall standard pole flying
+      the King''s crimson-and-gold sunburst banner'
+    layout: the horse line runs along the front; the wagon square is on the left behind
+      the alders; the tents spread back across the black fields behind; the tall standard
+      pole stands in the middle of the camp; exactly one standard
+quartermaster:
+- version: 1
+  look_hash: 60221a7698
+  first_needed: 18/p28
+  image: refsheets/quartermaster-v1.png
+  approved: true
+  look:
+    heritage: northern European-looking, pale skin flushed pink
+    identity: 'the Crown''s quartermaster: man, about 50, short and very fat, a soft
+      round pink face with three chins, small shrewd pale-blue eyes, a little pursed
+      mouth, a thin waxed brown moustache, clean pudgy hands with two gold rings'
+    outfit:
+      base: a long coat of good dark-blue wool trimmed with grey fur, a crimson-and-gold
+        Crown badge on a chain round his neck, a white linen stock, and very good
+        tall boots of glossy black leather, polished bright
+      back: plain back of the long dark-blue fur-trimmed coat
+    hair: thin brown hair oiled flat across a balding crown
+wethers_captain:
+- version: 1
+  look_hash: 96d9e91190
+  first_needed: 18/p37
+  image: refsheets/wethers_captain-v1.png
+  approved: true
+  look:
+    heritage: northern European-looking, skin weathered brown by sheep-country sun
+      and wind
+    identity: 'the captain of the Black Wethers: man, about 55, lean and long-boned,
+      of middle height (175 cm), a long, gaunt, deeply lined shepherd''s face, hollow
+      cheeks, a thin hooked nose, a short square-cut iron-grey beard, pale grey eyes
+      under heavy grey brows, a calm, tired, steady look'
+    outfit:
+      base: a long coat of black-dyed sheepskin worn fleece side in, the leather side
+        out, belted over a rusty mail shirt, a black wool scarf, grey wool breeches,
+        high black boots, a plain broadsword with a worn black leather grip
+      back: the plain back of the long black sheepskin coat
+    hair: iron-grey hair cut short, under an open-faced round steel helmet with a
+      mail curtain at the back of the neck
+prop:broken_sword:
+- version: 1
+  look_hash: 1e8bbbe642
+  first_needed: 18/p71
+  image: refsheets/prop-broken_sword-v1.png
+  approved: true
+  look:
+    object: 'the hilt of a boy''s short arming sword with only a hand''s breadth (about
+      10 cm) of plain narrow steel blade left on it, snapped off in a jagged break:
+      a simple straight iron crossguard, a short grip wound with worn dark-brown leather,
+      a plain round iron pommel; the stub of blade bright steel, pitted near the guard'
+prop:quartermaster_table:
+- version: 1
+  look_hash: e781198ac4
+  first_needed: 18/p28
+  image: refsheets/prop-quartermaster_table-v1.png
+  approved: true
+  look:
+    object: 'a plain trestle table about 2 m long with exactly these things on it
+      and nothing else: one open ledger in the middle, one round black inkpot with
+      one quill pen to the right of the ledger, one brass lantern at the left end,
+      and one small heap of notched wooden tally sticks at the right end; no food,
+      no cups, no coins'

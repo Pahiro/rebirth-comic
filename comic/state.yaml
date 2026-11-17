@@ -1898,17 +1898,19 @@ events:
     set:
       time: night, the first night
       weather: dark and still
-      wren.outfit: *id001
-      wren.hair: very dark brown hair, almost black, cropped short and ragged at the nape, a little evened out, the blunt fringe; no cap
-    note: '"On the first night" (prose, told after the coif): the night of day 1, so the habit without the coif.'
+      wren.outfit: *id002
+      wren.hair: very dark brown hair, almost black, cropped short, hidden completely under the white linen coif; only the edge of the dark fringe shows at her forehead
+    note: 'The first night, on the wards with Hild. Rule (Bennet 2026-11-16): the coif is worn whenever she is among the wounded; it comes off only in the novices'' tent at night. A Sister tied it on her the first night; she learned to tie it herself the first morning (p18).'
   - at: 16/p24
     set:
       wren.holding: hospice_lamp
   - at: 16/p32
     set:
-      mother_hild.holding:
-      - dawnmilk_jar
-      - horn_spoon
+      mother_hild.holding: dawnmilk_jar
+  - at: 16/p33
+    set:
+      mother_hild.holding: horn_spoon
+    note: The jar set down on the cot's stool; the spoon in her hand.
   - at: 16/p35
     set:
       mother_hild.holding: horn_spoon
@@ -1918,6 +1920,9 @@ events:
   - at: 16/p40
     set:
       wren.holding: ''
+      wren.outfit: *id001
+      wren.hair: very dark brown hair, almost black, cropped short and ragged at the nape, a little evened out, the blunt fringe; no cap
+    note: Back in the novices' tent; the coif off for the night.
   - at: 16/p41
     set:
       time: day, the first week
@@ -2003,3 +2008,303 @@ events:
     set:
       time: the grey before dawn
       weather: cold and still, mist on the stream
+  # ---- Part 17 / chapter 17: Ash ----
+  - at: 17/p01
+    set:
+      time: first light, a week after the sale
+      weather: cold, still early-autumn morning, mist along the stream
+      wren.outfit:
+        base: 'the habit of a Dawn Sisters'' novice: an ankle-length loose gown of undyed mid-grey wool with long plain sleeves and a high round neck, a plain grey wool cord tied at the waist; a close white
+          linen coif covering all her hair and her ears and coming down over her shoulders, tied under the chin with white strings, so only her face shows; black wool stockings and plain black leather shoes;
+          no veil, no jewellery'
+        back: plain back of the grey novice's habit, the white linen coif hanging over the back of her shoulders
+      wren.hair: very dark brown hair, almost black, cropped short, hidden completely under the white linen coif; only the edge of the dark fringe shows at her forehead
+      wren.holding: ''
+      wren.carrying: ''
+    note: 'Ch 17 day 1, "a week after I''d stood by the barn door with Mother Hild". The coif: she goes out among the hospice dead''s things at first light, on duty.'
+  - at: 17/p03
+    set:
+      wren.holding: half_helm
+  - at: 17/p04
+    set:
+      wren.holding: hew_jerkin
+      wren.carrying: half_helm
+  - at: 17/p08
+    set:
+      wren.holding: ''
+      wren.carrying: ''
+  - at: 17/p10
+    set:
+      wren.outfit:
+        base: 'the habit of a Dawn Sisters'' novice: an ankle-length loose gown of undyed mid-grey wool with long plain sleeves and a high round neck, a plain grey wool cord tied at the waist, black wool
+          stockings and plain black leather shoes; nothing on her head; no veil, no jewellery'
+        back: plain back of the grey novice's habit, the cord knotted at the waist
+      wren.hair: very dark brown hair, almost black, cropped short and ragged at the nape, a little evened out, the blunt fringe; no cap
+  - at: 17/p11
+    set:
+      wren.outfit:
+        base: 'dressed as a young sellsword lad: an old pot-shaped steel half-helm with a single nose-guard and a hammered-out dent in the crown, worn low over her brows so its brim shades her eyes; a man''s
+          sleeved jerkin of brown leather worn soft and dark at the seams, laced at the front, too big for her across the shoulders and hanging loose to mid-thigh, the stitching gone at the left cuff; under
+          it a plain undyed linen shirt; dark-brown wool breeches; a plain black leather belt with a short knife in a sheath on the right hip and a leather sword frog on the left hip; good black leather knee
+          boots, too fine for a sellsword'
+        back: the plain back of the loose brown leather jerkin, too wide across her shoulders; the back of the steel half-helm
+      wren.hair: very dark brown hair, almost black, cropped short, hidden under the steel half-helm; only a few short dark strands show at the nape
+      wren.carrying: arming_sword
+    note: 'Ash: "the shirt, and the breeches, and the belt, and Hew''s jerkin over all of it, and the half-helm, and last of all the sword." Her own boots ("too good").'
+  - at: 17/p13
+    set:
+      time: mid-morning
+      weather: clear, cool early-autumn day, the willows going yellow
+  - at: 17/p20
+    set:
+      gage.injury: ''
+    note: '"his arm out of the sling, flexing his fingers" (prose).'
+  - at: 17/p30
+    set:
+      old_tam.holding: tam_ladle
+  - at: 17/p38
+    set:
+      dagny.holding: dagny_axe
+  - at: 17/p42
+    set:
+      dagny.holding: axe_haft
+      wren.holding: company_waster
+  - at: 17/p55
+    set:
+      dagny.holding: ''
+      wren.holding: ''
+  - at: 17/p58
+    set:
+      time: day, the second day
+      weather: low grey sky, still and cold, grey ash lying in the ruts
+  - at: 17/p61
+    set:
+      time: morning, the third day
+  - at: 17/p70
+    set:
+      dagny.holding: dagny_axe
+  - at: 17/p72
+    set:
+      wren.holding: arming_sword
+      wren.carrying: ''
+  - at: 17/p75
+    set:
+      wren.holding: arming_sword
+  - at: 17/p80
+    set:
+      wren.holding: ''
+      wren.carrying: arming_sword
+  - at: 17/p84
+    set:
+      old_tam.holding: heart_sack
+  - at: 17/p87
+    set:
+      time: night, the third day
+      weather: clear, cold, still night
+      old_tam.holding: tam_ladle
+      wren.outfit:
+        base: 'dressed as a young sellsword lad, bareheaded (the half-helm is off): a man''s sleeved jerkin of brown leather worn soft and dark at the seams, laced at the front, too big for her across the
+          shoulders and hanging loose to mid-thigh, the stitching gone at the left cuff; under it a plain undyed linen shirt; dark-brown wool breeches; a plain black leather belt with a short knife in a sheath
+          on the right hip and a leather sword frog on the left hip; good black leather knee boots, too fine for a sellsword'
+        back: the plain back of the loose brown leather jerkin, too wide across her shoulders
+      wren.hair: very dark brown hair, almost black, cropped short and ragged at the nape, a little evened out, the blunt fringe; no cap
+      wren.holding: half_helm
+    note: '"my helm on my knees" (prose): bareheaded at the fire.'
+  - at: 17/p93
+    set:
+      wren.holding: applewood_block
+  # ---- Part 18 / chapter 18: The Ford ----
+  - at: 18/p01
+    set:
+      time: night, mid-autumn
+      wren.identity: 'Wren Ashgrove: girl, small and slight for her age, a soft round face with a small pointed chin,
+        large expressive eyes of a mid-toned sage green with a little grey in it, clearly green and never pale, silvery
+        or icy, with long dark lashes and a gaze far too steady and knowing for a child, a small straight nose, a tiny
+        pale mole high on her right cheek, just under her right eye (on the viewer''s left when she faces the viewer)'
+      weather: cold clear autumn night
+      wren.outfit:
+        base: 'dressed as a young sellsword lad: an old pot-shaped steel half-helm with a single nose-guard and a hammered-out dent in the crown, worn low over her brows so its brim shades her eyes; a man''s
+          sleeved jerkin of brown leather worn soft and dark at the seams, laced at the front, too big for her across the shoulders and hanging loose to mid-thigh, the stitching gone at the left cuff; under
+          it a plain undyed linen shirt; dark-brown wool breeches; a plain black leather belt with a short knife in a sheath on the right hip and a leather sword frog on the left hip; good black leather knee
+          boots, too fine for a sellsword'
+        back: the plain back of the loose brown leather jerkin, too wide across her shoulders; the back of the steel half-helm
+      wren.hair: very dark brown hair, almost black, cropped short, hidden under the steel half-helm; only a few short dark strands show at the nape
+      wren.holding: ''
+      wren.carrying: arming_sword
+    note: 'Ch 18 opens a month after ch 17: four days with the company, a night ride down the beck, a morning on the wards. From here Wren''s eyes are "mid-toned sage green, clearly green" (Bennet approved the test wren-eyes-a, 2026-11-17), so they never read like the dragon-touched children''s ice eyes; set here, not in the bible, so the sheets of parts 1-17 keep their look hashes.'
+  - at: 18/p02
+    set:
+      time: morning, mid-autumn
+      weather: grey autumn morning
+      wren.outfit:
+        base: 'the habit of a Dawn Sisters'' novice: an ankle-length loose gown of undyed mid-grey wool with long plain sleeves and a high round neck, a plain grey wool cord tied at the waist; a close white
+          linen coif covering all her hair and her ears and coming down over her shoulders, tied under the chin with white strings, so only her face shows; black wool stockings and plain black leather shoes;
+          no veil, no jewellery'
+        back: plain back of the grey novice's habit, the white linen coif hanging over the back of her shoulders
+      wren.hair: very dark brown hair, almost black, cropped short, hidden completely under the white linen coif; only the edge of the dark fringe shows at her forehead
+      wren.carrying: ''
+      mother_hild.holding: ''
+  - at: 18/p03
+    set:
+      time: evening
+      wren.holding: maribel_letter
+  - at: 18/p04
+    set:
+      time: morning, a week later
+      weather: grey autumn morning
+      wren.holding: ''
+  - at: 18/p05
+    set:
+      time: afternoon, mid-autumn
+      weather: warm, still, hazy autumn afternoon
+      wren.outfit:
+        base: 'dressed as a young sellsword lad: an old pot-shaped steel half-helm with a single nose-guard and a hammered-out dent in the crown, worn low over her brows so its brim shades her eyes; a man''s
+          sleeved jerkin of brown leather worn soft and dark at the seams, laced at the front, too big for her across the shoulders and hanging loose to mid-thigh, the stitching gone at the left cuff; under
+          it a plain undyed linen shirt; dark-brown wool breeches; a plain black leather belt with a short knife in a sheath on the right hip and a leather sword frog on the left hip; good black leather knee
+          boots, too fine for a sellsword'
+        back: the plain back of the loose brown leather jerkin, too wide across her shoulders; the back of the steel half-helm
+      wren.hair: very dark brown hair, almost black, cropped short, hidden under the steel half-helm; only a few short dark strands show at the nape
+      wren.carrying: arming_sword
+    note: 'Ch 18 day 1: the company comes down to Ketter''s Ford.'
+  - at: 18/p08
+    set:
+      gage.holding: gage_pipe
+  - at: 18/p11
+    set:
+      time: afternoon, the next day
+  - at: 18/p14
+    set:
+      time: evening, the second day
+      weather: warm, still autumn evening
+      wren.holding: ''
+      wren.carrying: ''
+  - at: 18/p15
+    set:
+      petch.holding: ''
+      jem_hatch.holding: rusty_halberd
+      ned_coster.holding: levy_pitchfork
+      will_carrow.holding: armoury_spear
+  - at: 18/p19
+    set:
+      time: evening, the second day, the last warm evening
+      gage.holding: gage_pipe
+  - at: 18/p25
+    set:
+      time: dusk, the second day
+  - at: 18/p27
+    set:
+      time: night, the second day
+  - at: 18/p28
+    set:
+      quartermaster.holding: ''
+      grain_merchant.holding: ''
+  - at: 18/p33
+    set:
+      time: dawn, the third day, before sunrise
+      weather: white mist lying along the river, dead still air, cold
+      wren.carrying: ''
+      wren.holding: arming_sword
+      gage.holding: gage_pipe
+      dagny.holding: dagny_axe
+      halden.identity: 'Halden Brask: young man, 21, tall (184 cm), lean and athletic, handsome, an open, charming, clean-shaven face with a strong chin, a little leaner and harder than at 18, warm bright-blue
+        eyes, an easy, pleasant smile'
+      halden.hair: wavy golden-blond hair, a little long, swept back from his forehead to the collar
+      halden.outfit:
+        base: polished, spotless silver-white full plate armour with gold trim along every edge, a white surcoat over it, a white leather sword belt, a longsword at the left hip in a white scabbard with a
+          gold-capped hilt; bareheaded, no helmet
+        front: a gold embroidered sunburst on the chest of the white surcoat
+        back: plain white back of the surcoat, no emblem
+      halden.holding: ''
+      wethers_captain.holding: ''
+    note: 'Ch 18 day 3 (the ford). Halden is about 21: 18 at the court season (ch 8), Wren 12-13 then and 15 now.'
+  - at: 18/p39
+    set:
+      wethers_captain.holding: wethers_sword
+  - at: 18/p49
+    set:
+      gage.holding: ''
+  - at: 18/p54
+    set:
+      gage.holding: ''
+  - at: 18/p55
+    set:
+      time: morning, the third day
+      weather: cold, steam and smoke on the river, burning tar on the water
+  - at: 18/p62
+    set:
+      jem_hatch.holding: ''
+  - at: 18/p64
+    set:
+      will_carrow.holding: ''
+  - at: 18/p70
+    set:
+      wren.holding: broken_sword
+  - at: 18/p72
+    set:
+      ned_coster.holding: ''
+      wren.holding: levy_pitchfork
+  - at: 18/p74
+    set:
+      bram_hessel.holding: hessel_crossbow
+      corin_hessel.holding: hessel_crossbow
+      dagny.holding: dagny_axe
+  - at: 18/p76
+    set:
+      wren.holding: wethers_spear
+  - at: 18/p78
+    set:
+      time: noon, the third day
+      weather: grey noon, the mist gone, smoke drifting
+      ketter_ford.aftermath: 'after the fight at noon: dead men and dead grey drakes lying together against the gravel bar at the downstream edge of the ford, the current going round them; black scorch marks
+        of burned tar on the far bank; smoke drifting from the holes in the burned willows; no steam, no mist'
+      wren.holding: ''
+      halden.outfit:
+        base: polished, spotless silver-white full plate armour with gold trim along every edge, a white surcoat over it, a white leather sword belt, a longsword at the left hip in a white scabbard with a
+          gold-capped hilt; a polished silver-white knight's helm with a gold crest-ridge and its visor raised, so his face shows
+        front: a gold embroidered sunburst on the chest of the white surcoat
+        back: plain white back of the surcoat, no emblem; the back of the silver-white helm
+  - at: 18/p82
+    set:
+      time: night, the third day
+      weather: cold still night
+      herald.holding: herald_scroll
+      wren.holding: broken_sword
+      gage.holding: ''
+      wren.outfit:
+        base: 'dressed as a young sellsword lad, bareheaded (the half-helm is off): a man''s sleeved jerkin of brown leather worn soft and dark at the seams, laced at the front, too big for her across the
+          shoulders and hanging loose to mid-thigh, the stitching gone at the left cuff; under it a plain undyed linen shirt; dark-brown wool breeches; a plain black leather belt with a short knife in a sheath
+          on the right hip and a leather sword frog on the left hip; good black leather knee boots, too fine for a sellsword'
+        back: the plain back of the loose brown leather jerkin, too wide across her shoulders
+      wren.hair: very dark brown hair, almost black, cropped short and ragged at the nape, a little evened out, the blunt fringe; no cap
+  - at: 18/p85
+    set:
+      old_tam.holding: tam_ladle
+  - at: 18/p88
+    set:
+      time: afternoon, three days later
+      weather: grey autumn day
+      wren.outfit:
+        base: 'the habit of a Dawn Sisters'' novice: an ankle-length loose gown of undyed mid-grey wool with long plain sleeves and a high round neck, a plain grey wool cord tied at the waist; a close white
+          linen coif covering all her hair and her ears and coming down over her shoulders, tied under the chin with white strings, so only her face shows; black wool stockings and plain black leather shoes;
+          no veil, no jewellery'
+        back: plain back of the grey novice's habit, the white linen coif hanging over the back of her shoulders
+      wren.hair: very dark brown hair, almost black, cropped short, hidden completely under the white linen coif; only the edge of the dark fringe shows at her forehead
+      wren.holding: wash_basin
+      petch.holding: ''
+    note: 'Ch 18: she goes back to Brindle on the third day after the ford, with the carts of wounded.'
+  - at: 18/p95
+    set:
+      time: evening, six days later
+      wren.holding: maribel_letter
+  - at: 18/p96
+    set:
+      time: Dawnday morning
+      weather: grey autumn morning, a little wind
+      lord_edric.holding: ''
+  - at: 18/p99
+    set:
+      wren.holding: pens
+  - at: 18/p100
+    set:
+      wren.holding: ''
+      mother_hild.holding: maribel_letter

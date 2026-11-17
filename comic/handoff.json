@@ -1,5 +1,5 @@
 {
- "next": 2310,
+ "next": 2608,
  "requests": {
   "r-0001": {
    "kind": "sheet",
@@ -16388,577 +16388,3204 @@
    "kind": "sheet",
    "key": "petch",
    "target": "refsheets/petch-v3.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2214_petch-v3.png",
+   "bytes": 2141070
   },
   "r-2215": {
    "kind": "panel",
    "key": "p01",
    "target": "panels/16-p01.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2215_p01.png",
+   "bytes": 3381276
   },
   "r-2216": {
    "kind": "panel",
    "key": "p02",
    "target": "panels/16-p02.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2216_p02.png",
+   "bytes": 3051051
   },
   "r-2217": {
    "kind": "panel",
    "key": "p03",
    "target": "panels/16-p03.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2217_p03.png",
+   "bytes": 3239420
   },
   "r-2218": {
    "kind": "panel",
    "key": "p04",
    "target": "panels/16-p04.png",
-   "state": "requested"
+   "state": "failed",
+   "reason": "Image generation failed after repeated spaced exact-prompt attempts with all three listed references. Initial per-minute rate limit, then repeated technical/daemon response timeouts, including final retry after a five-minute cooldown. No safety refusal was returned. No completed output uploaded. Prompt and references were not changed."
   },
   "r-2219": {
    "kind": "panel",
    "key": "p05",
    "target": "panels/16-p05.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2219_p05.png",
+   "bytes": 3173466
   },
   "r-2220": {
    "kind": "panel",
    "key": "p06",
    "target": "panels/16-p06.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2220_p06.png",
+   "bytes": 3047239
   },
   "r-2221": {
    "kind": "panel",
    "key": "p07",
    "target": "panels/16-p07.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2221_p07.png",
+   "bytes": 2821794
   },
   "r-2222": {
    "kind": "panel",
    "key": "p08",
    "target": "panels/16-p08.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2222_p08.png",
+   "bytes": 3092354
   },
   "r-2223": {
    "kind": "panel",
    "key": "p09",
    "target": "panels/16-p09.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2223_p09.png",
+   "bytes": 2726951
   },
   "r-2224": {
    "kind": "panel",
    "key": "p10",
    "target": "panels/16-p10.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2224_p10.png",
+   "bytes": 2878539
   },
   "r-2225": {
    "kind": "panel",
    "key": "p11",
    "target": "panels/16-p11.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2225_p11.png",
+   "bytes": 3331929
   },
   "r-2226": {
    "kind": "panel",
    "key": "p12",
    "target": "panels/16-p12.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2226_p12.png",
+   "bytes": 2817160
   },
   "r-2227": {
    "kind": "panel",
    "key": "p13",
    "target": "panels/16-p13.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2227_p13.png",
+   "bytes": 3418579
   },
   "r-2228": {
    "kind": "panel",
    "key": "p14",
    "target": "panels/16-p14.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2228_p14.png",
+   "bytes": 2821641
   },
   "r-2229": {
    "kind": "panel",
    "key": "p15",
    "target": "panels/16-p15.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2229_p15.png",
+   "bytes": 3224603
   },
   "r-2230": {
    "kind": "panel",
    "key": "p16",
    "target": "panels/16-p16.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2230_p16.png",
+   "bytes": 3258350
   },
   "r-2231": {
    "kind": "panel",
    "key": "p17",
    "target": "panels/16-p17.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2231_p17.png",
+   "bytes": 2708577
   },
   "r-2232": {
    "kind": "panel",
    "key": "p18",
    "target": "panels/16-p18.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2232_p18.png",
+   "bytes": 2872686
   },
   "r-2233": {
    "kind": "panel",
    "key": "p19",
    "target": "panels/16-p19.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2233_p19.png",
+   "bytes": 3434614
   },
   "r-2234": {
    "kind": "panel",
    "key": "p20",
    "target": "panels/16-p20.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2234_p20.png",
+   "bytes": 3080429
   },
   "r-2235": {
    "kind": "panel",
    "key": "p21",
    "target": "panels/16-p21.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2235_p21.png",
+   "bytes": 2802001
   },
   "r-2236": {
    "kind": "panel",
    "key": "p22",
    "target": "panels/16-p22.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2236_p22.png",
+   "bytes": 3022571
   },
   "r-2237": {
    "kind": "panel",
    "key": "p23",
    "target": "panels/16-p23.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2237_p23.png",
+   "bytes": 2997308
   },
   "r-2238": {
    "kind": "panel",
    "key": "p24",
    "target": "panels/16-p24.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2238_p24.png",
+   "bytes": 2825198
   },
   "r-2239": {
    "kind": "panel",
    "key": "p25",
    "target": "panels/16-p25.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2239_p25.png",
+   "bytes": 3051434
   },
   "r-2240": {
    "kind": "panel",
    "key": "p26",
    "target": "panels/16-p26.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2240_p26.png",
+   "bytes": 2619977
   },
   "r-2241": {
    "kind": "panel",
    "key": "p27",
    "target": "panels/16-p27.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2241_p27.png",
+   "bytes": 2393084
   },
   "r-2242": {
    "kind": "panel",
    "key": "p28",
    "target": "panels/16-p28.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2242_p28.png",
+   "bytes": 2676847
   },
   "r-2243": {
    "kind": "panel",
    "key": "p30",
    "target": "panels/16-p30.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2243_p30.png",
+   "bytes": 2456870
   },
   "r-2244": {
    "kind": "panel",
    "key": "p31",
    "target": "panels/16-p31.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2244_p31.png",
+   "bytes": 2822972
   },
   "r-2245": {
    "kind": "panel",
    "key": "p32",
    "target": "panels/16-p32.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2245_p32.png",
+   "bytes": 2760615
   },
   "r-2246": {
    "kind": "panel",
    "key": "p33",
    "target": "panels/16-p33.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2246_p33.png",
+   "bytes": 2947429
   },
   "r-2247": {
    "kind": "panel",
    "key": "p34",
    "target": "panels/16-p34.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2247_p34.png",
+   "bytes": 2744187
   },
   "r-2248": {
    "kind": "panel",
    "key": "p35",
    "target": "panels/16-p35.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2248_p35.png",
+   "bytes": 2816749
   },
   "r-2249": {
    "kind": "panel",
    "key": "p36",
    "target": "panels/16-p36.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2249_p36.png",
+   "bytes": 2739987
   },
   "r-2250": {
    "kind": "panel",
    "key": "p38",
    "target": "panels/16-p38.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2250_p38.png",
+   "bytes": 2764170
   },
   "r-2251": {
    "kind": "panel",
    "key": "p39",
    "target": "panels/16-p39.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2251_p39.png",
+   "bytes": 2196819
   },
   "r-2252": {
    "kind": "panel",
    "key": "p40",
    "target": "panels/16-p40.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2252_p40.png",
+   "bytes": 2923757
   },
   "r-2253": {
    "kind": "panel",
    "key": "p41",
    "target": "panels/16-p41.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2253_p41.png",
+   "bytes": 3483265
   },
   "r-2254": {
    "kind": "panel",
    "key": "p42",
    "target": "panels/16-p42.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2254_p42.png",
+   "bytes": 3473700
   },
   "r-2255": {
    "kind": "panel",
    "key": "p43",
    "target": "panels/16-p43.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2255_p43.png",
+   "bytes": 2676134
   },
   "r-2256": {
    "kind": "panel",
    "key": "p44",
    "target": "panels/16-p44.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2256_p44.png",
+   "bytes": 2970435
   },
   "r-2257": {
    "kind": "panel",
    "key": "p45",
    "target": "panels/16-p45.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2257_p45.png",
+   "bytes": 3048119
   },
   "r-2258": {
    "kind": "panel",
    "key": "p46",
    "target": "panels/16-p46.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2258_p46.png",
+   "bytes": 2813550
   },
   "r-2259": {
    "kind": "panel",
    "key": "p47",
    "target": "panels/16-p47.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2259_p47.png",
+   "bytes": 2961398
   },
   "r-2260": {
    "kind": "panel",
    "key": "p48",
    "target": "panels/16-p48.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2260_p48.png",
+   "bytes": 2867211
   },
   "r-2261": {
    "kind": "panel",
    "key": "p49",
    "target": "panels/16-p49.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2261_p49.png",
+   "bytes": 2859730
   },
   "r-2262": {
    "kind": "panel",
    "key": "p50",
    "target": "panels/16-p50.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2262_p50.png",
+   "bytes": 2699061
   },
   "r-2263": {
    "kind": "panel",
    "key": "p51",
    "target": "panels/16-p51.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2263_p51.png",
+   "bytes": 3417003
   },
   "r-2264": {
    "kind": "panel",
    "key": "p52",
    "target": "panels/16-p52.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2264_p52.png",
+   "bytes": 3004342
   },
   "r-2265": {
    "kind": "panel",
    "key": "p53",
    "target": "panels/16-p53.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2265_p53.png",
+   "bytes": 2991248
   },
   "r-2266": {
    "kind": "panel",
    "key": "p54",
    "target": "panels/16-p54.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2266_p54.png",
+   "bytes": 3173445
   },
   "r-2267": {
    "kind": "panel",
    "key": "p55",
    "target": "panels/16-p55.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2267_p55.png",
+   "bytes": 2451153
   },
   "r-2268": {
    "kind": "panel",
    "key": "p56",
    "target": "panels/16-p56.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2268_p56.png",
+   "bytes": 2549685
   },
   "r-2269": {
    "kind": "panel",
    "key": "p57",
    "target": "panels/16-p57.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2269_p57.png",
+   "bytes": 3025222
   },
   "r-2270": {
    "kind": "panel",
    "key": "p58",
    "target": "panels/16-p58.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2270_p58.png",
+   "bytes": 3042899
   },
   "r-2271": {
    "kind": "panel",
    "key": "p59",
    "target": "panels/16-p59.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2271_p59.png",
+   "bytes": 2867733
   },
   "r-2272": {
    "kind": "panel",
    "key": "p60",
    "target": "panels/16-p60.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2272_p60.png",
+   "bytes": 3030140
   },
   "r-2273": {
    "kind": "panel",
    "key": "p61",
    "target": "panels/16-p61.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2273_p61.png",
+   "bytes": 3069920
   },
   "r-2274": {
    "kind": "panel",
    "key": "p62",
    "target": "panels/16-p62.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2274_p62.png",
+   "bytes": 2973809
   },
   "r-2275": {
    "kind": "panel",
    "key": "p63",
    "target": "panels/16-p63.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2275_p63.png",
+   "bytes": 3458374
   },
   "r-2276": {
    "kind": "panel",
    "key": "p64",
    "target": "panels/16-p64.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2276_p64.png",
+   "bytes": 3839240
   },
   "r-2277": {
    "kind": "panel",
    "key": "p65",
    "target": "panels/16-p65.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2277_p65.png",
+   "bytes": 3022867
   },
   "r-2278": {
    "kind": "panel",
    "key": "p66",
    "target": "panels/16-p66.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2278_p66.png",
+   "bytes": 3168016
   },
   "r-2279": {
    "kind": "panel",
    "key": "p67",
    "target": "panels/16-p67.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2279_p67.png",
+   "bytes": 2970470
   },
   "r-2280": {
    "kind": "panel",
    "key": "p68",
    "target": "panels/16-p68.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2280_p68.png",
+   "bytes": 3128969
   },
   "r-2281": {
    "kind": "panel",
    "key": "p69",
    "target": "panels/16-p69.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2281_p69.png",
+   "bytes": 3141228
   },
   "r-2282": {
    "kind": "panel",
    "key": "p70",
    "target": "panels/16-p70.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2282_p70.png",
+   "bytes": 3972914
   },
   "r-2283": {
    "kind": "panel",
    "key": "p71",
    "target": "panels/16-p71.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2283_p71.png",
+   "bytes": 2496782
   },
   "r-2284": {
    "kind": "panel",
    "key": "p72",
    "target": "panels/16-p72.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2284_p72.png",
+   "bytes": 3060484
   },
   "r-2285": {
    "kind": "panel",
    "key": "p73",
    "target": "panels/16-p73.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2285_p73.png",
+   "bytes": 1701023
   },
   "r-2286": {
    "kind": "panel",
    "key": "p74",
    "target": "panels/16-p74.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2286_p74.png",
+   "bytes": 2799953
   },
   "r-2287": {
    "kind": "panel",
    "key": "p79",
    "target": "panels/16-p79.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2287_p79.png",
+   "bytes": 3041552
   },
   "r-2288": {
    "kind": "panel",
    "key": "p82",
    "target": "panels/16-p82.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2288_p82.png",
+   "bytes": 2677512
   },
   "r-2289": {
    "kind": "panel",
    "key": "p83",
    "target": "panels/16-p83.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2289_p83.png",
+   "bytes": 2651826
   },
   "r-2290": {
    "kind": "panel",
    "key": "p84",
    "target": "panels/16-p84.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2290_p84.png",
+   "bytes": 2667867
   },
   "r-2291": {
    "kind": "panel",
    "key": "p85",
    "target": "panels/16-p85.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2291_p85.png",
+   "bytes": 2798973
   },
   "r-2292": {
    "kind": "panel",
    "key": "p86",
    "target": "panels/16-p86.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2292_p86.png",
+   "bytes": 2783083
   },
   "r-2293": {
    "kind": "panel",
    "key": "p87",
    "target": "panels/16-p87.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2293_p87.png",
+   "bytes": 2705714
   },
   "r-2294": {
    "kind": "panel",
    "key": "p88",
    "target": "panels/16-p88.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2294_p88.png",
+   "bytes": 2606691
   },
   "r-2295": {
    "kind": "panel",
    "key": "p89",
    "target": "panels/16-p89.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2295_p89.png",
+   "bytes": 2700909
   },
   "r-2296": {
    "kind": "panel",
    "key": "p90",
    "target": "panels/16-p90.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2296_p90.png",
+   "bytes": 2845573
   },
   "r-2297": {
    "kind": "panel",
    "key": "p91",
    "target": "panels/16-p91.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2297_p91.png",
+   "bytes": 2547646
   },
   "r-2298": {
    "kind": "panel",
    "key": "p92",
    "target": "panels/16-p92.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2298_p92.png",
+   "bytes": 2590512
   },
   "r-2299": {
    "kind": "panel",
    "key": "p93",
    "target": "panels/16-p93.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2299_p93.png",
+   "bytes": 2815043
   },
   "r-2300": {
    "kind": "panel",
    "key": "p94",
    "target": "panels/16-p94.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2300_p94.png",
+   "bytes": 2772118
   },
   "r-2301": {
    "kind": "panel",
    "key": "p95",
    "target": "panels/16-p95.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2301_p95.png",
+   "bytes": 2846238
   },
   "r-2302": {
    "kind": "panel",
    "key": "p96",
    "target": "panels/16-p96.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2302_p96.png",
+   "bytes": 2056686
   },
   "r-2303": {
    "kind": "panel",
    "key": "p97",
    "target": "panels/16-p97.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2303_p97.png",
+   "bytes": 3270736
   },
   "r-2304": {
    "kind": "panel",
    "key": "p75",
    "target": "panels/16-p75.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2304_p75.png",
+   "bytes": 3015303
   },
   "r-2305": {
    "kind": "panel",
    "key": "p76",
    "target": "panels/16-p76.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2305_p76.png",
+   "bytes": 2878312
   },
   "r-2306": {
    "kind": "panel",
    "key": "p77",
    "target": "panels/16-p77.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2306_p77.png",
+   "bytes": 2834041
   },
   "r-2307": {
    "kind": "panel",
    "key": "p78",
    "target": "panels/16-p78.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2307_p78.png",
+   "bytes": 2987711
   },
   "r-2308": {
    "kind": "panel",
    "key": "p80",
    "target": "panels/16-p80.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2308_p80.png",
+   "bytes": 2512483
   },
   "r-2309": {
    "kind": "panel",
    "key": "p81",
    "target": "panels/16-p81.png",
-   "state": "requested"
+   "state": "received",
+   "file": "r-2309_p81.png",
+   "bytes": 3015250
+  },
+  "r-2310": {
+   "kind": "panel",
+   "key": "p04",
+   "target": "panels/16-p04.png",
+   "state": "received",
+   "file": "r-2310_p04.png",
+   "bytes": 3222612
+  },
+  "r-2311": {
+   "kind": "panel",
+   "key": "p24",
+   "target": "panels/16-p24.png",
+   "state": "received",
+   "file": "r-2311_p24.png",
+   "bytes": 2788442
+  },
+  "r-2312": {
+   "kind": "panel",
+   "key": "p25",
+   "target": "panels/16-p25.png",
+   "state": "received",
+   "file": "r-2312_p25.png",
+   "bytes": 2943973
+  },
+  "r-2313": {
+   "kind": "panel",
+   "key": "p27",
+   "target": "panels/16-p27.png",
+   "state": "received",
+   "file": "r-2313_p27.png",
+   "bytes": 2295580
+  },
+  "r-2314": {
+   "kind": "panel",
+   "key": "p28",
+   "target": "panels/16-p28.png",
+   "state": "received",
+   "file": "r-2314_p28.png",
+   "bytes": 2789967
+  },
+  "r-2315": {
+   "kind": "panel",
+   "key": "p30",
+   "target": "panels/16-p30.png",
+   "state": "received",
+   "file": "r-2315_p30.png",
+   "bytes": 2585479
+  },
+  "r-2316": {
+   "kind": "panel",
+   "key": "p36",
+   "target": "panels/16-p36.png",
+   "state": "received",
+   "file": "r-2316_p36.png",
+   "bytes": 2632419
+  },
+  "r-2317": {
+   "kind": "panel",
+   "key": "p13",
+   "target": "panels/16-p13.png",
+   "state": "received",
+   "file": "r-2317_p13.png",
+   "bytes": 3345611
+  },
+  "r-2318": {
+   "kind": "panel",
+   "key": "p19",
+   "target": "panels/16-p19.png",
+   "state": "received",
+   "file": "r-2318_p19.png",
+   "bytes": 3367104
+  },
+  "r-2319": {
+   "kind": "panel",
+   "key": "p32",
+   "target": "panels/16-p32.png",
+   "state": "received",
+   "file": "r-2319_p32.png",
+   "bytes": 2367287
+  },
+  "r-2320": {
+   "kind": "panel",
+   "key": "p33",
+   "target": "panels/16-p33.png",
+   "state": "received",
+   "file": "r-2320_p33.png",
+   "bytes": 2972597
+  },
+  "r-2321": {
+   "kind": "panel",
+   "key": "p40",
+   "target": "panels/16-p40.png",
+   "state": "received",
+   "file": "r-2321_p40.png",
+   "bytes": 2851416
+  },
+  "r-2322": {
+   "kind": "panel",
+   "key": "p71",
+   "target": "panels/16-p71.png",
+   "state": "received",
+   "file": "r-2322_p71.png",
+   "bytes": 2637242
+  },
+  "r-2323": {
+   "kind": "panel",
+   "key": "p43",
+   "target": "panels/16-p43.png",
+   "state": "received",
+   "file": "r-2323_p43.png",
+   "bytes": 3131866
+  },
+  "r-2324": {
+   "kind": "panel",
+   "key": "p55",
+   "target": "panels/16-p55.png",
+   "state": "received",
+   "file": "r-2324_p55.png",
+   "bytes": 2588170
+  },
+  "r-2325": {
+   "kind": "panel",
+   "key": "p56",
+   "target": "panels/16-p56.png",
+   "state": "received",
+   "file": "r-2325_p56.png",
+   "bytes": 2718345
+  },
+  "r-2326": {
+   "kind": "sheet",
+   "key": "loc:hospice_ward",
+   "target": "refsheets/loc-hospice_ward-v2.png",
+   "state": "received",
+   "file": "r-2326_loc-hospice_ward-v2.png",
+   "bytes": 3303679
+  },
+  "r-2327": {
+   "kind": "sheet",
+   "key": "loc:novice_tent",
+   "target": "refsheets/loc-novice_tent-v2.png",
+   "state": "received",
+   "file": "r-2327_loc-novice_tent-v2.png",
+   "bytes": 3109055
+  },
+  "r-2328": {
+   "kind": "sheet",
+   "key": "loc:ward_tent",
+   "target": "refsheets/loc-ward_tent-v2.png",
+   "state": "received",
+   "file": "r-2328_loc-ward_tent-v2.png",
+   "bytes": 2637135
+  },
+  "r-2329": {
+   "kind": "sheet",
+   "key": "prop:hospice_cot",
+   "target": "refsheets/prop-hospice_cot-v1.png",
+   "state": "received",
+   "file": "r-2329_prop-hospice_cot-v1.png",
+   "bytes": 2345842
+  },
+  "r-2330": {
+   "kind": "panel",
+   "key": "p16",
+   "target": "panels/16-p16.png",
+   "state": "received",
+   "file": "r-2330_p16.png",
+   "bytes": 3053876
+  },
+  "r-2331": {
+   "kind": "panel",
+   "key": "p17",
+   "target": "panels/16-p17.png",
+   "state": "received",
+   "file": "r-2331_p17.png",
+   "bytes": 2830731
+  },
+  "r-2332": {
+   "kind": "panel",
+   "key": "p21",
+   "target": "panels/16-p21.png",
+   "state": "received",
+   "file": "r-2332_p21.png",
+   "bytes": 2748284
+  },
+  "r-2333": {
+   "kind": "panel",
+   "key": "p22",
+   "target": "panels/16-p22.png",
+   "state": "received",
+   "file": "r-2333_p22.png",
+   "bytes": 2928044
+  },
+  "r-2334": {
+   "kind": "panel",
+   "key": "p25",
+   "target": "panels/16-p25.png",
+   "state": "received",
+   "file": "r-2334_p25.png",
+   "bytes": 3199509
+  },
+  "r-2335": {
+   "kind": "panel",
+   "key": "p33",
+   "target": "panels/16-p33.png",
+   "state": "received",
+   "file": "r-2335_p33.png",
+   "bytes": 2947497
+  },
+  "r-2336": {
+   "kind": "panel",
+   "key": "p34",
+   "target": "panels/16-p34.png",
+   "state": "received",
+   "file": "r-2336_p34.png",
+   "bytes": 2919821
+  },
+  "r-2337": {
+   "kind": "panel",
+   "key": "p36",
+   "target": "panels/16-p36.png",
+   "state": "received",
+   "file": "r-2337_p36.png",
+   "bytes": 2705785
+  },
+  "r-2338": {
+   "kind": "panel",
+   "key": "p40",
+   "target": "panels/16-p40.png",
+   "state": "received",
+   "file": "r-2338_p40.png",
+   "bytes": 2813425
+  },
+  "r-2339": {
+   "kind": "panel",
+   "key": "p41",
+   "target": "panels/16-p41.png",
+   "state": "received",
+   "file": "r-2339_p41.png",
+   "bytes": 3541475
+  },
+  "r-2340": {
+   "kind": "panel",
+   "key": "p43",
+   "target": "panels/16-p43.png",
+   "state": "received",
+   "file": "r-2340_p43.png",
+   "bytes": 3326681
+  },
+  "r-2341": {
+   "kind": "panel",
+   "key": "p44",
+   "target": "panels/16-p44.png",
+   "state": "received",
+   "file": "r-2341_p44.png",
+   "bytes": 3009251
+  },
+  "r-2342": {
+   "kind": "panel",
+   "key": "p45",
+   "target": "panels/16-p45.png",
+   "state": "received",
+   "file": "r-2342_p45.png",
+   "bytes": 3108634
+  },
+  "r-2343": {
+   "kind": "panel",
+   "key": "p47",
+   "target": "panels/16-p47.png",
+   "state": "received",
+   "file": "r-2343_p47.png",
+   "bytes": 2994336
+  },
+  "r-2344": {
+   "kind": "panel",
+   "key": "p48",
+   "target": "panels/16-p48.png",
+   "state": "received",
+   "file": "r-2344_p48.png",
+   "bytes": 2798230
+  },
+  "r-2345": {
+   "kind": "panel",
+   "key": "p49",
+   "target": "panels/16-p49.png",
+   "state": "received",
+   "file": "r-2345_p49.png",
+   "bytes": 2931374
+  },
+  "r-2346": {
+   "kind": "panel",
+   "key": "p50",
+   "target": "panels/16-p50.png",
+   "state": "received",
+   "file": "r-2346_p50.png",
+   "bytes": 2866070
+  },
+  "r-2347": {
+   "kind": "panel",
+   "key": "p53",
+   "target": "panels/16-p53.png",
+   "state": "received",
+   "file": "r-2347_p53.png",
+   "bytes": 3107129
+  },
+  "r-2348": {
+   "kind": "panel",
+   "key": "p54",
+   "target": "panels/16-p54.png",
+   "state": "received",
+   "file": "r-2348_p54.png",
+   "bytes": 3272627
+  },
+  "r-2349": {
+   "kind": "panel",
+   "key": "p55",
+   "target": "panels/16-p55.png",
+   "state": "received",
+   "file": "r-2349_p55.png",
+   "bytes": 2457275
+  },
+  "r-2350": {
+   "kind": "panel",
+   "key": "p57",
+   "target": "panels/16-p57.png",
+   "state": "received",
+   "file": "r-2350_p57.png",
+   "bytes": 3020365
+  },
+  "r-2351": {
+   "kind": "panel",
+   "key": "p58",
+   "target": "panels/16-p58.png",
+   "state": "received",
+   "file": "r-2351_p58.png",
+   "bytes": 3061909
+  },
+  "r-2352": {
+   "kind": "panel",
+   "key": "p63",
+   "target": "panels/16-p63.png",
+   "state": "received",
+   "file": "r-2352_p63.png",
+   "bytes": 3497743
+  },
+  "r-2353": {
+   "kind": "panel",
+   "key": "p71",
+   "target": "panels/16-p71.png",
+   "state": "received",
+   "file": "r-2353_p71.png",
+   "bytes": 2685717
+  },
+  "r-2354": {
+   "kind": "sheet",
+   "key": "bram_hessel",
+   "target": "refsheets/bram_hessel-v1.png",
+   "state": "received",
+   "file": "r-2354_bram_hessel-v1.png",
+   "bytes": 2148277
+  },
+  "r-2355": {
+   "kind": "sheet",
+   "key": "old_tam",
+   "target": "refsheets/old_tam-v1.png",
+   "state": "received",
+   "file": "r-2355_old_tam-v1.png",
+   "bytes": 2178557
+  },
+  "r-2356": {
+   "kind": "sheet",
+   "key": "wren",
+   "target": "refsheets/wren-v47.png",
+   "state": "received",
+   "file": "r-2356_wren-v47.png",
+   "bytes": 2138067
+  },
+  "r-2357": {
+   "kind": "sheet",
+   "key": "wren",
+   "target": "refsheets/wren-v48.png",
+   "state": "received",
+   "file": "r-2357_wren-v48.png",
+   "bytes": 2042862
+  },
+  "r-2358": {
+   "kind": "sheet",
+   "key": "bram_hessel",
+   "target": "refsheets/bram_hessel-v1.png",
+   "state": "cancelled"
+  },
+  "r-2359": {
+   "kind": "sheet",
+   "key": "old_tam",
+   "target": "refsheets/old_tam-v1.png",
+   "state": "cancelled"
+  },
+  "r-2360": {
+   "kind": "sheet",
+   "key": "wren",
+   "target": "refsheets/wren-v47.png",
+   "state": "cancelled"
+  },
+  "r-2361": {
+   "kind": "sheet",
+   "key": "wren",
+   "target": "refsheets/wren-v48.png",
+   "state": "cancelled"
+  },
+  "r-2362": {
+   "kind": "sheet",
+   "key": "loc:dead_lean_to",
+   "target": "refsheets/loc-dead_lean_to-v1.png",
+   "state": "received",
+   "file": "r-2362_loc-dead_lean_to-v1.png",
+   "bytes": 3354341
+  },
+  "r-2363": {
+   "kind": "sheet",
+   "key": "loc:fallow_mill",
+   "target": "refsheets/loc-fallow_mill-v1.png",
+   "state": "received",
+   "file": "r-2363_loc-fallow_mill-v1.png",
+   "bytes": 3238763
+  },
+  "r-2364": {
+   "kind": "sheet",
+   "key": "loc:thorley_end",
+   "target": "refsheets/loc-thorley_end-v1.png",
+   "state": "received",
+   "file": "r-2364_loc-thorley_end-v1.png",
+   "bytes": 3112834
+  },
+  "r-2365": {
+   "kind": "sheet",
+   "key": "prop:applewood_block",
+   "target": "refsheets/prop-applewood_block-v1.png",
+   "state": "received",
+   "file": "r-2365_prop-applewood_block-v1.png",
+   "bytes": 2367852
+  },
+  "r-2366": {
+   "kind": "sheet",
+   "key": "prop:half_helm",
+   "target": "refsheets/prop-half_helm-v1.png",
+   "state": "received",
+   "file": "r-2366_prop-half_helm-v1.png",
+   "bytes": 2380956
+  },
+  "r-2367": {
+   "kind": "sheet",
+   "key": "prop:tam_pot",
+   "target": "refsheets/prop-tam_pot-v1.png",
+   "state": "received",
+   "file": "r-2367_prop-tam_pot-v1.png",
+   "bytes": 2164970
+  },
+  "r-2368": {
+   "kind": "panel",
+   "key": "p01",
+   "target": "panels/17-p01.png",
+   "state": "received",
+   "file": "r-2368_p01.png",
+   "bytes": 3409458
+  },
+  "r-2369": {
+   "kind": "panel",
+   "key": "p02",
+   "target": "panels/17-p02.png",
+   "state": "received",
+   "file": "r-2369_p02.png",
+   "bytes": 3451030
+  },
+  "r-2370": {
+   "kind": "panel",
+   "key": "p03",
+   "target": "panels/17-p03.png",
+   "state": "received",
+   "file": "r-2370_p03.png",
+   "bytes": 2937629
+  },
+  "r-2371": {
+   "kind": "panel",
+   "key": "p04",
+   "target": "panels/17-p04.png",
+   "state": "received",
+   "file": "r-2371_p04.png",
+   "bytes": 3442801
+  },
+  "r-2372": {
+   "kind": "panel",
+   "key": "p05",
+   "target": "panels/17-p05.png",
+   "state": "received",
+   "file": "r-2372_p05.png",
+   "bytes": 2850379
+  },
+  "r-2373": {
+   "kind": "panel",
+   "key": "p06",
+   "target": "panels/17-p06.png",
+   "state": "received",
+   "file": "r-2373_p06.png",
+   "bytes": 2945718
+  },
+  "r-2374": {
+   "kind": "panel",
+   "key": "p07",
+   "target": "panels/17-p07.png",
+   "state": "received",
+   "file": "r-2374_p07.png",
+   "bytes": 2919861
+  },
+  "r-2375": {
+   "kind": "panel",
+   "key": "p08",
+   "target": "panels/17-p08.png",
+   "state": "received",
+   "file": "r-2375_p08.png",
+   "bytes": 3462321
+  },
+  "r-2376": {
+   "kind": "panel",
+   "key": "p09",
+   "target": "panels/17-p09.png",
+   "state": "received",
+   "file": "r-2376_p09.png",
+   "bytes": 3641464
+  },
+  "r-2377": {
+   "kind": "panel",
+   "key": "p10",
+   "target": "panels/17-p10.png",
+   "state": "received",
+   "file": "r-2377_p10.png",
+   "bytes": 3232025
+  },
+  "r-2378": {
+   "kind": "panel",
+   "key": "p11",
+   "target": "panels/17-p11.png",
+   "state": "received",
+   "file": "r-2378_p11.png",
+   "bytes": 2988948
+  },
+  "r-2379": {
+   "kind": "panel",
+   "key": "p12",
+   "target": "panels/17-p12.png",
+   "state": "received",
+   "file": "r-2379_p12.png",
+   "bytes": 3464241
+  },
+  "r-2380": {
+   "kind": "panel",
+   "key": "p13",
+   "target": "panels/17-p13.png",
+   "state": "received",
+   "file": "r-2380_p13.png",
+   "bytes": 3740785
+  },
+  "r-2381": {
+   "kind": "panel",
+   "key": "p14",
+   "target": "panels/17-p14.png",
+   "state": "received",
+   "file": "r-2381_p14.png",
+   "bytes": 3255234
+  },
+  "r-2382": {
+   "kind": "panel",
+   "key": "p15",
+   "target": "panels/17-p15.png",
+   "state": "received",
+   "file": "r-2382_p15.png",
+   "bytes": 3645904
+  },
+  "r-2383": {
+   "kind": "panel",
+   "key": "p16",
+   "target": "panels/17-p16.png",
+   "state": "received",
+   "file": "r-2383_p16.png",
+   "bytes": 3349019
+  },
+  "r-2384": {
+   "kind": "panel",
+   "key": "p17",
+   "target": "panels/17-p17.png",
+   "state": "received",
+   "file": "r-2384_p17.png",
+   "bytes": 3353446
+  },
+  "r-2385": {
+   "kind": "panel",
+   "key": "p18",
+   "target": "panels/17-p18.png",
+   "state": "received",
+   "file": "r-2385_p18.png",
+   "bytes": 2742833
+  },
+  "r-2386": {
+   "kind": "panel",
+   "key": "p19",
+   "target": "panels/17-p19.png",
+   "state": "received",
+   "file": "r-2386_p19.png",
+   "bytes": 3462417
+  },
+  "r-2387": {
+   "kind": "panel",
+   "key": "p20",
+   "target": "panels/17-p20.png",
+   "state": "received",
+   "file": "r-2387_p20.png",
+   "bytes": 3236618
+  },
+  "r-2388": {
+   "kind": "panel",
+   "key": "p21",
+   "target": "panels/17-p21.png",
+   "state": "received",
+   "file": "r-2388_p21.png",
+   "bytes": 3328115
+  },
+  "r-2389": {
+   "kind": "panel",
+   "key": "p22",
+   "target": "panels/17-p22.png",
+   "state": "received",
+   "file": "r-2389_p22.png",
+   "bytes": 3638865
+  },
+  "r-2390": {
+   "kind": "panel",
+   "key": "p23",
+   "target": "panels/17-p23.png",
+   "state": "received",
+   "file": "r-2390_p23.png",
+   "bytes": 3419693
+  },
+  "r-2391": {
+   "kind": "panel",
+   "key": "p24",
+   "target": "panels/17-p24.png",
+   "state": "received",
+   "file": "r-2391_p24.png",
+   "bytes": 3114443
+  },
+  "r-2392": {
+   "kind": "panel",
+   "key": "p25",
+   "target": "panels/17-p25.png",
+   "state": "received",
+   "file": "r-2392_p25.png",
+   "bytes": 3674795
+  },
+  "r-2393": {
+   "kind": "panel",
+   "key": "p26",
+   "target": "panels/17-p26.png",
+   "state": "received",
+   "file": "r-2393_p26.png",
+   "bytes": 3340222
+  },
+  "r-2394": {
+   "kind": "panel",
+   "key": "p27",
+   "target": "panels/17-p27.png",
+   "state": "received",
+   "file": "r-2394_p27.png",
+   "bytes": 3621889
+  },
+  "r-2395": {
+   "kind": "panel",
+   "key": "p28",
+   "target": "panels/17-p28.png",
+   "state": "received",
+   "file": "r-2395_p28.png",
+   "bytes": 2971422
+  },
+  "r-2396": {
+   "kind": "panel",
+   "key": "p29",
+   "target": "panels/17-p29.png",
+   "state": "received",
+   "file": "r-2396_p29.png",
+   "bytes": 3414358
+  },
+  "r-2397": {
+   "kind": "panel",
+   "key": "p30",
+   "target": "panels/17-p30.png",
+   "state": "received",
+   "file": "r-2397_p30.png",
+   "bytes": 3117936
+  },
+  "r-2398": {
+   "kind": "panel",
+   "key": "p31",
+   "target": "panels/17-p31.png",
+   "state": "received",
+   "file": "r-2398_p31.png",
+   "bytes": 3417317
+  },
+  "r-2399": {
+   "kind": "panel",
+   "key": "p32",
+   "target": "panels/17-p32.png",
+   "state": "received",
+   "file": "r-2399_p32.png",
+   "bytes": 3351912
+  },
+  "r-2400": {
+   "kind": "panel",
+   "key": "p33",
+   "target": "panels/17-p33.png",
+   "state": "received",
+   "file": "r-2400_p33.png",
+   "bytes": 3390444
+  },
+  "r-2401": {
+   "kind": "panel",
+   "key": "p34",
+   "target": "panels/17-p34.png",
+   "state": "received",
+   "file": "r-2401_p34.png",
+   "bytes": 2835871
+  },
+  "r-2402": {
+   "kind": "panel",
+   "key": "p35",
+   "target": "panels/17-p35.png",
+   "state": "received",
+   "file": "r-2402_p35.png",
+   "bytes": 3447452
+  },
+  "r-2403": {
+   "kind": "panel",
+   "key": "p36",
+   "target": "panels/17-p36.png",
+   "state": "received",
+   "file": "r-2403_p36.png",
+   "bytes": 3089580
+  },
+  "r-2404": {
+   "kind": "panel",
+   "key": "p37",
+   "target": "panels/17-p37.png",
+   "state": "received",
+   "file": "r-2404_p37.png",
+   "bytes": 3319196
+  },
+  "r-2405": {
+   "kind": "panel",
+   "key": "p38",
+   "target": "panels/17-p38.png",
+   "state": "received",
+   "file": "r-2405_p38.png",
+   "bytes": 3179713
+  },
+  "r-2406": {
+   "kind": "panel",
+   "key": "p39",
+   "target": "panels/17-p39.png",
+   "state": "received",
+   "file": "r-2406_p39.png",
+   "bytes": 3329796
+  },
+  "r-2407": {
+   "kind": "panel",
+   "key": "p40",
+   "target": "panels/17-p40.png",
+   "state": "received",
+   "file": "r-2407_p40.png",
+   "bytes": 3469330
+  },
+  "r-2408": {
+   "kind": "panel",
+   "key": "p41",
+   "target": "panels/17-p41.png",
+   "state": "received",
+   "file": "r-2408_p41.png",
+   "bytes": 3127064
+  },
+  "r-2409": {
+   "kind": "panel",
+   "key": "p42",
+   "target": "panels/17-p42.png",
+   "state": "received",
+   "file": "r-2409_p42.png",
+   "bytes": 3099140
+  },
+  "r-2410": {
+   "kind": "panel",
+   "key": "p43",
+   "target": "panels/17-p43.png",
+   "state": "received",
+   "file": "r-2410_p43.png",
+   "bytes": 3067712
+  },
+  "r-2411": {
+   "kind": "panel",
+   "key": "p44",
+   "target": "panels/17-p44.png",
+   "state": "received",
+   "file": "r-2411_p44.png",
+   "bytes": 3141011
+  },
+  "r-2412": {
+   "kind": "panel",
+   "key": "p45",
+   "target": "panels/17-p45.png",
+   "state": "received",
+   "file": "r-2412_p45.png",
+   "bytes": 3022206
+  },
+  "r-2413": {
+   "kind": "panel",
+   "key": "p46",
+   "target": "panels/17-p46.png",
+   "state": "received",
+   "file": "r-2413_p46.png",
+   "bytes": 3581101
+  },
+  "r-2414": {
+   "kind": "panel",
+   "key": "p47",
+   "target": "panels/17-p47.png",
+   "state": "received",
+   "file": "r-2414_p47.png",
+   "bytes": 3399025
+  },
+  "r-2415": {
+   "kind": "panel",
+   "key": "p48",
+   "target": "panels/17-p48.png",
+   "state": "received",
+   "file": "r-2415_p48.png",
+   "bytes": 3181109
+  },
+  "r-2416": {
+   "kind": "panel",
+   "key": "p49",
+   "target": "panels/17-p49.png",
+   "state": "received",
+   "file": "r-2416_p49.png",
+   "bytes": 3213966
+  },
+  "r-2417": {
+   "kind": "panel",
+   "key": "p50",
+   "target": "panels/17-p50.png",
+   "state": "received",
+   "file": "r-2417_p50.png",
+   "bytes": 3188449
+  },
+  "r-2418": {
+   "kind": "panel",
+   "key": "p51",
+   "target": "panels/17-p51.png",
+   "state": "received",
+   "file": "r-2418_p51.png",
+   "bytes": 3044297
+  },
+  "r-2419": {
+   "kind": "panel",
+   "key": "p52",
+   "target": "panels/17-p52.png",
+   "state": "received",
+   "file": "r-2419_p52.png",
+   "bytes": 3008041
+  },
+  "r-2420": {
+   "kind": "panel",
+   "key": "p53",
+   "target": "panels/17-p53.png",
+   "state": "received",
+   "file": "r-2420_p53.png",
+   "bytes": 2910401
+  },
+  "r-2421": {
+   "kind": "panel",
+   "key": "p54",
+   "target": "panels/17-p54.png",
+   "state": "received",
+   "file": "r-2421_p54.png",
+   "bytes": 3090148
+  },
+  "r-2422": {
+   "kind": "panel",
+   "key": "p55",
+   "target": "panels/17-p55.png",
+   "state": "received",
+   "file": "r-2422_p55.png",
+   "bytes": 3417375
+  },
+  "r-2423": {
+   "kind": "panel",
+   "key": "p56",
+   "target": "panels/17-p56.png",
+   "state": "received",
+   "file": "r-2423_p56.png",
+   "bytes": 2921247
+  },
+  "r-2424": {
+   "kind": "panel",
+   "key": "p57",
+   "target": "panels/17-p57.png",
+   "state": "received",
+   "file": "r-2424_p57.png",
+   "bytes": 3391606
+  },
+  "r-2425": {
+   "kind": "panel",
+   "key": "p58",
+   "target": "panels/17-p58.png",
+   "state": "received",
+   "file": "r-2425_p58.png",
+   "bytes": 3685481
+  },
+  "r-2426": {
+   "kind": "panel",
+   "key": "p59",
+   "target": "panels/17-p59.png",
+   "state": "received",
+   "file": "r-2426_p59.png",
+   "bytes": 3379922
+  },
+  "r-2427": {
+   "kind": "panel",
+   "key": "p60",
+   "target": "panels/17-p60.png",
+   "state": "received",
+   "file": "r-2427_p60.png",
+   "bytes": 3151269
+  },
+  "r-2428": {
+   "kind": "panel",
+   "key": "p61",
+   "target": "panels/17-p61.png",
+   "state": "received",
+   "file": "r-2428_p61.png",
+   "bytes": 3340732
+  },
+  "r-2429": {
+   "kind": "panel",
+   "key": "p62",
+   "target": "panels/17-p62.png",
+   "state": "received",
+   "file": "r-2429_p62.png",
+   "bytes": 2701455
+  },
+  "r-2430": {
+   "kind": "panel",
+   "key": "p63",
+   "target": "panels/17-p63.png",
+   "state": "received",
+   "file": "r-2430_p63.png",
+   "bytes": 3215670
+  },
+  "r-2431": {
+   "kind": "panel",
+   "key": "p64",
+   "target": "panels/17-p64.png",
+   "state": "received",
+   "file": "r-2431_p64.png",
+   "bytes": 3290043
+  },
+  "r-2432": {
+   "kind": "panel",
+   "key": "p65",
+   "target": "panels/17-p65.png",
+   "state": "received",
+   "file": "r-2432_p65.png",
+   "bytes": 3354052
+  },
+  "r-2433": {
+   "kind": "panel",
+   "key": "p66",
+   "target": "panels/17-p66.png",
+   "state": "received",
+   "file": "r-2433_p66.png",
+   "bytes": 2902684
+  },
+  "r-2434": {
+   "kind": "panel",
+   "key": "p67",
+   "target": "panels/17-p67.png",
+   "state": "received",
+   "file": "r-2434_p67.png",
+   "bytes": 3022372
+  },
+  "r-2435": {
+   "kind": "panel",
+   "key": "p68",
+   "target": "panels/17-p68.png",
+   "state": "received",
+   "file": "r-2435_p68.png",
+   "bytes": 3208239
+  },
+  "r-2436": {
+   "kind": "panel",
+   "key": "p69",
+   "target": "panels/17-p69.png",
+   "state": "received",
+   "file": "r-2436_p69.png",
+   "bytes": 3190914
+  },
+  "r-2437": {
+   "kind": "panel",
+   "key": "p70",
+   "target": "panels/17-p70.png",
+   "state": "received",
+   "file": "r-2437_p70.png",
+   "bytes": 3120522
+  },
+  "r-2438": {
+   "kind": "panel",
+   "key": "p71",
+   "target": "panels/17-p71.png",
+   "state": "received",
+   "file": "r-2438_p71.png",
+   "bytes": 3107848
+  },
+  "r-2439": {
+   "kind": "panel",
+   "key": "p72",
+   "target": "panels/17-p72.png",
+   "state": "received",
+   "file": "r-2439_p72.png",
+   "bytes": 2994064
+  },
+  "r-2440": {
+   "kind": "panel",
+   "key": "p73",
+   "target": "panels/17-p73.png",
+   "state": "received",
+   "file": "r-2440_p73.png",
+   "bytes": 2801819
+  },
+  "r-2441": {
+   "kind": "panel",
+   "key": "p74",
+   "target": "panels/17-p74.png",
+   "state": "received",
+   "file": "r-2441_p74.png",
+   "bytes": 3360972
+  },
+  "r-2442": {
+   "kind": "panel",
+   "key": "p75",
+   "target": "panels/17-p75.png",
+   "state": "received",
+   "file": "r-2442_p75.png",
+   "bytes": 3437154
+  },
+  "r-2443": {
+   "kind": "panel",
+   "key": "p76",
+   "target": "panels/17-p76.png",
+   "state": "received",
+   "file": "r-2443_p76.png",
+   "bytes": 3433421
+  },
+  "r-2444": {
+   "kind": "panel",
+   "key": "p77",
+   "target": "panels/17-p77.png",
+   "state": "received",
+   "file": "r-2444_p77.png",
+   "bytes": 3132079
+  },
+  "r-2445": {
+   "kind": "panel",
+   "key": "p78",
+   "target": "panels/17-p78.png",
+   "state": "received",
+   "file": "r-2445_p78.png",
+   "bytes": 3229893
+  },
+  "r-2446": {
+   "kind": "panel",
+   "key": "p79",
+   "target": "panels/17-p79.png",
+   "state": "received",
+   "file": "r-2446_p79.png",
+   "bytes": 3102304
+  },
+  "r-2447": {
+   "kind": "panel",
+   "key": "p80",
+   "target": "panels/17-p80.png",
+   "state": "received",
+   "file": "r-2447_p80.png",
+   "bytes": 3494433
+  },
+  "r-2448": {
+   "kind": "panel",
+   "key": "p81",
+   "target": "panels/17-p81.png",
+   "state": "received",
+   "file": "r-2448_p81.png",
+   "bytes": 3547128
+  },
+  "r-2449": {
+   "kind": "panel",
+   "key": "p82",
+   "target": "panels/17-p82.png",
+   "state": "received",
+   "file": "r-2449_p82.png",
+   "bytes": 3170601
+  },
+  "r-2450": {
+   "kind": "panel",
+   "key": "p83",
+   "target": "panels/17-p83.png",
+   "state": "received",
+   "file": "r-2450_p83.png",
+   "bytes": 3297133
+  },
+  "r-2451": {
+   "kind": "panel",
+   "key": "p84",
+   "target": "panels/17-p84.png",
+   "state": "received",
+   "file": "r-2451_p84.png",
+   "bytes": 3270027
+  },
+  "r-2452": {
+   "kind": "panel",
+   "key": "p85",
+   "target": "panels/17-p85.png",
+   "state": "received",
+   "file": "r-2452_p85.png",
+   "bytes": 3008063
+  },
+  "r-2453": {
+   "kind": "panel",
+   "key": "p86",
+   "target": "panels/17-p86.png",
+   "state": "received",
+   "file": "r-2453_p86.png",
+   "bytes": 3094434
+  },
+  "r-2454": {
+   "kind": "panel",
+   "key": "p87",
+   "target": "panels/17-p87.png",
+   "state": "received",
+   "file": "r-2454_p87.png",
+   "bytes": 2635907
+  },
+  "r-2455": {
+   "kind": "panel",
+   "key": "p88",
+   "target": "panels/17-p88.png",
+   "state": "received",
+   "file": "r-2455_p88.png",
+   "bytes": 3088882
+  },
+  "r-2456": {
+   "kind": "panel",
+   "key": "p89",
+   "target": "panels/17-p89.png",
+   "state": "received",
+   "file": "r-2456_p89.png",
+   "bytes": 2981560
+  },
+  "r-2457": {
+   "kind": "panel",
+   "key": "p90",
+   "target": "panels/17-p90.png",
+   "state": "received",
+   "file": "r-2457_p90.png",
+   "bytes": 2561700
+  },
+  "r-2458": {
+   "kind": "panel",
+   "key": "p91",
+   "target": "panels/17-p91.png",
+   "state": "received",
+   "file": "r-2458_p91.png",
+   "bytes": 2954885
+  },
+  "r-2459": {
+   "kind": "panel",
+   "key": "p92",
+   "target": "panels/17-p92.png",
+   "state": "received",
+   "file": "r-2459_p92.png",
+   "bytes": 2410331
+  },
+  "r-2460": {
+   "kind": "panel",
+   "key": "p93",
+   "target": "panels/17-p93.png",
+   "state": "received",
+   "file": "r-2460_p93.png",
+   "bytes": 2493539
+  },
+  "r-2461": {
+   "kind": "panel",
+   "key": "p94",
+   "target": "panels/17-p94.png",
+   "state": "received",
+   "file": "r-2461_p94.png",
+   "bytes": 3216481
+  },
+  "r-2462": {
+   "kind": "panel",
+   "key": "p95",
+   "target": "panels/17-p95.png",
+   "state": "received",
+   "file": "r-2462_p95.png",
+   "bytes": 2754787
+  },
+  "r-2463": {
+   "kind": "panel",
+   "key": "p96",
+   "target": "panels/17-p96.png",
+   "state": "received",
+   "file": "r-2463_p96.png",
+   "bytes": 2527506
+  },
+  "r-2464": {
+   "kind": "panel",
+   "key": "p97",
+   "target": "panels/17-p97.png",
+   "state": "received",
+   "file": "r-2464_p97.png",
+   "bytes": 2917187
+  },
+  "r-2465": {
+   "kind": "panel",
+   "key": "p98",
+   "target": "panels/17-p98.png",
+   "state": "received",
+   "file": "r-2465_p98.png",
+   "bytes": 2580528
+  },
+  "r-2466": {
+   "kind": "panel",
+   "key": "p99",
+   "target": "panels/17-p99.png",
+   "state": "received",
+   "file": "r-2466_p99.png",
+   "bytes": 2366267
+  },
+  "r-2467": {
+   "kind": "panel",
+   "key": "p100",
+   "target": "panels/17-p100.png",
+   "state": "received",
+   "file": "r-2467_p100.png",
+   "bytes": 2477983
+  },
+  "r-2468": {
+   "kind": "panel",
+   "key": "p101",
+   "target": "panels/17-p101.png",
+   "state": "received",
+   "file": "r-2468_p101.png",
+   "bytes": 2729814
+  },
+  "r-2469": {
+   "kind": "panel",
+   "key": "p102",
+   "target": "panels/17-p102.png",
+   "state": "received",
+   "file": "r-2469_p102.png",
+   "bytes": 2743469
+  },
+  "r-2470": {
+   "kind": "sheet",
+   "key": "prop:hessel_crossbow",
+   "target": "refsheets/prop-hessel_crossbow-v1.png",
+   "state": "failed",
+   "reason": "r-2470 prop-hessel_crossbow-v1 FAILED: rejected by the image safety system (moderation_blocked: violence, then illicit) on three spaced exact-prompt retries, 17 Nov 2026 00:21-00:27 SAST. Prompt was used unchanged each time with the listed cassian-v1 style reference. Needs a rewritten prompt from Claude Code / Bennet, re-sent as a new request."
+  },
+  "r-2475": {
+   "kind": "sheet",
+   "key": "test:rook-eyes-a",
+   "target": "refsheets/tests/rook-eyes-a.png",
+   "state": "received",
+   "file": "r-2475_rook-eyes-a.png",
+   "bytes": 2328110
+  },
+  "r-2476": {
+   "kind": "sheet",
+   "key": "test:rook-eyes-b",
+   "target": "refsheets/tests/rook-eyes-b.png",
+   "state": "received",
+   "file": "r-2476_rook-eyes-b.png",
+   "bytes": 2613591
+  },
+  "r-2477": {
+   "kind": "sheet",
+   "key": "loc:ford_camp",
+   "target": "refsheets/loc-ford_camp-v1.png",
+   "state": "received",
+   "file": "r-2477_loc-ford_camp-v1.png",
+   "bytes": 3529180
+  },
+  "r-2478": {
+   "kind": "sheet",
+   "key": "loc:ketter_ford",
+   "target": "refsheets/loc-ketter_ford-v1.png",
+   "state": "received",
+   "file": "r-2478_loc-ketter_ford-v1.png",
+   "bytes": 3376616
+  },
+  "r-2479": {
+   "kind": "sheet",
+   "key": "loc:ketter_ford",
+   "target": "refsheets/loc-ketter_ford-v2.png",
+   "state": "received",
+   "file": "r-2479_loc-ketter_ford-v2.png",
+   "bytes": 3470801
+  },
+  "r-2480": {
+   "kind": "sheet",
+   "key": "prop:broken_sword",
+   "target": "refsheets/prop-broken_sword-v1.png",
+   "state": "received",
+   "file": "r-2480_prop-broken_sword-v1.png",
+   "bytes": 2135668
+  },
+  "r-2481": {
+   "kind": "sheet",
+   "key": "halden",
+   "target": "refsheets/halden-v4.png",
+   "state": "received",
+   "file": "r-2481_halden-v4.png",
+   "bytes": 2291437
+  },
+  "r-2482": {
+   "kind": "sheet",
+   "key": "halden",
+   "target": "refsheets/halden-v5.png",
+   "state": "received",
+   "file": "r-2482_halden-v5.png",
+   "bytes": 2236127
+  },
+  "r-2483": {
+   "kind": "sheet",
+   "key": "quartermaster",
+   "target": "refsheets/quartermaster-v1.png",
+   "state": "received",
+   "file": "r-2483_quartermaster-v1.png",
+   "bytes": 2331943
+  },
+  "r-2484": {
+   "kind": "sheet",
+   "key": "wethers_captain",
+   "target": "refsheets/wethers_captain-v1.png",
+   "state": "received",
+   "file": "r-2484_wethers_captain-v1.png",
+   "bytes": 2248979
+  },
+  "r-2485": {
+   "kind": "sheet",
+   "key": "prop:quartermaster_table",
+   "target": "refsheets/prop-quartermaster_table-v1.png",
+   "state": "received",
+   "file": "r-2485_prop-quartermaster_table-v1.png",
+   "bytes": 2213050
+  },
+  "r-2486": {
+   "kind": "sheet",
+   "key": "prop:hessel_crossbow",
+   "target": "refsheets/prop-hessel_crossbow-v1.png",
+   "state": "failed",
+   "reason": "r-2486 prop-hessel_crossbow-v1 BLOCKED by the image safety system on three spaced exact-prompt retries (17 Nov 2026, ~04:45-04:48 SAST): attempt 1 input moderation [violence], attempts 2 and 3 output moderation [illicit]. Prompt unchanged each time. Needs a rewritten prompt re-sent as a new request. (Same system blocked the earlier r-2470 version of this sheet.)"
+  },
+  "r-2487": {
+   "kind": "panel",
+   "key": "p74",
+   "target": "panels/17-p74.png",
+   "state": "received",
+   "file": "r-2487_p74.png",
+   "bytes": 3131312
+  },
+  "r-2488": {
+   "kind": "sheet",
+   "key": "test:rook-eyes-c",
+   "target": "refsheets/tests/rook-eyes-c.png",
+   "state": "received",
+   "file": "r-2488_rook-eyes-c.png",
+   "bytes": 2643133
+  },
+  "r-2489": {
+   "kind": "sheet",
+   "key": "test:wren-eyes-a",
+   "target": "refsheets/tests/wren-eyes-a.png",
+   "state": "received",
+   "file": "r-2489_wren-eyes-a.png",
+   "bytes": 2547693
+  },
+  "r-2490": {
+   "kind": "sheet",
+   "key": "halden",
+   "target": "refsheets/halden-v4.png",
+   "state": "received",
+   "file": "r-2490_halden-v4.png",
+   "bytes": 2217749
+  },
+  "r-2491": {
+   "kind": "sheet",
+   "key": "loc:ketter_ford",
+   "target": "refsheets/loc-ketter_ford-v2.png",
+   "state": "received",
+   "file": "r-2491_loc-ketter_ford-v2.png",
+   "bytes": 3330762
+  },
+  "r-2492": {
+   "kind": "sheet",
+   "key": "prop:hessel_crossbow",
+   "target": "refsheets/prop-hessel_crossbow-v1.png",
+   "state": "received",
+   "file": "r-2492_prop-hessel_crossbow-v1.png",
+   "bytes": 3008466
+  },
+  "r-2493": {
+   "kind": "panel",
+   "key": "p16",
+   "target": "panels/17-p16.png",
+   "state": "received",
+   "file": "r-2493_p16.png",
+   "bytes": 3287355
+  },
+  "r-2494": {
+   "kind": "panel",
+   "key": "p32",
+   "target": "panels/17-p32.png",
+   "state": "received",
+   "file": "r-2494_p32.png",
+   "bytes": 3535892
+  },
+  "r-2495": {
+   "kind": "sheet",
+   "key": "wren",
+   "target": "refsheets/wren-v49.png",
+   "state": "received",
+   "file": "r-2495_wren-v49.png",
+   "bytes": 2130702
+  },
+  "r-2496": {
+   "kind": "sheet",
+   "key": "wren",
+   "target": "refsheets/wren-v50.png",
+   "state": "received",
+   "file": "r-2496_wren-v50.png",
+   "bytes": 2179660
+  },
+  "r-2497": {
+   "kind": "sheet",
+   "key": "wren",
+   "target": "refsheets/wren-v51.png",
+   "state": "received",
+   "file": "r-2497_wren-v51.png",
+   "bytes": 2145540
+  },
+  "r-2498": {
+   "kind": "sheet",
+   "key": "halden",
+   "target": "refsheets/halden-v5.png",
+   "state": "received",
+   "file": "r-2498_halden-v5.png",
+   "bytes": 2162789
+  },
+  "r-2499": {
+   "kind": "panel",
+   "key": "p01",
+   "target": "panels/18-p01.png",
+   "state": "received",
+   "file": "r-2499_18-p01.png",
+   "fresh": true,
+   "bytes": 3242492
+  },
+  "r-2500": {
+   "kind": "panel",
+   "key": "p02",
+   "target": "panels/18-p02.png",
+   "state": "received",
+   "file": "r-2500_18-p02.png",
+   "fresh": true,
+   "bytes": 3007223
+  },
+  "r-2501": {
+   "kind": "panel",
+   "key": "p03",
+   "target": "panels/18-p03.png",
+   "state": "received",
+   "file": "r-2501_18-p03.png",
+   "fresh": true,
+   "bytes": 2582116
+  },
+  "r-2502": {
+   "kind": "panel",
+   "key": "p04",
+   "target": "panels/18-p04.png",
+   "state": "received",
+   "file": "r-2502_18-p04.png",
+   "fresh": true,
+   "bytes": 3492877
+  },
+  "r-2503": {
+   "kind": "panel",
+   "key": "p05",
+   "target": "panels/18-p05.png",
+   "state": "received",
+   "file": "r-2503_18-p05.png",
+   "fresh": true,
+   "bytes": 3523144
+  },
+  "r-2504": {
+   "kind": "panel",
+   "key": "p06",
+   "target": "panels/18-p06.png",
+   "state": "received",
+   "file": "r-2504_18-p06.png",
+   "fresh": true,
+   "bytes": 3290890
+  },
+  "r-2505": {
+   "kind": "panel",
+   "key": "p07",
+   "target": "panels/18-p07.png",
+   "state": "received",
+   "file": "r-2505_18-p07.png",
+   "fresh": true,
+   "bytes": 2661199
+  },
+  "r-2506": {
+   "kind": "panel",
+   "key": "p08",
+   "target": "panels/18-p08.png",
+   "state": "received",
+   "file": "r-2506_18-p08.png",
+   "fresh": true,
+   "bytes": 3075268
+  },
+  "r-2507": {
+   "kind": "panel",
+   "key": "p09",
+   "target": "panels/18-p09.png",
+   "state": "received",
+   "file": "r-2507_18-p09.png",
+   "fresh": true,
+   "bytes": 2602039
+  },
+  "r-2508": {
+   "kind": "panel",
+   "key": "p10",
+   "target": "panels/18-p10.png",
+   "state": "received",
+   "file": "r-2508_18-p10.png",
+   "fresh": true,
+   "bytes": 3385647
+  },
+  "r-2509": {
+   "kind": "panel",
+   "key": "p11",
+   "target": "panels/18-p11.png",
+   "state": "received",
+   "file": "r-2509_18-p11.png",
+   "fresh": true,
+   "bytes": 3561828
+  },
+  "r-2510": {
+   "kind": "panel",
+   "key": "p12",
+   "target": "panels/18-p12.png",
+   "state": "received",
+   "file": "r-2510_18-p12.png",
+   "fresh": true,
+   "bytes": 3761255
+  },
+  "r-2511": {
+   "kind": "panel",
+   "key": "p13",
+   "target": "panels/18-p13.png",
+   "state": "received",
+   "file": "r-2511_18-p13.png",
+   "fresh": true,
+   "bytes": 3136311
+  },
+  "r-2512": {
+   "kind": "panel",
+   "key": "p14",
+   "target": "panels/18-p14.png",
+   "state": "received",
+   "file": "r-2512_18-p14.png",
+   "fresh": true,
+   "bytes": 3011345
+  },
+  "r-2513": {
+   "kind": "panel",
+   "key": "p15",
+   "target": "panels/18-p15.png",
+   "state": "received",
+   "file": "r-2513_18-p15.png",
+   "fresh": true,
+   "bytes": 3565840
+  },
+  "r-2514": {
+   "kind": "panel",
+   "key": "p16",
+   "target": "panels/18-p16.png",
+   "state": "received",
+   "file": "r-2514_18-p16.png",
+   "fresh": true,
+   "bytes": 3071232
+  },
+  "r-2515": {
+   "kind": "panel",
+   "key": "p17",
+   "target": "panels/18-p17.png",
+   "state": "received",
+   "file": "r-2515_18-p17.png",
+   "fresh": true,
+   "bytes": 3377785
+  },
+  "r-2516": {
+   "kind": "panel",
+   "key": "p18",
+   "target": "panels/18-p18.png",
+   "state": "received",
+   "file": "r-2516_18-p18.png",
+   "fresh": true,
+   "bytes": 2549109
+  },
+  "r-2517": {
+   "kind": "panel",
+   "key": "p19",
+   "target": "panels/18-p19.png",
+   "state": "received",
+   "file": "r-2517_18-p19.png",
+   "fresh": true,
+   "bytes": 3175362
+  },
+  "r-2518": {
+   "kind": "panel",
+   "key": "p20",
+   "target": "panels/18-p20.png",
+   "state": "received",
+   "file": "r-2518_18-p20.png",
+   "fresh": true,
+   "bytes": 2876186
+  },
+  "r-2519": {
+   "kind": "panel",
+   "key": "p21",
+   "target": "panels/18-p21.png",
+   "state": "received",
+   "file": "r-2519_18-p21.png",
+   "fresh": true,
+   "bytes": 3154687
+  },
+  "r-2520": {
+   "kind": "panel",
+   "key": "p22",
+   "target": "panels/18-p22.png",
+   "state": "received",
+   "file": "r-2520_18-p22.png",
+   "fresh": true,
+   "bytes": 2530272
+  },
+  "r-2521": {
+   "kind": "panel",
+   "key": "p23",
+   "target": "panels/18-p23.png",
+   "state": "received",
+   "file": "r-2521_18-p23.png",
+   "fresh": true,
+   "bytes": 3111918
+  },
+  "r-2522": {
+   "kind": "panel",
+   "key": "p24",
+   "target": "panels/18-p24.png",
+   "state": "received",
+   "file": "r-2522_18-p24.png",
+   "fresh": true,
+   "bytes": 2992285
+  },
+  "r-2523": {
+   "kind": "panel",
+   "key": "p25",
+   "target": "panels/18-p25.png",
+   "state": "received",
+   "file": "r-2523_18-p25.png",
+   "fresh": true,
+   "bytes": 2804446
+  },
+  "r-2524": {
+   "kind": "panel",
+   "key": "p26",
+   "target": "panels/18-p26.png",
+   "state": "received",
+   "file": "r-2524_18-p26.png",
+   "fresh": true,
+   "bytes": 2363281
+  },
+  "r-2525": {
+   "kind": "panel",
+   "key": "p27",
+   "target": "panels/18-p27.png",
+   "state": "received",
+   "file": "r-2525_18-p27.png",
+   "fresh": true,
+   "bytes": 2190631
+  },
+  "r-2526": {
+   "kind": "panel",
+   "key": "p28",
+   "target": "panels/18-p28.png",
+   "state": "received",
+   "file": "r-2526_18-p28.png",
+   "fresh": true,
+   "bytes": 2850952
+  },
+  "r-2527": {
+   "kind": "panel",
+   "key": "p29",
+   "target": "panels/18-p29.png",
+   "state": "received",
+   "file": "r-2527_18-p29.png",
+   "fresh": true,
+   "bytes": 2084093
+  },
+  "r-2528": {
+   "kind": "panel",
+   "key": "p30",
+   "target": "panels/18-p30.png",
+   "state": "received",
+   "file": "r-2528_18-p30.png",
+   "fresh": true,
+   "bytes": 3250319
+  },
+  "r-2529": {
+   "kind": "panel",
+   "key": "p31",
+   "target": "panels/18-p31.png",
+   "state": "received",
+   "file": "r-2529_18-p31.png",
+   "fresh": true,
+   "bytes": 2799087
+  },
+  "r-2530": {
+   "kind": "panel",
+   "key": "p32",
+   "target": "panels/18-p32.png",
+   "state": "received",
+   "file": "r-2530_18-p32.png",
+   "fresh": true,
+   "bytes": 2590405
+  },
+  "r-2531": {
+   "kind": "panel",
+   "key": "p33",
+   "target": "panels/18-p33.png",
+   "state": "received",
+   "file": "r-2531_18-p33.png",
+   "fresh": true,
+   "bytes": 3031074
+  },
+  "r-2532": {
+   "kind": "panel",
+   "key": "p34",
+   "target": "panels/18-p34.png",
+   "state": "received",
+   "file": "r-2532_18-p34.png",
+   "fresh": true,
+   "bytes": 3327132
+  },
+  "r-2533": {
+   "kind": "panel",
+   "key": "p35",
+   "target": "panels/18-p35.png",
+   "state": "received",
+   "file": "r-2533_18-p35.png",
+   "fresh": true,
+   "bytes": 2876734
+  },
+  "r-2534": {
+   "kind": "panel",
+   "key": "p36",
+   "target": "panels/18-p36.png",
+   "state": "received",
+   "file": "r-2534_18-p36.png",
+   "fresh": true,
+   "bytes": 2749056
+  },
+  "r-2535": {
+   "kind": "panel",
+   "key": "p37",
+   "target": "panels/18-p37.png",
+   "state": "received",
+   "file": "r-2535_18-p37.png",
+   "fresh": true,
+   "bytes": 3010728
+  },
+  "r-2536": {
+   "kind": "panel",
+   "key": "p38",
+   "target": "panels/18-p38.png",
+   "state": "received",
+   "file": "r-2536_18-p38.png",
+   "fresh": true,
+   "bytes": 2883195
+  },
+  "r-2537": {
+   "kind": "panel",
+   "key": "p39",
+   "target": "panels/18-p39.png",
+   "state": "received",
+   "file": "r-2537_18-p39.png",
+   "fresh": true,
+   "bytes": 2979608
+  },
+  "r-2538": {
+   "kind": "panel",
+   "key": "p40",
+   "target": "panels/18-p40.png",
+   "state": "received",
+   "file": "r-2538_18-p40.png",
+   "fresh": true,
+   "bytes": 3179221
+  },
+  "r-2539": {
+   "kind": "panel",
+   "key": "p41",
+   "target": "panels/18-p41.png",
+   "state": "received",
+   "file": "r-2539_18-p41.png",
+   "fresh": true,
+   "bytes": 3039159
+  },
+  "r-2540": {
+   "kind": "panel",
+   "key": "p42",
+   "target": "panels/18-p42.png",
+   "state": "received",
+   "file": "r-2540_18-p42.png",
+   "fresh": true,
+   "bytes": 2853740
+  },
+  "r-2541": {
+   "kind": "panel",
+   "key": "p43",
+   "target": "panels/18-p43.png",
+   "state": "received",
+   "file": "r-2541_18-p43.png",
+   "fresh": true,
+   "bytes": 3399816
+  },
+  "r-2542": {
+   "kind": "panel",
+   "key": "p44",
+   "target": "panels/18-p44.png",
+   "state": "received",
+   "file": "r-2542_18-p44.png",
+   "fresh": true,
+   "bytes": 3091098
+  },
+  "r-2543": {
+   "kind": "panel",
+   "key": "p45",
+   "target": "panels/18-p45.png",
+   "state": "received",
+   "file": "r-2543_18-p45.png",
+   "fresh": true,
+   "bytes": 2850170
+  },
+  "r-2544": {
+   "kind": "panel",
+   "key": "p46",
+   "target": "panels/18-p46.png",
+   "state": "received",
+   "file": "r-2544_18-p46.png",
+   "fresh": true,
+   "bytes": 2858563
+  },
+  "r-2545": {
+   "kind": "panel",
+   "key": "p47",
+   "target": "panels/18-p47.png",
+   "state": "received",
+   "file": "r-2545_18-p47.png",
+   "fresh": true,
+   "bytes": 3203716
+  },
+  "r-2546": {
+   "kind": "panel",
+   "key": "p48",
+   "target": "panels/18-p48.png",
+   "state": "received",
+   "file": "r-2546_18-p48.png",
+   "fresh": true,
+   "bytes": 2951944
+  },
+  "r-2547": {
+   "kind": "panel",
+   "key": "p49",
+   "target": "panels/18-p49.png",
+   "state": "received",
+   "file": "r-2547_18-p49.png",
+   "fresh": true,
+   "bytes": 3069837
+  },
+  "r-2548": {
+   "kind": "panel",
+   "key": "p50",
+   "target": "panels/18-p50.png",
+   "state": "received",
+   "file": "r-2548_18-p50.png",
+   "fresh": true,
+   "bytes": 3284616
+  },
+  "r-2549": {
+   "kind": "panel",
+   "key": "p51",
+   "target": "panels/18-p51.png",
+   "state": "received",
+   "file": "r-2549_18-p51.png",
+   "fresh": true,
+   "bytes": 3081478
+  },
+  "r-2550": {
+   "kind": "panel",
+   "key": "p52",
+   "target": "panels/18-p52.png",
+   "state": "received",
+   "file": "r-2550_18-p52.png",
+   "fresh": true,
+   "bytes": 3297308
+  },
+  "r-2551": {
+   "kind": "panel",
+   "key": "p53",
+   "target": "panels/18-p53.png",
+   "state": "received",
+   "file": "r-2551_18-p53.png",
+   "fresh": true,
+   "bytes": 3191748
+  },
+  "r-2552": {
+   "kind": "panel",
+   "key": "p54",
+   "target": "panels/18-p54.png",
+   "state": "received",
+   "file": "r-2552_18-p54.png",
+   "fresh": true,
+   "bytes": 3166599
+  },
+  "r-2553": {
+   "kind": "panel",
+   "key": "p55",
+   "target": "panels/18-p55.png",
+   "state": "received",
+   "file": "r-2553_18-p55.png",
+   "fresh": true,
+   "bytes": 3267431
+  },
+  "r-2554": {
+   "kind": "panel",
+   "key": "p56",
+   "target": "panels/18-p56.png",
+   "state": "received",
+   "file": "r-2554_18-p56.png",
+   "fresh": true,
+   "bytes": 2859585
+  },
+  "r-2555": {
+   "kind": "panel",
+   "key": "p57",
+   "target": "panels/18-p57.png",
+   "state": "received",
+   "file": "r-2555_18-p57.png",
+   "fresh": true,
+   "bytes": 2725071
+  },
+  "r-2556": {
+   "kind": "panel",
+   "key": "p58",
+   "target": "panels/18-p58.png",
+   "state": "received",
+   "file": "r-2556_18-p58.png",
+   "fresh": true,
+   "bytes": 3583027
+  },
+  "r-2557": {
+   "kind": "panel",
+   "key": "p59",
+   "target": "panels/18-p59.png",
+   "state": "received",
+   "file": "r-2557_18-p59.png",
+   "fresh": true,
+   "bytes": 2724169
+  },
+  "r-2558": {
+   "kind": "panel",
+   "key": "p60",
+   "target": "panels/18-p60.png",
+   "state": "received",
+   "file": "r-2558_18-p60.png",
+   "fresh": true,
+   "bytes": 3554810
+  },
+  "r-2559": {
+   "kind": "panel",
+   "key": "p61",
+   "target": "panels/18-p61.png",
+   "state": "received",
+   "file": "r-2559_18-p61.png",
+   "fresh": true,
+   "bytes": 2998383
+  },
+  "r-2560": {
+   "kind": "panel",
+   "key": "p62",
+   "target": "panels/18-p62.png",
+   "state": "received",
+   "file": "r-2560_18-p62.png",
+   "fresh": true,
+   "bytes": 3515809
+  },
+  "r-2561": {
+   "kind": "panel",
+   "key": "p63",
+   "target": "panels/18-p63.png",
+   "state": "received",
+   "file": "r-2561_18-p63.png",
+   "fresh": true,
+   "bytes": 3247729
+  },
+  "r-2562": {
+   "kind": "panel",
+   "key": "p64",
+   "target": "panels/18-p64.png",
+   "state": "received",
+   "file": "r-2562_18-p64.png",
+   "fresh": true,
+   "bytes": 3127095
+  },
+  "r-2563": {
+   "kind": "panel",
+   "key": "p65",
+   "target": "panels/18-p65.png",
+   "state": "received",
+   "file": "r-2563_18-p65.png",
+   "fresh": true,
+   "bytes": 2412269
+  },
+  "r-2564": {
+   "kind": "panel",
+   "key": "p66",
+   "target": "panels/18-p66.png",
+   "state": "received",
+   "file": "r-2564_18-p66.png",
+   "fresh": true,
+   "bytes": 3186226
+  },
+  "r-2565": {
+   "kind": "panel",
+   "key": "p67",
+   "target": "panels/18-p67.png",
+   "state": "received",
+   "file": "r-2565_18-p67.png",
+   "fresh": true,
+   "bytes": 3692104
+  },
+  "r-2566": {
+   "kind": "panel",
+   "key": "p68",
+   "target": "panels/18-p68.png",
+   "state": "received",
+   "file": "r-2566_18-p68.png",
+   "fresh": true,
+   "bytes": 3373126
+  },
+  "r-2567": {
+   "kind": "panel",
+   "key": "p69",
+   "target": "panels/18-p69.png",
+   "state": "received",
+   "file": "r-2567_18-p69.png",
+   "fresh": true,
+   "bytes": 3350192
+  },
+  "r-2568": {
+   "kind": "panel",
+   "key": "p70",
+   "target": "panels/18-p70.png",
+   "state": "received",
+   "file": "r-2568_18-p70.png",
+   "fresh": true,
+   "bytes": 2643980
+  },
+  "r-2569": {
+   "kind": "panel",
+   "key": "p71",
+   "target": "panels/18-p71.png",
+   "state": "received",
+   "file": "r-2569_18-p71.png",
+   "fresh": true,
+   "bytes": 2558904
+  },
+  "r-2570": {
+   "kind": "panel",
+   "key": "p72",
+   "target": "panels/18-p72.png",
+   "state": "received",
+   "file": "r-2570_18-p72.png",
+   "fresh": true,
+   "bytes": 3464718
+  },
+  "r-2571": {
+   "kind": "panel",
+   "key": "p73",
+   "target": "panels/18-p73.png",
+   "state": "received",
+   "file": "r-2571_18-p73.png",
+   "fresh": true,
+   "bytes": 3284322
+  },
+  "r-2572": {
+   "kind": "panel",
+   "key": "p74",
+   "target": "panels/18-p74.png",
+   "state": "received",
+   "file": "r-2572_18-p74.png",
+   "fresh": true,
+   "bytes": 3295592
+  },
+  "r-2573": {
+   "kind": "panel",
+   "key": "p75",
+   "target": "panels/18-p75.png",
+   "state": "received",
+   "file": "r-2573_18-p75.png",
+   "fresh": true,
+   "bytes": 3412823
+  },
+  "r-2574": {
+   "kind": "panel",
+   "key": "p76",
+   "target": "panels/18-p76.png",
+   "state": "received",
+   "file": "r-2574_18-p76.png",
+   "fresh": true,
+   "bytes": 3037622
+  },
+  "r-2575": {
+   "kind": "panel",
+   "key": "p77",
+   "target": "panels/18-p77.png",
+   "state": "received",
+   "file": "r-2575_18-p77.png",
+   "fresh": true,
+   "bytes": 3155093
+  },
+  "r-2576": {
+   "kind": "panel",
+   "key": "p78",
+   "target": "panels/18-p78.png",
+   "state": "received",
+   "file": "r-2576_18-p78.png",
+   "fresh": true,
+   "bytes": 3582727
+  },
+  "r-2577": {
+   "kind": "panel",
+   "key": "p79",
+   "target": "panels/18-p79.png",
+   "state": "received",
+   "file": "r-2577_18-p79.png",
+   "fresh": true,
+   "bytes": 3554654
+  },
+  "r-2578": {
+   "kind": "panel",
+   "key": "p80",
+   "target": "panels/18-p80.png",
+   "state": "received",
+   "file": "r-2578_18-p80.png",
+   "fresh": true,
+   "bytes": 3158562
+  },
+  "r-2579": {
+   "kind": "panel",
+   "key": "p81",
+   "target": "panels/18-p81.png",
+   "state": "received",
+   "file": "r-2579_18-p81.png",
+   "fresh": true,
+   "bytes": 3248032
+  },
+  "r-2580": {
+   "kind": "panel",
+   "key": "p82",
+   "target": "panels/18-p82.png",
+   "state": "received",
+   "file": "r-2580_18-p82.png",
+   "fresh": true,
+   "bytes": 3150286
+  },
+  "r-2581": {
+   "kind": "panel",
+   "key": "p83",
+   "target": "panels/18-p83.png",
+   "state": "received",
+   "file": "r-2581_18-p83.png",
+   "fresh": true,
+   "bytes": 2561546
+  },
+  "r-2582": {
+   "kind": "panel",
+   "key": "p84",
+   "target": "panels/18-p84.png",
+   "state": "received",
+   "file": "r-2582_18-p84.png",
+   "fresh": true,
+   "bytes": 2984945
+  },
+  "r-2583": {
+   "kind": "panel",
+   "key": "p85",
+   "target": "panels/18-p85.png",
+   "state": "received",
+   "file": "r-2583_18-p85.png",
+   "fresh": true,
+   "bytes": 2975496
+  },
+  "r-2584": {
+   "kind": "panel",
+   "key": "p86",
+   "target": "panels/18-p86.png",
+   "state": "received",
+   "file": "r-2584_18-p86.png",
+   "fresh": true,
+   "bytes": 2674442
+  },
+  "r-2585": {
+   "kind": "panel",
+   "key": "p87",
+   "target": "panels/18-p87.png",
+   "state": "received",
+   "file": "r-2585_18-p87.png",
+   "fresh": true,
+   "bytes": 2251890
+  },
+  "r-2586": {
+   "kind": "panel",
+   "key": "p88",
+   "target": "panels/18-p88.png",
+   "state": "received",
+   "file": "r-2586_18-p88.png",
+   "fresh": true,
+   "bytes": 3568720
+  },
+  "r-2587": {
+   "kind": "panel",
+   "key": "p89",
+   "target": "panels/18-p89.png",
+   "state": "received",
+   "file": "r-2587_18-p89.png",
+   "fresh": true,
+   "bytes": 2883408
+  },
+  "r-2588": {
+   "kind": "panel",
+   "key": "p90",
+   "target": "panels/18-p90.png",
+   "state": "received",
+   "file": "r-2588_18-p90.png",
+   "fresh": true,
+   "bytes": 2834570
+  },
+  "r-2589": {
+   "kind": "panel",
+   "key": "p91",
+   "target": "panels/18-p91.png",
+   "state": "received",
+   "file": "r-2589_18-p91.png",
+   "fresh": true,
+   "bytes": 2700342
+  },
+  "r-2590": {
+   "kind": "panel",
+   "key": "p92",
+   "target": "panels/18-p92.png",
+   "state": "received",
+   "file": "r-2590_18-p92.png",
+   "fresh": true,
+   "bytes": 3228152
+  },
+  "r-2591": {
+   "kind": "panel",
+   "key": "p93",
+   "target": "panels/18-p93.png",
+   "state": "received",
+   "file": "r-2591_18-p93.png",
+   "fresh": true,
+   "bytes": 3164673
+  },
+  "r-2592": {
+   "kind": "panel",
+   "key": "p94",
+   "target": "panels/18-p94.png",
+   "state": "received",
+   "file": "r-2592_18-p94.png",
+   "fresh": true,
+   "bytes": 2684056
+  },
+  "r-2593": {
+   "kind": "panel",
+   "key": "p95",
+   "target": "panels/18-p95.png",
+   "state": "received",
+   "file": "r-2593_18-p95.png",
+   "fresh": true,
+   "bytes": 2628270
+  },
+  "r-2594": {
+   "kind": "panel",
+   "key": "p96",
+   "target": "panels/18-p96.png",
+   "state": "received",
+   "file": "r-2594_18-p96.png",
+   "fresh": true,
+   "bytes": 3282376
+  },
+  "r-2595": {
+   "kind": "panel",
+   "key": "p97",
+   "target": "panels/18-p97.png",
+   "state": "received",
+   "file": "r-2595_18-p97.png",
+   "fresh": true,
+   "bytes": 2808181
+  },
+  "r-2596": {
+   "kind": "panel",
+   "key": "p98",
+   "target": "panels/18-p98.png",
+   "state": "received",
+   "file": "r-2596_18-p98.png",
+   "fresh": true,
+   "bytes": 2512096
+  },
+  "r-2597": {
+   "kind": "panel",
+   "key": "p99",
+   "target": "panels/18-p99.png",
+   "state": "received",
+   "file": "r-2597_18-p99.png",
+   "fresh": true,
+   "bytes": 2619577
+  },
+  "r-2598": {
+   "kind": "panel",
+   "key": "p100",
+   "target": "panels/18-p100.png",
+   "state": "received",
+   "file": "r-2598_18-p100.png",
+   "fresh": true,
+   "bytes": 2854354
+  },
+  "r-2599": {
+   "kind": "panel",
+   "key": "p78",
+   "target": "panels/18-p78.png",
+   "state": "received",
+   "file": "r-2599_p78.png",
+   "fresh": true,
+   "bytes": 3847657
+  },
+  "r-2600": {
+   "kind": "panel",
+   "key": "p79",
+   "target": "panels/18-p79.png",
+   "state": "received",
+   "file": "r-2600_p79.png",
+   "fresh": true,
+   "bytes": 3648083
+  },
+  "r-2601": {
+   "kind": "panel",
+   "key": "p67",
+   "target": "panels/18-p67.png",
+   "state": "received",
+   "file": "r-2601_18-p67.png",
+   "fresh": true,
+   "bytes": 3573784
+  },
+  "r-2602": {
+   "kind": "panel",
+   "key": "p72",
+   "target": "panels/18-p72.png",
+   "state": "received",
+   "file": "r-2602_18-p72.png",
+   "fresh": true,
+   "bytes": 3331204
+  },
+  "r-2603": {
+   "kind": "sheet",
+   "key": "bram_hessel",
+   "target": "refsheets/bram_hessel-v2.png",
+   "state": "cancelled"
+  },
+  "r-2604": {
+   "kind": "sheet",
+   "key": "prop:hessel_bow",
+   "target": "refsheets/prop-hessel_bow-v1.png",
+   "state": "cancelled"
+  },
+  "r-2605": {
+   "kind": "panel",
+   "key": "p16",
+   "target": "panels/17-p16.png",
+   "state": "cancelled"
+  },
+  "r-2606": {
+   "kind": "panel",
+   "key": "p32",
+   "target": "panels/17-p32.png",
+   "state": "cancelled"
+  },
+  "r-2607": {
+   "kind": "panel",
+   "key": "p74",
+   "target": "panels/18-p74.png",
+   "state": "cancelled"
   }
  }
 }

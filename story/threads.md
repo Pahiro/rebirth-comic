@@ -156,8 +156,12 @@ What makes Wren's narration sound like her. Keep these, but don't lean on them.
 | **Hew's jerkin and the dented half-helm** from the dead men's kit; the sleeve burned away at Scarrow | ch 17, 26–27 | The jerkin is retired after Scarrow; a burned sleeve is something Gage has seen |
 | **The twins**: Corin knocked out his own tooth so they'd match, so you ask, and one lies; the bets ("I'll take it off your body") | ch 17, 25 | Corin's death in arc 7: Bram with no one to bet against |
 | **Dagny rolls her left shoulder** before the big blow | ch 17 | Wren reads it in a spar years later, or watches for it at the Sun Altar |
+| **"That's twice." / "Once." / "It was a river. Practically."**: Corin keeps count of the times the lad saved him, and inflates it | ch 17 | The count goes up at Scarrow; Bram says it over Corin, or Corin says it last |
+| **Gage says nothing**: watches the bout from the mill door and goes in; sees the blood on Hew's cuff and doesn't say anything | ch 17 | His silence is how he knows (ch 18: he knows she's a girl); the day he finally says it aloud is a payoff |
+| **The gap at Tam's fire** between Dagny's bucket and the twins' log, where the boy with the bow sat the first time | ch 17 | Joren (Pell) sits there in arc 5 without being asked; nobody remarks on it |
+| **Tam to every new man**: "You look like a heron in a bucket." / "If you complain about it, you cook it." Odo's "your soul or your feet, in that order" | ch 17 | Tam says the heron line to the next new man (Joren?) and Wren mouths it |
 | **Tam's songs**: *The Miller's Grey Mare*; *The Bold Lancer of Ostmere* (Wren walks out of the firelight); the slow wordless hill tune the night before | ch 17, 23, 25 | Somebody hums the hill tune at Tam's fire in arc 5 (Joren?) |
-| **Tam's pot and ladle**; hedge stew, nettles first; "You always break them"; Annis | ch 23, 25, 27 | Ledger: to the Ninth (arc 3), Joren at that fire (arc 5) |
+| **Tam's pot and ladle**; hedge stew, nettles first; "You always break them"; Annis | ch 17, 23, 25, 27 | Ledger: to the Ninth (arc 3), Joren at that fire (arc 5) |
 | **Gage's unlit pipe and the tobacco tin**, kept for the day he's paid off for good | ch 25 | He lights it at Rook's wedding *(idea)* |
 | **Odo's hand on each head**: "The Dawn keep you, child. Whoever you are." | ch 25 | He says "whoever you are" again in arc 9, when he knows |
 | **The new gates**: raw yellow timber, one leaf on the good post and one on a beam propped against the broken one; "The carpenter from Millbeck had come and gone. He hadn't charged for it. Nobody had said why." | ch 15 | Proper stone posts go back when the money comes (arc 3); or Millbeck's debt to the house is named *(idea)* |
@@ -169,6 +173,12 @@ What makes Wren's narration sound like her. Keep these, but don't lean on them.
 | **Ned Coster**, dragged out of the ford; Bess asks after him | ch 18, 28 | He comes home with Petch in arc 3 and can't say who pulled him out |
 | **Petch saw Lady Wren at the hospice** | ch 18 | Her alibi in arc 3, or what breaks it |
 | **Halden's dispatch**: "a stratagem", the Wethers unnamed; champion of the realm | ch 18, 27 | The Black Wethers' survivors in arc 5 |
+| **"We'll get you a proper one, when we're paid."** The arming sword (learned on at eight) snaps in a drake's mouth at the ford; she keeps the hilt with a hand's breadth of blade | ch 18 | Brenna's sword (ch 20); the broken hilt kept somewhere (her box, Rook's hands) *(idea)* |
+| **"Somebody's got to watch the horses."** Gage covers for her without looking at her: the end tent by Tam, the first watch, water duty at every river | ch 18 | He goes on covering; in arc 9 "We knew where to find you" |
+| **"He's from a good family. Look at his boots."** The twins' joke about Ash's too-good boots | ch 17, 18 | The twins say it again when they learn she's Lady Wren (arc 3) *(idea)* |
+| **Halden's chin on his hand**, "the way you'd watch a game of chess", while other men die | ch 18 | The same pose on the rise at Scarrow (ch 26), and at the Sun Altar (arc 9) |
+| **The captain's sword across the empty place** at the Wethers' fire (nineteen of eighty) | ch 18 | Mirrors the gap at Tam's fire; the Wethers' survivors (arc 5) |
+| **"Four coppers the bushel."** The quartermaster in very good boots; the old life's Ashgate road, the horses eaten (M3) | ch 18 | The hungry winter (arc 3): she knows the price before anyone |
 | **"Its own fire took the heart."** The Church man at Scarrow | ch 26 | Crane reads that report in arc 6, beside "Remarkable silk" |
 | **Brenna**: "You talk like Da."; the miller who will never be; the bellows "My father's... It burned."; the days marked on the barn beam; the hammer mark | ch 20 | Brenna meets Wren again with the sword in arc 3+ *(idea)* |
 | **Sim Duckett's spare**: the sword borrowed at Tollard | ch 20 | |

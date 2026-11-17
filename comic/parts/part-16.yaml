@@ -24,1168 +24,1186 @@
 # the knight's glow; Agnet's "Hm." three times.
 part: 16
 part_title: Mother Hild
+cover: p07
+cover_focus: 0.03
 panels:
-- id: p01
-  frame: bleed
-  scene_break: true
-  location: brindle_rise
-  characters: [wren, rusk_horse, groom, cart_horse]
-  pose: {wren: 'sitting on the grey horse at the top of the rise, small in the corner of the frame', rusk_horse: standing, groom: sitting on the cart seat, cart_horse: standing in the shafts}
-  blocking: the girl on the grey and the cart are small silhouettes at the bottom right corner, on the crest of the rise; the whole valley below them is filled with the army's camp
-  shot: extreme wide shot from behind the riders on the crest, looking down over the whole valley
-  action: 'an army in camp fills the whole valley below: tents in rows and tents in no rows at all, horse lines, wagon parks, smoke from a thousand cook-fires going up into the evening'
-  lighting: low gold evening sun through cook-fire smoke
-  text:
-  - {type: narration, text: You smell an army before you see it.}
-  - {type: narration, text: 'We came over the last rise above Brindle an hour before dark, and there it was, filling the whole valley.'}
-  - {type: narration, text: 'Latrines and leather and wet horse, and bread, and something burning.'}
-- id: p02
-  frame: full
-  location: brindle_rise
-  characters: [wren, rusk_horse]
-  pose: {wren: 'sitting the grey at the top of the rise, eyes half closed, breathing in the smell of the camp', rusk_horse: standing still}
-  shot: medium shot of the girl on the grey, from the side, the smoky valley below behind her
-  action: the girl in the hooded cloak sits her horse on the crest with her eyes half closed, breathing in, her face troubled
-  lighting: gold evening light, smoke haze
-  text:
-  - {type: narration, text: 'I''d lived in that smell for twelve years. I sat on the grey at the top of the rise and breathed it in,'}
-  - {type: narration, text: 'and it was like coming home, and I didn''t like that at all.'}
-- id: p03
-  frame: bleed
-  scene_break: true
-  location: hospice
-  characters: [dawn_sisters, wounded_men]
-  shot: wide establishing shot of the hospice from the road
-  action: a long grey stone tithe barn with a yellow sun wheel painted on its doors, and round it rows of big square brown tents with their sides rolled up, cots inside, men on the cots; women in grey habits
-    go between the rows with lamps
-  lighting: dusk, the first lamps lit, a last band of light in the west
-  style_ref: panels/15-p04.png
-  text:
-  - {type: narration, text: 'The hospice was behind it, on the far side of the village, where the road went on east.'}
-  - {type: narration, text: 'It was a tithe barn, a long stone one with a slate roof,'}
-  - {type: narration, text: and somebody had painted the wheel of the dawn on its doors in yellow.}
-  - {type: narration, text: Women in grey went between the rows with lamps.}
-- id: p04
-  frame: full
-  location: hospice
-  characters: [groom, cart_horse, dawn_sisters, wounded_men]
-  pose: {groom: 'sitting on the cart seat, staring at the other cart', cart_horse: standing in the shafts}
-  blocking: in the foreground on the left, Hob on the seat of the Ashgrove cart, seen from behind his shoulder, his right arm in its sling; beyond him on the right, at the painted barn doors, a big army
-    wagon being unloaded, Sisters in grey lifting a wounded man down on a stretcher, more men lying in the wagon bed
-  shot: medium-wide shot over the groom's shoulder to the barn doors
-  action: at the barn doors Sisters lift wounded soldiers down out of an army wagon on stretchers; the one-armed groom watches from his own cart seat
-  lighting: dusk, lamplight at the barn doors
-  text:
-  - {type: narration, text: 'A cart was being unloaded at the barn door, and what it was carrying was more men.'}
-  - {type: narration, text: Hob looked at it for a long time from the cart seat. He didn't say anything. He'd lost his arm to a drake.}
-- id: p05
-  frame: full
-  scene_break: true
-  location: hospice
-  characters: [mother_hild, wren, rusk_horse]
-  props: [hild_keys]
-  pose: {mother_hild: 'standing square in the barn doorway, one hand resting on the ring of keys at her belt', wren: 'standing in front of her, holding the grey''s reins', rusk_horse: standing behind the
-      girl}
-  blocking: the big abbess fills the lit doorway on the right; the small girl in the hooded cloak stands before her on the left, the grey horse behind the girl
-  shot: medium-wide shot of the barn doorway, from the side
-  action: a big, broad woman in a grey habit and veil stands in the lit barn doorway with one hand on the iron key ring at her belt, looking down at the girl
-  lighting: warm lamplight from the barn behind her, blue dusk outside
-  text:
-  - {type: narration, text: Mother Hild met us in the barn door.}
-  - {type: narration, text: 'She was a big woman, broad rather than fat, with a handsome heavy face and very clear grey eyes.'}
-- id: p06
-  frame: inset
-  location: hospice
-  characters: [mother_hild]
-  props: [hild_keys]
-  pose: {mother_hild: her hand resting on the key ring at her hip; her face out of frame}
-  shot: close insert of a woman's hand on a ring of keys at her belt, her face out of frame
-  action: a big strong hand rests on a heavy ring of old iron keys hanging at the belt of a grey habit
-  lighting: lamplight
-  text:
-  - {type: narration, text: 'A ring of keys on her belt that she kept one hand on, the way a captain keeps his hand on his sword.'}
-- id: p07
-  frame: full
-  location: hospice
-  characters: [mother_hild]
-  pose: {mother_hild: 'smiling down, speaking softly'}
-  shot: medium close-up of the abbess, from a little below
-  action: the abbess speaks softly, smiling, her clear grey eyes watchful
-  lighting: lamplight from behind and one side
-  text:
-  - {type: speech, speaker: mother_hild, text: Lady Wren. Welcome to the Dawn's house.}
-  - {type: narration, text: Her voice was soft. You had to lean in to hear it.}
-  - {type: speech, speaker: mother_hild, text: Sir Halden has written to me himself. He hopes you'll be very happy among us.}
-- id: p08
-  frame: full
-  location: hospice
-  characters: [wren, mother_hild]
-  pose: {wren: 'sinking into a deep, slow, formal curtsy, eyes lowered', mother_hild: 'standing still, watching the girl closely'}
-  blocking: the girl on the left, low in her curtsy; the abbess on the right, standing, her eyes following her down
-  shot: medium two-shot from the side
-  action: the girl sinks into a deep formal curtsy before the abbess, who watches every inch of it
-  lighting: lamplight and dusk
-  text:
-  - {type: narration, text: I curtsied. She watched me do it all the way down and all the way up.}
-  - {type: speech, speaker: mother_hild, text: Beautifully done.}
-- id: p09
-  frame: inset
-  location: hospice
-  characters: [wren]
-  pose: {wren: 'standing straight again, her face composed'}
-  shot: close-up of the girl's face under the edge of her hood, the ragged cropped fringe showing
-  action: under the edge of the dark hood, the girl's cropped dark fringe shows, hacked short
-  lighting: lamplight on her face
-  text:
-  - {type: speech, speaker: offpanel, text: You've saved us the shears.}
-  - {type: speech, speaker: wren, text: 'I was ill in the spring, Mother.'}
-- id: p10
-  frame: full
-  location: hospice
-  characters: [mother_hild]
-  pose: {mother_hild: 'smiling a kind smile, her eyes cold and still'}
-  shot: close-up of the abbess's face
-  action: the abbess smiles kindly; her clear grey eyes do not smile at all
-  lighting: lamplight
-  text:
-  - {type: speech, speaker: mother_hild, text: Of course.}
-  - {type: narration, text: It was a kind smile. Her eyes didn't do anything at all while she did it.}
-  - {type: speech, speaker: mother_hild, text: 'We''ll find you a habit and a coif. You''ll sleep with the novices. The horse?'}
-- id: p11
-  frame: full
-  location: hospice
-  characters: [mother_hild, rusk_horse, wren]
-  pose: {mother_hild: 'bent at the grey horse''s head, lifting its lip with her thumb to look at its teeth', rusk_horse: standing patiently, wren: holding the reins}
-  blocking: the grey horse side-on across the middle of the frame; the abbess on the left at its head, lifting its lip; the girl on the right holding the reins
-  shot: medium-wide shot from the side
-  action: the abbess looks the old grey horse over like a horse-dealer, lifting its lip to look at its teeth
-  lighting: lamplight and blue dusk
-  text:
-  - {type: speech, speaker: wren, text: 'A gift from my father to the hospice, Mother.'}
-  - {type: narration, text: 'She looked the grey over, legs and teeth, the way a horse-coper does.'}
-- id: p12
-  frame: inset
-  location: hospice
-  characters: [mother_hild]
-  pose: {mother_hild: 'straightening up, thinking, a small pleased smile'}
-  shot: medium close-up of the abbess, thoughtful
-  action: the abbess straightens up from the horse with a small, calculating smile
-  lighting: lamplight
-  text:
-  - {type: speech, speaker: mother_hild, text: Your father is generous.}
-  - {type: narration, text: And I could see her adding up what a baron who gave away a horse like that was likely to give next.}
-- id: p13
-  frame: full
-  scene_break: true
-  location: hospice
-  characters: [groom, cart_horse, wren]
-  pose: {groom: 'standing by the cart horse''s head with his good left hand on its neck, looking at the girl', cart_horse: standing in the shafts, wren: 'standing facing him, hands folded'}
-  blocking: the cart horse and cart on the left; Hob beside the horse's head, his left hand on its neck, his useless right arm in its sling; the girl in her grey habit on the right, facing him
-  shot: medium-wide shot of the two by the cart, from the side
-  action: in the grey morning the one-armed groom stands by the cart horse with his good hand on its neck, facing the girl in her new grey habit
-  lighting: flat grey early light
-  text:
-  - {type: narration, text: Hob went home in the morning. He stood by the cart in the grey light with his good hand on the cart horse's neck.}
-- id: p14
-  frame: inset
-  location: hospice
-  characters: [groom]
-  pose: {groom: 'looking at her, about to speak and stopping'}
-  shot: close-up of the groom's scarred face
-  action: the groom opens his mouth to say something and stops
-  lighting: grey morning light
-  text:
-  - {type: speech, speaker: groom, text: 'My lady,'}
-  - {type: narration, text: 'he said, and stopped.'}
-  - {type: narration, text: I waited.}
-- id: p15
-  frame: full
-  location: hospice
-  characters: [groom, cart_horse, wren]
-  pose: {groom: climbing up onto the cart seat with his one good arm, cart_horse: standing in the shafts, wren: standing watching}
-  blocking: Hob on the left hauling himself up onto the cart seat; the girl small on the right, watching
-  shot: medium shot of the cart
-  action: the groom climbs up onto the cart seat one-handed; the girl stands and watches
-  lighting: grey morning light
-  text:
-  - {type: speech, speaker: groom, text: I'll tell them you're settled.}
-  - {type: narration, text: 'he said, and climbed up.'}
-- id: p16
-  frame: full
-  scene_break: true
-  location: novice_tent
-  characters: [novices, wren]
-  pose: {wren: standing at the foot of her cot, novices: 'standing by their cots, curtsying awkwardly to the new girl'}
-  blocking: the girl in grey stands at the near cot on the right; the five farm girls in their grey novices' habits and white coifs stand by the other cots, bobbing clumsy curtsies to her
-  shot: medium-wide shot of the tent interior
-  action: in the small brown tent five sturdy farm girls in novices' grey bob awkward curtsies to the new girl
-  lighting: daylight through the canvas
-  text:
-  - {type: narration, text: 'The novices slept in a tent at the end of the last row: six cots, six boxes, a lamp on a pole.'}
-  - {type: narration, text: 'The other five were farmers'' daughters and one miller''s, girls whose families had one daughter too many,'}
-  - {type: narration, text: 'and they were very polite to me for a day and then forgot I was a lady, which suited me.'}
-- id: p17
-  frame: inset
-  location: novice_tent
-  characters: [wren]
-  props: [wren_box]
-  pose: {wren: 'kneeling, pushing the box under her cot'}
-  shot: close shot of the girl kneeling by her cot, sliding a small iron-bound box under it
-  action: the girl kneels and slides her small iron-bound oak box under the cot; a key on a string hangs from her neck
-  lighting: daylight through canvas
-  text:
-  - {type: narration, text: 'My box went under my cot. It had a lock. I wore the key on a string round my neck, under the habit.'}
-- id: p18
-  frame: full
-  location: novice_tent
-  characters: [wren]
-  pose: {wren: tying the strings of her white coif under her chin with both hands}
-  shot: medium close-up of the girl, facing the camera
-  action: the girl ties the strings of a close white linen coif under her chin; it covers all her hair and her ears and falls to her shoulders, so only her face shows
-  lighting: morning light through the canvas
-  text:
-  - {type: narration, text: 'I learned the coif the first morning:'}
-  - {type: narration, text: 'a white linen hood that covered your hair and your ears and came down to your shoulders, tied under the chin.'}
-- id: p19
-  frame: full
-  location: hospice
-  characters: [novices, wren]
-  pose: {wren: 'walking among the other novices, face lowered', novices: walking in a line}
-  blocking: a line of six novices in identical grey habits and white coifs walking toward the camera between the tents; the girl is the fourth in the line, one of them
-  shot: medium-wide shot of the six novices walking in a line toward the camera
-  action: six novices in identical grey habits and white coifs walk in a line between the tents to the wards; they all look the same
-  lighting: morning light
-  text:
-  - {type: narration, text: It made everybody look the same. Nobody would ever look twice at a novice in a coif.}
-- id: p20
-  frame: bleed
-  scene_break: true
-  location: hospice
-  shot: wide shot of the rows of tents at night
-  action: the rows of brown hospital tents at night, lamplight glowing through the canvas of one of them
-  lighting: night, lamplight glowing through the canvas
-  style_ref: panels/15-p05.png
-  text:
-  - {type: narration, text: On the first night a knight screamed.}
-- id: p21
-  frame: full
-  location: ward_tent
-  characters: [burned_knight, dawn_sisters]
-  pose: {burned_knight: 'lying still on his back on the cot, his eyes open'}
-  blocking: the knight on a cot in the middle of the frame; a woman in a grey habit at the foot of the cot with a lamp
-  shot: medium shot of the knight on his cot
-  action: a young knight lies on a cot, bandaged in yellowed linen from the neck down; his face is unhurt, young and fair; his eyes are open
-  lighting: lamplight, deep shadows in the tent
-  text:
-  - {type: narration, text: 'They''d brought him in at dusk, a young man from one of the eastern houses whom a drake had caught with its fire and rolled.'}
-  - {type: narration, text: His face was all right. Most of the rest of him wasn't.}
-  - {type: narration, text: 'He''d been quiet when they carried him in, the way men are at first.'}
-- id: p22
-  frame: full
-  location: ward_tent
-  characters: [burned_knight, dawn_sisters]
-  pose: {burned_knight: 'arching up off the cot, back bowed, head thrown back, screaming'}
-  blocking: the knight in the middle, arched up off the cot; a woman in a grey habit on each side of the cot pressing his bandaged arms down
-  shot: medium-wide shot of the cot
-  action: the knight arches up off the cot screaming; a pale cool white light glows faintly through his bandages from inside, like moonlight on steel; two women in grey habits hold his arms down
-  lighting: lamplight and the faint white glow under the bandages
-  text:
-  - {type: narration, text: Then his mana went.}
-  - {type: narration, text: 'I''d seen it happen in the old life. A Cored man burns twice: once outside, from the fire, and then from the inside,'}
-  - {type: narration, text: 'when his own channels panic and pour everything they have into the burns, trying to mend them, and can''t stop.'}
-- id: p23
-  frame: inset
-  location: ward_tent
-  characters: [burned_knight]
-  pose: {burned_knight: 'head thrown back on the pillow, mouth wide open, screaming'}
-  shot: close-up of the knight's face, screaming
-  action: the young knight's face, head thrown back, mouth wide open in a scream, faint white light at the edges of the bandages on his neck
-  lighting: lamplight and faint white glow
-  text:
-  - {type: narration, text: 'He arched up off the cot and screamed, and went on screaming, and two of the Sisters held his arms.'}
-- id: p24
-  frame: full
-  location: ward_tent
-  characters: [mother_hild, wren]
-  props: [hospice_lamp, hild_keys]
-  pose: {mother_hild: turning her head to look round for someone, wren: standing holding up a small tin lantern}
-  blocking: the abbess in the foreground on the left, turning her head toward the girl; the girl on the right a step behind, holding the lantern
-  shot: medium two-shot
-  action: the abbess turns and looks round; the girl standing behind her is holding the lantern
-  lighting: the lantern light on both faces
-  text:
-  - {type: speech, speaker: mother_hild, text: Lamp.}
-  - {type: narration, text: 'said Mother Hild, and looked round, and I was the one holding it.'}
-- id: p25
-  frame: full
-  location: hospice_ward
-  characters: [mother_hild, wren, wounded_men]
-  props: [hospice_lamp, hild_keys]
-  pose: {mother_hild: striding down the aisle, wren: following with the lantern held up}
-  blocking: the abbess walking toward the camera down the dark aisle between the two rows of cots, the girl a step behind her on the right with the lantern; at the far end behind them the open barn doors,
-    dark
-  shot: wide shot down the length of the dark ward
-  action: the abbess strides down the aisle between long rows of cots with sleeping men, the girl hurrying behind her with the lantern
-  lighting: the one lantern, deep darkness along the rows
-  text:
-  - {type: narration, text: I followed her into the barn.}
-  - {type: narration, text: 'At the far end, past the long rows of cots, there was a room built into the corner,'}
-  - {type: narration, text: 'the old tithe-keeper''s, with a stone wall on two sides and an oak door bound in iron.'}
-- id: p26
-  frame: inset
-  location: hospice_ward
-  characters: [mother_hild]
-  props: [hild_keys]
-  pose: {mother_hild: unlocking a door; her face out of frame}
-  shot: close insert of a big hand turning an iron key in the lock of an iron-bound oak door
-  action: a big hand turns one long iron key in the lock of a heavy oak door bound in black iron, the rest of the key ring hanging from it
-  lighting: lantern light
-  text:
-  - {type: narration, text: She took one key off her ring and opened it.}
-- id: p27
-  frame: full
-  location: hospice_ward
-  characters: [wren]
-  props: [hospice_lamp]
-  pose: {wren: 'standing frozen in the open doorway, holding up the lantern'}
-  shot: medium shot from inside the dark room, looking out at the girl in the doorway
-  action: the girl stands frozen in the open doorway of the dark store room with the lantern, as if something has struck her
-  lighting: the lantern light on her face; darkness in front of her
-  text:
-  - {type: narration, text: The smell came out of the dark at me.}
-  - {type: narration, text: 'Sweet, and milky, and under that something cold and green, like flowers left too long in a vase.'}
-- id: p28
-  frame: inset
-  location: hospice_ward
-  characters: [wren]
-  props: [hospice_lamp]
-  pose: {wren: 'staring, eyes wide, very still'}
-  shot: close-up of the girl's face in the lantern light
-  action: the girl's face, eyes wide and fixed, very still
-  lighting: lantern light from below
-  text:
-  - {type: narration, text: Lilies.}
-- {id: p29, frame: inset, gap: pause, location: hall_of_dawn, shot: 'close-up of a man drinking from a golden cup, as a faded memory', action: 'a man drinks from a golden cup with his eyes half closed;
-    the image washed out like a memory, edges fading to white', lighting: 'faded, desaturated memory tones with a soft white vignette', style_ref: false}
-- id: p30
-  frame: inset
-  location: hospice_ward
-  characters: [wren]
-  props: [hospice_lamp]
-  pose: {wren: lifting the lantern slowly}
-  shot: medium close-up of the girl in the doorway
-  action: the girl, still white-faced, slowly lifts the lantern
-  lighting: lantern light
-  text:
-  - {type: narration, text: I stood in the door with the lamp and didn't move. I couldn't.}
-  - {type: speech, speaker: offpanel, text: 'The lamp, child.'}
-  - {type: narration, text: I held it up.}
-- id: p31
-  frame: bleed
-  location: stillroom
-  props: [dawnmilk_jar, elixir_flask]
-  shot: wide shot of the small store room lit by one lantern
-  action: 'shelves from floor to roof in a small stone room: rolls of white lint, jars of salve, a brown crock of honey, bundles of willow bark; and at the back, in neat rows, squat white jars and small
-    cobalt-blue flasks, every stopper sealed with yellow wax'
-  lighting: one lantern's warm light from the doorway, deep shadow at the top of the shelves
-  style_ref: panels/15-p36.png
-  text:
-  - {type: narration, text: 'Shelves, floor to roof. Rolls of lint and jars of salve, a crock of honey, a bundle of willow bark.'}
-  - {type: narration, text: 'And at the back, in rows, the Church''s stock with the wheel of the dawn pressed into the wax of every stopper:'}
-  - {type: narration, text: 'squat white jars, and small blue flasks no longer than your finger.'}
-- id: p32
-  frame: inset
-  location: stillroom
-  characters: [mother_hild]
-  props: [dawnmilk_jar, horn_spoon]
-  pose: {mother_hild: taking a white jar down from the shelf; her face out of frame}
-  shot: close insert of a big hand lifting one white jar from a row of white jars on a shelf
-  action: a big hand lifts a squat white jar with a yellow wax stopper out of a row of identical jars, a horn spoon in the same hand
-  lighting: lantern light
-  text:
-  - {type: narration, text: 'She took down a white jar and a spoon, and went out. I followed her with the lamp.'}
-- id: p33
-  frame: full
-  location: ward_tent
-  characters: [mother_hild, burned_knight, wren]
-  props: [dawnmilk_jar, horn_spoon, hospice_lamp]
-  pose: {mother_hild: 'bending over the cot, one hand holding the knight''s jaw, the other putting a spoon in his mouth', burned_knight: 'straining on the cot, head held still', wren: standing behind holding
-      up the lantern}
-  blocking: the knight on the cot across the middle; the abbess bending over him on the left; the girl behind the cot on the right, holding the lantern high
-  shot: medium shot across the cot
-  action: the abbess holds the straining knight's jaw like a horse's and puts a horn spoon of white paste in his mouth; a faint white glow still shows under his bandages
-  lighting: lantern light from above, faint white glow under the bandages
-  text:
-  - {type: narration, text: 'At the cot she held the knight''s jaw like a horse''s, and put the spoon in, and stroked his throat until he swallowed.'}
-  - {type: narration, text: It took about twenty breaths.}
-- id: p34
-  frame: full
-  location: ward_tent
-  characters: [burned_knight]
-  pose: {burned_knight: 'lying flat and slack on the cot, eyes wide open, mouth moving, unable to move'}
-  shot: high shot looking down at the knight on his cot
-  action: the knight lies flat and slack on the cot, the glow gone from under his bandages, staring up with his eyes wide open and his mouth working, nothing else in him moving
-  lighting: lantern light only; no glow
-  text:
-  - {type: narration, text: 'Then the screaming stopped, all at once, the way a fire goes out when you shut the stove door.'}
-  - {type: narration, text: 'He lay looking up at the canvas with his eyes wide open and his mouth working, and nothing in him moving at all.'}
-- id: p35
-  frame: inset
-  location: ward_tent
-  characters: [mother_hild]
-  props: [horn_spoon]
-  pose: {mother_hild: 'standing up, wiping the spoon on her sleeve'}
-  shot: medium shot of the abbess
-  action: the abbess straightens up and wipes the horn spoon on her grey sleeve, unconcerned
-  lighting: lantern light
-  text:
-  - {type: speech, speaker: mother_hild, text: 'There. Now he''ll mend like an ordinary man, or he won''t.'}
-- id: p36
-  frame: full
-  location: ward_tent
-  characters: [wren, burned_knight]
-  props: [hospice_lamp]
-  pose: {wren: 'standing by the cot holding the lantern, looking down at him', burned_knight: 'lying slack, eyes turned up to her'}
-  blocking: the girl standing on the right by the head of the cot with the lantern; the knight lying on the left, his eyes on her
-  shot: medium shot by the cot
-  action: the girl stands alone by the cot with the lantern; the paralysed knight lies looking up at her, unable to do anything else
-  lighting: lantern light
-  text:
-  - {type: narration, text: I stood by the cot with the lamp. He was looking at me. He couldn't do anything else.}
-- id: p37
-  frame: inset
-  location: hall_of_dawn
-  shot: extreme close-up of a man's trembling fingertips, as a faded memory
-  action: a man's fingertips tremble and turn pale and bloodless; the image washed out like a memory, edges fading to white
-  lighting: faded, desaturated memory tones with a soft white vignette
-  style_ref: false
-  text:
-  - {type: narration, text: I knew exactly what it felt like. I knew how far away your own hands go.}
-- id: p38
-  frame: inset
-  location: hospice_ward
-  characters: [mother_hild]
-  props: [hild_keys]
-  pose: {mother_hild: her hand resting on the key ring at her hip; her face out of frame}
-  shot: close insert of the woman's hand settling back on the key ring at her belt
-  action: the big hand settles back on the heavy ring of iron keys at the belt of the grey habit
-  lighting: lantern light
-  text:
-  - {type: narration, text: 'When she''d locked the stillroom she put the key back on the ring, and the ring on her belt, and her hand on the ring.'}
-- id: p39
-  frame: full
-  location: stillroom
-  props: [dawnmilk_jar, elixir_flask]
-  shot: close shot along the shelf of jars and flasks
-  action: a shelf with a row of squat white jars and behind them rows of small cobalt-blue flasks, all with yellow wax stoppers, seen close and along the shelf
-  lighting: lantern light raking along the shelf
-  style_ref: panels/15-p36.png
-  text:
-  - {type: narration, text: 'I''d counted the shelves while she found the spoon. You do, if you''ve ever been a quartermaster''s problem.'}
-  - {type: narration, text: 'There were eleven white jars of dawnmilk and forty-odd blue flasks of elixir in that room,'}
-  - {type: narration, text: 'and a hospice of three hundred cots behind an army in the field might use a jar a week and one flask in a month,'}
-  - {type: narration, text: for some knight's son whose father would pay.}
-- id: p40
-  frame: wide
-  location: novice_tent
-  characters: [wren, novices]
-  pose: {wren: 'lying on her back on her cot in her habit, wide awake, staring up', novices: asleep on their cots}
-  blocking: the girl on the near cot on the right, awake; the other girls asleep on the cots beyond
-  shot: wide shot across the dark tent
-  action: in the dark tent the girl lies on her cot in her grey habit with her eyes open while the others sleep
-  lighting: night, a little starlight through the canvas
-  text:
-  - {type: narration, text: 'I went back to the tent and lay down on my cot in my habit, and didn''t sleep.'}
-- id: p41
-  frame: bleed
-  scene_break: true
-  location: hospice_ward
-  characters: [wren, dawn_sisters, wounded_men]
-  pose: {wren: carrying a basin down the aisle}
-  blocking: the long ward full of men on cots down both sides; Sisters in grey working at the cots; the girl small in the middle of the aisle carrying a basin
-  shot: wide shot down the long ward by day
-  action: the long barn ward by day, every cot full of wounded men, Sisters in grey and novices in white coifs working between them
-  lighting: daylight from the open doors, dusty beams of light
-  text:
-  - {type: narration, text: The wards were real.}
-  - {type: narration, text: 'I''d thought they would be a costume, something I''d wear while I did the other thing. They weren''t.'}
-- id: p42
-  frame: full
-  location: hospice
-  characters: [wren, dawn_sisters, wounded_men]
-  props: [wash_basin]
-  pose: {wren: 'walking past carrying a basin, looking at the carts'}
-  blocking: in the background a line of army carts coming in from the east and Sisters lifting wounded men down; in the foreground on the left the girl walks past with a basin
-  shot: medium-wide shot across the yard
-  action: more carts of wounded men roll into the hospice yard from the east; the girl in her coif walks past with a basin
-  lighting: hot daylight, dust
-  text:
-  - {type: narration, text: 'There were three hundred cots and twenty Sisters and six novices, and the carts came every day from the east with more.'}
-  - {type: narration, text: 'Drake burns, mostly, and drake bites, which go bad, and men crushed under carts on the road,'}
-  - {type: narration, text: 'and the flux, which kills more soldiers than anything with teeth.'}
-- id: p43
-  frame: full
-  location: hospice_ward
-  characters: [wren, wounded_men]
-  pose: {wren: 'sitting on a stool by a cot, feeding a wounded man with a spoon'}
-  shot: medium shot of the girl at a cot
-  action: the girl sits by a cot and patiently spoons broth into a bandaged soldier's mouth
-  lighting: daylight
-  text:
-  - {type: narration, text: You washed them and fed them and changed the straw. You carried basins. You sat with the ones who were going.}
-  - {type: narration, text: I was good at it. That was the trouble.}
-- id: p44
-  frame: full
-  location: hospice_ward
-  characters: [wren, wounded_men]
-  pose: {wren: 'kneeling at a cot, twisting a short stick through the knot of a bandage on a man''s thigh'}
-  shot: medium close shot of the girl binding a soldier's thigh
-  action: the girl kneels by a cot and binds a pikeman's thigh like a field medic, twisting a short stick through the knot to tighten it
-  lighting: daylight
-  text:
-  - {type: narration, text: 'On the second day I tied a bandage on a pikeman''s thigh without thinking, the soldier''s way, with a stick through the knot.'}
-- id: p45
-  frame: full
-  location: hospice_ward
-  characters: [sister_agnet, wren]
-  pose: {sister_agnet: 'standing over the girl, looking down at the knot, her big red hands on her hips', wren: 'kneeling at the cot, looking up'}
-  blocking: the tall old Sister standing on the left looking down; the girl kneeling on the right, looking up at her
-  shot: medium two-shot from low down
-  action: a very tall, bony old Sister stands over the kneeling girl and looks down at the knot
-  lighting: daylight
-  text:
-  - {type: narration, text: 'The Sister beside me was a tall, grey, bony woman of about sixty,'}
-  - {type: narration, text: with big red hands and a voice like a cart on gravel. Sister Agnet.}
-  - {type: speech, speaker: sister_agnet, text: 'Where did a baron''s girl learn to tie that?'}
-- id: p46
-  frame: inset
-  location: hospice_ward
-  characters: [wren]
-  pose: {wren: 'looking up, face blank and innocent'}
-  shot: close-up of the girl's face, looking up
-  action: the girl looks up with a blank, innocent face
-  lighting: daylight
-  text:
-  - {type: speech, speaker: wren, text: 'In a book, Sister.'}
-  - {type: speech, speaker: offpanel, text: Hm.}
-- id: p47
-  frame: full
-  location: hospice_ward
-  characters: [wren, sister_agnet, wounded_men]
-  pose: {wren: tying the next bandage clumsily, sister_agnet: 'standing beside her, watching'}
-  blocking: the girl at the next cot on the right, fumbling a bandage; the old Sister on the left, watching her
-  shot: medium shot of the next cot
-  action: at the next cot the girl ties a bandage clumsily, like a beginner; the old Sister stands and watches her do it
-  lighting: daylight
-  text:
-  - {type: narration, text: I tied the next one badly. She watched me do that too.}
-- id: p48
-  frame: full
-  scene_break: true
-  location: hospice_ward
-  characters: [hew]
-  pose: {hew: 'lying in the cot, weak, looking up'}
-  shot: medium shot of the boy in his cot
-  action: a thin red-haired boy of sixteen lies in a cot, grey with fever, a bandage stained dark brown across his belly
-  lighting: dim daylight
-  text:
-  - {type: narration, text: On the fourth day a boy from the Southmarch levy died.}
-  - {type: narration, text: 'He was called Hew. He was sixteen, a little older than I was,'}
-  - {type: narration, text: with a drake burn right across his belly that had gone the colour of old meat.}
-- id: p49
-  frame: full
-  location: hospice_ward
-  characters: [wren, hew]
-  pose: {wren: 'sitting on a stool beside the cot, listening', hew: 'lying in the cot, talking weakly, almost smiling'}
-  blocking: the boy in the cot on the left; the girl on a stool on the right, leaning toward him
-  shot: medium two-shot
-  action: the girl sits by the boy's cot and listens while he talks
-  lighting: dim daylight
-  text:
-  - {type: narration, text: He wanted to talk about his mother's dog. I let him.}
-- id: p50
-  frame: full
-  location: hospice_ward
-  characters: [wren, hew]
-  pose: {wren: 'sitting close, holding his hand on the blanket, speaking softly', hew: 'lying turned toward her, holding her hand'}
-  blocking: the boy in the cot on the left, turned toward the girl; the girl on the right, leaning close; their hands joined on the grey blanket between them
-  shot: medium close two-shot
-  action: the girl holds the dying boy's hand on the blanket and speaks to him softly
-  lighting: dim daylight
-  text:
-  - {type: narration, text: 'Then he wanted his mother, and I held his hand,'}
-  - {type: narration, text: 'and told him she was coming, she was on the road, she''d be here by noon.'}
-  - {type: narration, text: I'd told men that before. It's the only thing you can tell them.}
-- id: p51
-  frame: inset
-  location: hospice_ward
-  characters: [hew]
-  pose: {hew: 'lying with his head on the pillow, calm, believing'}
-  shot: close-up of the boy's face on the pillow
-  action: the boy's thin face on the pillow, calm now, believing
-  lighting: dim daylight
-  text:
-  - {type: narration, text: 'He believed me. They always do, at the end. It''s not that they''re stupid. It''s that they want to.'}
-- id: p52
-  frame: inset
-  gap: pause
-  location: hospice_ward
-  characters: [hew, wren]
-  pose: {hew: 'lying dead, eyes closed', wren: closing his eyes with two fingers; only her hand and sleeve in frame}
-  shot: close shot of the dead boy's face, a girl's hand gently closing his eyes
-  action: a girl's hand in a grey sleeve gently closes the dead boy's eyes
-  lighting: dim noon light
-  text:
-  - {type: narration, text: 'He went a little after noon, with the dog''s name the last thing he said.'}
-- id: p53
-  frame: full
-  location: hospice_ward
-  characters: [wren]
-  props: [name_slate]
-  pose: {wren: writing on the slate with a stub of chalk}
-  shot: medium shot of the girl at the end of the row of cots
-  action: the girl chalks a name on the small slate hung at the end of the row of cots, under a column of other names
-  lighting: daylight
-  text:
-  - {type: narration, text: 'I closed his eyes and wrote his name on the slate at the end of the row, the way Sister Agnet had shown me,'}
-  - {type: narration, text: 'and took his blanket off, because blankets were short, and went on to the next cot.'}
-- id: p54
-  frame: full
-  location: hospice_ward
-  characters: [sister_agnet, wren, wounded_men]
-  props: [name_slate]
-  facing: {wren: back}
-  pose: {sister_agnet: 'stopped at the slate, reading it', wren: 'bent over the next cot in the background, her back to us'}
-  blocking: the old Sister in the foreground on the left, stopped at the slate, reading the newest name; the girl small in the background on the right, her back turned, already working at the next cot
-  shot: medium shot of the Sister at the slate
-  action: the tall old Sister stops at the slate and reads the newest name; behind her the girl has gone on to the next cot
-  lighting: daylight
-  text:
-  - {type: narration, text: Behind me I heard Sister Agnet stop at the slate and read the name. She didn't say anything.}
-- id: p55
-  frame: full
-  scene_break: true
-  location: novice_tent
-  characters: [wren, novices]
-  pose: {wren: 'lying curled on her side on the cot, one hand pressed to her mouth', novices: asleep}
-  blocking: the girl on the near cot, curled on her side toward the camera; the other girls dim shapes asleep beyond her
-  shot: medium shot across the dark tent
-  action: in the dark the girl lies curled on her side, one hand pressed to her mouth, a dark trickle of blood between her fingers
-  lighting: night, faint starlight through the canvas
-  text:
-  - {type: narration, text: That night my mouth filled with blood again.}
-  - {type: narration, text: 'It had been better for a week. Then, in the dark, lying on my side with the other girls breathing round me,'}
-  - {type: narration, text: 'something in my chest opened the way it had on the road to Millbeck, and I tasted iron.'}
-- id: p56
-  frame: inset
-  location: novice_tent
-  characters: [wren]
-  pose: {wren: 'face pressed into the pillow, swallowing, eyes squeezed shut'}
-  shot: close-up of the girl's face pressed into the straw pillow
-  action: the girl's face pressed into the pillow, eyes squeezed shut, blood at the corner of her mouth
-  lighting: night, very dark
-  text:
-  - {type: narration, text: 'I turned my face into the pillow so I wouldn''t wake anybody, and swallowed, and swallowed, until it stopped.'}
-- id: p57
-  frame: inset
-  location: novice_tent
-  shot: close insert of a straw pillow on a cot
-  action: a flat straw pillow in a coarse linen cover with a brown stain on it the size of a hand
-  lighting: grey morning light through canvas
-  style_ref: panels/15-p36.png
-  text:
-  - {type: narration, text: In the morning there was a brown stain on the pillow the size of a hand.}
-- id: p58
-  frame: full
-  location: novice_tent
-  characters: [sister_agnet, wren]
-  pose: {sister_agnet: 'bending over the cot, turning the pillow back over', wren: 'standing beside the cot, very still'}
-  blocking: the tall old Sister on the left bending over the cot, turning the pillow back; the girl on the right standing stiffly beside it
-  shot: medium two-shot
-  action: the old Sister bends and turns the pillow back over, showing the stain; the girl stands beside the cot without moving
-  lighting: grey morning light
-  text:
-  - {type: narration, text: 'I turned it over. Sister Agnet came along the row checking the novices'' cots for lice,'}
-  - {type: narration, text: 'the way she did every morning, and turned it back.'}
-- id: p59
-  frame: full
-  location: novice_tent
-  characters: [sister_agnet]
-  pose: {sister_agnet: 'straightening up, looking steadily at the girl, unreadable'}
-  shot: medium close-up of the old Sister, from the girl's eye level
-  action: the gaunt old Sister looks steadily at the girl, her tired face giving nothing away
-  lighting: grey morning light
-  text:
-  - {type: narration, text: She looked at it for a long time. Then she looked at me.}
-  - {type: speech, speaker: sister_agnet, text: Hm.}
-- id: p60
-  frame: full
-  location: hospice_ward
-  characters: [sister_agnet, wren]
-  props: [syrup_cup]
-  pose: {sister_agnet: holding out a small pewter cup, wren: looking at the cup}
-  blocking: the old Sister on the left holding out a small pewter cup of thick brown syrup; the girl on the right, looking at it
-  shot: medium two-shot
-  action: the old Sister holds out a small dented pewter cup of thick brown syrup to the girl
-  lighting: daylight
-  text:
-  - {type: narration, text: On the sixth day she came back with a cup of something brown and thick that smelled of horehound and turpentine.}
-  - {type: speech, speaker: sister_agnet, text: For the lung fever.}
-- id: p61
-  frame: full
-  location: hospice_ward
-  characters: [wren, sister_agnet]
-  props: [syrup_cup]
-  pose: {wren: looking up at her, sister_agnet: 'still holding out the cup, unmoved'}
-  blocking: the girl on the right, looking up; the old Sister on the left, still holding out the cup
-  shot: medium two-shot from the other side
-  action: the girl protests; the old Sister keeps holding out the cup
-  lighting: daylight
-  text:
-  - {type: speech, speaker: wren, text: 'I haven''t got a lung fever, Sister.'}
-  - {type: speech, speaker: sister_agnet, text: Twice a day. Morning and night. Till the cup's gone.}
-- id: p62
-  frame: inset
-  location: hospice_ward
-  characters: [wren]
-  props: [syrup_cup]
-  pose: {wren: 'drinking from the cup, grimacing'}
-  shot: close-up of the girl drinking
-  action: the girl drinks from the pewter cup with a grimace of disgust
-  lighting: daylight
-  text:
-  - {type: narration, text: 'It was the vilest thing I''ve ever drunk in either life, and it did nothing at all for what was wrong with me.'}
-- id: p63
-  frame: full
-  location: hospice_ward
-  characters: [sister_agnet, wren, wounded_men]
-  props: [syrup_cup]
-  facing: {sister_agnet: back}
-  pose: {sister_agnet: 'walking away down the aisle, seen from behind', wren: 'standing holding the empty cup, watching her go'}
-  blocking: the girl in the foreground on the right holding the cup; the tall old Sister walking away from the camera down the aisle between the cots
-  shot: medium-wide shot down the aisle
-  action: the tall old Sister walks away down the ward; the girl stands holding the cup and watches her go
-  lighting: daylight
-  text:
-  - {type: narration, text: 'I drank it twice a day till the cup was gone, and she watched me drink it, and she never asked me one question.'}
-  - {type: narration, text: 'Not about the blood, and not about the bandage, and not about anything.'}
-  - {type: narration, text: I liked her more than anybody in the place.}
-- id: p64
-  frame: full
-  scene_break: true
-  location: hospice
-  characters: [brother_odo, odo_mule]
-  pose: {brother_odo: standing at the barn doors holding the mule's lead rope, odo_mule: standing patiently}
-  blocking: the round little monk at the painted barn doors on the left; his mule beside him on the right
-  shot: medium-wide shot of the barn doors in the sun
-  action: a small round monk in a brown habit stands at the barn doors in the bright sun with a shaggy mule on a lead rope
-  lighting: bright midday sun
-  text:
-  - {type: narration, text: On the eleventh day a monk came to the barn door with a mule.}
-- id: p65
-  frame: full
-  location: hospice_ward
-  characters: [wren]
-  props: [wash_basin]
-  pose: {wren: 'standing behind a canvas curtain holding a basin, her head turned sharply toward the voice'}
-  shot: medium shot of the girl behind the canvas curtain at the far end of the ward
-  action: behind a grey canvas curtain the girl stands with a basin in her hands and turns her head sharply, listening
-  lighting: dim light filtering through the canvas
-  text:
-  - {type: narration, text: 'I was at the far end of the long ward, behind the canvas curtain where we washed the dead, with a basin in my hands.'}
-  - {type: narration, text: 'I heard him before I saw him. A soft voice, a little hoarse, apologising to somebody for being in the way.'}
-  - {type: narration, text: I knew it. I'd have known it anywhere.}
-- id: p66
-  frame: full
-  location: hospice
-  characters: [brother_odo, sister_agnet, odo_mule]
-  pose: {brother_odo: 'standing humbly in the doorway, the mule''s lead rope wrapped twice round his fist', sister_agnet: standing facing him with her arms folded, odo_mule: standing behind him}
-  blocking: the monk on the left in the doorway, the mule behind him; the tall old Sister on the right facing him
-  shot: medium two-shot in the doorway
-  action: the little round monk stands in the doorway with the mule's rope wrapped round his fist and asks the tall old Sister humbly for supplies
-  lighting: bright sun outside, shade inside
-  text:
-  - {type: narration, text: He was a small round man with a soft brown beard and a bald head that went pink in the sun.}
-  - {type: speech, speaker: sister_agnet, text: 'For whom, Brother?'}
-- id: p67
-  frame: full
-  location: hospice
-  characters: [brother_odo]
-  pose: {brother_odo: 'smiling apologetically, speaking'}
-  shot: medium close-up of the monk
-  action: the round pink monk smiles apologetically as he talks
-  lighting: bright sun
-  text:
-  - {type: speech, speaker: brother_odo, text: 'The Iron Company, Sister. We''re camped at Fallow Mill, two hours up the beck.'}
-  - {type: speech, speaker: brother_odo, text: 'We''ve three men burned and one bitten, and the captain won''t send them down here. He says you''d keep them.'}
-  - {type: speech, speaker: offpanel, text: He's right.}
-- id: p68
-  frame: full
-  location: hospice_ward
-  characters: [wren, brother_odo]
-  props: [wash_basin]
-  facing: {wren: back}
-  pose: {wren: 'standing behind the curtain''s edge with the basin, seen from behind, looking through the gap', brother_odo: small and far off in the bright doorway}
-  blocking: the girl's back and shoulder in the foreground on the left, at the edge of the canvas curtain; far off down the length of the ward, small in the bright open doorway, the monk
-  shot: over-the-shoulder shot from behind the girl, past the curtain's edge, down the length of the ward
-  action: from behind the curtain the girl watches the small round monk far off in the bright doorway
-  lighting: the doorway blazing with sun at the end of the dim ward
-  text:
-  - {type: narration, text: I stood behind the curtain with the basin.}
-  - {type: narration, text: 'Brother Odo. The last time I''d seen him he''d been on his knees on the slope at the Throat,'}
-  - {type: narration, text: 'praying over every one of our dead in turn,'}
-  - {type: narration, text: 'because there was nobody left to do it but him, and nobody left at all to do it for him.'}
-- id: p69
-  frame: inset
-  location: hospice
-  characters: [brother_odo]
-  pose: {brother_odo: 'bowing his head in thanks, smiling'}
-  shot: close-up of the monk, smiling
-  action: the monk ducks his pink bald head in thanks, his patched elbow showing pale blue stitches
-  lighting: bright sun
-  text:
-  - {type: narration, text: 'He''d been grey then, and thin. He wasn''t now. He was round and pink and thirty-five,'}
-  - {type: narration, text: 'and somebody had mended his habit, badly, with the wrong colour thread.'}
-- id: p70
-  frame: wide
-  location: hospice
-  characters: [brother_odo, odo_mule]
-  props: [lint_and_oil]
-  facing: {brother_odo: back}
-  pose: {brother_odo: 'walking away leading the mule, a roll of lint under his arm', odo_mule: walking}
-  shot: wide shot of the monk walking away up a path beside a stream
-  action: the little monk leads his mule away up the path beside the stream toward the hills, a roll of lint under his arm
-  lighting: bright afternoon sun
-  text:
-  - {type: narration, text: I didn't move the curtain. I didn't let my face do anything.}
-  - {type: narration, text: 'I listened to him thank Sister Agnet three times for a roll of lint and a jar of oil,'}
-  - {type: narration, text: and lead his mule away up the beck.}
-  - {type: narration, text: Fallow Mill. Two hours.}
-- id: p71
-  frame: full
-  scene_break: true
-  location: novice_tent
-  characters: [wren, novices]
-  pose: {wren: 'lying on her back on the cot, eyes shut, listening', novices: asleep}
-  shot: medium shot of the girl on her cot in the dark
-  action: the girl lies on her back on her cot with her eyes shut, perfectly still, listening; the others sleep
-  lighting: night, almost black
-  text:
-  - {type: narration, text: I didn't sleep much at Brindle. I didn't need to; I hadn't needed much since the first drake.}
-  - {type: narration, text: 'I lay on my cot at night with my eyes shut and listened,'}
-  - {type: narration, text: because I could hear the whole hospice from that tent if I wanted to.}
-- id: p72
-  frame: bleed
-  location: hospice
-  shot: high wide shot over the whole hospice at night
-  action: 'the whole hospice at night from above: the rows of dark tents, the long barn, the horse lines, the stream glinting past the willows'
-  lighting: night, no moon, faint starlight, one or two lamps
-  style_ref: panels/15-p05.png
-  text:
-  - {type: narration, text: 'The men in the rows, and the Sisters'' feet, and the horses in the lines, and the stream.'}
-- id: p73
-  frame: inset
-  location: novice_tent
-  characters: [wren]
-  pose: {wren: eyes snapping open in the dark}
-  shot: extreme close-up of the girl's eyes opening in the dark
-  action: the girl's eyes open in the dark, alert
-  lighting: almost black, a glint in her eyes
-  text:
-  - {type: narration, text: On the sixteenth night I heard keys.}
-  - {type: narration, text: Not a Sister's keys. Mother Hild's. There's only one ring that heavy.}
-- id: p74
-  frame: full
-  location: barn_back
-  characters: [wren]
-  pose: {wren: 'creeping along the foot of the wall in her stockings, one hand on the stones'}
-  blocking: the girl in the near foreground on the left, creeping along the foot of the barn wall past the midden
-  shot: medium-wide shot along the back wall of the barn in the dark
-  action: the girl creeps barefoot in her stockings along the foot of the long stone back wall of the barn, past a midden, in near-total darkness
-  lighting: night, no moon, everything in deep blue-black shadow
-  text:
-  - {type: narration, text: I got up and went out in my stockings.}
-  - {type: narration, text: There was no moon. That didn't matter to me; it hadn't for years.}
-- id: p75
-  frame: bleed
-  location: barn_back
-  characters: [wren, mother_hild, red_lantern_man]
-  props: [hospice_lamp]
-  facing: {wren: back}
-  pose: {wren: 'pressed against the corner of the barn, peering round it, seen from behind', mother_hild: standing in the narrow gap of the half-open back door, red_lantern_man: standing on the path by
-      the stream}
-  blocking: the girl's back and shoulder in the foreground on the left, pressed against the corner of the barn; further along the wall a small back door open a hand's width, a shaded lantern glowing just
-    inside it, the big abbess standing in it; in front of the door, on the path between the wall and the stream, a lean hooded man
-  shot: wide shot from behind the girl at the corner, along the back wall
-  action: from the corner the girl watches a small back door standing a little open with a shaded lantern inside; the abbess stands in it, and a hooded man waits on the path by the stream
-  lighting: night, one thin slice of shaded lamplight from the door, the rest blue-black
-  text:
-  - {type: narration, text: 'The back door was open a hand''s width, with a shaded lamp just inside it. Mother Hild stood in it.'}
-  - {type: narration, text: 'In front of her, on the path by the water, was a man.'}
-- id: p76
-  frame: full
-  location: barn_back
-  characters: [red_lantern_man]
-  pose: {red_lantern_man: 'standing by the stream, holding an open satchel at his hip'}
-  shot: medium shot of the hooded man in the slice of lamplight
-  action: a lean man in a buff leather coat with his hood up stands in the thin lamplight by the stream, holding open a satchel at his hip
-  lighting: a thin slice of warm lamplight across him, blue darkness behind
-  text:
-  - {type: narration, text: 'He was lean, in a buff coat like a sellsword''s, with a hood up. He had a satchel open on his hip.'}
-- id: p77
-  frame: inset
-  location: barn_back
-  characters: [red_lantern_man]
-  pose: {red_lantern_man: standing still; only his upper arm and shoulder in frame}
-  shot: close insert of the man's upper right sleeve
-  action: a patch of red cloth cut in the shape of a lantern sewn on the sleeve of a buff leather coat
-  lighting: lamplight
-  text:
-  - {type: narration, text: 'On his right sleeve, sewn on, was a patch of red cloth in the shape of a lantern.'}
-- id: p78
-  frame: full
-  location: barn_back
-  characters: [mother_hild, red_lantern_man]
-  props: [dawnmilk_jar, elixir_flask]
-  pose: {mother_hild: 'in the doorway, handing out a white jar', red_lantern_man: taking it and putting it in his satchel}
-  blocking: the abbess on the left in the narrow doorway, handing a white jar out of the dark; the hooded man on the right taking it, his satchel open; two more white jars and blue flasks already in the
-    satchel
-  shot: medium two-shot from the side
-  action: the abbess hands white jars out of the dark doorway one at a time and the man puts them in his satchel
-  lighting: the shaded lamplight from the door
-  text:
-  - {type: narration, text: 'Mother Hild handed him things out of the dark one at a time, and he put them in the satchel.'}
-  - {type: narration, text: 'White jars. Six. Then small blue flasks, four.'}
-- id: p79
-  frame: inset
-  location: barn_back
-  characters: [mother_hild]
-  props: [silver_coins]
-  pose: {mother_hild: holding out her open palm with coins in it; her face out of frame}
-  shot: close insert of silver coins in a woman's big palm in lamplight
-  action: worn silver coins lie in a big open palm in the lamplight
-  lighting: warm lamplight
-  text:
-  - {type: narration, text: 'He counted silver into her hand. She counted it again, by the lamp, coin by coin.'}
-  - {type: speech, speaker: offpanel, text: You're short.}
-- id: p80
-  frame: full
-  location: barn_back
-  characters: [red_lantern_man]
-  pose: {red_lantern_man: 'laughing, flicking one more coin to her'}
-  shot: medium close-up of the hooded man, laughing
-  action: the hooded man laughs and holds out one more silver coin
-  lighting: lamplight across his face
-  text:
-  - {type: narration, text: 'He laughed, and found one more coin, and gave it to her.'}
-  - {type: speech, speaker: red_lantern_man, text: 'Next month. The same. More of the white, if you have it. There''s a lot of call for the white.'}
-  - {type: speech, speaker: offpanel, text: There's a lot of call for everything. There's a war.}
-- id: p81
-  frame: wide
-  gap: pause
-  location: barn_back
-  characters: [red_lantern_man]
-  facing: {red_lantern_man: back}
-  pose: {red_lantern_man: 'walking away along the stream, almost swallowed by the dark'}
-  shot: wide shot along the stream path
-  action: the hooded man walks off along the stream path and fades into the darkness
-  lighting: night, no moon
-  text:
-  - {type: narration, text: 'He went off along the stream, and the dark took him.'}
-- id: p82
-  frame: full
-  location: hospice
-  characters: [mother_hild, wren]
-  props: [hospice_lamp, hild_keys]
-  pose: {mother_hild: 'stepping out of the barn door and stopping dead, the shaded lantern in her hand', wren: standing waiting by the big door}
-  blocking: the big abbess stepping out of the barn doorway on the left with the shaded lantern, stopped dead; the small girl in her habit standing waiting on the right by the door
-  shot: medium two-shot at the barn doors at night
-  action: 'the abbess steps out of the barn with a shaded lantern and stops dead: the girl is standing by the door, waiting for her'
-  lighting: night, the narrow glow of the shaded lantern
-  text:
-  - {type: narration, text: 'I went round the outside of the barn and was standing by the big front door when she came out of it,'}
-  - {type: narration, text: with the lamp shaded in her hand and the money in her sleeve.}
-  - {type: narration, text: She stopped. She didn't jump. I'll give her that.}
-  - {type: speech, speaker: mother_hild, text: 'You should be asleep, child.'}
-- id: p83
-  frame: full
-  location: hospice
-  characters: [wren]
-  pose: {wren: 'standing very straight, looking up at her, calm'}
-  shot: medium close-up of the girl, from the abbess's height
-  action: the small girl in grey looks up, calm and level
-  lighting: the shaded lantern's glow from below
-  text:
-  - {type: speech, speaker: wren, text: 'Six white. Four blue. Eleven silver, counting the one he tried to keep.'}
-  - {type: speech, speaker: wren, text: He had a red lantern on his sleeve. I'd know it again.}
-- id: p84
-  frame: full
-  location: hospice
-  characters: [mother_hild]
-  props: [hospice_lamp]
-  pose: {mother_hild: 'looking down at her, speaking softly and kindly'}
-  shot: medium close-up of the abbess, from a little below
-  action: the abbess looks down at the girl and speaks softly, kindly
-  lighting: the lantern glow from below on her heavy face
-  text:
-  - {type: speech, speaker: mother_hild, text: 'I don''t know what you think you saw, but you''re tired, and you''re new, and you''re mistaken.'}
-  - {type: speech, speaker: mother_hild, text: 'It happens. The first weeks on the wards, the girls see all sorts of things.'}
-- id: p85
-  frame: full
-  location: hospice
-  characters: [wren, mother_hild]
-  pose: {wren: 'standing her ground, speaking evenly', mother_hild: standing very still}
-  blocking: the girl small on the left, looking up; the abbess big on the right, looking down
-  shot: medium two-shot from the side
-  action: the small girl speaks evenly up at the big abbess, who stands very still
-  lighting: lantern glow
-  text:
-  - {type: speech, speaker: wren, text: 'Sir Halden is going to visit me, when the war allows. He''s a knight of the King''s household. I write to him every week.'}
-  - {type: narration, text: 'I hadn''t, yet.'}
-  - {type: speech, speaker: wren, text: I'd hate to have nothing better to tell him than this.}
-- id: p86
-  frame: full
-  location: hospice
-  characters: [mother_hild]
-  pose: {mother_hild: 'very still, thinking fast behind a calm face'}
-  shot: close-up of the abbess's face, thinking
-  action: the abbess's heavy, handsome face goes perfectly still while she thinks
-  lighting: lantern glow from below
-  text:
-  - {type: narration, text: A novice's word against an abbess's was nothing. A baron's daughter's was a little more.}
-  - {type: narration, text: 'A baron''s daughter betrothed to a knight of the King''s household: that was an inspection. That was somebody from the cathedral counting the shelves.'}
-  - {type: speech, speaker: mother_hild, text: 'What do you want?'}
-- id: p87
-  frame: full
-  location: hospice
-  characters: [wren, mother_hild]
-  pose: {wren: speaking quietly, mother_hild: 'listening, her face unreadable'}
-  blocking: the girl on the left; the abbess on the right
-  shot: medium two-shot
-  action: the girl lays out her terms quietly; the abbess listens
-  lighting: lantern glow
-  text:
-  - {type: speech, speaker: wren, text: 'Very little, Mother.'}
-  - {type: speech, speaker: mother_hild, text: They all say that.}
-  - {type: speech, speaker: wren, text: 'My duty rolls. Every week, signed, saying I was on the wards. If anybody asks where I am,'}
-  - {type: speech, speaker: wren, text: 'I''m at the outlying stations, or I''m at prayer, or I''ve just gone out.'}
-- id: p88
-  frame: inset
-  location: hospice
-  characters: [wren]
-  pose: {wren: 'speaking, thinking of one more thing'}
-  shot: close-up of the girl
-  action: the girl goes on, level and quiet
-  lighting: lantern glow
-  text:
-  - {type: speech, speaker: wren, text: 'My letters from home kept for me, and mine sent on by the Church post, under your seal.'}
-  - {type: speech, speaker: wren, text: 'And the grey. I''ll want him, when I want him.'}
-- id: p89
-  frame: full
-  location: hospice
-  characters: [mother_hild]
-  pose: {mother_hild: smiling an almost fond smile}
-  shot: close-up of the abbess's face, her expression softening
-  action: something changes in the abbess's face; she smiles a different smile, almost fond
-  lighting: lantern glow
-  text:
-  - {type: narration, text: 'Then something in her face changed, very slightly, and I saw what she''d decided I was.'}
-  - {type: speech, speaker: mother_hild, text: 'Who is he?'}
-  - {type: narration, text: I didn't answer.}
-- id: p90
-  frame: full
-  location: hospice
-  characters: [mother_hild, wren]
-  pose: {mother_hild: 'shaking her head with pity, smiling', wren: 'standing silent, face blank'}
-  blocking: the abbess on the right shaking her head over the girl; the girl on the left, silent
-  shot: medium two-shot
-  action: the abbess shakes her head over the girl with a pitying smile; the girl says nothing
-  lighting: lantern glow
-  text:
-  - {type: speech, speaker: mother_hild, text: An officer. Or a knight's squire. They're always squires.}
-  - {type: speech, speaker: mother_hild, text: Some boy with a moustache who came through the Hall of the Dawn in Solmere and danced with you twice.}
-  - {type: speech, speaker: mother_hild, text: You poor child. And betrothed to Sir Halden Brask.}
-- id: p91
-  frame: inset
-  location: hospice
-  characters: [wren]
-  pose: {wren: 'letting it pass, face still'}
-  shot: close-up of the girl's still face
-  action: the girl's face stays perfectly still
-  lighting: lantern glow
-  text:
-  - {type: narration, text: I let her think it. It was a better story than anything I could have told her.}
-  - {type: speech, speaker: wren, text: One more thing.}
-  - {type: speech, speaker: offpanel, text: There's always one more thing.}
-- id: p92
-  frame: full
-  location: hospice
-  characters: [wren]
-  pose: {wren: 'looking straight up at her, firm'}
-  shot: medium close-up of the girl, low angle
-  action: the girl looks straight up at the abbess, firm
-  lighting: lantern glow
-  text:
-  - {type: speech, speaker: wren, text: The wards have what they need first. Every night.}
-  - {type: speech, speaker: wren, text: 'Whatever the men in the rows need, out of that room, before anything goes out of the back door. I''ll count it.'}
-- id: p93
-  frame: full
-  location: hospice
-  characters: [mother_hild, wren]
-  pose: {mother_hild: laughing quietly, wren: standing level}
-  blocking: the abbess on the right laughing quietly; the girl on the left
-  shot: medium two-shot
-  action: the abbess laughs quietly; the girl doesn't
-  lighting: lantern glow
-  text:
-  - {type: speech, speaker: mother_hild, text: You'll count it.}
-  - {type: speech, speaker: wren, text: 'I''m good at counting, Mother.'}
-- id: p94
-  frame: wide
-  location: hospice
-  characters: [mother_hild, wren]
-  props: [hospice_lamp]
-  facing: {mother_hild: back}
-  pose: {mother_hild: walking away between the dark tents with the lantern, wren: standing by the barn door}
-  blocking: the girl small in the foreground on the left by the barn door; the abbess walking away from the camera between the dark tents with the shaded lantern
-  shot: wide shot from the barn doors across the dark rows of tents
-  action: the abbess walks away between the dark tents to her own tent with the lantern; the girl stays by the barn door
-  lighting: night, the small glow of the lantern going away
-  text:
-  - {type: narration, text: 'She looked at me a while longer. Then she nodded, once,'}
-  - {type: narration, text: 'and went past me to her own tent with the lamp, and the keys, and eleven silver in her sleeve.'}
-- id: p95
-  frame: full
-  location: hospice
-  characters: [wren]
-  pose: {wren: 'standing alone by the dark barn door, arms at her sides'}
-  shot: medium-wide shot of the girl alone by the barn door in the dark
-  action: the girl stands alone in the dark by the big painted barn door
-  lighting: night, no moon, faint starlight
-  text:
-  - {type: narration, text: I stood by the barn door for a long time after she'd gone.}
-  - {type: narration, text: 'A spoonful in a cup, and a Cored man can''t lift his own sword, and a Tempered one can''t lift his arms.'}
-  - {type: narration, text: 'You can do anything you like to a man who''s had the white, and he''ll lie there and watch you do it.'}
-  - {type: narration, text: I knew that better than anybody alive.}
-- id: p96
-  frame: inset
-  location: hospice
-  characters: [wren]
-  pose: {wren: 'face hard and still, eyes on the dark'}
-  shot: close-up of the girl's face in the dark
-  action: the girl's face in the dark, hard and still
-  lighting: faint starlight
-  text:
-  - {type: narration, text: 'I''d caught her in the act. That was the one rule I had left:'}
-  - {type: narration, text: 'nobody paid for anything until I''d seen them do it with my own eyes,'}
-  - {type: narration, text: so I'd never have to wonder whether they deserved it.}
-  - {type: narration, text: And I'd let her go. I'd bought her.}
-- id: p97
-  frame: bleed
-  location: hospice
-  shot: wide shot of the hospice in the first grey light
-  action: the rows of tents and the long barn in the first grey light, mist lying along the stream
-  lighting: cold grey light before dawn
-  style_ref: panels/15-p04.png
-  text:
-  - {type: narration, text: It was the first thing like that I ever chose to keep. It wasn't the last.}
+  - id: p01
+    frame: bleed
+    scene_break: true
+    location: brindle_rise
+    characters: [wren, rusk_horse, groom, cart_horse]
+    pose: {wren: 'sitting on the grey horse at the top of the rise, small in the corner of the frame', rusk_horse: standing, groom: sitting on the cart seat, cart_horse: standing in the shafts}
+    blocking: the girl on the grey and the cart are small silhouettes at the bottom right corner, on the crest of the rise; the whole valley below them is filled with the army's camp
+    shot: extreme wide shot from behind the riders on the crest, looking down over the whole valley
+    action: 'an army in camp fills the whole valley below: tents in rows and tents in no rows at all, horse lines, wagon parks, smoke from a thousand cook-fires going up into the evening'
+    lighting: low gold evening sun through cook-fire smoke
+    text:
+      - {type: narration, text: "You smell an army before you see it."}
+      - {type: narration, text: "We came over the last rise above Brindle an hour before dark, and there it was, filling the whole valley."}
+      - {type: narration, text: "Latrines and leather and wet horse, and bread, and something burning."}
+  - id: p02
+    frame: full
+    location: brindle_rise
+    characters: [wren, rusk_horse]
+    pose: {wren: 'sitting the grey at the top of the rise, eyes half closed, breathing in the smell of the camp', rusk_horse: standing still}
+    shot: medium shot of the girl on the grey, from the side, the smoky valley below behind her
+    action: the girl in the hooded cloak sits her horse on the crest with her eyes half closed, breathing in, her face troubled
+    lighting: gold evening light, smoke haze
+    text:
+      - {type: narration, text: "I'd lived in that smell for twelve years. I sat on the grey at the top of the rise and breathed it in,"}
+      - {type: narration, text: "and it was like coming home, and I didn't like that at all."}
+  - id: p03
+    frame: bleed
+    scene_break: true
+    location: hospice
+    characters: [dawn_sisters, wounded_men]
+    shot: wide establishing shot of the hospice from the road
+    action: a long grey stone tithe barn with a yellow sun wheel painted on its doors, and round it rows of big square brown tents with their sides rolled up, cots inside, men on the cots; women in grey habits go between the rows with lamps
+    lighting: dusk, the first lamps lit, a last band of light in the west
+    style_ref: panels/15-p04.png
+    text:
+      - {type: narration, text: "The hospice was behind it, on the far side of the village, where the road went on east."}
+      - {type: narration, text: "It was a tithe barn, a long stone one with a slate roof,"}
+      - {type: narration, text: "and somebody had painted the wheel of the dawn on its doors in yellow."}
+      - {type: narration, text: "Women in grey went between the rows with lamps."}
+  - id: p04
+    frame: full
+    location: hospice
+    characters: [groom, cart_horse, dawn_sisters, wounded_men]
+    pose: {groom: 'sitting on the cart seat, staring at the other cart', cart_horse: standing in the shafts}
+    blocking: in the foreground on the left, Hob on the seat of the Ashgrove cart, seen from behind his shoulder, his right arm in its sling; beyond him on the right, at the painted barn doors, a big army wagon being unloaded, Sisters in grey lifting a wounded man down on a stretcher, more men lying in the wagon bed
+    shot: medium-wide shot over the groom's shoulder to the barn doors
+    action: at the barn doors Sisters lift wounded soldiers down out of an army wagon on stretchers; the one-armed groom watches from his own cart seat
+    lighting: dusk, lamplight at the barn doors
+    text:
+      - {type: narration, text: "A cart was being unloaded at the barn door, and what it was carrying was more men."}
+      - {type: narration, text: "Hob looked at it for a long time from the cart seat. He didn't say anything. He'd lost his arm to a drake."}
+  - id: p05
+    frame: full
+    scene_break: true
+    location: hospice
+    characters: [mother_hild, wren, rusk_horse]
+    props: [hild_keys]
+    pose: {mother_hild: 'standing square in the barn doorway, one hand resting on the ring of keys at her belt', wren: 'standing in front of her, holding the grey''s reins', rusk_horse: standing behind the girl}
+    blocking: the big abbess fills the lit doorway on the right; the small girl in the hooded cloak stands before her on the left, the grey horse behind the girl
+    shot: medium-wide shot of the barn doorway, from the side
+    action: a big, broad woman in a grey habit and veil stands in the lit barn doorway with one hand on the iron key ring at her belt, looking down at the girl
+    lighting: warm lamplight from the barn behind her, blue dusk outside
+    text:
+      - {type: narration, text: "Mother Hild met us in the barn door."}
+      - {type: narration, text: "She was a big woman, broad rather than fat, with a handsome heavy face and very clear grey eyes."}
+  - id: p06
+    frame: inset
+    location: hospice
+    characters: [mother_hild]
+    props: [hild_keys]
+    pose: {mother_hild: her hand resting on the key ring at her hip; her face out of frame}
+    shot: close insert of a woman's hand on a ring of keys at her belt, her face out of frame
+    action: a big strong hand rests on a heavy ring of old iron keys hanging at the belt of a grey habit
+    lighting: lamplight
+    text:
+      - {type: narration, text: "A ring of keys on her belt that she kept one hand on, the way a captain keeps his hand on his sword."}
+  - id: p07
+    frame: full
+    location: hospice
+    characters: [mother_hild]
+    pose: {mother_hild: 'smiling down, speaking softly'}
+    shot: medium close-up of the abbess, from a little below
+    action: the abbess speaks softly, smiling, her clear grey eyes watchful
+    lighting: lamplight from behind and one side
+    text:
+      - {type: speech, speaker: mother_hild, text: "Lady Wren. Welcome to the Dawn's house."}
+      - {type: narration, text: "Her voice was soft. You had to lean in to hear it."}
+      - {type: speech, speaker: mother_hild, text: "Sir Halden has written to me himself. He hopes you'll be very happy among us."}
+  - id: p08
+    frame: full
+    location: hospice
+    characters: [wren, mother_hild]
+    pose: {wren: 'sinking into a deep, slow, formal curtsy, eyes lowered', mother_hild: 'standing still, watching the girl closely'}
+    blocking: the girl on the left, low in her curtsy; the abbess on the right, standing, her eyes following her down
+    shot: medium two-shot from the side
+    action: the girl sinks into a deep formal curtsy before the abbess, who watches every inch of it
+    lighting: lamplight and dusk
+    text:
+      - {type: narration, text: "I curtsied. She watched me do it all the way down and all the way up."}
+      - {type: speech, speaker: mother_hild, text: "Beautifully done."}
+  - id: p09
+    frame: inset
+    location: hospice
+    characters: [wren]
+    pose: {wren: 'standing straight again, her face composed'}
+    shot: close-up of the girl's face under the edge of her hood, the ragged cropped fringe showing
+    action: under the edge of the dark hood, the girl's cropped dark fringe shows, hacked short
+    lighting: lamplight on her face
+    text:
+      - {type: speech, speaker: offpanel, text: "You've saved us the shears."}
+      - {type: speech, speaker: wren, text: "I was ill in the spring, Mother.", pos: below}
+  - id: p10
+    frame: full
+    location: hospice
+    characters: [mother_hild]
+    pose: {mother_hild: 'smiling a kind smile, her eyes cold and still'}
+    shot: close-up of the abbess's face
+    action: the abbess smiles kindly; her clear grey eyes do not smile at all
+    lighting: lamplight
+    text:
+      - {type: speech, speaker: mother_hild, text: "Of course.", at: [0.197, 0.557], to: [0.491, 0.451]}
+      - {type: narration, text: "It was a kind smile. Her eyes didn't do anything at all while she did it.", at: [0.295, 0.689], wrap: 0.449}
+      - {type: speech, speaker: mother_hild, text: "We'll find you a habit and a coif. You'll sleep with the novices. The horse?", at: [0.66, 0.883], to: [0.491, 0.451]}
+  - id: p11
+    frame: full
+    location: hospice
+    characters: [mother_hild, rusk_horse, wren]
+    pose: {mother_hild: 'bent at the grey horse''s head, lifting its lip with her thumb to look at its teeth', rusk_horse: standing patiently, wren: holding the reins}
+    blocking: the grey horse side-on across the middle of the frame; the abbess on the left at its head, lifting its lip; the girl on the right holding the reins
+    shot: medium-wide shot from the side
+    action: the abbess looks the old grey horse over like a horse-dealer, lifting its lip to look at its teeth
+    lighting: lamplight and blue dusk
+    text:
+      - {type: speech, speaker: wren, text: "A gift from my father to the hospice, Mother.", at: [0.694, 0.183], to: [0.879, 0.356]}
+      - {type: narration, text: "She looked the grey over, legs and teeth, the way a horse-coper does.", at: [0.287, 0.594]}
+  - id: p12
+    frame: inset
+    location: hospice
+    characters: [mother_hild]
+    pose: {mother_hild: 'straightening up, thinking, a small pleased smile'}
+    shot: medium close-up of the abbess, thoughtful
+    action: the abbess straightens up from the horse with a small, calculating smile
+    lighting: lamplight
+    text:
+      - {type: speech, speaker: mother_hild, text: "Your father is generous.", at: [-0.145, 0.155], to: [0.465, 0.217]}
+      - {type: narration, text: "And I could see her adding up what a baron who gave away a horse like that was likely to give next.", at: [0.077, 1.064]}
+  - id: p13
+    frame: full
+    scene_break: true
+    location: hospice
+    characters: [groom, cart_horse, wren]
+    pose: {groom: 'standing beside the cart horse''s head, not touching it; his good left arm hanging at his side, his right arm in its sling across his chest', cart_horse: standing in the shafts, wren: 'standing facing him, hands folded'}
+    blocking: the cart horse and cart on the left; Hob standing beside the horse's head, not touching it, his left arm hanging at his side, his useless right arm in its sling across his chest; the girl in her grey habit on the right, facing him
+    shot: medium-wide shot of the two by the cart, from the side
+    action: in the grey morning the one-armed groom stands beside the cart horse, facing the girl in her new grey habit
+    lighting: flat grey early light
+    text:
+      - {type: narration, text: "Hob went home in the morning. He stood by the cart in the grey light with his good hand on the cart horse's neck."}
+  - id: p14
+    frame: inset
+    location: hospice
+    characters: [groom]
+    pose: {groom: 'looking at her, about to speak and stopping'}
+    shot: close-up of the groom's scarred face
+    action: the groom opens his mouth to say something and stops
+    lighting: grey morning light
+    text:
+      - {type: speech, speaker: groom, text: "My lady,"}
+      - {type: narration, text: "he said, and stopped."}
+      - {type: narration, text: "I waited."}
+  - id: p15
+    frame: full
+    location: hospice
+    characters: [groom, cart_horse, wren]
+    pose: {groom: climbing up onto the cart seat with his one good arm, cart_horse: standing in the shafts, wren: standing watching}
+    blocking: Hob on the left hauling himself up onto the cart seat; the girl small on the right, watching
+    shot: medium shot of the cart
+    action: the groom climbs up onto the cart seat one-handed; the girl stands and watches
+    lighting: grey morning light
+    text:
+      - {type: speech, speaker: groom, text: "I'll tell them you're settled.", at: [0.234, 0.458], to: [0.301, 0.163]}
+      - {type: narration, text: "he said, and climbed up."}
+  - id: p16
+    frame: full
+    scene_break: true
+    location: novice_tent
+    characters: [novices, wren]
+    pose: {wren: standing at the foot of her cot, novices: 'standing by their cots, curtsying awkwardly to the new girl'}
+    blocking: the girl in grey stands at the near cot on the right; the five farm girls in their grey novices' habits and white coifs stand by the other cots, bobbing clumsy curtsies to her
+    shot: medium-wide shot of the tent interior
+    action: in the small brown tent five sturdy farm girls in novices' grey bob awkward curtsies to the new girl
+    lighting: daylight through the canvas
+    text:
+      - {type: narration, text: "The novices slept in a tent at the end of the last row: six cots, six boxes, a lamp on a pole."}
+      - {type: narration, text: "The other five were farmers' daughters and one miller's, girls whose families had one daughter too many,", at: [0.338, 0.634]}
+      - {type: narration, text: "and they were very polite to me for a day and then forgot I was a lady, which suited me."}
+    props: [hospice_cot]
+  - id: p17
+    frame: inset
+    location: novice_tent
+    characters: [wren]
+    props: [wren_box, hospice_cot]
+    pose: {wren: 'kneeling, pushing the box under her cot'}
+    shot: close shot of the girl kneeling by her cot, sliding a small iron-bound box under it
+    action: the girl kneels and slides her small iron-bound oak box under the cot; a key on a string hangs from her neck
+    lighting: daylight through canvas
+    text:
+      - {type: narration, text: "My box went under my cot. It had a lock. I wore the key on a string round my neck, under the habit.", at: [-0.134, 0.524], wrap: 0.45}
+  - id: p18
+    frame: full
+    location: novice_tent
+    characters: [wren]
+    pose: {wren: tying the strings of her white coif under her chin with both hands}
+    shot: medium close-up of the girl, facing the camera
+    action: the girl ties the strings of a close white linen coif under her chin; it covers all her hair and her ears and falls to her shoulders, so only her face shows
+    lighting: morning light through the canvas
+    text:
+      - {type: narration, text: "I learned the coif the first morning:"}
+      - {type: narration, text: "a white linen hood that covered your hair and your ears and came down to your shoulders, tied under the chin."}
+  - id: p19
+    frame: full
+    location: hospice
+    characters: [novices, wren]
+    pose: {wren: 'walking among the other novices, face lowered', novices: walking in a line}
+    blocking: a line of six novices in identical grey habits and white coifs walking toward the camera between the tents; the habits are the same but the faces are all different farm girls' faces (a plump red-faced girl with a snub nose, a tall bony girl with a long face, a freckled girl with sandy brows, a broad dark-browed girl, a small sharp-chinned girl); the girl is the fourth in the line, face lowered, and only she has dark grey-green eyes and a mole
+    shot: medium-wide shot of the six novices walking in a line toward the camera
+    action: six novices in identical grey habits and white coifs walk in a line between the tents to the wards; dressed alike, they look the same at a glance
+    lighting: morning light
+    text:
+      - {type: narration, text: "It made everybody look the same. Nobody would ever look twice at a novice in a coif."}
+  - id: p20
+    frame: bleed
+    scene_break: true
+    location: hospice
+    shot: wide shot of the rows of tents at night
+    action: the rows of brown hospital tents at night, lamplight glowing through the canvas of one of them
+    lighting: night, lamplight glowing through the canvas
+    style_ref: panels/15-p05.png
+    text:
+      - {type: narration, text: "On the first night a knight screamed."}
+  - id: p21
+    frame: full
+    location: ward_tent
+    characters: [burned_knight, dawn_sisters]
+    pose: {burned_knight: 'lying still on his back on the cot, his eyes open'}
+    blocking: the knight on a cot in the middle of the frame; a woman in a grey habit at the foot of the cot with a lamp
+    shot: medium shot of the knight on his cot
+    action: a young knight lies on a cot, bandaged in yellowed linen from the neck down; his face is unhurt, young and fair; his eyes are open
+    lighting: lamplight, deep shadows in the tent
+    text:
+      - {type: narration, text: "They'd brought him in at dusk, a young man from one of the eastern houses whom a drake had caught with its fire and rolled."}
+      - {type: narration, text: "His face was all right. Most of the rest of him wasn't."}
+      - {type: narration, text: "He'd been quiet when they carried him in, the way men are at first.", at: [0.344, 0.922]}
+    props: [hospice_cot]
+  - id: p22
+    frame: full
+    location: ward_tent
+    characters: [burned_knight, dawn_sisters]
+    pose: {burned_knight: 'arching up off the cot, back bowed, head thrown back, screaming'}
+    blocking: the knight in the middle, arched up off the cot; a woman in a grey habit on each side of the cot pressing his bandaged arms down
+    shot: medium-wide shot of the cot
+    action: the knight arches up off the cot screaming; a pale cool white light glows faintly through his bandages from inside, like moonlight on steel; two women in grey habits hold his arms down
+    lighting: lamplight and the faint white glow under the bandages
+    text:
+      - {type: narration, text: "Then his mana went."}
+      - {type: narration, text: "I'd seen it happen in the old life. A Cored man burns twice: once outside, from the fire, and then from the inside,", at: [0.57, 0.129]}
+      - {type: narration, text: "when his own channels panic and pour everything they have into the burns, trying to mend them, and can't stop.", at: [0.626, 0.858]}
+    props: [hospice_cot]
+  - id: p23
+    frame: inset
+    location: ward_tent
+    characters: [burned_knight]
+    pose: {burned_knight: 'head thrown back on the pillow, mouth wide open, screaming'}
+    shot: close-up of the knight's face, screaming
+    action: the young knight's face, head thrown back, mouth wide open in a scream, faint white light at the edges of the bandages on his neck
+    lighting: lamplight and faint white glow
+    text:
+      - {type: narration, text: "He arched up off the cot and screamed, and went on screaming, and two of the Sisters held his arms.", at: [1.08, 0.251]}
+  - id: p24
+    frame: full
+    location: ward_tent
+    characters: [mother_hild, wren]
+    props: [hospice_lamp, hild_keys]
+    pose: {mother_hild: turning her head to look round for someone, wren: standing holding up a small tin lantern}
+    blocking: the abbess in the foreground on the left, turning her head toward the girl; the girl on the right a step behind, holding the lantern
+    shot: medium two-shot
+    action: the abbess turns and looks round; the girl standing behind her is holding the lantern
+    lighting: the lantern light on both faces
+    text:
+      - {type: speech, speaker: mother_hild, text: "Lamp.", to: [0.40, 0.21]}
+      - {type: narration, text: "said Mother Hild, and looked round, and I was the one holding it.", at: [0.367, 0.633]}
+  - id: p25
+    frame: full
+    location: hospice_ward
+    characters: [mother_hild, wren, wounded_men]
+    props: [hospice_lamp, hild_keys, hospice_cot]
+    pose: {mother_hild: striding down the aisle, wren: following with the lantern held up}
+    blocking: the abbess walking toward the camera down the dark aisle between the two rows of cots, the girl a step behind her on the right with the lantern; at the far end behind them the open barn doors, dark
+    shot: wide shot down the length of the dark ward
+    action: the abbess strides down the aisle between long rows of cots with sleeping men, the girl hurrying behind her with the lantern
+    lighting: the one lantern, deep darkness along the rows
+    text:
+      - {type: narration, text: "I followed her into the barn."}
+      - {type: narration, text: "At the far end, past the long rows of cots, there was a room built into the corner,", at: [0.295, 0.453]}
+      - {type: narration, text: "the old tithe-keeper's, with a stone wall on two sides and an oak door bound in iron."}
+  - id: p26
+    frame: inset
+    location: hospice_ward
+    characters: [mother_hild]
+    props: [hild_keys]
+    pose: {mother_hild: unlocking a door; her face out of frame}
+    shot: close insert of a big hand turning an iron key in the lock of an iron-bound oak door
+    action: a big hand turns one long iron key in the lock of a heavy oak door bound in black iron, the rest of the key ring hanging from it
+    lighting: lantern light
+    text:
+      - {type: narration, text: "She took one key off her ring and opened it."}
+  - id: p27
+    frame: full
+    location: hospice_ward
+    characters: [wren]
+    props: [hospice_lamp]
+    pose: {wren: 'standing frozen in the open doorway, holding up the lantern'}
+    shot: medium shot from inside the dark room, looking out at the girl in the doorway
+    action: the girl stands frozen in the open doorway of the dark store room with the lantern, as if something has struck her
+    lighting: the lantern light on her face; darkness in front of her
+    text:
+      - {type: narration, text: "The smell came out of the dark at me."}
+      - {type: narration, text: "Sweet, and milky, and under that something cold and green, like flowers left too long in a vase.", at: [0.625, 0.597]}
+  - id: p28
+    frame: inset
+    location: hospice_ward
+    characters: [wren]
+    props: [hospice_lamp]
+    pose: {wren: 'staring, eyes wide, very still'}
+    shot: close-up of the girl's face in the lantern light
+    action: the girl's face, eyes wide and fixed, very still
+    lighting: lantern light from below
+    text:
+      - {type: narration, text: "Lilies."}
+  - id: p29
+    frame: inset
+    gap: pause
+    location: hall_of_dawn
+    shot: close-up of a man drinking from a golden cup, as a faded memory
+    action: a man drinks from a golden cup with his eyes half closed; the image washed out like a memory, edges fading to white
+    lighting: faded, desaturated memory tones with a soft white vignette
+    style_ref: false
+  - id: p30
+    frame: inset
+    location: hospice_ward
+    characters: [wren]
+    props: [hospice_lamp]
+    pose: {wren: lifting the lantern slowly}
+    shot: medium close-up of the girl in the doorway
+    action: the girl, still white-faced, slowly lifts the lantern
+    lighting: lantern light
+    text:
+      - {type: narration, text: "I stood in the door with the lamp and didn't move. I couldn't."}
+      - {type: speech, speaker: offpanel, text: "The lamp, child."}
+      - {type: narration, text: "I held it up."}
+  - id: p31
+    frame: bleed
+    location: stillroom
+    props: [dawnmilk_jar, elixir_flask]
+    shot: wide shot of the small store room lit by one lantern
+    action: 'shelves from floor to roof in a small stone room: rolls of white lint, jars of salve, a brown crock of honey, bundles of willow bark; and at the back, in neat rows, squat white jars and small cobalt-blue flasks, every stopper sealed with yellow wax'
+    lighting: one lantern's warm light from the doorway, deep shadow at the top of the shelves
+    style_ref: panels/15-p36.png
+    text:
+      - {type: narration, text: "Shelves, floor to roof. Rolls of lint and jars of salve, a crock of honey, a bundle of willow bark."}
+      - {type: narration, text: "And at the back, in rows, the Church's stock with the wheel of the dawn pressed into the wax of every stopper:", at: [0.307, 0.512]}
+      - {type: narration, text: "squat white jars, and small blue flasks no longer than your finger."}
+  - id: p32
+    frame: inset
+    location: stillroom
+    characters: [mother_hild]
+    props: [dawnmilk_jar]
+    pose: {mother_hild: taking a white jar down from the shelf with one hand; her face out of frame}
+    shot: close insert of a big hand lifting one white jar from a row of white jars on a shelf
+    action: a big hand closes round a squat white jar with a yellow wax stopper and lifts it out of a row of identical jars; nothing else in the hand
+    lighting: lantern light
+    text:
+      - {type: narration, text: "She took down a white jar and a spoon, and went out. I followed her with the lamp."}
+  - id: p33
+    frame: full
+    location: ward_tent
+    characters: [mother_hild, burned_knight, wren]
+    props: [dawnmilk_jar, horn_spoon, hospice_lamp, hospice_cot]
+    pose: {mother_hild: 'bending over the cot; her big left hand clamped over the knight''s jaw from above, fingers on one cheek and thumb on the other, the way you hold a horse''s mouth; her right hand putting a horn spoon between his lips', burned_knight: 'straining on the cot, head held still', wren: standing behind holding up the lantern}
+    blocking: the knight on the cot across the middle, his head on the left end; the abbess bending over his head on the left, her hand over his jaw from above, never under his chin; the girl behind the cot on the right, holding the lantern high
+    shot: medium shot across the cot
+    action: the abbess holds the straining knight's jaw from above like a horse's mouth and puts a horn spoon of white paste between his lips; a faint white glow still shows under his bandages; the white jar stands on a stool by the cot
+    lighting: lantern light from above, faint white glow under the bandages
+    text:
+      - {type: narration, text: "At the cot she held the knight's jaw like a horse's, and put the spoon in, and stroked his throat until he swallowed."}
+      - {type: narration, text: "It took about twenty breaths.", at: [0.338, 0.908]}
+  - id: p34
+    frame: full
+    location: ward_tent
+    characters: [burned_knight]
+    pose: {burned_knight: 'lying flat and slack on the cot, eyes wide open, mouth moving, unable to move'}
+    shot: high shot looking down at the knight on his cot
+    action: the knight lies flat and slack on the cot, the glow gone from under his bandages, staring up with his eyes wide open and his mouth working, nothing else in him moving
+    lighting: lantern light only; no glow
+    text:
+      - {type: narration, text: "Then the screaming stopped, all at once, the way a fire goes out when you shut the stove door."}
+      - {type: narration, text: "He lay looking up at the canvas with his eyes wide open and his mouth working, and nothing in him moving at all.", at: [0.622, 0.754]}
+    props: [hospice_cot]
+  - id: p35
+    frame: inset
+    location: ward_tent
+    characters: [mother_hild]
+    props: [horn_spoon]
+    pose: {mother_hild: 'standing up, wiping the spoon on her sleeve'}
+    shot: medium shot of the abbess
+    action: the abbess straightens up and wipes the horn spoon on her grey sleeve, unconcerned
+    lighting: lantern light
+    text:
+      - {type: speech, speaker: mother_hild, text: "There. Now he'll mend like an ordinary man, or he won't.", at: [1.09, 0.802], to: [0.479, 0.168]}
+  - id: p36
+    frame: full
+    location: ward_tent
+    characters: [wren, burned_knight]
+    props: [hospice_lamp, hospice_cot]
+    pose: {wren: 'standing by the cot holding the lantern, looking down at him', burned_knight: 'lying slack, eyes turned up to her'}
+    blocking: the girl standing on the right by the head of the cot with the lantern; the knight lying on the left, his eyes on her
+    shot: medium shot by the cot
+    action: the girl stands alone by the cot with the lantern; the paralysed knight lies looking up at her, unable to do anything else
+    lighting: lantern light
+    text:
+      - {type: narration, text: "I stood by the cot with the lamp. He was looking at me. He couldn't do anything else."}
+  - id: p37
+    frame: inset
+    location: hall_of_dawn
+    shot: extreme close-up of a man's trembling fingertips, as a faded memory
+    action: a man's fingertips tremble and turn pale and bloodless; the image washed out like a memory, edges fading to white
+    lighting: faded, desaturated memory tones with a soft white vignette
+    style_ref: false
+    text:
+      - {type: narration, text: "I knew exactly what it felt like. I knew how far away your own hands go."}
+  - id: p38
+    frame: inset
+    location: hospice_ward
+    characters: [mother_hild]
+    props: [hild_keys]
+    pose: {mother_hild: her hand resting on the key ring at her hip; her face out of frame}
+    shot: close insert of the woman's hand settling back on the key ring at her belt
+    action: the big hand settles back on the heavy ring of iron keys at the belt of the grey habit
+    lighting: lantern light
+    text:
+      - {type: narration, text: "When she'd locked the stillroom she put the key back on the ring, and the ring on her belt, and her hand on the ring."}
+  - id: p39
+    frame: full
+    location: stillroom
+    props: [dawnmilk_jar, elixir_flask]
+    shot: close shot along the shelf of jars and flasks
+    action: a shelf with a row of squat white jars and behind them rows of small cobalt-blue flasks, all with yellow wax stoppers, seen close and along the shelf
+    lighting: lantern light raking along the shelf
+    style_ref: panels/15-p36.png
+    text:
+      - {type: narration, text: "I'd counted the shelves while she found the spoon. You do, if you've ever been a quartermaster's problem."}
+      - {type: narration, text: "There were eleven white jars of dawnmilk and forty-odd blue flasks of elixir in that room,"}
+      - {type: narration, text: "and a hospice of three hundred cots behind an army in the field might use a jar a week and one flask in a month,"}
+      - {type: narration, text: "for some knight's son whose father would pay."}
+  - id: p40
+    frame: wide
+    location: novice_tent
+    characters: [wren, novices]
+    pose: {wren: 'lying on her back on her cot in her habit, wide awake, staring up', novices: asleep on their cots}
+    blocking: 'the girl''s cot is the first cot on the right, nearest the door flap, in the right foreground, awake; the other girls asleep on the cots beyond; each cot is full length, about two metres long: every sleeping girl lies on her cot whole, her head on the flat pillow at the wall end and her feet under the blanket well short of the aisle end, nobody cut off at the knees; each pillow a flat pillow in a coarse beige linen cover, stuffed with straw, smooth, no loose straw showing'
+    shot: wide shot across the dark tent
+    action: in the dark tent the girl lies on her cot in her grey habit with her eyes open while the others sleep
+    lighting: night, a little starlight through the canvas
+    text:
+      - {type: narration, text: "I went back to the tent and lay down on my cot in my habit, and didn't sleep.", at: [0.282, 0.995]}
+    props: [hospice_cot]
+  - id: p41
+    frame: bleed
+    scene_break: true
+    location: hospice_ward
+    characters: [wren, dawn_sisters, wounded_men]
+    pose: {wren: carrying a basin down the aisle}
+    blocking: the long ward full of men on cots down both sides; Sisters in grey working at the cots; the girl small in the middle of the aisle carrying a basin
+    shot: wide shot down the long ward by day
+    action: the long barn ward by day, every cot full of wounded men, Sisters in grey and novices in white coifs working between them
+    lighting: daylight from the open doors, dusty beams of light
+    text:
+      - {type: narration, text: "The wards were real."}
+      - {type: narration, text: "I'd thought they would be a costume, something I'd wear while I did the other thing. They weren't."}
+    props: [hospice_cot]
+  - id: p42
+    frame: full
+    location: hospice
+    characters: [wren, dawn_sisters, wounded_men]
+    props: [wash_basin]
+    pose: {wren: 'walking past carrying a basin, looking at the carts'}
+    blocking: in the background a line of army carts coming in from the east and Sisters lifting wounded men down; in the foreground on the left the girl walks past with a basin
+    shot: medium-wide shot across the yard
+    action: more carts of wounded men roll into the hospice yard from the east; the girl in her coif walks past with a basin
+    lighting: hot daylight, dust
+    text:
+      - {type: narration, text: "There were three hundred cots and twenty Sisters and six novices, and the carts came every day from the east with more."}
+      - {type: narration, text: "Drake burns, mostly, and drake bites, which go bad, and men crushed under carts on the road,"}
+      - {type: narration, text: "and the flux, which kills more soldiers than anything with teeth."}
+  - id: p43
+    frame: full
+    location: hospice_ward
+    characters: [wren, wounded_men]
+    pose: {wren: 'sitting on a stool by a cot, feeding a wounded man with a spoon'}
+    shot: medium-wide shot from the side of the cot, the whole cot in frame
+    action: the girl sits by a cot and patiently spoons broth into a bandaged soldier's mouth
+    lighting: daylight
+    text:
+      - {type: narration, text: "You washed them and fed them and changed the straw. You carried basins. You sat with the ones who were going."}
+      - {type: narration, text: "I was good at it. That was the trouble."}
+    blocking: 'seen from the side: the whole cot in frame from its head on the left to its foot on the right, the bandaged soldier lying full length along it with his feet under the blanket at the far end; the girl on a stool at the head end of the cot beside his shoulder, feeding him; nothing crosses in front of the cot'
+    props: [hospice_cot]
+  - id: p44
+    frame: full
+    location: hospice_ward
+    characters: [wren, wounded_men]
+    pose: {wren: 'kneeling at a cot, twisting a short stick through the knot of a bandage on a man''s thigh'}
+    shot: medium close shot of the girl binding a soldier's thigh
+    action: the girl kneels by a cot and binds a pikeman's thigh like a field medic, twisting a short stick through the knot to tighten it
+    lighting: daylight
+    text:
+      - {type: narration, text: "On the second day I tied a bandage on a pikeman's thigh without thinking, the soldier's way, with a stick through the knot.", at: [0.347, 0.883]}
+    props: [hospice_cot]
+  - id: p45
+    frame: full
+    location: hospice_ward
+    characters: [sister_agnet, wren]
+    pose: {sister_agnet: 'standing over the girl, looking down at the knot, her big red hands on her hips', wren: 'kneeling at the cot, looking up'}
+    blocking: the tall old Sister standing on the left looking down; the girl kneeling on the right, looking up at her
+    shot: medium two-shot from low down
+    action: a very tall, bony old Sister stands over the kneeling girl and looks down at the knot
+    lighting: daylight
+    text:
+      - {type: narration, text: "The Sister beside me was a tall, grey, bony woman of about sixty,", at: [0.652, 0.209]}
+      - {type: narration, text: "with big red hands and a voice like a cart on gravel. Sister Agnet."}
+      - {type: speech, speaker: sister_agnet, text: "Where did a baron's girl learn to tie that?", at: [0.331, 0.76], to: [0.4, 0.101]}
+    props: [hospice_cot]
+  - id: p46
+    frame: inset
+    location: hospice_ward
+    characters: [wren]
+    pose: {wren: 'looking up, face blank and innocent'}
+    shot: close-up of the girl's face, looking up
+    action: the girl looks up with a blank, innocent face
+    lighting: daylight
+    text:
+      - {type: speech, speaker: wren, text: "In a book, Sister."}
+      - {type: speech, speaker: offpanel, text: "Hm."}
+  - id: p47
+    frame: full
+    location: hospice_ward
+    characters: [wren, sister_agnet, wounded_men]
+    pose: {wren: tying the next bandage clumsily, sister_agnet: 'standing beside her, watching'}
+    blocking: the girl at the next cot on the right, fumbling a bandage; the old Sister on the left, watching her
+    shot: medium shot of the next cot
+    action: at the next cot the girl ties a bandage clumsily, like a beginner; the old Sister stands and watches her do it
+    lighting: daylight
+    text:
+      - {type: narration, text: "I tied the next one badly. She watched me do that too.", at: [0.693, 0.045]}
+    props: [hospice_cot]
+  - id: p48
+    frame: full
+    scene_break: true
+    location: hospice_ward
+    characters: [hew]
+    pose: {hew: 'lying in the cot, weak, looking up'}
+    shot: medium shot of the boy in his cot
+    action: a thin red-haired boy of sixteen lies in a cot, grey with fever, a bandage stained dark brown across his belly
+    lighting: dim daylight
+    text:
+      - {type: narration, text: "On the fourth day a boy from the Southmarch levy died."}
+      - {type: narration, text: "He was called Hew. He was sixteen, a little older than I was,"}
+      - {type: narration, text: "with a drake burn right across his belly that had gone the colour of old meat.", at: [0.664, 0.894]}
+    props: [hospice_cot]
+  - id: p49
+    frame: full
+    location: hospice_ward
+    characters: [wren, hew]
+    pose: {wren: 'sitting on a stool beside the cot, listening', hew: 'lying in the cot, talking weakly, almost smiling'}
+    blocking: the boy in the cot on the left; the girl on a stool on the right, leaning toward him
+    shot: medium two-shot
+    action: the girl sits by the boy's cot and listens while he talks
+    lighting: dim daylight
+    text:
+      - {type: narration, text: "He wanted to talk about his mother's dog. I let him."}
+    props: [hospice_cot]
+  - id: p50
+    frame: full
+    location: hospice_ward
+    characters: [wren, hew]
+    pose: {wren: 'sitting close, holding his hand on the blanket, speaking softly', hew: 'lying turned toward her, holding her hand'}
+    blocking: the boy in the cot on the left, turned toward the girl; the girl on the right, leaning close; their hands joined on the grey blanket between them
+    shot: medium close two-shot
+    action: the girl holds the dying boy's hand on the blanket and speaks to him softly
+    lighting: dim daylight
+    text:
+      - {type: narration, text: "Then he wanted his mother, and I held his hand,"}
+      - {type: narration, text: "and told him she was coming, she was on the road, she'd be here by noon."}
+      - {type: narration, text: "I'd told men that before. It's the only thing you can tell them.", at: [0.316, 0.717]}
+    props: [hospice_cot]
+  - id: p51
+    frame: inset
+    location: hospice_ward
+    characters: [hew]
+    pose: {hew: 'lying with his head on the pillow, calm, believing'}
+    shot: close-up of the boy's face on the pillow
+    action: the boy's thin face on the pillow, calm now, believing
+    lighting: dim daylight
+    text:
+      - {type: narration, text: "He believed me. They always do, at the end. It's not that they're stupid. It's that they want to."}
+  - id: p52
+    frame: inset
+    gap: pause
+    location: hospice_ward
+    characters: [hew, wren]
+    pose: {hew: 'lying dead, eyes closed', wren: closing his eyes with two fingers; only her hand and sleeve in frame}
+    shot: close shot of the dead boy's face, a girl's hand gently closing his eyes
+    action: a girl's hand in a grey sleeve gently closes the dead boy's eyes
+    lighting: dim noon light
+    text:
+      - {type: narration, text: "He went a little after noon, with the dog's name the last thing he said."}
+  - id: p53
+    frame: full
+    location: hospice_ward
+    characters: [wren]
+    props: [name_slate, hospice_cot]
+    pose: {wren: writing on the slate with a stub of chalk}
+    shot: medium shot of the girl at the end of the row of cots
+    action: the girl chalks a name on the small slate hung at the end of the row of cots, under a column of other names
+    lighting: daylight
+    text:
+      - {type: narration, text: "I closed his eyes and wrote his name on the slate at the end of the row, the way Sister Agnet had shown me,"}
+      - {type: narration, text: "and took his blanket off, because blankets were short, and went on to the next cot."}
+  - id: p54
+    frame: full
+    location: hospice_ward
+    characters: [sister_agnet, wren, wounded_men]
+    props: [name_slate, hospice_cot]
+    facing: {wren: back}
+    pose: {sister_agnet: 'stopped at the slate, reading it', wren: 'bent over the next cot in the background, her back to us'}
+    blocking: the old Sister in the foreground on the left, stopped at the slate, reading the newest name; the girl small in the background on the right, her back turned, already working at the next cot
+    shot: medium shot of the Sister at the slate
+    action: the tall old Sister stops at the slate and reads the newest name; behind her the girl has gone on to the next cot
+    lighting: daylight
+    text:
+      - {type: narration, text: "Behind me I heard Sister Agnet stop at the slate and read the name. She didn't say anything."}
+  - id: p55
+    frame: full
+    scene_break: true
+    location: novice_tent
+    characters: [wren, novices]
+    pose: {wren: 'lying curled on her side on the cot, one hand pressed to her mouth', novices: asleep}
+    blocking: the girl's cot is the first cot on the right, nearest the door flap, near the camera; the girl curled on her side toward the camera, her head on a flat pillow in a coarse beige linen cover, stuffed with straw, smooth, no loose straw showing; the other girls dim shapes asleep beyond her
+    shot: medium shot across the dark tent
+    action: in the dark the girl lies curled on her side, one hand pressed to her mouth, a dark trickle of blood between her fingers
+    lighting: night, faint starlight through the canvas
+    text:
+      - {type: narration, text: "That night my mouth filled with blood again."}
+      - {type: narration, text: "It had been better for a week. Then, in the dark, lying on my side with the other girls breathing round me,"}
+      - {type: narration, text: "something in my chest opened the way it had on the road to Millbeck, and I tasted iron."}
+    props: [hospice_cot]
+  - id: p56
+    frame: inset
+    location: novice_tent
+    characters: [wren]
+    pose: {wren: 'face pressed into the pillow, swallowing, eyes squeezed shut'}
+    shot: close-up of the girl's face pressed into the straw pillow
+    action: the girl's face pressed into the linen-covered pillow, eyes squeezed shut, blood at the corner of her mouth
+    lighting: night, very dark
+    text:
+      - {type: narration, text: "I turned my face into the pillow so I wouldn't wake anybody, and swallowed, and swallowed, until it stopped."}
+    blocking: her face pressed into a flat pillow in a coarse beige linen cover, stuffed with straw, smooth, no loose straw showing
+  - id: p57
+    frame: inset
+    location: novice_tent
+    shot: close insert of a linen-covered pillow on a cot
+    action: 'a flat pillow in a smooth coarse beige linen cover lying on a cot, with one round blotchy brown stain on it about the size of a small child''s palm: an irregular blot, not a handprint, no fingers'
+    lighting: grey morning light through canvas
+    style_ref: panels/15-p36.png
+    text:
+      - {type: narration, text: "In the morning there was a brown stain on the pillow the size of a hand."}
+    props: [hospice_cot]
+  - id: p58
+    frame: full
+    location: novice_tent
+    characters: [sister_agnet, wren]
+    pose: {sister_agnet: 'bending over the cot, turning the pillow back over', wren: 'standing beside the cot, very still'}
+    blocking: the tall old Sister on the left bending over the cot, turning the pillow back; the girl on the right standing stiffly beside it
+    shot: medium two-shot
+    action: the old Sister bends and turns the pillow back over, showing the stain; the girl stands beside the cot without moving
+    lighting: grey morning light
+    text:
+      - {type: narration, text: "I turned it over. Sister Agnet came along the row checking the novices' cots for lice,"}
+      - {type: narration, text: "the way she did every morning, and turned it back."}
+    props: [hospice_cot]
+  - id: p59
+    frame: full
+    location: novice_tent
+    characters: [sister_agnet]
+    pose: {sister_agnet: 'straightening up, looking steadily at the girl, unreadable'}
+    shot: medium close-up of the old Sister, from the girl's eye level
+    action: the gaunt old Sister looks steadily at the girl, her tired face giving nothing away
+    lighting: grey morning light
+    text:
+      - {type: narration, text: "She looked at it for a long time. Then she looked at me."}
+      - {type: speech, speaker: sister_agnet, text: "Hm."}
+  - id: p60
+    frame: full
+    location: hospice_ward
+    characters: [sister_agnet, wren]
+    props: [syrup_cup]
+    pose: {sister_agnet: holding out a small pewter cup, wren: looking at the cup}
+    blocking: the old Sister on the left holding out a small pewter cup of thick brown syrup; the girl on the right, looking at it
+    shot: medium two-shot
+    action: the old Sister holds out a small dented pewter cup of thick brown syrup to the girl
+    lighting: daylight
+    text:
+      - {type: narration, text: "On the sixth day she came back with a cup of something brown and thick that smelled of horehound and turpentine."}
+      - {type: speech, speaker: sister_agnet, text: "For the lung fever."}
+  - id: p61
+    frame: full
+    location: hospice_ward
+    characters: [wren, sister_agnet]
+    props: [syrup_cup]
+    pose: {wren: looking up at her, sister_agnet: 'still holding out the cup, unmoved'}
+    blocking: the girl on the right, looking up; the old Sister on the left, still holding out the cup
+    shot: medium two-shot from the other side
+    action: the girl protests; the old Sister keeps holding out the cup
+    lighting: daylight
+    text:
+      - {type: speech, speaker: wren, text: "I haven't got a lung fever, Sister.", at: [0.712, 0.096], to: [0.78, 0.364]}
+      - {type: speech, speaker: sister_agnet, text: "Twice a day. Morning and night. Till the cup's gone."}
+  - id: p62
+    frame: inset
+    location: hospice_ward
+    characters: [wren]
+    props: [syrup_cup]
+    pose: {wren: 'drinking from the cup, grimacing'}
+    shot: close-up of the girl drinking
+    action: the girl drinks from the pewter cup with a grimace of disgust
+    lighting: daylight
+    text:
+      - {type: narration, text: "It was the vilest thing I've ever drunk in either life, and it did nothing at all for what was wrong with me."}
+  - id: p63
+    frame: full
+    location: hospice_ward
+    characters: [sister_agnet, wren, wounded_men]
+    props: [syrup_cup, hospice_cot]
+    facing: {sister_agnet: back}
+    pose: {sister_agnet: 'walking away down the aisle, seen from behind', wren: 'standing holding the empty cup, watching her go'}
+    blocking: the girl in the foreground on the right holding the cup; the tall old Sister walking away from the camera down the aisle between the cots
+    shot: medium-wide shot down the aisle
+    action: the tall old Sister walks away down the ward; the girl stands holding the cup and watches her go
+    lighting: daylight
+    text:
+      - {type: narration, text: "I drank it twice a day till the cup was gone, and she watched me drink it, and she never asked me one question."}
+      - {type: narration, text: "I liked her more than anybody in the place.", at: [0.676, 0.862]}
+  - id: p64
+    frame: full
+    scene_break: true
+    location: hospice
+    characters: [brother_odo, odo_mule]
+    pose: {brother_odo: standing at the barn doors holding the mule's lead rope, odo_mule: standing patiently}
+    blocking: the round little monk at the painted barn doors on the left; his mule beside him on the right
+    shot: medium-wide shot of the barn doors in the sun
+    action: a small round monk in a brown habit stands at the barn doors in the bright sun with a shaggy mule on a lead rope
+    lighting: bright midday sun
+    text:
+      - {type: narration, text: "On the eleventh day a monk came to the barn door with a mule."}
+  - id: p65
+    frame: full
+    location: hospice_ward
+    characters: [wren]
+    props: [wash_basin]
+    pose: {wren: 'standing behind a canvas curtain holding a basin, her head turned sharply toward the voice'}
+    shot: medium shot of the girl behind the canvas curtain at the far end of the ward
+    action: behind a grey canvas curtain the girl stands with a basin in her hands and turns her head sharply, listening
+    lighting: dim light filtering through the canvas
+    text:
+      - {type: narration, text: "I was at the far end of the long ward, behind the canvas curtain where we washed the dead, with a basin in my hands."}
+      - {type: narration, text: "I heard him before I saw him. A soft voice, a little hoarse, apologising to somebody for being in the way."}
+      - {type: narration, text: "I knew it. I'd have known it anywhere."}
+  - id: p66
+    frame: full
+    location: hospice
+    characters: [brother_odo, sister_agnet, odo_mule]
+    pose: {brother_odo: 'standing humbly in the doorway, the mule''s lead rope wrapped twice round his fist', sister_agnet: standing facing him with her arms folded, odo_mule: standing behind him}
+    blocking: the monk on the left in the doorway, the mule behind him; the tall old Sister on the right facing him
+    shot: medium two-shot in the doorway
+    action: the little round monk stands in the doorway with the mule's rope wrapped round his fist and asks the tall old Sister humbly for supplies
+    lighting: bright sun outside, shade inside
+    text:
+      - {type: narration, text: "He was a small round man with a soft brown beard and a bald head that went pink in the sun."}
+      - {type: speech, speaker: sister_agnet, text: "For whom, Brother?", at: [0.516, 0.435], to: [0.621, 0.276]}
+  - id: p67
+    frame: full
+    location: hospice
+    characters: [brother_odo]
+    pose: {brother_odo: 'smiling apologetically, speaking'}
+    shot: medium close-up of the monk
+    action: the round pink monk smiles apologetically as he talks
+    lighting: bright sun
+    text:
+      - {type: speech, speaker: brother_odo, text: "The Iron Company, Sister. We're camped at Fallow Mill, two hours up the beck.", at: [0.304, 0.499], to: [0.442, 0.284]}
+      - {type: speech, speaker: brother_odo, text: "We've three men burned and one bitten, and the captain won't send them down here. He says you'd keep them.", at: [0.697, 0.747], to: [0.442, 0.284]}
+      - {type: speech, speaker: offpanel, text: "He's right."}
+  - id: p68
+    frame: full
+    location: hospice_ward
+    characters: [wren, brother_odo]
+    props: [wash_basin]
+    facing: {wren: back}
+    pose: {wren: 'standing behind the curtain''s edge with the basin, seen from behind, looking through the gap', brother_odo: small and far off in the bright doorway}
+    blocking: the girl's back and shoulder in the foreground on the left, at the edge of the canvas curtain; far off down the length of the ward, small in the bright open doorway, the monk
+    shot: over-the-shoulder shot from behind the girl, past the curtain's edge, down the length of the ward
+    action: from behind the curtain the girl watches the small round monk far off in the bright doorway
+    lighting: the doorway blazing with sun at the end of the dim ward
+    text:
+      - {type: narration, text: "I stood behind the curtain with the basin."}
+      - {type: narration, text: "Brother Odo. The last time I'd seen him he'd been on his knees on the slope at the Throat,"}
+      - {type: narration, text: "praying over every one of our dead in turn,", at: [0.706, 0.812]}
+      - {type: narration, text: "because there was nobody left to do it but him, and nobody left at all to do it for him.", at: [0.636, 0.919]}
+  - id: p69
+    frame: inset
+    location: hospice
+    characters: [brother_odo]
+    pose: {brother_odo: 'bowing his head in thanks, smiling'}
+    shot: close-up of the monk, smiling
+    action: the monk ducks his pink bald head in thanks, his patched elbow showing pale blue stitches
+    lighting: bright sun
+    text:
+      - {type: narration, text: "He'd been grey then, and thin. He wasn't now. He was round and pink and thirty-five,"}
+      - {type: narration, text: "and somebody had mended his habit, badly, with the wrong colour thread."}
+  - id: p70
+    frame: wide
+    location: hospice
+    characters: [brother_odo, odo_mule]
+    props: [lint_and_oil]
+    facing: {brother_odo: back}
+    pose: {brother_odo: 'walking away leading the mule, a roll of lint under his arm', odo_mule: walking}
+    shot: wide shot of the monk walking away up a path beside a stream
+    action: the little monk leads his mule away up the path beside the stream toward the hills, a roll of lint under his arm
+    lighting: bright afternoon sun
+    text:
+      - {type: narration, text: "I didn't move the curtain. I didn't let my face do anything.", wrap: 0.41}
+      - {type: narration, text: "I listened to him thank Sister Agnet three times for a roll of lint and a jar of oil,", wrap: 0.295, at: [0.192, 0.56]}
+      - {type: narration, text: "and lead his mule away up the beck.", at: [0.364, 1.057]}
+      - {type: narration, text: "Fallow Mill. Two hours.", at: [0.258, 1.238]}
+  - id: p71
+    frame: full
+    scene_break: true
+    location: novice_tent
+    characters: [wren, novices]
+    pose: {wren: 'lying on her back on the cot, eyes shut, listening', novices: asleep}
+    shot: medium shot of the girl on her cot in the dark
+    action: the girl lies on her back on her cot with her eyes shut, perfectly still, listening; the others sleep
+    lighting: night, almost black
+    text:
+      - {type: narration, text: "I didn't sleep much at Brindle. I didn't need to; I hadn't needed much since the first drake."}
+      - {type: narration, text: "I lay on my cot at night with my eyes shut and listened,"}
+      - {type: narration, text: "because I could hear the whole hospice from that tent if I wanted to."}
+    blocking: 'the girl''s cot is the first cot on the right, nearest the door flap, in the right foreground nearest the camera; the camera stands at the door flap looking down the tent; each cot is full length, about two metres long: every sleeping girl lies on her cot whole, her head on the flat pillow at the wall end and her feet under the blanket well short of the aisle end, nobody cut off at the knees; each pillow a flat pillow in a coarse beige linen cover, stuffed with straw, smooth, no loose straw showing'
+    props: [hospice_cot]
+  - id: p72
+    frame: bleed
+    location: hospice
+    shot: high wide shot over the whole hospice at night
+    action: 'the whole hospice at night from above: the rows of dark tents, the long barn, the horse lines, the stream glinting past the willows'
+    lighting: night, no moon, faint starlight, one or two lamps
+    style_ref: panels/15-p05.png
+    text:
+      - {type: narration, text: "The men in the rows, and the Sisters' feet, and the horses in the lines, and the stream."}
+  - id: p73
+    frame: inset
+    location: novice_tent
+    characters: [wren]
+    pose: {wren: eyes snapping open in the dark}
+    shot: extreme close-up of the girl's eyes opening in the dark
+    action: the girl's eyes open in the dark, alert
+    lighting: almost black, a glint in her eyes
+    text:
+      - {type: narration, text: "On the sixteenth night I heard keys."}
+      - {type: narration, text: "Not a Sister's keys. Mother Hild's. There's only one ring that heavy.", pos: below}
+  - id: p74
+    frame: full
+    location: barn_back
+    characters: [wren]
+    pose: {wren: 'creeping along the foot of the wall in her stockings, one hand on the stones'}
+    blocking: the girl in the near foreground on the left, creeping along the foot of the barn wall past the midden
+    shot: medium-wide shot along the back wall of the barn in the dark
+    action: the girl creeps barefoot in her stockings along the foot of the long stone back wall of the barn, past a midden, in near-total darkness
+    lighting: night, no moon, everything in deep blue-black shadow
+    text:
+      - {type: narration, text: "I got up and went out in my stockings."}
+      - {type: narration, text: "There was no moon. That didn't matter to me; it hadn't for years."}
+  - id: p75
+    frame: bleed
+    location: barn_back
+    characters: [wren, mother_hild, red_lantern_man]
+    props: [hospice_lamp]
+    facing: {wren: back}
+    pose: {wren: 'pressed against the corner of the barn, peering round it, seen from behind', mother_hild: standing in the narrow gap of the half-open back door, red_lantern_man: standing on the path by the stream}
+    blocking: the girl's back and shoulder in the foreground on the left, pressed against the corner of the barn; further along the wall a small back door open a hand's width, a shaded lantern glowing just inside it, the big abbess standing in it; in front of the door, on the path between the wall and the stream, a lean hooded man
+    shot: wide shot from behind the girl at the corner, along the back wall
+    action: from the corner the girl watches a small back door standing a little open with a shaded lantern inside; the abbess stands in it, and a hooded man waits on the path by the stream
+    lighting: night, one thin slice of shaded lamplight from the door, the rest blue-black
+    text:
+      - {type: narration, text: "The back door was open a hand's width, with a shaded lamp just inside it. Mother Hild stood in it."}
+      - {type: narration, text: "In front of her, on the path by the water, was a man."}
+  - id: p76
+    frame: full
+    location: barn_back
+    characters: [red_lantern_man]
+    pose: {red_lantern_man: 'standing by the stream, holding an open satchel at his hip'}
+    shot: medium shot of the hooded man in the slice of lamplight
+    action: a lean man in a buff leather coat with his hood up stands in the thin lamplight by the stream, holding open a satchel at his hip
+    lighting: a thin slice of warm lamplight across him, blue darkness behind
+    text:
+      - {type: narration, text: "He was lean, in a buff coat like a sellsword's, with a hood up. He had a satchel open on his hip."}
+  - id: p77
+    frame: inset
+    location: barn_back
+    characters: [red_lantern_man]
+    pose: {red_lantern_man: standing still; only his upper arm and shoulder in frame}
+    shot: close insert of the man's upper right sleeve
+    action: a patch of red cloth cut in the shape of a lantern sewn on the sleeve of a buff leather coat
+    lighting: lamplight
+    text:
+      - {type: narration, text: "On his right sleeve, sewn on, was a patch of red cloth in the shape of a lantern."}
+  - id: p78
+    frame: full
+    location: barn_back
+    characters: [mother_hild, red_lantern_man]
+    props: [dawnmilk_jar, elixir_flask]
+    pose: {mother_hild: 'in the doorway, handing out a white jar', red_lantern_man: taking it and putting it in his satchel}
+    blocking: the abbess on the left in the narrow doorway, handing a white jar out of the dark; the hooded man on the right taking it, his satchel open; two more white jars and blue flasks already in the satchel
+    shot: medium two-shot from the side
+    action: the abbess hands white jars out of the dark doorway one at a time and the man puts them in his satchel
+    lighting: the shaded lamplight from the door
+    text:
+      - {type: narration, text: "Mother Hild handed him things out of the dark one at a time, and he put them in the satchel."}
+      - {type: narration, text: "White jars. Six. Then small blue flasks, four."}
+  - id: p79
+    frame: inset
+    location: barn_back
+    characters: [mother_hild]
+    props: [silver_coins]
+    pose: {mother_hild: holding out her open palm with coins in it; her face out of frame}
+    shot: close insert of silver coins in a woman's big palm in lamplight
+    action: worn silver coins lie in a big open palm in the lamplight
+    lighting: warm lamplight
+    text:
+      - {type: narration, text: "He counted silver into her hand. She counted it again, by the lamp, coin by coin."}
+      - {type: speech, speaker: offpanel, text: "You're short."}
+  - id: p80
+    frame: full
+    location: barn_back
+    characters: [red_lantern_man]
+    pose: {red_lantern_man: 'laughing, flicking one more coin to her'}
+    shot: medium close-up of the hooded man, laughing
+    action: the hooded man laughs and holds out one more silver coin
+    lighting: lamplight across his face
+    text:
+      - {type: narration, text: "He laughed, and found one more coin, and gave it to her."}
+      - {type: speech, speaker: red_lantern_man, text: "Next month. The same. More of the white, if you have it. There's a lot of call for the white."}
+      - {type: speech, speaker: offpanel, text: "There's a lot of call for everything. There's a war."}
+  - id: p81
+    frame: wide
+    gap: pause
+    location: barn_back
+    characters: [red_lantern_man]
+    facing: {red_lantern_man: back}
+    pose: {red_lantern_man: 'walking away along the stream, almost swallowed by the dark'}
+    shot: wide shot along the stream path
+    action: the hooded man walks off along the stream path and fades into the darkness
+    lighting: night, no moon
+    text:
+      - {type: narration, text: "He went off along the stream, and the dark took him."}
+  - id: p82
+    frame: full
+    location: hospice
+    characters: [mother_hild, wren]
+    props: [hospice_lamp, hild_keys]
+    pose: {mother_hild: 'stepping out of the barn door and stopping dead, the shaded lantern in her hand', wren: standing waiting by the big door}
+    blocking: the big abbess stepping out of the barn doorway on the left with the shaded lantern, stopped dead; the small girl in her habit standing waiting on the right by the door
+    shot: medium two-shot at the barn doors at night
+    action: 'the abbess steps out of the barn with a shaded lantern and stops dead: the girl is standing by the door, waiting for her'
+    lighting: night, the narrow glow of the shaded lantern
+    text:
+      - {type: narration, text: "I went round the outside of the barn and was standing by the big front door when she came out of it,"}
+      - {type: narration, text: "with the lamp shaded in her hand and the money in her sleeve."}
+      - {type: narration, text: "She stopped. She didn't jump. I'll give her that."}
+      - {type: speech, speaker: mother_hild, text: "You should be asleep, child."}
+  - id: p83
+    frame: full
+    location: hospice
+    characters: [wren]
+    pose: {wren: 'standing very straight, looking up at her, calm'}
+    shot: medium close-up of the girl, from the abbess's height
+    action: the small girl in grey looks up, calm and level
+    lighting: the shaded lantern's glow from below
+    text:
+      - {type: speech, speaker: wren, text: "Six white. Four blue. Eleven silver, counting the one he tried to keep.", at: [0.315, 0.695], to: [0.5, 0.469]}
+      - {type: speech, speaker: wren, text: "He had a red lantern on his sleeve. I'd know it again.", at: [0.686, 0.908], to: [0.5, 0.469]}
+  - id: p84
+    frame: full
+    location: hospice
+    characters: [mother_hild]
+    props: [hospice_lamp]
+    pose: {mother_hild: 'looking down at her, speaking softly and kindly'}
+    shot: medium close-up of the abbess, from a little below
+    action: the abbess looks down at the girl and speaks softly, kindly
+    lighting: the lantern glow from below on her heavy face
+    text:
+      - {type: speech, speaker: mother_hild, text: "I don't know what you think you saw, but you're tired, and you're new, and you're mistaken.", at: [0.704, 0.4], to: [0.517, 0.209]}
+      - {type: speech, speaker: mother_hild, text: "It happens. The first weeks on the wards, the girls see all sorts of things.", at: [0.308, 0.656], to: [0.517, 0.209]}
+  - id: p85
+    frame: full
+    location: hospice
+    characters: [wren, mother_hild]
+    pose: {wren: 'standing her ground, speaking evenly', mother_hild: standing very still}
+    blocking: the girl small on the left, looking up; the abbess big on the right, looking down
+    shot: medium two-shot from the side
+    action: the small girl speaks evenly up at the big abbess, who stands very still
+    lighting: lantern glow
+    text:
+      - {type: speech, speaker: wren, text: "Sir Halden is going to visit me, when the war allows. He's a knight of the King's household. I write to him every week.", at: [0.709, 0.461], to: [0.294, 0.277]}
+      - {type: narration, text: "I hadn't, yet.", at: [0.714, 0.631]}
+      - {type: speech, speaker: wren, text: "I'd hate to have nothing better to tell him than this.", at: [0.357, 0.723], to: [0.302, 0.455]}
+  - id: p86
+    frame: full
+    location: hospice
+    characters: [mother_hild]
+    pose: {mother_hild: 'very still, thinking fast behind a calm face'}
+    shot: close-up of the abbess's face, thinking
+    action: the abbess's heavy, handsome face goes perfectly still while she thinks
+    lighting: lantern glow from below
+    text:
+      - {type: narration, text: "A novice's word against an abbess's was nothing. A baron's daughter's was a little more.", at: [0.327, 0.621]}
+      - {type: narration, text: "A baron's daughter betrothed to a knight of the King's household: that was an inspection. That was somebody from the cathedral counting the shelves.", at: [0.657, 0.789]}
+      - {type: speech, speaker: mother_hild, text: "What do you want?"}
+  - id: p87
+    frame: full
+    location: hospice
+    characters: [wren, mother_hild]
+    pose: {wren: speaking quietly, mother_hild: 'listening, her face unreadable'}
+    blocking: the girl on the left; the abbess on the right
+    shot: medium two-shot
+    action: the girl lays out her terms quietly; the abbess listens
+    lighting: lantern glow
+    text:
+      - {type: speech, speaker: wren, text: "Very little, Mother.", at: [0.3, 0.399], to: [0.246, 0.305]}
+      - {type: speech, speaker: mother_hild, text: "They all say that."}
+      - {type: speech, speaker: wren, text: "My duty rolls. Every week, signed, saying I was on the wards. If anybody asks where I am,", at: [0.277, 0.669], to: [0.246, 0.305]}
+      - {type: speech, speaker: wren, text: "I'm at the outlying stations, or I'm at prayer, or I've just gone out.", at: [0.705, 0.885], to: [0.246, 0.305]}
+  - id: p88
+    frame: inset
+    location: hospice
+    characters: [wren]
+    pose: {wren: 'speaking, thinking of one more thing'}
+    shot: close-up of the girl
+    action: the girl goes on, level and quiet
+    lighting: lantern glow
+    text:
+      - {type: speech, speaker: wren, text: "My letters from home kept for me, and mine sent on by the Church post, under your seal.", at: [-0.075, 0.751], to: [0.477, 0.401]}
+      - {type: speech, speaker: wren, text: "And the grey. I'll want him, when I want him.", to: [0.509, 0.581], pos: below}
+  - id: p89
+    frame: full
+    location: hospice
+    characters: [mother_hild]
+    pose: {mother_hild: smiling an almost fond smile}
+    shot: close-up of the abbess's face, her expression softening
+    action: something changes in the abbess's face; she smiles a different smile, almost fond
+    lighting: lantern glow
+    text:
+      - {type: narration, text: "Then something in her face changed, very slightly, and I saw what she'd decided I was."}
+      - {type: speech, speaker: mother_hild, text: "Who is he?"}
+      - {type: narration, text: "I didn't answer."}
+  - id: p90
+    frame: full
+    location: hospice
+    characters: [mother_hild, wren]
+    pose: {mother_hild: 'shaking her head with pity, smiling', wren: 'standing silent, face blank'}
+    blocking: the abbess on the right shaking her head over the girl; the girl on the left, silent
+    shot: medium two-shot
+    action: the abbess shakes her head over the girl with a pitying smile; the girl says nothing
+    lighting: lantern glow
+    text:
+      - {type: speech, speaker: mother_hild, text: "An officer. Or a knight's squire. They're always squires.", to: [0.577, 0.133]}
+      - {type: speech, speaker: mother_hild, text: "Some boy with a moustache who came through the Hall of the Dawn in Solmere and danced with you twice.", at: [0.692, 0.546], to: [0.646, 0.229]}
+      - {type: speech, speaker: mother_hild, text: "You poor child. And betrothed to Sir Halden Brask.", at: [0.42, 0.851], to: [0.548, 0.403]}
+  - id: p91
+    frame: inset
+    location: hospice
+    characters: [wren]
+    pose: {wren: 'letting it pass, face still'}
+    shot: close-up of the girl's still face
+    action: the girl's face stays perfectly still
+    lighting: lantern glow
+    text:
+      - {type: narration, text: "I let her think it. It was a better story than anything I could have told her."}
+      - {type: speech, speaker: wren, text: "One more thing.", at: [1.114, 0.481], to: [0.434, 0.623]}
+      - {type: speech, speaker: offpanel, text: "There's always one more thing.", at: [1.071, 0.744]}
+  - id: p92
+    frame: full
+    location: hospice
+    characters: [wren]
+    pose: {wren: 'looking straight up at her, firm'}
+    shot: medium close-up of the girl, low angle
+    action: the girl looks straight up at the abbess, firm
+    lighting: lantern glow
+    text:
+      - {type: speech, speaker: wren, text: "The wards have what they need first. Every night.", at: [0.754, 0.505], to: [0.487, 0.366]}
+      - {type: speech, speaker: wren, text: "Whatever the men in the rows need, out of that room, before anything goes out of the back door. I'll count it."}
+  - id: p93
+    frame: full
+    location: hospice
+    characters: [mother_hild, wren]
+    pose: {mother_hild: laughing quietly, wren: standing level}
+    blocking: the abbess on the right laughing quietly; the girl on the left
+    shot: medium two-shot
+    action: the abbess laughs quietly; the girl doesn't
+    lighting: lantern glow
+    text:
+      - {type: speech, speaker: mother_hild, text: "You'll count it?", at: [0.779, 0.033], to: [0.747, 0.099]}
+      - {type: speech, speaker: wren, text: "I'm good at counting, Mother.", at: [0.361, 0.127], to: [0.329, 0.232]}
+  - id: p94
+    frame: wide
+    location: hospice
+    characters: [mother_hild, wren]
+    props: [hospice_lamp]
+    facing: {mother_hild: back}
+    pose: {mother_hild: walking away between the dark tents with the lantern, wren: standing by the barn door}
+    blocking: the girl small in the foreground on the left by the barn door; the abbess walking away from the camera between the dark tents with the shaded lantern
+    shot: wide shot from the barn doors across the dark rows of tents
+    action: the abbess walks away between the dark tents to her own tent with the lantern; the girl stays by the barn door
+    lighting: night, the small glow of the lantern going away
+    text:
+      - {type: narration, text: "She looked at me a while longer. Then she nodded, once,", at: [0.572, 0.04]}
+      - {type: narration, text: "and went past me to her own tent with the lamp, and the keys, and eleven silver in her sleeve.", at: [0.359, 0.571]}
+  - id: p95
+    frame: full
+    location: hospice
+    characters: [wren]
+    pose: {wren: 'standing alone by the dark barn door, arms at her sides'}
+    shot: medium-wide shot of the girl alone by the barn door in the dark
+    action: the girl stands alone in the dark by the big painted barn door
+    lighting: night, no moon, faint starlight
+    text:
+      - {type: narration, text: "I stood by the barn door for a long time after she'd gone."}
+      - {type: narration, text: "A spoonful in a cup, and a Cored man can't lift his own sword, and a Tempered one can't lift his arms."}
+      - {type: narration, text: "You can do anything you like to a man who's had the white, and he'll lie there and watch you do it."}
+      - {type: narration, text: "I knew that better than anybody alive."}
+  - id: p96
+    frame: inset
+    location: hospice
+    characters: [wren]
+    pose: {wren: 'face hard and still, eyes on the dark'}
+    shot: close-up of the girl's face in the dark
+    action: the girl's face in the dark, hard and still
+    lighting: faint starlight
+    text:
+      - {type: narration, text: "I'd caught her in the act. That was the one rule I had left:", at: [-0.077, 0.084]}
+      - {type: narration, text: "nobody paid for anything until I'd seen them do it with my own eyes,", at: [-0.239, 0.38], wrap: 0.393}
+      - {type: narration, text: "so I'd never have to wonder whether they deserved it.", at: [-0.221, 0.732], wrap: 0.356}
+      - {type: narration, text: "And I'd let her go. I'd bought her."}
+  - id: p97
+    frame: bleed
+    location: hospice
+    shot: wide shot of the hospice in the first grey light
+    action: the rows of tents and the long barn in the first grey light, mist lying along the stream
+    lighting: cold grey light before dawn
+    style_ref: panels/15-p04.png
+    text:
+      - {type: narration, text: "It was the first thing like that I ever chose to keep. It wasn't the last."}

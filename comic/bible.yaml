@@ -72,6 +72,15 @@ characters:
       front: plain breastplate, no crest, no emblem; a long scorched gouge across its left side
       back: plain tattered charcoal-grey cloak over the back, no emblem
   rook:
+    # DRAGON-TOUCHED EYES (Bennet approved the test rook-eyes-c, 2026-11-17). Use this exact wording for
+    # Rook and every dragon-touched child (the ridge babies, Voss's mine children), so they read as one kind:
+    #   "striking pale eyes the colour of new ice: the irises almost white with a faint cold blue tint, the
+    #    palest thing in her face, each iris ringed by a thin dark grey line at its edge, a sharp round black
+    #    pupil and a clear bright catchlight in each eye, so she plainly sees: not blind, not clouded, not glowing"
+    # Never a grey pupil (reads blind) and never a glow (light in the eyes means power: mana-visuals.md).
+    # Wren's eyes are the opposite: mid-toned sage green (state.yaml from 18/p01). Not yet in the identity
+    # lines below or in Rook's ledger looks, to keep the drawn sheets' look hashes: put it in at Rook's
+    # next new look (a state.yaml rook.identity override), and in any new dragon-touched character.
     details:   # crops of approved art
       - image: refsheets/details/rook-scar-11p21.png   # 11-p21, Bennet's pick 2026-11-11 (fresh at 4; later the thin white scar)
         note: "scar through her right eyebrow: its exact place, length and angle, a short diagonal cut through the outer half of the right eyebrow, slanting down toward the eye (here at four a half-healed cut with a dark scab; draw only its place, length and angle from this crop, and its state from the description: a thin pink line once closed, a thin white line when she is grown)"
@@ -209,7 +218,10 @@ characters:
   wren:
     aka: [little girl, younger sister, small girl]   # names the blocking may use (autoplace matches tails to faces by them)
     # The lead from Part 3 on: Cassian reborn. Cute and delicate on the outside; the only thing
-    # that gives her away is the look in her eyes. All details derived (rule 11) -- override freely.
+    # that gives her away is the look in her eyes.
+    # EYES: from 18/p01 the ledger overrides identity with "mid-toned sage green ... clearly green and never pale,
+    # silvery or icy" (approved test wren-eyes-a, 2026-11-17), so she never reads as dragon-touched. Keep that
+    # wording in every later wren.identity override. All details derived (rule 11) -- override freely.
     # Her AGE is not in identity: set it through the ledger (wren.age: "6 years old"), so each
     # age gets its own sheet version while the face stays the same person.
     family: ashgrove
@@ -805,7 +817,7 @@ characters:
     aka: [novices, girls, the other girls]
     sheet: false
     heritage: northern European-looking, sunburned country faces
-    identity: five farm girls from 15 to 18, sturdy and plain, round sunburned faces, rough hands
+    identity: "five farm girls from 15 to 18, sturdy and plain, rough hands, each with a different face: a plump girl with a round red face and a snub nose; a tall bony girl with a long face and big teeth; a freckled girl with sandy brows and pale-blue eyes; a broad-faced girl with heavy dark brows and brown eyes; a small girl with a sharp chin and a gap in her front teeth; none has Wren's grey-green eyes, mole or dark fringe"   # derived; varied 2026-11-16 (16/p19 drew five Wrens)
     outfit:
       base: "a Dawn Sisters' novice's habit: an ankle-length loose gown of undyed mid-grey wool with long plain sleeves, a grey cord belt, a close white linen coif covering all the hair and the ears, tied under the chin; no veil; plain black shoes"
       back: plain backs of the grey habits, the white coifs hanging to the shoulders
@@ -822,6 +834,104 @@ characters:
     creature: true
     sheet: false
     identity: "Brother Odo's mule: a small, shaggy, patient brown mule with a pale nose and long ears, a plain rope halter and a lead rope, two empty canvas panniers"
+  # ── ch 17 (Ash): the Iron Company in full ──
+  old_tam:   # derived (ch 17): prose gives short, thick, bow-legged, white stubble, very blue eyes, a walnut face
+    aka: [Tam, cook, old man]
+    heritage: northern European-looking, skin weathered brown and deeply wrinkled
+    identity: "Old Tam, the Iron Company's cook: man, about 62, short (160 cm), thick-set and bow-legged, a barrel chest and a round belly, a brown, deeply wrinkled face like a walnut, a big flattened nose, white stubble on his cheeks and chin, very bright blue eyes in deep creases, two front teeth missing"
+    hair: "a shapeless old knitted brown wool cap pulled down to his ears, tufts of white hair sticking out from under it"
+    outfit:
+      base: "a faded oxblood-red wool tunic with the sleeves rolled to the elbows, a long stained leather cook's apron over it, brown wool trousers tucked into old cracked boots, a knife in a sheath on his belt"
+      back: plain back of the oxblood-red tunic, the apron strings tied behind
+  bram_hessel:   # derived (ch 17): "the same hair, the same coats, the same gap"
+    aka: [Bram, twin, Hessel twin, crossbowman]
+    heritage: northern European-looking, fair skin, freckled across the nose
+    identity: "Bram Hessel, a crossbowman, one of a pair of identical twins: young man, about 20, of slight height (165 cm), lean and wiry, a narrow clever fox-like face, clean-shaven, quick hazel eyes, a sharp nose, a wide grin with a gap where the upper left eye-tooth should be"
+    hair: straw-blond hair cut short all over, the same length on both brothers
+    outfit:
+      base: "a faded mustard-yellow quilted jack to mid-thigh, buttoned up the front, a brown leather belt with a crossbowman's iron belt-hook at the front and a quiver of short bolts on the right hip, brown wool breeches, scuffed brown knee boots; no helmet"
+      back: plain back of the faded mustard-yellow quilted jack, the quiver of bolts on the right hip
+  corin_hessel:   # derived (ch 17): Bram's identical twin; draws from Bram's sheet
+    aka: [Corin, twin, Hessel twin]
+    sheet_as: bram_hessel
+    heritage: northern European-looking, fair skin, freckled across the nose
+    identity: "Corin Hessel, a crossbowman, one of a pair of identical twins: young man, about 20, of slight height (165 cm), lean and wiry, a narrow clever fox-like face, clean-shaven, quick hazel eyes, a sharp nose, a wide grin with a gap where the upper left eye-tooth should be"
+    hair: straw-blond hair cut short all over, the same length on both brothers
+    outfit:
+      base: "a faded mustard-yellow quilted jack to mid-thigh, buttoned up the front, a brown leather belt with a crossbowman's iron belt-hook at the front and a quiver of short bolts on the right hip, brown wool breeches, scuffed brown knee boots; no helmet"
+      back: plain back of the faded mustard-yellow quilted jack, the quiver of bolts on the right hip
+  carters:
+    aka: [carters, drivers]
+    sheet: false
+    heritage: northern European-looking, weathered country faces
+    identity: farm men hired to drive the army's forage carts, of every age, tired and wary
+    outfit:
+      base: plain undyed linen smocks and brown wool breeches, felt hats and caps, old boots
+      back: plain backs of their smocks
+  forage_horses:
+    aka: [cart horses, team, horses]
+    creature: true
+    sheet: false
+    identity: "heavy brown and bay draught horses in plain black working harness and collars, in pairs between the shafts of the forage carts"
+  # ── ch 18 (The Ford) ──
+  wethers_captain:   # derived (ch 18): the Black Wethers' captain; prose gives only "drew his sword and walked into the river"
+    aka: [Wethers' captain, captain of the Wethers, their captain]
+    heritage: northern European-looking, skin weathered brown by sheep-country sun and wind
+    identity: "the captain of the Black Wethers: man, about 55, lean and long-boned, of middle height (175 cm), a long, gaunt, deeply lined shepherd's face, hollow cheeks, a thin hooked nose, a short square-cut iron-grey beard, pale grey eyes under heavy grey brows, a calm, tired, steady look"
+    hair: "iron-grey hair cut short, under an open-faced round steel helmet with a mail curtain at the back of the neck"
+    outfit:
+      base: "a long coat of black-dyed sheepskin worn fleece side in, the leather side out, belted over a rusty mail shirt, a black wool scarf, grey wool breeches, high black boots, a plain broadsword with a worn black leather grip"
+      back: "the plain back of the long black sheepskin coat"
+  black_wethers:
+    aka: [Wethers, the Black Wethers, Southmarch company]
+    sheet: false
+    heritage: northern European-looking, weathered country faces
+    identity: "the Black Wethers, a small free company out of the Southmarch sheep country: hard, lean shepherd-soldiers of every age"
+    outfit:
+      base: "short coats of black-dyed sheepskin over rusty mail shirts, round steel caps, grey breeches and boots, long spears, a few round wooden shields painted black with a white ram's head"
+      back: plain backs of the black sheepskin coats
+  halden_knights:
+    aka: [knights, Halden's knights, the white line, vanguard]
+    sheet: false
+    heritage: northern European-looking
+    identity: "Sir Halden's knights of the King's vanguard: big armoured men on tall warhorses"
+    outfit:
+      base: "polished steel plate armour, long white surcoats with a gold sunburst on the chest, closed steel helms with visors (on their saddle bows when bareheaded), lances upright with small white pennons, white-and-gold horse cloths"
+      back: plain white backs of the surcoats
+  radiants:
+    aka: [Radiants, the Church's men, Church soldiers]
+    sheet: false
+    heritage: northern European-looking
+    identity: "a dozen warrior-priests of the Church of the Dawn, men of Radiant strength: grave, still, clean-shaven men who sit apart from everyone"
+    outfit:
+      base: "white plate armour with gold edging under long white robes split for riding, a gold eight-spoked sun wheel on the chest, white cloaks, bareheaded, white horses with gold-fringed horse cloths; a faint warm white-gold light at the edges of their bodies, like a lamp behind a curtain"
+      back: plain white backs of the cloaks
+  halden_horse:
+    aka: [tall bay, warhorse, Halden's horse]
+    creature: true
+    sheet: false
+    identity: "a tall, heavy bay warhorse, a deep red-brown coat with black mane and tail, four white socks, a white-and-gold horse cloth with a gold sunburst, a white leather bridle with gold fittings"
+  company_mare:
+    aka: [bay mare, the bay, mare]
+    creature: true
+    sheet: false
+    identity: "a plain hardy dark-bay mare from a sellsword company's string, about 15 hands, a dull dark-brown coat, black mane and tail, no white markings at all, a plain scuffed brown saddle and bridle"
+  quartermaster:   # derived (ch 18): "a fat man in very good boots"
+    aka: [the Crown's quartermaster, fat man]
+    heritage: northern European-looking, pale skin flushed pink
+    identity: "the Crown's quartermaster: man, about 50, short and very fat, a soft round pink face with three chins, small shrewd pale-blue eyes, a little pursed mouth, a thin waxed brown moustache, clean pudgy hands with two gold rings"
+    hair: "thin brown hair oiled flat across a balding crown"
+    outfit:
+      base: "a long coat of good dark-blue wool trimmed with grey fur, a crimson-and-gold Crown badge on a chain round his neck, a white linen stock, and very good tall boots of glossy black leather, polished bright"
+      back: plain back of the long dark-blue fur-trimmed coat
+  grain_merchant:
+    aka: [merchant]
+    sheet: false
+    heritage: northern European-looking
+    identity: "a grain merchant from Brindle: man, about 40, thin and smiling, a narrow ingratiating face"
+    outfit:
+      base: "a sober brown wool coat with good silver buttons, a brown felt hat held to his chest as he bows"
+      back: plain back of the brown coat
 powers:
   human:
     look: pale, cool white light like moonlight on steel, with small white sparks
@@ -1162,6 +1272,16 @@ props:
       keys of different sizes, black with age and worn bright at the bits, hung from a broad black leather
       belt on an iron hook at the right hip
     sheet: true
+  hospice_cot:   # derived 2026-11-16: cots kept coming out short and square (16/p40, p55, p71, the wards)
+    description: >-
+      a hospice cot: a long, narrow camp bed 190 cm long, 70 cm wide and 45 cm high, a frame of plain
+      pale wooden poles on four straight legs, coarse sacking laced tight between the side rails, a thin
+      straw mattress in coarse linen, a grey wool blanket, a flat pillow in a smooth beige linen cover at the
+      head end (stuffed with straw, no straw showing); no headboard, no footboard, nothing under it. Long
+      and narrow like a stretcher on legs, never short, square or box-like. For scale, a plain featureless
+      grey artist's mannequin of a grown man lies full length on it in one view, head on the pillow, feet a
+      hand's breadth short of the foot end; panels never draw the mannequin
+    sheet: true
   dawnmilk_jar:
     description: >-
       a jar of dawnmilk: a squat round jar of white glazed earthenware about 10 cm high and 9 cm across,
@@ -1192,6 +1312,58 @@ props:
     description: a fat roll of white linen lint and a small stoppered brown earthenware jar of lamp oil
   silver_coins:
     description: a small heap of worn silver coins
+  # ── ch 17 ──
+  half_helm:   # derived (ch 17): "an old pot-shaped one with a nose-guard and a dent in the crown"
+    sheet: true
+    description: "an old pot-shaped steel half-helm: a plain rounded skull-cap of dull grey steel with a narrow brim, a single straight nose-guard coming down at the front, a shallow dent in the crown that someone has tried to hammer out, a worn leather lining and chin strap; no visor, no cheek pieces, no crest, no decoration"
+  hessel_crossbow:   # derived (ch 17): the twins' crossbows, one design for both
+    sheet: true
+    # Rewritten 2026-11-17: the first wording ("soldier's", trigger, stirrup "for the foot", "taut string") was moderation-blocked (r-2470).
+    # The museum wording passed the prompt check but the multi-view sheet was blocked as an image (r-2486: "illicit",
+    # a weapon drawn from every angle reads as a blueprint). So: one still-life picture in its setting, no views, no lever.
+    # 17/p16 and 17/p32 were finally drawn in Gemini (Bennet, 2026-11-17) after Instinct kept garbling the crossbow.
+    # A short-bow switch was tried and reverted the same day; the twins stay crossbowmen.
+    sheet_layout: >-
+      Prop reference picture, a single painted still-life scene, not a multi-view sheet: one old wooden
+      crossbow hanging by its cord from an iron peg on the weathered plank side of a camp supply wagon, seen
+      straight on and whole, filling the middle of the picture, the bow across the top and the stock hanging
+      down; beside it on other pegs a leather quiver, a rolled grey wool cloak and a waterskin, all smaller and
+      to the sides; soft grey overcast daylight so every part of the wood and metal is clearly visible. One view
+      only, no close-ups, no diagrams, no cutaways. No people, no hands
+    description: "an antique medieval crossbow, about 90 cm long, plain, old and worn: a straight stock of dark oiled walnut like a narrow plank with a flat top, a short curved bow of dull grey steel about 70 cm wide set straight across the front end, a twisted hemp cord running straight between the bow's tips, a round iron ring at the very front tip of the stock; the bow is one smooth even curve, both arms the same length; dull metal and darkened wood; no sights, no scope, no pulleys, no decoration"
+  hew_jerkin:
+    description: "a man's sleeved jerkin of brown leather worn soft and dark at the seams, laced at the front, the stitching gone at the left cuff"
+  tam_pot:   # derived (ch 17): "a big iron one black with a hundred years of fires"
+    sheet: true
+    description: "a big round-bellied cast-iron cooking pot about 60 cm across, black and crusted with a hundred years of fires, hanging by its iron bail from a chain under a tripod of three tall iron rods over an open fire"
+  tam_ladle:
+    description: "a long plain wooden ladle as long as a man's arm, its bowl stained dark"
+  applewood_block:   # derived (ch 17): the uncarved piece, "squared it, and rounded it again"
+    sheet: true
+    description: "a small rough block of pale golden applewood about 10 cm long, the bark gone, roughly rounded at the corners with shallow knife cuts all over it but no shape in it at all: just a piece of wood, nothing carved"
+  company_waster:
+    description: "a scuffed wooden practice sword about 90 cm long, a flat blunt blade, a plain wooden crossguard"
+  axe_haft:
+    description: "the long ash-wood haft of an axe about 1 m long with no head on it, wrapped in dark leather at the grip"
+  bread_sack:
+    description: "a coarse brown sacking bag of round dark loaves, half empty, the neck rolled down"
+  heart_sack:
+    description: "a coarse brown sack, heavy and lumpy, stained dark red at the bottom"
+  # ── ch 18 ──
+  broken_sword:   # derived (ch 18): the arming sword snapped "a hand's breadth above the hilt"
+    sheet: true
+    description: "the hilt of a boy's short arming sword with only a hand's breadth (about 10 cm) of plain narrow steel blade left on it, snapped off in a jagged break: a simple straight iron crossguard, a short grip wound with worn dark-brown leather, a plain round iron pommel; the stub of blade bright steel, pitted near the guard"
+  wethers_banner:
+    description: "a square black banner on a tall pole, a white ram's head with curled horns painted in the middle, no writing"
+  wethers_spear:
+    description: "a plain long infantry spear about 2.2 m long, a dark ash-wood shaft, a narrow iron leaf-shaped head"
+  quartermaster_table:   # table setting pinned (map-tables rule, 2026-11-16)
+    sheet: true
+    description: "a plain trestle table about 2 m long with exactly these things on it and nothing else: one open ledger in the middle, one round black inkpot with one quill pen to the right of the ledger, one brass lantern at the left end, and one small heap of notched wooden tally sticks at the right end; no food, no cups, no coins"
+  maribel_letter:
+    description: "a letter of two sheets of good cream paper, close-written in a neat, slanting dark-brown hand, folded in three, the broken seal of yellow wax pressed with an eight-spoked sun wheel (the hospice seal)"
+  wethers_sword:
+    description: "a plain broadsword with a worn black leather grip and a simple iron crossguard, its blade notched"
 locations:
   throat_slope:
     setting: exterior
@@ -1962,7 +2134,7 @@ locations:
     description: >-
       the inside of the long stone tithe barn turned into a hospital ward: rough grey stone walls, huge dark
       oak roof beams high overhead, a trodden earth floor strewn with straw, and two long straight rows of
-      low wooden cots with grey blankets down both side walls, a wide aisle between them; a small dark slate
+      full-length hospice cots (each 190 cm long and 70 cm wide, a grown man lies on one whole with room to spare; long and narrow, never short or square) with grey blankets down both side walls, a wide aisle between them; a small dark slate
       hung at the end of each row of cots; at the far end a room built into the right-hand corner with
       stone walls and a heavy oak door bound in black iron (the stillroom); in the far left-hand corner a
       grey canvas curtain on a rope screening off the washing place; light from the open doors at the near end
@@ -1973,7 +2145,7 @@ locations:
     sheet: true
     description: >-
       the inside of a big square hospital tent of brown canvas at night, its sides let down, a ridge pole
-      overhead, two rows of low wooden cots with grey blankets on a floor of trodden grass and straw, lamps
+      overhead, two rows of full-length hospice cots (each 190 cm long and 70 cm wide, a grown man lies on one whole with room to spare; long and narrow, never short or square) with grey blankets on a floor of trodden grass and straw, lamps
       hung from the tent poles, wounded men in the cots
     layout: the tent is about 8 m square; the cots stand in two rows along the left and right sides with an aisle between them; the tent door flap is at the near end
   stillroom:
@@ -1989,9 +2161,9 @@ locations:
     setting: interior
     sheet: true
     description: >-
-      the novices' tent at the end of the last row: a small tent of brown canvas, its sides down, six narrow
-      low wooden cots in two rows of three with a grey blanket and a flat straw pillow each, a plain wooden
-      box under each cot, a tin lamp hung on the centre pole, a trodden grass floor
+      the novices' tent at the end of the last row: a long tent of brown canvas, its sides down, six full-length hospice cots (each 190 cm long and 70 cm wide, a grown man lies on one whole with room to spare; long and narrow, never short or square),
+      in two rows of three with a grey blanket and a flat linen-covered straw pillow each, a small plain wooden
+      box under the head end of each cot, a tin lamp hung on the centre pole, a trodden grass floor
     layout: three cots along the left side and three along the right, heads to the canvas walls; the centre pole with the lamp between the rows; the door flap at the near end
   barn_back:
     setting: exterior
@@ -2012,6 +2184,133 @@ locations:
       a low bank on its near edge, a broken hedge and a ditch between the road and the reeds; never a
       lake, never open water, never a boat or a jetty
     layout: the road runs along the near edge of the marsh on its low bank, from left to right across the frame; the reeds and the black pools fill the ground beyond it out to the dead alders; the river is out of sight beyond the marsh
+  # ── ch 17 ──
+  dead_lean_to:   # derived (ch 17): "a lean-to at the back of the barn, by the midden"
+    setting: exterior
+    sheet: true
+    description: >-
+      a lean-to of grey weathered planks against the rough grey stone back wall of the hospice barn, by the
+      midden heap: an open front, a sloping plank roof on two posts, a trodden muddy floor; inside it the
+      dead men's things in heaps: boots in pairs, coiled belts, coats and jerkins folded in piles, a broken
+      pike leaning in the corner, a heap of old helmets in the middle as they came off
+    layout: seen from the front, the open side of the lean-to faces the viewer; the boots are along the left, the coats on the right, the heap of helmets in the middle at the back against the stone wall; the midden heap is outside on the right
+  beech_wood:
+    setting: exterior
+    description: >-
+      a beech wood on the slope above a stream: tall smooth grey beech trunks, the leaves overhead turning
+      yellow, fallen copper leaves thick on the ground, a clear stream coming down over mossy grey rocks, no
+      road in sight
+  fallow_mill:   # derived (ch 17): the Iron Company's camp
+    setting: exterior
+    sheet: true
+    description: >-
+      the Iron Company's camp at Fallow Mill: a burned stone mill house by a beck, its grey stone walls
+      standing black with soot and no roof on it, its big wooden water-wheel standing up black and charred
+      in the beck with the water running through it; beside it on the flat ground by the water about twenty
+      patched brown and grey canvas tents in two straight rows; supply wagons at the far end of the rows;
+      a horse line under the willows along the beck; a cook fire in the middle of the camp with a big iron
+      pot on a tripod over it; in front of the mill house a wide yard of beaten bare earth where the miller's
+      yard had been
+    layout: "seen from the open ground on the far side from the beck: the burned mill house is on the right with the black wheel in the beck beside it and the beaten yard in front of it; the two rows of tents run away to the left along the flat ground, the cook fire between them, the wagons at their far end; the beck and its willows run along the back with the horse line under them; exactly one water-wheel"
+    map:
+      size: [80, 50]
+      landmarks:
+        beck: {line: [[0, 6], [80, 6]], aliases: [stream, water], desc: the beck running along the north side of the camp}
+        willows: {line: [[26, 9], [80, 9]], desc: the willows along the bank of the beck}
+        horse_line: {line: [[34, 11], [62, 11]], aliases: [horses], desc: the company's horses tied in a line under the willows}
+        mill_house: {at: [16, 14], size: [12, 10], aliases: [mill, burned mill], desc: the burned stone mill house, walls standing, no roof}
+        mill_wheel: {at: [9, 8], size: [1.5, 6], aliases: [wheel, water-wheel], desc: the black charred water-wheel standing in the beck}
+        miller_yard: {at: [17, 28], size: [16, 12], aliases: [yard, ring], desc: the beaten earth yard in front of the mill house}
+        tents_north: {line: [[38, 17], [74, 17]], aliases: [tents], desc: the north row of patched tents}
+        tents_south: {line: [[38, 33], [74, 33]], desc: the south row of patched tents}
+        fire: {at: [56, 25], size: [3, 3], aliases: [cook fire, pot, tripod], desc: the cook fire with the big iron pot on its tripod}
+        wagons: {at: [78, 25], size: [4, 16], aliases: [wagon], desc: the supply wagons at the east end of the rows}
+        track: {line: [[0, 11], [32, 12]], desc: the track along the beck from downstream}
+      viewpoints:
+        camp_edge: {at: [33, 12], desc: under the willows at the west edge of the camp, looking east along the rows}
+        yard_south: {at: [17, 42], desc: south of the beaten yard, looking north at the mill house}
+        yard_east: {at: [32, 28], desc: east edge of the yard, looking west across it to the mill wheel side}
+        fireside: {at: [56, 30], desc: by the fire on its south side, looking north}
+  forage_lanes:
+    setting: exterior
+    description: >-
+      the burned country of the Eastmarch: narrow farm lanes between hedges burned black and bare, fields of
+      black stubble on both sides, grey ash lying in the wheel ruts, a burned farmhouse shell in the distance,
+      a low grey sky
+  thorley_end:   # derived (ch 17): "a mile off the road at the end of a sunken lane"
+    setting: exterior
+    sheet: true
+    description: >-
+      Thorley's End, a burned farm at the bottom of a sunken lane: the lane runs down between steep earth
+      banks about 3 m high topped with burned black hedges, too narrow for a cart to turn, into a farmyard
+      of trodden mud and ash; at the bottom, on the left, the farmhouse burned to its grey stone walls, its
+      roof gone, a black empty doorway and black empty windows; on the right a big timber barn, whole, its
+      double doors shut; black stubble fields beyond
+    layout: "looking down the lane from its top: the lane runs straight away from the viewer between the two high banks; at its foot the farmyard opens out; the burned house stands on the left side of the yard with its black doorway facing the lane; the whole barn stands on the right side of the yard with its doors shut; exactly one house and one barn"
+    map:
+      size: [50, 60]
+      landmarks:
+        lane: {line: [[25, 0], [25, 36]], aliases: [sunken lane], desc: the sunken lane running down between the banks}
+        west_bank: {line: [[21.5, 0], [21.5, 36]], aliases: [bank], desc: the steep earth bank on the west side of the lane, 3 m high, burned hedge on top}
+        east_bank: {line: [[28.5, 0], [28.5, 36]], desc: the steep earth bank on the east side of the lane, 3 m high, burned hedge on top}
+        yard: {at: [25, 46], size: [30, 18], aliases: [farmyard], desc: the farmyard of mud and ash}
+        house: {at: [13, 46], size: [10, 9], aliases: [farmhouse, doorway], desc: the farmhouse burned to its stone walls, black doorway and windows}
+        barn: {at: [37, 46], size: [12, 10], desc: the big timber barn, whole, its doors shut}
+        lead_cart: {at: [25, 33], size: [5, 2.5], aliases: [cart, overturned cart], desc: the lead forage cart lying on its side across the foot of the lane}
+        second_cart: {at: [25, 27], size: [2.5, 5], desc: the second forage cart, its team tangled against the first}
+      viewpoints:
+        lane_top: {at: [25, 2], desc: high at the top of the lane, looking down it to the yard}
+        lane_mid: {at: [25, 18], desc: in the lane among the carts, looking down to the yard}
+        yard_low: {at: [25, 42], desc: low in the yard, looking back up at the overturned cart and the lane}
+        bank_side: {at: [30, 31], desc: on the east bank above the overturned cart, looking down across it}
+  # ── ch 18 ──
+  ketter_ford:   # derived (ch 18): the last crossing of the Corran before the gorge
+    setting: exterior
+    sheet: true
+    description: >-
+      Ketter's Ford on the river Corran: a broad slow river of brown water about 40 m across, flowing from right to left
+      as seen from the near bank, a gravel ford under it; on the near side long black burned fields running down to the
+      water and a stand of green alders on the left where the ground is too wet to burn, the bank there shallow and
+      gravelly; on the far side a steep bank of earth and roots about 2 m high, and above it a whole hillside of burned
+      willow brake: black willow stumps and tangled black roots, the bank full of dark holes, and the fallen-in stone
+      channel of an old mill-race; a low gravel bar in the river at the downstream edge of the ford
+    layout: "seen from the near bank: the river runs across the picture from right to left; the alders stand on the left on our side; the ford crosses straight away from the viewer to the far bank; the steep far bank with the burned willow brake and its holes rises behind the water, the fallen mill-race on its left side; the gravel bar is in the water on the left, downstream; exactly one river, no bridge, no boats"
+    map:
+      size: [120, 110]
+      landmarks:
+        rise: {line: [[30, 8], [90, 8]], aliases: [the rise, the white line], desc: the low rise behind the army where the road comes down, Halden's knights in a line along it}
+        road: {line: [[60, 0], [60, 40]], desc: the road coming down through the black fields to the ford}
+        black_fields: {at: [60, 26], size: [100, 20], aliases: [fields], desc: the burned black fields where the army stands}
+        alders: {at: [20, 36], size: [26, 10], aliases: [alder stand], desc: the stand of green alders on the near bank, left of the ford}
+        near_bank: {line: [[0, 40], [120, 40]], aliases: [our bank], desc: the near bank of the Corran, low and gravelly}
+        river: {at: [60, 58], size: [120, 36], aliases: [water, Corran], desc: the brown river, flowing west}
+        ford: {at: [62, 58], size: [24, 36], aliases: [the crossing, midstream], desc: the gravel ford, waist-deep at its middle}
+        gravel_bar: {at: [44, 60], size: [8, 4], aliases: [bar], desc: the low gravel bar at the downstream edge of the ford}
+        far_bank: {line: [[0, 76], [120, 76]], aliases: [the far side, steep bank], desc: the steep 2 m earth bank of roots on the far side}
+        willow_brake: {at: [64, 92], size: [70, 28], aliases: [willows, burned willows, holes], desc: the burned willow brake, black stumps and roots full of holes}
+        mill_race: {at: [42, 88], size: [5, 20], aliases: [fallen mill-race], desc: the fallen-in stone channel of the old mill-race}
+        shallows: {at: [14, 42], size: [16, 5], aliases: [the washing place], desc: the shallow gravel edge of the river below the alders}
+      viewpoints:
+        company_edge: {at: [36, 36], desc: the Iron Company's place at the edge of the alders, looking across the ford}
+        on_the_rise: {at: [60, 10], desc: on the rise among the knights, looking down over the army to the ford}
+        midstream: {at: [56, 56], desc: waist-deep in the ford among the fighting}
+        far_bank_top: {at: [60, 80], desc: on top of the far bank, looking back across the ford to the army}
+        below_alders: {at: [18, 32], desc: under the alders, looking down at the washing place}
+  ashgate_road:   # the old life's second winter (ch 18 memory)
+    setting: exterior
+    description: >-
+      a mountain road in deep winter in the old war: a narrow road climbing through snow between black pines, a
+      grey sky full of falling snow, a few empty supply wagons with their covers thrown back and nothing in them,
+      gaunt starving soldiers in ragged cloaks standing in the snow
+  ford_camp:   # derived (ch 18): the army's camp in the black fields behind the alders
+    setting: exterior
+    sheet: true
+    description: >-
+      an army's camp spread over burned black fields beside a river: rows of brown and grey tents and white pavilions,
+      cook fires, a long horse line of tethered horses along a rope between stakes, a square of covered supply wagons
+      drawn up behind a stand of alders with lamps hanging from their tailboards and a trestle table in the middle, and
+      in the middle of the camp a tall standard pole flying the King's crimson-and-gold sunburst banner
+    layout: "the horse line runs along the front; the wagon square is on the left behind the alders; the tents spread back across the black fields behind; the tall standard pole stands in the middle of the camp; exactly one standard"
 
 prompt_state_keys: [time, weather]
 

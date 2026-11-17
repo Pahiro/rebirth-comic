@@ -319,12 +319,25 @@ def main():
     wanted = {int(x) for x in a.parts.split(",")} if a.parts else None
 
     parts = []
+    fonts = None
     for f in sorted((comic / "parts").glob("part-[0-9][0-9].yaml")):
         n = int(f.stem.split("-")[1])
         if wanted and n not in wanted:
             continue
         script = yaml.safe_load(f.read_text(encoding="utf-8")) or {}
-        slices = sorted((comic / "out" / f"part-{n:02d}").glob("slice-*.jpg"))
+        out = comic / "out" / f"part-{n:02d}"
+        slices = sorted(out.glob("slice-*.jpg"))
+        # A part edited (script or art) since its last render would go out stale: render it again first.
+        if slices:
+            done = min(s.stat().st_mtime for s in slices)
+            newer = [f] + list((comic / "panels").glob(f"{n:02d}-p*.png"))
+            if any(x.stat().st_mtime > done for x in newer):
+                import letter   # noqa: E402  (same scripts dir)
+                fonts = fonts or letter.make_fonts()
+                print(f"part {n}: changed since its last render, rendering again", flush=True)
+                strip, placed, items, height, _ = letter.render(comic, n, script, fonts)
+                letter.write_outputs(strip, placed, items, height, out, 1280)
+                slices = sorted(out.glob("slice-*.jpg"))
         name = script.get("part_title") or chapter_title(comic, bible, n) or f"Part {n}"
         parts.append({"n": n, "name": name, "slices": slices, "script": script})
     ready = [p for p in parts if p["slices"]]

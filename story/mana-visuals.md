@@ -38,6 +38,7 @@ like, so a reader can read a fighter's rank.
 
 - Human fighters at full effort: a pale glint in the eyes, nothing more.
 - Wren: her eyes go ember only when she draws hard on draconic power (the established tell). Kept rare, so it stays frightening, and so it can give her away.
+- The dragon-touched (Rook and every child like her): "the colour of new ice" (ch 8, 11). Near-white irises with a faint cold blue tint and a thin dark ring round each, a sharp black pupil and a catchlight. A trait, not power, so they never glow; never a grey pupil, which reads blind. Wren's resting eyes are the opposite, a mid-toned sage green that is clearly green, so the two never read alike: the difference is lightness, which survives small faces and dim panels where hue doesn't. (Bennet, 2026-11-17, from the eye tests rook-eyes-c and wren-eyes-a; exact prompt wording in `comic/bible.yaml` under `rook`.)
 
 ## Voice: the ember balloon (decided by Bennet, 2026-11-08)
 

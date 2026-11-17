@@ -96,7 +96,7 @@ panels:
     action: the girl in the cap crosses the farmyard with the tiny barefoot girl a single step behind her
     lighting: midday sun
     text:
-      - {type: narration, text: "She walked a step behind me all morning, close enough to touch.", wrap: 0.406, at: [0.215, 0.036]}
+      - {type: narration, text: "She walked a step behind me all morning, close enough to touch.", wrap: 0.406, pos: bottom}
   - id: p07
     frame: full
     location: fenn_farm

@@ -621,9 +621,9 @@ panels:
     action: a weathered hand-cut wooden sign hangs over a door, carved with a hammer and a horseshoe, with a blank smooth band burned dark across the bottom
     lighting: golden autumn light
     text:
-      - {type: sfx, text: "VALE", angle: 0, at: [0.643, 1.178]}
-      - {type: narration, text: "The same sign: a hammer and a horseshoe,", at: [0.503, 0.976]}
-      - {type: narration, text: "and the letters VALE burned into the wood by a man who had never learned to spell anything else.", at: [-0.029, 1.265]}
+      - {type: sfx, text: "VALE", angle: 0, at: [0.604, 0.701], wrap: 0.185, sfx: wood}
+      - {type: narration, text: "The same sign: a hammer and a horseshoe,", pos: below}
+      - {type: narration, text: "and the letters VALE burned into the wood by a man who had never learned to spell anything else.", pos: below}
   - id: p53
     frame: full
     location: kiln_lane
@@ -723,7 +723,7 @@ panels:
     lighting: low evening light
     text:
       - {type: shout, speaker: lord_edric, text: "Do you have ANY idea how that looked?", to: [0.724, 0.29], at: [0.768, 0.706]}
-      - {type: narration, text: "and Maribel holding my hand all the way back to the inn, and not letting go even when Father shouted.", pos: bottom-left}
+      - {type: narration, text: "and Maribel holding my hand all the way back to the inn, and not letting go even when Father shouted.", pos: below}
   - id: p62
     frame: full
     scene_break: true

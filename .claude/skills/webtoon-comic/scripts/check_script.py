@@ -482,6 +482,12 @@ def check(comic, part_no):
             errors.append(f"{tag}: duplicate panel id")
         seen.add(pid)
 
+        # letter.py's FRAMES / GAPS: anything else crashes the render with a KeyError
+        if panel.get("frame") and panel["frame"] not in ("full", "bleed", "wide", "tall", "inset", "half"):
+            errors.append(f"{tag}: frame '{panel['frame']}' must be one of full, bleed, wide, tall, inset, half")
+        if panel.get("gap") and panel["gap"] not in ("tight", "normal", "pause", "scene"):
+            errors.append(f"{tag}: gap '{panel['gap']}' must be one of tight, normal, pause, scene")
+
         for req in ("location", "action", "lighting"):
             if not panel.get(req):
                 errors.append(f"{tag}: missing '{req}'")
@@ -759,8 +765,12 @@ def resolve_sheets(comic, bible, ledger, part_no, entries):
         for cid in panel.get("characters") or []:
             if bible["characters"][cid].get("sheet") is False:
                 continue   # minor character: text lock only
-            look = look_of(cid, bible["characters"][cid], state, bible)
-            sheets.append(_sheet_entry(comic, manifest, cid, cid, look, at, pending))
+            # identical twins: `sheet_as: other_id` draws from (and attaches) the other's sheet
+            src = bible["characters"][cid].get("sheet_as") or cid
+            look = look_of(src, bible["characters"][src], state, bible)
+            e = _sheet_entry(comic, manifest, src, src, look, at, pending)
+            if not any(x is e for x in sheets):
+                sheets.append(e)
         used = list(panel.get("props") or [])
         for cid in panel.get("characters") or []:
             for k in PROP_KEYS:

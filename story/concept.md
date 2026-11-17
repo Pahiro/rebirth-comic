@@ -52,6 +52,28 @@ keeps that face on to be a blade of revenge: calm, precise, unreadable.
 - **She sacrifices everything for the people she loves.** That only means something because she feels
   all of it. Never write her as numb.
 
+## Wren as a woman (Bennet, 2026-11-16)
+
+- **The age line: 18.** Wren turns 18 during arc 3 (ch 30–42). Before that her figure is drawn as it is
+  (a little fuller from 15, a softer jaw, clothes that sit differently, the binding as a chore and a plot
+  fact), but never framed for the reader's eye: no lingering camera, no posing, no partial undress. From
+  18 a womanly figure can be part of a composition (a fitted gown at the marriage market, someone seeing
+  her as a woman). No explicit nudity at any age. The same line holds for every character.
+- **How she looks at 18:** composed rather than soft. Beautiful (she "stays beautiful throughout",
+  `ending-and-arcs.md`), never voluptuous: a soldier's bearing in a gown that doesn't suit how she moves,
+  an ordinary scar or two she won't powder over, a face men call beautiful until she looks back at them.
+  On the page her looks show mostly through what they do to other people.
+- **She knows the look from the inside.** She was a man for 33 years; she knows exactly how men look at a
+  woman, because she used to be the one looking. Being looked at makes her uncomfortable, and the
+  discomfort is partly recognition. It is not naivety.
+- **Her looks as a weapon: rarely, coldly, and at a cost.** It's one more tool from the quartermaster's
+  store. She uses a smile the way she uses a feint, only when it's the cheapest way to win, and drops it
+  the moment it has worked. If playing the lady gets Voss talking, she'll do it and hate it. Each time she
+  plays the bride or the lady, she gives up a little of the soldier, the self that has been the real one
+  since ch 15. Duty first: this is a burden, never a pleasure, and never her main weapon.
+- **Maribel is the one who wields charm.** The courts are her side of the partnership (ch 28 on). Wren
+  watching her sister do easily what she can only fake is an arc 3 beat to plan.
+
 ## Tone rules
 
 - Gritty and dark. No game system, quest windows or levels. Power comes from cultivation and costs pain.

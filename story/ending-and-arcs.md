@@ -507,6 +507,15 @@ It has to be Edric's only choice, and it's secretly the one way he can save her 
     glimpsed in the epilogue. The wedding is about ten years after the seal: Rook is about 27 and
     Joren about 35.
 - Epilogue: her wedding, and a daughter named Wren.
+  - **When (Bennet asked, 2026-11-16; proposal: keep it late).** At the seal Rook is about 16–17 and Joren
+    about 24–25, so the wedding stays about ten years later (Rook ~27, Joren ~35), as the epilogue says.
+    Wren watches from outside time, so the jump costs nothing on the page. Nothing romantic between them
+    while she's under 18.
+  - **A loving husband and a child of her own (Bennet, 2026-11-16).** The epilogue must show it, not just
+    state it: Joren looking at Rook the way nobody in the series got to look at anyone, and their daughter
+    Wren. *Open:* the wedding and the daughter are years apart. Either the window drifts on past the
+    wedding to a later day (Rook, Joren and the girl at the door that locks from the inside), or the girl
+    is already born at the wedding. Bennet to choose.
 
 **The Vale family (Cassian's parents and Brenna)**
 - **What's canon (ch 1, ch 3).** Cassian forged his sword at his father's smithy at 19. Brenna is

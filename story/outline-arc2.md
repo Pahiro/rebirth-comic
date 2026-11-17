@@ -122,6 +122,10 @@ everyone's position planned. So each action chapter gets, before its part script
   - **Comic:** her Ash looks from year 2 need sheets that show a slightly fuller figure bound flat
     under the shirt and jerkin; her novice and dress looks show it unbound. Never sexualised: the camera
     treats the binding as armour, not skin.
+  - **She's 15–17 all arc, so nothing here frames her body (Bennet, 2026-11-16).** No nudity, no
+    undress, no camera on her figure; the age line is 18 (`concept.md`, "Wren as a woman"). The ch 17
+    beech-wood change stays in her shift; the binding ritual (ch 21 on) is drawn in a shift or shirt, on
+    the hands and the linen.
 
 ## The money plants (Bennet, 2026-11-12: "add the plants for solving the finances")
 
@@ -133,9 +137,9 @@ she's gone. Arc 2 answers the reader's question (why not sooner?) and lays the s
 |---|---|---|---|
 | M1 | **Why she couldn't before.** Cassian was a sellsword, not a merchant: what he knows of money is what soldiers know. Which army starved, which quartermaster sold its grain, what the men were paid in. A child with no name and no purse can't trade on any of it. One line of narration, when the war starts to look like the one she remembers | 17 | That the knowledge is a soldier's, and comes back to her inside the war |
 | M2 | **The marsh hums.** The night she leaves, riding past Ashgrove's low marsh (the land Edric can't drain, sell or farm), the ground under the grey hums against her (the prose rides the grey; the bay is the company's, ch 18), the way nothing has since she broke through. She doesn't know what it is yet. No narration explains it | 15 | The mana spring (arc 3). It's her Radiant sense that finds it, not memory |
-| M3 | **The hungry winter.** In camp she watches a Crown quartermaster sign for grain at a price she remembers as a joke, and remembers the second winter of the old war, when that grain wasn't there and the company ate its horses. Soldier's comparison ("quartermasters stealing grain"), not a lecture | 18 | The grain contracts |
+| M3 | **The hungry winter.** In camp she watches a Crown quartermaster sign for grain at a price she remembers as a joke, and remembers the second winter of the old war, when that grain wasn't there and the company ate its horses. Soldier's comparison ("quartermasters stealing grain"), not a lecture | 18 | The grain contracts | (planted ch 18)
 | M4 | **The stake.** She takes her Ash wages and the last of the scale money to Quill, and tells him to buy forward grain from the hill farms the fire didn't reach, at today's price, and a dead silver claim in the Ironhills called **Lowrie's Rake**, which a ruined prospector is selling for the price of a mule. "You're mad, little miss." He does it anyway. Quill's ledger gets a new page | 19 | The silver strike and the grain (arc 3). Quill becomes the keeper of the money |
-| M5 | **Maribel's letters count the debt.** The burned fields, the levy's horses and harness, the billeting the Crown hasn't paid for, Father up at night with the accounts again. The debts climbing on the page, in her sister's hand, through the Church post | 18, 22, 27 | Arc 3's doubled debts and the Voss sale. Also: Wren can't answer any of it honestly |
+| M5 | **Maribel's letters count the debt.** The burned fields, the levy's horses and harness, the billeting the Crown hasn't paid for, Father up at night with the accounts again. The debts climbing on the page, in her sister's hand, through the Church post | 18, 22, 27 | Arc 3's doubled debts and the Voss sale. Also: Wren can't answer any of it honestly | (planted ch 18)
 | M6 | **The price moves.** By the second autumn, grain is dear and rising. Quill sends word through the Fenns' quarter-money that the farms are holding what she bought; for the first time he doesn't call her mad | 27 | The grain pays out in the hungry winter (arc 3), and Quill now believes her |
 | M7 | **Lowrie's Rake is near Voss's mines** *(idea)*. Voss's people have been trying to buy it | 19 (one line) | Arc 3: Voss wants the claim; one more reason he wants Ashgrove |
 
@@ -211,6 +215,7 @@ Agnet's syrup day 6. Day 11: Odo. Day 16, night: the sale. **Who knows what:** H
 somewhere and thinks it's a man; she knows nothing of Ash. Agnet knows the blood and nothing else.
 
 ### 17. Ash
+*(Prose signed off by Bennet 2026-11-16, when he asked for the part script; part 17 script built the same day, 102 panels.)*
 She rides to the Iron Company, now hired for the Eastmarch campaign, with Gage's "you know where to find
 us." Gage takes on the lad from the bridge. The company in full, on the page for the first time: Dagny,
 Old Tam and his pot, the Hessel twins, Brother Odo. She knows their stories before they tell them and has
@@ -235,6 +240,7 @@ Tempered and still saves men. Halden takes the ford and the credit; the dead com
 said in his dispatch. Petch's Ashgrove levy is in the line: Wren sees the Ashgrove men and has to keep her
 helm down. Gage knows by now that Ash is a girl, and says nothing. M3: the quartermaster and the grain.
 Maribel's letter: Father read the names at the chapel door (M5).
+*(Prose signed off by Bennet 2026-11-16, when he asked for the part script; part 18 script built the same day, 100 panels. One prose fix: the drakes spit burning tar across the water, not fire, as in ch 5.)*
 
 | # | Scene | What changes | What it adds | Lost if cut |
 |---|---|---|---|---|

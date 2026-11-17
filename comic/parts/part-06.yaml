@@ -894,22 +894,15 @@ panels:
   - id: p86
     frame: inset
     location: quill_shop
-    characters:
-      - nib
-      - quill
-    props:
-      - button_tin
-    pose:
-      nib: sitting on the end of the counter, bare heels swinging, counting buttons into a small tin in his lap, grinning
-      quill: behind the counter, writing in his ledger, not looking up
+    characters: [nib, quill]
+    props: [button_tin]
+    pose: {nib: 'sitting on the end of the counter, bare heels swinging, counting buttons into a small tin in his lap, grinning', quill: 'behind the counter, writing in his ledger, not looking up'}
     blocking: the small boy sits on the left end of the counter, nearest the camera; the pawnbroker stands behind the counter on the right, head bent over his ledger
     shot: medium shot from the shop door, at a small child's eye level
     action: a skinny ginger-haired boy of about seven sits on the end of the long counter swinging his bare dirty heels, a little tin of buttons in his lap, and grins straight at the viewer with a gap where a front tooth should be; behind him the pawnbroker writes in his ledger without looking up
     lighting: thin greenish light from the bow window
     text:
-      - type: speech
-        speaker: quill
-        text: Nib. Out.
+      - {type: speech, speaker: quill, text: "Nib. Out.", at: [0.682, -0.003], to: [0.666, 0.139]}
   - id: p73
     frame: full
     location: quill_shop

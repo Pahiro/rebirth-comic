@@ -183,6 +183,14 @@ Rook is the series' heart, so she needs wants that aren't just about Wren.
   it's where she decides that the Ninth is the family she chooses.
 - **What she becomes:** a spear teacher. By the epilogue she teaches dragon-touched children at a
   school she founded, with the faded red ribbon still on her spear.
+- **Her tongue (Bennet, 2026-11-16).** The ch 1 snark is hers in this life too, and it's the opposite of
+  Wren's mask: Rook says the thing out loud and enjoys the effect. As a child and a teenager (she is 16–17
+  at the seal) it shows as a sharp tongue and a gift for talking her way past people: guards, quartermasters,
+  pompous officers. As a grown woman she'd know exactly what effect she has on men and treat it as a kind of
+  superpower, where Wren treats her own as a burden. On the page that adult side only fits the epilogue, ten
+  years after the seal; before 18 her charm is wit, never her looks (see `concept.md`, "Wren as a woman").
+- **The epilogue: a loving husband and a child (Bennet, 2026-11-16).** We must see Rook happy: Joren
+  plainly loving her, and their daughter (named Wren). See `ending-and-arcs.md`, "Rook".
 
 ## Decisions
 
