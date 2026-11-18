@@ -1,0 +1,1223 @@
+# Part 20: Tollard (source/ch-20.md). Straight on from the VALE board.
+# The door: her mother with the bucket, "Want something, love?" (3/p57 faded: "Lost, love?"). The forge: the smith
+# past fifty on his stool, coughing; Brenna (19) at the anvil, two light and a heavy (3/p55 faded: Brenna at nine).
+# The order, in Cassian's words; "Three fingers." / "Nobody says that but me."; "You talk like him. Like Da."; a
+# month, a silver down. At the door: "She's no time for lads." / "Who'd have the forge, then?" The mill two valleys
+# over, with the miller and four boys, then empty (imagined, generated). "Nobody knew that but me."
+# The bellows: "you can make yourself useful"; hands that know the forge made clumsy; "You've worked a forge." /
+# "My father's... It burned." Two lives: Hild ("People can count to two"), Matins, the woodshed at noon (in as a
+# novice, out as Ash, the same frame), Gage never asks. Sim Duckett's fever on the chapel-hall ward: "You've a look
+# of a lad we've got."; Agnet: "They all see somebody"; back in the barn he shakes it off; "Next week."
+# The forging: the bar, the hardening, the quench screams, nobody breathes, "It didn't."; our father's grin.
+# The beam marks; snow in the north (imagined: the three animals on the gate in snow). The letter: the night
+# before midwinter; Cassian's eleven unanswered winters (a hand in a tent, generated); the letter's words as
+# captions; the toll-keeper's boy and the door before dawn: "It wasn't late."
+# The sword: the hammer mark ("That's ours."); the long cuts in the yard; "You'll want a name for it." / "No."; the
+# letter pinned over the bellows: "Somebody's sweet on me... Or mad." / "Nobody's ever written to me before."; a
+# copper back for luck. The yard (Dagny, the twins, Tam's onions, Gage's nod); Sim's spare: "Told you." / "You did."
+# Nine lines and four marks. The binding in the last stall, the morning they march: sixteen, three times round.
+# Captions only for what the picture can't show (comic rule 8). Verbatim callbacks kept to the planned ones.
+# Looks: the Vales ten years on (new sheets: the smith, his wife, Brenna at 19); Ash bareheaded and the novice
+# (existing); Sim in the fever and after; Wren at 16 (the binding; bareheaded in the jerkin). New places: the forge
+# inside (mapped), the chapel hall ward, the chapel, the woodshed, the barn inside, the last stall, the mill
+# (imagined), Cassian's tent (memory); the Fenn farm in snow (imagined). Props: brenna_sword, forge_blade,
+# forge_hammer, forge_tongs, brenna_letter, barn_lantern, binding_linen (sheets).
+# Memory panels made locally with memory_panel.py (not sent to Instinct): p03 from 03-p57, p11 from 03-p55.
+# Mirrors: p41/p42 the woodshed (in as a novice, out as Ash); p67/p93 the beam; p08/p56 two light and a heavy.
+part: 20
+part_title: Tollard
+cover: p59
+panels:
+  # ── The door ────────────────────────────────────────────────────────────────
+  - id: p01
+    frame: bleed
+    scene_break: true
+    location: tollard_smithy
+    characters: [vale_mother, wren]
+    pose: {vale_mother: 'stepping out of the smithy door, swinging a bucket to throw water into the yard', wren: standing still in the road}
+    blocking: a small round grey-haired woman steps out of the smithy door on the left and throws a bucket of water across the yard; the slight bareheaded lad stands in the road on the right, small in the frame
+    shot: wide shot of the smithy front and the road
+    action: a small round grey-haired woman in an apron comes out of the smithy door and flings a bucket of water across the yard in a silver sheet; the bareheaded lad stands still in the cobbled road watching
+    lighting: mild grey morning, the forge glowing orange inside the open door
+    text:
+      - {type: sfx, text: "SPLASH", sfx: water, at: [0.137, 0.571]}
+  - id: p02
+    frame: full
+    location: tollard_smithy
+    characters: [vale_mother]
+    pose: {vale_mother: 'stopped with the empty bucket hanging from one hand, looking at the lad with a friendly squint'}
+    shot: medium shot of the woman at the smithy door
+    action: the small round grey-haired woman stops in the doorway with the empty bucket hanging from her hand and looks the lad up and down
+    lighting: mild grey morning
+    text:
+      - {type: speech, speaker: vale_mother, text: "Want something, love?", at: [0.592, 0.09], to: [0.447, 0.311], wrap: 0.322}
+  - id: p03
+    frame: inset
+    gap: pause
+    location: kiln_lane
+    shot: medium shot of a smith's wife on a bench, as a faded memory
+    action: a sturdy dark-haired woman on a bench by a smithy door leans forward with a warm smile; the image washed out like a memory, edges fading to white
+    lighting: faded, desaturated memory tones with a soft white vignette
+    style_ref: false
+    text:
+      - {type: narration, text: "She'd called me that once before.", at: [0.469, 0.03]}
+  - id: p04
+    frame: full
+    location: tollard_smithy
+    characters: [wren]
+    pose: {wren: 'standing in the road, hands at her sides, face very still'}
+    shot: medium close-up of the lad in the road
+    action: the bareheaded lad answers from the road, face very still and careful
+    lighting: mild grey morning
+    text:
+      - {type: speech, speaker: wren, text: "A sword. The Iron Company sent me.", at: [0.729, 0.545], to: [0.508, 0.3]}
+  - id: p05
+    frame: full
+    location: tollard_smithy
+    characters: [vale_mother, wren]
+    pose: {vale_mother: 'smiling with one side of her mouth more than the other, turning to call back into the smithy', wren: standing in the road}
+    blocking: the woman stands in the doorway on the left, turning her head to call inside; the lad stands in the road on the right
+    shot: medium two-shot at the smithy door
+    action: the small round woman smiles a lopsided smile and turns to call back in through the door, waving the lad in with the bucket
+    lighting: mild grey morning
+    text:
+      - {type: speech, speaker: vale_mother, text: "Oh, them.", to: [0.404, 0.272], at: [0.502, 0.171]}
+      - {type: speech, speaker: vale_mother, text: "Come in out of the road, then. Bren! Customer!", to: [0.363, 0.408], at: [0.44, 0.5]}
+      - {type: narration, text: "She'd always smiled like that, one side first."}
+  # ── The forge ───────────────────────────────────────────────────────────────
+  - id: p06
+    frame: bleed
+    location: tollard_forge
+    characters: [vale_smith, brenna]
+    pose: {vale_smith: 'hunched on the stool against the wall with a blanket round his shoulders, a pot in both hands', brenna: 'at the anvil, hammer raised'}
+    camera: {at: [7.0, 0.6], look_at: [2.5, 4.0], lens: wide, height: eye}
+    positions: {vale_smith: stool, brenna: [4.0, 3.0]}
+    blocking: the old smith sits hunched on a stool against the left-hand wall; the young woman stands at the anvil in the middle of the room, hammer raised; the forge hearth glows at the back
+    shot: wide shot of the dark smithy from the front corner
+    action: the inside of the dark, hot smithy, the coal fire glowing white in the middle of the forge hearth at the back, smoke under the hood; an old man hunched on a stool by the wall; a young woman at the anvil in the middle of the floor, sparks jumping off the iron under her hammer
+    lighting: dark and smoky, the glow of the forge fire and grey daylight from the door
+    text:
+      - {type: narration, text: "It smelled the way it always had."}
+      - {type: sfx, text: "tink", sfx: soft}
+      - {type: sfx, text: "tink", sfx: soft}
+      - {type: sfx, text: "CLANG", sfx: metal}
+  - id: p07
+    frame: full
+    location: tollard_forge
+    characters: [vale_smith]
+    pose: {vale_smith: 'hunched on the stool, coughing into his fist, looking out from under his heavy grey eyebrows'}
+    camera: {at: [3, 1.4], look_at: stool, lens: normal, height: eye}
+    positions: {vale_smith: stool}
+    shot: medium shot of the old smith on his stool
+    action: the old smith on his stool coughs into his fist, the blanket round his shoulders, a steaming pot in his other hand, and looks out from under his eyebrows without a word
+    lighting: forge glow from the right, dark behind him
+    text:
+      - {type: sfx, text: "hkk hkk", sfx: soft, at: [0.448, 0.325]}
+      - {type: narration, text: "Past fifty, and grey all over now."}
+  - id: p08
+    frame: tall
+    location: tollard_forge
+    characters: [brenna]
+    pose: {brenna: 'at the anvil, holding a glowing pike-head on the horn with the tongs in her left hand, the hammer high in her right'}
+    camera: {at: [2.2, 2], look_at: anvil, lens: normal, height: low}
+    positions: {brenna: [4, 3]}
+    shot: low medium-full shot of the young woman at the anvil
+    action: the young woman smith draws out a glowing orange pike-head on the horn of the anvil, the hammer high, her sleeves rolled to the elbow, sparks spraying; the forge glows behind her
+    lighting: the orange glow of the forge and of the hot iron, lighting her from below
+    text:
+      - {type: narration, text: "At the anvil, with the hammer, was my sister.", at: [0.74, 0.009]}
+  - id: p09
+    frame: inset
+    location: tollard_forge
+    characters: [brenna]
+    pose: {brenna: striking with the hammer}
+    shot: close-up of a freckled forearm and the hammer coming down on glowing iron
+    action: a strong freckled forearm dotted with small white burn scars brings the hammer down on the glowing pike-head; sparks fly
+    lighting: orange glow of the hot iron
+    text:
+      - {type: sfx, text: "tink", sfx: soft}
+      - {type: sfx, text: "tink", sfx: soft}
+      - {type: sfx, text: "CLANG", sfx: metal}
+  - id: p10
+    frame: full
+    location: tollard_forge
+    characters: [wren, brenna]
+    pose: {wren: 'just inside the door, seen from behind at the edge of frame', brenna: 'turning from the forge with the hammer on her shoulder, looking straight at the lad'}
+    facing: {wren: back}
+    camera: {at: [3.4, 0.4], look_at: [4.2, 3.0], lens: normal, height: eye}
+    positions: {wren: [3.6, 1.2], brenna: [4.4, 3.0]}
+    blocking: the lad stands in the near foreground on the left, seen from behind; the young woman stands by the anvil in the middle ground, turned to face him, the hammer resting on her shoulder
+    shot: over-the-shoulder shot past the lad to the young woman at the anvil
+    action: the young woman has put the iron back in the fire and turns round, hammer on her shoulder, and looks at the lad, unimpressed
+    lighting: forge glow behind her, rimming her shoulders
+    text:
+      - {type: speech, speaker: brenna, text: "Well?"}
+  - id: p11
+    frame: inset
+    gap: pause
+    location: kiln_lane
+    shot: close-up of a laughing girl running, as a faded memory
+    action: a thin freckled gap-toothed girl of nine laughs as she runs, her plait flying; the image washed out like a memory, edges fading to white
+    lighting: faded, desaturated memory tones with a soft white vignette
+    style_ref: false
+    text:
+      - {type: narration, text: "The last time I'd seen her, she'd been nine."}
+  - id: p12
+    frame: full
+    location: tollard_forge
+    characters: [wren]
+    pose: {wren: 'standing just inside the door, very still, her jaw set'}
+    camera: {at: [4.2, 2.8], look_at: [3.6, 1.2], lens: normal, height: eye}
+    positions: {wren: [3.6, 1.2]}
+    shot: medium close-up of the lad inside the door
+    action: the bareheaded lad stands just inside the door, very still, the grey daylight behind him and the firelight on his face
+    lighting: forge glow on the face, grey daylight behind
+    text:
+      - {type: speech, speaker: wren, text: "A sword. Gage sent me.", at: [0.771, 0.412], to: [0.505, 0.269]}
+      - {type: narration, text: "I'd thought I was ready for this."}
+  - id: p13
+    frame: full
+    location: tollard_forge
+    characters: [brenna, wren]
+    pose: {brenna: 'wiping her hands on a rag, looking the lad over from his hands to his boots', wren: standing still and letting her look}
+    camera: {at: [7.4, 2.0], look_at: [3.6, 1.5], lens: normal, height: eye}
+    positions: {wren: [3.4, 1.2], brenna: [3.9, 1.8]}
+    blocking: the lad stands on the left; the young woman stands close in front of him on the right, wiping her hands on a rag and looking at his hands and arms
+    shot: medium two-shot from the side
+    action: the young woman comes and looks the lad over, wiping her hands on a rag, her eyes going over his hands, his arms and the way he stands, like a smith looking at a horse
+    lighting: forge glow from behind the camera
+    text:
+      - {type: narration, text: "She looked me over the way our father looked over a horse."}
+  - id: p14
+    frame: full
+    location: tollard_forge
+    characters: [brenna, wren]
+    pose: {brenna: 'arms folded, one eyebrow up', wren: answering steadily}
+    camera: {at: [7.4, 2], look_at: [3.6, 1.5], lens: normal, height: eye}
+    positions: {wren: [3.4, 1.2], brenna: [3.9, 1.8]}
+    blocking: the lad on the left; the young woman on the right with her arms folded
+    shot: medium two-shot from the side, a little closer
+    action: the young woman folds her arms and raises an eyebrow; the lad answers her steadily
+    lighting: forge glow
+    text:
+      - {type: speech, speaker: brenna, text: "What sort?", at: [0.589, 0.031], to: [0.685, 0.096]}
+      - {type: speech, speaker: wren, text: "A longsword. Plain.", to: [0.295, 0.162], wrap: 0.267}
+      - {type: speech, speaker: brenna, text: "There's a hundred sorts of plain.", to: [0.662, 0.325], at: [0.54, 0.554]}
+  - id: p15
+    frame: full
+    location: tollard_forge
+    characters: [wren]
+    pose: {wren: 'holding her hands apart in front of her to show a length, talking quietly and exactly'}
+    camera: {at: [4.2, 2.8], look_at: [3.4, 1.2], lens: normal, height: eye}
+    positions: {wren: [3.4, 1.2]}
+    shot: medium shot of the lad holding his hands apart
+    action: the lad holds his hands apart to show a length, talking quietly and exactly like a craftsman
+    lighting: forge glow on the side of his face
+    text:
+      - {type: speech, speaker: wren, text: "Long enough to reach past a drake's jaw from outside it.", at: [0.708, 0.028], to: [0.502, 0.267]}
+      - {type: speech, speaker: wren, text: "Hand and a half on the grip. A plain cross, straight, no more than a span.", at: [0.626, 0.558], to: [0.502, 0.267]}
+  - id: p16
+    frame: full
+    location: tollard_forge
+    characters: [wren]
+    pose: {wren: holding up three fingers laid flat together}
+    shot: medium close-up of the lad holding up three fingers
+    action: the lad holds up three fingers laid flat together, measuring a width in the air
+    lighting: forge glow
+    text:
+      - {type: speech, speaker: wren, text: "No fuller. The point a little blunter than a knight's, for going through scales, not mail.", at: [0.726, 0.563], to: [0.516, 0.355]}
+      - {type: speech, speaker: wren, text: "The balance three fingers in front of the cross."}
+  - id: p17
+    frame: full
+    location: tollard_forge
+    characters: [wren]
+    pose: {wren: 'thinking, eyes on the middle distance, one hand flexing an imaginary blade'}
+    shot: close-up of the lad thinking
+    action: the lad thinks for a moment, eyes far off, one hand flexing a little as if bending a blade
+    lighting: forge glow
+    text:
+      - {type: speech, speaker: wren, text: "A little give in it. Not stiff.", at: [0.738, 0.469], to: [0.553, 0.399]}
+      - {type: speech, speaker: wren, text: "It's going to hit things harder than it is.", at: [0.306, 0.652], to: [0.464, 0.402]}
+  - id: p18
+    frame: inset
+    gap: pause
+    location: tollard_forge
+    characters: [vale_smith]
+    pose: {vale_smith: 'stopped mid-cough, his head coming up, staring'}
+    shot: close-up of the old smith's face
+    action: the old smith has stopped coughing; his head comes up and his steel-grey eyes fix on the lad from under his grey eyebrows
+    lighting: forge glow from the right
+  - id: p19
+    frame: full
+    location: tollard_forge
+    characters: [vale_smith]
+    pose: {vale_smith: 'sitting forward on the stool, the pot forgotten in his hands'}
+    camera: {at: [3, 1.4], look_at: stool, lens: normal, height: eye}
+    positions: {vale_smith: stool}
+    shot: medium shot of the old smith sitting forward
+    action: the old smith sits forward on his stool, the pot forgotten in his hands
+    lighting: forge glow from the right
+    text:
+      - {type: speech, speaker: vale_smith, text: "Three fingers.", at: [0.754, 0.058], to: [0.513, 0.257]}
+  - id: p20
+    frame: full
+    location: tollard_forge
+    characters: [vale_smith, wren]
+    pose: {vale_smith: 'on the stool, looking at the lad from under his eyebrows', wren: turned round to face the old man}
+    camera: {at: [2.2, 4], look_at: [1.4, 1.6], lens: wide, height: eye}
+    positions: {vale_smith: stool, wren: [3.4, 1.2]}
+    blocking: the lad stands on the left, turned toward the old man; the old smith sits on his stool against the wall on the right
+    shot: medium two-shot from behind the anvil
+    action: the old smith looks at the lad from under his eyebrows; the lad has turned round to face him
+    lighting: forge glow from behind the camera
+    text:
+      - {type: speech, speaker: vale_smith, text: "That's how I say it. Three fingers in front of the cross. Nobody says that but me.", at: [0.617, 0.059], to: [0.708, 0.3]}
+      - {type: speech, speaker: vale_smith, text: "Where'd you get that?", wrap: 0.31, at: [0.729, 0.417], to: [0.708, 0.3]}
+  - id: p21
+    frame: full
+    location: tollard_forge
+    characters: [wren, vale_smith]
+    pose: {wren: 'answering quietly, her face giving nothing away', vale_smith: 'drinking from his pot, still watching her over it'}
+    camera: {at: [2.2, 4], look_at: [1.4, 1.6], lens: wide, height: eye}
+    positions: {vale_smith: stool, wren: [3.4, 1.2]}
+    blocking: the lad on the left; the old smith on his stool on the right, drinking
+    shot: medium two-shot from behind the anvil, closer
+    action: the lad answers quietly; the old smith grunts and drinks from his pot, watching over the rim
+    lighting: forge glow
+    text:
+      - {type: speech, speaker: wren, text: "Somebody I knew used to say it.", to: [0.274, 0.119]}
+      - {type: speech, speaker: vale_smith, text: "Hm."}
+  - id: p22
+    frame: full
+    location: tollard_forge
+    characters: [brenna]
+    pose: {brenna: 'head on one side, arms folded, laughing a short laugh through her nose'}
+    shot: medium close-up of the young woman with her head on one side
+    action: the young woman looks at the lad with her head on one side and laughs a short laugh through her nose
+    lighting: forge glow behind her
+    text:
+      - {type: speech, speaker: brenna, text: "You talk like him. Like Da."}
+      - {type: speech, speaker: brenna, text: "When he's telling a lord what he wants before the lord knows he wants it."}
+      - {type: narration, text: "I knew that laugh."}
+  - id: p23
+    frame: full
+    location: tollard_forge
+    characters: [brenna, wren]
+    pose: {brenna: 'turning back to the forge, picking up the hammer', wren: 'standing, watching her go'}
+    camera: {at: [2, 1], look_at: [4.8, 3.6], lens: normal, height: eye}
+    positions: {wren: [3, 1.4], brenna: [4.2, 3.2]}
+    blocking: the lad stands in the foreground on the left; the young woman turns back to the anvil in the middle ground on the right, picking up her hammer
+    shot: medium-wide shot across the forge
+    action: the young woman turns back to the anvil and picks up her hammer, done with the conversation; the lad watches her go
+    lighting: forge glow
+    text:
+      - {type: speech, speaker: brenna, text: "All right. A plain longsword. It'll be a month. I've the company's pikes first.", to: [0.623, 0.148], at: [0.517, 0.054]}
+      - {type: speech, speaker: brenna, text: "A silver down and the rest when it's done.", to: [0.652, 0.462], at: [0.646, 0.595]}
+  - id: p24
+    frame: full
+    location: tollard_forge
+    characters: [vale_mother]
+    pose: {vale_mother: 'leaning in the doorway with her arms folded, nodding at her daughter'}
+    camera: {at: [4.4, 3.2], look_at: door, lens: normal, height: eye}
+    positions: {vale_mother: [4, 0.2]}
+    shot: medium shot of the woman in the doorway
+    action: the small round grey-haired woman leans in the doorway with her arms folded and nods toward her daughter, proud
+    lighting: grey daylight behind her, forge glow on her face
+    text:
+      - {type: speech, speaker: vale_mother, text: "She'll do it. She does all the swords now.", at: [0.296, 0.038], to: [0.511, 0.188]}
+      - {type: speech, speaker: vale_mother, text: "His hands aren't what they were.", at: [0.745, 0.338], to: [0.511, 0.188]}
+  - id: p25
+    frame: full
+    location: tollard_forge
+    characters: [vale_smith, vale_mother]
+    pose: {vale_smith: 'on his stool, scowling', vale_mother: 'in the doorway, arms folded, not looking at him'}
+    camera: {at: [7.4, 2], look_at: [2.2, 1], lens: normal, height: eye}
+    positions: {vale_smith: stool, vale_mother: [4, 0.2]}
+    blocking: the woman stands in the doorway on the left; the old smith scowls on his stool against the wall on the right
+    shot: medium-wide shot of the door and the stool
+    action: the old smith scowls from his stool; his wife in the doorway answers without looking at him
+    lighting: forge glow and grey daylight from the door
+    text:
+      - {type: speech, speaker: vale_smith, text: "My hands are fine.", at: [0.726, 0.047], to: [0.804, 0.203], wrap: 0.238}
+      - {type: speech, speaker: vale_mother, text: "His chest isn't, then.", at: [0.466, 0.299], to: [0.363, 0.188], wrap: 0.296}
+  # ── The door, and the miller ────────────────────────────────────────────────
+  - id: p26
+    frame: full
+    location: tollard_smithy
+    characters: [vale_mother, wren, brenna]
+    pose: {vale_mother: 'walking the lad out of the door, looking back inside at her daughter', wren: stepping out into the yard, brenna: 'far inside the dark door at the anvil, small, lit by the forge'}
+    blocking: the woman and the lad come out of the smithy door in the foreground, the woman on the left looking back inside, the lad on the right; far inside the dark doorway behind them the young woman works at the anvil in the glow
+    shot: medium shot at the smithy door from the yard
+    action: the woman walks the lad out of the door, looking back over her shoulder at her daughter at the anvil inside
+    lighting: mild grey morning, forge glow in the doorway
+    text:
+      - {type: narration, text: "She walked every customer to the door. I'd forgotten."}
+      - {type: speech, speaker: vale_mother, text: "She's a good girl. Works like a lad. Better than a lad.", at: [0.755, 0.144], to: [0.514, 0.26]}
+  - id: p27
+    frame: full
+    location: tollard_smithy
+    characters: [vale_mother]
+    pose: {vale_mother: 'sighing, her hands folded under her apron'}
+    shot: medium close-up of the woman in the yard
+    action: the small round woman sighs, her hands tucked under her apron, looking back at the door
+    lighting: mild grey morning
+    text:
+      - {type: speech, speaker: vale_mother, text: "Nineteen. All the girls she grew up with are married, back home.", at: [0.686, 0.375], to: [0.531, 0.229]}
+      - {type: speech, speaker: vale_mother, text: "She's no time for lads. Never has."}
+  - id: p28
+    frame: full
+    location: tollard_smithy
+    characters: [brenna, vale_mother, wren]
+    pose: {brenna: 'at the anvil far inside the door, hammering, not looking round', vale_mother: rolling her eyes, wren: 'at the edge of frame, seen from behind'}
+    facing: {wren: back}
+    blocking: the woman stands in the yard on the left rolling her eyes; the lad stands at the right edge, seen from behind; through the open door in the middle, the young woman hammers at the anvil inside, not looking round
+    shot: medium-wide shot from the yard into the open door
+    action: through the open smithy door the young woman keeps hammering without looking round; her mother rolls her eyes in the yard
+    lighting: mild grey morning, the forge glowing inside the door
+    text:
+      - {type: speech, speaker: brenna, text: "Who'd have the forge, then? If I married some lad.", at: [0.281, 0.083], to: [0.414, 0.322]}
+      - {type: speech, speaker: vale_mother, text: "She's got ears like a hawk.", at: [0.408, 0.477], to: [0.211, 0.337]}
+  - id: p29
+    frame: wide
+    gap: pause
+    location: valley_mill
+    characters: []
+    extras: "a big, quiet, broad-shouldered miller with flour on his clothes stands in the mill door beside a tall young woman in an apron, and four small boys of different heights play in front of them; all small with distance, their faces not clear"
+    shot: wide shot of a watermill across a stream, as a faded dream
+    action: a stone watermill in a green summer valley, the wheel turning; in its door a big miller and a young woman, and four small boys in front; the image washed out like a memory, edges fading to white
+    lighting: faded, warm, desaturated dream tones with a soft white vignette
+    style_ref: panels/19-p70.png
+    text:
+      - {type: narration, text: "She'd have married a miller, two valleys over."}
+      - {type: narration, text: "Four boys. The eldest named for her brother."}
+  - id: p30
+    frame: wide
+    location: valley_mill
+    characters: []
+    shot: the same wide shot of the watermill across the stream, as a faded dream
+    action: the same stone watermill in the green valley from the same spot, the wheel turning, the door shut, nobody there at all; the image washed out like a memory, edges fading to white
+    lighting: faded, cold, desaturated dream tones with a soft white vignette
+    style_ref: panels/19-p70.png
+    text:
+      - {type: narration, text: "There was no brother now. No miller. No boys."}
+  - id: p31
+    frame: full
+    location: tollard_smithy
+    characters: [wren, toll_keeper]
+    pose: {wren: 'standing alone in the road, arms at her sides', toll_keeper: 'far off on the bridge, shouting at a cart'}
+    blocking: the lad stands alone in the road in the foreground; behind on the right carts roll onto the bridge, and far off a stout man in a green coat shouts at one of them
+    shot: medium shot of the lad standing alone in the road
+    action: the slight bareheaded lad stands alone in the road with the carts going past behind him onto the bridge
+    lighting: mild grey morning
+    text:
+      - {type: narration, text: "I'd got all three of them out of the fire."}
+      - {type: narration, text: "Nobody knew that but me."}
+  # ── The bellows ─────────────────────────────────────────────────────────────
+  - id: p32
+    frame: full
+    scene_break: true
+    location: tollard_forge
+    characters: [brenna, wren]
+    pose: {brenna: 'at the anvil, jerking her head at the bellows', wren: standing in the doorway out of the cold}
+    camera: {at: [7.2, 5.0], look_at: door, lens: normal, height: eye}
+    positions: {brenna: [4.4, 3.0], wren: [4.0, 0.3]}
+    blocking: the young woman stands at the anvil in the foreground on the left, jerking her head back over her shoulder; the lad stands in the open doorway in the background on the right
+    shot: medium-wide shot from the back of the forge toward the door
+    action: the lad stands in the doorway out of the cold; at the anvil the young woman looks at him over the iron and jerks her head back over her shoulder
+    lighting: forge glow in front, grey winter daylight in the doorway
+    text:
+      - {type: narration, text: "I went back the next day, and the day after."}
+      - {type: speech, speaker: brenna, text: "If you're going to stand there, you can make yourself useful."}
+  - id: p33
+    frame: tall
+    location: tollard_forge
+    characters: [wren]
+    pose: {wren: 'working the long bellows pole with both hands, a long slow stroke'}
+    camera: {at: [4.4, 3.4], look_at: bellows, lens: normal, height: eye}
+    positions: {wren: [2.6, 4.9]}
+    shot: medium-full shot of the lad at the bellows
+    action: the lad works the long bellows pole with a long, slow, practised stroke; the coal fire beside him blazes white
+    lighting: white-hot glow of the forge fire on the lad's face
+    text:
+      - {type: narration, text: "My hands knew how. That was the trouble."}
+      - {type: narration, text: "I had to make them clumsy."}
+      - {type: sfx, text: "whoosh", sfx: soft}
+  - id: p34
+    frame: full
+    location: tollard_forge
+    characters: [brenna, wren]
+    pose: {brenna: 'flinching back from the anvil, shouting at the lad', wren: 'at the bellows, pole jammed down'}
+    camera: {at: [7, 0.6], look_at: [3.8, 4.4], lens: normal, height: eye}
+    positions: {brenna: [4, 3], wren: [2.6, 4.9]}
+    blocking: the young woman flinches back from the anvil in the middle ground on the right, shouting; the lad stands at the bellows in the background on the left
+    shot: medium-wide shot across the forge
+    action: the forge fire roars up too hot in a burst of sparks; the young woman flinches back with her arm up and shouts at the lad on the bellows
+    lighting: a sudden white flare of the forge fire
+    text:
+      - {type: sfx, text: "FWOOMP", sfx: fire}
+      - {type: narration, text: "Once I made it too hot on purpose, and she swore at me.", at: [0.353, 0.797]}
+  - id: p35
+    frame: full
+    location: tollard_forge
+    characters: [vale_smith]
+    pose: {vale_smith: 'on his stool, pot in his hands, watching the bellows steadily'}
+    camera: {at: [2.4, 3.8], look_at: stool, lens: normal, height: eye}
+    positions: {vale_smith: stool}
+    shot: medium shot of the old smith watching
+    action: the old smith sits on his stool with his pot and watches the lad across the room, steadily
+    lighting: forge glow from the right
+    text:
+      - {type: narration, text: "The fourth day."}
+      - {type: speech, speaker: vale_smith, text: "You've worked a forge.", to: [0.548, 0.229]}
+  - id: p36
+    frame: full
+    location: tollard_forge
+    characters: [wren, vale_smith]
+    pose: {wren: 'at the bellows pole, not looking round', vale_smith: 'on his stool, watching'}
+    camera: {at: [7.4, 2], look_at: [1.8, 3.6], lens: wide, height: eye}
+    positions: {wren: [2.6, 4.9], vale_smith: stool}
+    blocking: the lad at the bellows on the right, not looking round; the old smith on his stool on the left
+    shot: wide shot across the room from the tool rack
+    action: the lad keeps working the bellows without looking round; the old smith watches from his stool across the room
+    lighting: forge glow
+    text:
+      - {type: speech, speaker: wren, text: "My father's.", to: [0.715, 0.257]}
+      - {type: speech, speaker: vale_smith, text: "Where?", to: [0.241, 0.366]}
+  - id: p37
+    frame: full
+    location: tollard_forge
+    characters: [wren]
+    pose: {wren: 'at the bellows, eyes on the fire'}
+    shot: close-up of the lad's face in the firelight
+    action: the lad's face lit orange by the fire, eyes on the coals, giving nothing away
+    lighting: orange forge glow from one side, dark on the other
+    text:
+      - {type: speech, speaker: wren, text: "A long way off.", at: [0.479, 0.641], to: [0.47, 0.474], wrap: 0.205}
+      - {type: speech, speaker: wren, text: "It burned."}
+  - id: p38
+    frame: full
+    location: tollard_forge
+    characters: [vale_smith]
+    pose: {vale_smith: 'nodding slowly, then coughing into his fist'}
+    camera: {at: [2.4, 3.8], look_at: stool, lens: normal, height: eye}
+    positions: {vale_smith: stool}
+    shot: medium shot of the old smith nodding
+    action: the old smith looks at the lad a while longer, then nods slowly and coughs, and asks nothing else
+    lighting: forge glow from the right
+    text:
+      - {type: sfx, text: "hkk", sfx: soft, at: [0.605, 0.248]}
+  # ── Two lives ───────────────────────────────────────────────────────────────
+  - id: p39
+    frame: full
+    scene_break: true
+    location: tollard_hall
+    characters: [mother_hild, wren]
+    props: [novice_roll]
+    pose: {mother_hild: 'seated at the small table by the door, signing the roll without looking up', wren: 'standing in front of the table, hands folded'}
+    blocking: the abbess sits at the small table on the left, writing; the novice stands in front of the table on the right with her hands folded
+    shot: medium two-shot at the table by the door
+    action: the big abbess signs the novice's name on the roll without looking up; the novice stands with her hands folded; behind them the ward stretches away in two rows of cots
+    lighting: cold white winter light from the tall windows
+    text:
+      - {type: speech, speaker: mother_hild, text: "There are no outlying stations in a town, child.", at: [0.366, 0.073], to: [0.339, 0.254]}
+      - {type: speech, speaker: mother_hild, text: "There's the bridge and there's the chapel. People can count to two.", to: [0.804, 0.266], at: [0.72, 0.658]}
+  - id: p40
+    frame: wide
+    location: tollard_chapel
+    characters: [wren, novices]
+    pose: {wren: 'kneeling at a bench among the novices, head bowed', novices: 'kneeling at the benches, heads bowed'}
+    facing: {wren: back, novices: back}
+    blocking: the novices kneel in two rows at the benches facing the altar; the smallest kneels at the end of the front row on the left
+    shot: wide shot from the back of the cold chapel
+    action: a row of novices in white coifs kneel at prayer in the cold little chapel, breath steaming, two candles on the altar
+    lighting: grey early light from the round window, two candle flames
+    text:
+      - {type: narration, text: "Matins to noon, I was hers."}
+  - id: p41
+    frame: full
+    location: tollard_woodshed
+    characters: [wren]
+    pose: {wren: 'walking into the left end of the woodshed carrying a slop bucket'}
+    blocking: the novice walks into the open left end of the woodshed, carrying a bucket
+    shot: medium-wide side shot of the woodshed
+    action: the novice in her habit and coif carries a lidded slop bucket into the open left end of the long woodshed behind the chapel
+    lighting: grey noon light, frost on the mud
+    text:
+      - {type: sfx, text: "DONNG", sfx: bell}
+  - id: p42
+    frame: full
+    location: tollard_woodshed
+    characters: [wren]
+    pose: {wren: 'walking out of the right end of the woodshed, buckling his belt'}
+    blocking: the bareheaded lad walks out of the open right end of the woodshed toward the back lane
+    shot: the same medium-wide side shot of the woodshed
+    action: from the same spot, the slight bareheaded lad in the brown jerkin walks out of the open right end of the woodshed into the back lane, buckling his belt
+    lighting: grey noon light, frost on the mud
+    text:
+      - {type: narration, text: "The afternoons were the forge. The nights were the barn."}
+  - id: p43
+    frame: full
+    location: tollard_barn_inside
+    characters: [gage, wren]
+    props: [barn_lantern]
+    pose: {gage: 'sitting on a saddle by the lantern post, the unlit pipe in his teeth, glancing up', wren: 'coming down the aisle in the dark'}
+    blocking: the captain sits by the lantern post in the foreground on the left; the lad comes down the aisle between the sleepers in the background on the right
+    shot: medium shot inside the barn at night
+    action: the captain sits by the lantern with his cold pipe in his teeth and glances up at the lad coming in between the rows of sleeping men, and says nothing
+    lighting: one lantern, dark barn
+    text:
+      - {type: narration, text: "Gage never asked where the lad went. Gage never asked anything."}
+  # ── Sim Duckett's fever ─────────────────────────────────────────────────────
+  - id: p44
+    frame: wide
+    scene_break: true
+    location: tollard_hall
+    characters: [sim_duckett, iron_company, sister_agnet, wren, wounded_men]
+    pose: {sim_duckett: 'carried in a blanket between two men, limp, head lolling', iron_company: two men carrying a big man in a blanket down the aisle, sister_agnet: 'at the far end, pointing to the end cot under the window', wren: 'beside the tall sister, waiting'}
+    blocking: two sellswords carry a big man in a blanket down the aisle from the door in the foreground; at the far end the tall old sister points at the empty end cot under the window, with the novice beside her
+    shot: wide shot down the aisle of the ward
+    action: two sellswords carry a big feverish man slung in a blanket down the aisle between the rows of cots; at the far end the tall old sister points them to the empty end cot under the window; a novice waits beside her
+    lighting: cold white winter light from the tall windows
+    text:
+      - {type: narration, text: "The second week, the winter fever went through the barns.", at: [0.336, -0.072]}
+      - {type: narration, text: "Sister Agnet gave him to me.", at: [0.699, 0.989]}
+  - id: p45
+    frame: full
+    location: tollard_hall
+    characters: [wren, sim_duckett]
+    pose: {wren: 'sitting on a stool by the cot, sponging his face with a cloth, her coif pulled right down to her eyebrows', sim_duckett: 'lying in the cot, eyes shut, sweating'}
+    blocking: the novice sits by the cot on the left; the big man lies in the end cot on the right, under the window
+    shot: medium shot of the end cot
+    action: the novice sits by the end cot, her coif pulled down to her eyebrows, and sponges the big man's flushed face with a wet cloth
+    lighting: cold window light from above
+    props: [wash_basin, hospice_cot]
+    text:
+      - {type: narration, text: "I'd sat across the fire from him all autumn.", at: [0.248, 0.02]}
+  - id: p46
+    frame: full
+    location: tollard_hall
+    characters: [sim_duckett]
+    pose: {sim_duckett: 'lying in the cot, eyes opening, looking up and to the side'}
+    props: [hospice_cot]
+    shot: close-up of the big man's face on the pillow
+    action: at night the big feverish man opens his glassy eyes on the pillow and looks up at someone beside him
+    lighting: night, one hanging lamp, deep shadow
+    text:
+      - {type: narration, text: "The second night."}
+  - id: p47
+    frame: full
+    location: tollard_hall
+    characters: [sim_duckett, wren]
+    pose: {sim_duckett: 'looking up at the novice, frowning a little', wren: 'by the cot, seen from behind, coif down to her brows'}
+    facing: {wren: back}
+    blocking: the novice sits in the foreground on the left, seen from behind; the big man looks up at her from the cot on the right
+    shot: over-the-shoulder shot past the novice to the man in the cot
+    action: the big man looks up at the novice from his pillow, frowning, his eyes glassy
+    lighting: night, one hanging lamp
+    props: [hospice_cot]
+    text:
+      - {type: speech, speaker: sim_duckett, text: "You've a look of a lad we've got.", at: [0.743, 0.132], to: [0.696, 0.44]}
+  - id: p48
+    frame: full
+    location: tollard_hall
+    characters: [sim_duckett]
+    pose: {sim_duckett: frowning up as if at something far away}
+    props: [hospice_cot]
+    shot: close-up of the big man frowning up
+    action: the big feverish man frowns up as if she were a long way off
+    lighting: night, one hanging lamp
+    text:
+      - {type: speech, speaker: sim_duckett, text: "Ash. Little lad. Got my sword.", at: [0.717, 0.545], to: [0.492, 0.358]}
+      - {type: speech, speaker: sim_duckett, text: "He's a liar, that lad. Says he'll give it back."}
+  - id: p49
+    frame: full
+    location: tollard_hall
+    characters: [wren, sim_duckett]
+    pose: {wren: 'wringing out the cloth over the basin, eyes down', sim_duckett: 'eyes closing, drifting off'}
+    blocking: the novice on the left wrings out the cloth; the big man in the cot on the right closes his eyes
+    shot: medium two-shot by the cot
+    action: the novice wrings out the cloth over the basin, eyes down; the big man's eyes close and he drifts off
+    lighting: night, one hanging lamp
+    props: [wash_basin, hospice_cot]
+    text:
+      - {type: speech, speaker: wren, text: "He will.", to: [0.23, 0.25]}
+      - {type: speech, speaker: sim_duckett, text: "Hm."}
+      - {type: sfx, text: "drip", sfx: soft, at: [0.324, 0.637]}
+  - id: p50
+    frame: full
+    location: tollard_hall
+    characters: [sister_agnet, wounded_men]
+    pose: {sister_agnet: 'bent over the next cot, rebinding a splinted leg, not looking up', wounded_men: a groom lying in the cot with his leg in splints}
+    props: [hospice_cot]
+    shot: medium shot of the tall old sister at the next cot
+    action: the tall old sister bends over the next cot, rebinding a groom's splinted leg, and doesn't look up
+    lighting: night, one hanging lamp
+    text:
+      - {type: speech, speaker: sister_agnet, text: "They all see somebody, in the fever.", to: [0.499, 0.203]}
+      - {type: speech, speaker: sister_agnet, text: "Last week he thought I was his mother.", to: [0.426, 0.498], wrap: 0.296, at: [0.365, 0.567]}
+  - id: p51
+    frame: wide
+    location: tollard_barn_inside
+    characters: [wren, sim_duckett]
+    pose: {wren: 'just inside the doors with an armful of kindling', sim_duckett: 'sitting up in the straw with a blanket round him, a bowl in his lap'}
+    blocking: the lad comes in through the doors on the left with an armful of kindling; the big man sits up in the straw on the right with a blanket round him
+    shot: wide shot inside the barn
+    action: the lad comes into the barn with an armful of kindling; the big man sits up in the straw with a blanket round his shoulders, eating broth
+    lighting: grey afternoon light through the open doors
+    text:
+      - {type: narration, text: "The fever broke on the fourth day."}
+  - id: p52
+    frame: full
+    location: tollard_barn_inside
+    characters: [sim_duckett]
+    pose: {sim_duckett: 'staring at the lad, the spoon stopped halfway to his mouth'}
+    shot: medium close-up of the big man with the spoon halfway up
+    action: the big man stares at the lad for a long moment, the spoon stopped halfway to his mouth
+    lighting: grey afternoon light
+  - id: p53
+    frame: full
+    location: tollard_barn_inside
+    characters: [sim_duckett, wren]
+    pose: {sim_duckett: 'shaking his head as if to clear water from his ear, going back to his broth', wren: standing with the kindling}
+    blocking: the big man sits in the straw on the right shaking his head; the lad stands on the left with the kindling
+    shot: medium two-shot in the straw
+    action: the big man shakes his head like a man shaking water out of his ear and goes back to his broth; the lad stands holding the kindling
+    lighting: grey afternoon light
+    text:
+      - {type: speech, speaker: sim_duckett, text: "You've still got my sword.", at: [0.775, 0.067], to: [0.755, 0.257]}
+      - {type: speech, speaker: wren, text: "Next week.", to: [0.347, 0.152]}
+  - id: p54
+    frame: full
+    location: tollard_barn_inside
+    characters: [wren]
+    pose: {wren: 'lying on her back in the straw, wide awake, eyes on the dark roof'}
+    shot: high shot of the lad lying awake in the straw
+    action: the lad lies on his back in the straw among the sleeping company, wide awake, staring up at the dark beam
+    lighting: night, the lantern turned low
+    text:
+      - {type: narration, text: "The next man might come in with a broken leg and all his wits."}
+  - id: p55
+    frame: inset
+    location: tollard_barn_inside
+    characters: [wren]
+    pose: {wren: lying awake}
+    shot: extreme close-up of open eyes in the dark
+    action: the lad's open eyes in the dark, not sleeping
+    lighting: night, faint lantern glow
+    text:
+      - {type: narration, text: "I thought about how near a quarter of an hour is."}
+  # ── The forging ─────────────────────────────────────────────────────────────
+  - id: p56
+    frame: bleed
+    scene_break: true
+    location: tollard_forge
+    characters: [brenna, wren]
+    props: [forge_blade]
+    pose: {brenna: 'at the anvil, drawing out a long glowing bar with the hammer', wren: 'at the bellows, working the pole'}
+    camera: {at: [7.0, 0.6], look_at: [3.5, 4.2], lens: wide, height: eye}
+    positions: {brenna: [4.0, 3.0], wren: [2.6, 4.9]}
+    blocking: the young woman works at the anvil in the middle ground; the lad works the bellows in the background on the left, beside the glowing hearth
+    shot: wide shot across the forge
+    action: the young woman draws out a long bar of steel glowing orange on the anvil, the hammer coming down in a spray of sparks; behind her the lad works the bellows and the fire glows white
+    lighting: orange and white forge glow, the room dark around it
+    text:
+      - {type: narration, text: "She made the sword in the third and fourth weeks."}
+      - {type: sfx, text: "tink", sfx: soft}
+      - {type: sfx, text: "tink", sfx: soft}
+      - {type: sfx, text: "CLANG", sfx: metal}
+  - id: p57
+    frame: inset
+    location: tollard_forge
+    characters: [brenna]
+    props: [forge_blade]
+    pose: {brenna: 'working the hot metal with a small smith''s hammer, the tongs in her other hand'}
+    shot: close-up of the anvil
+    action: blacksmithing, on the anvil a long flat bar of orange-hot iron held in tongs, a small smith's hammer just touching it, a shower of bright orange sparks like a firework
+    lighting: warm orange glow of the hot iron
+    text:
+      - {type: sfx, text: "CLANG", sfx: metal}
+  - id: p58
+    frame: full
+    location: tollard_forge
+    characters: [brenna]
+    pose: {brenna: 'striking, eyes narrowed, face wet with sweat'}
+    shot: close-up of the young woman's face as she strikes
+    action: the young woman's face, lit orange from below, eyes narrowed, sweat on her brow, mid-stroke
+    lighting: orange glow from below
+    text:
+      - {type: narration, text: "She struck the way our father struck."}
+  - id: p59
+    frame: wide
+    location: tollard_forge
+    characters: [brenna, wren]
+    props: [forge_blade]
+    pose: {brenna: 'at the hearth, calmly turning the long iron bar in the coals with the tongs', wren: 'at the bellows, working the pole'}
+    camera: {at: [4, 1.2], look_at: [4.2, 5.2], lens: normal, height: eye}
+    positions: {brenna: [5, 4.7], wren: [2.6, 4.9]}
+    blocking: the lad works the bellows on the left; the young woman stands at the hearth on the right, turning the iron bar in the coals; both faces lit warm orange
+    shot: wide shot toward the hearth
+    action: a quiet working moment at the forge, the young woman slowly turns a long flat iron bar in the glowing coals with the tongs until it glows cherry red all over, the lad pumping the bellows beside her; both their faces lit warm orange
+    lighting: cherry-red glow of the hot iron and the white-hot coals
+    text:
+      - {type: sfx, text: "whoosh", sfx: soft, at: [0.806, 0.615]}
+    zoom: 1.3
+    focus: [1, 0]
+  - id: p60
+    frame: full
+    location: tollard_forge
+    characters: [brenna]
+    props: [forge_blade]
+    pose: {brenna: 'lifting the glowing blade out of the fire in the tongs and stepping to the tub'}
+    camera: {at: [3.4, 2.4], look_at: [5.6, 4.4], lens: normal, height: eye}
+    positions: {brenna: [5.6, 4.4]}
+    shot: medium shot of the young woman lifting the blade out
+    action: the young woman lifts the whole glowing cherry-red blade out of the fire in the tongs and turns in one step toward the quench tub
+    lighting: cherry-red glow of the blade
+  - id: p61
+    frame: full
+    location: tollard_forge
+    characters: [brenna]
+    props: [forge_blade]
+    pose: {brenna: 'plunging the blade edge first into the quench tub'}
+    shot: close-up of the blade going into the tub
+    action: the glowing blade goes into the dark water of the quench tub edge first, all of it at once; the water boils and spits
+    lighting: the red glow of the steel meeting dark water
+    text:
+      - {type: sfx, text: "SKREEEEE", sfx: metal}
+  - id: p62
+    frame: bleed
+    location: tollard_forge
+    characters: [brenna, wren]
+    pose: {brenna: 'standing over the tub, half hidden in steam', wren: 'at the bellows, half hidden in steam'}
+    camera: {at: doorway, look_at: hearth, lens: wide, height: low}
+    positions: {brenna: [5.8, 3.8], wren: [2.6, 4.9]}
+    blocking: the young woman stands over the tub on the right, the lad at the bellows on the left, both half hidden in a great column of steam
+    shot: wide low shot of the steam going up
+    action: a great column of white steam boils up out of the tub to the roof beams, filling the forge, the two figures dark in it
+    lighting: forge glow through white steam
+    text:
+      - {type: sfx, text: "HSSSSSSS", sfx: fire}
+    ratio: 1.2
+    focus: [1.2, 0.5]
+    zoom: 1.4
+  - id: p63
+    frame: full
+    location: tollard_forge
+    characters: [brenna]
+    pose: {brenna: 'standing over the tub with her eyes shut, listening, the tongs still in the water'}
+    shot: medium close-up of the young woman with her eyes shut
+    action: the young woman stands over the steaming tub with her eyes shut, listening hard, the tongs still holding the blade under the water
+    lighting: forge glow through drifting steam
+    text:
+      - {type: narration, text: "If a blade's going to crack in the quench, you hear it."}
+  - id: p64
+    frame: inset
+    gap: pause
+    location: tollard_forge
+    characters: [wren]
+    pose: {wren: 'holding her breath, very still'}
+    shot: close-up of the lad holding his breath
+    action: the lad holds his breath, very still, in the drifting steam
+    lighting: forge glow through steam
+  - id: p65
+    frame: full
+    location: tollard_forge
+    characters: [brenna]
+    props: [forge_blade]
+    pose: {brenna: 'holding the black blade up in the tongs, sighting down its length toward the door'}
+    camera: {at: [6.6, 4.6], look_at: door, lens: normal, height: eye}
+    positions: {brenna: [5.6, 3.6]}
+    shot: over-the-shoulder shot down the length of the blade toward the door
+    action: the young woman holds the quenched blade up in the tongs, black and grey now, and sights down its length toward the grey light of the door
+    lighting: grey daylight from the door, forge glow behind
+    text:
+      - {type: narration, text: "It didn't."}
+  - id: p66
+    frame: full
+    location: tollard_forge
+    characters: [brenna]
+    pose: {brenna: 'turning to the lad with a sudden wide grin'}
+    shot: medium close-up of the young woman grinning
+    action: the young woman turns to the lad and grins, a wide, crooked, delighted grin, the first one
+    lighting: forge glow on one side of her face
+    text:
+      - {type: narration, text: "Our father's grin. I'd had it too, once."}
+  # ── The marks ───────────────────────────────────────────────────────────────
+  - id: p67
+    frame: full
+    scene_break: true
+    location: tollard_barn_inside
+    characters: [wren]
+    pose: {wren: 'lying on her back in the straw, reaching up to cut a mark in the beam overhead with the point of her knife'}
+    shot: low shot from the straw up at the lad and the beam
+    action: the lad lies on his back in the straw and reaches up to scratch a short mark into the underside of the low beam overhead with the point of his knife
+    lighting: night, the lantern turned low
+    props: [barn_lantern]
+    text:
+      - {type: narration, text: "Seven marks to a week, and a line through them."}
+  - id: p68
+    frame: inset
+    location: tollard_barn_inside
+    characters: [wren]
+    pose: {wren: 'the knife point at the beam'}
+    shot: extreme close-up of knife marks cut into a dark beam
+    action: short knife-cut marks in the dark wood of the beam, in six groups of seven, each group struck through with a longer cut; a knife point adding to them
+    lighting: faint lantern light
+    text:
+      - {type: narration, text: "By midwinter there were six lines."}
+  - id: p69
+    frame: wide
+    gap: pause
+    location: fenn_farm
+    characters: []
+    props: [applewood_fox, applewood_hare, captain]
+    shot: wide shot up the snowy lane to the gate, as a faded dream
+    action: the steep lane up the hill deep in snow, the crooked thorn tree black and bare at the bottom, the flat stone under it white, and at the top the five-bar gate with three small wooden animals standing in a row on its top bar in the snow; nobody there; the image soft and pale like a memory
+    lighting: cold white snow light under a grey sky, soft white vignette
+    style_ref: panels/19-p70.png
+    text:
+      - {type: narration, text: "Three feet of snow in the Eastmarch, the carters said."}
+  - id: p70
+    frame: inset
+    location: fenn_farm
+    characters: []
+    props: [applewood_fox, applewood_hare, captain]
+    shot: close-up of three wooden animals on a snowy gate bar, as a faded dream
+    action: a small carved fox, a small carved hare and a small wooden toy horse stand in a row on the snowy top bar of a gate, snow on their backs
+    lighting: cold white snow light, soft white vignette
+    style_ref: panels/19-p70.png
+    text:
+      - {type: narration, text: "Marta would have taken them in. Rook wouldn't have let her."}
+  # ── The letter ──────────────────────────────────────────────────────────────
+  - id: p71
+    frame: full
+    scene_break: true
+    location: tollard_barn_inside
+    characters: [wren]
+    props: [barn_lantern]
+    pose: {wren: 'sitting up in the straw under the lantern, a sheet of paper on a board on her knees, a pen in her hand, not writing'}
+    shot: medium shot of the lad sitting up by the lantern
+    action: the lad sits up alone by the lantern among the sleeping company, a sheet of paper on a board on his knees and a pen in his hand, not writing yet
+    lighting: one lantern, the barn dark around it
+    text:
+      - {type: narration, text: "The night before midwinter."}
+  - id: p72
+    frame: full
+    gap: pause
+    location: campaign_tent
+    characters: []
+    extras: "only a big scarred man's hand and forearm in the sleeve of a quilted gambeson, nothing else of him in frame"
+    shot: close-up of a man's hand with a pen over a half-finished letter on a camp table, as a faded memory
+    action: a big scarred man's hand holds a pen over a half-finished letter on a camp table by a candle stub, not writing; beside it a little stack of folded letters, opened; the image washed out like a memory, edges fading to white
+    lighting: faded, desaturated memory tones, one candle, soft white vignette
+    style_ref: panels/19-p70.png
+    text:
+      - {type: narration, text: "She'd written to me every winter of the war. Eleven letters."}
+      - {type: narration, text: "By the time I'd finished one it was spring. I never sent it."}
+  - id: p73
+    frame: full
+    location: tollard_barn_inside
+    characters: [wren]
+    pose: {wren: 'looking down at the blank paper, pen still, very still'}
+    shot: close-up of the lad looking down at the paper
+    action: the lad looks down at the blank sheet of paper on his knees for a long time, the pen still
+    lighting: one lantern from the side
+    text:
+      - {type: narration, text: "I couldn't say anything a stranger couldn't say."}
+  - id: p74
+    frame: inset
+    location: tollard_barn_inside
+    characters: [wren]
+    pose: {wren: writing}
+    shot: close-up of a hand writing a few lines at the top of a sheet of paper
+    action: a small hand writes a few short lines at the top of the sheet in the lantern light; the rest of the page blank
+    lighting: warm lantern light
+    text:
+      - {type: narration, text: "For Brenna Vale, at the forge by the bridge."}
+  - id: p75
+    frame: full
+    location: tollard_barn_inside
+    characters: [wren]
+    pose: {wren: 'bent over the board on her knees, writing slowly'}
+    props: [barn_lantern]
+    shot: medium close-up of the lad writing by the lantern
+    action: the lad bends over the board on his knees and writes slowly by the lantern, careful over every word
+    lighting: one lantern, warm light on his face, dark barn
+    text:
+      - {type: narration, text: "I hope the forge is warm this winter, and that your father's chest is easier."}
+  - id: p76
+    frame: inset
+    location: tollard_barn_inside
+    characters: [wren]
+    pose: {wren: 'holding the folded letter, letting a drop of wax fall from the lantern candle onto it'}
+    shot: close-up of a drop of candle wax falling on a folded letter
+    action: a drop of pale candle wax falls onto the fold of a small folded letter held in a hand; no seal pressed into it
+    lighting: warm candle light
+    text:
+      - {type: narration, text: "I hope you find a little time for something that isn't iron."}
+      - {type: narration, text: "Someone wishes you well, and always will."}
+  - id: p77
+    frame: wide
+    location: tollard_smithy
+    characters: [toll_boy, wren]
+    pose: {toll_boy: 'crouching at the smithy door, pushing a small letter under it', wren: 'standing still at the end of the stone parapet, watching'}
+    blocking: a small boy in a big coat crouches at the smithy door on the left, pushing something under it; the lad stands at the end of the stone parapet in the foreground on the right, watching, his breath steaming
+    shot: wide shot of the smithy front in the dark before dawn
+    action: before light a small boy in a big coat crouches at the shut smithy door and slides a little folded letter under it; the lad stands at the end of the stone parapet in the dark, watching him do it
+    lighting: dark before dawn, frost, the faintest grey in the sky, no lights in the smithy
+  - id: p78
+    frame: full
+    location: tollard_smithy
+    characters: [wren]
+    pose: {wren: 'standing at the parapet in the dark, breath steaming, watching'}
+    shot: medium close-up of the lad in the dark
+    action: the lad stands at the parapet in the dark with his breath steaming, watching the shut smithy door
+    lighting: dark before dawn, frost, the first grey light
+    text:
+      - {type: narration, text: "It was midwinter morning. It wasn't late."}
+  # ── The sword ───────────────────────────────────────────────────────────────
+  - id: p79
+    frame: full
+    scene_break: true
+    location: tollard_forge
+    characters: [brenna, wren, vale_smith]
+    pose: {brenna: 'holding out the finished sword flat across both hands', wren: 'facing her', vale_smith: 'on his stool, watching'}
+    camera: {at: [7.4, 2.0], look_at: [2.8, 2.0], lens: normal, height: eye}
+    positions: {wren: [3.4, 1.4], brenna: [4.0, 2.4], vale_smith: stool}
+    blocking: the young woman stands on the right holding out the sword across both hands; the lad faces her on the left; the old smith watches from his stool in the background
+    shot: medium-wide shot of the handing over
+    action: the young woman holds out the finished sword flat across both hands to the lad; the old smith watches from his stool by the wall
+    lighting: forge glow and grey winter daylight from the door
+    text:
+      - {type: narration, text: "The sword was finished in the new year."}
+  - id: p80
+    frame: inset
+    location: tollard_forge
+    characters: [brenna]
+    pose: {brenna: 'holding the sword flat across her hands'}
+    shot: extreme close-up of the crossguard and grip, and the little hammer mark on the blade below the cross
+    action: the plain iron cross, the grip wrapped in black leather, and on the grey blade just below the cross a small hammer shape struck into the steel; held across strong freckled hands
+    lighting: forge glow
+  - id: p81
+    frame: full
+    location: tollard_forge
+    characters: [brenna]
+    pose: {brenna: 'tapping the mark on the blade with one finger, a jerk of her head toward her father'}
+    shot: medium close-up of the young woman with the sword
+    action: the young woman taps the little mark on the blade with one finger and jerks her head toward her father on his stool
+    lighting: forge glow
+    text:
+      - {type: speech, speaker: brenna, text: "That's ours.", at: [0.795, 0.215], to: [0.579, 0.213]}
+      - {type: speech, speaker: brenna, text: "Da used to put it on everything. He lets me put it on mine now.", to: [0.533, 0.241]}
+  - id: p82
+    frame: full
+    location: tollard_forge
+    characters: [wren]
+    pose: {wren: 'holding the sword point-down on the floor, leaning a little weight on it to flex the blade'}
+    camera: {at: [6.0, 2.4], look_at: [3.6, 1.4], lens: normal, height: eye}
+    positions: {wren: [3.6, 1.4]}
+    shot: medium shot of the lad flexing the sword against the floor
+    action: the lad sets the point of the new sword on the earth floor and leans a little weight on the grip so the blade gives, just slightly, and comes back
+    lighting: forge glow
+    text:
+      - {type: narration, text: "Three fingers in front of the cross. It was exactly right."}
+  - id: p83
+    frame: wide
+    location: tollard_smithy
+    characters: [wren]
+    pose: {wren: 'in the middle of a long slow cut with the sword held in both hands, the blade sweeping level'}
+    blocking: the lad stands in the middle of the iron-filled yard in front of the smithy, the sword sweeping out to the right
+    shot: wide shot of the lad in the yard
+    action: out in the yard among the cartwheel tyres and the pike-heads, the lad makes one long, slow cut through the air with the new sword in both hands, the blade sweeping level and stopping dead where he stops it
+    lighting: cold grey winter afternoon
+    text:
+      - {type: sfx, text: "shhff", sfx: soft}
+  - id: p84
+    frame: full
+    location: tollard_forge
+    characters: [brenna, wren]
+    pose: {brenna: leaning back against the anvil with her arms folded, wren: coming back in with the sword}
+    camera: {at: [2, 2.6], look_at: [4.6, 2.2], lens: normal, height: eye}
+    positions: {brenna: [4.9, 3.2], wren: [4, 1]}
+    blocking: the lad comes back in on the right with the sword; the young woman leans against the anvil on the left with her arms folded
+    shot: medium two-shot
+    action: the young woman leans against the anvil with her arms folded as the lad comes back in with the sword
+    lighting: forge glow, grey light from the door
+    text:
+      - {type: speech, speaker: brenna, text: "Well?"}
+      - {type: speech, speaker: wren, text: "It's good. It's very good.", to: [0.719, 0.147], at: [0.612, 0.065]}
+  - id: p85
+    frame: full
+    location: tollard_forge
+    characters: [brenna, wren]
+    pose: {brenna: 'pleased, trying not to show it, shrugging', wren: shaking her head}
+    camera: {at: [2, 2.6], look_at: [4.6, 2.2], lens: normal, height: eye}
+    positions: {brenna: [4.9, 3.2], wren: [4, 1]}
+    blocking: the young woman on the left, pleased, shrugging; the lad on the right, shaking his head
+    shot: medium two-shot, closer
+    action: the young woman looks pleased and tries not to show it; the lad shakes his head
+    lighting: forge glow
+    text:
+      - {type: speech, speaker: brenna, text: "I know it is.", to: [0.546, 0.091]}
+      - {type: speech, speaker: brenna, text: "You'll want a name for it. Soldiers always want a name.", to: [0.425, 0.373]}
+      - {type: speech, speaker: wren, text: "No.", to: [0.65, 0.511]}
+      - {type: speech, speaker: brenna, text: "Suit yourself.", to: [0.372, 0.469], at: [0.462, 0.661]}
+  - id: p86
+    frame: tall
+    location: tollard_forge
+    characters: [wren]
+    props: [brenna_letter]
+    pose: {wren: 'looking up at the beam over the bellows, very still'}
+    camera: {at: [4.6, 3.6], look_at: bellows, lens: normal, height: low}
+    positions: {wren: [3.6, 4.4]}
+    shot: low shot up past the lad to the beam over the bellows
+    action: over the bellows a small folded letter with a drop of wax on it is pinned to the low cross-beam with a horseshoe nail; the lad looks up at it, very still
+    lighting: forge glow from below
+  - id: p87
+    frame: full
+    location: tollard_forge
+    characters: [brenna]
+    pose: {brenna: 'nodding up at the pinned letter, snorting'}
+    camera: {at: [4.6, 2], look_at: [3.6, 4.8], lens: normal, height: eye}
+    positions: {brenna: [3.8, 4.4]}
+    shot: medium shot of the young woman by the bellows
+    action: the young woman nods up at the letter pinned to the beam and snorts, embarrassed and pleased
+    lighting: forge glow
+    text:
+      - {type: speech, speaker: brenna, text: "Came under the door. Midwinter morning. On the day, mind.", at: [0.292, 0.027], to: [0.524, 0.204]}
+      - {type: speech, speaker: brenna, text: "Somebody's sweet on me and too shy to say. Or mad.", at: [0.711, 0.466], to: [0.524, 0.204]}
+  - id: p88
+    frame: full
+    location: tollard_forge
+    characters: [brenna]
+    props: [brenna_letter]
+    pose: {brenna: 'looking up at the pinned letter, her face softening'}
+    shot: close-up of the young woman looking up at the letter
+    action: the young woman looks up at the letter on the beam a moment longer than she needs to, her face gone soft
+    lighting: forge glow from below
+    text:
+      - {type: speech, speaker: brenna, text: "Mam thinks it's the toll-keeper's boy.", at: [0.603, 0.595], to: [0.397, 0.438]}
+      - {type: speech, speaker: brenna, text: "Nobody's ever written to me before."}
+  - id: p89
+    frame: inset
+    location: tollard_forge
+    characters: [brenna, wren]
+    pose: {brenna: 'pressing a coin into the lad''s palm', wren: 'holding out her open hand'}
+    shot: close-up of a freckled hand pressing a copper coin into a small palm
+    action: a strong freckled hand presses one worn copper coin into the lad's small open palm
+    lighting: forge glow
+    text:
+      - {type: narration, text: "A copper back for luck, the way our father always had."}
+  # ── The barns ───────────────────────────────────────────────────────────────
+  - id: p90
+    frame: wide
+    scene_break: true
+    location: tollard_barns
+    characters: [dagny, wren, bram_hessel, corin_hessel, old_tam, gage]
+    pose: {dagny: 'admiring the new longsword held flat across both palms at chest height, lips pursed to whistle', wren: 'standing by her, waiting', bram_hessel: 'chatting and pointing at it, grinning', corin_hessel: 'laughing, shrugging', old_tam: 'peering at it, a ladle in his hand', gage: 'in the barn door behind, looking on'}
+    blocking: the big red-braided woman stands in the middle with the longsword lying flat across her palms; the lad stands beside her on the left; the blond twins argue on the right; the old cook peers in from the left; the captain stands in the barn door in the background
+    shot: wide shot of the barn yard
+    action: a friendly moment in the yard in front of the barns, the big red-braided woman admires the lad's new longsword lying flat across her palms like a gift and whistles; the two blond twins banter beside her; the old cook peers at it; the captain looks on from the barn door
+    lighting: late grey winter afternoon
+    text:
+      - {type: sfx, text: "fweeet", sfx: soft, at: [0.627, 0.081]}
+      - {type: speech, speaker: old_tam, text: "Very nice sword. Could you cut onions with it?", at: [0.229, 0.725], to: [0.225, 0.346]}
+  - id: p91
+    frame: full
+    location: tollard_barns
+    characters: [gage]
+    pose: {gage: 'in the barn door, giving one slow nod, then turning to go in'}
+    shot: medium shot of the captain in the barn door
+    action: the captain looks at the sword, then at the lad, nods once, and turns to go back inside
+    lighting: late grey winter afternoon
+    zoom: 1.4
+    focus: [0, 0]
+  - id: p92
+    frame: full
+    location: tollard_barn_inside
+    characters: [wren, sim_duckett]
+    props: [barn_lantern]
+    pose: {wren: 'standing, holding out the old sword in its scabbard', sim_duckett: 'sitting on his bedroll, drawing the sword an inch and looking down the blade suspiciously'}
+    blocking: the lad stands on the left holding out the old sword; the big man sits on his bedroll on the right, looking down the blade
+    shot: medium two-shot by the lantern
+    action: the lad hands the big man back his old sword; the big man draws it a hand's breadth and looks down the blade as if he expected it to be bent
+    lighting: one lantern, dark barn
+    text:
+      - {type: speech, speaker: wren, text: "Told you.", to: [0.195, 0.179], at: [0.41, 0.1]}
+      - {type: speech, speaker: sim_duckett, text: "You did."}
+  - id: p93
+    frame: full
+    location: tollard_barn_inside
+    characters: [wren]
+    props: [brenna_sword, barn_lantern]
+    pose: {wren: 'lying on her back in the straw, the new sword beside her, reaching up with the knife to the beam'}
+    shot: low shot from the straw up at the lad and the beam
+    action: the lad lies on his back in the straw with the new sword in its scabbard beside him and scratches one more mark into the beam overhead
+    lighting: night, the lantern turned low
+    text:
+      - {type: narration, text: "Nine lines, and four marks over."}
+  - id: p94
+    frame: inset
+    location: tollard_barn_inside
+    characters: [wren]
+    pose: {wren: 'lying in the dark, eyes on the beam, counting'}
+    shot: close-up of the lad's face in the dark, eyes on the beam
+    action: the lad lies in the dark with his eyes on the beam, counting the marks again
+    lighting: night, faint lantern glow
+    text:
+      - {type: narration, text: "I counted them again from the start, though I knew how many there were."}
+  # ── The binding ─────────────────────────────────────────────────────────────
+  - id: p95
+    frame: bleed
+    scene_break: true
+    location: barn_stall
+    characters: [wren]
+    props: [binding_linen]
+    pose: {wren: 'standing in the stall, holding the rolled linen strip in both hands, looking down at it'}
+    shot: medium-wide shot into the last stall before dawn
+    action: in the last stall at the dark end of the barn, between a dark horse's head and a grey horse's head over the partitions, the girl in the lad's jerkin stands holding a rolled strip of white linen in both hands, looking down at it
+    lighting: dark before dawn, faint grey light through a gap in the boards
+    text:
+      - {type: narration, text: "The morning we marched, before light."}
+  - id: p96
+    frame: full
+    location: barn_stall
+    characters: [wren]
+    facing: {wren: back}
+    pose: {wren: 'seen from behind, from the shoulders up, pulling the last turn of linen tight round her chest'}
+    shot: medium close-up from behind, framed from the shoulders up over the plank partition
+    action: seen from behind and from the shoulders up, the girl pulls the long linen strip tight round her ribs, her shoulder blades tense, her breath steaming; the partition hides everything below her shoulder blades
+    lighting: dark before dawn, faint grey light, her breath steaming
+    text:
+      - {type: narration, text: "Three times round, pulled hard, the way you'd strap a cracked rib."}
+  - id: p97
+    frame: inset
+    location: barn_stall
+    characters: [wren]
+    pose: {wren: 'teeth set, eyes shut against the tightness'}
+    shot: extreme close-up of the girl's face, teeth set
+    action: the girl's face with her teeth set and her eyes shut against the tightness
+    lighting: faint grey dawn light
+    text:
+      - {type: narration, text: "It hurt. It was meant to."}
+  - id: p98
+    frame: full
+    location: barn_stall
+    characters: [wren]
+    pose: {wren: 'lacing up the front of the jerkin, head down'}
+    shot: medium shot of the lad lacing the jerkin
+    action: in the stall the lad pulls the lacing of the brown jerkin tight up the front, head down, a horse's head over the partition beside him
+    lighting: faint grey dawn light
+    text:
+      - {type: narration, text: "I'd turned sixteen in the straw that winter. Nobody had known."}
+      - {type: narration, text: "Hew's jerkin had hidden everything in the autumn. It didn't any more."}
+  - id: p99
+    frame: full
+    location: barn_stall
+    characters: [wren]
+    pose: {wren: 'standing straight, breathing shallowly, one hand on the stall partition, turning to go'}
+    shot: medium close-up of the lad standing and breathing
+    action: the lad stands straight in the stall and breathes as far as he can, one hand on the partition, and turns toward the grey horse's head over it
+    lighting: first grey light of dawn
+    text:
+      - {type: narration, text: "Tomorrow, the same. And the morning after."}

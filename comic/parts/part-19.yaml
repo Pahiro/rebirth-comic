@@ -663,14 +663,14 @@ panels:
     frame: full
     location: quill_shop
     characters: [wren, quill]
-    pose: {wren: 'speaking evenly', quill: 'looking up from his book, the pen stopped'}
+    pose: {wren: speaking evenly, quill: 'looking up from his book, the pen stopped'}
     blocking: the lad on the left, the pawnbroker on the right
     shot: medium two-shot
     action: the pawnbroker's pen stops; he looks up
     lighting: one candle
     props: [quill_daybook, coin_purse]
     text:
-      - {type: speech, speaker: wren, text: "And I want you to buy grain."}
+      - {type: speech, speaker: wren, text: "And I want you to buy grain.", to: [0.344, 0.152]}
   - id: p61
     frame: full
     location: quill_shop
@@ -743,15 +743,15 @@ panels:
     frame: full
     location: quill_shop
     characters: [quill, wren]
-    pose: {quill: 'still grinning, talking through his fingers', wren: 'unsmiling'}
+    pose: {quill: 'still grinning, talking through his fingers', wren: unsmiling}
     blocking: the pawnbroker on the right, grinning; the lad on the left, unsmiling
     shot: medium two-shot
     action: the pawnbroker talks through his fingers, still grinning; the lad doesn't smile
     lighting: one candle
     text:
-      - {type: speech, speaker: quill, text: "He's in the Wheatsheaf most nights, selling a share to anybody for the price of a drink."}
-      - {type: speech, speaker: quill, text: "He'd sell the whole thing for a mule."}
-      - {type: speech, speaker: wren, text: "Then buy it for a mule."}
+      - {type: speech, speaker: quill, text: "He's in the Wheatsheaf most nights, selling a share to anybody for the price of a drink.", at: [0.303, 0.052], to: [0.606, 0.155]}
+      - {type: speech, speaker: quill, text: "He'd sell the whole thing for a mule.", at: [0.639, 0.409], to: [0.566, 0.292]}
+      - {type: speech, speaker: wren, text: "Then buy it for a mule.", to: [0.261, 0.353], wrap: 0.27, at: [0.278, 0.522]}
   - id: p68
     frame: full
     location: quill_shop
@@ -761,20 +761,20 @@ panels:
     action: the pawnbroker has stopped laughing; he speaks slowly, watching the lad
     lighting: one candle
     text:
-      - {type: speech, speaker: quill, text: "There's a factor from one of the Ironhills companies been at him too. Twice. Offered him less than a mule."}
+      - {type: speech, speaker: quill, text: "There's a factor from one of the Ironhills companies been at him too. Twice. Offered him less than a mule.", at: [0.307, 0.572], to: [0.535, 0.315]}
       - {type: speech, speaker: quill, text: "Lowrie told him to go to the Dark."}
       - {type: speech, speaker: quill, text: "Why would a mining company want a dead claim, little miss?"}
   - id: p69
     frame: inset
     location: quill_shop
     characters: [wren]
-    pose: {wren: 'meeting his eyes'}
+    pose: {wren: meeting his eyes}
     shot: close-up of the lad's eyes under the helm
     action: the lad's eyes under the helm brim are steady
     lighting: one candle
     text:
-      - {type: speech, speaker: wren, text: "I don't know."}
-      - {type: narration, text: "Which was true."}
+      - {type: speech, speaker: wren, text: "I don't know.", at: [-0.148, 0.242], to: [0.504, 0.63]}
+      - {type: narration, text: "Which was true.", at: [-0.098, 0.568]}
   - id: p70
     frame: wide
     location: ashgate_road
@@ -785,7 +785,7 @@ panels:
     style_ref: panels/18-p86.png
     text:
       - {type: narration, text: "The third winter of the old war: six men deserted in a week to go and dig."}
-      - {type: narration, text: "I didn't know anything about silver. I knew about men who run off to dig it."}
+      - {type: narration, text: "I didn't know anything about silver. I knew about men who run off to dig it.", at: [0.716, 1.044]}
   - id: p71
     frame: full
     location: quill_shop
@@ -795,21 +795,21 @@ panels:
     action: the pawnbroker sits back on his stool and looks at the lad as if at a rare and foolish thing
     lighting: one candle
     text:
-      - {type: speech, speaker: quill, text: "You're mad, little miss."}
-      - {type: speech, speaker: quill, text: "I've watched people throw their money away for twenty years and never once seen anybody do it so neatly."}
+      - {type: speech, speaker: quill, text: "You're mad, little miss.", at: [0.204, 0.042], to: [0.437, 0.243]}
+      - {type: speech, speaker: quill, text: "I've watched people throw their money away for twenty years and never once seen anybody do it so neatly.", at: [0.712, 0.483], to: [0.437, 0.243]}
   - id: p72
     frame: full
     location: quill_shop
     characters: [wren, quill]
-    pose: {wren: 'waiting', quill: 'picking his pen up again'}
+    pose: {wren: waiting, quill: picking his pen up again}
     blocking: the lad on the left waits; the pawnbroker on the right picks up his pen
     shot: medium two-shot across the counter
     action: the pawnbroker picks the pen up again
     lighting: one candle
     text:
-      - {type: speech, speaker: wren, text: "Will you do it?"}
-      - {type: speech, speaker: quill, text: "Whose name?"}
-      - {type: speech, speaker: wren, text: "Yours."}
+      - {type: speech, speaker: wren, text: "Will you do it?", to: [0.239, 0.122]}
+      - {type: speech, speaker: quill, text: "Whose name?", at: [0.722, 0.064], to: [0.752, 0.184]}
+      - {type: speech, speaker: wren, text: "Yours.", to: [0.23, 0.28]}
   - id: p73
     frame: full
     location: quill_shop
@@ -857,13 +857,13 @@ panels:
     frame: wide
     location: wendle_lane
     characters: [quill, wren, rusk_horse]
-    pose: {quill: 'standing in the shop doorway holding a candle in a dish', wren: 'untying the grey from a ring in the wall', rusk_horse: standing}
+    pose: {quill: standing in the shop doorway holding a candle in a dish, wren: untying the grey from a ring in the wall, rusk_horse: standing}
     blocking: the pawnbroker stands in the lit shop doorway on the left with a candle; the lad unties the grey horse in the dark lane on the right
     shot: medium-wide shot of the dark lane outside the shop
     action: the pawnbroker stands in his doorway with a candle while the lad unties the grey in the dark lane
     lighting: night, one candle in the doorway, the lane black
     text:
-      - {type: speech, speaker: quill, text: "There's talk."}
+      - {type: speech, speaker: quill, text: "There's talk.", at: [0.264, 0.503], to: [0.158, 0.1]}
   - id: p78
     frame: full
     location: wendle_lane
@@ -890,14 +890,14 @@ panels:
     frame: full
     location: wendle_lane
     characters: [wren, quill]
-    pose: {wren: 'standing by the horse', quill: 'sniffing, about to shut the door'}
+    pose: {wren: standing by the horse, quill: 'sniffing, about to shut the door'}
     blocking: the pawnbroker in the doorway on the left; the lad by the horse on the right
     shot: medium two-shot
     action: the pawnbroker sniffs and starts to close the door
     lighting: one candle in the dark
     text:
-      - {type: speech, speaker: wren, text: "What do you say?"}
-      - {type: speech, speaker: quill, text: "I say ghosts don't draw pay. Mind how you go, little miss."}
+      - {type: speech, speaker: wren, text: "What do you say?", to: [0.706, 0.25], at: [0.663, 0.105]}
+      - {type: speech, speaker: quill, text: "I say ghosts don't draw pay. Mind how you go, little miss.", at: [0.356, 0.546], to: [0.28, 0.226]}
   - id: p81
     frame: inset
     location: wendle_lane
@@ -947,7 +947,7 @@ panels:
     action: the column marches toward the camera down a bare road; behind it a grey wall of snow cloud stands at the back of the sky over the hills it has crossed
     lighting: cold flat afternoon light, the snow cloud dark grey behind
     text:
-      - {type: narration, text: "Six days. The snow came after us all the way. It didn't catch us."}
+      - {type: narration, text: "Six days. The snow came after us all the way. It didn't catch us.", at: [0.351, -0.009]}
   - id: p86
     frame: bleed
     location: tollard_valley
@@ -966,7 +966,7 @@ panels:
     action: the lad rides past a green pasture with sheep and trees still in yellow leaf, head turned, looking at them
     lighting: mild grey afternoon
     text:
-      - {type: narration, text: "I hadn't seen a field that wasn't black since the summer."}
+      - {type: narration, text: "I hadn't seen a field that wasn't black since the summer.", wrap: 0.454, at: [0.748, 0.074]}
   - id: p88
     frame: wide
     location: tollard_barns
@@ -976,7 +976,7 @@ panels:
     lighting: grey dusk, lamplight in the barn doors
     text:
       - {type: narration, text: "The hospice took the chapel, a quarter of an hour's walk away."}
-      - {type: narration, text: "I'd never been so close to both of my lives at once."}
+      - {type: narration, text: "I'd never been so close to both of my lives at once.", at: [0.711, 1.018]}
   # ── The second morning ──────────────────────────────────────────────────────
   - id: p89
     frame: full
@@ -992,26 +992,26 @@ panels:
     frame: full
     location: tollard_barns
     characters: [gage, wren, sim_duckett]
-    pose: {gage: 'standing over the lad, jerking his head back at the big man in the doorway', wren: 'looking up from the sword', sim_duckett: 'in the doorway behind'}
+    pose: {gage: 'standing over the lad, jerking his head back at the big man in the doorway', wren: looking up from the sword, sim_duckett: in the doorway behind}
     blocking: the captain stands on the left; the lad sits on the crate in the middle looking up; the big man leans in the doorway on the right behind
     shot: medium-wide shot at the barn door
     action: the captain stands over the lad and jerks his head back at the big man in the doorway
     lighting: mild grey morning
     text:
-      - {type: speech, speaker: gage, text: "That's Sim Duckett's spare."}
-      - {type: speech, speaker: gage, text: "Sim Duckett wants it back."}
-      - {type: speech, speaker: wren, text: "Yes, Captain."}
+      - {type: speech, speaker: gage, text: "That's Sim Duckett's spare.", at: [0.648, 0.125], to: [0.317, 0.136]}
+      - {type: speech, speaker: gage, text: "Sim Duckett wants it back.", at: [0.331, 0.303], to: [0.311, 0.203]}
+      - {type: speech, speaker: wren, text: "Yes, Captain.", at: [0.44, 0.552], to: [0.596, 0.439]}
   - id: p91
     frame: full
     location: tollard_barns
     characters: [gage]
-    pose: {gage: 'looking into the empty bowl of his pipe'}
+    pose: {gage: looking into the empty bowl of his pipe}
     shot: medium close-up of the captain looking into his empty pipe
     action: the captain takes his pipe out and looks into the bowl, which is empty
     lighting: mild grey morning
     text:
       - {type: speech, speaker: gage, text: "There's a smithy at the bridge end, this side. Does good work. Old man and his girl."}
-      - {type: speech, speaker: gage, text: "Go and get yourself measured for a proper one. The company'll stand you the price, and you'll pay it back by the spring."}
+      - {type: speech, speaker: gage, text: "Go and get yourself measured for a proper one. The company'll stand you the price, and you'll pay it back by the spring.", at: [0.644, 0.93], to: [0.37, 0.376]}
       - {type: speech, speaker: offpanel, text: "Yes, Captain."}
   - id: p92
     frame: wide
@@ -1039,14 +1039,14 @@ panels:
     location: tollard_smithy
     characters: [wren]
     facing: {wren: back}
-    pose: {wren: 'standing still in the road'}
+    pose: {wren: standing still in the road}
     shot: wide shot from behind the lad standing in the road, looking at the smithy
     action: the slight bareheaded lad stands alone in the cobbled road, seen from behind; ahead on the left the low stone smithy trails smoke from its chimney, its yard full of iron; carts roll past onto the long bridge on the right
     lighting: mild grey morning, smoke drifting
     text:
-      - {type: sfx, text: "tink", sfx: soft}
-      - {type: sfx, text: "tink", sfx: soft}
-      - {type: sfx, text: "CLANG", sfx: metal}
+      - {type: sfx, text: "tink", sfx: soft, at: [0.468, 0.306]}
+      - {type: sfx, text: "tink", sfx: soft, at: [0.468, 0.334]}
+      - {type: sfx, text: "CLANG", sfx: metal, at: [0.237, 0.396]}
   - id: p95
     frame: inset
     overlap: 0.15
@@ -1058,7 +1058,7 @@ panels:
     props: [vale_board]
     style_ref: panels/18-p71.png
     text:
-      - {type: sfx, text: "VALE", angle: 0, sfx: wood}
+      - {type: sfx, text: "VALE", angle: -15, sfx: wood, at: [0.363, 0.26]}
       - {type: narration, text: "The A was a little bigger than the rest. He'd never been able to do an A.", pos: below}
   - id: p96
     frame: full
@@ -1070,6 +1070,6 @@ panels:
     action: the slight bareheaded lad stands frozen in the road, lips parted, unable to move; behind him carts roll by onto the bridge
     lighting: mild grey morning
     text:
-      - {type: sfx, text: "tink", sfx: soft}
-      - {type: sfx, text: "CLANG", sfx: metal}
-      - {type: narration, text: "I couldn't make my feet go any further."}
+      - {type: sfx, text: "tink", sfx: soft, at: [0.142, 0.088]}
+      - {type: sfx, text: "CLANG", sfx: metal, at: [0.142, 0.138]}
+      - {type: narration, text: "I couldn't make my feet go any further.", at: [0.759, 0.505]}

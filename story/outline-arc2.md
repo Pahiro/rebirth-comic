@@ -329,6 +329,8 @@ quarry. Day 11: Cobb's Ford. **Who knows what:** Maribel has visited monthly sin
 Wren's secret; she knows the child is the soldier's, and now that Wren is the soldier. Hob has always
 known. Rook knows "the lady" as a lady.
 
+*(Prose signed off by Bennet 2026-11-18, when he asked for the part script; part 21 script built the same day, 102 panels.)*
+
 ### 22. Who's That
 High summer, a year from the gate. The tears. Something finally comes out of the applewood: a little
 knight, hilt at his lips. She brings it up the lane to Rook, who puts it on the gate bar by the fox and the

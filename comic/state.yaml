@@ -2524,3 +2524,396 @@ events:
     set:
       wren.holding: ''
     note: '"I put the sword down and went" (prose).'
+  - at: 20/p01
+    set:
+      time: morning, the second day at Tollard
+      weather: mild, grey and still, early winter, no snow
+      vale_mother.identity: 'the smith''s wife: woman, about 45, small and round, a soft round face with laugh lines, a smile that lifts one side of her mouth more than the other, steel-grey eyes'
+      vale_mother.hair: grey hair, once dark, pinned up in a bun under a plain white linen cap
+      vale_mother.holding: water_bucket
+    note: 'Ten years on from ch 3: ''grey-haired and small and round, in an apron'' (prose). Derived: about 45 (ch 3 had her about 33); the same red dress and shawl as ch 3.'
+  - at: 20/p06
+    set:
+      vale_mother.holding: ''
+      vale_smith.identity: 'the smith: man, past fifty, big-framed and broad still but gone soft and heavy, round-shouldered and stooped, a heavy belly, a broad weathered face, a square jaw under a short
+        full grey beard, heavy grey eyebrows he looks out from under, steel-grey eyes, a red-veined nose, big scarred hands'
+      vale_smith.hair: thinning grey hair cropped short, grey all over
+      vale_smith.outfit:
+        base: an old brown wool blanket round his shoulders over a sweat-stained grey linen shirt and a sooty brown leather apron, dark trousers, heavy boots
+        back: the brown wool blanket hanging round his shoulders
+      vale_smith.holding: vale_pot
+      brenna.identity: 'Brenna Vale: young woman, 19, tall for a woman (170 cm), strong and square-shouldered, with her father''s square jaw and broad shoulders, a narrow freckled face, steel-grey eyes, a
+        crooked grin that lifts one side of her mouth; strong forearms freckled and burned, dotted with a dozen small white burn scars'
+      brenna.hair: dark-brown hair tied up in a faded blue kerchief knotted at the nape, a few loose strands at her temples
+      brenna.outfit:
+        base: a sweat-dark undyed linen shirt with the sleeves rolled to the elbow, a heavy scorched brown leather smith's apron from the chest to below the knee, a dark-brown wool skirt kilted up to mid-calf,
+          thick grey wool stockings, heavy scuffed brown boots
+        back: the leather apron's strings crossed over the back of the linen shirt and tied at the waist, the knot of the blue kerchief at the nape
+      brenna.holding:
+      - forge_hammer
+      - forge_tongs
+    note: 'The smith ''past fifty, and grey all over now, and broad still, but the breadth had gone soft'', blanket and pot; Brenna 19, ''his jaw and his shoulders, brown hair tied up in a kerchief, sleeves
+      rolled to the elbow'', forearms ''freckled and burned... small white scars'' (prose). Derived: his grey beard, her skirt and apron.'
+  - at: 20/p10
+    set:
+      brenna.holding: forge_hammer
+    note: '"She finished the heat... put it back in the fire" (prose).'
+  - at: 20/p13
+    set:
+      brenna.holding: ''
+    note: '"She came and looked at me, wiping her hands" (prose).'
+  - at: 20/p23
+    set:
+      brenna.holding: forge_hammer
+  - at: 20/p32
+    set:
+      time: afternoon, the next day
+      weather: cold and grey, early winter
+    note: '"I went back the next day, and the day after" (prose).'
+  - at: 20/p35
+    set:
+      time: afternoon, the fourth day
+    note: '"on the fourth day" (prose).'
+  - at: 20/p39
+    set:
+      time: morning, the first day on the ward
+      weather: cold, grey winter morning
+      wren.outfit:
+        base: 'the habit of a Dawn Sisters'' novice: an ankle-length loose gown of undyed mid-grey wool with long plain sleeves and a high round neck, a plain grey wool cord tied at the waist; a close white
+          linen coif covering all her hair and her ears and coming down over her shoulders, tied under the chin with white strings, so only her face shows; black wool stockings and plain black leather shoes;
+          no veil, no jewellery'
+        back: plain back of the grey novice's habit, the white linen coif hanging over the back of her shoulders
+      wren.hair: very dark brown hair, almost black, cropped short, hidden completely under the white linen coif; only the edge of the dark fringe shows at her forehead
+    note: 'The hospice in the chapel hall: "So I was hers from Matins to noon" (prose).'
+  - at: 20/p41
+    set:
+      time: noon
+      wren.holding: slop_bucket
+    note: '"At the noon bell I took the slop bucket out to the woodshed" (prose).'
+  - at: 20/p42
+    set:
+      wren.outfit:
+        base: 'dressed as a young sellsword lad, bareheaded (the half-helm is off): a man''s sleeved jerkin of brown leather worn soft and dark at the seams, laced at the front, too big for her across the
+          shoulders and hanging loose to mid-thigh, the stitching gone at the left cuff; under it a plain undyed linen shirt; dark-brown wool breeches; a plain black leather belt with a short knife in a sheath
+          on the right hip and a leather sword frog on the left hip; good black leather knee boots, too fine for a sellsword'
+        back: the plain back of the loose brown leather jerkin, too wide across her shoulders
+      wren.hair: very dark brown hair, almost black, cropped short and ragged at the nape, a little evened out, the blunt fringe; no cap
+      wren.holding: ''
+    note: '"and Ash came out of the other side of it" (prose).'
+  - at: 20/p43
+    set:
+      time: night
+  - at: 20/p44
+    set:
+      time: morning, the second week
+      wren.outfit:
+        base: 'the habit of a Dawn Sisters'' novice: an ankle-length loose gown of undyed mid-grey wool with long plain sleeves and a high round neck, a plain grey wool cord tied at the waist; a close white
+          linen coif covering all her hair and her ears and coming down over her shoulders, tied under the chin with white strings, so only her face shows; black wool stockings and plain black leather shoes;
+          no veil, no jewellery'
+        back: plain back of the grey novice's habit, the white linen coif hanging over the back of her shoulders
+      wren.hair: very dark brown hair, almost black, cropped short, hidden completely under the white linen coif; only the edge of the dark fringe shows at her forehead
+      sim_duckett.outfit:
+        base: his gambeson and cloak off, in a sweat-soaked undyed linen shirt open at the neck and brown wool trousers, wrapped in a grey wool blanket
+        back: the grey wool blanket round him over the linen shirt
+      sim_duckett.injury: 'the winter fever: his moon face flushed red and running with sweat, his small eyes glassy and half shut, his lips cracked'
+    note: '"In the second week they carried Sim Duckett into the hall" (prose).'
+  - at: 20/p46
+    set:
+      time: night, the second night of the fever
+    note: '"On the second night he opened his eyes" (prose).'
+  - at: 20/p51
+    set:
+      time: afternoon, the fourth day of the fever
+      weather: cold and grey
+      wren.outfit:
+        base: 'dressed as a young sellsword lad, bareheaded (the half-helm is off): a man''s sleeved jerkin of brown leather worn soft and dark at the seams, laced at the front, too big for her across the
+          shoulders and hanging loose to mid-thigh, the stitching gone at the left cuff; under it a plain undyed linen shirt; dark-brown wool breeches; a plain black leather belt with a short knife in a sheath
+          on the right hip and a leather sword frog on the left hip; good black leather knee boots, too fine for a sellsword'
+        back: the plain back of the loose brown leather jerkin, too wide across her shoulders
+      wren.hair: very dark brown hair, almost black, cropped short and ragged at the nape, a little evened out, the blunt fringe; no cap
+      sim_duckett.injury: ''
+      sim_duckett.outfit:
+        base: sitting up with a grey wool blanket round his shoulders over his undyed linen shirt, brown wool trousers, his feet in grey wool socks
+        back: the grey wool blanket round his shoulders
+      sim_duckett.holding: company_bowl
+    note: '"The fever broke on the fourth day... Sim was sitting up in the straw with a blanket round him, eating Tam''s broth" (prose).'
+  - at: 20/p54
+    set:
+      time: night
+      sim_duckett.holding: ''
+  - at: 20/p56
+    set:
+      time: afternoon, the third week
+      brenna.holding:
+      - forge_hammer
+      - forge_tongs
+    note: '"She made the sword in the third and fourth weeks" (prose).'
+  - at: 20/p59
+    set:
+      time: afternoon, the fourth week
+      brenna.holding: forge_tongs
+    note: The hardening.
+  - at: 20/p66
+    set:
+      brenna.holding: ''
+  - at: 20/p67
+    set:
+      time: night, in the weeks before midwinter
+    note: The marks on the beam.
+  - at: 20/p69
+    set:
+      time: midwinter in the north (imagined)
+      weather: deep snow, three feet in the Eastmarch, a grey sky
+      fenn_farm.place: 'a small, hard-worked hill farm at Cobb''s Ford in deep midwinter snow: a steep lane buried in snow climbing from a single crooked thorn tree black and bare, the flat stone under it
+        white with snow at the bottom of the hill, to a low thatched stone farmhouse at the top with a plain wooden bench against its wall by the door; a long drystone wall about 1.2 m high along the top
+        of the lane beside a five-bar wooden yard gate; a muddy yard with a slatted wooden hen-house and brown hens, a small stone barn behind the house with an old gnarled apple tree beside it, a dark bramble
+        patch going brown behind the barn; the hedges and the hills all round white with snow'
+    note: 'Imagined: "the lane at Cobb''s Ford with the snow on it, and the thorn tree black, and the stone white, and a gate... with three wooden animals on the bar" (prose). Part 21 (spring) must set fenn_farm.place
+      back.'
+  - at: 20/p71
+    set:
+      time: night, the night before midwinter
+      weather: cold, still, frosty night; no snow in the south
+      wren.holding:
+      - letter_sheet
+      - goose_pen
+    note: '"a sheet of paper I''d bought from the toll-house clerk and a pen I''d borrowed from Brother Odo" (prose).'
+  - at: 20/p72
+    set:
+      time: night, in the old war (memory)
+  - at: 20/p73
+    set:
+      time: night, the night before midwinter
+  - at: 20/p76
+    set:
+      wren.holding: brenna_letter
+    note: '"sealed it with a drop of candle wax and no seal at all" (prose).'
+  - at: 20/p77
+    set:
+      time: before dawn, midwinter morning
+      weather: hard frost, dark and still
+      wren.holding: ''
+      toll_boy.holding: brenna_letter
+    note: '"before light, I gave the toll-keeper''s boy a copper to put it under the smithy door" (prose).'
+  - at: 20/p79
+    set:
+      time: afternoon, the new year
+      weather: cold, grey and dry, no snow
+      toll_boy.holding: ''
+      brenna.holding: brenna_sword
+    note: '"The sword was finished in the new year" (prose).'
+  - at: 20/p82
+    set:
+      brenna.holding: ''
+      wren.holding: brenna_sword
+    note: '"I took it from her" (prose).'
+  - at: 20/p86
+    set:
+      wren.holding: ''
+    note: The sword laid on the anvil while she pays.
+  - at: 20/p90
+    set:
+      time: late afternoon, the same day
+      wren.carrying: brenna_sword
+      dagny.holding: brenna_sword
+      sim_duckett.outfit: ''
+      sim_duckett.holding: ''
+    note: '"Dagny took it off me and looked down the blade and whistled" (prose). Sim back in his own clothes (weeks after the fever).'
+  - at: 20/p91
+    set:
+      dagny.holding: ''
+  - at: 20/p92
+    set:
+      time: night
+      wren.holding: sim_spare
+    note: '"I gave Sim Duckett his spare back that night" (prose).'
+  - at: 20/p93
+    set:
+      wren.holding: ''
+      wren.carrying: ''
+    note: '"with the sword beside me" (prose).'
+  - at: 20/p95
+    set:
+      time: before dawn, the morning the company marches north, the end of winter
+      weather: cold and dark, the thaw
+      wren.age: 'about 16 years old: still slim, slight and small for her age, her face a touch older and finer than at 15, still a head shorter than her elder
+        sister'
+      wren.holding: binding_linen
+    note: '"I''d turned sixteen in the straw at Tollard, in the last week of the winter" (prose). The binding starts here (moved from ch 21).'
+  - at: 20/p96
+    set:
+      wren.outfit:
+        base: bareheaded; the jerkin and shirt off and hung over the stall partition; a long strip of plain white linen wound flat and tight three times round her chest like a bandage for a cracked rib, covering
+          her completely from her armpits to the bottom of her ribs; bare shoulders and arms; dark-brown wool breeches, a plain black leather belt with a short knife in a sheath on the right hip, good black
+          leather knee boots
+        back: her bare shoulder blades above the flat white linen strip wound round her ribs; the breeches and belt below
+      wren.hair: very dark brown hair, almost black, cropped short and ragged at the nape, a little evened out, the blunt fringe; no cap
+      wren.holding: ''
+    note: '"Shirt off... Three times round" (prose). Panels show her only from behind or shoulders up.'
+  - at: 20/p98
+    set:
+      wren.outfit:
+        base: 'dressed as a young sellsword lad, bareheaded (the half-helm is off): a man''s sleeved jerkin of brown leather worn soft and dark at the seams, laced at the front, too big for her across the
+          shoulders and hanging loose to mid-thigh, the stitching gone at the left cuff; under it a plain undyed linen shirt; dark-brown wool breeches; a plain black leather belt with a short knife in a sheath
+          on the right hip and a leather sword frog on the left hip; good black leather knee boots, too fine for a sellsword'
+        back: the plain back of the loose brown leather jerkin, too wide across her shoulders
+      wren.hair: very dark brown hair, almost black, cropped short and ragged at the nape, a little evened out, the blunt fringe; no cap
+    note: '"Shirt on. Jerkin on. Buckle." (prose).'
+  - at: 21/p01
+    set:
+      time: morning on the march north, early spring
+      weather: mild and clear, pale spring sun, the snow gone
+      wren.outfit:
+        base: 'dressed as a young sellsword lad: an old pot-shaped steel half-helm with a single nose-guard and a hammered-out dent in the crown, worn low over her brows so its brim shades her eyes; a man''s
+          sleeved jerkin of brown leather worn soft and dark at the seams, laced at the front, too big for her across the shoulders and hanging loose to mid-thigh, the stitching gone at the left cuff; under
+          it a plain undyed linen shirt; dark-brown wool breeches; a plain black leather belt with a short knife in a sheath on the right hip and a leather sword frog on the left hip; good black leather knee
+          boots, too fine for a sellsword'
+        back: the plain back of the loose brown leather jerkin, too wide across her shoulders; the back of the steel half-helm
+      wren.hair: very dark brown hair, almost black, cropped short, hidden under the steel half-helm; only a few short dark strands show at the nape
+      wren.holding: ''
+      wren.carrying: brenna_sword
+    note: '"We marched north for seven days" (prose). Ash in the half-helm ("my cap", ch 19), at 16.'
+  - at: 21/p04
+    set:
+      time: afternoon, the eighth day
+      weather: cool and bright, high cloud
+    note: '"On the eighth day we turned off the King''s Road into the hills" (prose).'
+  - at: 21/p09
+    set:
+      time: dawn, the next day
+      weather: cold and clear, a thin mist in the bottom of the quarry
+    note: '"The company went up the track at dawn, quiet" (prose).'
+  - at: 21/p11
+    set:
+      dagny.holding: dagny_axe
+  - at: 21/p12
+    set:
+      time: early morning, the sun just reaching into the quarry
+    note: '"when the sun got into the cut" (prose).'
+  - at: 21/p18
+    set:
+      wren.holding: brenna_sword
+      wren.carrying: ''
+    note: '"the sword out" (prose).'
+  - at: 21/p23
+    set:
+      bram_hessel.holding: ''
+    note: '"the old drake took Bram''s crossbow out of his hands in its jaws" (prose).'
+  - at: 21/p36
+    set:
+      wren.holding: ''
+    note: '"with my sword in it, and I let go of the hilt just in time" (prose).'
+  - at: 21/p37
+    set:
+      lime_quarry.place: 'an old abandoned lime quarry cut deep into a green hillside: a long straight-sided cut of white limestone about 40 m wide, open at the front where a rough stony cart track comes
+        in, with sheer white rock walls about 6 m high on the left and the right and grass growing along the top edge of each wall; at the back, built into the white rock face, a row of five old stone lime
+        kilns side by side, each a round stone arch like an oven mouth, black and sooty inside, with a low domed stone roof, except the end kiln at the left end of the row, whose domed roof has fallen in,
+        leaving a ragged hole and broken stones heaped round it; against the inside of the left wall a long heap of loose white stone spoil sloping from the floor up to the top of the wall like a ramp, and
+        a smaller spoil heap against the right wall; the floor in front of the kilns trodden bare and littered with tufts of dirty sheep''s wool'
+    note: '"it fell twenty feet onto the roof of the end kiln, and the roof went in" (prose).'
+  - at: 21/p41
+    set:
+      time: late afternoon
+      dagny.holding: ''
+      bram_hessel.holding: ''
+      corin_hessel.holding: ''
+  - at: 21/p42
+    set:
+      time: dusk
+      wren.holding: brenna_sword
+    note: '"I got it out at dusk, climbing down into the broken kiln, and cleaned it on the wool" (prose).'
+  - at: 21/p44
+    set:
+      time: night
+      wren.outfit:
+        base: 'dressed as a young sellsword lad, bareheaded (the half-helm is off): a man''s sleeved jerkin of brown leather worn soft and dark at the seams, laced at the front, too big for her across the
+          shoulders and hanging loose to mid-thigh, the stitching gone at the left cuff; under it a plain undyed linen shirt; dark-brown wool breeches; a plain black leather belt with a short knife in a sheath
+          on the right hip and a leather sword frog on the left hip; good black leather knee boots, too fine for a sellsword'
+        back: the plain back of the loose brown leather jerkin, too wide across her shoulders
+      wren.hair: very dark brown hair, almost black, cropped short and ragged at the nape, a little evened out, the blunt fringe; no cap
+      old_tam.holding: tam_ladle
+    note: 'Derived: the helm off by the fire.'
+  - at: 21/p45
+    set:
+      time: night, no moon
+      wren.holding: ''
+      wren.carrying: brenna_sword
+    note: '"There was no moon" (prose).'
+  - at: 21/p46
+    set:
+      wren.holding: belt_knife
+    note: '"with my knife" (prose).'
+  - at: 21/p48
+    set:
+      wren.holding: quarry_heart
+    note: '"the size of my two fists, and still warm" (prose).'
+  - at: 21/p49
+    set:
+      wren.holding: ''
+    note: The heart goes grey and crumbles.
+  - at: 21/p54
+    set:
+      time: morning, the next day
+      weather: grey, mild morning
+      old_tam.holding: heart_sack
+    note: '"In the morning Tam came back from the quarry swearing" (prose).'
+  - at: 21/p55
+    set:
+      weather: clear spring morning
+      wren.outfit:
+        base: 'dressed as a young sellsword lad: an old pot-shaped steel half-helm with a single nose-guard and a hammered-out dent in the crown, worn low over her brows so its brim shades her eyes; a man''s
+          sleeved jerkin of brown leather worn soft and dark at the seams, laced at the front, too big for her across the shoulders and hanging loose to mid-thigh, the stitching gone at the left cuff; under
+          it a plain undyed linen shirt; dark-brown wool breeches; a plain black leather belt with a short knife in a sheath on the right hip and a leather sword frog on the left hip; good black leather knee
+          boots, too fine for a sellsword'
+        back: the plain back of the loose brown leather jerkin, too wide across her shoulders; the back of the steel half-helm
+      wren.hair: very dark brown hair, almost black, cropped short, hidden under the steel half-helm; only a few short dark strands show at the nape
+      old_tam.holding: ''
+    note: '"Back by dark, lad" (prose).'
+  - at: 21/p57
+    set:
+      time: late morning
+      weather: bright spring sun, mild, a few white clouds
+      fenn_farm.place: 'a small, hard-worked hill farm at Cobb''s Ford in spring: a steep bright-green lane climbing from a single crooked thorn tree covered all over in white blossom, white petals scattered
+        on the flat stone under it and on the lane, at the bottom of the hill to a low thatched stone farmhouse at the top with smoke rising from its chimney; a long drystone wall about 1.2 m high along the
+        top of the lane; a muddy yard with a slatted wooden hen-house and brown hens, a small stone barn behind the house, a small apple tree in pale new leaf beside the barn, a dark bramble patch behind
+        the barn; green hedges full of birds and green hills all round'
+      groom.outfit:
+        base: 'his good coat: a dark-brown wool coat with brass buttons, buttoned to the throat, his useless right arm in its grubby linen sling across the front of it; clean buff breeches, polished brown
+          riding boots'
+        back: plain back of the dark-brown wool coat
+      maribel.identity: 'Maribel Ashgrove: young woman, a fine oval face with a determined little chin, large serious grey eyes under straight dark brows, the freckles across the nose faded almost away'
+      maribel.age: 'about 20 years old, a young woman: a head taller than her sister, slim and graceful, a fine oval face, the freckles faded almost away, a composed, guarded, very still expression'
+      maribel.hair: thick, wavy dark chestnut-brown hair pinned up neatly at the back of her head under a small riding hat
+      maribel.outfit:
+        base: 'a dark-blue wool riding habit: a fitted jacket buttoned to the throat with a small white linen collar and long fitted sleeves, a long full dark-blue skirt looped up on one side for walking,
+          brown leather riding boots showing beneath; a small round dark-blue felt riding hat with a narrow brim and a short dark-green ribbon round the crown'
+        back: plain back of the fitted dark-blue jacket, the looped-up skirt, the short green ribbon at the back of the hat
+      maribel.holding: maribel_basket
+      marta_fenn.holding: ''
+      rook.holding: ''
+    note: 'Spring at Cobb''s Ford: "The thorn tree at the bottom of the lane was in flower" (prose). Maribel "in a dark blue riding habit with the skirt looped up, and a hat, and a basket" (prose); derived:
+      about 20, the green ribbon. Hob "in his good coat" (prose); the sling kept from the comic (prose: "with one arm").'
+  - at: 21/p70
+    set:
+      rook.holding: captain_painted
+    note: '"with Captain in her hand" (prose).'
+  - at: 21/p93
+    set:
+      rook.holding: hen_eggs
+      rook.carrying: captain_painted
+    note: '"with an egg in each hand and Captain under her arm" (prose).'
+  - at: 21/p94
+    set:
+      rook.holding: captain_painted
+      rook.carrying: ''
+  - at: 21/p97
+    set:
+      rook.holding: ''
+      rook.carrying: captain_painted
+    note: '"she put Captain in the front of her dress" (prose).'
+  - at: 21/p98
+    set:
+      time: early afternoon
+      rook.carrying: ''
+      maribel.holding: ''
+    note: '"she climbed back up on the gate and put Captain back on the bar" (prose).'
