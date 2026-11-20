@@ -15,7 +15,7 @@ documents in this repo that say otherwise predate this edition.
 - All 29 chapters passed through: (a) a sift of eleven independent reviewer reports (character-perspective
   reviews for Isolde, Edric, Maribel, Quill/Hob/Nib, Mother Hild, Agnet and the hospice, Rook, Rusk, the Iron
   Company, the antagonists, plus two independent reader reports), and (b) a fresh full read against the
-  character files, `meta/revision-arc1-2.md` carry-forward rules, and the arc outlines.
+  character files, `story/revision-arc1-2.md` carry-forward rules, and the arc outlines.
 - Every edit is logged per chapter in `reviews/ch-01.md` … `reviews/ch-29.md`, with the reviewer finding it
   answers or the reason the finding was rejected. Reviewer proposals were verified against the full text
   (several reviewers lacked chapters; some proposals were declined where the page already earns the silence).
@@ -44,9 +44,9 @@ a file that says "Bennet to settle":
    forces join-at-18: Cassian "should have been six" when Wren was born, with the war fifteen years away,
    so Millbeck (first war summer, Wren 15) is his 21st year, the war runs 21 to 33 (twelve years, matching
    ch-1's ash), and Wyle — the same calendar date in both lives, this-life Wren 12 — is his 18th year.
-   The carry-forward rule in `meta/revision-arc1-2.md` ("joined the Iron Company at 21") contradicts this
-   and needs Bennet's amendment; "forged sword at 19" survives either way. **BOUNDED DECISION FOR BENNET:
-   amend the rule to join-at-18, or say which dates he wants instead.**
+   The carry-forward rule in `story/revision-arc1-2.md` said "joined the Iron Company at 21" and
+   contradicted this. **DECIDED by Bennet, 2026-11-20: join-at-18.** The carry-forward rule has been
+   amended to match; "forged sword at 19" survives either way.
 8. **Rook's name in this life**: the narration calls her Rook from her first chapters — Wren's private name
    for her, carried from the old life, where the company coined it (ch-7). On the page Wren does say it
    aloud to her (ch-21), and the farm calls her "love". Kept as-is: no invented by-name, no naming scene —

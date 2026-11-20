@@ -65,8 +65,13 @@ From batch 1 (ch 1–4, 2026-11-20):
   from Cassian. Ch-11.md:272 ("Four years ago I'd watched the headwoman's face close") must fit the
   revised ch 7 (Quill's report, not Wren's own visit).
 - **Ch 7:354** (Maribel: the midwife told Isolde at the birth) now carries the decided fact; keep it.
-- **Ch 8: Cassian joined the Iron Company at 21** (ch 1: the sword at nineteen "before the war"; twelve
-  years of war). Fix "eighteen" at Wyle Crossing (ch-08.md:106–111).
+- **Ch 8: Cassian joined the Iron Company at 18.** Decided by Bennet 2026-11-20, superseding the
+  earlier 21 in this note. The book's arithmetic forces 18: Cassian "should have been six" when Wren
+  was born (ch 3) with the war fifteen years away; Millbeck, the first war summer (Wren 15), is his
+  21st year; the war runs twelve years to his death at 33 (ch 1's ash); Wyle Crossing, the same
+  calendar date in both lives (this-life Wren 12), is his 18th year. The sword at nineteen "before the
+  war" (ch 1) and Tollard's "twenty-one-year-old smith's son" in the war's first winter (ch 23) both
+  stand. "Eighteen" at Wyle Crossing (ch-08.md:106–111) stays.
 - **Ch 5 on:** Isolde took the oak practice sword out of the armoury (ch 4); the armoury itself is not
   locked (ch 5:149 still works). Isolde stood at the yard gate twice in Rusk's first month and saw only a
   clumsy girl. She has spoken more in ch 3–4 ("Who taught you that?"), so ch-05.md:387 "She never did"

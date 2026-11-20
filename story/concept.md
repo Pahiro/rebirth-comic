@@ -155,7 +155,7 @@ keeps that face on to be a blade of revenge: calm, precise, unreadable.
 - Cassian is erased. There's no smith's son. His sister never had a brother. The Iron Company never
   had its sergeant. He can never go back to his old life.
 - **The Ashfall War** begins when Wren is about 15. In the old timeline it lasted twelve years
-  (Cassian joined at 21 and died at 33). Without Cassian it goes **worse**: battles he won are now
+  (Cassian joined at 18 and died at 33, the war running from his twenty-first year). Without Cassian it goes **worse**: battles he won are now
   lost. She has to cover for the missing hero without anyone knowing it's her.
 - **Halden Brask fills the empty hero slot.** With no Cassian, the shield-brother who betrayed him
   becomes the kingdom's rising champion. He never earns it in person: he climbs by spending other
