@@ -82,3 +82,13 @@ a file that says "Bennet to settle":
   eleven reviewers alleged was either fixed or shown to be already handled on the page, with the reasoning in
   the per-chapter notes.
 - Delivery to the repository awaited GitHub write access at the time of preparation.
+
+## Author-directed revisions (2026-11-20, after first delivery)
+
+- ch-7: the overnight ridge excursion is replaced with a home-based version — Rusk's "Who is she?"
+  exchange on the market road (no lie; his help made open), and the failed shard attempt from the bell
+  tower. Lantern Hill geography unchanged: two days off, on the eastern ridges.
+- ch-9: the forms are won on skill alone — no edge, the stone dark, twenty-nine marks of thirty. She
+  steps out honestly meaning the middle of the list; her standards won't let her do Rusk's Twelve
+  badly, from the first movement. No lie count anywhere.
+- ch-13: the gate-night "I will" is now the only lie she ever tells him.
