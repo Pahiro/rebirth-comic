@@ -26,8 +26,10 @@ the aftermath), so Ashfall is now ch 13 and The Gate ch 14.
 - **Rook was in Merrow's cage in the old timeline too.** The charity secretly buys dragon-touched
   children for the Church. In the old life she was sold on to a farming family at 4 and was in
   their village when it burned at 9. She never told Cassian. Wren finds the cage he never saw.
-- **Wren can't find Rook early.** Rook never said where she was born, so when Rook's birth year
-  comes round, Wren has nothing to go on. She searches and fails. The first time she sees Rook in
+- **Wren can't find Rook early.** Rook never said where she was born; Cassian found her at Lessing, the
+  farm village she'd been sold to (ch 2), not Lantern Hill, where she was born (CLAUDE DECIDED
+  2026-11-20), so when Rook's birth year
+  comes round, Wren has nothing to go on but Lessing. Quill's tinker searches for her (ch 7) and fails. The first time she sees Rook in
   this life is in the cage.
 
 - **Isolde and Edric age from chapter 9 (decided 2026-11-09).** The bible still has Isolde at 30
@@ -49,28 +51,47 @@ the aftermath), so Ashfall is now ch 13 and The Gate ch 14.
 3. **Ninth Grade.** *(Written.)* Ages 0 to 6 as a montage: the cradle, cultivating before she can
    walk, learning the year and that Cassian Vale was never born, Maribel. The Kindling Rite: the
    stone barely flickers. Her father's face. She realises the stone can't see her.
-4. **The Bargain.** Ages 6–7. A quiet opening beat: Wren overhears the old midwife tell her father
-   that Isolde can bear no more children, so there will be no son, and the lands go to cousin
+4. **The Bargain.** Ages 6–7. A quiet opening beat: from the third stair Wren overhears her father tell
+   her mother what the midwife said (the midwife told Isolde at the birth, ch 7, and Edric on the
+   stairs, ch 3): Isolde can bear no more children, so there will be no son, and the lands go to cousin
    Roderic. Now she knows what she is to him. Wren's obsession with the sword; Lady Isolde is horrified. The deal:
    a proper lady first. Etiquette and dance, done perfectly and with gritted teeth. She's given a red silk
    hair ribbon for the dance lessons and hates it (plant: it becomes the cloth on Rook's spear in
    arc 5). Master Tobin Rusk arrives, and his first lesson goes wrong for him. He keeps her secret.
    Every lesson starts with **his salute**, an old knight's habit she finds ridiculous (plant: she
    gives it at his grave). Give Rusk at least one funny scene: he has to be loved before ch 14.
-5. **First Blood.** Age 8. A drake raids the estate's hunting grounds (or she slips away during a
-   hunt). She kills it alone, cuts out the heart, and the shard drinks it. The Wyrmheart awakens.
-   Far to the east, Vharoth opens one eye.
-6. **Nobody Knows.** *(Written.)* Ages 9–10 as a montage. Rusk refuses, she goes alone, and he
-   catches up and sets conditions (small ones only, home by first light) and keeps the secret from
-   Edric because of what the Church would do. Drake hunts at night and the hearts that start to change
-   her; the third drake, when he breaks his own rule and comes in after her. Edric suspects Rusk of
-   selling the hearts and covers for him anyway ("I don't want to know"); Rusk lets him think he's a
-   thief. The first heart she leaves. The information network of servants, Hob, and Quill the fence.
-7. **Somebody I Owe.** *(Written; split from chapter 6 on 2026-11-09.)* Ages 10–11. Maribel covers for
-   her, then blows up after falling out of the apple tree for her, and sets her own terms. The old
-   hound ("the way Father looks at the accounts"). Rook's birth year: the search along the eastern
-   ridges finds nothing. She comes home to learn Isolde stood at the nursery door every night and
-   never opened it. The chapter ends on the failure.
+5. **First Blood.** *(Written; revised 2026-11-20, batch 2.)* Age 8. A drake raids the estate. Edric gives
+   Rusk the ordering of the hunt; Roderic disobeys and throws; Hob, running in with the second spear, is
+   burned across arm, chest and face. Rusk sits with Hob that night. She kills the drake alone, cuts out
+   the heart, and the shard drinks it: the breakthrough to Tempered, named once; the core-shard-heart link
+   said once; mana colour (white, white-gold) planted at the pool. Maribel fetches Rusk ("Not Father");
+   Nurse sees the burned dress and says nothing; Isolde questions the physician. Rusk takes the credit
+   ("Foxes"). Far to the east, Vharoth opens one eye.
+6. **Nobody Knows.** *(Written; revised 2026-11-20, batch 2.)* Ages 9–10 as a montage. Rusk refuses, she
+   goes alone, and he catches up, tells the moon about the knight who ate hearts and was taken by the
+   Church ("I never saw one go to ash"), and sets conditions (small ones only, home by first light).
+   Drake hunts at night and the hearts that start to change her; the third drake, when he breaks his own
+   rule and comes in after her ("Smaller than that one"). Edric does the sum, suspects Rusk of selling
+   the hearts and covers for him anyway ("I don't want to know"); Rusk lets him think he's a thief. The
+   first heart she leaves. The network: Hob (kept on at half wage; she pays the other half; he has heard
+   the grey go out), the servants, and Quill the fence, whom Hob names; the Gold Street price is Cassian's
+   memory of Old Tam selling a drake hide. Rusk knows where she went: "Quill gives a fair weight, for a
+   thief."
+7. **Somebody I Owe.** *(Written; reworked 2026-11-20, batch 2, per Bennet's decision 7: no six-day ride.)*
+   Ages 10–11. Maribel covers for her (the doll, the paling under the apple tree), then blows up after
+   falling out of the tree for her, and sets her own terms (first light; "all of you"). The old hound
+   ("the way Father looks at the accounts"; Rusk fetches a spade). Rook's birth year: Lessing is the only
+   place Wren has, and she can't go. **She asks Quill** to search the ridge villages above Lessing for a
+   pale-eyed girl born this year: his questions ("She."), the Church story of touched children, his price
+   (three sacks and the tinker's fee), and "There's people pay for children like that." So Quill learns
+   what such children are worth and that a little lady wants one found, which leads to the grey wagon
+   (ch 10). The waiting: she looks in every Wendle cradle. One summer night she tells Rusk a drake is over
+   the ridge (the first lie; ch 9's count), tries the shard from the ridge top and finds nothing; Rusk:
+   "Who is she?" / "Somebody I owe." That night Isolde stands outside the closed nursery door and talks
+   to Maribel through it, then "Goodnight, Maribel". In the autumn Quill reads the tinker's report:
+   Lantern Hill wouldn't show him anything and the headwoman's face shut like a door (ch 11's ledger
+   proves the search right); the loft boy at Tarrow (Quill holds it back till she says why); the farm wife at Lessing; the tinker won't go again. No girl. The chapter ends on
+   the failure.
 8. **The Missing Hero.** *(Written, 2026-11-09: the court season in Solmere; Wyle Crossing and Wat Fenner; Halden at 18 picks up her fan; Merrow's betrothal and the pale-eyed orphan.)* Ages 12–13. The kingdom without Cassian: a battle he once won, in a border
    skirmish, is lost, and she reads the casualty lists. She sees Halden for the first time in this
    life, a charming young knight being groomed as a champion, and has to smile at him at a feast.

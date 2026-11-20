@@ -233,7 +233,8 @@ LoRA matters. Later chapters could be leaner, at 40–60 panels like most webtoo
 
 ### The old timeline (what Cassian knew)
 - In the war's fifth year, Cassian (26) found a starving 9-year-old standing untouched in the ash
-  of a burned village. Dragonfire had passed over her. She never said where she came from, and
+  of a burned village: **Lessing**, the farm village she'd been sold to (ch 2). He never knew she was
+  born at Lantern Hill. Dragonfire had passed over her. She never said where she came from, and
   he never pushed.
 - She followed the Iron Company and wouldn't leave. He saw that she drew mana faster than any
   knight, though the Church would have graded her Ninth, so he invented a spear style for her. She
@@ -245,8 +246,8 @@ LoRA matters. Later chapters could be leaner, at 40–60 panels like most webtoo
 - **Rook had been in Merrow's charity before, in the old timeline too.** Merrow's "refugee charity"
   isn't just a slave trade. It quietly buys up dragon-touched children for the Church, the ones the
   Kindling Rite would grade Ninth, and the Church keeps them as a cover-up. In the old timeline,
-  4-year-old Rook was sold on to a farming family as a field hand, and she was in their village
-  when it burned at 9. She was in a cage at 4 and never told him.
+  4-year-old Rook was sold on to a farming family as a field hand at Lessing, and she was in their
+  village when it burned at 9. She was in a cage at 4 and never told him.
 - That's the twist that makes the first honeypot personal: Cassian never knew the worst part of his
   daughter's life. Wren finds the cage he never saw.
 

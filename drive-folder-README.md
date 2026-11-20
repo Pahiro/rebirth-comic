@@ -47,3 +47,8 @@ A request with a non-empty `change` is a redo. Your previous attempt is attached
 Some panel requests list attachments under `results/` instead of `references/`: those are your own
 reference-sheet results (e.g. `results/r-0005_rook-v1.png`). Finish the sheet requests they name first,
 then attach those files to the panel. If you saved a sheet as .jpg, use the .jpg.
+
+## Audio (full-cast audiobook)
+Audio requests live in their own subfolder, `audio/`, with their own README, cast and results. They have
+nothing to do with the image requests here: Bennet triggers them separately ("new audio requests in Comic
+Handoff / Rebirth Comic / audio"), and image batches should ignore that folder.

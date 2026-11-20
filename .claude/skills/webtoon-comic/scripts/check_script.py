@@ -81,6 +81,18 @@ def panel_key(part, pid):
     return (int(part), int(m.group(1)))
 
 
+def map_now(lid, loc, state):
+    """The location's map with the landmarks the ledger has removed by now (`<loc>.landmarks_gone:
+    [barricade, smoke]`): a battle's wagons and smoke stay on the map for the night they burned and
+    are gone from the cameras a year later."""
+    gone = set((state or {}).get(f"{lid}.landmarks_gone") or [])
+    if not gone:
+        return loc["map"]
+    m = dict(loc["map"])
+    m["landmarks"] = {k: v for k, v in loc["map"]["landmarks"].items() if k not in gone}
+    return m
+
+
 def parse_at(at):
     m = re.fullmatch(r"(\d+)/p(\d+)", str(at).strip())
     if not m:
@@ -221,7 +233,7 @@ def location_look(lid, loc, state):
     if loc.get("sheet_layout"):   # replaces the generic three views (an inside-a-pen sheet came back as views from outside)
         look["sheet_layout"] = str(loc["sheet_layout"]).strip()
     for k, v in sorted(state.items()):
-        if k.startswith(lid + ".") and v:
+        if k.startswith(lid + ".") and v and k != f"{lid}.landmarks_gone":   # map-only, see map_now
             look[k.split(".", 1)[1]] = v
     return look
 
@@ -347,7 +359,7 @@ def build_prompt(bible, panel, state, refs=(), style_ref=None):
     if view:
         names = {c: str(bible["characters"][c]["identity"]).split(":")[0].strip()
                  for c in bible["characters"]}
-        pieces += cam.camera_text(cam.analyse(loc["map"], panel["camera"], panel.get("positions")), names)
+        pieces += cam.camera_text(cam.analyse(map_now(panel["location"], loc, state), panel["camera"], panel.get("positions")), names)
     if chars:
         # creatures (bible `creature: true`: a dragon, a horse with a name) are counted apart from people
         beasts = [c for c in chars if bible["characters"][c].get("creature")]
@@ -522,7 +534,8 @@ def check(comic, part_no):
             errors.append(f"{tag}: camera given but location '{panel['location']}' has no map")
         elif panel.get("camera"):
             try:
-                view = cam.analyse(loc["map"], panel["camera"], panel.get("positions"))
+                st_now = state_at(ledger, (part_no, int(str(panel.get("id", "p0"))[1:] or 0)))
+                view = cam.analyse(map_now(panel["location"], loc, st_now), panel["camera"], panel.get("positions"))
                 text = " ".join(str(panel.get(f, "")) for f in ("action", "blocking", "extras"))
                 for name, desc, why in view["hidden"]:
                     words = {name.replace("_", " ")} | set(loc["map"]["landmarks"][name].get("aliases") or [])
@@ -886,6 +899,27 @@ def write_sheets(comic, bible, part_no, manifest, pending):
                      f"sheet following the description above." if seed else ""))
         kind = "location" if cid.startswith("loc:") else "prop" if cid.startswith("prop:") else "character"
         lid = cid[4:] if cid.startswith("loc:") else None
+        # sheet_refs: [<sheet id>, ...] on a prop or location attaches other approved sheets (the creature
+        # lying in a wreck, the prop a place is built around) so the sheet draws them as they are. A sheet
+        # id that has no approved version yet makes this sheet wait for it.
+        src = (bible["locations"].get(lid) if lid else
+               (bible.get("props") or {}).get(cid[5:]) if cid.startswith("prop:") else None) or {}
+        waiting = []
+        for rid in src.get("sheet_refs") or []:
+            ok = [v for v in manifest.get(rid, []) if v.get("approved") and (comic / v["image"]).exists()]
+            if not ok:
+                waiting.append(rid)
+                continue
+            img = ok[-1]["image"]
+            attach = attach + [img]
+            prompt += (f" The attached {Path(img).name} is the approved reference sheet of {rid.split(':')[-1]}: "
+                       f"draw it exactly as on that sheet (shape, size, scales, head, colours); only its pose and "
+                       f"placement are as described above.")
+        if waiting:
+            lines += [f"## {cid} v{entry['version']}  ->  {entry['image']}",
+                      f"Wait: generate this after {', '.join(waiting)} is approved, because it is drawn with "
+                      f"that sheet attached. Run --write again to get its prompt.", ""]
+            continue
         if lid and bible["locations"][lid].get("map"):
             plan = f"maps/{lid}.png"
             (comic / "maps").mkdir(exist_ok=True)
@@ -1000,7 +1034,7 @@ def main():
             if pid == a.map and loc.get("map"):
                 (comic / "maps").mkdir(exist_ok=True)
                 out = comic / "maps" / f"part-{a.part:02d}-{pid}.png"
-                cam.draw_map(loc["map"], out, panel.get("camera"), panel.get("positions"),
+                cam.draw_map(map_now(panel["location"], loc, st), out, panel.get("camera"), panel.get("positions"),
                              title=f"{a.part}/{pid} at {panel['location']}")
                 print(f"wrote {out}")
     if a.show:

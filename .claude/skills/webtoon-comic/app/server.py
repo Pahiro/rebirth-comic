@@ -71,6 +71,16 @@ def made_here(led, target):
     return got[-1] if got else None
 
 
+
+def rejections_path():
+    """Sheets rejected in the editor, {image: {note, at}}: Claude turns each into a fixed description and a new request."""
+    return COMIC / "refsheets" / "rejections.json"
+
+
+def pasted_path():
+    """Sheets pasted in the editor, {image: when}: approved without an Instinct request behind them."""
+    return COMIC / "refsheets" / "pasted.json"
+
 def last_request(led, target):
     got = [(r, q) for r, q in led["requests"].items() if q.get("target") == target]
     return {"id": got[-1][0], "state": got[-1][1]["state"], "reason": got[-1][1].get("reason")} if got else None
@@ -465,11 +475,14 @@ def state(part):
                        "versions": vers})
     manifest = cs.load(COMIC / "refsheets.yaml") if (COMIC / "refsheets.yaml").exists() else {}
     sheets = []
+    pasted = load_json(pasted_path(), {})
+    rejected = load_json(rejections_path(), {})
     for key, vs in manifest.items():
         for v in vs:
             sheets.append({"key": key, "version": v["version"], "image": v["image"], "url": url(v["image"]),
                            "approved": bool(v.get("approved")), "first_needed": v.get("first_needed"),
                            "instinct": bool(made_here(led, v["image"])), "request": last_request(led, v["image"]),
+                           "pasted": v["image"] in pasted, "rejected": rejected.get(v["image"]),
                            "look": v.get("look"), "versions": versions_of(v["image"])})
     reqs = [dict(q, id=r) for r, q in led["requests"].items()]
     return jsonify({"panels": panels, "sheets": sheets, "requests": reqs,
@@ -592,6 +605,35 @@ def approve_sheet():
         for v in hit:
             v["approved"] = bool(body["approved"])
         (COMIC / "refsheets.yaml").write_text(yaml.safe_dump(manifest, sort_keys=False), encoding="utf-8")
+        if body["approved"]:
+            clear_rejection(body["image"])
+    return jsonify({"ok": True})
+
+
+def clear_rejection(image):
+    rj = load_json(rejections_path(), {})
+    if rj.pop(image, None) is not None:
+        rejections_path().write_text(json.dumps(rj, indent=1, ensure_ascii=False), encoding="utf-8")
+
+
+@app.post("/api/sheet/reject")
+def reject_sheet():
+    """Unapprove a sheet and keep the reason for Claude (scripts/rejections.py lists them)."""
+    body = request.get_json() or {}
+    note = (body.get("note") or "").strip()
+    if not note:
+        return jsonify({"error": "say what is wrong"}), 400
+    with LOCK:
+        manifest = cs.load(COMIC / "refsheets.yaml")
+        hit = [v for vs in manifest.values() for v in vs if v["image"] == body.get("image")]
+        if not hit:
+            return jsonify({"error": "no such sheet"}), 404
+        for v in hit:
+            v["approved"] = False
+        (COMIC / "refsheets.yaml").write_text(yaml.safe_dump(manifest, sort_keys=False), encoding="utf-8")
+        rj = load_json(rejections_path(), {})
+        rj[body["image"]] = {"note": note, "at": time.strftime("%Y-%m-%d %H:%M:%S")}
+        rejections_path().write_text(json.dumps(rj, indent=1, ensure_ascii=False), encoding="utf-8")
     return jsonify({"ok": True})
 
 
@@ -652,6 +694,49 @@ def paste_panel_image(part, pid):
     return jsonify({"ok": True, "size": list(size), "cancelled": req["id"] if job else None, "job": job})
 
 
+
+@app.post("/api/sheet-image")
+def paste_sheet_image():
+    """A fixed reference sheet drawn elsewhere (Gemini, ChatGPT, a paint-over): pasted or dropped on its card.
+    Saved at the sheet's own path as drawn (no crop: a sheet's views run to its edges); the old file moves to
+    replaced/; a request still waiting for it is cancelled; the version is marked approved."""
+    from PIL import Image
+    body = request.get_json() or {}
+    rel = body.get("image", "")
+    try:
+        img = Image.open(io.BytesIO(base64.b64decode(body.get("data", "").split(",", 1)[-1])))
+        img = img.convert("RGBA" if img.mode in ("RGBA", "LA", "P") else "RGB")
+    except Exception:      # noqa: BLE001
+        return jsonify({"error": "that isn't an image I can read"}), 400
+    with LOCK:
+        manifest = cs.load(COMIC / "refsheets.yaml")
+        hit = [v for vs in manifest.values() for v in vs if v["image"] == rel]
+        if not hit:
+            return jsonify({"error": "no such sheet"}), 404
+        target = COMIC / rel
+        stamp = time.strftime("%Y%m%d-%H%M%S")
+        for ext in ("png", "jpg", "jpeg", "webp"):
+            f = target.with_suffix("." + ext)
+            if f.exists():
+                (f.parent / "replaced").mkdir(exist_ok=True)
+                shutil.move(f, f.parent / "replaced" / f"{f.stem}.before-paste-{stamp}{f.suffix}")
+        target.parent.mkdir(parents=True, exist_ok=True)
+        img.save(target)
+        for v in hit:
+            v["approved"] = True
+        (COMIC / "refsheets.yaml").write_text(yaml.safe_dump(manifest, sort_keys=False), encoding="utf-8")
+        pasted = load_json(pasted_path(), {})
+        pasted[rel] = time.strftime("%Y-%m-%d %H:%M:%S")
+        pasted_path().write_text(json.dumps(pasted, indent=1), encoding="utf-8")
+        clear_rejection(rel)
+    req = last_request(ledger(), rel)
+    job = None
+    if req and req["state"] == "requested":
+        job = public(enqueue(f"Cancel {req['id']} (sheet {target.stem}: fixed art pasted)",
+                             [int(body.get("part") or 1), "cancel", "--only", req["id"]]))
+    return jsonify({"ok": True, "size": list(img.size), "cancelled": req["id"] if job else None, "job": job})
+
+
 @app.get("/api/overview")
 def overview():
     """Per part: panels waiting for Instinct, redraws that failed, and new versions not yet reviewed."""
@@ -667,7 +752,12 @@ def overview():
             continue
         n = int(m.group(1))
         st = load_json(status_path(n), {})
-        c = {"waiting": 0, "failed": 0, "new": 0, "review": 0}
+        c = {"waiting": 0, "failed": 0, "new": 0, "review": 0, "rejected": 0}
+        for pid, s_ in st.items():
+            q = last.get(f"panels/{n:02d}-{pid}.png", (None, {}))[1]
+            if s_.get("state") == "rejected" and q.get("state") != "requested" \
+                    and not needs_review(s_, COMIC / f"panels/{n:02d}-{pid}.png", True):
+                c["rejected"] += 1
         for target, (r, q) in last.items():
             if not str(target).startswith(f"panels/{n:02d}-"):
                 continue

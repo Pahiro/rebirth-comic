@@ -1,0 +1,1004 @@
+{
+ "chapter": 13,
+ "title": "Ashfall",
+ "voices": [
+  "COMPANY_MAN",
+  "EDRIC",
+  "GAGE",
+  "MARIBEL",
+  "NORTH_RIDER",
+  "ROOK_CHILD",
+  "RUSK",
+  "STEWARD",
+  "WREN_NARRATOR",
+  "WREN_YOUNG"
+ ],
+ "lines": [
+  {
+   "n": 1,
+   "voice": "WREN_NARRATOR",
+   "role": "title",
+   "text": "Chapter 13. Ashfall.",
+   "pause_after": 1.5
+  },
+  {
+   "n": 2,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I'd carved her a hare this time. It had long ears laid back along its spine and its legs bunched under it, ready to run. It was better than the fox. My hands were remembering more.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 3,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "She was waiting at the gate, the way she had been the time before, sitting on the top bar with her bare feet hanging and the fox in her lap. She'd seen us from the thorn tree. She always did.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 4,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I held up the hare. She took it and turned it over, and looked at the ears, and at me.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 5,
+   "voice": "ROOK_CHILD",
+   "role": "dialogue",
+   "text": "\"It's a rabbit.\"",
+   "direction": "age 5, critical",
+   "pause_after": 0.5
+  },
+  {
+   "n": 6,
+   "voice": "WREN_YOUNG",
+   "role": "dialogue",
+   "text": "\"It's a hare.\"",
+   "direction": "patient",
+   "pause_after": 0.5
+  },
+  {
+   "n": 7,
+   "voice": "ROOK_CHILD",
+   "role": "dialogue",
+   "text": "\"Why?\"",
+   "pause_after": 0.5
+  },
+  {
+   "n": 8,
+   "voice": "WREN_YOUNG",
+   "role": "dialogue",
+   "text": "\"Hares are fast,\"",
+   "direction": "gentle",
+   "pause_after": 0.25
+  },
+  {
+   "n": 9,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I said.",
+   "pause_after": 0.25
+  },
+  {
+   "n": 10,
+   "voice": "WREN_YOUNG",
+   "role": "dialogue",
+   "text": "\"Nothing catches them.\"",
+   "direction": "gentle",
+   "pause_after": 0.5
+  },
+  {
+   "n": 11,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "She thought about that. Then she put the hare beside the fox on the bar, side by side, facing down the lane, and climbed down, and walked a step behind me all morning, close enough to touch.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 12,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "When I went, she climbed back up and sat between them.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 13,
+   "voice": "ROOK_CHILD",
+   "role": "dialogue",
+   "text": "\"Are you coming back?\"",
+   "direction": "from the wall",
+   "pause_after": 0.5
+  },
+  {
+   "n": 14,
+   "voice": "WREN_YOUNG",
+   "role": "dialogue",
+   "text": "\"Yes.\"",
+   "pause_after": 0.5
+  },
+  {
+   "n": 15,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "At the bottom of the lane Master Rusk got up off the stone under the thorn tree, slowly, one knee and then the other, the way he got up from everything now.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 16,
+   "voice": "RUSK",
+   "role": "dialogue",
+   "text": "\"Same as last time?\"",
+   "direction": "at the bottom of the lane, fond",
+   "pause_after": 0.25
+  },
+  {
+   "n": 17,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "he said.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 18,
+   "voice": "WREN_YOUNG",
+   "role": "dialogue",
+   "text": "\"She called it a rabbit.\"",
+   "direction": "rueful",
+   "pause_after": 0.5
+  },
+  {
+   "n": 19,
+   "voice": "RUSK",
+   "role": "dialogue",
+   "text": "\"Well.\"",
+   "direction": "climbing up on the grey, cheerful",
+   "pause_after": 0.25
+  },
+  {
+   "n": 20,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "He climbed up on the grey.",
+   "pause_after": 0.25
+  },
+  {
+   "n": 21,
+   "voice": "RUSK",
+   "role": "dialogue",
+   "text": "\"It's a start.\"",
+   "direction": "climbing up on the grey, cheerful",
+   "pause_after": 2.0
+  },
+  {
+   "n": 22,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "He sang on the way home.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 23,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "He hadn't, not once, since the east road. All spring he'd ridden beside me with his mouth shut and his pipe cold, and I'd ridden beside him and not said anything about it, because there wasn't anything to say. And then that afternoon, somewhere above the ford, with the heat coming up off the road and the hills going gold, he cleared his throat and began The Bold Lancer of Ostmere, very loudly, with all the wrong words.",
+   "stress": [
+    "The Bold Lancer of Ostmere"
+   ],
+   "pause_after": 0.5
+  },
+  {
+   "n": 24,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I let him. I didn't even tell him they were wrong.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 25,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "Below us the whole valley lay open in the haze: the river, the road, the roofs of Ember Cross a day off to the east, and past them the ridges, black, with the smoke standing up off them in long still columns, the way it had all summer.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 26,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "Eleven days.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 27,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I'd known the date for fifteen years. Not from a calendar. I'd been there, the first time. The Iron Company had spent that whole summer at Millbeck, an hour north of here, hired by the Eastmarch lords to hunt the drakes coming west, and on the eleventh night from this one the ridges had come down. We'd watched it from the bridge. The fire had come down the valley like water finding its level, to Ember Cross and past it, and it had never once come up into these hills. Cobb's Ford was safe. That was why I'd said yes to it.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 28,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I'd known all summer that Gage was an hour away. I hadn't gone. I'd been saving it for the night.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 29,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "Master Rusk got to the end of the song and started it again from the beginning.",
+   "pause_after": 2.0
+  },
+  {
+   "n": 30,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I was on the bell tower when the ridges came down.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 31,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I went up most nights that summer. Nobody knew. You climb out along the roof ledge from the nursery window, the way I had when I was four, and there's a place behind the bell where the stone keeps the day's warmth until midnight. From there you can see the whole of the east.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 32,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "It started as a brightening, low down, as if somebody had opened a stove door a long way off. Then the whole line of the ridges lit at once, from one end to the other, and the glow came up under the smoke and turned it the colour of the inside of a forge.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 33,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "Ten days early.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 34,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I sat very still behind the bell and watched it, and told myself I'd miscounted. I hadn't. I'd counted every night for fifteen years.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 35,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "Then I saw where the light was going.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 36,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "Not down the valley. Not to Ember Cross. It was spreading west along the near side of the river, field by field, the way fire goes along a hedge, and the near side of the river was us.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 37,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "The first time, it had never come up into these hills. I'd have staked my life on that. I'd staked Rook's on it.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 38,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "Something went over, very high up. The stars went out behind it in a long black shape, and came back.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 39,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I took hold of the bell rope and rang it.",
+   "pause_after": 2.0
+  },
+  {
+   "n": 40,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "The farms came up in the dark.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 41,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "They came the way people come when they've been waiting all summer to be told: carts and barrows and dogs, a cow on a rope, children asleep on top of the bedding, an old woman on a donkey with a clock in her arms. They came up the drive and through the gates and into the yard, because a stone house with a wall and a gate is a better thing to be in than a farmhouse with a thatch, and everybody knew it.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 42,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "My father stood on the steps in his shirt and gave orders. I'd never heard him give an order to more than one person at a time. He did it well. He did it the way he did the accounts, in a flat, even voice, one line at a time.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 43,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "The women and children to the cellars. Everybody else to the gate.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 44,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "There was no everybody else, really. Ashgrove couldn't keep a guard; it couldn't keep a second carriage horse. There was Master Rusk. There was Hob and the two grooms, and Petch the gamekeeper with his boar-spear, and the men off the farms with pitchforks and flails and one rusty halberd that somebody's grandfather had brought home from a war. And my father, who went into the study and came out with his father's sword, which I'd only ever seen over the fireplace, and buckled it on over his shirt.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 45,
+   "voice": "EDRIC",
+   "role": "dialogue",
+   "text": "\"Bar the cellar door from inside,\"",
+   "direction": "on the steps, giving orders one line at a time, flat and even",
+   "pause_after": 0.25
+  },
+  {
+   "n": 46,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "he said to the steward.",
+   "pause_after": 0.25
+  },
+  {
+   "n": 47,
+   "voice": "EDRIC",
+   "role": "dialogue",
+   "text": "\"Don't open it to anyone you don't know.\"",
+   "direction": "on the steps, giving orders one line at a time, flat and even",
+   "pause_after": 0.5
+  },
+  {
+   "n": 48,
+   "voice": "STEWARD",
+   "role": "dialogue",
+   "text": "\"Yes, my lord.\"",
+   "pause_after": 0.5
+  },
+  {
+   "n": 49,
+   "voice": "EDRIC",
+   "role": "dialogue",
+   "text": "\"Master Rusk will bring my family down.\"",
+   "pause_after": 2.0
+  },
+  {
+   "n": 50,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "We didn't get there.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 51,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "We were in the hall, my mother and Maribel and me and the girls from the kitchen, with Master Rusk in front carrying a lamp, when the long windows on the garden side went in.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 52,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "It came through all of them at once, glass and lead and frame, into the hall in a great sliding crash, and stood up among the pieces. A drake. Grey-scaled, wingless, low and long as a plough horse, the heat coming off it in a shimmer and its mouth glowing at the back like a banked fire. It had come up through the orchard. It had come over the wall, the way I always did.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 53,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "It was between us and the kitchen passage, and the cellar steps beyond it.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 54,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "Somebody screamed. Not my mother. My mother put Maribel behind her and stood quite still.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 55,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "Master Rusk set the lamp down on the floor, carefully, the way you'd put down a cup. He drew his sword. Then he looked at me, and didn't say anything, and I didn't need him to.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 56,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I took the poker out of the hall fire.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 57,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "We went at it from both sides. We'd never once done it; we'd talked it through a hundred times, on the stump, in the dark, the way you talk about a thing you're never going to do. He took its eye with the lamp-light behind him and I took its attention, and when it turned on me I went backwards, away from the passage, down the hall, past the long table, out through the front door, and it came after me, because I was the one who'd hurt it. He came after it.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 58,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "Behind us I heard my mother's voice, quite level, telling the girls to go through. And Maribel's, not level at all.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 59,
+   "voice": "MARIBEL",
+   "role": "dialogue",
+   "text": "\"Wren. You better come back.\"",
+   "stress": [
+    "You better come back."
+   ],
+   "direction": "not level at all, desperate, shouted down the hall",
+   "pause_after": 2.0
+  },
+  {
+   "n": 60,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "We killed it in the yard.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 61,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "It came out through the front door after me, taking the frame with it, down the steps into the lamplight and the noise and the carts, and the farm horses went mad, and somebody's cow got loose. I put the poker into its mouth to make it bite, and while it bit, Master Rusk came in on its blind side and put his sword in behind the shoulder, exactly where I'd shown him, and leaned on it.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 62,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "It took a long time to stop moving. They do.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 63,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "When it had, he pulled his sword out and stood there with his hands on his knees, breathing. I was breathing too. It was the first time in eight years we'd ever fought anything side by side. It had been very easy.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 64,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "Over by the cellar door, in the light of the kitchen window, my mother stood on the top step with Maribel's hand in hers. She was looking at Master Rusk. He looked back at her and nodded, once.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 65,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "She went down. I heard the bar go across.",
+   "pause_after": 2.0
+  },
+  {
+   "n": 66,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "The gates at the bottom of the yard were shut, with two carts dragged across behind them, and the men standing along the carts with their pitchforks, looking out at the dark. Beyond the wall the fields were lit up orange to the east, low down, like the ridges had come across the river to us.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 67,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "A rider came up the road from the north at a gallop, going south, and pulled up at the gate long enough to shout. His horse was white with sweat. He had a child in front of him on the saddle.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 68,
+   "voice": "NORTH_RIDER",
+   "role": "dialogue",
+   "text": "\"Don't go north!\"",
+   "direction": "shouting, riding past",
+   "pause_after": 0.25
+  },
+  {
+   "n": 69,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "he shouted.",
+   "pause_after": 0.25
+  },
+  {
+   "n": 70,
+   "voice": "NORTH_RIDER",
+   "role": "dialogue",
+   "text": "\"There's drakes on the Millbeck road. There's sellswords holding the bridge so the carts can get over, but they won't hold it long. Don't go north.\"",
+   "direction": "shouting, riding past",
+   "pause_after": 0.25
+  },
+  {
+   "n": 71,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "And he was gone, south, into the dark.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 72,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "Sellswords holding the bridge.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 73,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I knew which sellswords. I knew which bridge. I'd held it. I'd held the far end of it, the first time, with a cart on my shoulder, while the captain held the near end with eleven men, and just before first light the big one had come up out of the river under the near end and taken him off it, and I'd been too far away. I'd watched it. I'd been watching it for twenty-seven years.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 74,
+   "voice": "EDRIC",
+   "role": "dialogue",
+   "text": "\"Master Rusk!\"",
+   "direction": "shouting from the gate",
+   "pause_after": 0.25
+  },
+  {
+   "n": 75,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "my father shouted, from the gate.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 76,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "Master Rusk looked at me. Then he looked at the gate, and the carts, and the men with pitchforks, and my father in his shirt with the sword over the fireplace buckled on wrong.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 77,
+   "voice": "RUSK",
+   "role": "dialogue",
+   "text": "\"Go down to your mother,\"",
+   "direction": "gentle, already decided",
+   "pause_after": 0.25
+  },
+  {
+   "n": 78,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "he said.",
+   "pause_after": 0.25
+  },
+  {
+   "n": 79,
+   "voice": "RUSK",
+   "role": "dialogue",
+   "text": "\"Go on. I'll hold the gate.\"",
+   "direction": "gentle, already decided",
+   "pause_after": 2.0
+  },
+  {
+   "n": 80,
+   "voice": "WREN_YOUNG",
+   "role": "dialogue",
+   "text": "\"I will,\"",
+   "direction": "the lie, evenly",
+   "pause_after": 0.25
+  },
+  {
+   "n": 81,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I said.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 82,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "That was the third lie.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 83,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "He didn't look at me to see if it was true. He hadn't, since the ridge. He just nodded, as if that settled it. Then he brought his sword up, there in the middle of the yard with the dead drake behind him and the fire in the east, and touched the hilt to his lips and the blade to his brow, the way he began every lesson, the way he'd done it the first morning in the practice yard when I was seven and it had looked faintly ridiculous.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 84,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I lifted the poker. I got it as far as my lips. It still looked ridiculous, and I still thought so, and I didn't finish it. I'd always meant to, one day, properly.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 85,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "He smiled at me. He turned and went down the yard to the gate.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 86,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I watched him go as far as the carts. I knew what he was. He was Cored, and old, and his knees went like a pair of pistols when he got down off anything, and he was going to stand behind a farm cart all night against things that had been coming west all summer, with nobody beside him who could do anything at all. I'd sent men over a river once knowing which of them wouldn't come back. I knew what I was doing. I did it the way I'd done it then: I counted it, and I looked at the number, and I went anyway.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 87,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "He looked round once, from the gate, to see me go in at the house door. I went in.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 88,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I went straight through the house, up to the nursery for my sword from under the loose board by the hearth, and out the other side.",
+   "pause_after": 2.0
+  },
+  {
+   "n": 89,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "The cap and breeches were in the tack room, behind the saddles, where they'd been since I was nine. I put them on in the dark. I rolled my dress up tight and pushed it down into a saddlebag. I took the bay, because the grey was his.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 90,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "Nobody saw me go. Everybody was looking east.",
+   "pause_after": 2.0
+  },
+  {
+   "n": 91,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "It's an hour to Millbeck at a walk. I didn't walk.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 92,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "The road north was full of people coming the other way: carts with lamps swinging under them, people on foot with bundles, a man pushing a barrow with an old woman in it, all of them coming south out of the glow with their faces lit orange on one side. I went up the verge past them. The ash had started. It came down very soft, like the first snow, and settled on the bay's mane and on my sleeves, and didn't melt.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 93,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I counted while I rode.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 94,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "The big one under the bridge had been old, and heavy, and it had taken three men's work to kill it the first time, after it had Gage. I was Tempered. I was fifteen, and small for it, and I had a girl's arms, however much I'd put into them. I could kill it. I couldn't kill it fast enough. Not in the time between it coming up out of the river and its jaws closing.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 95,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "So I did the thing I'd promised myself I'd never do again, in either life. I took the core in both hands, so to speak, and pushed.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 96,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "It isn't like the hearts. The hearts open you. This was shoving a door that wasn't ready to open, with my whole weight, while the horse ran. Something in my chest went like a seam tearing. Then something in my arms. I tasted iron. I kept pushing.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 97,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "The door gave.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 98,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I looked down at my hands on the reins, and the light had come out of them. Not under the skin, the way it had since I was eight. Out. A low red flicker along the edges of my fingers, like the last of a fire, and the ash that landed on them went up in sparks.",
+   "stress": [
+    "Out."
+   ],
+   "pause_after": 0.5
+  },
+  {
+   "n": 99,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I spat blood into the dark and kept riding.",
+   "pause_after": 2.0
+  },
+  {
+   "n": 100,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "The Millbeck bridge is old stone, three arches over the Corran, wide enough for one cart at a time. I came down to it in the last hour before light, and it was exactly as I'd left it twenty-seven years ago.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 101,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "The carts were still going over, one at a time, in a line all the way back up the road. At the near end there was a barricade of two overturned wagons and a ring of men behind it, and drakes in the smoke beyond it, three or four, coming and going. Every time one came at the wagons, the men met it, and it went back into the smoke, and the next cart went over.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 102,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "In the light of a burning wagon I saw a woman with an axe, very tall, with two red braids swinging down her back.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 103,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I looked away. I had to.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 104,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "Up above us, high over the river, something went across the stars, and didn't stop. He never stopped. He didn't need to.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 105,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I left the bay at the top of the bank and went down.",
+   "pause_after": 2.0
+  },
+  {
+   "n": 106,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I knew where to stand. I'd had twenty-seven years to think about it.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 107,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "He was at the near end, at the river side of the barricade, a grizzled, grey-bearded man in a battered steel cap with a pipe in his teeth that wasn't lit, shouting at a cart that had stuck its wheel. He had his back to the river. He'd had his back to the river the first time too. Nobody had ever thought a drake would come up out of the water.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 108,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I was on the parapet beside him before anyone saw me.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 109,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "The water under the near arch heaved. It came up out of the Corran all at once, streaming, as big as two horses, its mouth already open, exactly where it had come the first time, exactly when. It was very fast. It had been fast enough the first time.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 110,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "It wasn't fast enough now.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 111,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I put my sword into the light I'd torn open on the road, and the light went into the edge, and I swung, and the swing went on past the end of the blade, a long red arc in the dark, like a spark thrown off a wheel. It went through the drake's neck where it came over the parapet. It went through it the way the edge had gone through the silk.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 112,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "The head went one way and the body went back into the river, and the river closed over it.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 113,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "The light went out of my sword. My hands were shaking. There was blood in my mouth again.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 114,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "He was on his back on the planks where the drake's shoulder had knocked him, with his steel cap off and his grey hair full of ash. Alive. He looked up at me: a cropped-haired lad in a cap, black from head to foot.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 115,
+   "voice": "GAGE",
+   "role": "dialogue",
+   "text": "\"Well,\"",
+   "direction": "on his back on the planks, pipe in mouth, unhurried",
+   "pause_after": 0.25
+  },
+  {
+   "n": 116,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "he said. He took the pipe out of his mouth and looked at it, and put it back.",
+   "pause_after": 0.25
+  },
+  {
+   "n": 117,
+   "voice": "GAGE",
+   "role": "dialogue",
+   "text": "\"What do they call you, lad?\"",
+   "direction": "on his back on the planks, pipe in mouth, unhurried",
+   "pause_after": 0.5
+  },
+  {
+   "n": 118,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I didn't answer. I couldn't have. I hadn't heard his voice in twenty-seven years.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 119,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "Somebody behind him laughed, hoarse with smoke.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 120,
+   "voice": "COMPANY_MAN",
+   "role": "dialogue",
+   "text": "\"Ash,\"",
+   "direction": "hoarse with smoke, laughing",
+   "pause_after": 0.25
+  },
+  {
+   "n": 121,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "he said,",
+   "pause_after": 0.25
+  },
+  {
+   "n": 122,
+   "voice": "COMPANY_MAN",
+   "role": "dialogue",
+   "text": "\"by the look of him.\"",
+   "direction": "hoarse with smoke, laughing",
+   "pause_after": 2.0
+  },
+  {
+   "n": 123,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "The bridge held.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 124,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "The last cart went over just as the sky began to go grey behind the smoke. The drakes went back into it, and then they didn't come out again. Up on the ridge road we could see them going, long low shapes in the half-light, east, all of them, the way a dog goes when it's called.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 125,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "The Iron Company sat down on the bridge where it was standing.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 126,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I sat on the parapet with my sword across my knees and didn't look at them. I didn't need to. I knew every voice on that bridge: who was laughing, who was swearing, who was already asking where the pot was. Every one of them alive. Every one of them twelve years from the Throat. None of them knew me.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 127,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "Gage came and stood beside me with his arm strapped up and his pipe in his teeth. He looked at the river for a while, where the drake had gone down. He didn't ask me anything. He never did, the first time either. He waited for you to tell him.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 128,
+   "voice": "GAGE",
+   "role": "dialogue",
+   "text": "\"We're going south with the carts,\"",
+   "direction": "at last, sideways, casual",
+   "pause_after": 0.25
+  },
+  {
+   "n": 129,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "he said at last.",
+   "pause_after": 0.25
+  },
+  {
+   "n": 130,
+   "voice": "GAGE",
+   "role": "dialogue",
+   "text": "\"There's a lord down south wants his road kept open.\"",
+   "direction": "at last, sideways, casual",
+   "pause_after": 0.25
+  },
+  {
+   "n": 131,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "He looked at me sideways.",
+   "pause_after": 0.25
+  },
+  {
+   "n": 132,
+   "voice": "GAGE",
+   "role": "dialogue",
+   "text": "\"If you ever want work, lad, you know where to find us.\"",
+   "direction": "at last, sideways, casual",
+   "pause_after": 0.5
+  },
+  {
+   "n": 133,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I nodded. I didn't trust my voice.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 134,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "He went back to his company. I went up the bank to the bay, and got on, and turned her round.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 135,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "To the south, over the hills, the sky was grey and very still, and under it, where Ashgrove was, there was a long smear of smoke going straight up into the morning.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 136,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I rode.",
+   "pause_after": 0.25
+  }
+ ]
+}

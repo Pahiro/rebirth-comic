@@ -89,7 +89,7 @@ async function drawPartCounts() {
     const ov = await api('/api/overview');
     for (const o of $('#part').options) {
       const c = ov[o.value] || {};
-      const bits = [c.new ? `${c.new} new` : '', c.waiting ? `${c.waiting} waiting` : '', c.failed ? `${c.failed} failed` : ''].filter(Boolean);
+      const bits = [c.new ? `${c.new} new` : '', c.waiting ? `${c.waiting} waiting` : '', c.failed ? `${c.failed} failed` : '', c.rejected ? `${c.rejected} rejected` : ''].filter(Boolean);
       o.textContent = `Part ${o.value}${bits.length ? ' · ' + bits.join(', ') : ''}`;
     }
   } catch {}
@@ -111,6 +111,7 @@ function onKey(e) {
   else if (e.altKey && e.key === 'ArrowUp') { e.preventDefault(); step(-1); }
   else if (e.key === 'Escape') { $('#lightbox').hidden = true; closeModal(); if (S.multi.size > 1 && !typing) { selectOnly(S.sel); drawInspector(); drawHandles(); } }
   else if (!typing && !e.ctrlKey && !e.metaKey && !e.altKey && (e.key === 'a' || e.key === 'A') && $('#tab-panels').classList.contains('on')) { e.preventDefault(); approveAndNext(); }
+  else if (!typing && !e.ctrlKey && !e.metaKey && !e.altKey && (e.key === 'r' || e.key === 'R') && $('#tab-panels').classList.contains('on') && S.cur && panelEntry(S.cur)?.image) { e.preventDefault(); askReject(); }
   else if (!typing && (e.key === 'Delete' || e.key === 'Backspace') && S.sel != null) { e.preventDefault(); removeItem(S.sel); }
 }
 
@@ -141,12 +142,13 @@ function drawPanelList() {
     new: e => e.new_alt,
     waiting: e => e.request?.state === 'requested',
     failed: e => e.request?.state === 'failed' && !e.review,
+    rejected: e => isRejected(e),
   };
   const counts = Object.fromEntries(Object.entries(FILTERS).map(([k, f]) => [k, S.data.panels.filter(f).length]));
   for (const o of filt.options) o.textContent = o.textContent.replace(/ \(\d+\)$/, '') + (o.value === 'all' ? '' : ` (${counts[o.value]})`);
   $('#review-count').textContent = [waiting ? `${waiting} to review` : 'all reviewed',
     counts.new ? `${counts.new} new` : '', counts.waiting ? `${counts.waiting} waiting` : '',
-    counts.failed ? `${counts.failed} failed` : ''].filter(Boolean).join(' · ');
+    counts.failed ? `${counts.failed} failed` : '', counts.rejected ? `${counts.rejected} rejected` : ''].filter(Boolean).join(' · ');
   const all = $('#approve-all');
   all.hidden = !waiting;
   all.onclick = async () => {
@@ -717,10 +719,12 @@ function drawInspector() {
         `${req.id}: ${req.state === 'requested' ? 'waiting for Instinct' : req.state}`) : null,
       e.status.state ? h('span', { class: `tag ${e.status.state === 'approved' ? 'ok' : 'bad'}` }, e.status.state) : null),
     req?.reason ? h('div', { class: 'notes' }, h('div', { class: 'err' }, req.reason)) : null,
-    e.status.note ? h('div', { class: 'hint' }, `Note: ${e.status.note}`) : null,
+    e.status.note ? h('div', { class: e.status.state === 'rejected' ? 'notes' : 'hint' }, e.status.state === 'rejected' ? h('div', { class: 'err' }, `Rejected: ${e.status.note}`) : `Note: ${e.status.note}`) : null,
     h('div', { class: 'btns' },
       h('button', { onclick: () => setStatus('approved'), disabled: e.status.state === 'approved' && !e.review }, e.status.state === 'approved' && !e.review ? '✓ Approved' : '✓ Approve art'),
-      h('button', { onclick: () => askRedo('panel', S.cur, e) }, e.instinct || e.status.state ? 'Redraw with Instinct…' : 'Request from Instinct…'),
+      e.image ? h('button', { class: 'reject', onclick: () => askReject(), title: 'Say what is wrong. Claude turns it into a script fix and a new request (R)' },
+        e.status.state === 'rejected' && !e.review ? '✗ Rejected: edit reason…' : '✗ Reject…')
+        : h('button', { onclick: () => askRedo('panel', S.cur, e), disabled: req?.state === 'requested' }, req?.state === 'requested' ? 'Requested' : 'Request from Instinct…'),
       e.status.state ? h('button', { onclick: () => setStatus(null) }, 'Clear') : null));
 
   const versions = e.versions.length ? h('div', { class: 'versions' }, e.versions.map(v =>
@@ -757,9 +761,7 @@ function drawInspector() {
   if (focusEl) document.getElementById(focusEl)?.focus();
 }
 
-async function setStatus(state) {
-  let note = '';
-  if (state === 'redo') note = prompt('What is wrong?') || '';
+async function setStatus(state, note = '') {
   await api(`/api/status/${S.part}/${S.cur}`, { state, note });
   const e = panelEntry(S.cur);
   e.status = state ? { state, note } : {};
@@ -795,9 +797,15 @@ async function restore(target, file) {
 
 // ── fixed art drawn elsewhere (Gemini, ChatGPT): paste or drop it in as the panel ──
 function onPaste(ev) {
-  if (!$('#tab-panels').classList.contains('on') || !S.cur) return;
   const f = [...(ev.clipboardData?.items || [])].find(i => i.type.startsWith('image/'))?.getAsFile();
   if (!f) return;            // plain text pastes into fields as usual
+  if ($('#tab-sheets').classList.contains('on')) {
+    const s = S.data.sheets.find(x => x.image === S.sheetCur);
+    if (!s) { toast('Click the sheet card to replace first, then paste', 3500); return; }
+    ev.preventDefault();
+    return pasteSheet(s, f);
+  }
+  if (!$('#tab-panels').classList.contains('on') || !S.cur) return;
   ev.preventDefault();
   pasteArt(f);
 }
@@ -806,7 +814,14 @@ async function pasteFromClipboard() {
   try {
     for (const item of await navigator.clipboard.read()) {
       const type = item.types.find(t => t.startsWith('image/'));
-      if (type) return pasteArt(await item.getType(type));
+      if (type) {
+        const blob = await item.getType(type);
+        if ($('#tab-sheets').classList.contains('on')) {
+          const sh = S.data.sheets.find(x => x.image === S.sheetCur);
+          return sh ? pasteSheet(sh, blob) : toast('Click the sheet card to replace first', 3500);
+        }
+        return pasteArt(blob);
+      }
     }
     toast('No image on the clipboard. Copy the picture itself, not its file.', 4000);
   } catch (e) { toast(`Can't read the clipboard here: press Ctrl+V instead (${e.message})`, 5000); }
@@ -837,6 +852,34 @@ async function pasteArt(blob) {
 }
 
 // ── requests to Instinct ──────────────────────────────────────────────────
+// ── reject: a reason for Claude to turn into a script fix and a new request ──
+function isRejected(e) { return e.status.state === 'rejected' && !e.review && e.request?.state !== 'requested'; }
+
+function askReject() {
+  const pid = S.cur, e = panelEntry(pid);
+  if (!e) return;
+  const ta = h('textarea', { rows: 4, placeholder: 'What is wrong? e.g. the knight is too big, it should fit in her palm; Gage should be on her right; too dark' });
+  if (e.status.state === 'rejected') ta.value = e.status.note || '';
+  const go = async next => {
+    const note = ta.value.trim();
+    if (!note) { toast('Say what is wrong, so it can be fixed', 3000); ta.focus(); return; }
+    closeModal();
+    await setStatus('rejected', note);
+    toast(`${pid} rejected`, 1500);
+    if (next) { const ids = S.data.panels.map(x => x.panel.id), i = ids.indexOf(pid);
+      const n = S.data.panels.slice(i + 1).find(x => x.review) || S.data.panels.find(x => x.review);
+      if (n) openPanel(n.panel.id); }
+  };
+  ta.onkeydown = ev => { if (ev.key === 'Enter' && (ev.ctrlKey || ev.metaKey)) { ev.preventDefault(); go(true); } };
+  openModal(h('h2', {}, `Reject panel ${pid}`),
+    h('p', { class: 'muted' }, 'Nothing is sent yet. Claude reads the rejections, fixes the script or the sheets, and sends a new request.'),
+    ta,
+    h('div', { class: 'btns' }, h('button', { onclick: closeModal }, 'Cancel'),
+      h('button', { onclick: () => go(false) }, 'Reject'),
+      h('button', { class: 'primary', onclick: () => go(true), title: 'Ctrl+Enter' }, 'Reject and next')));
+  setTimeout(() => ta.focus(), 0);
+}
+
 function askRedo(kind, target, entry) {
   const made = entry.instinct;
   const ta = h('textarea', { rows: 4, placeholder: made ? 'e.g. her dress needs short puffed sleeves; the platform must be above head height' : 'optional: anything to be sure of' });
@@ -963,20 +1006,76 @@ function lookText(look) {
 function sheetCard(s) {
   const req = s.request;
   const waiting = req && req.state === 'requested';
-  return h('div', { class: `sheet${s.approved && s.instinct ? ' approved' : ''}` },
-    h('div', { class: 'pic' }, s.url ? h('img', { src: s.url, loading: 'lazy', onclick: () => lightbox(s.url), alt: '' }) : h('div', { class: 'none' }, 'not drawn yet')),
+  const done = s.approved && (s.instinct || s.pasted);
+  const drop = {
+    ondragover: ev => { ev.preventDefault(); ev.currentTarget.classList.add('over'); },
+    ondragleave: ev => ev.currentTarget.classList.remove('over'),
+    ondrop: ev => { ev.preventDefault(); ev.currentTarget.classList.remove('over');
+      const f = [...ev.dataTransfer.files].find(f => f.type.startsWith('image/')); if (f) pasteSheet(s, f); } };
+  return h('div', { class: `sheet${done ? ' approved' : ''}${S.sheetCur === s.image ? ' cur' : ''}`,
+      'data-image': s.image, onclick: ev => { if (ev.target.tagName !== 'BUTTON') markSheetCur(s.image); } },
+    h('div', { class: 'pic art-drop', title: 'Drop a fixed sheet here, or click the card and press Ctrl+V', ...drop },
+      s.url ? h('img', { src: s.url, loading: 'lazy', onclick: () => lightbox(s.url), alt: '' }) : h('div', { class: 'none' }, 'not drawn yet: drop or paste one here')),
     h('div', { class: 'body' },
       h('div', { class: 'title' }, `${s.key} v${s.version}`),
       h('div', {},
-        s.instinct ? h('span', { class: 'tag inst' }, 'Instinct') : h('span', { class: 'tag' }, s.url ? 'local draft' : 'missing'),
-        s.approved && s.instinct ? h('span', { class: 'tag ok' }, 'approved') : null,
+        s.instinct ? h('span', { class: 'tag inst' }, 'Instinct') : s.pasted ? h('span', { class: 'tag inst' }, 'pasted') : h('span', { class: 'tag' }, s.url ? 'local draft' : 'missing'),
+        done ? h('span', { class: 'tag ok' }, 'approved') : null,
         req ? h('span', { class: `tag ${waiting ? 'wait' : req.state === 'failed' ? 'bad' : ''}` }, `${req.id} ${waiting ? 'waiting' : req.state}`) : null),
       h('div', { class: 'hint' }, `first needed ${s.first_needed}`),
       h('div', { class: 'desc', title: lookText(s.look) }, lookText(s.look)),
       req?.reason ? h('div', { class: 'notes' }, h('div', { class: 'err' }, req.reason)) : null,
+      s.rejected ? h('div', { class: 'notes' }, h('div', { class: 'err' }, `Rejected: ${s.rejected.note}`)) : null,
       h('div', { class: 'btns' },
-        s.instinct ? h('button', { onclick: () => approveSheet(s, !s.approved) }, s.approved ? 'Unapprove' : '✓ Approve') : null,
-        h('button', { onclick: () => askRedo('sheet', s.image, s), disabled: waiting }, s.instinct ? 'Redraw…' : waiting ? 'Requested' : 'Request…'))));
+        s.instinct || s.pasted ? h('button', { onclick: () => approveSheet(s, !s.approved) }, s.approved ? 'Unapprove' : '✓ Approve') : null,
+        s.url && (s.instinct || s.pasted) ? h('button', { class: 'reject', onclick: () => rejectSheet(s) }, s.rejected ? '✗ Edit reason…' : '✗ Reject…')
+          : h('button', { onclick: () => askRedo('sheet', s.image, s), disabled: waiting }, waiting ? 'Requested' : 'Request…'),
+        h('button', { onclick: () => { markSheetCur(s.image); pasteFromClipboard(); }, title: 'Or click the card and press Ctrl+V, or drop a file on the picture' }, 'Paste fixed sheet'))));
+}
+
+function markSheetCur(image) {
+  S.sheetCur = image;
+  document.querySelectorAll('.sheet.cur').forEach(el => el.classList.remove('cur'));
+  [...document.querySelectorAll('.sheet')].find(el => el.dataset.image === image)?.classList.add('cur');
+}
+
+async function pasteSheet(s, blob) {
+  const url = URL.createObjectURL(blob);
+  const ok = h('button', { class: 'approve' }, `✓ Use as ${s.key} v${s.version}`);
+  openModal(h('h3', {}, `Replace the sheet ${s.key} v${s.version}?`),
+    h('div', { class: 'pair' },
+      h('div', {}, h('img', { src: url, alt: '' }), h('div', { class: 'cap' }, 'pasted')),
+      s.url ? h('div', {}, h('img', { src: s.url, alt: '' }), h('div', { class: 'cap' }, 'current')) : null),
+    h('div', { class: 'hint' }, "It's saved as drawn, with no crop. The current file is kept in replaced/, any request still waiting for this sheet is cancelled, and the sheet is marked approved."),
+    h('div', { class: 'btns' }, ok, h('button', { onclick: () => { closeModal(); URL.revokeObjectURL(url); } }, 'Cancel')));
+  ok.onclick = async () => {
+    ok.disabled = true;
+    try {
+      const data = await new Promise((res, rej) => { const r = new FileReader(); r.onload = () => res(r.result); r.onerror = rej; r.readAsDataURL(blob); });
+      const j = await api('/api/sheet-image', { image: s.image, data, part: S.part });
+      closeModal(); URL.revokeObjectURL(url);
+      if (j.job) trackJob(j.job);
+      await load();
+      toast(`${s.key} v${s.version}: fixed sheet in (${j.size.join('×')})${j.cancelled ? `, ${j.cancelled} cancelled` : ''}`, 3500);
+    } catch (err) { ok.disabled = false; toast(err.message, 5000); }
+  };
+}
+
+function rejectSheet(s) {
+  const ta = h('textarea', { rows: 4, placeholder: 'What is wrong? e.g. the cup has a lid, it must be open; the tent is mirrored' });
+  ta.value = s.rejected?.note || '';
+  const go = async () => {
+    const note = ta.value.trim();
+    if (!note) { toast('Say what is wrong, so it can be fixed', 3000); return; }
+    closeModal();
+    try { await api('/api/sheet/reject', { image: s.image, note }); await load(); toast(`${s.key} v${s.version} rejected`, 1500); }
+    catch (e) { toast(e.message, 5000); }
+  };
+  ta.onkeydown = ev => { if (ev.key === 'Enter' && (ev.ctrlKey || ev.metaKey)) { ev.preventDefault(); go(); } };
+  openModal(h('h2', {}, `Reject sheet ${s.key} v${s.version}`),
+    h('p', { class: 'muted' }, 'The sheet is unapproved, so no panel prompt uses it. Claude reads the reason, fixes the description and sends a new request.'),
+    ta, h('div', { class: 'btns' }, h('button', { onclick: closeModal }, 'Cancel'), h('button', { class: 'primary', onclick: go }, 'Reject')));
+  setTimeout(() => ta.focus(), 0);
 }
 
 async function approveSheet(s, approved) {

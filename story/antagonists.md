@@ -32,6 +32,15 @@ Each antagonist also mirrors something about Wren or her people, so they're more
   empty, and the Church's thousand-year purpose ends without it. He's proved right about everything
   and it saves him nothing.
 
+- **Why the Church is slow in arcs 1–2 (Bennet, 2026-11-19).** It does notice her: the grey flicker
+  and "Remarkable silk" (ch 9), and Merrow's raving that "the girl" did it (ch 11–12). Young Crane is a
+  junior examiner. Reporting that his own stone misread a girl would make him look a fool, so he
+  collects instead of reporting: ambition and caution together. Then the Ashfall (ch 13) sends every
+  priest east, and the papers sit in a box until arc 6. The interest still shows in small ways: after
+  the forms someone from the Church in Wendle asks about Lady Wren, and Quill hears it and tells her.
+  So in arc 2 the hospice is a risk as well as a cover: she's living under the Church's roof. Crane
+  has a character agent (`story/characters/crane.md`).
+
 ### King Osric the Third, the Crown
 *Already in ch 2 and 3: about 60 at the end of the old life, young (about 28) when Wren is born,
 "eyes that never stopped moving".*

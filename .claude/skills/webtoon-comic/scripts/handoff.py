@@ -336,6 +336,22 @@ def cmd_panels(a, comic):
     print("MESSAGE: " + message(led, handoff_folder(comic)))
 
 
+
+def pasted_over(comic, req):
+    """True when the target was replaced by art pasted in the editor (Gemini, ChatGPT, a paint-over)."""
+    import json
+    tgt = req.get("target", "")
+    if req.get("kind") == "sheet":
+        p = comic / "refsheets" / "pasted.json"
+        return p.exists() and tgt in json.loads(p.read_text(encoding="utf-8"))
+    m = re.match(r"panels/(\d+)-(p\w+)\.png$", tgt)
+    if m:
+        p = comic / "parts" / f"part-{int(m.group(1)):02d}.status.json"
+        st = json.loads(p.read_text(encoding="utf-8")) if p.exists() else {}
+        return "pasted" in (st.get(m.group(2)) or {}).get("note", "")
+    return False
+
+
 def cmd_pull(a, comic):
     led = load_ledger(comic)
     inbox = comic / "handoff-inbox"
@@ -353,6 +369,15 @@ def cmd_pull(a, comic):
             size = f.stat().st_size
             if req.get("bytes") in (None, size):
                 req["bytes"] = size
+                continue
+            if pasted_over(comic, req):
+                # Bennet pasted his own art after this result: keep his, file the redo beside it as a version
+                keep = comic / req["target"]
+                (keep.parent / "replaced").mkdir(exist_ok=True)
+                from PIL import Image
+                Image.open(f).save(keep.parent / "replaced" / f"{keep.stem}.redone-{rid}.png")
+                req["bytes"] = size
+                print(f"{rid}  redone on Drive, but the art was pasted in the editor: kept the pasted art, redo in replaced/")
                 continue
             print(f"{rid}  redone on Drive, refiling")
         if req["state"] == "failed" and f.suffix == ".txt":       # already reported

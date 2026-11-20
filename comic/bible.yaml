@@ -1515,6 +1515,73 @@ props:
   quarry_heart:   # ch 21: "the size of my two fists, and still warm... a dull red deep inside like a coal at the back of a grate"
     sheet: true
     description: "an old drake's heart the size of two fists held together, dark red, heavy and wet, with a faint dull red light deep inside it like a coal at the back of a grate"
+  fallen_drake:   # derived (ch 21; on its side since 2026-11-19, on its back came out with an upside-down face): fixes the drake's size and lie in the end kiln for every shot, outside and in. Redesigned 2026-11-19: roof and upper walls gone (a low ring), because "half inside, half out of a hole" failed three times
+    sheet: true
+    sheet_refs: [quarry_drake]
+    sheet_layout: >-
+      Object reference sheet on a plain light-grey background with soft studio lighting, fully rendered and
+      painted with realistic shading: exactly three views of the SAME wrecked kiln with the SAME dead drake
+      lying in it, at the same scale, separated by clear gutters. View 1, the large top view: from the ground
+      in front at eye level, the whole ring and the whole drake. View 2: from high up on the left, looking down
+      into the ring. View 3: inside the ring at the kneeling mannequin's level, looking at the drake's chest and
+      head with the broken wall round them and open sky above. The ring, the drake's pose and every leg are
+      identical in all three views; never mirror a view
+    description: >-
+      the old drake lying dead on its side in the wreck of the end lime kiln. The kiln's domed roof and the top
+      of its walls have collapsed completely: what is left is a low broken ring of sooty black stone wall about
+      6 m across and about 1.5 m high, a man's chest height, open to the sky, never a tower, a silo or a roofed
+      dome; broken roof stones and white dust heaped inside it and round it; its arched mouth at the front half
+      buried in rubble. The drake is exactly the beast on the attached quarry_drake sheet and is huge: 8 m from
+      snout to tail-tip, longer than the ring is wide, its body as high as a man's shoulders where it lies; pale whitish-grey
+      scales thick and cracked like old bark, criss-crossed with white scars; a broad, flat, wedge-shaped head
+      with no horns, no frill and no spikes on the head. It lies slumped on its side across the ring like a
+      dead crocodile, low on the rubble: its back with its row of worn blunt spines toward the back wall, its
+      pale belly toward the front; exactly four thick legs, two forelegs and two hind legs, all lying limp and
+      splayed on the rubble toward the front, never sticking up in the air; its head lies flat on its cheek on
+      the rubble at the left side of the ring, the right way up, its one visible eye above its slack jaw, the
+      mouth below the eye; its body where it lies is as high as a man's shoulders, rising just above the broken
+      wall; a dark sword wound in its upper side behind the left shoulder; its hindquarters against the right
+      side of the ring and its long heavy tail hanging out over the front wall down to the ground beside the
+      arched mouth. It is not on its back. It lies; it never sits, stands, rears or perches. Dead: no glow
+      anywhere, the throat dark grey. For scale, a plain featureless light-grey wooden artist's mannequin of a
+      slim young person kneels on the rubble inside the ring beside the drake's chest in every view, the drake's
+      side rising to the mannequin's shoulders
+  fenn_gate:   # ch 22: Rook sits on the gate; Wren stands at it "with my hands on the top bar beside her boots"
+    sheet: true
+    description: >-
+      the yard gate of the Fenn farm, at the top of the lane: one single wooden five-bar field gate, about 1.2 m
+      high and 3 m wide, of weathered silver-grey wood with one diagonal brace, hung on iron hinges from a square
+      stone gatepost on the left and latched to a square stone gatepost on the right; the 1.2 m drystone wall runs
+      away from the left gatepost along the top of the lane, and a short stretch of the same wall runs from the right
+      gatepost to the corner of the farmhouse; the dusty lane is outside the gate, the farmyard inside. Exactly one
+      gate, never two; a person climbing it sits on the top bar
+    sheet_layout: >-
+      three views of the closed gate between its two posts with the wall on both sides, each with two plain
+      featureless grey artist's mannequins for scale: a small child-sized mannequin sits on the middle of the top bar
+      facing out down the lane, its feet hanging on the lane side; an adult mannequin stands in the lane outside the
+      gate facing it, both hands resting on the top bar beside the child's feet. View 1: from the lane, outside.
+      View 2: side view along the line of the wall, the lane on the left and the yard on the right. View 3: from the
+      yard, inside, looking out down the lane. No people
+  applewood_knight:   # ch 22: "a man, about as long as my finger. A knight... an old man... his sword up in front of him, held in both hands, the hilt at his lips and the blade going up past his face to his brow... I'd given him all his fingers"
+    sheet: true
+    description: >-
+      a tiny hand-carved figure of an old knight about 8 cm tall, as long as a grown finger, carved from one
+      piece of pale golden applewood, unpainted, the knife cuts showing: he stands with his feet a little apart,
+      planted, broad heavy shoulders a little rounded with age, a plain knee-length surcoat over mail only
+      suggested by small cuts, bareheaded with short cropped hair and a short beard; he holds a straight sword
+      upright in front of him in both hands, the crossguard at his lips and the blade rising flat in front of
+      his face to his brow, the knight's salute; ten tiny separate fingers wrapped round the grip; plainly made
+      but alive, the same hand and the same pale golden wood as the carved fox and hare
+  wren_stocking:   # ch 22: the applewood carried "wrapped in a stocking"
+    description: "a long dark-grey knitted wool stocking, rolled loosely round something small"
+  crown_paper:   # ch 22: "the Crown still pays for them in paper. Father has a drawer of it now"
+    description: "a deep open desk drawer crammed full of loose Crown pay-warrants: hundreds of small oblong slips of stiff cream paper, each with a small red wax seal, some tied in bundles with string"
+  rusk_cup:   # derived (ch 22): "Mags set out his cup again on Dawnday" - Rusk's own cup at the end of the kitchen table
+    sheet: true
+    description: >-
+      Master Rusk's cup: a plain old pewter tankard about 12 cm high, straight-sided and heavy, with a thick
+      curled handle and no lid, dented on one side and worn dull grey, a small R scratched under the handle;
+      filled to the brim with dark ale
   belt_knife:
     description: "a plain short knife with a 15 cm steel blade and a worn dark wooden handle"
   hen_eggs:
@@ -2230,6 +2297,8 @@ locations:
         barricade: {line: [[33, 20], [41, 15]], aliases: [wagons], desc: "the barricade of two overturned wagons along the east side of the bridgehead, one of them burning"}
         bank: {line: [[0, 8], [60, 8]], desc: "the top of the steep grassy south bank above the bridgehead"}
         road_south: {line: [[28, 14], [20, 0]], desc: "the road running south away from the bridge up the bank"}
+        end_pillar: {at: [32.5, 20.3], size: [0.6, 0.6], aliases: [pillar], desc: "the squat square stone end pillar, about 1.2 m high, on the south end of the east parapet, in line with it"}
+        camp: {at: [12, 14], size: [18, 10], aliases: [tents, meadow], desc: "the meadow on the south bank west of the road, where the company camps (buttercups and brown tents a year on)"}
         smoke_east: {at: [52, 14], size: [12, 10], desc: "the smoke along the south bank east of the barricade, where the drakes come and go"}
         reeds: {line: [[0, 21], [26, 21]], desc: "reed beds along the south bank"}
       viewpoints:
@@ -2695,6 +2764,7 @@ locations:
       green
     layout: the field gate is in the middle of the stone wall, facing the viewer; the farmhouse stands behind the wall on the left; the quarry scar is high on the hill on the right; exactly one gate
   lime_quarry:   # derived (ch 21): "a deep cut in the side of the hill, a long white wound in the green". Map for the fight.
+    sheet_refs: [prop:fallen_drake]   # only v4+ (the aftermath) is still to be drawn; the wreck must match its sheet
     setting: exterior
     sheet: true
     description: >-
@@ -2775,14 +2845,176 @@ locations:
         kiln_front:
           at: [30, 44]
           desc: in front of the kilns, looking back down the cut to the mouth
-  broken_kiln:   # derived (ch 21): the end kiln after the old drake fell through its roof; night, no moon
-    setting: interior
+  quarry_rim:   # derived (ch 21): the old drake fight is up here, not in the cut (Bennet, 2026-11-18). Same coordinates as lime_quarry's map.
+    setting: exterior
     sheet: true
     description: >-
-      inside an old stone lime kiln whose domed roof has fallen in: a round chamber of sooty black stone about 4 m
-      across, its floor heaped with broken roof stones, rubble and white dust; the roof gone in a ragged hole open
-      to the night sky; the arched mouth of the kiln at the front; at night, no moon, only faint starlight
-    layout: the arched kiln mouth is at the front; the broken roof is a ragged hole straight overhead; the rubble heap fills the middle of the floor; exactly one mouth
+      the open grassy hilltop along the top edge of the left wall of an old lime quarry, high above the quarry
+      floor: a strip of rough wiry turf and short grass about 8 m wide, with bare white limestone showing in
+      patches near the lip; the lip itself a straight sharp edge of white rock with a sheer 6 m drop on its far
+      side; beyond the edge only empty air, and across the gap about 40 m away the grassy top of the far wall at
+      the same height as the turf; the quarry floor and the kilns are hidden deep below the edge and are never
+      seen from up here; on the near side of the strip the green hill rises gently to a low skyline under a wide
+      open sky; partway along, the top of a long heap of loose white stone comes up over the lip like a ramp.
+      Never a canyon floor, never cliff walls rising behind the people, never kiln arches at eye level
+    layout: 'the turf strip runs along the quarry edge; the drop is always on one side of the strip and the hill rises on the other; the far wall''s grassy top is level with the turf across the gap; the top of the white spoil heap meets the lip at one point; nothing of the quarry floor shows'
+    map:
+      size: [60, 56]
+      landmarks:
+        edge:
+          line: [[9, 4], [9, 52]]
+          desc: the sharp white rock lip of the quarry, a sheer 6 m drop beyond it
+          aliases: [lip, rim, the edge, drop, the drop]
+        turf:
+          at: [4, 30]
+          size: [8, 50]
+          desc: the strip of rough wiry turf along the top of the wall
+          aliases: [grass, hilltop, hill]
+        spoil_top:
+          at: [9, 24]
+          size: [3, 4]
+          desc: the top of the white spoil heap coming up over the lip like a ramp
+          aliases: [spoil heap, scree, top of the scree, top of the spoil heap]
+        far_rim:
+          line: [[51, 4], [51, 52]]
+          desc: the grassy top of the far wall across the gap, level with the turf
+          aliases: [far wall, far rim, right rim]
+        end_kiln_roof:
+          at: [15, 49]
+          size: [5, 3]
+          desc: the low domed roof of the end kiln, just below the lip, out of sight unless looking straight down
+          aliases: [end kiln, kiln roof]
+      viewpoints:
+        rim_south:
+          at: [6, 22]
+          desc: on the turf at the top of the spoil heap, looking along the rim
+        rim_north:
+          at: [6, 48]
+          desc: on the turf above the end kiln, looking back along the rim
+  morning_room:   # derived (ch 22): "taking the farm wives' children for their letters in the morning room"
+    setting: interior
+    sheet: false
+    description: >-
+      the morning room of an old manor house: a plain bright sitting room with faded green walls, a tall
+      window onto a garden, a round table covered with a worn cloth, a few straight wooden chairs, slates and a
+      small primer on the table, a cold fireplace with a clock on the mantel
+  millbeck_parapet:   # ch 22: on top of the bridge at its south end, where Wren sits "on the parapet above the near arch, with my back against the end pillar". A separate location so close shots don't draw the bridge as their own background
+    setting: exterior
+    sheet: true
+    description: >-
+      standing on top of the old Millbeck bridge at its south end, in high summer: a cobbled roadway about 4 m wide,
+      wide enough for a farm cart with room to walk beside it, between two low grey stone parapets about 80 cm high
+      and 45 cm thick with flat mossy coping stones on top; a squat square stone end pillar about 1.2 m high stands
+      on the south end of the east parapet, in line with it, part of the parapet, never out in the roadway; old
+      scorch marks on the parapet stones weathered to faint grey; over each parapet the broad slow river; to the
+      south the roadway runs off the bridge onto the cobbled bridgehead and up the green bank; on the south bank
+      west of the road a meadow of yellow buttercups with a sellsword company's brown tents and a cook fire; north,
+      the roadway runs on across the river to flat farmland. We stand on the bridge, so the bridge itself (its
+      arches, its side) is never seen from here, only its roadway and parapets
+    layout: >-
+      the roadway runs north-south; the east parapet is on the left looking south, on the right looking north;
+      the end pillar is at the south end of the east parapet only; the tents are on the south bank west of the road
+    sheet_layout: >-
+      three views of the same spot, each with a plain featureless grey artist's mannequin for scale and pose: it
+      sits ON TOP of the east parapet's flat coping, sideways along the parapet, its back against the north face of
+      the end pillar, its legs stretched out along the top of the parapet pointing north with the knees a little
+      up; the river is beyond the parapet on its right, the roadway on its left; its legs never hang over either
+      side. View 1: from the roadway, looking east across it at the mannequin on the parapet and the river beyond.
+      View 2: from the middle of the roadway a few metres north, looking south down the roadway to the bridgehead,
+      the bank and the tents on the right. View 3: looking down from above at the parapet, the pillar and the
+      mannequin, the roadway and the water on each side. No people
+    map:
+      size: [60, 60]
+      landmarks:
+        river:
+          line:
+          - [0, 23]
+          - [60, 23]
+          - [60, 34]
+          - [0, 34]
+          - [0, 45]
+          - [60, 45]
+          aliases: [corran, water]
+          desc: the broad dark river
+        bridge:
+          at: [30, 34]
+          size: [5, 28]
+          desc: the old grey-stone bridge, one cart wide, low parapets
+        near_arch:
+          at: [30, 25]
+          size: [5, 4]
+          desc: the near arch, under the south end of the roadway
+        middle_arch:
+          at: [30, 34]
+          size: [5, 4]
+          desc: the middle arch
+        far_arch:
+          at: [30, 43]
+          size: [5, 4]
+          desc: the far arch, under the north end of the roadway
+        east_parapet:
+          line:
+          - [32.5, 20]
+          - [32.5, 48]
+          aliases: [parapet]
+          desc: the low stone parapet along the east side of the roadway, about 80 cm high
+        bridgehead:
+          at: [30, 17]
+          size: [10, 6]
+          desc: the cobbled bridgehead at the south end, where the road comes off the bridge
+        bank:
+          line:
+          - [0, 8]
+          - [60, 8]
+          desc: the top of the steep grassy south bank above the bridgehead
+        road_south:
+          line:
+          - [28, 14]
+          - [20, 0]
+          desc: the road running south off the bridge, across the cobbled bridgehead and up the green bank
+        reeds:
+          line:
+          - [0, 21]
+          - [26, 21]
+          desc: reed beds along the south bank
+        end_pillar:
+          at: [32.5, 20.3]
+          size: [0.6, 0.6]
+          aliases: [pillar]
+          desc: the squat square stone end pillar, about 1.2 m high, standing on the south end of the east parapet, in line with it
+        west_parapet:
+          line:
+          - [27.5, 20]
+          - [27.5, 48]
+          desc: the low stone parapet along the west side of the roadway, about 80 cm high
+        camp:
+          at: [12, 14]
+          size: [18, 10]
+          aliases: [tents, meadow]
+          desc: the buttercup meadow on the south bank west of the road, with the company's brown tents and a cook fire
+      viewpoints:
+        bank_top:
+          at: [22, 8]
+          desc: camera high at the top of the south bank, looking down onto the bridge
+        bridgehead_south:
+          at: [29, 12]
+          desc: camera at the foot of the bank behind the bridgehead, looking north along the bridge
+        water_east:
+          at: [37, 23]
+          desc: camera down at the water's edge east of the near arch, looking up at the bridge
+        on_bridge:
+          at: [30, 31]
+          desc: camera on the roadway out on the bridge, looking back south at the bridgehead
+        west_parapet:
+          at: [27.6, 21]
+          desc: camera at the west parapet at the south end of the bridge, looking east across the roadway
+  broken_kiln:   # derived (ch 21): inside the wreck of the end kiln after the old drake fell through its roof (see prop fallen_drake)
+    setting: exterior   # roofless since the fall
+    sheet: true
+    sheet_refs: [quarry_drake, prop:fallen_drake]
+    description: >-
+      inside the wreck of the end lime kiln: its domed roof and the top of its walls have collapsed completely, leaving a low broken ring of sooty black stone wall about 6 m across and about 1.5 m high, a man's chest height, open to the sky, heaped inside and round about with broken stones and white dust, the arched mouth at the front half buried in rubble. The dead old drake lies slumped on its side across the ring, low on the rubble, its back toward the back wall and its belly toward the front: a long, low, heavy four-legged reptile with exactly four legs, two forelegs and two hind legs, lying limp and splayed on the rubble toward the front; its broad flat hornless head lies flat on its cheek on the rubble against the left wall, the right way up, the eye above the jaw, the mouth slack; its heavy body is as high as a man's shoulders where it lies, rising just above the top of the broken wall; the sword wound in its upper side behind the shoulder; its hindquarters against the right side of the ring and its long heavy tail hanging out over the front wall to the ground; dead, no glow anywhere, the throat dark grey
+    layout: a low broken ring of wall about 1.5 m high all round, open sky overhead; the half-buried arched mouth at the front; the drake lies on its side filling the back of the ring, legs toward the front; its head lies against the left wall; its hindquarters against the right side; its tail out over the front wall; a strip of rubble floor between the mouth and the drake's chest, where a person kneels; exactly one mouth
   hill_camp:   # derived (ch 21): the company's camp in the hills below the quarry
     setting: exterior
     sheet: true

@@ -14,6 +14,10 @@ the skill's `references/action-staging.md`.
 | **Wren's draconic mana** | Ember: a white-hot core, orange-red flame around it, black ash and smoke at the edges, sparks, heat shimmer | Vharoth's fire. Cassian's mind, the dragon's power: the contrast with his white light in part 1 is the whole premise, shown in a colour |
 | **The hearts' tells** | As written per Elder (sea-light, leaf-veins, shadow, grey bloom, static, gold afterimages) | They layer on top of the ember only while she draws on that heart. Unchanged |
 
+**In the story, the colours are common knowledge** (Bennet, 2026-11-19): white for ordinary mana,
+white-gold for the Church's. Ember would be noticed and talked about. See "What the world knows" in
+`power-and-seal.md`.
+
 ## Stage: how much shows
 
 The stage table in `power-and-seal.md` already says what each stage can *do*. This is what it *looks*

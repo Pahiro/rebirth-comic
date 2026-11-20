@@ -2803,14 +2803,17 @@ events:
     set:
       wren.holding: ''
     note: '"with my sword in it, and I let go of the hilt just in time" (prose).'
-  - at: 21/p37
+  - at: 21/p38
     set:
       lime_quarry.place: 'an old abandoned lime quarry cut deep into a green hillside: a long straight-sided cut of white limestone about 40 m wide, open at the front where a rough stony cart track comes
         in, with sheer white rock walls about 6 m high on the left and the right and grass growing along the top edge of each wall; at the back, built into the white rock face, a row of five old stone lime
-        kilns side by side, each a round stone arch like an oven mouth, black and sooty inside, with a low domed stone roof, except the end kiln at the left end of the row, whose domed roof has fallen in,
-        leaving a ragged hole and broken stones heaped round it; against the inside of the left wall a long heap of loose white stone spoil sloping from the floor up to the top of the wall like a ramp, and
+        kilns side by side, each a round stone arch like an oven mouth, black and sooty inside, with a low domed stone roof, except the end kiln at the left end of the row, which stands in the back left corner directly under the
+        left rim and which is now a wreck: the old drake fell onto it from the rim and the domed roof and the top of the walls collapsed completely, leaving a low broken ring of black stone wall about 1.5 m high,
+        open to the sky; the huge dead pale drake (8 m long, as in the fallen_drake sheet) lies slumped on its side across that ring, low on the rubble, its scaly back just above the broken wall, its four legs limp,
+        its head flat on the rubble at the left, its long heavy tail hanging out over the front wall to the floor; it lies, it never sits, stands or perches; dead, no glow; broken roof
+        stones heaped round the kiln; the other four kiln roofs whole; against the inside of the left wall a long heap of loose white stone spoil sloping from the floor up to the top of the wall like a ramp, and
         a smaller spoil heap against the right wall; the floor in front of the kilns trodden bare and littered with tufts of dirty sheep''s wool'
-    note: '"it fell twenty feet onto the roof of the end kiln, and the roof went in" (prose).'
+    note: '"it fell twenty feet onto the roof of the end kiln, and the roof went in" (prose). The body stays in the kiln: Wren climbs down to it at dusk and again at night (p42-p53).'
   - at: 21/p41
     set:
       time: late afternoon
@@ -2917,3 +2920,167 @@ events:
       rook.carrying: ''
       maribel.holding: ''
     note: '"she climbed back up on the gate and put Captain back on the bar" (prose).'
+  # ── Part 22: Who's That (ch 22). High summer, a year after Ashgrove burned. ──
+  - at: 22/p01
+    set:
+      time: noon, a Wednesday in high summer
+      weather: high summer heat, still air, flies
+      novice_tent.place: 'the novices'' tent at the end of the last row: a long tent of brown canvas with its sides rolled up and tied for the heat, the bright hospice lines showing through, six full-length hospice cots (each 190 cm long and 70 cm wide, a grown man lies on one whole with room to spare; long and narrow, never short or square), in two rows of three with a grey blanket and a flat linen-covered straw pillow each, a small plain wooden box under the head end of each cot, a tin lamp hung on the centre pole, a trodden grass floor'
+      wren.outfit:
+        base: 'the habit of a Dawn Sisters'' novice: an ankle-length loose gown of undyed mid-grey wool with long plain sleeves and a high round neck, a plain grey wool cord tied at the waist; a close white
+          linen coif covering all her hair and her ears and coming down over her shoulders, tied under the chin with white strings, so only her face shows; black wool stockings and plain black leather shoes;
+          no veil, no jewellery'
+        back: plain back of the grey novice's habit, the white linen coif hanging over the back of her shoulders
+      wren.hair: very dark brown hair, almost black, cropped short, hidden completely under the white linen coif; only the edge of the dark fringe shows at her forehead
+      wren.holding: maribel_letter
+      wren.carrying: ''
+      mother_hild.holding: ''
+    note: '"Maribel''s letter came on a Wednesday, in the heat... I read it on my cot in the novices'' tent at noon, with the sides of the tent rolled up" (prose).'
+  - at: 22/p04
+    set:
+      time: night (Ashgrove, as the letter tells it)
+      lord_edric.holding: ''
+    note: 'The letter''s Ashgrove: Father with the drawer of Crown paper at night (prose).'
+  - at: 22/p06
+    set:
+      time: morning (Ashgrove, as the letter tells it)
+  - at: 22/p07
+    set:
+      time: evening (Ashgrove, Dawnday)
+      old_mags.holding: rusk_cup
+    note: '"Mags set out his cup again on Dawnday... at the end of the kitchen table, where he used to sit after a drake" (prose).'
+  - at: 22/p08
+    set:
+      old_mags.holding: ''
+  - at: 22/p10
+    set:
+      time: noon, a Wednesday in high summer
+  - at: 22/p12
+    set:
+      wren.holding: ''
+  - at: 22/p13
+    set:
+      wren.holding: applewood_block
+    note: '"in my box under the cot, wrapped in a stocking, there was still a piece of applewood with nothing in it" (prose).'
+  - at: 22/p14
+    set:
+      wren.holding: wren_stocking
+  - at: 22/p15
+    set:
+      time: summer evening, the sun going down red
+      weather: warm still summer evening, dry
+      wren.holding: ''
+      wren.outfit:
+        base: 'dressed as a young sellsword lad: an old pot-shaped steel half-helm with a single nose-guard and a hammered-out dent in the crown, worn low over her brows so its brim shades her eyes; a man''s
+          sleeved jerkin of brown leather worn soft and dark at the seams, laced at the front, too big for her across the shoulders and hanging loose to mid-thigh, the stitching gone at the left cuff; under
+          it a plain undyed linen shirt; dark-brown wool breeches; a plain black leather belt with a short knife in a sheath on the right hip and a leather sword frog on the left hip; good black leather knee
+          boots, too fine for a sellsword'
+        back: the plain back of the loose brown leather jerkin, too wide across her shoulders; the back of the steel half-helm
+      wren.hair: very dark brown hair, almost black, cropped short, hidden under the steel half-helm; only a few short dark strands show at the nape
+      millbeck_bridge.place: 'the Millbeck bridge a year after the battle, in high summer: an old humped bridge of grey stone with exactly three round arches over a broad, slow, brown river, the Corran; a single
+        cart''s width of cobbled roadway between low stone parapets about 80 cm high, with a squat square stone end pillar about 1.2 m high at the south end of each parapet; old scorch marks on the parapet
+        stones weathered to faint grey; at the near (south) end the road comes down a steep bank, green again, to the bridge; below the near bank a meadow full of yellow buttercups with a sellsword
+        company''s brown tents pitched in it and a cook fire; reed beds along both banks; flat green farmland on the far side; no barricade, no wagons, no smoke'
+      millbeck_bridge.landmarks_gone: [barricade, smoke_east]
+    note: '"You''d never have known. The verges were green. The scorch marks on the parapet had weathered grey... the meadow where the carts had waited was full of buttercups. Only the bridge was the same" (prose). The end pillar is derived from "my back against the end pillar".'
+  - at: 22/p21
+    set:
+      time: dusk, after supper
+      wren.outfit:
+        base: 'dressed as a young sellsword lad, bareheaded (the half-helm is off): a man''s sleeved jerkin of brown leather worn soft and dark at the seams, laced at the front, too big for her across the
+          shoulders and hanging loose to mid-thigh, the stitching gone at the left cuff; under it a plain undyed linen shirt; dark-brown wool breeches; a plain black leather belt with a short knife in a sheath
+          on the right hip and a leather sword frog on the left hip; good black leather knee boots, too fine for a sellsword'
+        back: the plain back of the loose brown leather jerkin, too wide across her shoulders
+      wren.hair: very dark brown hair, almost black, cropped short and ragged at the nape, a little evened out, the blunt fringe; no cap
+      wren.holding: applewood_block
+    note: '"After supper I went out onto the bridge and sat on the parapet above the near arch, with my back against the end pillar and my feet up, and took out the stocking" (prose). Bareheaded off duty (derived), as at the fire in 21/p44.'
+  - at: 22/p23
+    set:
+      time: night, stars out
+  - at: 22/p25
+    set:
+      time: about midnight
+      gage.holding: gage_pipe
+    note: '"He had his pipe in his teeth. It wasn''t lit. It never was" (prose).'
+  - at: 22/p35
+    set:
+      gage.holding: ''
+  - at: 22/p39
+    set:
+      time: the small hours, the sky starting to pale
+  - at: 22/p41
+    set:
+      time: first grey light before dawn
+      wren.holding: applewood_knight
+    note: '"It was a man, about as long as my finger. A knight" (prose).'
+  - at: 22/p44
+    set:
+      time: sunrise
+  - at: 22/p46
+    set:
+      time: morning, already hot
+      wren.holding: ''
+      ford_hill_road.place: 'a dusty track running along a hillside high above a broad green valley in high summer: golden grass and gorse on the slope, thick dusty hedges full of pink dog roses along the
+        track, a river winding through the valley floor, a road and small stone roofs far below; above the ford the fields are cut and stooked, with people working in them and a cart; on the far horizon a
+        long line of low dark ridges, clear, with no smoke on them'
+    note: '"They were dark. I''d been afraid they''d be smoking. They weren''t" (prose).'
+  - at: 22/p48
+    set:
+      time: late morning, hot
+      fenn_farm.place: 'a small, hard-worked hill farm at Cobb''s Ford in high summer: a steep dusty lane climbing from a single crooked thorn tree in full dark-green leaf, the flat stone under it in its
+        shade, at the bottom of the hill to a low thatched stone farmhouse at the top; a long drystone wall about 1.2 m high along the top of the lane; a dry trodden yard with a slatted wooden hen-house and
+        brown hens, a small stone barn behind the house, a small apple tree in full leaf beside the barn, a dark bramble patch behind the barn; thick dusty hedges full of pink dog roses and birds, and
+        golden-green summer hills all round'
+      rook.identity: 'Rook: girl, 5 years old, small and slight but sturdy now, her pale skin lightly tanned golden by the summer, a small sharp face that is mostly eyes, a small pointed chin, striking pale
+        silver-grey eyes with no colour in the irises, the colour of new ice'
+      rook.hair: straight black hair grown a little past her jaw with a straight black fringe, the rest done in two short stubby plaits behind her ears, each tied off with a scrap of red wool
+      rook.outfit:
+        base: a faded blue linen summer smock dress with short sleeves, the hem at her shins, a small undyed linen apron over it; bare tanned legs and a pair of small scuffed brown leather boots a little too big for her
+        back: plain back of the faded blue smock, the apron strings tied in a bow at the small of her back, the two short plaits with their red wool ties
+      rook.holding: ''
+      marta_fenn.holding: ''
+    note: '"She was five, and brown from the summer, and her hair was in two short plaits now that Marta must have done, tied with wool" (prose); the blue smock and the red wool are derived.'
+  - at: 22/p51
+    set:
+      wren.holding: wren_stocking
+  - at: 22/p52
+    set:
+      wren.holding: applewood_knight
+  - at: 22/p54
+    set:
+      wren.holding: ''
+      rook.holding: applewood_knight
+  - at: 22/p56
+    set:
+      rook.holding: ''
+  - at: 22/p72
+    set:
+      time: midday
+  - at: 22/p76
+    set:
+      time: afternoon
+  - at: 22/p82
+    set:
+      time: after dark
+      weather: warm still summer night
+      wren.outfit:
+        base: 'the habit of a Dawn Sisters'' novice: an ankle-length loose gown of undyed mid-grey wool with long plain sleeves and a high round neck, a plain grey wool cord tied at the waist; a close white
+          linen coif covering all her hair and her ears and coming down over her shoulders, tied under the chin with white strings, so only her face shows; black wool stockings and plain black leather shoes;
+          no veil, no jewellery'
+        back: plain back of the grey novice's habit, the white linen coif hanging over the back of her shoulders
+      wren.hair: very dark brown hair, almost black, cropped short, hidden completely under the white linen coif; only the edge of the dark fringe shows at her forehead
+      mother_hild.holding: hospice_lamp
+    note: '"I came into the hospice lines after dark, in my habit again, with my face washed in a horse trough on the way and not washed enough. Mother Hild was at the stillroom door with her lamp" (prose).'
+  - at: 22/p85
+    set:
+      mother_hild.holding: ''
+    note: '"She set the lamp down on the barrel by the door, and reached up and put my coif straight with both hands" (prose).'
+  - at: 22/p90
+    set:
+      mother_hild.holding: hospice_lamp
+  - at: 22/p91
+    set:
+      time: late at night
+      novice_tent.place: 'the novices'' tent at the end of the last row: a long tent of brown canvas, its sides down, six full-length hospice cots (each 190 cm long and 70 cm wide, a grown man lies on one whole with room to spare; long and narrow, never short or square), in two rows of three with a grey blanket and a flat linen-covered straw pillow each, a small plain wooden box under the head end of each cot, a tin lamp hung on the centre pole, a trodden grass floor'
+      wren.holding: letter_sheet
+    note: '"I wrote to Maribel that night, by the lamp in the novices'' tent, with the other girls asleep" (prose).'

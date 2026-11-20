@@ -34,3 +34,6 @@ story/samples/**/*.png
 story/samples/**/*.jpg
 # handoff lock file
 comic/handoff.json.lock
+
+# Audio hand-off staging (rebuilt by audio/tools/queue.py)
+audio/handoff/

@@ -92,6 +92,22 @@ people as long as nobody looks too closely. It grows with each stage.
   shard and no light: the flame just lies down flat and goes out, and people put it down to a
   draught. Not before ch 13 does her mana reach past her skin.
 
+## What the world knows (Bennet, 2026-11-19)
+
+What ordinary people in the story know, so characters can act on it. None of it is explained on the
+page; it shows in what people say and fear.
+
+- **Eating hearts.** Soldiers and hunters know that desperate men eat drake hearts, and that it ruins
+  them: a little stronger for a month, then nothing, then another heart, chasing the first for life
+  (ch 6). The Church forbids it and buys every heart for its elixirs, so it's a crime as well as a
+  ruin. **Nobody has ever heard of a heart turning to ash.** A heart-eater chews it, raw or cooked,
+  like meat. That's what makes Wren unique to anyone who sees it, and why the ash frightens Rusk.
+- **Mana colour is common knowledge.** Everyone knows an edge shows white, and a Church fighter's
+  white-gold. Anything else would be talked about. So Wren's ember is her most visible tell: she cuts
+  the silk at noon (ch 9) and, as Ash, never edges a blade where anyone can see it. Plant it before ch 9.
+- **Coring age.** Most knights core at seventeen or eighteen, if they ever do. Piers Avery at thirteen
+  is remarkable (ch 9); a girl at eight would be impossible.
+
 ## Heart rules
 
 - **Drake hearts:** a small surge, worth less each time. They help a child climb; they mean little to

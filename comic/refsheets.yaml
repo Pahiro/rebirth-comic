@@ -394,6 +394,27 @@ rook:
     hair: straight black hair grown down to her jaw and cut level, with a straight
       black fringe
     injury: the cut through her right eyebrow healed to a thin pink line
+- version: 9
+  look_hash: 86cb653939
+  first_needed: 22/p49
+  image: refsheets/rook-v9.png
+  approved: true
+  look:
+    heritage: East Asian-looking, pale ivory skin
+    identity: 'Rook: girl, 5 years old, small and slight but sturdy now, her pale
+      skin lightly tanned golden by the summer, a small sharp face that is mostly
+      eyes, a small pointed chin, striking pale silver-grey eyes with no colour in
+      the irises, the colour of new ice'
+    outfit:
+      base: a faded blue linen summer smock dress with short sleeves, the hem at her
+        shins, a small undyed linen apron over it; bare tanned legs and a pair of
+        small scuffed brown leather boots a little too big for her
+      back: plain back of the faded blue smock, the apron strings tied in a bow at
+        the small of her back, the two short plaits with their red wool ties
+    hair: straight black hair grown a little past her jaw with a straight black fringe,
+      the rest done in two short stubby plaits behind her ears, each tied off with
+      a scrap of red wool
+    injury: the cut through her right eyebrow healed to a thin pink line
 prop:rook_spear:
 - version: 1
   look_hash: 8036ceef30
@@ -2789,6 +2810,32 @@ wren:
       half-helm; only a few short dark strands show at the nape
     age: 'about 16 years old: still slim, slight and small for her age, her face a
       touch older and finer than at 15, still a head shorter than her elder sister'
+- version: 55
+  look_hash: 9d25464169
+  first_needed: 22/p03
+  image: refsheets/wren-v55.png
+  approved: true
+  look:
+    heritage: northern European-looking, fair skin with cool undertones
+    identity: 'Wren Ashgrove: girl, small and slight for her age, a soft round face
+      with a small pointed chin, large expressive eyes of a mid-toned sage green with
+      a little grey in it, clearly green and never pale, silvery or icy, with long
+      dark lashes and a gaze far too steady and knowing for a child, a small straight
+      nose, a tiny pale mole high on her right cheek, just under her right eye (on
+      the viewer''s left when she faces the viewer)'
+    outfit:
+      base: 'the habit of a Dawn Sisters'' novice: an ankle-length loose gown of undyed
+        mid-grey wool with long plain sleeves and a high round neck, a plain grey
+        wool cord tied at the waist; a close white linen coif covering all her hair
+        and her ears and coming down over her shoulders, tied under the chin with
+        white strings, so only her face shows; black wool stockings and plain black
+        leather shoes; no veil, no jewellery'
+      back: plain back of the grey novice's habit, the white linen coif hanging over
+        the back of her shoulders
+    hair: very dark brown hair, almost black, cropped short, hidden completely under
+      the white linen coif; only the edge of the dark fringe shows at her forehead
+    age: 'about 16 years old: still slim, slight and small for her age, her face a
+      touch older and finer than at 15, still a head shorter than her elder sister'
 loc:ashgrove_manor:
 - version: 1
   look_hash: 56bd2fc326
@@ -4100,6 +4147,26 @@ loc:fenn_farm:
       the right, facing down the lane; the hen-house is in the yard on the left; the
       barn stands behind the farmhouse with the brambles behind it; exactly one thorn
       tree
+- version: 6
+  look_hash: 74cdb889c9
+  first_needed: 22/p48
+  image: refsheets/loc-fenn_farm-v6.png
+  approved: true
+  look:
+    place: 'a small, hard-worked hill farm at Cobb''s Ford in high summer: a steep
+      dusty lane climbing from a single crooked thorn tree in full dark-green leaf,
+      the flat stone under it in its shade, at the bottom of the hill to a low thatched
+      stone farmhouse at the top; a long drystone wall about 1.2 m high along the
+      top of the lane; a dry trodden yard with a slatted wooden hen-house and brown
+      hens, a small stone barn behind the house, a small apple tree in full leaf beside
+      the barn, a dark bramble patch behind the barn; thick dusty hedges full of pink
+      dog roses and birds, and golden-green summer hills all round'
+    layout: the lane runs straight up the hill away from the thorn tree at the bottom
+      to the yard gate at the top; the drystone wall runs along the left-hand side
+      of the top of the lane, beside the gate; the farmhouse stands at the top on
+      the right, facing down the lane; the hen-house is in the yard on the left; the
+      barn stands behind the farmhouse with the brambles behind it; exactly one thorn
+      tree
 prop:applewood_fox:
 - version: 1
   look_hash: 8c4e384894
@@ -4431,6 +4498,25 @@ loc:millbeck_bridge:
       of cobbled roadway between low stone parapets about 80 cm high; at the near
       end the road comes down a steep grassy bank to the bridge; reed beds along both
       banks; flat farmland on the far side'
+    layout: 'seen from the near bank: the bridge runs straight away from the camera
+      across the river; the near arch is closest, under the near end of the roadway;
+      the river flows from left to right under it; exactly three arches'
+- version: 2
+  look_hash: 52c784fef0
+  first_needed: 22/p15
+  image: refsheets/loc-millbeck_bridge-v2.png
+  approved: true
+  look:
+    place: 'the Millbeck bridge a year after the battle, in high summer: an old humped
+      bridge of grey stone with exactly three round arches over a broad, slow, brown
+      river, the Corran; a single cart''s width of cobbled roadway between low stone
+      parapets about 80 cm high, with a squat square stone end pillar about 1.2 m
+      high at the south end of each parapet; old scorch marks on the parapet stones
+      weathered to faint grey; at the near (south) end the road comes down a steep
+      bank, green again, to the bridge; below the near bank a meadow full of yellow
+      buttercups with a sellsword company''s brown tents pitched in it and a cook
+      fire; reed beds along both banks; flat green farmland on the far side; no barricade,
+      no wagons, no smoke'
     layout: 'seen from the near bank: the bridge runs straight away from the camera
       across the river; the near arch is closest, under the near end of the roadway;
       the river flows from left to right under it; exactly three arches'
@@ -4954,6 +5040,22 @@ loc:novice_tent:
       or square), in two rows of three with a grey blanket and a flat linen-covered
       straw pillow each, a small plain wooden box under the head end of each cot,
       a tin lamp hung on the centre pole, a trodden grass floor'
+    layout: three cots along the left side and three along the right, heads to the
+      canvas walls; the centre pole with the lamp between the rows; the door flap
+      at the near end
+- version: 3
+  look_hash: 214382fd37
+  first_needed: 22/p02
+  image: refsheets/loc-novice_tent-v3.png
+  approved: true
+  look:
+    place: 'the novices'' tent at the end of the last row: a long tent of brown canvas
+      with its sides rolled up and tied for the heat, the bright hospice lines showing
+      through, six full-length hospice cots (each 190 cm long and 70 cm wide, a grown
+      man lies on one whole with room to spare; long and narrow, never short or square),
+      in two rows of three with a grey blanket and a flat linen-covered straw pillow
+      each, a small plain wooden box under the head end of each cot, a tin lamp hung
+      on the centre pole, a trodden grass floor'
     layout: three cots along the left side and three along the right, heads to the
       canvas walls; the centre pole with the lamp between the rows; the door flap
       at the near end
@@ -5937,6 +6039,66 @@ loc:lime_quarry:
       the left wall and reaches the top of it; the small spoil heap stands against
       the right wall; the left rim is the grassy top of the left wall; exactly five
       kilns, one big spoil heap, one small spoil heap'
+- version: 3
+  look_hash: 016eb7d65f
+  first_needed: 21/p39
+  image: refsheets/loc-lime_quarry-v3.png
+  approved: true
+  look:
+    place: 'an old abandoned lime quarry cut deep into a green hillside: a long straight-sided
+      cut of white limestone about 40 m wide, open at the front where a rough stony
+      cart track comes in, with sheer white rock walls about 6 m high on the left
+      and the right and grass growing along the top edge of each wall; at the back,
+      built into the white rock face, a row of five old stone lime kilns side by side,
+      each a round stone arch like an oven mouth, black and sooty inside, with a low
+      domed stone roof, except the end kiln at the left end of the row, which stands
+      in the back left corner directly under the left rim and whose domed roof has
+      caved in under the body of a huge dead pale drake that fell onto it from the
+      rim: the drake lies on its back inside the kiln, hidden by the broken stones
+      except for its pale scaly hindquarters, one hind leg and its long tail, which
+      hang out over the ragged edge of the hole and down the front of the kiln to
+      the floor; dead, no glow; broken roof stones heaped round the kiln; the other
+      four kiln roofs whole; against the inside of the left wall a long heap of loose
+      white stone spoil sloping from the floor up to the top of the wall like a ramp,
+      and a smaller spoil heap against the right wall; the floor in front of the kilns
+      trodden bare and littered with tufts of dirty sheep''s wool'
+    layout: 'seen from the quarry mouth: the cart track comes in at the front; the
+      five kilns stand in one row along the back wall; the big spoil heap leans against
+      the left wall and reaches the top of it; the small spoil heap stands against
+      the right wall; the left rim is the grassy top of the left wall; exactly five
+      kilns, one big spoil heap, one small spoil heap'
+- version: 4
+  look_hash: 140394829a
+  first_needed: 21/p39
+  from: 2
+  image: refsheets/loc-lime_quarry-v4.png
+  approved: true
+  look:
+    place: 'an old abandoned lime quarry cut deep into a green hillside: a long straight-sided
+      cut of white limestone about 40 m wide, open at the front where a rough stony
+      cart track comes in, with sheer white rock walls about 6 m high on the left
+      and the right and grass growing along the top edge of each wall; at the back,
+      built into the white rock face, a row of five old stone lime kilns side by side,
+      each a round stone arch like an oven mouth, black and sooty inside, with a low
+      domed stone roof, except the end kiln at the left end of the row, which stands
+      in the back left corner directly under the left rim and which is now a wreck:
+      the old drake fell onto it from the rim and the domed roof and the top of the
+      walls collapsed completely, leaving a low broken ring of black stone wall about
+      1.5 m high, open to the sky; the huge dead pale drake (8 m long, as in the fallen_drake
+      sheet) lies slumped on its side across that ring, low on the rubble, its scaly
+      back just above the broken wall, its four legs limp, its head flat on the rubble
+      at the left, its long heavy tail hanging out over the front wall to the floor;
+      it lies, it never sits, stands or perches; dead, no glow; broken roof stones
+      heaped round the kiln; the other four kiln roofs whole; against the inside of
+      the left wall a long heap of loose white stone spoil sloping from the floor
+      up to the top of the wall like a ramp, and a smaller spoil heap against the
+      right wall; the floor in front of the kilns trodden bare and littered with tufts
+      of dirty sheep''s wool'
+    layout: 'seen from the quarry mouth: the cart track comes in at the front; the
+      five kilns stand in one row along the back wall; the big spoil heap leans against
+      the left wall and reaches the top of it; the small spoil heap stands against
+      the right wall; the left rim is the grassy top of the left wall; exactly five
+      kilns, one big spoil heap, one small spoil heap'
 quarry_drake:
 - version: 1
   look_hash: 5d5de9dbbc
@@ -5969,6 +6131,33 @@ loc:broken_kiln:
     layout: the arched kiln mouth is at the front; the broken roof is a ragged hole
       straight overhead; the rubble heap fills the middle of the floor; exactly one
       mouth
+- version: 2
+  look_hash: eb7d8847bc
+  first_needed: 21/p42
+  image: refsheets/loc-broken_kiln-v2.png
+  approved: true
+  look:
+    place: 'inside the wreck of the end lime kiln: its domed roof and the top of its
+      walls have collapsed completely, leaving a low broken ring of sooty black stone
+      wall about 6 m across and about 1.5 m high, a man''s chest height, open to the
+      sky, heaped inside and round about with broken stones and white dust, the arched
+      mouth at the front half buried in rubble. The dead old drake lies slumped on
+      its side across the ring, low on the rubble, its back toward the back wall and
+      its belly toward the front: a long, low, heavy four-legged reptile with exactly
+      four legs, two forelegs and two hind legs, lying limp and splayed on the rubble
+      toward the front; its broad flat hornless head lies flat on its cheek on the
+      rubble against the left wall, the right way up, the eye above the jaw, the mouth
+      slack; its heavy body is as high as a man''s shoulders where it lies, rising
+      just above the top of the broken wall; the sword wound in its upper side behind
+      the shoulder; its hindquarters against the right side of the ring and its long
+      heavy tail hanging out over the front wall to the ground; dead, no glow anywhere,
+      the throat dark grey'
+    layout: a low broken ring of wall about 1.5 m high all round, open sky overhead;
+      the half-buried arched mouth at the front; the drake lies on its side filling
+      the back of the ring, legs toward the front; its head lies against the left
+      wall; its hindquarters against the right side; its tail out over the front wall;
+      a strip of rubble floor between the mouth and the drake's chest, where a person
+      kneels; exactly one mouth
 loc:hill_camp:
 - version: 1
   look_hash: 6ecb56c3b7
@@ -6036,3 +6225,151 @@ prop:maribel_basket:
   look:
     object: a lady's oval wicker basket about 40 cm long with one high arched handle,
       the top covered with a folded white linen cloth
+loc:quarry_rim:
+- version: 1
+  look_hash: 6e17f73973
+  first_needed: 21/p10
+  image: refsheets/loc-quarry_rim-v1.png
+  approved: true
+  look:
+    place: 'the open grassy hilltop along the top edge of the left wall of an old
+      lime quarry, high above the quarry floor: a strip of rough wiry turf and short
+      grass about 8 m wide, with bare white limestone showing in patches near the
+      lip; the lip itself a straight sharp edge of white rock with a sheer 6 m drop
+      on its far side; beyond the edge only empty air, and across the gap about 40
+      m away the grassy top of the far wall at the same height as the turf; the quarry
+      floor and the kilns are hidden deep below the edge and are never seen from up
+      here; on the near side of the strip the green hill rises gently to a low skyline
+      under a wide open sky; partway along, the top of a long heap of loose white
+      stone comes up over the lip like a ramp. Never a canyon floor, never cliff walls
+      rising behind the people, never kiln arches at eye level'
+    layout: the turf strip runs along the quarry edge; the drop is always on one side
+      of the strip and the hill rises on the other; the far wall's grassy top is level
+      with the turf across the gap; the top of the white spoil heap meets the lip
+      at one point; nothing of the quarry floor shows
+prop:fallen_drake:
+- version: 1
+  look_hash: 4d1eb028d4
+  first_needed: 21/p39
+  image: refsheets/prop-fallen_drake-v1.png
+  approved: true
+  look:
+    object: 'the old drake lying dead on its side in the wreck of the end lime kiln.
+      The kiln''s domed roof and the top of its walls have collapsed completely: what
+      is left is a low broken ring of sooty black stone wall about 6 m across and
+      about 1.5 m high, a man''s chest height, open to the sky, never a tower, a silo
+      or a roofed dome; broken roof stones and white dust heaped inside it and round
+      it; its arched mouth at the front half buried in rubble. The drake is exactly
+      the beast on the attached quarry_drake sheet and is huge: 8 m from snout to
+      tail-tip, longer than the ring is wide, its body as high as a man''s shoulders
+      where it lies; pale whitish-grey scales thick and cracked like old bark, criss-crossed
+      with white scars; a broad, flat, wedge-shaped head with no horns, no frill and
+      no spikes on the head. It lies slumped on its side across the ring like a dead
+      crocodile, low on the rubble: its back with its row of worn blunt spines toward
+      the back wall, its pale belly toward the front; exactly four thick legs, two
+      forelegs and two hind legs, all lying limp and splayed on the rubble toward
+      the front, never sticking up in the air; its head lies flat on its cheek on
+      the rubble at the left side of the ring, the right way up, its one visible eye
+      above its slack jaw, the mouth below the eye; its body where it lies is as high
+      as a man''s shoulders, rising just above the broken wall; a dark sword wound
+      in its upper side behind the left shoulder; its hindquarters against the right
+      side of the ring and its long heavy tail hanging out over the front wall down
+      to the ground beside the arched mouth. It is not on its back. It lies; it never
+      sits, stands, rears or perches. Dead: no glow anywhere, the throat dark grey.
+      For scale, a plain featureless light-grey wooden artist''s mannequin of a slim
+      young person kneels on the rubble inside the ring beside the drake''s chest
+      in every view, the drake''s side rising to the mannequin''s shoulders'
+    sheet_layout: 'Object reference sheet on a plain light-grey background with soft
+      studio lighting, fully rendered and painted with realistic shading: exactly
+      three views of the SAME wrecked kiln with the SAME dead drake lying in it, at
+      the same scale, separated by clear gutters. View 1, the large top view: from
+      the ground in front at eye level, the whole ring and the whole drake. View 2:
+      from high up on the left, looking down into the ring. View 3: inside the ring
+      at the kneeling mannequin''s level, looking at the drake''s chest and head with
+      the broken wall round them and open sky above. The ring, the drake''s pose and
+      every leg are identical in all three views; never mirror a view'
+prop:rusk_cup:
+- version: 1
+  look_hash: 00dfd11f3d
+  first_needed: 22/p07
+  image: refsheets/prop-rusk_cup-v1.png
+  approved: true
+  look:
+    object: 'Master Rusk''s cup: a plain old pewter tankard about 12 cm high, straight-sided
+      and heavy, with a thick curled handle and no lid, dented on one side and worn
+      dull grey, a small R scratched under the handle; filled to the brim with dark
+      ale'
+prop:applewood_knight:
+- version: 1
+  look_hash: c710b2c85b
+  first_needed: 22/p41
+  image: refsheets/prop-applewood_knight-v1.png
+  approved: true
+  look:
+    object: 'a tiny hand-carved figure of an old knight about 8 cm tall, as long as
+      a grown finger, carved from one piece of pale golden applewood, unpainted, the
+      knife cuts showing: he stands with his feet a little apart, planted, broad heavy
+      shoulders a little rounded with age, a plain knee-length surcoat over mail only
+      suggested by small cuts, bareheaded with short cropped hair and a short beard;
+      he holds a straight sword upright in front of him in both hands, the crossguard
+      at his lips and the blade rising flat in front of his face to his brow, the
+      knight''s salute; ten tiny separate fingers wrapped round the grip; plainly
+      made but alive, the same hand and the same pale golden wood as the carved fox
+      and hare'
+loc:millbeck_parapet:
+- version: 1
+  look_hash: 95e0850cbd
+  first_needed: 22/p21
+  image: refsheets/loc-millbeck_parapet-v1.png
+  approved: false
+  look:
+    place: 'standing on top of the old Millbeck bridge at its south end, in high summer:
+      a cobbled roadway about 4 m wide, wide enough for a farm cart with room to walk
+      beside it, between two low grey stone parapets about 80 cm high and 45 cm thick
+      with flat mossy coping stones on top; a squat square stone end pillar about
+      1.2 m high stands on the south end of the east parapet, in line with it, part
+      of the parapet, never out in the roadway; old scorch marks on the parapet stones
+      weathered to faint grey; over each parapet the broad slow river; to the south
+      the roadway runs off the bridge onto the cobbled bridgehead and up the green
+      bank; on the south bank west of the road a meadow of yellow buttercups with
+      a sellsword company''s brown tents and a cook fire; north, the roadway runs
+      on across the river to flat farmland. We stand on the bridge, so the bridge
+      itself (its arches, its side) is never seen from here, only its roadway and
+      parapets'
+    layout: the roadway runs north-south; the east parapet is on the left looking
+      south, on the right looking north; the end pillar is at the south end of the
+      east parapet only; the tents are on the south bank west of the road
+    sheet_layout: 'three views of the same spot, each with a plain featureless grey
+      artist''s mannequin for scale and pose: it sits ON TOP of the east parapet''s
+      flat coping, sideways along the parapet, its back against the north face of
+      the end pillar, its legs stretched out along the top of the parapet pointing
+      north with the knees a little up; the river is beyond the parapet on its right,
+      the roadway on its left; its legs never hang over either side. View 1: from
+      the roadway, looking east across it at the mannequin on the parapet and the
+      river beyond. View 2: from the middle of the roadway a few metres north, looking
+      south down the roadway to the bridgehead, the bank and the tents on the right.
+      View 3: looking down from above at the parapet, the pillar and the mannequin,
+      the roadway and the water on each side. No people'
+prop:fenn_gate:
+- version: 1
+  look_hash: 9d1c951426
+  first_needed: 22/p53
+  image: refsheets/prop-fenn_gate-v1.png
+  approved: false
+  look:
+    object: 'the yard gate of the Fenn farm, at the top of the lane: one single wooden
+      five-bar field gate, about 1.2 m high and 3 m wide, of weathered silver-grey
+      wood with one diagonal brace, hung on iron hinges from a square stone gatepost
+      on the left and latched to a square stone gatepost on the right; the 1.2 m drystone
+      wall runs away from the left gatepost along the top of the lane, and a short
+      stretch of the same wall runs from the right gatepost to the corner of the farmhouse;
+      the dusty lane is outside the gate, the farmyard inside. Exactly one gate, never
+      two; a person climbing it sits on the top bar'
+    sheet_layout: 'three views of the closed gate between its two posts with the wall
+      on both sides, each with two plain featureless grey artist''s mannequins for
+      scale: a small child-sized mannequin sits on the middle of the top bar facing
+      out down the lane, its feet hanging on the lane side; an adult mannequin stands
+      in the lane outside the gate facing it, both hands resting on the top bar beside
+      the child''s feet. View 1: from the lane, outside. View 2: side view along the
+      line of the wall, the lane on the left and the yard on the right. View 3: from
+      the yard, inside, looking out down the lane. No people'

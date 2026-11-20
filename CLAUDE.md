@@ -21,6 +21,7 @@ decided is a proposal for him to sign off.
 | `comic/out/`, `comic/site/` | Lettered output and the reader site. |
 | `comic/handoff.json`, `handoff-inbox/` | The Instinct image-generation hand-off (via `handoff.py`). |
 | `story/samples/` | Older pipeline samples. Not canon. |
+| `audio/` | The full-cast audiobook. `cast.yaml` (voices), `labels/ch-NN.txt` (who reads each quote), `scripts/ch-NN.json` (built by `tools/build.py`; prose verbatim), `tools/handoff_queue.py`, `tools/samples.py` (sends chapters to Instinct via `Comic Handoff/<folder>/audio/`), `queue.json` (what's been sent). After editing a chapter's prose, rebuild its script: a new quote changes the numbering, and the build fails until the labels are fixed. |
 
 `*.yaml.bak` files are backups. Never read lore from them.
 
@@ -45,6 +46,8 @@ has to explain it.
 | `wartime-logistics.md` | Wartime money and duty: the levy and crown compensation, King's Road supply, Church novice pay, dowries in a crisis. |
 | `review-checklist.md` | The expanded chapter review checklist (a superset of "Review the draft" below); use it before any part script. |
 | `chapter-audit.md` | The ch 1–29 audit (2026-11-13): findings, callback-density verdicts, exposition flags for the comic. Working notes, not lore. |
+| `characters/` | One file per character: history, voice, and a **knowledge ledger by chapter** (what they know, how, what they suspect). Each has a review agent in `.claude/agents/` (Sonnet) that reads a chapter *as* that character, following `characters/_protocol.md`. Sifted findings go in `characters/reviews/`. Run the characters on the page over every new chapter, with `first-reader` and `repeat-checker`, before Bennet sees it. |
+| `revision-arc1-2.md` | The arc 1–2 revision (from 2026-11-19): method, Bennet's decisions, findings, status by batch. |
 
 **Adding lore:** when a question of world-building gets settled (titles, customs, money, the
 calendar...), put it in the file it belongs to, or a new file in `story/` if none fits, and **add a

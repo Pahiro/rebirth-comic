@@ -54,6 +54,9 @@ The Ninth stays small, about thirty at its largest. It's a family the world wrot
 ## Family
 
 ### Lady Isolde Ashgrove
+- **With Maribel (Bennet, 2026-11-19):** as formal as with Wren. The fifth-night talk (ch 7) is the first
+  honest thing she has said to either daughter. Isolde isn't oblivious to Wren's nights; her character
+  agent decides what she knows and suspects, chapter by chapter.
 - **What she wants:** her daughters safe, in a world that hurts girls. Etiquette is the only armour she
   knows how to give them, so she gives it fiercely.
 - **The ritual (new plant, ch 4):** every morning before lessons, she braids Wren's hair, without
@@ -115,6 +118,9 @@ The Ninth stays small, about thirty at its largest. It's a family the world wrot
   Altar, and it would cost the arc 10 braid.
 
 ### Maribel Ashgrove
+- **What she wants (Bennet, 2026-11-19):** to be needed by Wren; the good match and getting out of
+  Ashgrove are the respectable cover. "I don't want to know" is about *what* Wren is, never what she
+  does: she knows about the drakes from ch 5.
 - **Arcs 1–2:** she covers for Wren. Her betrothal to Merrow collapses in ch 12, when Edric burns the settlement; her hands shake. In ch 10 she tells Wren "He touched my hair", the way he touches the orphans' heads, finds Wren's wrist in the dark and puts her cold feet on Wren's shins again, the night before Wren goes; in ch 12 she lights the candle and looks at all of her ("I just want you to come back"). **Arc 2 (Bennet, 2026-11-12):** she wants to go with Wren to the Dawn Sisters, and stays: somebody has to stay with Mother. Her letters through the Church post are Wren's news of home, and they count the debts. Wren trusts her with one secret before leaving, the child at Cobb's Ford; Maribel visits Rook all winter on her charity rounds and never asks who she is (`outline-arc2.md`). At the spring visit (ch 21) she sees Wren as the soldier and learns the hospice is a cover; no anger. Wren's one outburst of the arc lands on her at home on leave (ch 28), from the Drover's heart she can barely hold down; the repair (her cold feet on Wren's shins) brings them closer. **From then on they're partners (Bennet, 2026-11-12): Wren's weapons are on the battlefield, Maribel's in the courts.** She still doesn't ask what the soldier does.
 - **Arc 3: her own choice.** She marries **Tomas Reyne** (placeholder), a merchant's son with honest
   money and no title. It's a scandal Edric tolerates because the house needs the money. It's the first
@@ -137,6 +143,8 @@ See `ending-and-arcs.md` (the son he wanted) and `antagonists.md` (Roderic).
 - **Who:** a retired common-born knight who was promised a lordship for thirty years of service and
   never got one. Dry, kind, two fingers missing from his left hand. He sings badly on purpose.
 - **What he wants:** one student worth all of it, before he dies.
+- **What he has seen (Bennet, 2026-11-19):** a knight in his old company who ate hearts and was never
+  right again; the Church took him in the end. So the ash (ch 5) shocks him: that man chewed his hearts.
 - **What it costs him (Bennet, 2026-11-09):** his honour, the one thing thirty years of service left him.
   He lets his lord believe he's a thief smuggling drake hearts past the Church, and never denies it (see
   "The missing hearts" in `ending-and-arcs.md`). It's part of his pushback: he doesn't just go along
@@ -177,8 +185,8 @@ Rook is the series' heart, so she needs wants that aren't just about Wren.
     One panel, no comment.
 - **What she wants as a teenager: to be Wren's equal.** To be needed, not protected. Her first command
   is in arc 8.
-- **What she wants for herself: where she came from.** Wren never found Rook's birth village (ch 6),
-  but Merrow's ledger names the place she was bought (ch 10: Lantern Hill, the village Wren searched in ch 7; the headwoman hid her from Wren, then gave her to the charity "for her safety", and the village paid four silver for her keep). In arc 8, Rook goes looking on her own:
+- **What she wants for herself: where she came from.** Wren never found Rook's birth village (ch 7),
+  but Merrow's ledger names the place she was bought (ch 11: Lantern Hill, the village Quill's tinker searched for Wren in ch 7; the headwoman hid her from him, then gave her to the charity "for her safety", and the village paid four silver for her keep). In arc 8, Rook goes looking on her own:
   a burned-out village, and a grave. Or a mother who sold her. That's Rook's own arc in arc 8, and
   it's where she decides that the Ninth is the family she chooses.
 - **What she becomes:** a spear teacher. By the epilogue she teaches dragon-touched children at a

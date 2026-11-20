@@ -56,8 +56,8 @@ A house in crisis during wartime faces interlocking problems:
 - **Who pays:** The bride's father pays the dowry to the groom at marriage.
 - **Amount:** Scales with rank and the bride's grade. A Ninth Grade bride is considered pure cost—unmarriageable by normal standards.
 - **Timing:** Dowry is paid when the marriage is finalized (or on betrothal if the bride is sent to the groom's house).
-- **Problem for Ashgrove:** Edric cannot afford to pay Wren's dowry to Halden right now. The house doesn't have it. Any delay in the wedding is financial relief.
-- **Halden's advantage:** By accepting a Ninth Grade bride with no dowry (and delaying the wedding until after the war), Halden gives Edric what he cannot otherwise have: time.
+- **Ashgrove:** Halden asked no dowry for Wren (ch 9), which is why Edric said yes before he'd finished asking. Maribel's match to Merrow (ch 8) was meant to save the house, and burned in ch 12.
+- **Halden's advantage:** by taking a Ninth Grade bride with no dowry, he looks generous to the whole kingdom, and the war delays the wedding (ch 15). What Edric still has to pay for is keeping her safe and suitable until then, which is why the Dawn Sisters' wage appeals (ch 15).
 
 ### Solutions and sacrifices
 
