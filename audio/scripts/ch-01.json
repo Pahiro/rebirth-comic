@@ -46,7 +46,7 @@
    "n": 6,
    "voice": "CASSIAN",
    "role": "narration",
-   "text": "Dagny lay where the second firestorm had caught her, her axe still in her fist, her braids burned down to the scalp. Pell was a few strides further on, curled around his bow as if he were sleeping. I had pulled him out of a gutter in Varn when he was twelve. Old Tam. The Hessel twins. Brother Odo, who had prayed over every one of our dead for twelve years and had nobody left to pray over him.",
+   "text": "Dagny lay where the second firestorm had caught her, her axe still in her fist, her braids burned down to the scalp. Pell was a few strides further on, curled around his bow as if he were sleeping. I had pulled him out of a gutter in Varn when he was twelve. Old Tam, face down over a pike he'd never been any good with; he had left his ladle at the foot of the slope, because there was nobody left down there to cook for. The Hessel twins, a crossbow's length apart. Brother Odo, who had prayed over every one of our dead for twelve years and had nobody left to pray over him.",
    "pause_after": 0.5
   },
   {
@@ -176,7 +176,7 @@
    "n": 23,
    "voice": "CASSIAN",
    "role": "narration",
-   "text": "I knelt in front of her so our eyes were level. Twelve years of war had given me a face that made grown knights look at the ground. Rook had never once looked at the ground.",
+   "text": "I knelt in front of her so our eyes were level. The war had given me a face that made grown knights look at the ground. Rook had never once looked at the ground.",
    "pause_after": 0.5
   },
   {
@@ -280,7 +280,7 @@
    "n": 37,
    "voice": "CASSIAN",
    "role": "narration",
-   "text": "I had seen him before, from a distance: a shape on the horizon, wings blotting out the burning sky, cities going up like kindling beneath him. I had never seen him like this. He was bigger than the cathedral at Solmere. His scales were the colour of old embers, black at the edges and red beneath, and the heat coming off him made the air ripple like water. Across his chest ran the scar I had given him at Harrow Ford four years ago, a pale seam through the plates. His eyes opened. They were molten gold, and they had seen empires rise and burn.",
+   "text": "I had seen him before, from a distance: a shape on the horizon, wings blotting out the burning sky, cities going up like kindling beneath him. I had never seen him like this. He was bigger than the cathedral at Solmere. His scales were the colour of old embers, black at the edges and red beneath, and the heat coming off him made the air shake. Across his chest ran the scar I had given him at Harrow Ford four years ago, a pale seam through the plates. His eyes opened. They were molten gold, and they had seen empires rise and burn.",
    "pause_after": 0.5
   },
   {
@@ -369,7 +369,7 @@
    "n": 45,
    "voice": "CASSIAN",
    "role": "narration",
-   "text": "The great head rose, and molten slag poured off his jaw like water.",
+   "text": "The great head rose, and molten slag poured off his jaw.",
    "pause_after": 0.25
   },
   {
@@ -406,7 +406,7 @@
    "n": 49,
    "voice": "CASSIAN",
    "role": "narration",
-   "text": "It came from everywhere: the fire, the rock, the ash, the dead. My channels opened like floodgates. Twelve years ago I had been a smith's son with a Fifth Grade Kindling and no future. Seven months ago, on the field at Cael Morrow, standing in the blood of the Fourth Legion, I had broken through to a stage that existed only in old songs. Ascendant. There was no one above me. There never had been.",
+   "text": "It came from everywhere: the fire, the rock, the ash, the dead. My channels opened like floodgates. Twelve years ago I had been a smith's son with no future, graded Fifth at my Kindling as a boy and never looked at twice since. Seven months ago, on the field at Cael Morrow, standing in the blood of the Fourth Legion, I had broken through to a stage that existed only in old songs. Ascendant. There was no one above me. There never had been.",
    "pause_after": 0.5
   },
   {
@@ -492,7 +492,7 @@
    "n": 59,
    "voice": "CASSIAN",
    "role": "narration",
-   "text": "I remember running up his foreleg with the scales scorching through my boots, and driving my sword into the joint of his wing. The scream he gave split the clouds overhead, and for a moment there was a patch of blue sky above the Throat, the first I had seen in twelve years.",
+   "text": "I remember running up his foreleg with the scales scorching through my boots, and driving my sword into the joint of his wing. The scream he gave split the clouds overhead, and for a moment there was a patch of blue sky above the Throat.",
    "pause_after": 0.5
   },
   {
@@ -535,7 +535,7 @@
    "n": 64,
    "voice": "VHAROTH",
    "role": "dialogue",
-   "text": "\"Again, little smith! A thousand years I have waited for a fight like this! Again!\"",
+   "text": "\"Again, little smith! Again!\"",
    "stress": [
     "Again!"
    ],
@@ -547,80 +547,66 @@
     },
     "with a shorter tail so the words stay clear; a sub-bass layer under it; NO pitch shift"
    ],
-   "pause_after": 0.5
-  },
-  {
-   "n": 65,
-   "voice": "CASSIAN",
-   "role": "narration",
-   "text": "And I remember the moment I understood that he wasn't fighting to win. He was fighting because it was the only thing that still made him feel alive, and he knew it was the last time.",
-   "pause_after": 0.5
-  },
-  {
-   "n": 66,
-   "voice": "CASSIAN",
-   "role": "narration",
-   "text": "I didn't understand it yet. Not then. That came later, on the altar.",
    "pause_after": 2.0
   },
   {
-   "n": 67,
+   "n": 65,
    "voice": "CASSIAN",
    "role": "narration",
    "text": "It ended the way the old songs say these things end, with one strike.",
    "pause_after": 0.5
   },
   {
+   "n": 66,
+   "voice": "CASSIAN",
+   "role": "narration",
+   "text": "He reared up for the last breath, and all the light in the caldera drained into his throat. The lake of fire dimmed. His chest glowed from inside like a forge. Through the plates, through the old scar, I could see the shape of his heart, burning.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 67,
+   "voice": "CASSIAN",
+   "role": "narration",
+   "text": "I put everything I had into the sword. Every scrap of mana, every year of the war, every one of the dead on the slope behind me. Rook, somewhere below in the smoke, leaning on her spear.",
+   "pause_after": 0.5
+  },
+  {
    "n": 68,
-   "voice": "CASSIAN",
-   "role": "narration",
-   "text": "He reared up for the last breath, and all the light in the caldera drained into his throat. The lake of fire dimmed. His chest glowed from inside like a forge. Through the plates, through the pale seam of the old scar, I could see the shape of his heart, burning.",
-   "pause_after": 0.5
-  },
-  {
-   "n": 69,
-   "voice": "CASSIAN",
-   "role": "narration",
-   "text": "I put everything I had into the sword. Every scrap of mana, every year of the war. Dagny and Pell, Old Tam and the twins. Brother Odo's prayers. Rook at the bottom of the mountain, crying into her spear.",
-   "pause_after": 0.5
-  },
-  {
-   "n": 70,
    "voice": "CASSIAN",
    "role": "narration",
    "text": "I crossed the distance between us in a single step, and drove the sword through the scar at Harrow Ford and into the heart of Vharoth the Unending.",
    "pause_after": 0.5
   },
   {
-   "n": 71,
+   "n": 69,
    "voice": "CASSIAN",
    "role": "narration",
    "text": "The fire went out.",
    "pause_after": 0.5
   },
   {
-   "n": 72,
+   "n": 70,
    "voice": "CASSIAN",
    "role": "narration",
    "text": "The silence afterwards was the loudest thing I've ever heard.",
    "pause_after": 2.0
   },
   {
-   "n": 73,
+   "n": 71,
    "voice": "CASSIAN",
    "role": "narration",
    "text": "He came down slowly. He was too big to fall fast. The great body folded onto the glass, and the lake of fire guttered and hissed and went grey. I was standing on his chest with my hands still on the sword, my arms shaking, my boots smoking. Blood that burned like oil welled up around the blade.",
    "pause_after": 0.5
   },
   {
-   "n": 74,
+   "n": 72,
    "voice": "CASSIAN",
    "role": "narration",
    "text": "One golden eye rolled down to look at me.",
    "pause_after": 0.5
   },
   {
-   "n": 75,
+   "n": 73,
    "voice": "VHAROTH",
    "role": "dialogue",
    "text": "\"Well,\"",
@@ -635,14 +621,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 76,
+   "n": 74,
    "voice": "CASSIAN",
    "role": "narration",
    "text": "said Vharoth, very quietly.",
    "pause_after": 0.25
   },
   {
-   "n": 77,
+   "n": 75,
    "voice": "VHAROTH",
    "role": "dialogue",
    "text": "\"Well. That was something.\"",
@@ -657,14 +643,14 @@
    "pause_after": 0.5
   },
   {
-   "n": 78,
+   "n": 76,
    "voice": "CASSIAN",
    "role": "narration",
    "text": "I couldn't speak. I didn't have the breath left.",
    "pause_after": 0.5
   },
   {
-   "n": 79,
+   "n": 77,
    "voice": "VHAROTH",
    "role": "dialogue",
    "text": "\"Tell me, little smith.\"",
@@ -679,14 +665,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 80,
+   "n": 78,
    "voice": "CASSIAN",
    "role": "narration",
    "text": "The voice was fading, a rumble growing thinner through the rock.",
    "pause_after": 0.25
   },
   {
-   "n": 81,
+   "n": 79,
    "voice": "VHAROTH",
    "role": "dialogue",
    "text": "\"These people you fight for. Their kings. Their priests. Do you think they will love you for this?\"",
@@ -701,7 +687,7 @@
    "pause_after": 0.5
   },
   {
-   "n": 82,
+   "n": 80,
    "voice": "CASSIAN",
    "role": "dialogue",
    "text": "\"I don't need them to love me.\"",
@@ -709,7 +695,7 @@
    "pause_after": 0.5
   },
   {
-   "n": 83,
+   "n": 81,
    "voice": "VHAROTH",
    "role": "dialogue",
    "text": "\"No,\"",
@@ -724,14 +710,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 84,
+   "n": 82,
    "voice": "CASSIAN",
    "role": "narration",
    "text": "the dragon said.",
    "pause_after": 0.25
   },
   {
-   "n": 85,
+   "n": 83,
    "voice": "VHAROTH",
    "role": "dialogue",
    "text": "\"You will need them to fear you less. And they will not.\"",
@@ -746,14 +732,14 @@
    "pause_after": 0.5
   },
   {
-   "n": 86,
+   "n": 84,
    "voice": "CASSIAN",
    "role": "narration",
    "text": "Something moved under my hands. The blade was trembling in the wound, and from the burning dark of his heart a light came up along the steel. It was small, red and slow-pulsing, like a coal you breathe on. I tried to let go of the sword. My hands wouldn't open.",
    "pause_after": 0.5
   },
   {
-   "n": 87,
+   "n": 85,
    "voice": "VHAROTH",
    "role": "dialogue",
    "text": "\"I am old,\"",
@@ -768,14 +754,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 88,
+   "n": 86,
    "voice": "CASSIAN",
    "role": "narration",
    "text": "said Vharoth.",
    "pause_after": 0.25
   },
   {
-   "n": 89,
+   "n": 87,
    "voice": "VHAROTH",
    "role": "dialogue",
    "text": "\"I have had kings at my feet and gods in my belly, and nothing, nothing, in a thousand years, has been as good as this. I would like it again.\"",
@@ -790,17 +776,17 @@
    "pause_after": 0.5
   },
   {
-   "n": 90,
+   "n": 88,
    "voice": "CASSIAN",
    "role": "narration",
-   "text": "The light reached the hilt. It reached my hands. It went up my arms like a fever, and it went into my chest, and it stopped there, beneath my breastbone, right over my heart. It burned. Then it didn't. It was just there: a small, warm, patient weight, like a second heartbeat that hadn't started yet.",
+   "text": "The light reached the hilt. It reached my hands. It went up my arms like a fever, and it went into my chest, and it stopped there, beneath my breastbone, right over my heart. It burned. Then it didn't. It was just there: a small, warm, patient weight, waiting.",
    "stress": [
     "there"
    ],
    "pause_after": 0.5
   },
   {
-   "n": 91,
+   "n": 89,
    "voice": "CASSIAN",
    "role": "dialogue",
    "text": "\"What did you do to me?\"",
@@ -808,10 +794,10 @@
    "pause_after": 0.5
   },
   {
-   "n": 92,
+   "n": 90,
    "voice": "VHAROTH",
    "role": "dialogue",
-   "text": "\"A heart for a heart.\"",
+   "text": "\"You took mine. A heart for a heart.\"",
    "direction": "dimming",
    "effects": [
     "cavernous reverb",
@@ -823,14 +809,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 93,
+   "n": 91,
    "voice": "CASSIAN",
    "role": "narration",
    "text": "The golden eye was dimming.",
    "pause_after": 0.25
   },
   {
-   "n": 94,
+   "n": 92,
    "voice": "VHAROTH",
    "role": "dialogue",
    "text": "\"It will sleep. It will wait. When you need it most, it will wake. Find me again, little king.\"",
@@ -845,14 +831,14 @@
    "pause_after": 0.5
   },
   {
-   "n": 95,
+   "n": 93,
    "voice": "CASSIAN",
    "role": "dialogue",
    "text": "\"I'm not a king.\"",
    "pause_after": 0.5
   },
   {
-   "n": 96,
+   "n": 94,
    "voice": "VHAROTH",
    "role": "dialogue",
    "text": "\"No,\"",
@@ -867,14 +853,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 97,
+   "n": 95,
    "voice": "CASSIAN",
    "role": "narration",
    "text": "said the dragon, and I swear he sounded amused.",
    "pause_after": 0.25
   },
   {
-   "n": 98,
+   "n": 96,
    "voice": "VHAROTH",
    "role": "dialogue",
    "text": "\"That is your whole problem.\"",
@@ -889,35 +875,35 @@
    "pause_after": 0.5
   },
   {
-   "n": 99,
+   "n": 97,
    "voice": "CASSIAN",
    "role": "narration",
    "text": "The eye went dark.",
    "pause_after": 2.0
   },
   {
-   "n": 100,
+   "n": 98,
    "voice": "CASSIAN",
    "role": "narration",
    "text": "Rook found me an hour later, sitting in the ash with my back against the dead dragon's jaw.",
    "pause_after": 0.5
   },
   {
-   "n": 101,
+   "n": 99,
    "voice": "CASSIAN",
    "role": "narration",
    "text": "She had dragged herself up the whole slope on that leg. She stood at the rim of the caldera and stared for a long time: at the grey lake and the vast black body, at me. Then she limped down the glass, sat down beside me with a grunt of pain, and leaned her head against my shoulder.",
    "pause_after": 0.5
   },
   {
-   "n": 102,
+   "n": 100,
    "voice": "CASSIAN",
    "role": "narration",
    "text": "Neither of us said anything for a while. The ash kept falling. But it was thinning. For the first time in twelve years I could see the edges of the clouds.",
    "pause_after": 0.5
   },
   {
-   "n": 103,
+   "n": 101,
    "voice": "ROOK_TEEN",
    "role": "dialogue",
    "text": "\"Is it over?\"",
@@ -925,35 +911,35 @@
    "pause_after": 0.25
   },
   {
-   "n": 104,
+   "n": 102,
    "voice": "CASSIAN",
    "role": "narration",
    "text": "she asked eventually.",
    "pause_after": 0.5
   },
   {
-   "n": 105,
+   "n": 103,
    "voice": "CASSIAN",
    "role": "dialogue",
    "text": "\"It's over.\"",
    "pause_after": 0.5
   },
   {
-   "n": 106,
+   "n": 104,
    "voice": "ROOK_TEEN",
    "role": "dialogue",
    "text": "\"What do we do now?\"",
    "pause_after": 0.5
   },
   {
-   "n": 107,
+   "n": 105,
    "voice": "CASSIAN",
    "role": "narration",
-   "text": "I thought about it. I had never thought about it, not once in twelve years. There had always been a next battle.",
+   "text": "I thought about it. I had never thought about it, not once in the whole war. There had always been a next battle.",
    "pause_after": 0.5
   },
   {
-   "n": 108,
+   "n": 106,
    "voice": "CASSIAN",
    "role": "dialogue",
    "text": "\"I don't know,\"",
@@ -961,14 +947,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 109,
+   "n": 107,
    "voice": "CASSIAN",
    "role": "narration",
    "text": "I said.",
    "pause_after": 0.25
   },
   {
-   "n": 110,
+   "n": 108,
    "voice": "CASSIAN",
    "role": "dialogue",
    "text": "\"Go home, I suppose.\"",
@@ -976,7 +962,7 @@
    "pause_after": 0.5
   },
   {
-   "n": 111,
+   "n": 109,
    "voice": "ROOK_TEEN",
    "role": "dialogue",
    "text": "\"You still haven't told me where that is.\"",
@@ -984,28 +970,28 @@
    "pause_after": 0.5
   },
   {
-   "n": 112,
+   "n": 110,
    "voice": "CASSIAN",
    "role": "dialogue",
    "text": "\"I'll think of somewhere.\"",
    "pause_after": 0.25
   },
   {
-   "n": 113,
+   "n": 111,
    "voice": "CASSIAN",
    "role": "narration",
    "text": "I pulled open the melted ruin of my breastplate, because the spot over my heart was itching. Under the soot, on the skin over my breastbone, was a mark I had never had before. It was the size of my palm and the colour of a banked coal, and it was shaped like a dragon's scale. It was warm to the touch.",
    "pause_after": 0.5
   },
   {
-   "n": 114,
+   "n": 112,
    "voice": "CASSIAN",
    "role": "narration",
    "text": "Rook stared at it.",
    "pause_after": 0.25
   },
   {
-   "n": 115,
+   "n": 113,
    "voice": "ROOK_TEEN",
    "role": "dialogue",
    "text": "\"What's that?\"",
@@ -1016,7 +1002,7 @@
    "pause_after": 0.5
   },
   {
-   "n": 116,
+   "n": 114,
    "voice": "CASSIAN",
    "role": "dialogue",
    "text": "\"A gift,\"",
@@ -1024,14 +1010,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 117,
+   "n": 115,
    "voice": "CASSIAN",
    "role": "narration",
    "text": "I said.",
    "pause_after": 0.25
   },
   {
-   "n": 118,
+   "n": 116,
    "voice": "CASSIAN",
    "role": "dialogue",
    "text": "\"I think.\"",
@@ -1039,7 +1025,7 @@
    "pause_after": 0.5
   },
   {
-   "n": 119,
+   "n": 117,
    "voice": "ROOK_TEEN",
    "role": "dialogue",
    "text": "\"From the dragon?\"",
@@ -1050,49 +1036,49 @@
    "pause_after": 0.5
   },
   {
-   "n": 120,
+   "n": 118,
    "voice": "CASSIAN",
    "role": "dialogue",
    "text": "\"He said I'd need it.\"",
    "pause_after": 0.5
   },
   {
-   "n": 121,
+   "n": 119,
    "voice": "ROOK_TEEN",
    "role": "dialogue",
    "text": "\"For what?\"",
    "pause_after": 0.5
   },
   {
-   "n": 122,
+   "n": 120,
    "voice": "CASSIAN",
    "role": "narration",
    "text": "I didn't have an answer for that. I pulled the breastplate closed again.",
    "pause_after": 0.5
   },
   {
-   "n": 123,
+   "n": 121,
    "voice": "CASSIAN",
    "role": "narration",
-   "text": "Far below us, at the mouth of the pass, a horn was blowing: the long silver notes of the King's own heralds. Banners were coming up through the smoke, white and gold, the sunburst of House Osric and the dawn-wheel of the Church. At their head rode a knight in polished, spotless armour, his golden hair bright even through the ash. He raised his sword to us in salute.",
+   "text": "Far below us, at the mouth of the pass, a horn was blowing: the long silver notes of the King's own heralds. Banners were coming up through the smoke, white and gold, the sunburst of House Osric and the dawn-wheel of the Church. At their head rode a knight in polished, spotless armour, his golden hair bright even through the ash. They had waited at the pass until the fire went out. He raised his sword to us in salute.",
    "pause_after": 0.5
   },
   {
-   "n": 124,
+   "n": 122,
    "voice": "CASSIAN",
    "role": "narration",
    "text": "Halden. My shield-brother. Who had held the pass.",
    "pause_after": 0.5
   },
   {
-   "n": 125,
+   "n": 123,
    "voice": "CASSIAN",
    "role": "narration",
    "text": "Rook waved back. I put my hand on her head and watched them come.",
    "pause_after": 0.5
   },
   {
-   "n": 126,
+   "n": 124,
    "voice": "CASSIAN",
    "role": "narration",
    "text": "The mark on my chest was beating, very softly, like something counting down.",

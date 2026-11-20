@@ -1235,7 +1235,8 @@
    "n": 168,
    "voice": "QUILL",
    "role": "dialogue",
-   "text": "\"Whose name?\"",
+   "text": "\"One in ten of whatever comes of it,\"",
+   "direction": "his terms",
    "pause_after": 0.25
   },
   {
@@ -1243,73 +1244,109 @@
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "he said.",
-   "pause_after": 0.5
+   "pause_after": 0.25
   },
   {
    "n": 170,
+   "voice": "QUILL",
+   "role": "dialogue",
+   "text": "\"And if anybody with a seal comes asking, I never saw you. I bought grain because grain was cheap, and a claim because a fool was selling.\"",
+   "direction": "his terms",
+   "pause_after": 0.5
+  },
+  {
+   "n": 171,
+   "voice": "WREN_YOUNG",
+   "role": "dialogue",
+   "text": "\"Done,\"",
+   "pause_after": 0.25
+  },
+  {
+   "n": 172,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I said.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 173,
+   "voice": "QUILL",
+   "role": "dialogue",
+   "text": "\"Whose name?\"",
+   "pause_after": 0.25
+  },
+  {
+   "n": 174,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "he said.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 175,
    "voice": "WREN_YOUNG",
    "role": "dialogue",
    "text": "\"Yours.\"",
    "pause_after": 0.5
   },
   {
-   "n": 171,
+   "n": 176,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "That stopped him.",
    "pause_after": 0.5
   },
   {
-   "n": 172,
+   "n": 177,
    "voice": "WREN_YOUNG",
    "role": "dialogue",
    "text": "\"I haven't got one,\"",
    "pause_after": 0.25
   },
   {
-   "n": 173,
+   "n": 178,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I said.",
    "pause_after": 0.25
   },
   {
-   "n": 174,
+   "n": 179,
    "voice": "WREN_YOUNG",
    "role": "dialogue",
    "text": "\"Not one I can sign. And the soldier hasn't got one either.\"",
    "pause_after": 0.25
   },
   {
-   "n": 175,
+   "n": 180,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I pushed the purse across the counter to him.",
    "pause_after": 0.25
   },
   {
-   "n": 176,
+   "n": 181,
    "voice": "WREN_YOUNG",
    "role": "dialogue",
    "text": "\"Yours. In your ledger. The second one.\"",
    "pause_after": 0.5
   },
   {
-   "n": 177,
+   "n": 182,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "He looked at the purse for a long time. Then he took it, and untied it, and tipped it out on the counter, and counted it into piles by the candle, coin by coin, all of it, because this time it was business.",
    "pause_after": 0.5
   },
   {
-   "n": 178,
+   "n": 183,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "He wrote it down. Not in the ledger on the counter. He reached under the counter, to the place in the floor I'd never seen, and brought out the other book, and opened it to a page near the back, and wrote it there.",
    "pause_after": 0.5
   },
   {
-   "n": 179,
+   "n": 184,
    "voice": "QUILL",
    "role": "dialogue",
    "text": "\"Mad,\"",
@@ -1317,28 +1354,28 @@
    "pause_after": 0.25
   },
   {
-   "n": 180,
+   "n": 185,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "he said, writing.",
    "pause_after": 0.5
   },
   {
-   "n": 181,
+   "n": 186,
    "voice": "WREN_YOUNG",
    "role": "dialogue",
    "text": "\"I know.\"",
    "pause_after": 2.0
   },
   {
-   "n": 182,
+   "n": 187,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "He walked me to the door when it was done, and stood in it with the candle while I untied the grey.",
    "pause_after": 0.5
   },
   {
-   "n": 183,
+   "n": 188,
    "voice": "QUILL",
    "role": "dialogue",
    "text": "\"There's talk,\"",
@@ -1346,21 +1383,21 @@
    "pause_after": 0.25
   },
   {
-   "n": 184,
+   "n": 189,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "he said.",
    "pause_after": 0.5
   },
   {
-   "n": 185,
+   "n": 190,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I waited.",
    "pause_after": 0.5
   },
   {
-   "n": 186,
+   "n": 191,
    "voice": "QUILL",
    "role": "dialogue",
    "text": "\"The east road.\"",
@@ -1368,14 +1405,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 187,
+   "n": 192,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "He looked out at the dark street.",
    "pause_after": 0.25
   },
   {
-   "n": 188,
+   "n": 193,
    "voice": "QUILL",
    "role": "dialogue",
    "text": "\"The ghost. They're saying it's joined up. There was a lad came out of the smoke at the Millbeck bridge in the Ashfall and took the head off a drake, and nobody knows who he was. And there's a carter come back from Ketter's Ford says there was a lad in a helm went into the river after the levy and came out with three of them.\"",
@@ -1383,14 +1420,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 189,
+   "n": 194,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "He held up the candle a little, so it shone on my helm.",
    "pause_after": 0.25
   },
   {
-   "n": 190,
+   "n": 195,
    "voice": "QUILL",
    "role": "dialogue",
    "text": "\"Same lad, they're saying. Ghost of the east road, gone for a soldier.\"",
@@ -1398,14 +1435,14 @@
    "pause_after": 0.5
   },
   {
-   "n": 191,
+   "n": 196,
    "voice": "WREN_YOUNG",
    "role": "dialogue",
    "text": "\"What do you say?\"",
    "pause_after": 0.5
   },
   {
-   "n": 192,
+   "n": 197,
    "voice": "QUILL",
    "role": "dialogue",
    "text": "\"I say ghosts don't draw pay.\"",
@@ -1413,14 +1450,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 193,
+   "n": 198,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "He sniffed.",
    "pause_after": 0.25
   },
   {
-   "n": 194,
+   "n": 199,
    "voice": "QUILL",
    "role": "dialogue",
    "text": "\"Mind how you go, little miss.\"",
@@ -1428,70 +1465,70 @@
    "pause_after": 0.5
   },
   {
-   "n": 195,
+   "n": 200,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "He shut the door. I heard the bolt.",
    "pause_after": 2.0
   },
   {
-   "n": 196,
+   "n": 201,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "We marched south two days later, in rain, with the hospice carts a mile behind us on the same road, and Mother Hild riding in front of them on a mule with her hand on her keys.",
    "pause_after": 0.5
   },
   {
-   "n": 197,
+   "n": 202,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I rode at the back of the company on the grey, with my collar up.",
    "pause_after": 0.5
   },
   {
-   "n": 198,
+   "n": 203,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "Somewhere behind us, north and west, up a lane I couldn't see any more, there were three wooden animals on a gate bar, facing down a hill at an empty stone.",
    "pause_after": 0.5
   },
   {
-   "n": 199,
+   "n": 204,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "It took six days to march down to Tollard, and the snow came after us all the way.",
    "pause_after": 0.5
   },
   {
-   "n": 200,
+   "n": 205,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "It didn't catch us. It came down off the hills behind us every afternoon, a grey wall at the back of the sky, and every morning when we looked back the hills we'd crossed the day before were white. On the sixth day we came down out of the last of them into a wide brown valley with a river at the bottom of it, slow and green and full of the hills' rain, and a town on both banks, and between them a long stone bridge with a toll-house in the middle of it like a tooth.",
    "pause_after": 0.5
   },
   {
-   "n": 201,
+   "n": 206,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "No snow fell in the south. No ash had either. The fields on either side of the road were ploughed and brown and ordinary, and the trees had their leaves on still, yellow, and there were sheep. I hadn't seen a field that wasn't black since the summer. I kept looking at them.",
    "pause_after": 0.5
   },
   {
-   "n": 202,
+   "n": 207,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "The lord who owned the bridge had sent for the Iron Company every winter for six years, to keep the road south of it clear of bandits and deserters and men who'd rather not pay his toll. He gave us his long barns by the river to sleep in, and a field for the horses, and meat at midwinter. The hospice set up at the other end of the town, in the chapel and the chapel hall, with the vanguard's sick. It was a quarter of an hour's walk from one to the other. I'd never been so close to both of my lives at once.",
    "pause_after": 2.0
   },
   {
-   "n": 203,
+   "n": 208,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "Gage found me on the second morning, sitting on an upturned crate at the barn door, oiling the borrowed sword.",
    "pause_after": 0.5
   },
   {
-   "n": 204,
+   "n": 209,
    "voice": "GAGE",
    "role": "dialogue",
    "text": "\"That's Sim Duckett's spare,\"",
@@ -1499,14 +1536,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 205,
+   "n": 210,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "he said.",
    "pause_after": 0.25
   },
   {
-   "n": 206,
+   "n": 211,
    "voice": "GAGE",
    "role": "dialogue",
    "text": "\"Sim Duckett wants it back.\"",
@@ -1514,14 +1551,14 @@
    "pause_after": 0.5
   },
   {
-   "n": 207,
+   "n": 212,
    "voice": "WREN_ASH",
    "role": "dialogue",
    "text": "\"Yes, Captain.\"",
    "pause_after": 0.5
   },
   {
-   "n": 208,
+   "n": 213,
    "voice": "GAGE",
    "role": "dialogue",
    "text": "\"There's a smithy at the bridge end, this side. Does good work. Old man and his girl. They did half the company's pikes this autumn.\"",
@@ -1529,14 +1566,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 209,
+   "n": 214,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "He took his pipe out and looked into the bowl, which was empty, the way it always was.",
    "pause_after": 0.25
   },
   {
-   "n": 210,
+   "n": 215,
    "voice": "GAGE",
    "role": "dialogue",
    "text": "\"Go and get yourself measured for a proper one. The company'll stand you the price, out of your share, and you'll pay it back by the spring.\"",
@@ -1544,70 +1581,70 @@
    "pause_after": 0.5
   },
   {
-   "n": 211,
+   "n": 216,
    "voice": "WREN_ASH",
    "role": "dialogue",
    "text": "\"Yes, Captain.\"",
    "pause_after": 0.5
   },
   {
-   "n": 212,
+   "n": 217,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "He went off. I sat on the crate with the borrowed sword across my knees.",
    "pause_after": 0.5
   },
   {
-   "n": 213,
+   "n": 218,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "An old man and his girl. At the bridge end.",
    "pause_after": 0.5
   },
   {
-   "n": 214,
+   "n": 219,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I'd known, of course. I'd known since the spring before the Ashfall, when I'd bought an old smith a contract through Quill and he'd called the buyer a fool and taken it. I'd known when the orders came, and on the road, every day, with the snow coming after us. I hadn't let myself think about it, the way you don't think about a wound until you have to take the bandage off.",
    "pause_after": 0.5
   },
   {
-   "n": 215,
+   "n": 220,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I put the sword down and went.",
    "pause_after": 2.0
   },
   {
-   "n": 216,
+   "n": 221,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "The smithy was the last building on our side before the bridge, a low stone place with a slate roof and a yard in front of it full of iron: cartwheel tyres, a plough-share, a stack of pike-heads tied with wire. The chimney was smoking. Somebody inside was working the hammer, steady, two light strokes and a heavy one, the way my father had always struck.",
    "pause_after": 0.5
   },
   {
-   "n": 217,
+   "n": 222,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "Over the door was a board, new, with the letters burned into it.",
    "pause_after": 0.5
   },
   {
-   "n": 218,
+   "n": 223,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "VALE.",
    "pause_after": 0.5
   },
   {
-   "n": 219,
+   "n": 224,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "The A was a little bigger than the rest. He'd never been able to do an A.",
    "pause_after": 0.5
   },
   {
-   "n": 220,
+   "n": 225,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I stood in the road in front of it with the carts going past behind me onto the bridge and the toll-keeper shouting, and I couldn't make my feet go any further.",

@@ -307,7 +307,7 @@
    "n": 41,
    "voice": "WREN_NARRATOR",
    "role": "narration",
-   "text": "It reared back, blind, screaming, and I went in under its jaw, and put the sword into its chest behind the shoulder where the heart is, to the cross, with all my weight behind it, and leaned.",
+   "text": "It reared back, blind, screaming, and I went in under its jaw, and put the sword into its chest behind the shoulder where the heart is, and leaned on it with all my weight.",
    "pause_after": 0.5
   },
   {
@@ -786,7 +786,7 @@
    "n": 107,
    "voice": "WREN_NARRATOR",
    "role": "narration",
-   "text": "Over by the hen-house, Hob had become very interested in the cob's left forefoot.",
+   "text": "Over by the hen-house, Hob had become very interested in the cob's left forefoot. Davy had come out of the byre with a yoke over his shoulders, seen me, and found something that needed doing at the woodpile, with his back to the yard.",
    "pause_after": 2.0
   },
   {
@@ -1119,11 +1119,18 @@
    "n": 152,
    "voice": "WREN_NARRATOR",
    "role": "narration",
-   "text": "She gave the eggs to Marta. Then she came and stood in front of me, by the brambles.",
+   "text": "She gave the eggs to Marta. Marta looked at me over the eggs, the way she'd looked at the lady in the blue habit: whatever she'd decided we were, she'd decided it a while since, and it was none of her business while the quarters were paid. She took the eggs in.",
    "pause_after": 0.5
   },
   {
    "n": 153,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "Then Rook came and stood in front of me, by the brambles.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 154,
    "voice": "ROOK_CHILD",
    "role": "dialogue",
    "text": "\"The lady cried,\"",
@@ -1131,21 +1138,21 @@
    "pause_after": 0.25
   },
   {
-   "n": 154,
+   "n": 155,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "she said.",
    "pause_after": 0.5
   },
   {
-   "n": 155,
+   "n": 156,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I looked down at her.",
    "pause_after": 0.5
   },
   {
-   "n": 156,
+   "n": 157,
    "voice": "ROOK_CHILD",
    "role": "dialogue",
    "text": "\"When she saw him.\"",
@@ -1153,14 +1160,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 157,
+   "n": 158,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "She held up Captain, with his new red saddle.",
    "pause_after": 0.25
   },
   {
-   "n": 158,
+   "n": 159,
    "voice": "ROOK_CHILD",
    "role": "dialogue",
    "text": "\"The first time. I showed him to her and she cried.\"",
@@ -1168,14 +1175,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 159,
+   "n": 160,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "She frowned at the horse.",
    "pause_after": 0.25
   },
   {
-   "n": 160,
+   "n": 161,
    "voice": "ROOK_CHILD",
    "role": "dialogue",
    "text": "\"Then she helped me paint him. She didn't cry after that.\"",
@@ -1183,7 +1190,7 @@
    "pause_after": 0.5
   },
   {
-   "n": 161,
+   "n": 162,
    "voice": "WREN_YOUNG",
    "role": "dialogue",
    "text": "\"Did she say why?\"",
@@ -1191,7 +1198,7 @@
    "pause_after": 0.5
   },
   {
-   "n": 162,
+   "n": 163,
    "voice": "ROOK_CHILD",
    "role": "dialogue",
    "text": "\"No.\"",
@@ -1199,14 +1206,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 163,
+   "n": 164,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "Rook looked at me.",
    "pause_after": 0.25
   },
   {
-   "n": 164,
+   "n": 165,
    "voice": "ROOK_CHILD",
    "role": "dialogue",
    "text": "\"Do you know why?\"",
@@ -1214,7 +1221,7 @@
    "pause_after": 0.5
   },
   {
-   "n": 165,
+   "n": 166,
    "voice": "WREN_YOUNG",
    "role": "dialogue",
    "text": "\"No,\"",
@@ -1222,35 +1229,35 @@
    "pause_after": 0.25
   },
   {
-   "n": 166,
+   "n": 167,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I said.",
    "pause_after": 0.5
   },
   {
-   "n": 167,
+   "n": 168,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "She looked at me a while longer with her pale eyes. She didn't believe me. She didn't say so.",
    "pause_after": 0.5
   },
   {
-   "n": 168,
+   "n": 169,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "Then she put Captain in the front of her dress and showed me the brown hen's new place in the barn, and the apple tree, which she could climb to the third branch now, and for the rest of the morning she stayed close enough to touch.",
    "pause_after": 2.0
   },
   {
-   "n": 169,
+   "n": 170,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "When I went, she climbed back up on the gate and put Captain back on the bar, between the fox and the hare.",
    "pause_after": 0.5
   },
   {
-   "n": 170,
+   "n": 171,
    "voice": "ROOK_CHILD",
    "role": "dialogue",
    "text": "\"Are you coming back?\"",
@@ -1258,56 +1265,56 @@
    "pause_after": 0.25
   },
   {
-   "n": 171,
+   "n": 172,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "she said.",
    "pause_after": 0.5
   },
   {
-   "n": 172,
+   "n": 173,
    "voice": "WREN_YOUNG",
    "role": "dialogue",
    "text": "\"Yes.\"",
    "pause_after": 0.5
   },
   {
-   "n": 173,
+   "n": 174,
    "voice": "ROOK_CHILD",
    "role": "dialogue",
    "text": "\"When?\"",
    "pause_after": 0.5
   },
   {
-   "n": 174,
+   "n": 175,
    "voice": "WREN_YOUNG",
    "role": "dialogue",
    "text": "\"Before you've counted to twenty days,\"",
    "pause_after": 0.25
   },
   {
-   "n": 175,
+   "n": 176,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I said.",
    "pause_after": 0.25
   },
   {
-   "n": 176,
+   "n": 177,
    "voice": "WREN_YOUNG",
    "role": "dialogue",
    "text": "\"I promise.\"",
    "pause_after": 0.5
   },
   {
-   "n": 177,
+   "n": 178,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "She thought about that. She looked at her fingers.",
    "pause_after": 0.5
   },
   {
-   "n": 178,
+   "n": 179,
    "voice": "ROOK_CHILD",
    "role": "dialogue",
    "text": "\"I can count to a hundred now,\"",
@@ -1315,21 +1322,21 @@
    "pause_after": 0.25
   },
   {
-   "n": 179,
+   "n": 180,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "she said.",
    "pause_after": 0.5
   },
   {
-   "n": 180,
+   "n": 181,
    "voice": "WREN_YOUNG",
    "role": "dialogue",
    "text": "\"Then I'll be back before a hundred.\"",
    "pause_after": 0.5
   },
   {
-   "n": 181,
+   "n": 182,
    "voice": "ROOK_CHILD",
    "role": "dialogue",
    "text": "\"Before twenty,\"",
@@ -1340,14 +1347,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 182,
+   "n": 183,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "said Rook.",
    "pause_after": 0.25
   },
   {
-   "n": 183,
+   "n": 184,
    "voice": "ROOK_CHILD",
    "role": "dialogue",
    "text": "\"You said.\"",
@@ -1355,14 +1362,14 @@
    "pause_after": 0.5
   },
   {
-   "n": 184,
+   "n": 185,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I went down the lane through the white petals. At the bottom I looked back. She was on the gate, with the three of them, and she was watching me, the whole way.",
    "pause_after": 0.5
   },
   {
-   "n": 185,
+   "n": 186,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I'd ride back over the hill by dark. In two weeks the company would move east again, back towards the war. I counted the days to twenty all the way back to the quarry, and I knew already that I wasn't going to make it.",

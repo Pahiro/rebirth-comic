@@ -3,6 +3,7 @@
  "title": "Tollard",
  "voices": [
   "AGNET",
+  "BRAM",
   "BRENNA",
   "HILD",
   "SIM_DUCKETT",
@@ -149,7 +150,7 @@
    "n": 19,
    "voice": "WREN_NARRATOR",
    "role": "narration",
-   "text": "I'd thought I was ready for this. I'd been ready for the company, and I hadn't been ready for that either.",
+   "text": "I'd told myself I was ready for this. I'd told myself the same at Fallow Mill.",
    "pause_after": 0.5
   },
   {
@@ -523,14 +524,14 @@
    "n": 69,
    "voice": "WREN_NARRATOR",
    "role": "narration",
-   "text": "She would have married a miller, two valleys over from Ember Cross, the first time. A big quiet man with flour in his eyebrows. I'd met him once, at a wedding I'd been late for. She'd have had four boys with him, and named the eldest for her brother.",
+   "text": "She would have married a miller, two valleys over from Ember Cross, the first time. She'd have had four boys with him, and named the eldest for her brother.",
    "pause_after": 0.5
   },
   {
    "n": 70,
    "voice": "WREN_NARRATOR",
    "role": "narration",
-   "text": "There was no brother. There was no miller, either; she'd never go to the fair two valleys over, because she was a hundred miles south, at a forge, doing a son's work because there was no son to do it. I'd got her out of the fire. I'd got all three of them out. And the four boys who'd have grown up in the mill two valleys over, and the eldest with my name, weren't going to be anywhere at all.",
+   "text": "There was no brother. There was no miller, either; she'd never go to the fair two valleys over, because she was a hundred miles south, at a forge, doing a son's work because there was no son to do it. I'd got her out of the fire. I'd got all three of them out. And the boys, and the eldest with my name, weren't going to be anywhere at all.",
    "pause_after": 0.5
   },
   {
@@ -719,7 +720,7 @@
    "n": 96,
    "voice": "WREN_NARRATOR",
    "role": "narration",
-   "text": "The winter fever had gone through the barns, the way it did every year in the second week of quarters, and Sim had it worst. Gage sent him over the bridge in a cart because the company had nobody to sit up with him. Sister Agnet put him in the end cot under the window and gave him to me.",
+   "text": "The winter fever had gone through the barns, the way it did every year in the second week of quarters, and Sim had it worst. Gage sent him over the bridge in a cart because the company had nobody to sit up with him. Brother Odo came to see him twice, and got as far as the chapel porch; Mother Hild's hall was Mother Hild's. Sister Agnet put him in the end cot under the window and gave him to me.",
    "pause_after": 0.5
   },
   {
@@ -1271,32 +1272,61 @@
    "n": 172,
    "voice": "WREN_NARRATOR",
    "role": "narration",
-   "text": "The others were in the yard when I came in. Dagny took it off me and looked down the blade and whistled. The twins argued about whether it was better than a crossbow. Tam said it was a very nice sword and could I cut onions with it. Gage looked at it, and at me, and nodded, and went back inside.",
-   "pause_after": 0.5
+   "text": "The others were in the yard when I came in. Dagny took it off me and looked down the blade and whistled. The twins argued about whether it was better than a crossbow.",
+   "pause_after": 0.25
   },
   {
    "n": 173,
+   "voice": "BRAM",
+   "role": "dialogue",
+   "text": "\"What's a lad want with a sword costs more than a horse?\"",
+   "direction": "needling",
+   "pause_after": 0.25
+  },
+  {
+   "n": 174,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "one of them said.",
+   "pause_after": 0.25
+  },
+  {
+   "n": 175,
+   "voice": "WREN_ASH",
+   "role": "dialogue",
+   "text": "\"To fight with,\"",
+   "pause_after": 0.25
+  },
+  {
+   "n": 176,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I said. They thought that over and found it wanting. Tam said it was a very nice sword and could I cut onions with it. Gage looked at it, and at me, and nodded, and went back inside.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 177,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I gave Sim Duckett his spare back that night. He looked down the blade as if he'd expected it to be bent.",
    "pause_after": 0.5
   },
   {
-   "n": 174,
+   "n": 178,
    "voice": "WREN_ASH",
    "role": "dialogue",
    "text": "\"Told you,\"",
    "pause_after": 0.25
   },
   {
-   "n": 175,
+   "n": 179,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I said.",
    "pause_after": 0.5
   },
   {
-   "n": 176,
+   "n": 180,
    "voice": "SIM_DUCKETT",
    "role": "dialogue",
    "text": "\"You did,\"",
@@ -1304,77 +1334,77 @@
    "pause_after": 0.25
   },
   {
-   "n": 177,
+   "n": 181,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "said Sim, and looked at me a moment longer than he needed to, and put it under his blanket.",
    "pause_after": 0.5
   },
   {
-   "n": 178,
+   "n": 182,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "That night I lay in the straw and put another mark on the beam.",
    "pause_after": 0.5
   },
   {
-   "n": 179,
+   "n": 183,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "Nine lines, and four marks over. The carters said the snow was still three feet deep above Brindle.",
    "pause_after": 0.5
   },
   {
-   "n": 180,
+   "n": 184,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I lay in the dark with the sword beside me, and my sister's mark on it, and counted the marks again from the start, though I knew how many there were.",
    "pause_after": 2.0
   },
   {
-   "n": 181,
+   "n": 185,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "The linen was a long strip, a hand wide and four yards long, torn from the end of a bolt in the hospice stores at Tollard. Mother Hild had seen me take it. She'd thought it was for bandages, or she'd decided to.",
    "pause_after": 0.5
   },
   {
-   "n": 182,
+   "n": 186,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I did it before light on the morning we marched, in the last stall of the lord's long barn, with the horses breathing on either side of me and the company asleep.",
    "pause_after": 0.5
   },
   {
-   "n": 183,
+   "n": 187,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "Shirt off. The cold on my skin. One end held under my arm, and then round, and round again, pulled hard each time, flat, the way you'd strap a cracked rib. Three times round. Tuck the end. Shirt on. Jerkin on. Buckle.",
    "pause_after": 0.5
   },
   {
-   "n": 184,
+   "n": 188,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "It hurt. It was meant to.",
    "pause_after": 0.5
   },
   {
-   "n": 185,
+   "n": 189,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I'd turned sixteen in the straw at Tollard, in the last week of the winter, and nobody had known, and that was how I'd wanted it. But my body had known. It had spent the whole winter in a warm barn eating Tam's stew, and somewhere between the first snow and the thaw it had stopped being a girl's and started being something else. Not much. A little more here, a little more there. Enough that Hew's jerkin, which had hidden everything in the autumn, didn't any more.",
    "pause_after": 0.5
   },
   {
-   "n": 186,
+   "n": 190,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I stood in the stall and breathed, as far as the linen would let me, which wasn't far.",
    "pause_after": 0.5
   },
   {
-   "n": 187,
+   "n": 191,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "Then I went out to saddle the grey. Tomorrow, the same. And the morning after.",

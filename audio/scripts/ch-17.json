@@ -432,7 +432,7 @@
    "n": 58,
    "voice": "WREN_NARRATOR",
    "role": "narration",
-   "text": "Old Tam came over from the fire with the ladle still in his hand. He was the oldest man in the company by twenty years, short and thick and bow-legged, with white stubble and very blue eyes and a face like a walnut, and he looked at me the way he looked at everybody: as if you were a pot that might need more salt.",
+   "text": "Old Tam came over from the fire with the ladle still in his hand. He was the oldest man in the company by a dozen years, short and thick and bow-legged, with white stubble and very blue eyes and a face like a walnut, and he looked at me the way he looked at everybody: as if you were a pot that might need more salt.",
    "pause_after": 0.5
   },
   {
@@ -933,59 +933,110 @@
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "Across the yard Gage was leaning in the door of the mill house with his pipe in his teeth. He'd watched the whole thing. He didn't say anything. He went back inside.",
-   "pause_after": 2.0
+   "pause_after": 0.5
   },
   {
    "n": 127,
    "voice": "WREN_NARRATOR",
    "role": "narration",
-   "text": "The work was forage.",
-   "pause_after": 0.5
+   "text": "Dagny picked up the waster I'd dropped and turned it over in her hands.",
+   "pause_after": 0.25
   },
   {
    "n": 128,
-   "voice": "WREN_NARRATOR",
-   "role": "narration",
-   "text": "An army eats grass the way a fire eats wood. Ten thousand horses and oxen, and the Ashfall had burned the grazing for twenty miles. But there were barns standing in the burned country where the ricks had been taken in before the fire, and the Crown would pay for the hay in them, and somebody had to go out and fetch it, through country where the drakes that hadn't gone east had gone to ground.",
-   "pause_after": 0.5
+   "voice": "DAGNY",
+   "role": "dialogue",
+   "text": "\"That last, at my knee,\"",
+   "direction": "low, rating him",
+   "pause_after": 0.25
   },
   {
    "n": 129,
    "voice": "WREN_NARRATOR",
    "role": "narration",
-   "text": "So for two days we went out with the carts. Twelve wagons and their carters, and twenty of the company walking beside them, through lanes with black hedges and fields of black stubble, to farms where the house was a shell and the barn was still standing. We loaded and came back. Nobody spoke much. The ash was in the ruts still, and it came up grey round the wheels.",
-   "pause_after": 0.5
+   "text": "she said, low, while the company was still arguing about whose shout it had been.",
+   "pause_after": 0.25
   },
   {
    "n": 130,
-   "voice": "WREN_NARRATOR",
-   "role": "narration",
-   "text": "On the third morning we went to a farm called Thorley's End, a mile off the road at the end of a sunken lane.",
-   "pause_after": 2.0
+   "voice": "DAGNY",
+   "role": "dialogue",
+   "text": "\"You knew where you were, down in the dirt. Most new lads don't.\"",
+   "direction": "low, rating him",
+   "pause_after": 0.5
   },
   {
    "n": 131,
-   "voice": "WREN_NARRATOR",
-   "role": "narration",
-   "text": "I knew before we got there.",
-   "pause_after": 0.5
+   "voice": "WREN_ASH",
+   "role": "dialogue",
+   "text": "\"Luck,\"",
+   "pause_after": 0.25
   },
   {
    "n": 132,
    "voice": "WREN_NARRATOR",
    "role": "narration",
-   "text": "You don't smell them, exactly. It's more that the air's wrong: warmer than it should be, and too still, and the birds have gone. I'd felt it in the Greywood a hundred times. I felt it at the top of the lane, and I put my hand on the grey's neck, and he'd felt it too.",
+   "text": "I said.",
    "pause_after": 0.5
   },
   {
    "n": 133,
    "voice": "WREN_NARRATOR",
    "role": "narration",
+   "text": "She looked at me a moment longer, and grinned, and let it go.",
+   "pause_after": 2.0
+  },
+  {
+   "n": 134,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "The work was forage.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 135,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "An army eats grass the way a fire eats wood. Ten thousand horses and oxen, and the Ashfall had burned the grazing for twenty miles. But there were barns standing in the burned country where the ricks had been taken in before the fire, and the Crown would pay for the hay in them, and somebody had to go out and fetch it, through country where the drakes that hadn't gone east had gone to ground.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 136,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "So for two days we went out with the carts. Twelve wagons and their carters, and twenty of the company walking beside them, through lanes with black hedges and fields of black stubble, to farms where the house was a shell and the barn was still standing. We loaded and came back. Nobody spoke much. The ash was in the ruts still, and it came up grey round the wheels.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 137,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "On the third morning we went to a farm called Thorley's End, a mile off the road at the end of a sunken lane.",
+   "pause_after": 2.0
+  },
+  {
+   "n": 138,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I knew before we got there.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 139,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "You don't smell them, exactly. It's more that the air's wrong: warmer than it should be, and too still, and the birds have gone. I'd felt it in the Greywood a hundred times. I felt it at the top of the lane, and I put my hand on the grey's neck, and he'd felt it too.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 140,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
    "text": "The lane went down between high banks to the yard. The house was on the left, burned to the walls. The barn was on the right, whole, with its doors shut. The carts went down the lane in a line, nose to tail, and there was no room to turn.",
    "pause_after": 0.5
   },
   {
-   "n": 134,
+   "n": 141,
    "voice": "WREN_ASH",
    "role": "dialogue",
    "text": "\"Captain,\"",
@@ -993,98 +1044,98 @@
    "pause_after": 0.25
   },
   {
-   "n": 135,
+   "n": 142,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I said.",
    "pause_after": 0.5
   },
   {
-   "n": 136,
+   "n": 143,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "Gage was walking at the head of the line. He looked back at me. He looked at my face, under the helm, and at my hand on the grey's neck.",
    "pause_after": 0.5
   },
   {
-   "n": 137,
+   "n": 144,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "He held up his fist. The line stopped.",
    "pause_after": 0.5
   },
   {
-   "n": 138,
+   "n": 145,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "That was when they came out of the house.",
    "pause_after": 2.0
   },
   {
-   "n": 139,
+   "n": 146,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "Four of them. Ash-drakes, grey and low and long as ponies, out of the black doorway and the empty windows of the house all at once, and the first one was across the yard and into the lead cart's horses before anyone had a spear up.",
    "pause_after": 0.5
   },
   {
-   "n": 140,
+   "n": 147,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "The horses went mad. The lead cart slewed across the lane and went over on its side, and the carter went under it. The second team piled into the first. Somebody was screaming. Dagny's voice came over all of it, roaring, and I saw the red braids go past me towards the front at a run, the axe coming off her shoulder.",
    "pause_after": 0.5
   },
   {
-   "n": 141,
+   "n": 148,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I was off the grey.",
    "pause_after": 0.5
   },
   {
-   "n": 142,
+   "n": 149,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "The second drake had gone over the top of the overturned cart. On the far side of it, between the cart and the bank, one of the twins was on his back with his crossbow gone and his leg under the cart's wheel, and the drake was standing on the cart above him with its mouth opening, and the glow at the back of its throat.",
    "pause_after": 0.5
   },
   {
-   "n": 143,
+   "n": 150,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I went up the side of the cart.",
    "pause_after": 0.5
   },
   {
-   "n": 144,
+   "n": 151,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I didn't think about Tempered. There wasn't time to think. I just made sure, the way you make sure of your footing on a slope, that I didn't do more than that: that what came up into my arms stayed under the skin and under the sleeves of Hew's jerkin, where I felt it go, hot, from the wrists to the shoulders. I came over the top of the cart as the drake's head came down, and I put the sword up under its jaw, where the scales are thin, with my whole weight behind it, and it went in to the cross.",
    "pause_after": 0.5
   },
   {
-   "n": 145,
+   "n": 152,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "The tar it had been about to spit on the twin went up instead, past my helm, into the air, and came down burning in the hedge.",
    "pause_after": 0.5
   },
   {
-   "n": 146,
+   "n": 153,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "It fell off the cart. It took my sword with it. I went down after it and put my foot on its head and pulled the sword out, and it moved, and I put the sword in again behind the eye.",
    "pause_after": 0.5
   },
   {
-   "n": 147,
+   "n": 154,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "Behind me there was a crack and a shriek. I turned. The third drake had come round the end of the cart for me, low along the bank, and Dagny's axe had come down on its spine from above, and she was standing over it with one foot on its back, pulling the axe free.",
    "pause_after": 0.5
   },
   {
-   "n": 148,
+   "n": 155,
    "voice": "DAGNY",
    "role": "dialogue",
    "text": "\"That's mine,\"",
@@ -1092,70 +1143,70 @@
    "pause_after": 0.25
   },
   {
-   "n": 149,
+   "n": 156,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "she said.",
    "pause_after": 0.5
   },
   {
-   "n": 150,
+   "n": 157,
    "voice": "WREN_ASH",
    "role": "dialogue",
    "text": "\"Yes,\"",
    "pause_after": 0.25
   },
   {
-   "n": 151,
+   "n": 158,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I said.",
    "pause_after": 0.5
   },
   {
-   "n": 152,
+   "n": 159,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "Then my mouth filled with blood.",
    "pause_after": 0.5
   },
   {
-   "n": 153,
+   "n": 160,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "It came up out of my chest all at once, the way it did, warm and tasting of iron. I turned my head and spat it into the black stubble and swallowed the rest, and wiped my mouth on the cuff of Hew's jerkin.",
    "pause_after": 0.5
   },
   {
-   "n": 154,
+   "n": 161,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "When I looked up Gage was standing at the end of the cart, with a spear in his hand and the fourth drake dead in the lane behind him. He was looking at me. At my mouth. At the cuff.",
    "pause_after": 0.5
   },
   {
-   "n": 155,
+   "n": 162,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "He didn't say anything.",
    "pause_after": 2.0
   },
   {
-   "n": 156,
+   "n": 163,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "The carter under the lead cart was dead. His name was Dick Sallow and he came from Wendle, and Brother Odo knelt in the lane by him and said the words, and then we put him in the back of the second cart, on the hay.",
    "pause_after": 0.5
   },
   {
-   "n": 157,
+   "n": 164,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "The twin under the wheel was Corin. His leg wasn't broken, though he told everybody it was. We lifted the cart off him, six of us, and he lay in the lane and swore at the sky, and his brother came and stood over him and looked down at him with enormous contempt.",
    "pause_after": 0.5
   },
   {
-   "n": 158,
+   "n": 165,
    "voice": "BRAM",
    "role": "dialogue",
    "text": "\"That's twice,\"",
@@ -1163,28 +1214,28 @@
    "pause_after": 0.25
   },
   {
-   "n": 159,
+   "n": 166,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "said Bram, to me.",
    "pause_after": 0.5
   },
   {
-   "n": 160,
+   "n": 167,
    "voice": "WREN_ASH",
    "role": "dialogue",
    "text": "\"Once,\"",
    "pause_after": 0.25
   },
   {
-   "n": 161,
+   "n": 168,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I said.",
    "pause_after": 0.5
   },
   {
-   "n": 162,
+   "n": 169,
    "voice": "BRAM",
    "role": "dialogue",
    "text": "\"He'll say twice. He'll say you pulled him out of a river.\"",
@@ -1192,14 +1243,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 163,
+   "n": 170,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "Bram looked down at his brother.",
    "pause_after": 0.25
   },
   {
-   "n": 164,
+   "n": 171,
    "voice": "BRAM",
    "role": "dialogue",
    "text": "\"Won't you.\"",
@@ -1207,7 +1258,7 @@
    "pause_after": 0.5
   },
   {
-   "n": 165,
+   "n": 172,
    "voice": "CORIN",
    "role": "dialogue",
    "text": "\"It was a river,\"",
@@ -1215,14 +1266,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 166,
+   "n": 173,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "said Corin, from the ground.",
    "pause_after": 0.25
   },
   {
-   "n": 167,
+   "n": 174,
    "voice": "CORIN",
    "role": "dialogue",
    "text": "\"Practically.\"",
@@ -1230,63 +1281,63 @@
    "pause_after": 0.5
   },
   {
-   "n": 168,
+   "n": 175,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "Dagny laughed so hard she had to sit down on the bank.",
    "pause_after": 2.0
   },
   {
-   "n": 169,
+   "n": 176,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "The drakes lay in the yard where they'd died, four of them. In the old days the company would have cut out the hearts and sold them to the Church buyer in Wendle, six silver each, and drunk half of it.",
    "pause_after": 0.5
   },
   {
-   "n": 170,
+   "n": 177,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "They did, this time too. Tam went from one to the next with a knife, grunting, and put the hearts in a sack.",
    "pause_after": 0.5
   },
   {
-   "n": 171,
+   "n": 178,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I stood and watched him do it.",
    "pause_after": 0.5
   },
   {
-   "n": 172,
+   "n": 179,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "Eight years ago one of those would have been the most important thing in the world to me. I'd have killed for it, and I had. Now I stood in the yard at Thorley's End and felt the shard turn over once in my chest, the way a dog turns over in its sleep at a noise, and settle again. There was nothing there for it. Four drake hearts in a sack. It would have been like eating snow.",
    "pause_after": 0.5
   },
   {
-   "n": 173,
+   "n": 180,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "It was still hungry. It was always hungry now. It just wasn't hungry for that.",
    "pause_after": 2.0
   },
   {
-   "n": 174,
+   "n": 181,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "That night Tam's fire was the only light in the camp.",
    "pause_after": 0.5
   },
   {
-   "n": 175,
+   "n": 182,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "They sat round it the way they always had: Gage on his stool with the pipe in his teeth, Dagny on her bucket, the twins on one log arguing about whether Corin's leg had been broken for a moment and then got better, Odo on the ground with his back against a wheel and his eyes closed. Tam on the far side, with the ladle, singing.",
    "pause_after": 0.5
   },
   {
-   "n": 176,
+   "n": 183,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "He sang The Miller's Grey Mare. He didn't know the words. He'd never known the words. He sang it with the verses in the wrong order and the mare's name changing every time it came round, and nobody corrected him, because if you corrected Tam he'd start again from the beginning.",
@@ -1296,42 +1347,42 @@
    "pause_after": 0.5
   },
   {
-   "n": 177,
+   "n": 184,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I sat at the edge of the light with my back against a tent pole and my helm on my knees, and listened to him get it wrong.",
    "pause_after": 0.5
   },
   {
-   "n": 178,
+   "n": 185,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "There was a place across the fire, between Dagny's bucket and the twins' log, where nobody sat. The first time there'd been a boy there with a bow across his knees, about twelve, all knees and elbows and silence, who'd never told anybody his name. Here there was only a gap.",
    "pause_after": 0.5
   },
   {
-   "n": 179,
+   "n": 186,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "He'd be thirteen now. Somewhere in the gutters of Varn, at the other end of the kingdom, with a name I'd never known. Nobody had pulled him out. Nobody had called him anything. I didn't know where to begin to look for him.",
    "pause_after": 0.5
   },
   {
-   "n": 180,
+   "n": 187,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I looked at the gap for a while. Then I took out my knife and the piece of applewood.",
    "pause_after": 2.0
   },
   {
-   "n": 181,
+   "n": 188,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "Tam got to the end of the song, or an end, and stopped, and complained about the bread.",
    "pause_after": 0.5
   },
   {
-   "n": 182,
+   "n": 189,
    "voice": "TAM",
    "role": "dialogue",
    "text": "\"Short,\"",
@@ -1339,14 +1390,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 183,
+   "n": 190,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "he said.",
    "pause_after": 0.25
   },
   {
-   "n": 184,
+   "n": 191,
    "voice": "TAM",
    "role": "dialogue",
    "text": "\"Again. They give us a sack for sixty and it's a sack for forty, and they sign for sixty. I've seen it. Quartermaster's clerk counts it on and his master signs it off, and the difference goes out the back of the wagon to some lord in Brindle who's paying for his daughter's wedding.\"",
@@ -1354,14 +1405,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 185,
+   "n": 192,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "He spat in the fire.",
    "pause_after": 0.25
   },
   {
-   "n": 186,
+   "n": 193,
    "voice": "TAM",
    "role": "dialogue",
    "text": "\"Every war. Every one.\"",
@@ -1369,77 +1420,77 @@
    "pause_after": 0.5
   },
   {
-   "n": 187,
+   "n": 194,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "The twins agreed with him. Everybody agreed with Tam about bread.",
    "pause_after": 0.5
   },
   {
-   "n": 188,
+   "n": 195,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I sat and turned the applewood in my hands, and thought about it.",
    "pause_after": 0.5
   },
   {
-   "n": 189,
+   "n": 196,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "He was right. It was every war. And this one was going to go the way the last one had, the first time: I could see it starting already, in the short sacks and the long columns and the dust over the King's Road, and I knew how it went from here. Which army would starve and which would be fed. Which lords sold their grain to the Crown and which sold it to the highest bidder. What the men would be paid in, by the third year, and what that would buy.",
    "pause_after": 0.5
   },
   {
-   "n": 190,
+   "n": 197,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "It was the only kind of knowing about money I'd ever had. Cassian had been a sellsword, not a merchant. He'd known what soldiers know: what a sack of grain cost in the second winter, and who'd got rich off it, and how many men had eaten their horses so somebody else could. Twelve years of that, and not one copper of it was any use to a little girl in a nursery with no name of her own and no purse. You can't trade on what you remember. Somebody has to put the money down, and sign.",
    "pause_after": 0.5
   },
   {
-   "n": 191,
+   "n": 198,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I had a silver a week now. A man's pay.",
    "pause_after": 0.5
   },
   {
-   "n": 192,
+   "n": 199,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I put it away to think about later.",
    "pause_after": 2.0
   },
   {
-   "n": 193,
+   "n": 200,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "Then I looked down at the applewood.",
    "pause_after": 0.5
   },
   {
-   "n": 194,
+   "n": 201,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I'd been carving it for a month. Every night at Ashgrove after the burying, every night in the novices' tent with my back to the others. I'd taken the bark off, and squared it, and rounded it again. I'd made the first cuts a hundred times, and taken them back off.",
    "pause_after": 0.5
   },
   {
-   "n": 195,
+   "n": 202,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "It was a piece of wood. That was all it was.",
    "pause_after": 0.5
   },
   {
-   "n": 196,
+   "n": 203,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "The fox had come out of me as if it had been waiting in the wood. The hare had too. I'd sat with this one every night since the stone at the bottom of the lane, and nothing came. My hands knew what to do, and they didn't do it. They waited for something, and it didn't come.",
    "pause_after": 0.5
   },
   {
-   "n": 197,
+   "n": 204,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "Across the fire Tam had started The Miller's Grey Mare again from the beginning, with a different horse.",
@@ -1449,7 +1500,7 @@
    "pause_after": 0.5
   },
   {
-   "n": 198,
+   "n": 205,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I put the knife away. I put the wood away. I sat with my back against the tent pole and listened to him get it wrong, until the fire went down.",
