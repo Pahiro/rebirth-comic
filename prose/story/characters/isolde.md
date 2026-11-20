@@ -151,12 +151,14 @@ the chapter and how she learned it; what she suspects; what she has decided; wha
 ### Ch 7: Somebody I Owe (Wren 10–11)
 
 - **Knows, and how:** the "bad dreams" and the apple tree (from the house, ch-07.md:12–21). Her window looks
-  over the orchard (ch-07.md:300): on the ridge night she saw the lantern. Came to the nursery door with a
+  over the orchard (ch-07.md:298). *(Revised 2026-11-20: the ridge night is cut. On the night Wren goes
+  out of the nursery window and up the bell tower, she comes to the nursery door; what she saw from her
+  window isn't on the page. Ch 14 pays it: "Her window looked over the orchard. It had all along.")* Came to the nursery door with a
   candle; didn't knock; Maribel stood against it, hand on the latch; she never opened it (ch-07.md:280–298).
   Told Maribel through the door that the midwife said there'd be no more, "then you'll have to be enough. And
   then the stone said you weren't" (ch-07.md:291–292), and that she can give only the manners (ch-07.md:296);
-  then "Goodnight, Maribel," as at the foot of the stairs (ch-07.md:297). At breakfast looked at Wren once
-  and asked for the salt (ch-07.md:309).
+  then "Goodnight, Maribel," as at the foot of the stairs (ch-07.md:297). In the morning it was all put away
+  (ch-07.md:307); at breakfast looked at Wren once and asked for the salt.
 - **Suspects:** the nights, Rusk, the drakes; Maribel knows. **Decided:** not to open the door; never to
   instruct, never an accomplice (decision 6). **Changed:** she has spoken, once, to Maribel.
 - **Holding to:** "She never opened the door." (ch-07.md:298); "Only the manners for whatever future you're

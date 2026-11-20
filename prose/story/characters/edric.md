@@ -131,8 +131,8 @@ the chapter and how he learned it; what he suspects; what he has decided; what c
 - **Knows:** three drakes in a year at Rusk's age (ch-06.md:155); "Five silver to you... six silver a heart,
   the Church buyer pays... Not one of them with a heart in it" (ch-06.md:161–163). Lords from three valleys ask
   to borrow Rusk; Rusk won't go, and Edric lets him say it (ch-06.md:176–178). After the seventh, hearts come
-  back in the Greywood drakes; he sells them to the Church buyer himself and says nothing to Rusk
-  (ch-06.md:209–210). Kept Hob on at half a groom's wage (ch-06.md:221–222).
+  back in the Greywood drakes; he pays the hunters for the Greywood drakes himself and says nothing to Rusk
+  (ch-06.md:211; revised 2026-11-20: the carcass is the hunters', so the hearts are theirs to sell). Kept Hob on at half a groom's wage (ch-06.md:221–222).
 - **Suspects:** Rusk sells hearts and hides it. **Decided:** "Whatever you're doing with them, I don't want
   to know. And the Church had better not either." (ch-06.md:168). **Changed:** he thinks he was heard.
 - **Holding to:** the line above; "you come cheaper than hunters" (ch-06.md:167).

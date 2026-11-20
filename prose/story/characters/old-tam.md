@@ -6,8 +6,8 @@ prose disagree, the prose wins and this file gets fixed.
 
 ## Who he is (what he'd know about himself on the night of the bridge, ch 13)
 
-- **Age:** about sixty-two. *(The prose calls him "the oldest man in the company by twenty years"; the art
-  bible has Gage at about fifty. Bennet to settle one or the other.)*
+- **Age:** about sixty-two. The prose now calls him "the oldest man in the company by a dozen years" (ch 17,
+  changed from "twenty" in the Instinct edition, 2026-11-20, to fit Gage at about fifty).
 - **Common-born, a villager.** He married **Annis**, the worst cook in the valley ("Burned water"). He did
   all the cooking; she sat on the step and told him he was doing it wrong, and he liked her telling him. She
   died one winter of a fever. In the spring he sat in their house and found he couldn't stand the quiet, and

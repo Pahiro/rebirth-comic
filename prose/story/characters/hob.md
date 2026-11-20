@@ -76,10 +76,10 @@ chapter and how he learned it; what he suspects; what he has decided; what chang
 ### Ch 7: Somebody I Owe (Wren 10–11)
 
 - **Knows:** the old hound died in the straw; the dog-boy found it; he looked away and rubbed his face with
-  his good hand (ch-07.md:65). Heard the apple-tree story, which he doesn't believe. Took the grey's head at
-  the yard gate at first light the ridge night "and didn't ask either" (ch-07.md:275).
-- **Suspects:** she's hunting; this once something else.
-- **Holding to:** "didn't ask either" (ch-07.md:275).
+  his good hand (ch-07.md:65). Heard the apple-tree story, which he doesn't believe. *(Revised 2026-11-20:
+  the ridge night and his "didn't ask either" at the yard gate are cut; he has no ch 7 night scene.)*
+- **Suspects:** she's hunting, as before.
+- **Holding to:** nothing new in ch 7.
 
 ### Ch 8 onward
 

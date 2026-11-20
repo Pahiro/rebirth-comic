@@ -130,14 +130,15 @@ chapter and how he learned it; what he suspects; what he has decided; what chang
 
 - **Knows (told):** Maribel came to the yard before breakfast to tell him he'd stitched a paling wound
   (ch-07.md:16–18). The old hound died; he stood behind Wren and fetched a spade (ch-07.md:90).
-- **Knows (saw):** she has looked in every Wendle cradle since the spring, only the girls. "There's one
-  over the ridge," in the tack room: a lie, the first in words, and he knew it (ch-07.md:239–241). He held
-  the horses; she came down with clean hands (ch-07.md:261–263).
-- **Did:** asked his first question since *Where's the heart?*: "Who is she?" Answer: "Somebody I owe."
-  (ch-07.md:265–269).
+- **Knows (saw):** she has looked in every Wendle cradle since the spring, only the girls (ch-07.md:244).
+  *(Revised 2026-11-20: the ridge night and the lie in the tack room are cut. She tells him no lie in ch 7.)*
+- **Did:** on the road home from Wendle, asked his first question that wasn't about the work since
+  *Where's the heart?*: "Who is she?" Answer: "Somebody I owe." (ch-07.md:241–250). After that the
+  errands take longer and he stands with his shoulders between her and the market's eyes (ch-07.md:252–253).
 - **Suspects:** a girl child she owes, maybe hunted.
-- **Decided:** hold the horses; no more questions.
-- **Holding to:** "Right," (ch-07.md:241); "Come on, my lady... First light." (ch-07.md:273).
+- **Decided:** help openly; never ask the question twice (ch-07.md:253).
+- **Holding to:** "You've looked in every cradle in Wendle since the spring... Only the girls. Who is
+  she?" (ch-07.md:244).
 
 ### Ch 8 onward
 

@@ -229,8 +229,8 @@ keeps that face on to be a blade of revenge: calm, precise, unreadable.
 2. **Rebirth montage (0 to 6):** the cradle, cultivation, learning she was erased, the Kindling Rite.
 3. **The bargain (6 to 8):** etiquette and the sword, Master Rusk's secret, Maribel.
 4. **The first drake (8 to 9):** the Wyrmheart awakens. Vharoth stirs.
-5. **The royal trials (about 14):** she takes first place by a fraction and catches the attention
-   of Halden and the Church.
+5. **The royal trials (about 14):** she takes first place on skill alone, with no edge and a dark
+   stone (twenty-nine marks to twenty-seven), and catches the attention of Halden and the Church.
 6. **Merrow's charity (about 15):** she finds Rook, sets the honeypot, catches them in the act, and
    delivers her first real cruelty. Rumours begin of a ghost in the slums.
 7. **Vharoth's first attack:** the war begins. Gage is saved. Someone else dies in his place.

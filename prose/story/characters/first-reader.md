@@ -73,7 +73,7 @@ Open: what the network is for; Quill's ledger; Nib. Holding to: "Home before fir
 Maribel covers (doll, apple tree, her own fall) and sets her rule (ch-07.md:40–41). The old hound dies; Wren
 cries at last; "Don't look at things like Father does." (ch-07.md:129). Rook will be born this year
 (ch-07.md:145); a promise keeps Wren from going herself (ch-07.md:165). Quill's tinker goes up the ridge for three
-sacks (ch-07.md:213). The first lie to Rusk in words; the ridge; nothing; "Who is she?" / "Somebody I owe."
+sacks (ch-07.md:213). "Who is she?" / "Somebody I owe." on the road home from Wendle, no lie; the bell tower at night, the shard, nothing (revised 2026-11-20: the ridge night is cut).
 (ch-07.md:239–269). Isolde at the closed door: "Only the manners", "Goodnight, Maribel" (ch-07.md:296–297).
 The report: no girl; Lantern Hill shut like a door; a hidden boy at Tarrow, and Wren's shameful relief; the
 Lessing farm wife; the tinker won't go again (ch-07.md:314–360). "And it meant I'd never find her at all."

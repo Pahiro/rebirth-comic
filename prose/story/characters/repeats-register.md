@@ -7,7 +7,7 @@ reworded). Update when a rewrite adds, moves or removes an occurrence.
 
 | Phrase or beat | Occurrences | Verdict and notes |
 |---|---|---|
-| "Twelve years" (the war) | ch 1: ash falling, Odo's prayers, "Twelve years ago ... a smith's son", the clouds' edges; ch 2: the King's speech, "carrying for twelve years"; ch 3: "a soldier for twelve years"; ch 4: "twelve years answering real thrusts" | **vary** (batch 1): cut or reworded in ch 1 (face, blue sky, "not once") and ch 2 (flowers, shield-brothers, the Luminant). Keep the rest. |
+| "Twelve years" (the war) | ch 1: ash falling, Odo's prayers, "Twelve years ago ... a smith's son", the clouds' edges; ch 2: the King's speech, "carrying for twelve years"; ch 3: "a soldier for fifteen years" (was twelve; join-at-18, 2026-11-20); ch 4: "twelve years answering real thrusts" | **vary** (batch 1): cut or reworded in ch 1 (face, blue sky, "not once") and ch 2 (flowers, shield-brothers, the Luminant). Keep the rest. |
 | "A smith's son with a Fifth Grade Kindling" | ch 1 (narration), ch 2 (the King, echoing it); ch 3: "Fifth Grade. A smith's son ... a decent sergeant" | **vary**: the Luminant's version is now "a common forge-boy"; ch 3's channels line lost its Fifth Grade clause. |
 | The mark's description ("size of my palm ... banked coal ... dragon's scale") | ch 1 only | **cut** from ch 2. |
 | "Again!" | Vharoth (ch 1), Rusk "Again ... don't fall over" (ch 4); later ch 5, 8, 9 | **keep**: threads.md refrain. Ch 1 lost "A thousand years I have waited" (Vharoth's thousand years stays at "I would like it again"). |

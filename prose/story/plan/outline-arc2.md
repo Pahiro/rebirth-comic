@@ -378,11 +378,11 @@ She smiles and thanks him (the third curtsy or whichever form fits, unexplained)
 
 | # | Scene | What changes | What it adds | Lost if cut |
 |---|---|---|---|---|
-| 1 | **The warning.** A hospice carter brings Hild's token to the camp at dusk: he's coming tomorrow. Wren rides through the night with drake blood under her nails, washes at the Brindle trough, unbinds, and puts on the grey. Sister Agnet sees the linen strips in her bundle and says nothing | The cover tested | Agnet and the linen (outline) | The cover is never under strain |
-| 2 | **Halden on the wards.** Charming, devout for the Sisters; he kneels by a dying man. He looks at her properly for the first time, as a man looks at a bride. He mentions, kindly, that the Iron Company will have the honour of leading the attack on the Drover. She smiles and gives him the Sixth | Wren knows the company's fate before Gage does | Halden's charm with the ford behind it | Ch 25's order is a surprise, not a dread |
+| 1 | **The warning.** A hospice carter brings Hild's token to the camp at dusk: he's coming tomorrow. Wren waits for the second watch to change (a lad leading a horse out is sentry business) and rides what is left of the night, with drake blood under her nails, washes at the Brindle trough, unbinds, and puts on the grey. Sister Agnet sees the linen strips in her bundle and says nothing | The cover tested | Agnet and the linen (outline) | The cover is never under strain |
+| 2 | **Halden on the wards.** Charming, devout for the Sisters; he kneels by a dying man. He looks at her properly for the first time, as a man looks at a bride. He mentions, kindly ("the way you tell a glass": vanity, not trust), that the Iron Company will have the honour of leading the attack on the Drover. She smiles and gives him the Sixth | Wren knows the company's fate before Gage does | Halden's charm with the ford behind it | Ch 25's order is a surprise, not a dread |
 | 3 | **Hild at the gate**, after: "Your knight's very handsome. I'd not keep the other one waiting long." Wren rides back to the company with what she knows | She chooses not to tell Gage yet | Hild's mistaken logic | The ride back carries the dread |
 
-**Timeline.** Late summer, year 2, a week after ch 23. Night 1: the ride (four hours). Day 2: Halden from
+**Timeline.** Late summer, year 2, a week after ch 23. Night 1: after the second watch changes, the ride (four to five hours, arriving an hour after dawn). Day 2: Halden from
 mid-morning to noon. Day 2 evening: back at camp. **Who knows what:** Halden knows his betrothed is a
 novice on the wards. Hild thinks there's a lover. Wren knows the company is the forlorn hope; nobody in
 the company knows yet.
@@ -429,15 +429,16 @@ dies because Gage is alive *and* because she went; she sees it only afterwards.
 Aftermath (the rule after a major peak). Tam buried; Odo prays over him; his pot and ladle (they go with
 the Ninth in arc 3). The list: "Old Tam." The heart: the surge, her tells she can barely hold down, a night
 alone by water until they fade (as in ch 5). Halden named the kingdom's champion; the Iron Company's name is
-in no dispatch. Gage asks who taught her to fight like that; "Somebody I owe." (the ch 7 line, now about
-Rusk). M6: grain is dear, and Quill doesn't call her mad. Maribel's letter: Halden has written to Father;
+in no dispatch. Gage asks who taught her to fight like that; "A dead man," (revised 2026-11-20: "Somebody I owe"
+stays ch 7's), then "You left the line." / "Yes, Captain." / "Don't do it twice." Odo at the stones
+decides not to ask. The Crown's quartermaster claims the carcass; nothing for the five dead. M6: grain is dear, and Quill doesn't call her mad. Maribel's letter: Halden has written to Father;
 the debts again (M5, sets arc 3).
 
 | # | Scene | What changes | What it adds | Lost if cut |
 |---|---|---|---|---|
-| 0 | **The corner** *(moved from ch 26, 2026-11-17)*: "The Iron Company was standing in a ring." Tam at the corner, eyes open, ladle in his belt; Dagny: "He took the corner. When you went." Gage doesn't ask. Halden's Radiants ride down; Halden stands on the dragon; "Its own fire took the heart." Odo closes Tam's eyes; Wren keeps her helm down, not knowing her eyes' colour | Tam dies; Halden takes it | The beat, nearly silent; the arc 9 image laid | The arc's peak |
+| 0 | **The corner** *(moved from ch 26, 2026-11-17)*: "The Iron Company was standing in a ring." Tam at the corner, eyes open, ladle in his belt; Dagny: "He took the corner. When you went." Gage doesn't ask. Halden's Radiants ride down; Halden stands on the dragon; the Church man: "The heart's gone to ash... It happens, with the old ones," and Wren: "It doesn't happen" (revised 2026-11-20). Odo closes Tam's eyes; Wren keeps her helm down, not knowing her eyes' colour | Tam dies; Halden takes it | The beat, nearly silent; the arc 9 image laid | The arc's peak |
 | 1 | **The water.** That night the heart rises; she gets away to the beck below the valley and sits in it until the tells fade (the ch 5 pool, mirrored) | The heart's surge; she nearly can't hide it | Mirror of ch 5 | Ch 28's volatility has no root |
-| 2 | **Gage at first light**, therefore: he finds her coming back up. "Who taught you to fight like that?" / "Somebody I owe." He nods as if that answered it | He's seen enough; he still doesn't ask | The ch 7 line, now Rusk | — |
+| 2 | **Gage at first light**, therefore: he finds her coming back up. "Who taught you to fight like that?" / "A dead man." He nods once. "You left the line." / "Yes, Captain." / "Don't do it twice." | He's seen enough; he still doesn't ask, and keeps the rule | Rusk, unnamed; the line-exit rule enforced once | — |
 | 3 | **Tam's burying.** Odo prays over him. The pot and the ladle: Gage gives them to Ash, "He said you could cook." The list: Old Tam | The first name she loses by changing something | The pot and ladle (arc 3) | The aftermath chapter |
 | 4 | **Brindle**, therefore (she has to be seen): the herald cries Halden the kingdom's champion; the company's name is in no dispatch. Quill's bill for a girth she hasn't bought: grain dear and rising, the farms holding, and he doesn't call her mad (M6). (Maribel's letter moved to ch 28) | Halden named; the stake starts to pay | M5, M6 | Arc 3 unset |
 | 5 | **The burns row** *(written 2026-11-17; Bennet, 2026-11-15)*, therefore (she's at the hospice): **Sim Duckett** is the fourth cot, burned at Scarrow. No white: "Mother gave them to the knights." The stillroom: rings in the dust on the bare shelf. Hild: "You said you'd count it, child. You haven't been here to count." Write to the Luminant, and he'll ask for the rolls. Wren sits with Sim through the night; he asks if she's his sister; "Yes." He dies before light, and never knew whose hand it was. **Chapter ends here.** Maribel's letter moves to ch 28 | Hild's bargain costs a man Wren knows; the debt is partly hers, and she can't pay it without losing the cover | Hild's cost; Sim (ch 19, 20) paid | Hild's bargain is free |
@@ -484,7 +485,10 @@ she can't go. Wren takes her up the hill instead, with no stone and no priest, a
 breath of the Ninefold Draw, the real one, not the Church's crippled seven (ch 3). Rook feels her mana move
 for the first time, and it's fast, faster than anyone's (the dragon-touched gift; she's Channelled at 6,
 `power-and-seal.md`). The ch 3 mirror: the stone couldn't see Wren, and Rook doesn't need it. Walking down,
-Rook holds her hand the whole way and asks if she's coming back. "Yes." **The cost, laid for arc 3:** a
+Rook holds her hand the whole way. *(Revised 2026-11-20, Instinct edition:)* at the gate she doesn't ask
+"Are you coming back?", for the first time; Wren understands "what every asking had cost her, by what the
+not-asking cost her now", gives her terms ("Twenty days"), and Rook nods, "terms"; her hand on the little
+knight's head; "She didn't wave. She held my eyes instead, the whole way down, and that was better." **The cost, laid for arc 3:** a
 six-year-old on that farm with no Kindling on any register, after Merrow's fall has cut off the Church's
 supply and set it looking.
 
@@ -493,7 +497,7 @@ supply and set it looking.
 | 1 | **The day asked for.** In camp, Wren asks Gage for a day in the first week of spring. "Take two." Marta, a month before, at the gate: the curate came round with the register asking after children of six; she told him she had none | The day is planned; the cost (no name on the register) is on the page | Source for why Rook stays home | Why Wren is there that morning |
 | 2 | **The lane**, therefore: the village children go down in their best clothes. Rook watches from the gate and asks why she can't go. Wren can't tell her the true reason | Rook's question | The ch 3 Kindling, from the other side | No reason for the hill |
 | 3 | **The hill.** No stone, no priest. The first breath of the Ninefold Draw, the real one. Rook's mana moves, fast, faster than anyone's | Rook is Awakened, and more | The arc's tender peak | — |
-| 4 | **Walking down.** Rook holds her hand the whole way. "Are you coming back?" / "Yes." | — | The arc's last line | — |
+| 4 | **Walking down, and the gate.** Rook holds her hand the whole way. At the gate she doesn't ask. "Twenty days." / a nod: terms. She holds Wren's eyes the whole way down the lane (revised 2026-11-20) | Rook stops asking: the refrain closes in silence, and its cost is felt | The arc's last line | — |
 
 **Timeline.** Spring, year 3. A month before: Marta and the curate (told to Wren at a visit). Day 1: the
 Kindling morning. **Who knows what:** Marta knows why the eyes matter (borderfolk talk). Rook knows only
@@ -522,7 +526,7 @@ here) needs no scene in arc 2; one line of narration in ch 23 or 27 is enough.
 **Pays:** the Dawn Sisters (ch 8); "Come back." (ch 5, 7, 13), varied to "Come home." (ch 15) and "Come home at midwinter" (ch 21); the hidden clothes and sword (ch 14); "Ash"
 (ch 13); Gage waits for you to tell him (ch 13); the lilies (ch 2); "You will." (ch 14, paid ch 22);
 the blank applewood (ch 14); the ch 3 list, Old Tam (ch 14); Brenna's sword (ch 3); the ghost of the east
-road (ch 12); "Somebody I owe." (ch 7); the Kindling stone and the Ninefold Draw (ch 3).
+road (ch 12); "Are you coming back?" (ch 12–22, closed by its absence in ch 29); the Kindling stone and the Ninefold Draw (ch 3).
 
 **Lays:** the money plants M1–M7 (arc 3); Hild as a witness (arc 9); `brenna_sword` (the ribbon in arc 3);
 Tam's pot and ladle (arc 3, 5); Rook's missing Kindling and Maribel's visits, the threads that lead to the Fenns' door (arc 3); Rook Channelled at 6 (the spear, arc 5); Halden's champion's name (arc 3's jilting);

@@ -102,7 +102,8 @@ From batch 2 (ch 5–7, 2026-11-20):
 - **Ch 7 has no ride (decision 7).** Wren never went east, never saw Lantern Hill, the headwoman, the
   loft boy or the farm wife; Quill's unnamed ridge-road tinker did, and Quill read her his report. Rusk
   never left Ashgrove; there was no Haskett, no "summer fever" cover, no six nights.
-- **Ch 9:117** "I'd told him one lie before, on the ridge road, the year I looked for Rook": the first lie
+- *(Superseded 2026-11-20: the ridge night and the lie count are cut; "I will" in ch 13 is the only lie.
+  See the status section at the end.)* **Ch 9:117** "I'd told him one lie before, on the ridge road, the year I looked for Rook": the first lie
   is still to Rusk (the false drake over the ridge, ch 7: "the first lie I'd ever told him in words"), told
   in the tack room; the night was on the ridge above the Greywood, not the ridge road. Say "on the ridge".
   Ch 5's "I know" is gone (she says nothing; "He took my silence for a yes"), so the count (ch 9 second,
@@ -131,7 +132,7 @@ From batch 2 (ch 5–7, 2026-11-20):
 - **Ch 8 on: the red ribbon** is in Maribel's box (she washed it after the drake). The braid uses "the
   everyday black ribbon". Arc 5's spear cloth comes from Maribel's box.
 - **Ch 9 on: mana colour is planted** (ch 5, at the pool: white for a knight's edge, white-gold for a
-  priest's, ember only on Cassian's chest at the Sun Altar). Ch 9's silk at noon can lean on it.
+  priest's, ember only on Cassian's chest at the Sun Altar). Ch 9's silk at noon can lean on it. *(Superseded 2026-11-20: she cuts with no edge.)*
 - **Ch 8 on: her stage** is named once on the page: Tempered, at eight (ch 5).
 - **Ch 9 on: Rusk's heart-eater knight** is on the page (ch 6, unnamed, told to the moon), so his fear
   of the Church taking her has a source.
@@ -168,3 +169,31 @@ From batch 2 (ch 5–7, 2026-11-20):
 | 8 | 21–23 | | | | |
 | 9 | 24–26 | | | | |
 | 10 | 27–29 | | | | |
+
+## Status: the Instinct edition is canon (2026-11-20)
+
+Bennet adopted the Instinct edition (`comic/source-instinct/`) as the canon prose on 2026-11-20: its
+29 chapters were copied over `comic/source/` and published to the site. That edition ran the remaining
+character reviews for ch 1–29 in one pass and logged every edit, with its reasons, in
+`comic/source-instinct/reviews/ch-NN.md`. Its decisions for Bennet are listed in
+`comic/source-instinct/README-source-instinct.md` (the join age is decided: 18).
+
+Bible files updated to match (2026-11-20): `outline-arc1.md` (ch 7, 9, 13), `outline-arc2.md` (ch 24,
+27, 29), `power-and-seal.md` (the unedged silk cut; hearts heal through the breakthrough), `concept.md`,
+`antagonists.md`, `ending-and-arcs.md` (calendar anchors), `pacing-review.md`, `threads.md`, and the ch 6–8
+ledgers in `characters/` (Rusk, Hob, Isolde, Maribel, Edric, first-reader, Old Tam). The ledgers for ch 9
+onward haven't been written yet; write them from the new prose.
+
+**Changes that cut across chapters:**
+- Ch 7: no ridge night and no lie. Rusk asks "Who is she?" on the road home from Wendle; the shard
+  attempt is from the bell tower.
+- Ch 9: the forms are won on skill alone: no edge, a dark stone, 29 to 27. No lie; Halden casts no
+  deciding mark.
+- Ch 13: "I will" is the only lie she ever tells Rusk.
+- Ch 29: Rook doesn't ask "Are you coming back?"; "Twenty days" and a nod.
+
+**Prose left over from the cut ridge night and the deciding mark (fixed 2026-11-20, Bennet approved):**
+- `ch-10.md:45` "After the ridge" → "After the tinker's report".
+- `ch-11.md:369` "four years ago on the ridge" → "four years ago on the Wendle road".
+- `ch-09.md:449` "he'd given a Ninth Grade girl the last mark" → "he'd liked a Ninth Grade girl winning".
+

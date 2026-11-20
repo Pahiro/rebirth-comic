@@ -57,7 +57,7 @@ open, draconic mana, and the hearts.
 | 3 | ch 3 (canon) | Cored | The core forms around the shard | It runs hot and dark |
 | 8 | ch 5 | **Tempered** | The first drake heart | The Wyrmheart wakes; Vharoth opens one eye |
 | 9–13 | ch 6–7 | Tempered | Drake hearts at night, each worth less than the last | The soldier's mask; Maribel sees it, and then sees it crack |
-| 14 | ch 9, the trials | Tempered, **shows as high Cored** | — | The top youths are Cored, so she wins by a fraction: one mark, a silk cut with an edge too faint in the noon sun to show its colour, and a stone that only flickers grey (ch 9) |
+| 14 | ch 9, the trials | Tempered, **shows as high Cored** | — | The top youths are Cored. She wins on skill alone (revised 2026-11-20): no edge at all, the silk cut by the wrist and seven years of mornings, and the stone stays dark because there is nothing for it to hear. Twenty-nine marks to Avery's twenty-seven (ch 9) |
 | 15 | ch 13, the Ashfall | **Radiant** | She breaks through riding to Gage, too early and by force | Her channels bleed for weeks; she hides it at Rusk's funeral |
 | 15–17 | arc 2 | Radiant | Her first true dragon's heart, at the end of the arc | As "Ash" she fights at Tempered so no one asks questions |
 | 18–19 | arc 4 | **Sovereign** + sea | Sarneth's heart forces the breakthrough in the middle of her grief | She can't hold the dominion yet, so the seas go still for a season |
@@ -103,8 +103,17 @@ page; it shows in what people say and fear.
   ruin. **Nobody has ever heard of a heart turning to ash.** A heart-eater chews it, raw or cooked,
   like meat. That's what makes Wren unique to anyone who sees it, and why the ash frightens Rusk.
 - **Mana colour is common knowledge.** Everyone knows an edge shows white, and a Church fighter's
-  white-gold. Anything else would be talked about. So Wren's ember is her most visible tell: she cuts
-  the silk at noon (ch 9) and, as Ash, never edges a blade where anyone can see it. Plant it before ch 9.
+  white-gold. Anything else would be talked about. So Wren's ember is her most visible tell: at the
+  Trials she doesn't edge the blade at all (ch 9, "No edge... the stone can't mark what it doesn't
+  hear") and, as Ash, never edges a blade where anyone can see it. Plant it before ch 9.
+- **An unedged blade drags silk** (ch 9): everyone has watched it happen on the Trials frame year after
+  year; that is what the silk is for. A clean unedged cut is not impossible, only never seen: pure
+  precision, "the steel going exactly where the silk is weakest". No doctrine or legend about it is
+  on the page, and none should be invented.
+- **Hearts heal through the breakthrough, not afterwards** (ch 6): the first heart closed her ribs
+  because it was the Tempered breakthrough rebuilding the body, once. Later hearts give less each time
+  and don't close a wound (the thigh gash in ch 6 needs Rusk's stitches). Her mending still grows with
+  her stage (ch 11), and a dragon's heart heals (ch 26).
 - **Coring age.** Most knights core at seventeen or eighteen, if they ever do. Piers Avery at thirteen
   is remarkable (ch 9); a girl at eight would be impossible.
 

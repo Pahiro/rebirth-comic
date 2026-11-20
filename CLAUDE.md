@@ -20,7 +20,7 @@ decided is a proposal for him to sign off.
 | `comic/panels/NN-pMM.png` | Generated panel art (part NN, panel MM). |
 | `comic/out/`, `comic/site/` | Lettered output and the reader site. |
 | `comic/handoff.json`, `handoff-inbox/` | The Instinct image-generation hand-off (via `handoff.py`). |
-| `prose/archive/` | Earlier and alternative editions of the prose (`source-v1-2026-11-19/`, `source-instinct/`). Not canon. |
+| `prose/archive/` | Earlier and alternative editions of the prose (`source-v1-2026-11-19/`, `source-instinct/`). Not canon. The Instinct edition was adopted as canon 2026-11-20 (its chapters are now `prose/chapters/`); keep its `README-source-instinct.md` (decisions for Bennet), `PROTOCOL-source-instinct.md` (the tightened review protocol) and `reviews/ch-NN.md` (every edit and why) as the record. Edit `prose/chapters/`, not the archive copies. |
 | `docs/comic-handoff.md` | The Drive hand-off folder protocol for image requests. |
 | `prose/story/samples/` (if present) | Older pipeline samples. Not canon. |
 | `audio/` | The full-cast audiobook. `cast.yaml` (voices), `labels/ch-NN.txt` (who reads each quote), `scripts/ch-NN.json` (built by `tools/build.py`; prose verbatim), `tools/handoff_queue.py`, `tools/samples.py` (sends chapters to Instinct via `Comic Handoff/<folder>/audio/`), `queue.json` (what's been sent). After editing a chapter's prose, rebuild its script: a new quote changes the numbering, and the build fails until the labels are fixed. |

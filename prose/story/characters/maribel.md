@@ -103,7 +103,11 @@ the chapter and how she learned it; what she suspects; what she has decided; wha
 
 - **Knows (did):** covers with Wren's old doll and "bad dreams" (ch-07.md:10–12). Invented the apple tree,
   told Nurse and then Rusk in the yard before breakfast, and fell from the tree herself before three servants
-  (ch-07.md:16–21). Made her own first-light terms (ch-07.md:38–42). Held Wren when the old hound died
+  (ch-07.md:16–21). The night after the stitches: lets the secret stay but not the fear: "Then don't... Keep that part. But
+  you came home with your leg sewn up, and I'm to help you hide it. Is it wrong to be frightened?" / "You're
+  my sister. I know that much. And if you keep coming home hurt, I'll tell Father." (ch-07.md:33–37; revised
+  2026-11-20, her threat now tied to Wren coming home hurt, not to the refusal to explain). Made her own
+  first-light terms. Held Wren when the old hound died
   (ch-07.md:118–131). Stood against the door while Mother talked through it; Mother said "Goodnight, Maribel"
   (ch-07.md:280–298). Knows nothing of Rook, Quill, the tinker or the scales.
 - **Suspects:** Mother knows. **Decided:** keep the rule; take Wren's side against Father's way of looking.

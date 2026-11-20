@@ -32,8 +32,10 @@ Each antagonist also mirrors something about Wren or her people, so they're more
   empty, and the Church's thousand-year purpose ends without it. He's proved right about everything
   and it saves him nothing.
 
-- **Why the Church is slow in arcs 1–2 (Bennet, 2026-11-19).** It does notice her: the grey flicker
-  and "Remarkable silk" (ch 9), and Merrow's raving that "the girl" did it (ch 11–12). Young Crane is a
+- **Why the Church is slow in arcs 1–2 (Bennet, 2026-11-19).** It does notice her: a clean cut through
+  the silk with no edge and a dark stone, then the hands-on re-test, "Ninth Grade. As before.", and
+  "Remarkable silk" (ch 9; revised 2026-11-20: the stone no longer flickers at the silk, so what he
+  notes is the anomaly itself), and Merrow's raving that "the girl" did it (ch 11–12). Young Crane is a
   junior examiner. Reporting that his own stone misread a girl would make him look a fool, so he
   collects instead of reporting: ambition and caution together. Then the Ashfall (ch 13) sends every
   priest east, and the papers sit in a box until arc 6. The interest still shows in small ways: after
@@ -64,7 +66,7 @@ Each antagonist also mirrors something about Wren or her people, so they're more
 *Already designed: charming, handsome, warm blue eyes, an easy smile.*
 - **What he wants.** To rise as high as possible without ever standing in the fire himself. He's
   genuinely strong (Radiant), which makes his cowardice a choice.
-- **His climb.** Rising young knight (ch 8), the trials, where he casts the deciding mark for Wren, and his proposal (ch 9), a champion built on
+- **His climb.** Rising young knight (ch 8), the trials, where he sits as the youngest judge, and his proposal (ch 9; the deciding mark is cut, 2026-11-20), a champion built on
   other men's deaths (arc 2), jilting Wren for a great house's daughter (arc 3), the village order and
   Joren's brand (arc 5), Lord Marshal (arc 7). In arc 8 he sets the trap that becomes the Sun Altar.
 - **Mirror.** Joren's opposite: a man who will always do the evil thing as long as someone else pays.
@@ -74,10 +76,10 @@ Each antagonist also mirrors something about Wren or her people, so they're more
   hand, and sends him out into the world with it. He doesn't die. He becomes nothing, which is the
   one thing he can't survive.
 
-**Arc 2 (drafts, ch 18–27).** Halden commands the King's vanguard. At Ketter's Ford he holds back his men and lets the Black Wethers die, and his dispatch credits "a stratagem" without naming them (ch 18). At Scarrow he sends the free companies in first, to wear the Drover down for his Radiants. He takes its head after Wren kills it, and he is named **champion of the realm**, to be honoured in Solmere at midwinter (ch 26–27). The Church man present says the dragon's own fire took the heart (ch 26). Hild's dawnmilk buyer wears a red-lantern sleeve (ch 16), a plant for the Red Lanterns.
+**Arc 2 (drafts, ch 18–27).** Halden commands the King's vanguard. At Ketter's Ford he holds back his men and lets the Black Wethers die, and his dispatch credits "a stratagem" without naming them (ch 18). At Scarrow he sends the free companies in first, to wear the Drover down for his Radiants. He takes its head after Wren kills it, and he is named **champion of the realm**, to be honoured in Solmere at midwinter (ch 26–27). The Church man present tells Halden "The heart's gone to ash... It happens, with the old ones," and Wren's narration rules it a story: hearts don't go to ash (ch 27, revised 2026-11-20). Whether he says it for convenience or from complicity is open. Halden explains the Scarrow plan to the novice out of vanity, "the way you tell a glass" (ch 24). Hild's dawnmilk buyer wears a red-lantern sleeve (ch 16), a plant for the Red Lanterns.
 
 **Hild pays (decided, Bennet 2026-11-15: options A and C).**
-- **Arc 2, ch 27 (Brindle):** after Scarrow the wounded come to Brindle and the stillroom is short of dawnmilk; a man Wren knows dies of a burn the white could have eased. Wren counted the stock and kept the bargain, so the debt is partly hers. She can't break Hild without breaking her own cover, and Hild knows it. **Sim Duckett** dies (ch 27, written 2026-11-17): the white shelf bare, rings in the dust; Hild: "You said you'd count it, child. You haven't been here to count." A letter to the Luminant means the rolls are read.
+- **Arc 2, ch 27 (Brindle):** after Scarrow the wounded come to Brindle and the stillroom is short of dawnmilk; a man Wren knows dies of a burn the white could have eased. Wren counted the stock and kept the bargain, so the debt is partly hers. She can't break Hild without breaking her own cover, and Hild knows it. **Sim Duckett** dies (ch 27, written 2026-11-17): the white shelf bare, rings in the dust; Hild: "You said you'd count it, child. You haven't been here to count." A letter to the Luminant means the rolls are read. Wren's charge is now explicit, "The wards first. That was the bargain. The burns row hasn't had a spoon of it." Hild's leverage is the false rolls, Wren's whereabouts and the company's lad; the Fenns' money is *not* part of it (it goes through Quill, not under Hild's seal; revised 2026-11-20).
 - **Arc 9:** her testimony against the Church costs her the habit, the house and her liberty. The redemption has a price.
 
 ## Arc antagonists

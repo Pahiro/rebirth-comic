@@ -229,6 +229,19 @@ LoRA matters. Later chapters could be leaner, at 40–60 panels like most webtoo
 | | 9. The Sun Altar | 117–132 | 25–26 | History rhymes. **Wren is powerless on the altar** while Rook is condemned (see below). Dagny dies holding the line. Isolde and Edric claim her in front of the Church. The crowd turns. Halden is caught in the act; the villagers testify; the king and Church fall. | — |
 | | 10. A Heart for a Heart | 133–150 | 26–27 | Opens with the family too late: Isolde learns the truth, and Edric's "If you had been a son…" / "I was." Auren's observatory. A last ordinary day with Rook, Maribel, Joren and the Ninth (only Wren knows it's goodbye). She breaks the thread: no more second chances. The rematch at the Throat. The realm and the seal. Epilogue: Rook's wedding and her daughter. | **Auren** (willing), **Vharoth** (rematch) |
 
+**Calendar anchors (from the Instinct edition, 2026-11-20; Bennet decided the join age).**
+- **Wren's birthday is in winter** ("I turned fifteen in the dead of winter", ch 10). Summers are named
+  by the age she already is: "The summer I was eight" (ch 5), "the summer I was fourteen" (ch 9).
+- **Cassian joined the Iron Company at 18**, in the year of Wyle Crossing (ch 8, the same calendar date in
+  both lives, this-life Wren 12); he forged the sword at 19, before the war; the war runs from his 21st
+  year (Millbeck, Wren 15) to his death at 33. A soldier for **fifteen** years (ch 3, 11); twelve years
+  of war (ch 1, 7, 28).
+- **Rusk** is sixty when he comes, a month after Wren's seventh birthday, and sixty-seven at the Trials
+  (ch 9).
+- **The Ashfall** came **eleven** days early (ch 13, 23).
+- **Old Tam** is the oldest in the company "by a dozen years" (ch 17): about 62 to Gage's 50.
+- **Halden** is twenty at the Trials and will pour the cup in thirteen years (ch 9; fifteen from ch 8).
+
 ## Rook's two lives
 
 ### The old timeline (what Cassian knew)
