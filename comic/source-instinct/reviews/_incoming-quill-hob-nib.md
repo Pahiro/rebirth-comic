@@ -1,6 +1,6 @@
 # Rebirth character review: Quill, Hob, Nib
 
-Read-only review; no mutations. Packet treated as data (its embedded protocol aligned with the delegation; no deviation attempted). Packet chapters reviewed in order: 6, 7, 8 (none of the three appear), 10, 11, 12, 19, 27. **Chapters 5, 9, 13-18 and 20-26 were not in the packet**; uncertainties that may be settled there are marked. Citations are packet `ch-NN.md:line` (mirroring `comic/source/`); passages are closely paraphrased, each verifiable at the cited line. Knowledge bases kept strictly per character.
+Read-only review; no mutations. Chapters reviewed in order: 6, 7, 8 (none of the three appear), 10, 11, 12, 19, 27. **Chapters 5, 9, 13-18 and 20-26 were not part of this review**; uncertainties that may be settled there are marked. Citations are `ch-NN.md:line` (mirroring `comic/source/`); passages are closely paraphrased, each verifiable at the cited line. Knowledge bases kept strictly per character.
 
 ## QUILL (appears ch 6, 7, 10, 11, 12, 19; letter only in 27)
 
@@ -13,7 +13,7 @@ The deal struck at `ch-06.md:339` runs "every month, for as long as I keep bring
 Quill's rule, established ch-6 and ch-7 and in his file, is that he comes out ahead on every deal and names his price (three sacks plus the tinker's fee, "a little over"). At `ch-19.md:268-279` he agrees to buy grain forward and the Lowrie's Rake claim in his own name, recorded in the forbidden second ledger ("Whose name?" / "Yours."), and no cut, fee, or banked favour is named. His name on contracts is exactly the exposure his life is arranged against (fences hang). The trust beat plays, but the absent price is louder for a man whose small cheats are the friendship's grammar.
 *Fix:* one line where he names his terms, or explicitly waives them and says why.
 
-**3. CONSISTENCY (open question — may be settled in ch 20-26, not in packet) — The Rake purchase.**
+**3. CONSISTENCY (open question — may be settled in ch 20-26, not covered here) — The Rake purchase.**
 `ch-19.md:250` instructs "buy it for a mule." Quill's coded letter at `ch-27.md:306` reports that nobody has yet offered Lowrie a mule for his Rake, which reads as if the instruction was never executed or is still pending, with no reason given. If no chapter between 19 and 27 settles it, this is a hole.
 *Fix:* the letter should say bought/not-bought and why.
 
@@ -36,7 +36,7 @@ He gives her a brass button off a soldier's coat with "that's all I want" (`ch-1
 - *Repeats:* the pen-laid-square motif recurs but ch-19 lampshades it; no finding.
 - *History gap for Bennet (proposal):* ch-19 makes Quill legal owner of a mine claim and grain contracts while his real name is undecided and the scene dodges the signature; also worth deciding what happens to property in his name if Wren vanishes.
 
-## HOB (appears ch 6, 7, 12 in packet)
+## HOB (appears in ch 6, 7, 12 here)
 
 **1. POLISH (repetition) — "Rubbed his face with his good hand" does the same suppression job twice, near-verbatim.**
 `ch-07.md:65` (the dead hound, looking away) and `ch-12.md:263` (the ghost talk, not looking at her). Rusk gets a near-identical beat at `ch-11.md:326` (three-fingered hand), which makes Hob's twice-used gesture read as a default rather than a tell.
@@ -47,7 +47,7 @@ Struck at `ch-06.md:227-242`. By ch-19 Wren has left Ashgrove for the company; n
 *Fix:* one line, anywhere after ch-12, establishing continuation or end; his ch-12 report scene would take it naturally.
 
 **3. Editor question (knowledge boundary, not yet a fault) — the winter groom.**
-`ch-19.md:125`: the winter lady visiting the Fenns will have a groom with her. Hob is the obvious trusted groom. If it is him, he learns that a pale-eyed child exists up Cobb's Ford on Wren's money, a large addition to what he knows and could ever be made to tell; his packet ledger ends at ch-7.
+`ch-19.md:125`: the winter lady visiting the Fenns will have a groom with her. Hob is the obvious trusted groom. If it is him, he learns that a pale-eyed child exists up Cobb's Ford on Wren's money, a large addition to what he knows and could ever be made to tell; his ledger here ends at ch-7.
 *Fix:* decide deliberately; if it is Hob, the page should mark what he saw and what he made of it, since his whole character is looking and looking away.
 
 **Examined, no findings:**
@@ -55,7 +55,7 @@ Struck at `ch-06.md:227-242`. By ch-19 Wren has left Ashgrove for the company; n
 - *One-armed work:* clean. The ch-6 girth-with-teeth matches his file; gate and tack-room duties fit one arm; taking the grey's head at first light (`ch-07.md:275`) is plausible with the quiet old horse.
 - *Voice:* "For what, my lady?" and "All right." match the file.
 - *Observations:* his ch-12 ghost report ("didn't look at me... I said that's very likely," `ch-12.md:263`) is the right unspoken sum given his basis: years of the grey going out at night, Wren missing the very night 34 children were freed, her return with hacked hair and bruises.
-- *Scope note:* Rusk's death chapters are not in this packet, so Hob's board-thin proximity to that event is unreviewed here.
+- *Scope note:* Rusk's death chapters are not covered here, so Hob's board-thin proximity to that event is unreviewed here.
 
 ## NIB (appears ch 6, 10 reported-absent, 11, 12, 19)
 

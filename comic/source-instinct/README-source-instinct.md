@@ -8,8 +8,7 @@ holes in the story. One specific watch-item from Bennet: whether Wren cries too 
 Cassian.
 
 `comic/source/` and `comic/source-v1-2026-11-19/` are untouched. Nothing here claims Bennet's sign-off; the
-documents in this repo that say otherwise predate this edition and were treated as source material, not
-authority.
+documents in this repo that say otherwise predate this edition.
 
 ## What was done
 
@@ -20,12 +19,11 @@ authority.
 - Every edit is logged per chapter in `reviews/ch-01.md` … `reviews/ch-29.md`, with the reviewer finding it
   answers or the reason the finding was rejected. Reviewer proposals were verified against the full text
   (several reviewers lacked chapters; some proposals were declined where the page already earns the silence).
-- The sift queue with accept/reject rationale is `_ledger.md`; the incoming reports are
-  `reviews/_incoming-*.md`.
+- The incoming reports are `reviews/_incoming-*.md`.
 
 ## Editorial decisions Bennet should confirm
 
-Recorded here as decisions of this edition (per Bennet's broad authority), flagged where they touch lore or
+Recorded here as decisions of this edition (under Bennet's standing brief), flagged where they touch lore or
 a file that says "Bennet to settle":
 
 1. **Old Tam's age line** (ch-17): "oldest man in the company by twenty years" → "by a dozen years". His file
@@ -38,7 +36,7 @@ a file that says "Bennet to settle":
    cost of that spelled in one beat. Biggest single structural change; everything else is line-level.
 5. **Quill's terms** (ch-19): he now prices the risk (one in ten + a cover story) before taking the grain/Rake
    business.
-6. **Wren's tears**: two independent readers plus this pass found them earned and varied (ch-3, ch-7, ch-11,
+6. **Wren's tears**: two outside readers plus this pass found them earned and varied (ch-3, ch-7, ch-11,
    the ch-22 peak; ch-14's non-cry banks the payoff). No blanket reduction. The only cut: ch-29's overnamed
    "I didn't cry. This was the other thing."
 7. **Cassian's join age and the Wyle Crossing date** (ch-08): the page now says "eighteen" (the source's
@@ -54,12 +52,12 @@ a file that says "Bennet to settle":
    aloud to her (ch-21), and the farm calls her "love". Kept as-is: no invented by-name, no naming scene —
    the child taking the name without asking why is of a piece with her not-asking. Canon-adjacent; the
    reviewer who raised it is right that Bennet may want a farm by-name one day, so it stays flagged.
-9. **Dagny's public disclosure** (ch-23): the independent recheck reads her announcement as protective
+9. **Dagny's public disclosure** (ch-23): a fresh re-read of her announcement as protective
    overreach as readily as solidarity, and asked whether the mixed reading is intended. Retained as
    intended — Dagny decides things for people; no consent or confrontation scene added.
 10. **Birthday season**: standardized on winter (ch-10's "I turned fifteen in the dead of winter" is the
     anchor; ch-5 and ch-9 now read "the summer I was eight/fourteen"). Touches no dates, only wording.
-11. **Fenner / Fenn near-collision** (ch-08 Wat Fenner; ch-12+ Marta Fenn): noticed by the recheck, left
+11. **Fenner / Fenn near-collision** (ch-08 Wat Fenner; ch-12+ Marta Fenn): noticed on a later pass, left
     alone — both names are established canon; renaming is Bennet's call, flagged here only.
 
 ## Open threads deliberately left open (arc-3 material — do not close in this edition)

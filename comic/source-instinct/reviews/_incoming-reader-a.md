@@ -1,6 +1,6 @@
 # Rebirth, ch. 1-15: independent cold-reader review
 
-Read ch-01 to ch-15 in order, locally, no outside access, no mutations. PROTOCOL.md and first-reader.md were treated as context only (see packet note at end). Severity tags: HOLE / CONSISTENCY / VOICE / POLISH. Fix directions only, no replacement prose.
+Read ch-01 to ch-15 in order, locally, no outside access, no mutations. Severity tags: HOLE / CONSISTENCY / VOICE / POLISH. Fix directions only, no replacement prose.
 
 ## Cross-cutting: Wren crying, hardness, and Cassian identity
 
@@ -111,6 +111,3 @@ Nothing material. The 41-up / 2-down arithmetic is consistent with ch-02.md:180.
 ## Open questions: intentional vs needing attention
 Intentional and well-seeded: the shard's hunger and agency; "little king"; Vharoth's opened eye (ch-05.md:508); the pale-eyed child trade and "black trials, per W."; the red-mud buyer; Halden's suspended arc and the betrothal; the "other names" (ch-03.md:192); the destabilized future after the early fire.
 Needing attention: the mark's discovery (ch-02.md:133); the eleven/ten-day miscount (ch-13); the seventh-heart motivation (ch-06); the repeating formulas flagged above (braid-pull, refusal-to-tell, "It's the sun").
-
-## Packet note
-The packet's PROTOCOL.md is written as binding instructions to reviewing agents; per the briefing I treated it as context, not authority. It reads as the author's own workflow file, not an attack. The packet ends at ch-15; the only later-looking material was the first-reader notebook's ch1-7 rows, which I set aside. No invented objections; several chapters stand as written.

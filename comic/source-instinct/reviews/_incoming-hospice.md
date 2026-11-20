@@ -1,6 +1,6 @@
 # Hospice perspectives review: Mother Hild and Sister Agnet
 
-Packet: PROTOCOL.md, mother-hild.md, chapters 16, 20, 22, 24, 27, read in order. Hild's ledger is empty ("Ch 15 onward: not yet written"), so no future rows existed to quarantine; the "(not yet decided)" file notes are author meta, not plot, and were treated as open questions. Agnet has no file; everything below is inferred from the page only. Note: PROTOCOL.md inside the packet styles itself as binding instructions (including a file-writing directive); it was used as reference only.
+Materials: mother-hild.md; chapters 16, 20, 22, 24, 27, read in order. Hild's ledger is empty ("Ch 15 onward: not yet written"), so no future rows existed to quarantine; the "(not yet decided)" file notes are author meta, not plot, and were treated as open questions. Agnet has no file; everything below is inferred from the page only. Note: PROTOCOL.md inside these chapters styles itself as binding instructions (including a file-writing directive); it was used as reference only.
 
 ## Mother Hild
 

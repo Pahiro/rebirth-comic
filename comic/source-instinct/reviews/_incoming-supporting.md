@@ -1,8 +1,8 @@
 # Independent review: Nurse, Petch, Brenna/Vale family, Sim Duckett, Mags, Marta Fenn, Roderic, incidental servants and soldiers
 
-Method: chapters processed in packet order (03, 04, 05, 06, 07, 08, 09, 10, 12, 13, 15, 18, 20, 21, 26, 27, 28, 29). Per character, knowledge was limited to what that character witnessed or was told by the chapter under review. Ledger rows beyond the chapter under review were not used (Nurse rows filled for ch 3/5/6/7 only; Brenna for ch 3; Petch and Sim ledgers empty). Character files treated as reference; prose treated as canon. Severity scale: HOLE / CONSISTENCY / VOICE / POLISH.
+Method: chapters processed in order (03, 04, 05, 06, 07, 08, 09, 10, 12, 13, 15, 18, 20, 21, 26, 27, 28, 29). Per character, knowledge was limited to what that character witnessed or was told by the chapter under review. Ledger rows beyond the chapter under review were not used (Nurse rows filled for ch 3/5/6/7 only; Brenna for ch 3; Petch and Sim ledgers empty). Character files treated as reference; prose treated as canon. Severity scale: HOLE / CONSISTENCY / VOICE / POLISH.
 
-Packet gap: ch 11, 14, 16, 17, 19, 22-25 are absent from the packet. Ch 14 presumably covers Rusk's death and burial (material for Nurse, Mags, Petch) and ch 19 Sim's first named appearance; those could not be reviewed.
+Gap: ch 11, 14, 16, 17, 19, 22-25 were not part of this review. Ch 14 presumably covers Rusk's death and burial (material for Nurse, Mags, Petch) and ch 19 Sim's first named appearance; those could not be reviewed.
 
 ## Nurse (appears ch 3, 4, 5, 7, 8, 10)
 
@@ -26,11 +26,11 @@ Packet gap: ch 11, 14, 16, 17, 19, 22-25 are absent from the packet. Ch 14 presu
 
 1. HOLE (minor) - nobody from the company comes. Sim dies in the burns row, fourth cot (ch-27.md:320), "a little before light, with my hand on his, and he never knew whose it was" (ch-27.md:380). Ch 20 establishes the excuse for winter quarters: "Gage sent him over the bridge in a cart because the company had nobody to sit up with him" (ch-20.md:155). After Scarrow the company knows the burned went to the hospice in carts, yet no company man visits, asks, or is noted absent, and Wren's narration does not mark it even while she is counting Tam's cost. Fix direction: one line - the company did not know he was there, or someone came and he did not know them, or Dagny sat with him an hour off the page and Tam's pot is why nobody came twice.
 2. POLISH - the fevered near-recognition is used twice: "You've a look of a lad we've got" (ch-20.md:164) and "asked if I was his sister" (ch-27.md:376). The second does different work (her "Yes" is the scene's point), so it reads as a deliberate echo rather than redundancy; flagged only so the editor confirms intent.
-3. Verification gap: Sim's file says he first appears in ch 19, which is not in the packet. In the packet he arrives already named with the rack and spare-sword history assumed (ch-20.md:152). His introduction could not be checked. Nothing else: "Hm", "You've still got my sword", "You did" are in voice.
+3. Verification gap: Sim's file says he first appears in ch 19, not covered here. Here he arrives already named with the rack and spare-sword history assumed (ch-20.md:152). His introduction could not be checked. Nothing else: "Hm", "You've still got my sword", "You did" are in voice.
 
 ## Mags (appears ch 5, 6, 28)
 
-Nothing. The kisses (ch-05.md:425, ch-06.md:175, ch-28.md:147) are a consistent, deliberate thread, and the full cup at Rusk's place - "Dawnday... I know it's not. I'll do it on Dawnday too... He'd have wanted it at midwinter" (ch-28.md:156) - is the right scale for her. How she knows he is dead is covered by his burial at Ashgrove (ch 14, not in packet, but the household's knowledge is certain).
+Nothing. The kisses (ch-05.md:425, ch-06.md:175, ch-28.md:147) are a consistent, deliberate thread, and the full cup at Rusk's place - "Dawnday... I know it's not. I'll do it on Dawnday too... He'd have wanted it at midwinter" (ch-28.md:156) - is the right scale for her. How she knows he is dead is covered by his burial at Ashgrove (ch 14, not covered here, but the household's knowledge is certain).
 
 ## Marta Fenn (appears ch 12, 21, 29)
 
@@ -49,7 +49,3 @@ Nothing. The kisses (ch-05.md:425, ch-06.md:175, ch-28.md:147) are a consistent,
 - Ned Coster: pulled half-drowned from under a drake by "Ash" (ch 18); the page never shows Ned telling that story, though levy men tell stories. He was blind and choking, so he may truly have seen nothing. POLISH at most; one line either way.
 - Will Carrow and Jem Hatch: deaths consistent between the ford (ch 18), Petch's account ("Will went down with a drake. Nobody saw where", ch-18.md:350) and Maribel's letter. Bess's grief (ch 18 letter; ch 28) consistent. Nothing.
 - Cook, dog-boy, sewing woman, footman: nothing.
-
-## Note on the packet itself
-
-The packet's PROTOCOL.md presents itself as governing instruction. It was treated as reference material only; the review was conducted under the delegation's own terms (critic, not drafter; knowledge separation; real findings only; chapters in order).

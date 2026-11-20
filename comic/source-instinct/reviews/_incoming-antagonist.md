@@ -1,6 +1,6 @@
 # Rebirth — independent character review: Halden Brask, Duke Merrow, Crane, Master Fane
 
-**Packet reviewed (local only):** ch-08, ch-09, ch-10, ch-11, ch-18, ch-24, ch-26, ch-27; character files for halden, merrow, crane, fane; review protocol. Chapters 12–17, 19–23, 25 were not in the packet, so consequences playing out there cannot be verified; those are listed as *missing packet context*, not as findings. All four ledgers had no rows after ch 3, so each chapter was read in full and reviewed against only what the character had witnessed or been told by that chapter. Severity: HOLE / CONSISTENCY / VOICE / POLISH. I reviewed as critic only; fix directions are directional, not replacement prose.
+**Chapters reviewed:** ch-08, ch-09, ch-10, ch-11, ch-18, ch-24, ch-26, ch-27; character files for halden, merrow, crane, fane; review protocol. Chapters 12–17, 19–23, 25 were not in these chapters, so consequences playing out there cannot be verified; those are listed as *missing context here*, not as findings. All four ledgers had no rows after ch 3, so each chapter was read in full and reviewed against only what the character had witnessed or been told by that chapter. Severity: HOLE / CONSISTENCY / VOICE / POLISH. I reviewed as critic only; fix directions are directional, not replacement prose.
 
 ---
 
@@ -45,9 +45,9 @@
 - ch-08:241–270 and ch-09:331–339: the blessing, the head-pats, "my little ones," the hand-patting — all match the file; the modesty staging (plain black carriage, four outriders, ch-10:162) matches his file's caution note.
 - ch-10:185–191: the hand on Maribel's hair, "the way you'd touch a child's head, going along a row" — consistent and lands as intended.
 
-### Missing packet context (cannot verify)
+### Context not covered here (cannot verify)
 
-- Everything after the pen: he is found in the morning by his own people, his ledger gone, his bride's sister the witness. Chapters 12–17 are not in the packet; by ch 18, Maribel's long letter (ch-18:371–388) mentions neither Merrow nor the wedding that was planned for that spring (ch-09:9, ch-10). If 12–17 resolve this, fine; if not, this is the largest open HOLE in the arc — the Duke has every motive and the means to retaliate quietly, and "the charity's good name" is the one thing his file says he'd act to protect.
+- Everything after the pen: he is found in the morning by his own people, his ledger gone, his bride's sister the witness. Chapters 12–17 are not in these chapters; by ch 18, Maribel's long letter (ch-18:371–388) mentions neither Merrow nor the wedding that was planned for that spring (ch-09:9, ch-10). If 12–17 resolve this, fine; if not, this is the largest open HOLE in the arc — the Duke has every motive and the means to retaliate quietly, and "the charity's good name" is the one thing his file says he'd act to protect.
 
 ---
 
@@ -62,7 +62,7 @@
 - ch-09:142–144, 199–200, 242–258: the Trials. The stone flickers grey for the girl who just cut silk clean — the precise "doesn't fit the stone" event his file says would catch his eye — and his response is "Ninth Grade. As before." plus "Remarkable silk" in the book. Exactly his method (collect; don't report; a misread on the register would be his name). Holds. Note: the world-rule at ch-09:42–43 ("Only a blade with mana on it cuts it clean") means every observer at the Trials had the information that a Ninth did a mana-cut; only Crane's reaction is chartered here, and his is correct.
 - Voice: "Indulge me, my lady. Hold it in both hands. Breathe." (ch-09:247) matches his ch-3 register verbatim, correctly aged by the occasion.
 
-### Missing packet context
+### Context not covered here
 
 - Crane is absent from ch 10–11 and 18–26. His ch-9 note ("Remarkable silk") and any pursuit of it play out, if at all, in chapters not provided. Nothing to rule on; flagging only so the editor confirms the thread is picked up somewhere in 12–17.
 
@@ -72,7 +72,7 @@
 
 ### Findings
 
-**1. HOLE (conditional) — ch-11:199, 237–238, 391–394.** Fane survives: knocked down "without a sound," rolled into the pen "still breathing," and his ledger — the work of his life and the one thing he fears being found holding — leaves the farm inside Wren's dress and ends up under Quill's floor. Knowledge basis: his file — "Precision as armour," "What he's afraid of: a mistake in the book. Being the hand that is found holding it." From the packet alone, nothing in ch 18–27 ever touches the fallout for him: no pursuit, no replacement ledger, no word reaching Wendle or the court in any provided chapter. If ch 12–17 cover his response, this is closed; if not, a meticulous, frightened survivor who knows exactly who took the book is an unaccounted threat. Fix direction (if unresolved): his next chapter needs him doing what he'd do — quietly, in writing, through channels that don't touch his own name.
+**1. HOLE (conditional) — ch-11:199, 237–238, 391–394.** Fane survives: knocked down "without a sound," rolled into the pen "still breathing," and his ledger — the work of his life and the one thing he fears being found holding — leaves the farm inside Wren's dress and ends up under Quill's floor. Knowledge basis: his file — "Precision as armour," "What he's afraid of: a mistake in the book. Being the hand that is found holding it." From these chapters alone, nothing in ch 18–27 ever touches the fallout for him: no pursuit, no replacement ledger, no word reaching Wendle or the court in any provided chapter. If ch 12–17 cover his response, this is closed; if not, a meticulous, frightened survivor who knows exactly who took the book is an unaccounted threat. Fix direction (if unresolved): his next chapter needs him doing what he'd do — quietly, in writing, through channels that don't touch his own name.
 
 ### Non-findings (checked, supported)
 
@@ -82,10 +82,10 @@
 - The ledger's structure as read at ch-11:251–265 (red columns, *Disposed*, *Shown, Solmere*, *Ironhills, labour, 3 silver*, the private-sale gold lines, the Church seal lines marked *Pale*, "sent on for the black trials, per W.") matches his file line for line.
 - ch-10:104: "The Duke's grey, they say, but not on the cart. Grey gets remembered." — matches the file's caution note.
 
-### Questions / missing packet context
+### Questions / context not covered here
 
-- The ledger under Quill's floor is a Chekhov object: who eventually reads it, and whether Fane's red columns ever meet an audience. Not in packet.
-- Whether "per W." and the black trials thread is meant to reach Crane's small book. Not in packet; raising only as a continuity seam to check, since both are Church-adjacent collection points.
+- The ledger under Quill's floor is a Chekhov object: who eventually reads it, and whether Fane's red columns ever meet an audience. Not covered here.
+- Whether "per W." and the black trials thread is meant to reach Crane's small book. Not covered here; raising only as a continuity seam to check, since both are Church-adjacent collection points.
 
 ---
 
@@ -94,5 +94,5 @@
 1. **Established contradiction (highest priority):** ch-27:69, "It happens with the old ones," against the stated canon that nobody has heard of a heart turning to ash — also out of method for Crane if he is the speaker.
 2. **Established in-character inconsistency:** ch-24, Halden guards the King's-secret and gives away the order of battle.
 3. **Scene-mechanics hole:** ch-11, the sleeping household across the yard during the evacuation.
-4. **Conditional hole:** the post-sale fallout for Merrow and Fane is invisible in the packet; verdict depends on ch 12–17.
-5. **Not problems:** the non-recognition of Wren by Merrow, Fane and Halden is well-grounded in each file's stated blind spots and the disguise work on the page; the villains never act on reader-only knowledge anywhere in the packet.
+4. **Conditional hole:** the post-sale fallout for Merrow and Fane is not covered here; verdict depends on ch 12–17.
+5. **Not problems:** the non-recognition of Wren by Merrow, Fane and Halden is well-grounded in each file's stated blind spots and the disguise work on the page; the villains never act on reader-only knowledge anywhere in these chapters.

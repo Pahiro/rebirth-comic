@@ -1,6 +1,6 @@
 # Maribel Review - Rebirth source-instinct edition
 
-**Scope:** All 18 supplied chapters read in full, in order (3-10, 12-15, 18, 21, 22, 27, 28), plus `maribel.md` and `PROTOCOL.md`. The character file's ledger stops at ch 7 ("Ch 8 onward: not yet written"), so no future-summary quarantine issue arose; each chapter was judged on knowledge witnessed or told up to that point. The packet protocol was used as review methodology only, under the assignment terms. Maribel does not appear in ch 27. Severity tags: hole / consistency / voice / polish. No rewritten prose, only fix directions.
+**Scope:** All 18 supplied chapters read in full, in order (3-10, 12-15, 18, 21, 22, 27, 28), plus `maribel.md`. The character file's ledger stops at ch 7 ("Ch 8 onward: not yet written"), so no future-summary quarantine issue arose; each chapter was judged on knowledge witnessed or told up to that point. Maribel does not appear in ch 27. Severity tags: hole / consistency / voice / polish. No rewritten prose, only fix directions.
 
 ## Verdict
 

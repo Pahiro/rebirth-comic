@@ -1,10 +1,10 @@
 # Rebirth source-instinct review: Iron Company characters
 
 Reviewer brief applied: critic only, no replacement prose. Knowledge held to what each character
-witnessed or was told by that point on the page. Packet read: ch-13, 17, 18, 20, 22, 23, 24, 25, 26,
+witnessed or was told by that point on the page. Chapters read: ch-13, 17, 18, 20, 22, 23, 24, 25, 26,
 27, 29, in order. All five character ledgers are empty ("To be filled from review. Not yet written"),
 so no ledger quarantine issues arose; the flip side is that ch-14/15/16/19/21/28 are absent from the
-packet and invisible to this review. Findings that might be answered in ch-28 (the post-Scarrow
+these chapters and invisible to this review. Findings that might be answered in ch-28 (the post-Scarrow
 chapter) are flagged as such rather than asserted as holes.
 
 Lenses from the brief: discoveries about Ash, knowledge sources, sellsword behaviour, emotional
@@ -22,7 +22,7 @@ chase her ("a crash in the gorse as somebody came off the line and up the slope 
 "He'd come up the slope after me into the smoke", ch-27). Tam dies filling the corner Gage left
 ("He took the corner... When you went. When the captain went after you.", ch-27). Afterwards: no
 enforcement, no conversation, no visible company reaction. Fifty-five soldiers watched a line-fighter
-walk out during a dragon charge and nothing is said by anyone, ever, in the packet. Knowledge basis:
+walk out during a dragon charge and nothing is said by anyone, ever, in the chapters read. Knowledge basis:
 Gage's own stated rule; the whole company saw the exit. Fix: the aftermath needs Gage to reckon with
 it somehow, whether that is a charge, an exception he names, or a visible private reckoning with his
 own part in Tam's death. The pot handover ("He'd want it on a fire," said Gage. "Not in a wagon."
@@ -97,8 +97,8 @@ in character; the timing is currently arbitrary.
 **2. Her silence after Scarrow vs her one-day fuse at the pool (CONSISTENCY, knowledge source).**
 Dagny kept the girl-secret exactly one day before acting on it. After Scarrow she has far more: she
 took Ash's place without a word (ch-26), saw the captain chase her, saw the dragon die where Ash had
-gone, and stood beside her at the ring with the burned rags over whole skin. Her only reaction in the
-packet is the low, blame-precise "He took the corner... When you went. When the captain went after
+gone, and stood beside her at the ring with the burned rags over whole skin. Her only reaction in these
+chapters is the low, blame-precise "He took the corner... When you went. When the captain went after
 you." (ch-27) and not looking at her. If Dagny suspects what the slope means, her file's directness
 says she would not sit on it longer than she sat on the linen. If she does not suspect, the page owes
 a reason the sharpest fighter in the company added nothing up. If ch-28 carries this, disregard.
@@ -123,7 +123,7 @@ out of his belt and holding it, is right. Nothing on repetition.
 
 ## Old Tam
 
-His run is ch-13 to ch-27, and the groundwork before the loss is the strongest thread in the packet:
+His run is ch-13 to ch-27, and the groundwork before the loss is the strongest thread in these chapters:
 the stew day and Annis's name (ch-23), "You always break them" (ch-25), the ladle through the belt
 (ch-26), and the pot and ladle handed on after (ch-27). Hodge's plant ("You did not, Hodge, you
 thought the lad was your cousin", ch-23) pays off cleanly at the burial (ch-27).
@@ -179,7 +179,7 @@ any speech.
 **Voice checks, all landing:** "for my soul or my feet, in that order" and the nod at an unanswered
 question (ch-17, matching his file); the grace with "the ones not here to eat it" and the wiped eyes
 nobody mentions (ch-23); the round of the ring the night before Scarrow, and "The Dawn keep you,
-child... Whoever you are." (ch-25), which is the single best Odo beat in the packet; "his voice went,
+child... Whoever you are." (ch-25), which is the single best Odo beat here; "his voice went,
 once. He waited. Then he went on." at Tam's name (ch-27), and closing Tam's eyes with two fingers.
 Nothing on repetition and nothing he would not say.
 
@@ -199,7 +199,7 @@ their suspicion thread.
 
 **2. Post-Scarrow silence (ch-28 caveat).** They were behind the line with the best view of Ash
 stepping out and Gage chasing; they count debts ("That's twice," said Bram, ch-17) and by any count
-Ash's ledger with the company exploded that day. The packet shows them only silent at Tam's body,
+Ash's ledger with the company exploded that day. These chapters show them only silent at Tam's body,
 which is right for the moment, and then nothing. If ch-28 does not give them a reaction, their file's
 instincts demand one.
 
@@ -213,14 +213,14 @@ and Corin the dramatist stay distinct throughout. Nothing against.
 
 ## Cross-cutting notes for the editor
 
-- The Ash-secret containment is the packet's main systemic risk: the world-rule ("any other colour
+- The Ash-secret containment is the main systemic risk in these chapters: the world-rule ("any other colour
   would be talked about in every camp") versus red arcs at the bridge (ch-13), on the slope (ch-26,
   with the fight briefly breaking the smoke roof and the vanguard's Radiants watching from the ridge),
   and the healed arm (ch-27). The page never once states that concealment held or shows a single
   witness reacting. Findings Gage-3, Gage-4, Dagny-2, Odo-2 and Twins-2 are all faces of this one
   issue; a single deliberate containment beat would retire most of them at once.
 - Emotional groundwork before losses: Tam's is fully laid and pays off (see Tam's section); Hodge's
-  single plant pays off. The packet cannot show the company's grief texture after Scarrow because
+  single plant pays off. These chapters cannot show the company's grief texture after Scarrow because
   ch-28 is absent; flagging the seam rather than calling it a hole.
-- Packet gaps: ch-14/15/16/19/21/28 not supplied; ledgers empty, so nothing between packet chapters
+- Gaps: ch-14/15/16/19/21/28 not covered here; ledgers empty, so nothing between the chapters read
   could be verified against character memory.
