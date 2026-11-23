@@ -40,7 +40,7 @@ Roderic (16, heir) prices the house; Edric: no more children, "I'm adding it up"
 hair every morning; finds her drilling, asks who taught her, makes the bargain (a lady first), takes the
 oak sword away and later hands it to Rusk. Hollin, eleven months; nine curtsies, the third for your own
 mother; the red ribbon; "Seven held the world". Rusk (60, two fingers gone, lordship promised and given
-away): the salute, "I fell over", keeps her secret, sings from the second morning. Open: what Isolde holds
+away): the salute, the silent tumble ("Fell over. Did you, my lady."), keeps her secret, sings from the second morning. Open: what Isolde holds
 on to (ch-04.md:73–75); what Rusk saw (ch-04.md:298–299); what Isolde told Rusk (ch-04.md:225); the
 ribbon; the Seven. Holding to: "You salute the person who's about to try to hurt you" (ch-04.md:242);
 "A bargain is a bargain" (ch-04.md:213); "You'll be careful, won't you?" (ch-04.md:333–334).

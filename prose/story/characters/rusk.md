@@ -39,7 +39,7 @@ disagree, the prose wins and this file gets fixed.
 
 - Calls her **"my lady"**, always, even when he's furious or teasing. Never her name.
 - Dry, kind understatement. Big trouble gets small words. He laughs from the belly when something is
-  genuinely funny ("*Fell over.* Get up, my lady.").
+  genuinely funny ("Fell over. Did you, my lady.").
 - Says hard things to the sky or the clouds rather than to a face ("Your lady mother," he said to the
   clouds, "is paying me to teach you…").
 - Short commands in the yard: "Again." "Shall we begin?"
@@ -76,7 +76,7 @@ chapter and how he learned it; what he suspects; what he has decided; what chang
   a summer fair (ch-04.md:224–225, 232, 292–293). The house told him by his first supper that she's Ninth
   Grade (ch-04.md:288).
 - **Knows (saw):** at the first lesson she slipped a slow thrust meant to stop short, stepped inside and
-  laid the oak blade on his throat, then sat down: "Oh! I fell over." (ch-04.md:259–267). A groom came out
+  laid the oak blade on his throat, then sat down in the dirt and said nothing; he gave her the lie himself: "Fell over. Did you, my lady." (ch-04.md:259–269). A groom came out
   at his laugh; he stared him back inside (ch-04.md:277–278). Her step is no school he knows. On the
   seventh day she put him on the ground. Lady Isolde came to the yard gate twice in the first month; both
   times the girl fell over a great deal and he sang louder (ch-04.md:309–311).
@@ -86,8 +86,8 @@ chapter and how he learned it; what he suspects; what he has decided; what chang
   salute.
 - **Changed:** he came for a winter's roof. He has the student he waited forty years for.
 - **Holding to:** "Every lesson ... You salute the person who's about to try to hurt you. It reminds you
-  both what you are." (ch-04.md:242–243); "*Fell over.* Get up, my lady." / "Again ... And this time,
-  don't fall over." (ch-04.md:274–280); "Your lady mother ... wants me to teach you to hold a sword like a
+  both what you are." (ch-04.md:242–243); "Fell over. Did you, my lady." / "Again ... And this time,
+  don't fall over." (ch-04.md:267–278); "Your lady mother ... wants me to teach you to hold a sword like a
   lady. Something pretty. For a girl to show off at a summer fair ... So that's what I'll tell her I'm
   doing." (ch-04.md:292–294); "Because if I tell anyone what I've seen in this yard, my lady, they'll take
   you somewhere and find out how it works. And I've seen what that looks like." (ch-04.md:298–299); "I've

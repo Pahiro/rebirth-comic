@@ -96,7 +96,7 @@ Lines the prose has already said more than once, so the next use will read as a 
 | **"His smile stayed exactly where it was."** | The acolyte at her Kindling (ch 3); the examiner after the silk (ch 9), "the Church's examiner's smile stayed exactly where it was" | Young Crane's tell. Never name him |
 | **"He's very kind."** | Maribel about Merrow (ch 8); Wren about Halden, to Maribel's own question (ch 9) | Both sisters now wear the mask. Maribel: "Don't. Not you as well." |
 | **"I hear you ride."** | Halden (ch 8); "I'd heard you ride. Nobody told me you did anything else." (ch 9) | His line for her |
-| **"Fell over."** | Wren: "Oh! I fell over." Rusk: "*Fell over.*" (ch 4) | |
+| **"Fell over."** | Wren sits down in the dirt and says nothing; Rusk supplies the lie: "Fell over. Did you, my lady." Then "And this time, don't fall over." (ch 4) | |
 | **"So you do blink." / "Just later than the rest of us."** | Maribel (ch 7); at Rusk's vigil: "You haven't blinked." / "No." / "You will." Eyes brimming, nothing falling, the hands clenched; "I'd promised her once never to look at things the way Father looks at the accounts. I'd stood in the forecourt and counted him, and looked at the number, and gone." (ch 14) | **Open plant: the tears for Rusk are owed.** They come later, behind a shut door or in Maribel's arms (arc 2), and pay "You will." Don't spend them sooner *(draft: paid ch 22, silent tears at the gate, Rook takes her sleeve)* |
 | **"That was the year I learned…"** | Wren's narration, ch 7 (twice) | Chapter-closing line. Use rarely |
 
