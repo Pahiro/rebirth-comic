@@ -137,7 +137,7 @@ doesn't, he never looks at in daylight.
   *Ironhills, labour, 3 silver*; the gold sale is for the drug work begun that year ("We have been two
   years finding the proportion", ch 37). "Ten gold" is the Duke's asking price, pitched high to a new
   buyer (coinage: `wartime-logistics.md`). In ch 41 he is "a man who had been in a pen on a straw floor
-  with a duke": his first night in the barn was his last.
+  with a duke": his first sale at Sallow Cross was also the last one there.
 - **Master Fane**, his steward, keeps the Refuge and the ledger, and writes the private-sale lines in his
   own hand.
 
