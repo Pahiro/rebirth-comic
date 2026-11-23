@@ -20,7 +20,9 @@ decided is a proposal for him to sign off.
 | `comic/panels/NN-pMM.png` | Generated panel art (part NN, panel MM). |
 | `comic/out/`, `comic/site/` | Lettered output and the reader site. |
 | `comic/handoff.json`, `handoff-inbox/` | The Instinct image-generation hand-off (via `handoff.py`). |
-| `story/samples/` | Older pipeline samples. Not canon. |
+| `comic/archive/` | Earlier and alternative editions of the prose (`source-v1-2026-11-19/`, `source-instinct/`). Not canon. |
+| `docs/comic-handoff.md` | The Drive hand-off folder protocol for image requests. |
+| `story/samples/` (if present) | Older pipeline samples. Not canon. |
 | `audio/` | The full-cast audiobook. `cast.yaml` (voices), `labels/ch-NN.txt` (who reads each quote), `scripts/ch-NN.json` (built by `tools/build.py`; prose verbatim), `tools/handoff_queue.py`, `tools/samples.py` (sends chapters to Instinct via `Comic Handoff/<folder>/audio/`), `queue.json` (what's been sent). After editing a chapter's prose, rebuild its script: a new quote changes the numbering, and the build fails until the labels are fixed. |
 
 `*.yaml.bak` files are backups. Never read lore from them.
@@ -32,22 +34,22 @@ has to explain it.
 
 | File | What it settles |
 |---|---|
-| `concept.md` | The premise, Wren's life stage by stage, the Grades and the Kindling Rite, the open questions. |
-| `ending-and-arcs.md` | The ending, the Seven Elder dragons, the series arcs and **the timeline and ages**. |
-| `outline-arcN.md` | Chapter-by-chapter outline for arc N. Arcs 1 and 2 exist so far. |
-| `pacing-review.md` | The comic rules and the **callback ledger** (every plant and its payoff). |
-| `power-and-seal.md` | Power stages, the rules of the seal, the fight scale per arc. |
-| `mana-visuals.md` | How mana looks on the page (colour, light, direction). Accepted. |
-| `antagonists.md` | Every villain: crime, how they're caught, and their fate. |
-| `supporting-cast.md` | Allies and family: roles, rituals, stages, paths through the series. |
-| `geography.md` | The map: regions, the King's Road, the Throat, which arc happens where. |
-| `court.md` | Ranks (dukes, earls, barons; the Church of the Dawn), the nine curtsies, men's bows. |
-| `threads.md` | Everything on the page that could be called back: loose plants, repeated lines, habits, objects, the narrator's voice. |
-| `wartime-logistics.md` | Wartime money and duty: the levy and crown compensation, King's Road supply, Church novice pay, dowries in a crisis. |
-| `review-checklist.md` | The expanded chapter review checklist (a superset of "Review the draft" below); use it before any part script. |
-| `chapter-audit.md` | The ch 1–29 audit (2026-11-13): findings, callback-density verdicts, exposition flags for the comic. Working notes, not lore. |
+| `plan/concept.md` | The premise, Wren's life stage by stage, the Grades and the Kindling Rite, the open questions. |
+| `plan/ending-and-arcs.md` | The ending, the Seven Elder dragons, the series arcs and **the timeline and ages**. |
+| `plan/outline-arcN.md` | Chapter-by-chapter outline for arc N. Arcs 1 and 2 exist so far. |
+| `plan/pacing-review.md` | The comic rules and the **callback ledger** (every plant and its payoff). |
+| `world/power-and-seal.md` | Power stages, the rules of the seal, the fight scale per arc. |
+| `world/mana-visuals.md` | How mana looks on the page (colour, light, direction). Accepted. |
+| `world/antagonists.md` | Every villain: crime, how they're caught, and their fate. |
+| `world/supporting-cast.md` | Allies and family: roles, rituals, stages, paths through the series. |
+| `world/geography.md` | The map: regions, the King's Road, the Throat, which arc happens where. |
+| `world/court.md` | Ranks (dukes, earls, barons; the Church of the Dawn), the nine curtsies, men's bows. |
+| `plan/threads.md` | Everything on the page that could be called back: loose plants, repeated lines, habits, objects, the narrator's voice. |
+| `world/wartime-logistics.md` | Wartime money and duty: the levy and crown compensation, King's Road supply, Church novice pay, dowries in a crisis. |
+| `working/review-checklist.md` | The expanded chapter review checklist (a superset of "Review the draft" below); use it before any part script. |
+| `working/chapter-audit.md` | The ch 1–29 audit (2026-11-13): findings, callback-density verdicts, exposition flags for the comic. Working notes, not lore. |
 | `characters/` | One file per character: history, voice, and a **knowledge ledger by chapter** (what they know, how, what they suspect). Each has a review agent in `.claude/agents/` (Sonnet) that reads a chapter *as* that character, following `characters/_protocol.md`. Sifted findings go in `characters/reviews/`. Run the characters on the page over every new chapter, with `first-reader` and `repeat-checker`, before Bennet sees it. |
-| `revision-arc1-2.md` | The arc 1–2 revision (from 2026-11-19): method, Bennet's decisions, findings, status by batch. |
+| `working/revision-arc1-2.md` | The arc 1–2 revision (from 2026-11-19): method, Bennet's decisions, findings, status by batch. |
 
 **Adding lore:** when a question of world-building gets settled (titles, customs, money, the
 calendar...), put it in the file it belongs to, or a new file in `story/` if none fits, and **add a
@@ -66,7 +68,7 @@ which one is the third).
 
 ## Before writing a new chapter's prose (`comic/source/ch-NN.md`)
 
-1. Read the whole story bible above and the outline for the current arc (`story/outline-arcN.md`).
+1. Read the whole story bible above and the outline for the current arc (`story/plan/outline-arcN.md`).
    If the arc has no chapter-by-chapter outline yet, write one first and get Bennet's sign-off.
 2. Reread the previous chapter's prose, and any earlier chapter the outline calls back to, so
    echoed lines are quoted exactly.

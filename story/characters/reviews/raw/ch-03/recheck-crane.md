@@ -39,7 +39,7 @@ Nothing. A grey flicker is Ninth, and Ninth is common. The family is poor and th
 
 # Re-check
 
-**No earlier Crane report for ch 3 exists.** `story/characters/reviews/raw/ch-03/` has no crane.md. The ch 2 report is a different chapter. I cannot say which earlier points are fixed. I compared this draft against the previous prose in `comic/source-v1-2026-11-19/ch-03.md` instead.
+**No earlier Crane report for ch 3 exists.** `story/characters/reviews/raw/ch-03/` has no crane.md. The ch 2 report is a different chapter. I cannot say which earlier points are fixed. I compared this draft against the previous prose in `comic/archive/source-v1-2026-11-19/ch-03.md` instead.
 
 - **Kindling scene:** unchanged in substance, with every line of mine word for word (`v1:190-219` against `:205-234`). So nothing I'd have raised has been fixed or broken.
 - **Newly broken by the rewrite:** nothing. The rewrite adds the midwife, the wet nurse and priest, and the Ember Cross scene. None touch me.

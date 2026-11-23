@@ -7,7 +7,7 @@ canon prose of a 150-chapter series.
 
 Project root: `/home/bennetvdg/Comics/rebirth-comic`. Read `CLAUDE.md` there first, in full; its rules
 apply (the story bible, "Review the draft", "Decisions that are easy to get wrong", threads, the ledger).
-Then read `story/revision-arc1-2.md` (method, Bennet's decisions, Bennet's listening notes,
+Then read `story/working/revision-arc1-2.md` (method, Bennet's decisions, Bennet's listening notes,
 **Carry-forward**, status).
 
 ## Inputs for your batch
@@ -17,11 +17,11 @@ Then read `story/revision-arc1-2.md` (method, Bennet's decisions, Bennet's liste
   (misreadings, overreach, inventing problems). You decide.
 - **Earlier sifts:** `story/characters/reviews/*.md` (Rusk ch 5–6, Maribel ch 5/7/12/21, builder
   findings). Use whatever falls in your chapters.
-- **Carry-forward** in `story/revision-arc1-2.md`: changes made in earlier batches that your chapters
+- **Carry-forward** in `story/working/revision-arc1-2.md`: changes made in earlier batches that your chapters
   must now honour (a moved scene, a new fact, a cut line that was called back).
 - **The story bible** (`story/`, all files listed in CLAUDE.md) and the character files
   (`story/characters/*.md`).
-- The old prose is backed up in `comic/source-v1-2026-11-19/`. Edit `comic/source/` only.
+- The old prose is backed up in `comic/archive/source-v1-2026-11-19/`. Edit `comic/source/` only.
 
 ## Step 1: sift, chapter by chapter
 
@@ -62,17 +62,17 @@ Rewrite each chapter of your batch, earliest first, to close every kept finding.
   real payoffs, one or two a chapter. Callbacks are never explained by narration.
 - **Every fact Wren acts on needs a source on the page.** Ages must fit the timeline in
   `ending-and-arcs.md`. Nobody erased with Cassian remembers him.
-- Run the **"Review the draft"** checklist in CLAUDE.md and `story/review-checklist.md` over each
+- Run the **"Review the draft"** checklist in CLAUDE.md and `story/working/review-checklist.md` over each
   rewritten chapter, and fix what it finds.
 
 ## Step 3: ripple and records
 
 - **Later chapters:** if a change affects a chapter after your batch (a fact it calls back, a line it
-  echoes, a scene it assumes), add a line to **Carry-forward** in `story/revision-arc1-2.md`: target
+  echoes, a scene it assumes), add a line to **Carry-forward** in `story/working/revision-arc1-2.md`: target
   chapter, what changed, what the later chapter must do. Don't edit later chapters yourself.
 - **Earlier chapters** (already revised): avoid. If a fix truly needs a plant in an earlier chapter, make
   the smallest edit there, note it in Carry-forward as "back-edit", and say so in your report.
-- Update `story/threads.md`, the callback ledger in `story/pacing-review.md`, and the arc outline for what
+- Update `story/plan/threads.md`, the callback ledger in `story/plan/pacing-review.md`, and the arc outline for what
   the rewrite changed (CLAUDE.md "After writing it"). Update `story/characters/repeats-register.md` with
   every refrain, ritual or repeat you kept, cut or varied, with its new occurrences.
 - Strike items in `story/characters/reviews/builder-findings.md` that your batch resolved (append the

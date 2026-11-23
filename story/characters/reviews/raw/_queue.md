@@ -8,7 +8,7 @@ All ch 1–4 raw reports saved. Batch 1 editor DONE (prose rewritten). 20 re-che
 see conversation) to apply and write ledger rows → batch 2.
 Next: when all ch1–4 raw reports exist → spawn Opus batch editor (general-purpose, model opus) with
 story/characters/_editor-brief.md for ch 1–4 → re-check runs (recheck-<agent>.md) → SendMessage editor
-to apply + write ledger rows → update status in story/revision-arc1-2.md → batch 2 (ch 5–7).
+to apply + write ledger rows → update status in story/working/revision-arc1-2.md → batch 2 (ch 5–7).
 
 ## Batch plan
 2: 5–7 · 3: 8–10 · 4: 11–12 · 5: 13–14 · 6: 15–17 · 7: 18–20 · 8: 21–23 · 9: 24–26 · 10: 27–29
