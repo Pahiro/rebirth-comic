@@ -208,6 +208,7 @@ panels:
     text:
       - {type: narration, text: "I'd asked him a question once, when I was ten. For two years he'd told me every month,"}
       - {type: narration, text: "and I'd listened for drakes, because drakes were what I was hunting then.", at: [0.307, 0.888]}
+      - {type: narration, text: "After the tinker's report, I'd stopped asking, and he'd been glad of it."}
   - id: p15
     frame: inset
     location: quill_shop
@@ -552,10 +553,7 @@ panels:
     action: an empty, filthy alley behind the tannery at winter dusk, cold brown water in the gutter between broken cobbles, nobody in sight
     lighting: winter dusk, cold blue light
     style_ref: panels/07-p58.png
-    text:
-      - {type: narration, text: "In a plain dress, with soot on my face and no cloak and no shoes,", at: [0.321, 0.857]}
-      - {type: narration, text: "in the alleys behind the tannery on a winter evening, I could pass for twelve.", at: [0.399, 1.18]}
-      - {type: narration, text: "A thin, barefoot, common-born girl with nobody to ask after her. In winter, a girl without shoes is a girl that nobody owns.", at: [0.646, 1.581]}
+    text: []
   - id: p46
     frame: inset
     location: tanners_row
@@ -565,10 +563,7 @@ panels:
     action: the shut back of the closed cart in the dusk, its iron bar down across it
     lighting: winter dusk, cold blue light
     style_ref: panels/07-p58.png
-    text:
-      - {type: narration, text: "They'd take me out the east road in the back of that cart."}
-      - {type: narration, text: "And that same night, a kind man would come to wherever they kept us,", at: [1.129, 0.604]}
-      - {type: narration, text: "and stop in front of me, and put a price on me out loud.", at: [1.077, 0.85]}
+    text: []
   - id: p47
     frame: full
     location: quill_shop
@@ -580,7 +575,7 @@ panels:
     text:
       - {type: narration, text: "I couldn't catch a duke for what he'd done. I'd never caught anybody for what they'd done, not in this life."}
       - {type: narration, text: "I'd made myself that rule in the cradle, because the only other kind of justice I'd ever seen was a pyre."}
-      - {type: narration, text: "But I could catch him doing it. I could stand where he kept them and let him choose."}
+      - {type: narration, text: "But I could catch him doing it."}
   - id: p48
     frame: full
     location: quill_shop
@@ -1186,7 +1181,7 @@ panels:
     text:
       - {type: speech, speaker: wren, text: "Go and get us something from the sweet-seller. And see if they've the green ribbon Mother wanted.", at: [-0.145, 0.824], to: [0.3, 0.312]}
       - {type: speech, speaker: wren, text: "I'll meet you at the market cross at four.", at: [0.798, 1.081], to: [0.3, 0.312]}
-      - {type: narration, text: "She went. She was old, and her feet hurt, and the sweet-seller had a bench."}
+      - {type: narration, text: "She looked at me a moment, the errand turning over behind her eyes. Then she went. Her feet hurt, and the sweet-seller had a bench."}
   - id: p98
     frame: wide
     scene_break: true
