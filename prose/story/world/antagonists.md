@@ -131,7 +131,13 @@ doesn't, he never looks at in daylight.
   Voss (arc 3) stays her first killing in front of witnesses.
 - **The buyer** is Baron Voss's agent, a mine-company factor from the Ironhills buying plain children.
   She sees only a ring, or the red Ironhills mud on his boots, before the lantern goes out; in arc 3 she
-  sees the same man at Voss's elbow.
+  sees the same man at Voss's elbow. **New to the private sale that spring** (Bennet, 2026-11-23): the
+  Duke courts him ("These are the ones I told you of… Nobody will come asking after any of them, I
+  promise you that. My steward's very careful."). Voss's works already took Merrow's labour boys,
+  *Ironhills, labour, 3 silver*; the gold sale is for the drug work begun that year ("We have been two
+  years finding the proportion", ch 37). "Ten gold" is the Duke's asking price, pitched high to a new
+  buyer (coinage: `wartime-logistics.md`). In ch 41 he is "a man who had been in a pen on a straw floor
+  with a duke": his first night in the barn was his last.
 - **Master Fane**, his steward, keeps the Refuge and the ledger, and writes the private-sale lines in his
   own hand.
 

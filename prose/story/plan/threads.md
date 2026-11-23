@@ -255,7 +255,7 @@ What makes Wren's narration sound like her. Keep these, but don't lean on them.
 | **Ned Coster wants to thank "a lad"** who pulled him out; Petch: "I'll say it again, if anyone asks" | ch 31 | Alibi; the thank-you in a later arc |
 | **Edric afraid**; "A man ought not to say a thing like that. It is a promise" | ch 31 | The disowning (ch 39) |
 | **Voss's left glove** never comes off | ch 32 | The test-room (ch 37) |
-| **Master Thole's ring and red mud** | ch 32 | Merrow's buyer; ch 37 |
+| **Master Thole's ring and red mud** | ch 11, 32 | Merrow's buyer, new to the private sale the spring of ch 11 (the Duke courts him: "These are the ones I told you of"); his gold buys for the drug work, "two years finding the proportion" (ch 37) |
 | **Eleven sealed wagons**, "paid for the stabling, and for not counting" | ch 32 | Edric's real reason; the convoys (arc 9) |
 | **Clement writes in his little book**, watching the gallery window | ch 32 | He names her in ch 37 |
 | **Isolde's napkin** (ch 31) and **Voss's napkin**, both folded in half | ch 31, 32 | The disowning (ch 39) |
