@@ -62,7 +62,7 @@ reader recognises it: an echoed line, an object, or a mirrored panel.
 | The scar shown to the crowd as proof of "dragon-tainted" | ch 2 | In arc 9 Wren has no scar to show; when Rook is condemned, her grief forces her eyes ember in front of the crowd. This time it's true, and the crowd still chooses her. | Mirrored panel, reversed |
 | The crowd cheering the pyre | ch 2 | The crowd at the Sun Altar in arc 9 turns the other way, led by the villagers Joren saved | Mirrored panel, reversed |
 | "Hey, old man." | ch 2 | Rook (13) starts calling Wren "old man" because she "talks like a grizzled sergeant" (arc 8). Wren has to leave the room. | Echoed line |
-| "You told me home was wherever I was." | ch 2 | Wren says the same words to Rook (7) the night they found the Ninth (arc 3). The reader knows where Rook first heard them. | Echoed line |
+| "You told me home was wherever I was." | ch 2 | Wren says the same words to Rook (7) on the road from the Fenns' farm (ch 41: "Wherever you are"). The reader knows where Rook first heard them. | Echoed line |
 | "Don't look away. Okay?" … "the only order I ever obeyed" | ch 2, ch 3 | **(new)** At the seal, Rook says it to Wren (arc 10). The last narration of the series: Wren watching Rook's wedding from outside space and time, never looking away, "the only order I ever obeyed". | Echoed line; bookend |
 | Edric looks at her "like a bill", "a sum that wouldn't come out right" | ch 3; ch 4 ("I'm adding it up", the entail, "I had just never been the sum") | "If you had been a son…" / "I was." (arc 9) | Echoed line |
 | Wren watches Cassian's family at Ember Cross; they can't know her | ch 3 | **(new)** The epilogue mirrors it exactly: Wren watching Rook's family, who can't see her | Mirrored panel; bookend |

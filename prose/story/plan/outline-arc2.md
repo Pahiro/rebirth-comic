@@ -361,11 +361,11 @@ Drover.
 |---|---|---|---|---|
 | 1 | **The river.** She washes downstream at night, alone. Dagny comes down at the wrong moment and sees her rebinding. Dagny turns her back, waits, and goes. Not a word | Dagny knows | The washing cost, on the page | Dagny's line has no cause |
 | 2 | **Tam's lesson**, the next day: Tam teaches the lad his hedge stew; she knows it, from him, and has to get it wrong on purpose. His songs, his story of the stew's name | Tam on the page at his warmest | Light before dark | Tam's death lands on a stranger |
-| 3 | **Tam's fire**, therefore, that night: the twins' insults, Odo's grace, Tam's song with the words wrong. Dagny stands up: "Ash is a girl, and if anybody's got something to say about it, they can say it to my axe." Silence. Tam ladles her a second helping. The twins argue who knew first. Gage lights nothing, says nothing. Wren says nothing, and nobody makes her | The company decides it doesn't care | The ritual of the fire, before it breaks | The company's choice |
+| 3 | **Tam's fire**, therefore, that night: the twins' insults, Odo's grace, Tam's song with the words wrong. Dagny stands up: "Ash is a girl, and if anybody's got something to say about it, they can say it to my axe." Silence. Tam ladles her a second helping. The twins argue who knew first. Gage lights nothing, says nothing. Wren says nothing, and nobody makes her. As the fire dies, Dagny: "You'll keep the linen on out there" (the vanguard, the herald, the camp followers); she binds for the road, not the company (added 2026-11-23, echoed ch 24, 27, 30) | The company decides it doesn't care | The ritual of the fire, before it breaks | The company's choice |
 | 4 | **The rider from the east**, at the end of the same fire: the drakes are moving together, hundreds, herded. The soldiers have a name for it: the Drover | The arc's dragon arrives | The dark after the light | No threat set |
 
 **Timeline.** Late summer, year 2, two weeks after ch 22. Night 1: the river. Day 2: the lesson. Night 2:
-the fire and the rider. **Who knows what:** after the fire, the whole company knows Ash is a girl.
+the fire and the rider. **Who knows what:** after the fire, the whole company knows Ash is a girl, and Dagny tells her to keep binding for the wider army.
 Nobody knows anything else. Gage has known since autumn of year 1.
 
 ### 24. The Bride
@@ -498,6 +498,24 @@ supply and set it looking.
 **Timeline.** Spring, year 3. A month before: Marta and the curate (told to Wren at a visit). Day 1: the
 Kindling morning. **Who knows what:** Marta knows why the eyes matter (borderfolk talk). Rook knows only
 that she isn't allowed.
+
+## Human factions: proposed additions (Bennet, 2026-11-23; DRAFT, not signed off)
+
+The Compact of great houses and the human side of the war are settled in `world/factions-and-the-war.md`.
+Light touch: only chapters 23–29 change, because chapters 15–22 already have part scripts. Each is
+one or two lines of prose and a row in the scene list; none adds a chapter.
+
+| Ch | Addition | What it does |
+|---|---|---|
+| 23 | At Tam's fire, Gage on why the grain is dear: a wagon train in a southern lord's livery refused the army's requisition on the road; "household stores". Ash recognises the very good boots of the ch 18 quartermaster on the wagon master | Names the quartermaster's side (a Tarrow factor) without a lecture |
+| 24 | Halden mentions "friends in the south" and that the Marquess of Tarrow's house has been "most generous to the army" | First sight of the Compact; his courtship starts |
+| 25 | Gage's order: the companies go in first because "the household companies hold the hill". On the northern shoulder a Tarrow banner watches and does not come down | Why the free companies bleed while lords' men stay out |
+| 26 | After the Drover, a Tarrow herald counts the free-company survivors from the ridge and rides off | The Compact measures what is left |
+| 27 | M6: Quill's note says who sells at eleven coppers: Tarrow's factor, the same very good boots | The price has a seller |
+| 28 | **(written into ch 28 prose, 2026-11-23)** Edric has a Tarrow steward's letter offering to "relieve Ashgrove of the burden" of the King's Road depot and tolls. He refuses and does not tell Wren why | Plants Voss's foreclosure (arc 3): the depot is what they want |
+
+**Ch 29 is unchanged.** Wren's Compact foresight (it formed in year 4 in the old life, two years earlier
+here) needs no scene in arc 2; one line of narration in ch 23 or 27 is enough.
 
 ## Plants this arc pays, and plants it lays
 

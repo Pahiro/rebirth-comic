@@ -294,12 +294,13 @@ Kindling Rite "as a sum that wouldn't come out right".
   marketable, and the Merrow match came with a royal petition to let Maribel's son inherit
   Ashgrove, which is why Edric wanted it so badly. Wren (Ninth Grade) is pure cost: a dowry nobody
   will pay for, or a Church novitiate fee.
-- **That's why he's delighted by Halden** (a champion who asks no dowry) and why **Voss is a dream
-  to him**: a man who pays for her. The burden becomes an asset, so he sells it.
+- **That's why he's delighted by Halden** (a champion who asks no dowry). When Halden drops her, she is
+  pure cost again, and the creditors close in. (Revised 2026-11-23: Voss is a creditor, not a suitor; see
+  Arc 3 below.)
 - **The irony only Wren can see.** She's exactly the heir he wanted: a swordsman, a strategist,
   the trials champion. Had she been born a son, the trials alone would have made her his pride.
   She was a man for 33 years, and he looks right through it.
-- **Roderic** circles the house, waiting. He pushes the Voss match and is loudest for the
+- **Roderic** circles the house, waiting. He pushes the Church's line on Voss's debt and is loudest for the
   disowning, because the fewer Ashgrove daughters with friends at court, the safer his
   inheritance. He's a later target for a honeypot.
 - **He stayed (decided by Bennet, 2026-11-09).** A lord with no heir could petition to set aside a wife
@@ -367,22 +368,25 @@ Kindling Rite "as a sum that wouldn't come out right".
   out a little and binds her chest as Ash from year 2; and the money plants for arc 3 (Quill, the hill
   grain, Lowrie's Rake, the marsh hum).
 
-### Arc 3 (17–18): sold
+### Arc 3 (17–18): in debt
 - **Halden drops her.** His star has risen on other men's deaths, and he gets a better offer: a
   great house's daughter. He breaks the betrothal politely and publicly. Ashgrove is humiliated,
   and its lands were burned in the Ashfall, so the debts have doubled.
-- **Lord Edric sells her.** Wren is recalled from the hospice and betrothed to **Baron Aldric
-  Voss**, a mine-lord in his fifties with two dead wives and Church backing. Voss pays the house's
-  debts as a bride price. It's not a marriage; it's a sale, and everyone at court knows it.
+- **Voss buys the debt (revised, Bennet, 2026-11-23: no third failed marriage plot).** Wren is recalled
+  from the hospice. The moneylender, panicked by the jilting, sells Ashgrove's paper to **Baron Aldric
+  Voss**, a mine-lord in his fifties with Church backing and the Compact behind him. Voss offers to forgive
+  the debt for the King's Road depot and its tolls, the Compact's real prize and the staging post for
+  the Church's child convoys. Edric refuses. Voss names quarter-day for foreclosure. There is no
+  betrothal to Voss.
 - **She fixes the money anyway.** Using future knowledge (a silver claim that strikes, war grain
   contracts, the mana spring under the worthless marsh), she sets up through her network a way
   for the house to pay its own debts. Her father won't hear it from a Ninth Grade girl, and the
-  contract with Voss is already sealed by the Church. So she does it anyway, in secret, through
-  the fence and Maribel. The money will arrive after she's gone.
+  debt is already in Voss's hands, sealed by the Church. So she does it anyway, in secret, through
+  the fence and Maribel. It comes too late for quarter-day, and the money arrives after she's gone.
 - **Caught in the act.** Voss's mines are worked by dragon-touched children bought through the
-  same Church pipeline as Merrow's charity, and his dead wives found out. Wren baits him on the
-  eve of the wedding, catches him, and punishes him. For the first time she does it in front of
-  witnesses: a Ninth Grade bride cut down a baron and his guards.
+  same Church pipeline as Merrow's charity, and his dead wives found out. On the quarter-eve, in
+  the test-room, she catches him and punishes him. For the first time she does it in front of
+  witnesses: Lady Wren Ashgrove cut down a baron and his guards.
 
 ### The disowning (reworked with Bennet, 2026-11-09)
 It has to be Edric's only choice, and it's secretly the one way he can save her life.
@@ -409,7 +413,7 @@ It has to be Edric's only choice, and it's secretly the one way he can save her 
   Ashgrove its standing and seat at court, perhaps its lands. See Isolde in `supporting-cast.md`.
 - **It's earned.** Wren really did cut down a baron and his guards in front of witnesses. The Church
   controls the story: the dragon-touched children in the mines are Church property, not victims, so
-  the realm sees a Ninth Grade bride who murdered her betrothed on her wedding eve. Voss's crimes only
+  the realm sees a Ninth Grade girl who murdered a baron on the eve of his foreclosure. Voss's crimes only
   come out at the Sun Altar (arc 9).
 - **It mirrors him staying.** He gave up the house's future for the wife he loves; now he gives up the
   daughter he loves (in his tangled way, and because Isolde loves her) to keep the house standing for
@@ -440,7 +444,7 @@ It has to be Edric's only choice, and it's secretly the one way he can save her 
 
 **Politics and House Ashgrove**
 - Maribel's betrothal to Merrow collapses (arc 1); later she makes a match she chooses (arc 3).
-- Lord Edric sells Wren's hand to Baron Voss. Wren fixes the debts with future knowledge: a silver
+- Baron Voss buys Ashgrove's debt and presses for the King's Road depot (no betrothal). Wren fixes the debts with future knowledge: a silver
   claim that strikes, grain contracts that pay out when the war comes, a mana spring under the
   family's worthless marsh.
 - Cast out (arc 3), she lives as a mercenary. **She stops passing as a man** (Bennet, 2026-11-17):

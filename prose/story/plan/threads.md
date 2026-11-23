@@ -219,3 +219,58 @@ What makes Wren's narration sound like her. Keep these, but don't lean on them.
 | **Nib: "Nobody ever came back for him before."** | ch 19 | |
 | **"Was it wrong about you?" / "Yes."** Rook, on the hill, about the stone. Nobody ever asked Cassian that, in two lives | ch 29 | *(idea)* Echoed when Rook learns what Wren is (end of Season 2), or reversed at the seal |
 | **"I'll count it." / "You'll count it." / "I'm good at counting, Mother."** The terms with Hild: the wards supplied first | ch 16 | *(idea)* Arc 9, Hild's testimony: "She counted it." The small corruption that kept the wards fed |
+
+## Added with the human-war layer (2026-11-23, proposal)
+
+| Thread | Where | Payoff |
+|---|---|---|
+| **The quartermaster in very good boots** is a Tarrow factor | ch 18 → named ch 23, 27 | The Compact sells grain dear (M6) |
+| **"Household stores"**: a southern lord's wagons refuse the army's requisition | ch 23 | The Compact's prudence |
+| **A Tarrow banner on the hill** at Scarrow; a Tarrow herald counts survivors | ch 25–26 | Compact's measure of the free companies |
+| **Tarrow's steward offers to "relieve" Ashgrove of the King's Road depot** | ch 28 | Voss's foreclosure on the depot (arc 3) |
+
+## Added with ch 30–32 (2026-11-23, drafts)
+
+| Thread | Where | Payoff |
+|---|---|---|
+| **"I'd never known whose table."** The old-life wedding feast, ninety dishes and swans, the winter the company ate its horses | ch 30 | Tarrow's barns were full (M3); Halden's Compact marriage |
+| **Bram's long look** at Ash and the Gazette; he lifts a hand when she leaves | ch 30 | Ch 42: "I knew at the Gazette" |
+| **Dagny: "Put the linen on."** The binding is for the road, not the company | ch 23, 30 | Dropped at the founding of the Ninth (ch 42) |
+| **Lem is early**; Hild's "Come. I'll sign." | ch 30, 31 | Lem's stopper token in ch 38 |
+| **Ned Coster wants to thank "a lad"** who pulled him out; Petch: "I'll say it again, if anyone asks" | ch 31 | Alibi; the thank-you in a later arc |
+| **Edric afraid**; "A man ought not to say a thing like that. It is a promise" | ch 31 | The disowning (ch 39) |
+| **Voss's left glove** never comes off | ch 32 | The test-room (ch 37) |
+| **Master Thole's ring and red mud** | ch 32 | Merrow's buyer; ch 37 |
+| **Eleven sealed wagons**, "paid for the stabling, and for not counting" | ch 32 | Edric's real reason; the convoys (arc 9) |
+| **Clement writes in his little book**, watching the gallery window | ch 32 | He names her in ch 37 |
+| **Isolde's napkin** (ch 31) and **Voss's napkin**, both folded in half | ch 31, 32 | The disowning (ch 39) |
+
+## Added with ch 33–42 (2026-11-23, drafts)
+
+| Thread | Where | Payoff |
+|---|---|---|
+| **"I'd not call it mad."** Quill says it; the Rake "strikes in the spring"; Voss's surveyor twice | ch 33 | Quill sits on the Rake; the strike comes after Wren has gone |
+| **The marsh hums**; "wet and no use. For now." | ch 33 | The mana spring (arc 4 or later) |
+| **Maribel: "Somebody has to be good at something you can say out loud"**; "Then I'll write the letters" | ch 33, 40 | Maribel's court work; the miller's son (Reyne) |
+| **Eleven coppers the bushel**; the Compact's ring of lenders | ch 33, 34 | The frost sale; Compact in arcs 4–9 |
+| **Mistress Hollin: "A lady may show a blade. She may never cross one."** Wren crosses it | ch 34, 37 | The disowning |
+| **Hild's "I can only sign"**; Sister Hild Brannoch (S.H.B.); "too old to be thanked" | ch 34, 38 | Hild returns as a witness (arc 9) |
+| **The heron** carved for Rook; five animals on the gate bar; the nail holes left behind | ch 35, 41 | Rook's carved animals travel with the Ninth |
+| **The clerk who asks for a chapel he stands in front of** | ch 35, 41 | The Church's hunt for Rook |
+| **Voss's black left hand** (the "price of seeing it through"); the dropper and cup; the cots numbered, no names | ch 36–37 | Blackmilk (arc 9); the freed children |
+| **Lilies**: the smell at graves, in the cup at the feast (ch 2) and in the test-room | ch 36–37 | Wren tastes lilies at the Sun Altar (arc 9) |
+| **Forty-three left behind**; "I'll come back" | ch 37 | A later arc must pay it |
+| **Linnet** (no. 19) | ch 37–39 | A runner or scout for the Ninth |
+| **Brother Clement writes it all down** | ch 32, 37 | The Church's record; he may waver |
+| **Edric: "I thought you might"**; the children sent to Quill before the Church comes | ch 38–39 | Arc 10: what he knew |
+| **The Roll, struck through**: "No daughter of his" | ch 39 | The Sun Altar (arc 9): Isolde and Edric claim her |
+| **Wren's eyes flare in the hall**; "Radiant" | ch 39 | The Church's report |
+| **Isolde's napkin in her hands, held to her breast** | ch 39 | Arc 10 braid |
+| **Cold feet; "I'm so tired of being the one who knows"** | ch 40 | Maribel and Wren, arc 10 |
+| **The ribbon on the hilt**; Isolde's hand at the curtain; Wren's salute | ch 40 | Arc 10 braid |
+| **Marta's salute**; "a widow with a hen-house" | ch 41 | Marta at Rook's wedding (epilogue) |
+| **"Are you taking me?" / "Tonight."** answered | ch 41 | Pays ch 11–12 |
+| **"Wherever you are."** | ch 41 | The old-life line (ch 1–2) |
+| **Gage's tobacco tin** given to Wren: "a thing to come back to" | ch 42 | Gage's porch (a later arc) |
+| **Dagny: "When you've hair worth braiding"** | ch 42 | Rook's braids at her wedding (epilogue) |
+| **"We're all ninth."** The Ninth is named | ch 42 | Season 2 |

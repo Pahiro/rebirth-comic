@@ -36,7 +36,7 @@ has to explain it.
 |---|---|
 | `plan/concept.md` | The premise, Wren's life stage by stage, the Grades and the Kindling Rite, the open questions. |
 | `plan/ending-and-arcs.md` | The ending, the Seven Elder dragons, the series arcs and **the timeline and ages**. |
-| `plan/outline-arcN.md` | Chapter-by-chapter outline for arc N. Arcs 1 and 2 exist so far. |
+| `plan/outline-arcN.md` | Chapter-by-chapter outline for arc N. Arcs 1 and 2 exist; arc 3 is a draft awaiting sign-off. |
 | `plan/pacing-review.md` | The comic rules and the **callback ledger** (every plant and its payoff). |
 | `world/power-and-seal.md` | Power stages, the rules of the seal, the fight scale per arc. |
 | `world/mana-visuals.md` | How mana looks on the page (colour, light, direction). Accepted. |
@@ -46,6 +46,7 @@ has to explain it.
 | `world/court.md` | Ranks (dukes, earls, barons; the Church of the Dawn), the nine curtsies, men's bows. |
 | `plan/threads.md` | Everything on the page that could be called back: loose plants, repeated lines, habits, objects, the narrator's voice. |
 | `world/wartime-logistics.md` | Wartime money and duty: the levy and crown compensation, King's Road supply, Church novice pay, dowries in a crisis. |
+| `world/factions-and-the-war.md` | The human side of the war: the Compact of great houses (Tarrow), the Crown's game, free companies, early Ardent probing, and where each shows in arcs 2–9. Draft, proposal. |
 | `working/review-checklist.md` | The expanded chapter review checklist (a superset of "Review the draft" below); use it before any part script. |
 | `working/chapter-audit.md` | The ch 1–29 audit (2026-11-13): findings, callback-density verdicts, exposition flags for the comic. Working notes, not lore. |
 | `characters/` | One file per character: history, voice, and a **knowledge ledger by chapter** (what they know, how, what they suspect). Each has a review agent in `.claude/agents/` (Sonnet) that reads a chapter *as* that character, following `characters/_protocol.md`. Sifted findings go in `characters/reviews/`. Run the characters on the page over every new chapter, with `first-reader` and `repeat-checker`, before Bennet sees it. |

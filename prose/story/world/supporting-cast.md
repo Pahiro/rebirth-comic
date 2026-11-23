@@ -90,7 +90,7 @@ The Ninth stays small, about thirty at its largest. It's a family the world wrot
      has nearly lost Wren twice (Wendle, the ash). It's the first time they hear what they are to her.
      She loses anyway, because the house can't afford her argument. Then the house empties: Edric busy
      supplying the army, Wren gone. Maribel chooses to stay with her (see Maribel).
-  2. **Arc 3, the armour fails.** She fights the Voss match the only way she knows: proper channels,
+  2. **Arc 3, the armour fails.** She fights Voss's foreclosure the only way she knows: proper channels,
      private pleas to Edric, hunting for any other match. She loses. Then the disowning bind (begs in
      private, silent in public; see `ending-and-arcs.md`). **The ribbon:** the night Wren leaves, Isolde's
      black braiding ribbon is tied round the hilt of the sword Maribel smuggles out (Brenna's sword,
