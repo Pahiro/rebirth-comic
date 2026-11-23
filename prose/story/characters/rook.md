@@ -85,8 +85,21 @@ ch 1–2, review as your old-life self**, and know only what that Rook knew.
   her line got its seal: the Church buyer took her *to Wendle*, and she was *sent on for the black
   trials, per W.*: the test room in Voss's works at Harrow's End (ch 37), among the first children
   dosed while they were still "finding the proportion". She had the draconic quality, so the dose
-  didn't kill her, and it didn't take either. A girl who fails the trials is worth one thing to those
-  men, and she was being carted out of the works to it when **she got out**: a child of four or five,
+  didn't kill her, and it didn't take either. The dropper, and the man's hand on her jaw, are where
+  her rule comes from: she never takes a cup from anybody's hand (ch 2; only Cassian's flask, ch 1).
+  - **What she saw** (Bennet, 2026-11-23: the reason she never speaks of it). The girls who failed
+    were kept in a room by the works gate, a few at a time, until the quarter-day, when men came up
+    from the company town in good boots and looked them over by lamplight, the way the Duke looked
+    into the pens. The older girls, ten and eleven, went first. Rook was four and slept against one
+    of them, a tall girl who gave her half her blanket and her bread and told her to keep her eyes
+    shut when the men came. She didn't keep them shut. She watched them take the tall girl out by the
+    arm, and heard her, and the tall girl came back in the morning and didn't speak again and was
+    taken away for good the next quarter-day. Before she went, she told Rook: *when they move you,
+    run. Don't wait for anybody.* Never on the page, and never told: not to the Lessing family, not
+    to Cassian, not to Dagny. She ran when the time came, and didn't wait, and that is the part she
+    can't say. Her wound, being left behind, has a twin underneath it: she once left somebody. (The
+    tall girl is unnamed; Bennet's to name, or leave.)
+  - She was being carted out of the works to the same fate, at about five, when **she got out**: a child of four or five,
   out of a closed cart, at night, alone. (What the cart was for is never said, on the page or by her.)
   She walked toward the hills that looked like home and came down at **Lessing**, a borderfolk farm
   village under the eastern ridges, where a farming family took her in without asking and worked her

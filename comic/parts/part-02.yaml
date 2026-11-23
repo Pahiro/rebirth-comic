@@ -136,6 +136,18 @@ panels:
     text:
       - {type: speech, speaker: rook, text: "I *wasn't* going to stab her.", to: [0.493, 0.285], at: [0.557, -0.032]}
       - {type: speech, speaker: rook, text: "...Can I stab her a *little*?", pos: bottom, to: [0.479, 0.597]}
+  - id: p65
+    frame: full
+    location: hall_of_dawn
+    characters: [rook]
+    props: [cup_tray]
+    extras: a young page in gold-and-white livery holding out a tray of golden wine cups
+    blocking: the page stands on the left holding out the tray; Rook stands on the right in her borrowed blue gown, her hands behind her back
+    shot: medium shot
+    action: a page holds out a tray of golden cups to Rook; she keeps her hands behind her back and gives one small, quick shake of the head, not looking at the cups
+    lighting: warm gold brazier light
+    text:
+      - {type: narration, text: "She never took a cup from anybody's hand.", pos: top-right}
   - id: p12
     frame: full
     gap: pause

@@ -464,6 +464,15 @@ panels:
     props: [cassian_sword]
     text:
       - {type: narration, text: "Rook found me an hour later. She had dragged herself up the whole slope on that leg.", pos: top-right}
+  - id: p53
+    frame: inset
+    location: throat_caldera
+    characters: [cassian, rook]
+    props: [cassian_flask]
+    shot: insert close-up of two hands
+    action: Cassian's big soot-black hand on the left holds out a battered steel flask; Rook's thin scarred hand on the right takes it
+    lighting: dim grey light, ash falling
+    text: []
   - id: p45
     frame: full
     location: throat_caldera
