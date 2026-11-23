@@ -1,0 +1,3753 @@
+[
+ {
+  "id": "LEM",
+  "req": "s-0071",
+  "who": "Lem the carter of the Dawn Sisters' hospice at Brindle (arc 2-3); Mother Hild's messenger",
+  "age": "60s",
+  "brief": "Old thin countryman, sour and dry, whistles through his teeth. Says as little as he can (\"I carry them. I don't read them.\"), but what he does say is kind underneath.",
+  "chapters": [
+   30,
+   34
+  ],
+  "takes": [
+   {
+    "take": "A",
+    "engine": "Algenib",
+    "file": "samples/s-0071_LEM_A_algenib.mp3"
+   },
+   {
+    "take": "B",
+    "engine": "Sadaltager",
+    "file": "samples/s-0071_LEM_B_sadaltager.mp3"
+   }
+  ],
+  "lines": [
+   {
+    "ch": 30,
+    "dir": "climbing down stiffly; sour, but this matters",
+    "text": "\"For the lad called Ash. The Mother says you're to have them now. Not tonight. Now.\""
+   },
+   {
+    "ch": 30,
+    "dir": "sour; then a long look; gruff",
+    "text": "\"I carry them. I don't read them.\""
+   },
+   {
+    "ch": 34,
+    "dir": "dry; then gruffly honest about the Mother's face",
+    "text": "\"She says she's sorry. And she says it with a long face. I've known her fourteen years. It's the face she wears when she's burying someone.\""
+   },
+   {
+    "ch": 34,
+    "dir": "sour, over the head of a hen",
+    "text": "\"The Mother says it's for the lad called Ash.\""
+   }
+  ],
+  "main": false
+ },
+ {
+  "id": "NED_COSTER",
+  "req": "s-0072",
+  "who": "Ned Coster, an Ashgrove levy man, 20, pulled out from under a drake at the ford (ch 31)",
+  "age": "20",
+  "brief": "Big plain fair-haired farm lad; shy, goes red, honest and halting.",
+  "chapters": [
+   31
+  ],
+  "takes": [
+   {
+    "take": "A",
+    "engine": "Achird",
+    "file": "samples/s-0072_NED_COSTER_A_achird.mp3"
+   },
+   {
+    "take": "B",
+    "engine": "Umbriel",
+    "file": "samples/s-0072_NED_COSTER_B_umbriel.mp3"
+   }
+  ],
+  "lines": [
+   {
+    "ch": 31,
+    "dir": "awkward, honest, halting; then looking at his boots",
+    "text": "\"I've been told I ought to say who it was. Who pulled me out. At the ford.\""
+   },
+   {
+    "ch": 31,
+    "dir": "awkward, honest, halting; then looking at his boots",
+    "text": "\"I'd like to thank him. If you hear of a lad.\""
+   },
+   {
+    "ch": 31,
+    "dir": "grateful",
+    "text": "\"I'd be glad, my lady.\""
+   }
+  ],
+  "main": false
+ },
+ {
+  "id": "VOSS",
+  "req": "s-0073",
+  "who": "Baron Aldric Voss of the Ironhills, mine-lord and Edric's creditor (ch 32, 37)",
+  "age": "about 50",
+  "brief": "Tall, spare, clever gentleman; light, dry, perfectly pleasant, a magistrate's courtesy. Never raises his voice. The menace is in how reasonable and kind he sounds, even over a child on a cot. Not a growling villain.",
+  "chapters": [
+   32,
+   37
+  ],
+  "takes": [
+   {
+    "take": "A",
+    "engine": "Algieba",
+    "file": "samples/s-0073_VOSS_A_algieba.mp3"
+   },
+   {
+    "take": "B",
+    "engine": "Schedar",
+    "file": "samples/s-0073_VOSS_B_schedar.mp3"
+   }
+  ],
+  "lines": [
+   {
+    "ch": 32,
+    "dir": "smiling; a soft correction",
+    "text": "\"I am not kind, in the ordinary way.\""
+   },
+   {
+    "ch": 37,
+    "dir": "warm, flattering, coming closer; a temptation",
+    "text": "\"It would be a great waste to spoil them. There are houses in this kingdom that would pay a fortune for a girl like you. There are rooms in the capital where such a thing would be appreciated. I could arrange it.\""
+   },
+   {
+    "ch": 37,
+    "dir": "tilting his head, pleased; then formal, for the record",
+    "text": "\"Brother Clement, you will note that the Lady Wren Ashgrove has come into this room unannounced and armed. And you will note, for the Court's sake, that I was in the act of conducting a Church-sanctioned examination, under the seal.\""
+   }
+  ],
+  "main": false
+ },
+ {
+  "id": "CLEMENT",
+  "req": "s-0074",
+  "who": "Brother Clement, a notary of the Church's Court of Debts at Solmere (ch 32, 37)",
+  "age": "about 30",
+  "brief": "Young thin priest, careful and precise, gently regretful; a mild bright clerk's voice. In ch 37 it cracks with fear and conscience.",
+  "chapters": [
+   32,
+   37
+  ],
+  "takes": [
+   {
+    "take": "A",
+    "engine": "Iapetus",
+    "file": "samples/s-0074_CLEMENT_A_iapetus.mp3"
+   },
+   {
+    "take": "B",
+    "engine": "Rasalgethi",
+    "file": "samples/s-0074_CLEMENT_B_rasalgethi.mp3"
+   }
+  ],
+  "lines": [
+   {
+    "ch": 32,
+    "dir": "taking up his hat; kind",
+    "text": "\"I will carry the letter to the Court myself, Lady Ashgrove, if you wish it. And I shall mention the Indulgence. It will do no harm.\""
+   },
+   {
+    "ch": 32,
+    "dir": "a thing he has said in many rooms; kindly, exact",
+    "text": "\"It is, however, the Indulgence of the Levy as regards debts owing to the Crown.\""
+   },
+   {
+    "ch": 32,
+    "dir": "sincerely sorry",
+    "text": "\"I am so sorry.\""
+   },
+   {
+    "ch": 37,
+    "dir": "swallowing; terrified; holding on to the truth",
+    "text": "\"I shall have to say you killed a baron. I shall have to give the Court your name. It is already... It is written.\""
+   },
+   {
+    "ch": 37,
+    "dir": "stopping; a thin excuse",
+    "text": "\"I'm a notary of the Court of Debts. I am not... I was told it was an examination. Under the seal.\""
+   }
+  ],
+  "main": false
+ },
+ {
+  "id": "THOLE",
+  "req": "s-0075",
+  "who": "Master Thole, Baron Voss's steward, the buyer from the barn at Sallow Cross (ch 32, 41)",
+  "age": "40s",
+  "brief": "Thin, hard man of business; in ch 41 thick with grief and outrage for his dead lord.",
+  "chapters": [
+   41
+  ],
+  "takes": [
+   {
+    "take": "A",
+    "engine": "Alnilam",
+    "file": "samples/s-0075_THOLE_A_alnilam.mp3"
+   },
+   {
+    "take": "B",
+    "engine": "Orus",
+    "file": "samples/s-0075_THOLE_B_orus.mp3"
+   }
+  ],
+  "lines": [
+   {
+    "ch": 41,
+    "dir": "his voice gone thick; bitter, grieving his lord",
+    "text": "\"You sat and ate his fish, and he asked you a civil question, and you looked at him.\""
+   },
+   {
+    "ch": 41,
+    "dir": "his voice gone thick; bitter, grieving his lord",
+    "text": "\"I said to him, that night. I said, there's a girl who looks at things. And he laughed.\""
+   },
+   {
+    "ch": 41,
+    "dir": "his face working; outraged grief",
+    "text": "\"He gave you bread. He gave a child like you bread.\""
+   },
+   {
+    "ch": 41,
+    "dir": "slowly, recognising her",
+    "text": "\"The dinner. At Ashgrove. The novice.\""
+   }
+  ],
+  "main": false
+ },
+ {
+  "id": "REYNE",
+  "req": "s-0076",
+  "who": "Tomas Reyne, a Wendle miller's son and grain trader, Maribel's suitor (ch 33-34)",
+  "age": "26",
+  "brief": "Grave, plain, honest young man; practical and exact about grain, awkward with ladies, a small dry smile. Goes red when Maribel offers him tea.",
+  "chapters": [
+   33,
+   34
+  ],
+  "takes": [
+   {
+    "take": "A",
+    "engine": "Schedar",
+    "file": "samples/s-0076_REYNE_A_schedar.mp3"
+   },
+   {
+    "take": "B",
+    "engine": "Algieba",
+    "file": "samples/s-0076_REYNE_B_algieba.mp3"
+   }
+  ],
+  "lines": [
+   {
+    "ch": 33,
+    "dir": "a small dry honest smile",
+    "text": "\"My father's mill grinds for half the Eastmarch. My brothers and I hold the contracts for the hill farms. It is not a great house. It's a good one.\""
+   },
+   {
+    "ch": 33,
+    "dir": "as if it were weather; plain and exact",
+    "text": "\"I would say that a gentleman who can tell the Corn Exchange what grain is worth is not in a trade. He's in a government.\""
+   },
+   {
+    "ch": 34,
+    "dir": "white about the mouth; working it out, angry",
+    "text": "\"Every one of them. Look at the seal. The Tollard man, the goldsmith, the cousin's banker. They all bank with Hale's, or with Peller's, or with the Southern March Trust. It's the Compact. It's a ring.\""
+   }
+  ],
+  "main": false
+ },
+ {
+  "id": "CLERK",
+  "req": "s-0077",
+  "who": "The Church clerk sent to find Rook at Cobb's Ford (ch 35, 41)",
+  "age": "about 35",
+  "brief": "Agreeable, ordinary, pleasant man with a walking stick; mild and patient, as to an obstinate servant. The pleasantness is a tool.",
+  "chapters": [
+   35,
+   41
+  ],
+  "takes": [
+   {
+    "take": "A",
+    "engine": "Achird",
+    "file": "samples/s-0077_CLERK_A_achird.mp3"
+   },
+   {
+    "take": "B",
+    "engine": "Umbriel",
+    "file": "samples/s-0077_CLERK_B_umbriel.mp3"
+   }
+  ],
+  "lines": [
+   {
+    "ch": 35,
+    "dir": "pleasant, a little helpless; a test",
+    "text": "\"I seem to have lost my way. I was told it was by a bridge.\""
+   },
+   {
+    "ch": 35,
+    "dir": "mild; a small hook in it",
+    "text": "\"A very good one. I should have thought a lad would ride it.\""
+   },
+   {
+    "ch": 35,
+    "dir": "pleasant surprise, too pleasant; probing",
+    "text": "\"So it is. How foolish. I've been walking this lane an hour.\""
+   },
+   {
+    "ch": 35,
+    "dir": "agreeing too easily; mopping his brow; a blessing",
+    "text": "\"Thank you, lad. The Dawn bless you.\""
+   },
+   {
+    "ch": 41,
+    "dir": "not turning round; pleasant, pleased",
+    "text": "\"Do come in, young man. I had hoped we should meet again.\""
+   },
+   {
+    "ch": 41,
+    "dir": "kind, patient, as to an obstinate servant; turning a page",
+    "text": "\"We should be so very glad if you would be sensible.\""
+   },
+   {
+    "ch": 41,
+    "dir": "sighing; pleasant, laying it out; then looking up",
+    "text": "\"I'm afraid I don't think it is.\""
+   },
+   {
+    "ch": 41,
+    "dir": "from the ground; his agreeable face blank",
+    "text": "\"You are making a very grave mistake,\""
+   },
+   {
+    "ch": 41,
+    "dir": "prim",
+    "text": "\"You are taking the matter personally.\""
+   }
+  ],
+  "main": false
+ },
+ {
+  "id": "MINE_GUARD",
+  "req": "s-0078",
+  "who": "A guard in grey on the stool at the test-room door (ch 37)",
+  "age": "",
+  "brief": "Rough man, startled, two words.",
+  "chapters": [
+   37
+  ],
+  "takes": [
+   {
+    "take": "A",
+    "engine": "Algenib",
+    "file": "samples/s-0078_MINE_GUARD_A_algenib.mp3"
+   },
+   {
+    "take": "B",
+    "engine": "Alnilam",
+    "file": "samples/s-0078_MINE_GUARD_B_alnilam.mp3"
+   }
+  ],
+  "lines": [
+   {
+    "ch": 37,
+    "dir": "startled, his mouth falling open",
+    "text": "\"My lord...\""
+   }
+  ],
+  "main": false
+ },
+ {
+  "id": "GARROW",
+  "req": "s-0079",
+  "who": "Garrow, the stout man in the leather apron who holds the children down (ch 37)",
+  "age": "",
+  "brief": "Stout, frightened, grovelling; a thin voice from a big man.",
+  "chapters": [
+   37
+  ],
+  "takes": [
+   {
+    "take": "A",
+    "engine": "Enceladus",
+    "file": "samples/s-0079_GARROW_A_enceladus.mp3"
+   },
+   {
+    "take": "B",
+    "engine": "Iapetus",
+    "file": "samples/s-0079_GARROW_B_iapetus.mp3"
+   }
+  ],
+  "lines": [
+   {
+    "ch": 37,
+    "dir": "thin voice, grovelling",
+    "text": "\"My lord, I've done nothing. I only hold the shoulders.\""
+   }
+  ],
+  "main": false
+ },
+ {
+  "id": "LINNET",
+  "req": "s-0080",
+  "who": "Linnet, child number 19 from Voss's test-room, about 8; pale-eyed (ch 37-39)",
+  "age": "8",
+  "brief": "Small girl, grey and flat, almost no feeling left in her voice; careful with words, as if each one were new. Must sound distinct from ROOK_CHILD.",
+  "chapters": [
+   37,
+   38
+  ],
+  "takes": [
+   {
+    "take": "A",
+    "engine": "Achernar",
+    "file": "samples/s-0080_LINNET_A_achernar.mp3"
+   },
+   {
+    "take": "B",
+    "engine": "Callirrhoe",
+    "file": "samples/s-0080_LINNET_B_callirrhoe.mp3"
+   }
+  ],
+  "lines": [
+   {
+    "ch": 37,
+    "dir": "at last; small, flat, grey",
+    "text": "\"I haven't got one,\""
+   },
+   {
+    "ch": 38,
+    "dir": "turning the word over; then a small hope",
+    "text": "\"Nib says I can have a name. He says anybody can.\""
+   },
+   {
+    "ch": 38,
+    "dir": "careful, flat little voice; in the dark on the cart",
+    "text": "\"I don't like Nineteen,\""
+   },
+   {
+    "ch": 38,
+    "dir": "thinking; plain and terrible",
+    "text": "\"I've never been anything.\""
+   }
+  ],
+  "main": false
+ },
+ {
+  "id": "LISLE",
+  "req": "s-0081",
+  "who": "Corvin Lisle, the Church's Examiner from the Luminant's office (ch 38-39)",
+  "age": "40s",
+  "brief": "Lean, tired magistrate; clear, dry, level, formal. Reads a writ without colour. Not unkind, and once or twice a reluctant respect shows through.",
+  "chapters": [
+   38,
+   39
+  ],
+  "takes": [
+   {
+    "take": "A",
+    "engine": "Schedar",
+    "file": "samples/s-0081_LISLE_A_schedar.mp3"
+   },
+   {
+    "take": "B",
+    "engine": "Iapetus",
+    "file": "samples/s-0081_LISLE_B_iapetus.mp3"
+   }
+  ],
+  "lines": [
+   {
+    "ch": 39,
+    "dir": "back to business; folding the parchment",
+    "text": "\"The person named in the writ is no member of the House. The House is therefore not answerable for her act, and is released from the attainder. The Church will not trouble Ashgrove further.\""
+   },
+   {
+    "ch": 39,
+    "dir": "back to business; folding the parchment",
+    "text": "\"The person herself, being nameless and outside the protection of any household, is outlaw. She is to be taken wherever she is found, and delivered to the Court. The Lances will see to it.\""
+   },
+   {
+    "ch": 39,
+    "dir": "tired, not unkind; a bow",
+    "text": "\"I am sorry for the necessity, Lord Ashgrove. I was told it was a difficult house.\""
+   },
+   {
+    "ch": 39,
+    "dir": "a different voice; reluctant respect",
+    "text": "\"The Church accepts the lord's declaration,\""
+   }
+  ],
+  "main": false
+ },
+ {
+  "id": "SERVANT",
+  "req": "s-0082",
+  "who": "An Ashgrove servant in the hall gallery (ch 39)",
+  "age": "",
+  "brief": "A frightened woman's whisper.",
+  "chapters": [
+   39
+  ],
+  "takes": [
+   {
+    "take": "A",
+    "engine": "Achernar",
+    "file": "samples/s-0082_SERVANT_A_achernar.mp3"
+   },
+   {
+    "take": "B",
+    "engine": "Vindemiatrix",
+    "file": "samples/s-0082_SERVANT_B_vindemiatrix.mp3"
+   }
+  ],
+  "lines": [
+   {
+    "ch": 39,
+    "dir": "a frightened whisper from the gallery",
+    "text": "\"Dawn above, she's Radiant...\""
+   }
+  ],
+  "main": false
+ },
+ {
+  "id": "DAVY",
+  "req": "s-0083",
+  "who": "Davy Fenn, Marta's son, 15 (ch 41)",
+  "age": "15",
+  "brief": "Gangly teenage boy, terrified, voice cracking; awkward kindness.",
+  "chapters": [
+   41
+  ],
+  "takes": [
+   {
+    "take": "A",
+    "engine": "Puck",
+    "file": "samples/s-0083_DAVY_A_puck.mp3"
+   },
+   {
+    "take": "B",
+    "engine": "Fenrir",
+    "file": "samples/s-0083_DAVY_B_fenrir.mp3"
+   }
+  ],
+  "lines": [
+   {
+    "ch": 41,
+    "dir": "awkward",
+    "text": "\"These are the rest. Off the gate.\""
+   }
+  ],
+  "main": false
+ },
+ {
+  "id": "JORY",
+  "req": "s-0084",
+  "who": "Jory Ludd, an Iron Company sentry who joins the Ninth (ch 42)",
+  "age": "",
+  "brief": "Ordinary young sellsword; a sentry's challenge, then gaping, then shouting for the captain.",
+  "chapters": [
+   42
+  ],
+  "takes": [
+   {
+    "take": "A",
+    "engine": "Zubenelgenubi",
+    "file": "samples/s-0084_JORY_A_zubenelgenubi.mp3"
+   },
+   {
+    "take": "B",
+    "engine": "Sadachbia",
+    "file": "samples/s-0084_JORY_B_sadachbia.mp3"
+   }
+  ],
+  "lines": [
+   {
+    "ch": 42,
+    "dir": "puzzled, then stopping, his mouth coming open",
+    "text": "\"You've been gone a month, lad. The captain said...\""
+   },
+   {
+    "ch": 42,
+    "dir": "swallowing; then shouting as he runs",
+    "text": "\"Aye. Aye, I'll fetch him. Captain!\""
+   }
+  ],
+  "main": false
+ },
+ {
+  "id": "WREN_NARRATOR",
+  "req": "s-0001",
+  "who": "Wren Ashgrove telling her story from the end of it, at 26-27 (arc 10). Narrates from ch 3 on.",
+  "age": "27, a YOUNG woman, not middle-aged. The first take (Gacrux) sounded about 50 and was rejected (Bennet, 2026-11-18). Avoid mature or matronly engine voices.",
+  "brief": "Young woman of about 27, low in a young voice's range, even and dry; a soldier's mind in a young woman's voice. Youthful timbre with old composure: the age is in the pacing, not the throat. Level and unhurried, wry rather than sweet, never girlish or breathy. Plain short sentences land flat after a big feeling (\"I didn't say anything.\"). Rare direct address to the listener. She should sound like the same person as CASSIAN in a different throat: the same pacing and understatement. Never act the child's age in the narration; the child is a separate voice (WREN_CHILD etc.).",
+  "chapters": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42
+  ],
+  "takes": [
+   {
+    "take": "A",
+    "engine": "Despina",
+    "file": "samples/s-0001_WREN_NARRATOR_A_despina.mp3"
+   },
+   {
+    "take": "B",
+    "engine": "Erinome",
+    "file": "samples/s-0001_WREN_NARRATOR_B_erinome.mp3"
+   }
+  ],
+  "lines": [
+   {
+    "ch": 7,
+    "dir": "",
+    "text": "I said my mistress at Ashgrove wanted a wet nurse, and was asking after women who'd had babies this year. It was a bad lie, and I knew it as I told it, but I didn't have a better one. The headwoman listened. Then she took us round. There'd been three babies born at Lantern Hill since the winter. Two boys and a girl. I looked at all three. The girl was round and placid and fast asleep in a basket by the fire, with a fuzz of black hair."
+   }
+  ],
+  "main": true,
+  "approved": {
+   "engine": "Erinome",
+   "file": "samples/s-0001_WREN_NARRATOR_B_erinome.mp3"
+  }
+ },
+ {
+  "id": "CASSIAN",
+  "req": "s-0002",
+  "who": "Cassian Vale, the Dragonsbane. Narrates ch 1-2 and speaks his own lines there.",
+  "age": "33",
+  "brief": "Adult man, baritone, a smith's son turned soldier. Tired, dry and plain-spoken, with gravel at the bottom of it. Under-plays everything; the feeling is in what he doesn't say. Gruff tenderness with Rook he tries to hide. Not heroic or booming: a man who has buried forty friends.",
+  "chapters": [
+   1,
+   2,
+   3
+  ],
+  "takes": [
+   {
+    "take": "A",
+    "engine": "Algenib",
+    "file": "samples/s-0002_CASSIAN_A_algenib.mp3"
+   },
+   {
+    "take": "B",
+    "engine": "Schedar",
+    "file": "samples/s-0002_CASSIAN_B_schedar.mp3"
+   }
+  ],
+  "lines": [
+   {
+    "ch": 1,
+    "dir": "",
+    "text": "The sword was nothing special to look at. It was a plain soldier's blade with a leather-wrapped grip, and the steel had gone dark from being reforged too many times. I had made it myself in my father's smithy when I was nineteen, before the war, when I was nobody. It had broken nine times since. Nine times I had put it back together. Some knights said a hero ought to carry a better sword. The knights who said that were mostly dead."
+   },
+   {
+    "ch": 1,
+    "dir": "kneeling, low and steady",
+    "text": "\"Halden's holding the pass with the King's knights. If I don't come back down, you find him. He'll get you home.\""
+   },
+   {
+    "ch": 2,
+    "dir": "pulling at the chains, begging, breaking",
+    "text": "\"No, no, no. She's a child. She's sixteen. She has nothing to do with this. Halden. Halden. Take me. Burn me. Let her go—\""
+   }
+  ],
+  "main": true,
+  "approved": {
+   "engine": "Algenib",
+   "file": "samples/s-0002_CASSIAN_A_algenib.mp3"
+  }
+ },
+ {
+  "id": "WREN_NOVICE",
+  "req": "s-0003",
+  "who": "Wren as a novice of the Dawn Sisters (ch 16-27) - on the wards, with Mother Hild, Sister Agnet, Petch, and with Halden at the hospice",
+  "age": "",
+  "brief": "The same girl as WREN_YOUNG in her novice's grey: a baron's daughter's manners, soft-spoken, demure and proper, every word placed; \"Yes, Mother.\" Underneath it she's counting everything, and when she threatens Hild it's in the same polite voice. Her lady's register, the opposite of Ash. Same engine voice as WREN_YOUNG and WREN_ASH, different delivery only.",
+  "chapters": [
+   16,
+   18,
+   20,
+   24,
+   27,
+   31
+  ],
+  "takes": [
+   {
+    "take": "A",
+    "engine": "Aoede",
+    "file": "samples/s-0003_WREN_NOVICE_A_aoede.mp3"
+   },
+   {
+    "take": "B",
+    "engine": "Vindemiatrix",
+    "file": "samples/s-0003_WREN_NOVICE_B_vindemiatrix.mp3"
+   }
+  ],
+  "lines": [
+   {
+    "ch": 16,
+    "dir": "firm",
+    "text": "\"Every night. Whatever the men in the rows need, out of that room, before anything goes out of the back door. I'll count it.\""
+   },
+   {
+    "ch": 16,
+    "dir": "counting, cold",
+    "text": "\"Four blue. Eleven silver, counting the one he tried to keep.\""
+   },
+   {
+    "ch": 16,
+    "dir": "pleasant, a lady's threat",
+    "text": "\"I'd hate to have nothing better to tell him than this.\""
+   },
+   {
+    "ch": 16,
+    "dir": "dictating terms, brisk",
+    "text": "\"And the grey. I'll want him, when I want him.\""
+   },
+   {
+    "ch": 16,
+    "dir": "",
+    "text": "\"A gift from my father to the hospice, Mother.\""
+   },
+   {
+    "ch": 16,
+    "dir": "the lie, demure",
+    "text": "\"I was ill in the spring, Mother.\""
+   },
+   {
+    "ch": 16,
+    "dir": "innocent",
+    "text": "\"In a book, Sister.\""
+   },
+   {
+    "ch": 27,
+    "dir": "in the stillroom doorway, cold",
+    "text": "\"How much of the white went out of the back door this summer, Mother?\""
+   }
+  ],
+  "main": true,
+  "approved": {
+   "engine": "Aoede",
+   "file": "samples/s-0003_WREN_NOVICE_A_aoede.mp3"
+  }
+ },
+ {
+  "id": "WREN_YOUNG",
+  "req": "s-0004",
+  "who": "Wren speaking as herself, ages 14-17 (ch 9-29) - at home, at court, with Quill, Rook, Marta",
+  "age": "",
+  "brief": "Young woman, mid-teens, low for her age and steady; the same composure, more steel. A lady's polish when she's performing it at court; flat and terse when she's working. Gentle with Rook. The same girl as WREN_ASH and WREN_NOVICE (try the same engine voice first).",
+  "chapters": [
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   19,
+   21,
+   22,
+   28,
+   29,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42
+  ],
+  "takes": [
+   {
+    "take": "A",
+    "engine": "Aoede",
+    "file": "samples/s-0004_WREN_YOUNG_A_aoede.mp3"
+   },
+   {
+    "take": "B",
+    "engine": "Erinome",
+    "file": "samples/s-0004_WREN_YOUNG_B_erinome.mp3"
+   }
+  ],
+  "lines": [
+   {
+    "ch": 12,
+    "dir": "gentle, earnest",
+    "text": "\"Up in the hills. A woman who'll feed you, and a boy who'll show you the hens. Nobody there will ever put you anywhere you can't get out of. I'll pay them, and I'll come and see that they do it. I'm coming back.\""
+   },
+   {
+    "ch": 19,
+    "dir": "laying it out",
+    "text": "\"The ones above Cobb's Ford and west of it, the ones the fire didn't reach. Next year's harvest, at this year's price. Four coppers the bushel. As much as that buys. They keep it in their own barns till I ask for it.\""
+   }
+  ],
+  "main": true,
+  "approved": {
+   "engine": "Aoede",
+   "file": "samples/s-0004_WREN_YOUNG_A_aoede.mp3"
+  }
+ },
+ {
+  "id": "WREN_GIRL",
+  "req": "s-0005",
+  "who": "Wren speaking, ages 8-12 (ch 5-8)",
+  "age": "",
+  "brief": "Girl, a little older and lower than WREN_CHILD; calm, careful, a still face in her voice. Clipped and practical under pressure.",
+  "chapters": [
+   5,
+   6,
+   7,
+   8,
+   34
+  ],
+  "takes": [
+   {
+    "take": "A",
+    "engine": "Aoede",
+    "file": "samples/s-0005_WREN_GIRL_A_aoede.mp3"
+   },
+   {
+    "take": "B",
+    "engine": "Leda",
+    "file": "samples/s-0005_WREN_GIRL_B_leda.mp3"
+   }
+  ],
+  "lines": [
+   {
+    "ch": 5,
+    "dir": "trying",
+    "text": "\"I could hold the horses.\""
+   },
+   {
+    "ch": 6,
+    "dir": "",
+    "text": "\"For telling me things. Who rides in. Who rides out. What they talk about while you're taking their horses. What the grooms from other houses say about their lords.\""
+   },
+   {
+    "ch": 6,
+    "dir": "haggling like a captain",
+    "text": "\"That's what the armourers on Gold Street pay, less what they pay the carter, less a third for you because you're a thief.\""
+   },
+   {
+    "ch": 6,
+    "dir": "age 9, businesslike",
+    "text": "\"But I can pay you more than nothing, every month, as long as you want it.\""
+   },
+   {
+    "ch": 7,
+    "dir": "pressing",
+    "text": "\"There's no other girl? Born this year? With pale eyes?\""
+   },
+   {
+    "ch": 7,
+    "dir": "calm, sitting on the bed",
+    "text": "\"I'll still have to go.\""
+   }
+  ],
+  "main": true,
+  "approved": {
+   "engine": "Aoede",
+   "file": "samples/s-0005_WREN_GIRL_A_aoede.mp3"
+  }
+ },
+ {
+  "id": "WREN_CHILD",
+  "req": "s-0006",
+  "who": "Wren speaking, ages 5-7 (ch 3-4)",
+  "age": "",
+  "brief": "Small girl, clear and quiet, oddly composed for her age: she negotiates like a captain. When she puts on a \"best high little voice\" to play a normal child, exaggerate it.",
+  "chapters": [
+   3,
+   4
+  ],
+  "takes": [
+   {
+    "take": "A",
+    "engine": "Leda",
+    "file": "samples/s-0006_WREN_CHILD_A_leda.mp3"
+   },
+   {
+    "take": "B",
+    "engine": "Achernar",
+    "file": "samples/s-0006_WREN_CHILD_B_achernar.mp3"
+   }
+  ],
+  "lines": [
+   {
+    "ch": 3,
+    "dir": "age 5, very small voice",
+    "text": "\"Is that your daughter?\""
+   },
+   {
+    "ch": 4,
+    "dir": "age 6, negotiating like a captain",
+    "text": "\"A real one. What would I have to do?\""
+   },
+   {
+    "ch": 4,
+    "dir": "age 6, negotiating like a captain",
+    "text": "\"For me to have a sword master,\""
+   },
+   {
+    "ch": 4,
+    "dir": "",
+    "text": "\"She said I was a lady.\""
+   }
+  ],
+  "main": true,
+  "approved": {
+   "engine": "Leda",
+   "file": "samples/s-0006_WREN_CHILD_A_leda.mp3"
+  }
+ },
+ {
+  "id": "ROOK_CHILD",
+  "req": "s-0007",
+  "who": "Rook in the new life, ages 4-6 (ch 11 on)",
+  "age": "",
+  "brief": "Small girl, very direct and quiet, watchful; asks plain questions (\"Are you taking me?\") and states facts like the sky is blue. Not cute. The same stubborn core as ROOK_TEEN, unformed.",
+  "chapters": [
+   11,
+   12,
+   13,
+   14,
+   19,
+   21,
+   22,
+   29,
+   35,
+   41,
+   42
+  ],
+  "takes": [
+   {
+    "take": "A",
+    "engine": "Leda",
+    "file": "samples/s-0007_ROOK_CHILD_A_leda.mp3"
+   },
+   {
+    "take": "B",
+    "engine": "Zephyr",
+    "file": "samples/s-0007_ROOK_CHILD_B_zephyr.mp3"
+   }
+  ],
+  "lines": [
+   {
+    "ch": 11,
+    "dir": "considering",
+    "text": "\"You talk like a soldier,\""
+   },
+   {
+    "ch": 19,
+    "dir": "age 5, from the gate, an accusation",
+    "text": "\"You were a long time,\""
+   },
+   {
+    "ch": 19,
+    "dir": "behind her, indignant",
+    "text": "\"I can count to twenty,\""
+   },
+   {
+    "ch": 21,
+    "dir": "holding up Captain, frowning",
+    "text": "\"The first time. I showed him to her and she cried.\""
+   },
+   {
+    "ch": 21,
+    "dir": "proud",
+    "text": "\"I can count to a hundred now,\""
+   },
+   {
+    "ch": 21,
+    "dir": "to the lane, flat, furious; voice doesn't wobble",
+    "text": "\"It's been spring for days,\""
+   },
+   {
+    "ch": 22,
+    "dir": "deciding",
+    "text": "\"On the gate. With them.\""
+   },
+   {
+    "ch": 29,
+    "dir": "a plan, very serious",
+    "text": "\"I'm going to have a house. With a room in it. With a door that locks from the inside.\""
+   },
+   {
+    "ch": 29,
+    "dir": "astonished, delighted",
+    "text": "\"It's warm. Here. It's moving. It's going round.\""
+   },
+   {
+    "ch": 29,
+    "dir": "",
+    "text": "\"Do the children in the chapel have it?\""
+   },
+   {
+    "ch": 29,
+    "dir": "absolute",
+    "text": "\"You're the best fighter there is.\""
+   },
+   {
+    "ch": 29,
+    "dir": "the question nobody has ever asked",
+    "text": "\"Was it wrong about you?\""
+   }
+  ],
+  "main": true,
+  "approved": {
+   "engine": "Leda",
+   "file": "samples/s-0007_ROOK_CHILD_A_leda.mp3"
+  }
+ },
+ {
+  "id": "ROOK_TEEN",
+  "req": "s-0064",
+  "who": "Rook at 16 (ch 1-2), Cassian's ward",
+  "age": "",
+  "brief": "Teenage girl, wiry and scowling; sharp, sarcastic, fiercely loyal. Hides crying behind stubbornness. On the Sun Altar: calm and steady, trying to smile with a split lip. \"Hey, old man. Don't look away. Okay?\" is the most important line in the series: say it plainly, warm, unafraid.",
+  "chapters": [
+   1,
+   2,
+   3
+  ],
+  "takes": [
+   {
+    "take": "A",
+    "engine": "Zephyr",
+    "file": "samples/s-0064_ROOK_TEEN_A_zephyr.mp3"
+   },
+   {
+    "take": "B",
+    "engine": "Vindemiatrix",
+    "file": "samples/s-0064_ROOK_TEEN_B_vindemiatrix.mp3"
+   }
+  ],
+  "lines": [
+   {
+    "ch": 1,
+    "dir": "furious, close to tears, won't show it",
+    "text": "\"Everyone's dead, Cassian. Dagny's dead. Pell's dead. I'm not sitting at the bottom of a mountain waiting to find out if you're dead too.\""
+   },
+   {
+    "ch": 1,
+    "dir": "half a joke",
+    "text": "\"You still haven't told me where that is.\""
+   },
+   {
+    "ch": 1,
+    "dir": "",
+    "text": "\"You never told me where home is.\""
+   },
+   {
+    "ch": 1,
+    "dir": "crying, pretending she isn't",
+    "text": "\"You don't give me orders, old man.\""
+   },
+   {
+    "ch": 1,
+    "dir": "stubborn, through pain",
+    "text": "\"It's a little bit broken.\""
+   },
+   {
+    "ch": 2,
+    "dir": "trying to smile",
+    "text": "\"You told me home was wherever I was. So it's fine. I'm home.\""
+   },
+   {
+    "ch": 2,
+    "dir": "indignant, then hopeful",
+    "text": "\"I wasn't going to stab her.\""
+   },
+   {
+    "ch": 2,
+    "dir": "muttered",
+    "text": "\"That one's staring at me.\""
+   },
+   {
+    "ch": 2,
+    "dir": "sour, would rather stab someone",
+    "text": "\"They're cheering for you,\""
+   },
+   {
+    "ch": 2,
+    "dir": "calm, steady, a broken lip",
+    "text": "\"Don't look away. Okay?\""
+   },
+   {
+    "ch": 3,
+    "dir": "memory: distant, faint, as heard on the Sun Altar",
+    "text": "Don't look away. Okay?"
+   }
+  ],
+  "main": true,
+  "approved": {
+   "engine": "Zephyr",
+   "file": "samples/s-0064_ROOK_TEEN_A_zephyr.mp3"
+  }
+ },
+ {
+  "id": "VHAROTH",
+  "req": "s-0009",
+  "who": "Vharoth the Unending, ancient elder dragon",
+  "age": "",
+  "brief": "Colossal. Very deep male bass, slow and unhurried, ancient and amused; a thousand years bored and starving for a worthy fight. Speaks through rock and bone more than air. Joy when he roars \"Again!\"; quiet and satisfied as he dies.",
+  "chapters": [
+   1,
+   2,
+   5
+  ],
+  "takes": [
+   {
+    "take": "A",
+    "engine": "Charon",
+    "file": "samples/s-0009_VHAROTH_A_charon.mp3"
+   },
+   {
+    "take": "B",
+    "engine": "Alnilam",
+    "file": "samples/s-0009_VHAROTH_B_alnilam.mp3"
+   }
+  ],
+  "lines": [
+   {
+    "ch": 1,
+    "dir": "old, wistful",
+    "text": "\"I have had kings at my feet and gods in my belly, and nothing, nothing, in a thousand years, has been as good as this. I would like it again.\""
+   },
+   {
+    "ch": 1,
+    "dir": "dimming",
+    "text": "\"It will sleep. It will wait. When you need it most, it will wake. Find me again, little king.\""
+   },
+   {
+    "ch": 1,
+    "dir": "fading, a thinner rumble",
+    "text": "\"These people you fight for. Their kings. Their priests. Do you think they will love you for this?\""
+   },
+   {
+    "ch": 1,
+    "dir": "matter-of-fact, then warm with longing",
+    "text": "\"You have been enough for a very long time. I have been waiting for you, Cassian Vale.\""
+   },
+   {
+    "ch": 1,
+    "dir": "amused, unhurried",
+    "text": "\"The little smith. You came alone.\""
+   }
+  ],
+  "main": true,
+  "approved": {
+   "engine": "Alnilam",
+   "file": "samples/s-0009_VHAROTH_B_alnilam.mp3"
+  }
+ },
+ {
+  "id": "MARIBEL",
+  "req": "s-0010",
+  "who": "Maribel Ashgrove, age 17 and older (ch 9 on)",
+  "age": "",
+  "brief": "Girl to young woman; fierce at night, perfect by day. A bright public voice that can go dead when nobody is watching; angry, silent crying. Wry and quick with Wren.",
+  "chapters": [
+   9,
+   10,
+   12,
+   13,
+   14,
+   15,
+   18,
+   21,
+   22,
+   28,
+   31,
+   33,
+   34,
+   36,
+   39,
+   40
+  ],
+  "takes": [
+   {
+    "take": "A",
+    "engine": "Autonoe",
+    "file": "samples/s-0010_MARIBEL_A_autonoe.mp3"
+   },
+   {
+    "take": "B",
+    "engine": "Laomedeia",
+    "file": "samples/s-0010_MARIBEL_B_laomedeia.mp3"
+   }
+  ],
+  "lines": [
+   {
+    "ch": 15,
+    "dir": "to the ceiling",
+    "text": "\"You always are. It's the rest of us.\""
+   },
+   {
+    "ch": 28,
+    "dir": "her letter, quietly",
+    "text": "He says it will all come right when you're married. He says the champion of the realm won't let his wife's family go under. He says it the way he says everything, and I think he believes it, and I don't."
+   },
+   {
+    "ch": 28,
+    "dir": "her true thing; rising, cut off",
+    "text": "\"That's my true thing. I'm frightened for you. You come home burning like a fever and you won't sleep and you won't sit still and you won't let me touch you, and I sit here and I'm frightened, and I want—\""
+   }
+  ],
+  "main": true,
+  "approved": {
+   "engine": "Autonoe",
+   "file": "samples/s-0010_MARIBEL_A_autonoe.mp3"
+  }
+ },
+ {
+  "id": "MARIBEL_GIRL",
+  "req": "s-0011",
+  "who": "Maribel Ashgrove, ages 12-15 (ch 6-8)",
+  "age": "",
+  "brief": "Girl in her early teens; fierce and protective at night, starting to learn her public face. Older and steadier than MARIBEL_CHILD; younger and brighter than MARIBEL.",
+  "chapters": [
+   5,
+   7,
+   8
+  ],
+  "takes": [
+   {
+    "take": "A",
+    "engine": "Autonoe",
+    "file": "samples/s-0011_MARIBEL_GIRL_A_autonoe.mp3"
+   },
+   {
+    "take": "B",
+    "engine": "Laomedeia",
+    "file": "samples/s-0011_MARIBEL_GIRL_B_laomedeia.mp3"
+   }
+  ],
+  "lines": [
+   {
+    "ch": 7,
+    "dir": "laying down the rule, fierce",
+    "text": "\"And you wake me. Every time. And I look at you, all of you, and you let me. And if you're not back by first light, I go to Father, and I won't care what he does to you.\""
+   },
+   {
+    "ch": 7,
+    "dir": "slow, careful, passing on something heavy",
+    "text": "\"She said when you were born, the midwife put you in her arms and told her there'd be no more. And she held you and thought: then you'll have to be enough. And then the stone said you weren't.\""
+   },
+   {
+    "ch": 8,
+    "dir": "turning on the pillow, fond, scared",
+    "text": "\"You're looking at me like you're going to do something about it.\""
+   }
+  ],
+  "main": true,
+  "approved": {
+   "engine": "Autonoe",
+   "file": "samples/s-0011_MARIBEL_GIRL_A_autonoe.mp3"
+  }
+ },
+ {
+  "id": "MARIBEL_CHILD",
+  "req": "s-0012",
+  "who": "Maribel Ashgrove, Wren's elder sister, ages 3-11 (ch 3-5)",
+  "age": "",
+  "brief": "Little girl; bossy, fierce and loving, prone to grand announcements.",
+  "chapters": [
+   3,
+   4
+  ],
+  "takes": [
+   {
+    "take": "A",
+    "engine": "Leda",
+    "file": "samples/s-0012_MARIBEL_CHILD_A_leda.mp3"
+   },
+   {
+    "take": "B",
+    "engine": "Laomedeia",
+    "file": "samples/s-0012_MARIBEL_CHILD_B_laomedeia.mp3"
+   }
+  ],
+  "lines": [
+   {
+    "ch": 3,
+    "dir": "age 3, suspicious, then generous and solemn",
+    "text": "\"That's Captain. He's brave. You can have him until you can talk.\""
+   },
+   {
+    "ch": 3,
+    "dir": "age 9, fierce, whispering to the dark",
+    "text": "\"I don't. You're the cleverest person in this whole house. You are.\""
+   },
+   {
+    "ch": 3,
+    "dir": "age 7, sleepy, kind",
+    "text": "\"You had a bad dream,\""
+   },
+   {
+    "ch": 4,
+    "dir": "yawning",
+    "text": "\"Mistress Hollin says you're the worst lady she ever finished.\""
+   },
+   {
+    "ch": 5,
+    "dir": "careful, a pause between",
+    "text": "\"And there was a burn on your dress. On the back. Nurse didn't see. I put it in the rag bag.\""
+   },
+   {
+    "ch": 5,
+    "dir": "careful, a pause between",
+    "text": "\"It did when he brought you in. I helped Nurse wash it. It smelled like a bonfire.\""
+   },
+   {
+    "ch": 5,
+    "dir": "fierce, quiet",
+    "text": "\"I just want you to come back. Every time. All right?\""
+   }
+  ],
+  "main": true,
+  "approved": {
+   "engine": "Laomedeia",
+   "file": "samples/s-0012_MARIBEL_CHILD_B_laomedeia.mp3"
+  }
+ },
+ {
+  "id": "RUSK",
+  "req": "s-0063",
+  "who": "Master Tobin Rusk, Wren's old sword master, about 60",
+  "age": "",
+  "brief": "Old man, big and slow, warm deep voice with a crack in it; a belly laugh. Kindly and wry, a knight's manners, a farmer's patience. Never calls her Wren, always \"my lady\". Says the weather instead of asking (\"Frost by morning.\"). When he sings it's badly, deep and flat.",
+  "chapters": [
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   11,
+   12,
+   13
+  ],
+  "takes": [
+   {
+    "take": "A",
+    "engine": "Enceladus",
+    "file": "samples/s-0063_RUSK_A_enceladus.mp3"
+   },
+   {
+    "take": "B",
+    "engine": "Umbriel",
+    "file": "samples/s-0063_RUSK_B_umbriel.mp3"
+   }
+  ],
+  "lines": [
+   {
+    "ch": 5,
+    "dir": "explaining, tapping the drawing",
+    "text": "\"They overlap downward, so anything coming down skids off. But behind the foreleg, where the leg moves, there's a gap. Come in low and drive up, under the slates, and you're in the heart. Anywhere else and you're just making it angry.\""
+   },
+   {
+    "ch": 5,
+    "dir": "stern",
+    "text": "\"When you go again,\""
+   },
+   {
+    "ch": 11,
+    "dir": "driving the cart, slow and level, a long telling",
+    "text": "\"Quill told me the rest. He'd been waiting for me since dark, he said. He'd promised you, and he told me anyway, every word. He thinks you're a little lady who's going to get her throat cut, and he wanted somebody at your back.\""
+   }
+  ],
+  "main": true,
+  "approved": {
+   "engine": "Umbriel",
+   "file": "samples/s-0063_RUSK_B_umbriel.mp3"
+  }
+ },
+ {
+  "id": "GAGE",
+  "req": "s-0014",
+  "who": "Brannoc Gage, captain of the Iron Company",
+  "age": "",
+  "brief": "Older soldier, weathered and laconic; pipe in his mouth. Says almost nothing and notices everything. \"Lad\", always, even once he knows. Dry, a little amused, never unkind.",
+  "chapters": [
+   13,
+   17,
+   18,
+   19,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   29,
+   30,
+   42
+  ],
+  "takes": [
+   {
+    "take": "A",
+    "engine": "Schedar",
+    "file": "samples/s-0014_GAGE_A_schedar.mp3"
+   },
+   {
+    "take": "B",
+    "engine": "Umbriel",
+    "file": "samples/s-0014_GAGE_B_umbriel.mp3"
+   }
+  ],
+  "lines": [
+   {
+    "ch": 13,
+    "dir": "on his back on the planks, pipe in mouth, unhurried",
+    "text": "\"What do they call you, lad?\""
+   },
+   {
+    "ch": 25,
+    "dir": "taking the pipe out, turning it over; wistful, plain",
+    "text": "\"Good stuff, from the south. I told myself I'd smoke it the day I was paid off for good, and sat on a porch somewhere with my boots off, and never had to read another order.\""
+   },
+   {
+    "ch": 25,
+    "dir": "to the whole fire; the speech of a man who has made it before",
+    "text": "\"We signed for the campaign. All of it. Not the bits we liked.\""
+   },
+   {
+    "ch": 27,
+    "dir": "dry, fond, telling it as Tam told it; grief kept out of it",
+    "text": "\"Said you burned the oats on purpose, and you knew how much fat to wait for before he told you, and you put the nettles in first so he'd have something to hit you for.\""
+   }
+  ],
+  "main": true,
+  "approved": {
+   "engine": "Schedar",
+   "file": "samples/s-0014_GAGE_A_schedar.mp3"
+  }
+ },
+ {
+  "id": "TAM",
+  "req": "s-0015",
+  "who": "Old Tam, the Iron Company's cook",
+  "age": "",
+  "brief": "Old man, grumbling and garrulous, sucks his teeth; sings off-key; says enough for everyone.",
+  "chapters": [
+   17,
+   18,
+   23,
+   25
+  ],
+  "takes": [
+   {
+    "take": "A",
+    "engine": "Zubenelgenubi",
+    "file": "samples/s-0015_TAM_A_zubenelgenubi.mp3"
+   },
+   {
+    "take": "B",
+    "engine": "Rasalgethi",
+    "file": "samples/s-0015_TAM_B_rasalgethi.mp3"
+   }
+  ],
+  "lines": [
+   {
+    "ch": 17,
+    "dir": "sucking his teeth, approving",
+    "text": "\"You're the lad from the bridge,\""
+   },
+   {
+    "ch": 23,
+    "dir": "the name he never said in the old life; laughing into the fire",
+    "text": "\"Worst cook in the valley. Burned water. I used to do it all, and she used to sit on the step and tell me I was doing it wrong. I didn't mind. I liked her telling me.\""
+   },
+   {
+    "ch": 23,
+    "dir": "teaching, the old order of things",
+    "text": "\"Into the pot, on its own, on the fire, till the fat comes out of it. Then the rest of the bacon. Then the rabbit. Then the green stuff.\""
+   },
+   {
+    "ch": 23,
+    "dir": "brooking no argument",
+    "text": "\"Wiley's got the flux and Hodge can't boil water without burning it. You're going to learn hedge stew.\""
+   }
+  ],
+  "main": true,
+  "approved": {
+   "engine": "Rasalgethi",
+   "file": "samples/s-0015_TAM_B_rasalgethi.mp3"
+  }
+ },
+ {
+  "id": "DAGNY",
+  "req": "s-0016",
+  "who": "Dagny, the Iron Company's axe-woman",
+  "age": "",
+  "brief": "Big woman with a big voice, a head and a half taller than anyone; laughs loud, teases hard.",
+  "chapters": [
+   17,
+   18,
+   23,
+   25,
+   27,
+   30,
+   42
+  ],
+  "takes": [
+   {
+    "take": "A",
+    "engine": "Pulcherrima",
+    "file": "samples/s-0016_DAGNY_A_pulcherrima.mp3"
+   },
+   {
+    "take": "B",
+    "engine": "Kore",
+    "file": "samples/s-0016_DAGNY_B_kore.mp3"
+   }
+  ],
+  "lines": [
+   {
+    "ch": 17,
+    "dir": "big voice, biting off a thread, teasing Tam",
+    "text": "\"Took the head off a drake in one, Tam says. In the dark. Off the parapet.\""
+   },
+   {
+    "ch": 17,
+    "dir": "to the company in general",
+    "text": "\"He's quick, and he doesn't talk. Tam, feed him.\""
+   },
+   {
+    "ch": 17,
+    "dir": "standing up, and up; relishing it",
+    "text": "\"You're half blind and all deaf.\""
+   },
+   {
+    "ch": 17,
+    "dir": "breathing hard, generous",
+    "text": "\"That's a draw, then.\""
+   },
+   {
+    "ch": 18,
+    "dir": "through her teeth, then a cry",
+    "text": "\"Go, go, go. Send someone. Somebody go.\""
+   },
+   {
+    "ch": 18,
+    "dir": "bellowing from the water",
+    "text": "\"Get in, lad, you stink!\""
+   },
+   {
+    "ch": 18,
+    "dir": "low, beside her",
+    "text": "\"Where's the rest of it?\""
+   },
+   {
+    "ch": 23,
+    "dir": "to the whole fire, flat and final",
+    "text": "\"Ash is a girl,\""
+   },
+   {
+    "ch": 25,
+    "dir": "flat, reading between the lines",
+    "text": "\"When the beast is spent,\""
+   },
+   {
+    "ch": 27,
+    "dir": "very low, beside her; a big voice made small",
+    "text": "\"When you went. When the captain went after you.\""
+   }
+  ],
+  "main": true,
+  "approved": {
+   "engine": "Kore",
+   "file": "samples/s-0016_DAGNY_B_kore.mp3"
+  }
+ },
+ {
+  "id": "BRAM",
+  "req": "s-0017",
+  "who": "Bram Hessel, one of the Hessel twins",
+  "age": "",
+  "brief": "Young man, quick and cocky, a joker; the one with all his teeth.",
+  "chapters": [
+   17,
+   18,
+   20,
+   21,
+   23,
+   25,
+   30,
+   42
+  ],
+  "takes": [
+   {
+    "take": "A",
+    "engine": "Puck",
+    "file": "samples/s-0017_BRAM_A_puck.mp3"
+   },
+   {
+    "take": "B",
+    "engine": "Sadachbia",
+    "file": "samples/s-0017_BRAM_B_sadachbia.mp3"
+   }
+  ],
+  "lines": [
+   {
+    "ch": 17,
+    "dir": "looking down at his brother, teasing",
+    "text": "\"He'll say twice. He'll say you pulled him out of a river.\""
+   },
+   {
+    "ch": 17,
+    "dir": "coming out from behind a wagon, cheerful",
+    "text": "\"You lost, or just looking?\""
+   },
+   {
+    "ch": 21,
+    "dir": "from the ground, breathless, elated",
+    "text": "\"Corin. Corin, did you see that. I'd have had it.\""
+   },
+   {
+    "ch": 23,
+    "dir": "",
+    "text": "\"You've never been in front of anything in your life. You were behind me.\""
+   },
+   {
+    "ch": 23,
+    "dir": "twin banter",
+    "text": "\"He shot it in the backside,\""
+   }
+  ],
+  "main": true,
+  "approved": {
+   "engine": "Puck",
+   "file": "samples/s-0017_BRAM_A_puck.mp3"
+  }
+ },
+ {
+  "id": "CORIN",
+  "req": "s-0066",
+  "who": "Corin Hessel, the other twin; knocked out his own tooth so they'd match",
+  "age": "",
+  "brief": "Same actor as BRAM (they're twins), with a faint whistle on his s's from the gap in his teeth, so a listener can tell which twin is lying. Inflates every story.",
+  "chapters": [
+   17,
+   18,
+   21,
+   23,
+   25,
+   30,
+   42
+  ],
+  "takes": [
+   {
+    "take": "A",
+    "engine": "Zubenelgenubi",
+    "file": "samples/s-0066_CORIN_A_zubenelgenubi.mp3"
+   },
+   {
+    "take": "B",
+    "engine": "Achird",
+    "file": "samples/s-0066_CORIN_B_achird.mp3"
+   }
+  ],
+  "lines": [
+   {
+    "ch": 17,
+    "dir": "from the ground, in pain, cheerful",
+    "text": "\"It was a river,\""
+   },
+   {
+    "ch": 18,
+    "dir": "teasing",
+    "text": "\"He's from a good family,\""
+   },
+   {
+    "ch": 21,
+    "dir": "outraged relief",
+    "text": "\"You'd have been eaten,\""
+   },
+   {
+    "ch": 23,
+    "dir": "triumphant",
+    "text": "\"You said he was a lord's son. You said look at his boots.\""
+   },
+   {
+    "ch": 23,
+    "dir": "scornful",
+    "text": "\"You did not, Hodge, you thought the lad was your cousin.\""
+   },
+   {
+    "ch": 23,
+    "dir": "",
+    "text": "\"I was behind you because you were in the way.\""
+   },
+   {
+    "ch": 25,
+    "dir": "bitter joke",
+    "text": "\"It's the Wethers with a dragon on the end,\""
+   },
+   {
+    "ch": 25,
+    "dir": "taking it",
+    "text": "\"And another says you're dead by noon.\""
+   }
+  ],
+  "main": true,
+  "approved": {
+   "engine": "Achird",
+   "file": "samples/s-0066_CORIN_B_achird.mp3"
+  }
+ },
+ {
+  "id": "ODO",
+  "req": "s-0019",
+  "who": "Brother Odo, the Iron Company's monk",
+  "age": "",
+  "brief": "Small round man, soft brown voice, apologetic and kind; a blessing in every sentence.",
+  "chapters": [
+   16,
+   17,
+   25,
+   30,
+   42
+  ],
+  "takes": [
+   {
+    "take": "A",
+    "engine": "Umbriel",
+    "file": "samples/s-0019_ODO_A_umbriel.mp3"
+   },
+   {
+    "take": "B",
+    "engine": "Achird",
+    "file": "samples/s-0019_ODO_B_achird.mp3"
+   }
+  ],
+  "lines": [
+   {
+    "ch": 16,
+    "dir": "soft, apologetic, a kind monk",
+    "text": "\"The Iron Company, Sister. We're camped at Fallow Mill, two hours up the beck. We've three men burned and one bitten, and the captain won't send them down here.\""
+   },
+   {
+    "ch": 16,
+    "dir": "soft, apologetic, a kind monk",
+    "text": "\"He says you'd keep them.\""
+   },
+   {
+    "ch": 25,
+    "dir": "his hand on her head, gentle",
+    "text": "\"The Dawn keep you, child,\""
+   }
+  ],
+  "main": true,
+  "approved": {
+   "engine": "Umbriel",
+   "file": "samples/s-0019_ODO_A_umbriel.mp3"
+  }
+ },
+ {
+  "id": "ISOLDE",
+  "req": "s-0020",
+  "who": "Lady Isolde Ashgrove, Wren's mother",
+  "age": "",
+  "brief": "Adult woman, cultured and controlled; very quiet and very steady when she is most afraid. Cool on the surface; the love only shows in what she does. Says little.",
+  "chapters": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   8,
+   9,
+   10,
+   12,
+   15,
+   28,
+   30,
+   31,
+   32,
+   38,
+   39
+  ],
+  "takes": [
+   {
+    "take": "A",
+    "engine": "Despina",
+    "file": "samples/s-0020_ISOLDE_A_despina.mp3"
+   },
+   {
+    "take": "B",
+    "engine": "Vindemiatrix",
+    "file": "samples/s-0020_ISOLDE_B_vindemiatrix.mp3"
+   }
+  ],
+  "lines": [
+   {
+    "ch": 4,
+    "dir": "at last, eyes narrowed, lifting her chin",
+    "text": "\"A proper one. Mistress Hollin will teach you, the way she taught Maribel. Deportment, dancing, letters, needlework, scripture, the forms of address for every house in the kingdom. When Mistress Hollin tells me you are a lady, then we shall speak about a sword master.\""
+   },
+   {
+    "ch": 9,
+    "dir": "not looking at Wren",
+    "text": "\"Daughters show them every year. Lady Avery's girl took a ribbon for them last summer.\""
+   },
+   {
+    "ch": 15,
+    "dir": "quite evenly, the feeling breaking through underneath; her name for once",
+    "text": "\"I have nearly lost you twice, Wren. Twice in half a year. I won't have you a day's ride off among the dying and wait for a third.\""
+   }
+  ],
+  "main": true,
+  "approved": {
+   "engine": "Despina",
+   "file": "samples/s-0020_ISOLDE_A_despina.mp3"
+  }
+ },
+ {
+  "id": "EDRIC",
+  "req": "s-0065",
+  "who": "Lord Edric Ashgrove, Wren's father, a baron going under",
+  "age": "",
+  "brief": "Adult man, tired, flat and even; talks about people like accounts. Not cruel, worn out. Gives orders in a crisis \"one line at a time\".",
+  "chapters": [
+   3,
+   4,
+   5,
+   6,
+   8,
+   9,
+   10,
+   12,
+   13,
+   15,
+   28,
+   31,
+   32,
+   38,
+   39
+  ],
+  "takes": [
+   {
+    "take": "A",
+    "engine": "Umbriel",
+    "file": "samples/s-0065_EDRIC_A_umbriel.mp3"
+   },
+   {
+    "take": "B",
+    "engine": "Enceladus",
+    "file": "samples/s-0065_EDRIC_B_enceladus.mp3"
+   }
+  ],
+  "lines": [
+   {
+    "ch": 4,
+    "dir": "tired, adding it up; a pause before the last line",
+    "text": "\"The midwife was certain, Isolde. You heard her. After Wren, nothing. No more children. No son. The entail goes to my brother's boy, and our girls go to whoever will take them.\""
+   },
+   {
+    "ch": 6,
+    "dir": "choosing not to know",
+    "text": "\"I'm not a fool. And I'm not a rich man, either, and I'll not ask a man who was promised a lordship three times where his six silver goes.\""
+   },
+   {
+    "ch": 8,
+    "dir": "brisk, closing it",
+    "text": "\"So will half the kingdom.\""
+   },
+   {
+    "ch": 12,
+    "dir": "at last; careful",
+    "text": "\"The first drakes you brought me, not one of them had a heart in it. And then, after I'd spoken to you, they did.\""
+   }
+  ],
+  "main": true,
+  "approved": {
+   "engine": "Enceladus",
+   "file": "samples/s-0065_EDRIC_B_enceladus.mp3"
+  }
+ },
+ {
+  "id": "QUILL",
+  "req": "s-0022",
+  "who": "Quill, the pawnbroker of Wendle",
+  "age": "",
+  "brief": "Middle-aged man, quick and sly, a sharp barking laugh like a fox; calls her \"little miss\". Cheats her a little every time, fondly. \"You've got the face on.\"",
+  "chapters": [
+   6,
+   7,
+   10,
+   11,
+   12,
+   19,
+   27,
+   33
+  ],
+  "takes": [
+   {
+    "take": "A",
+    "engine": "Sadachbia",
+    "file": "samples/s-0022_QUILL_A_sadachbia.mp3"
+   },
+   {
+    "take": "B",
+    "engine": "Fenrir",
+    "file": "samples/s-0022_QUILL_B_fenrir.mp3"
+   }
+  ],
+  "lines": [
+   {
+    "ch": 10,
+    "dir": "slow, grief under it, moving the pen",
+    "text": "\"Three of mine. A girl from the bridge in the autumn. A lad who ran for the carters, at midwinter. Children go, little miss. They run off with a fair, they fall in the river, they find somebody kinder. I've lost them before.\""
+   },
+   {
+    "ch": 12,
+    "dir": "not looking up, businesslike, then fierce",
+    "text": "\"There's a carter I'd trust with my own mother, and he goes up the ridge road every week in the spring. He'll take them to their own doors, and he'll tell every headwoman on the ridges who the kind man in grey was selling to.\""
+   }
+  ],
+  "main": true,
+  "approved": {
+   "engine": "Sadachbia",
+   "file": "samples/s-0022_QUILL_A_sadachbia.mp3"
+  }
+ },
+ {
+  "id": "HILD",
+  "req": "s-0023",
+  "who": "Mother Hild, abbess of the Dawn Sisters' hospice at Brindle; sells Church stock out the back door",
+  "age": "",
+  "brief": "Big older woman with a soft voice you have to lean in to hear. Kind on the surface; the eyes don't join in. Adds everything up. Amused once she's been caught and has struck a bargain.",
+  "chapters": [
+   16,
+   20,
+   22,
+   24,
+   27,
+   30,
+   31,
+   34,
+   38
+  ],
+  "takes": [
+   {
+    "take": "A",
+    "engine": "Gacrux",
+    "file": "samples/s-0023_HILD_A_gacrux.mp3"
+   },
+   {
+    "take": "B",
+    "engine": "Sulafat",
+    "file": "samples/s-0023_HILD_B_sulafat.mp3"
+   }
+  ],
+  "lines": [
+   {
+    "ch": 16,
+    "dir": "knowing, fond pity",
+    "text": "\"Or a knight's squire. They're always squires. Some boy with a moustache who came through the Hall of the Dawn in Solmere and danced with you twice.\""
+   },
+   {
+    "ch": 24,
+    "dir": "sideways, knowing",
+    "text": "\"I'd not keep the other one waiting too long, child. Whoever he is. That kind of thing doesn't keep, once you're married.\""
+   },
+   {
+    "ch": 27,
+    "dir": "never raising her voice; the trap laid out kindly",
+    "text": "\"Write to the Luminant, if you like. He'll send a man to count the shelves. And the man will ask to see the rolls, and the rolls will say where you were, and then he'll ask the Sisters whether that's true.\""
+   }
+  ],
+  "main": true,
+  "approved": {
+   "engine": "Gacrux",
+   "file": "samples/s-0023_HILD_A_gacrux.mp3"
+  }
+ },
+ {
+  "id": "AGNET",
+  "req": "s-0067",
+  "who": "Sister Agnet, a tall grey nursing sister",
+  "age": "",
+  "brief": "Older woman, dry and brusque, sees everything; \"Hm.\" is her whole answer to most things.",
+  "chapters": [
+   16,
+   20,
+   24,
+   27
+  ],
+  "takes": [
+   {
+    "take": "A",
+    "engine": "Pulcherrima",
+    "file": "samples/s-0067_AGNET_A_pulcherrima.mp3"
+   },
+   {
+    "take": "B",
+    "engine": "Despina",
+    "file": "samples/s-0067_AGNET_B_despina.mp3"
+   }
+  ],
+  "lines": [
+   {
+    "ch": 16,
+    "dir": "dry, suspicious",
+    "text": "\"Where did a baron's girl learn to tie that?\""
+   },
+   {
+    "ch": 16,
+    "dir": "brooking no argument",
+    "text": "\"Morning and night. Till the cup's gone.\""
+   },
+   {
+    "ch": 16,
+    "dir": "handing over the syrup, bland",
+    "text": "\"For the lung fever,\""
+   },
+   {
+    "ch": 27,
+    "dir": "not looking up; bitter under the dryness",
+    "text": "\"There were two jars after Scarrow. Mother gave them to the knights.\""
+   }
+  ],
+  "main": true,
+  "approved": {
+   "engine": "Despina",
+   "file": "samples/s-0067_AGNET_B_despina.mp3"
+  }
+ },
+ {
+  "id": "HALDEN_YOUNG",
+  "req": "s-0025",
+  "who": "Sir Halden Brask in the new life, from 18 (ch 8) into his early 20s (arc 2)",
+  "age": "",
+  "brief": "The same actor as HALDEN, younger and lighter: laughing, golden, newly knighted; nothing he has done yet. Later a champion of the realm, the polish setting in.",
+  "chapters": [
+   8,
+   9,
+   24,
+   27,
+   30
+  ],
+  "takes": [
+   {
+    "take": "A",
+    "engine": "Sadachbia",
+    "file": "samples/s-0025_HALDEN_YOUNG_A_sadachbia.mp3"
+   },
+   {
+    "take": "B",
+    "engine": "Algieba",
+    "file": "samples/s-0025_HALDEN_YOUNG_B_algieba.mp3"
+   }
+  ],
+  "lines": [
+   {
+    "ch": 9,
+    "dir": "charming, magnanimous",
+    "text": "\"People would say I'd married for it. Let them say I married the champion of the forms.\""
+   },
+   {
+    "ch": 24,
+    "dir": "pleased with himself; laughing, stopping himself",
+    "text": "\"They'll be glad of it. Men like that live for a chance like this. And then, when it's done, I'll come for you, and the King has as good as said—\""
+   },
+   {
+    "ch": 24,
+    "dir": "confiding",
+    "text": "\"The thing the soldiers call the Drover. You'll have heard of it, even here.\""
+   },
+   {
+    "ch": 24,
+    "dir": "relish, then kindly reassurance",
+    "text": "\"It'll be my plan that takes it. I've thought about it a great deal.\""
+   },
+   {
+    "ch": 24,
+    "dir": "early 20s, champion of the realm: gracious, charming",
+    "text": "\"Forgive me, I've brought half the army into your yard. They'll behave.\""
+   }
+  ],
+  "main": true,
+  "approved": {
+   "engine": "Algieba",
+   "file": "samples/s-0025_HALDEN_YOUNG_B_algieba.mp3"
+  }
+ },
+ {
+  "id": "HALDEN",
+  "req": "s-0026",
+  "who": "Ser Halden, Cassian's shield-brother, later Lord Commander of the Dawn Guard",
+  "age": "about 33 (ch 1-2); mid-30s in arc 2",
+  "brief": "Adult man, a handsome golden tenor-baritone; easy charm, born for crowds. Warm and brotherly in ch 2, which is what makes the betrayal hurt; reasonable and low when he explains it.",
+  "chapters": [
+   2
+  ],
+  "takes": [
+   {
+    "take": "A",
+    "engine": "Sadachbia",
+    "file": "samples/s-0026_HALDEN_A_sadachbia.mp3"
+   },
+   {
+    "take": "B",
+    "engine": "Algieba",
+    "file": "samples/s-0026_HALDEN_B_algieba.mp3"
+   }
+  ],
+  "lines": [
+   {
+    "ch": 2,
+    "dir": "low, reasonable, almost gentle",
+    "text": "\"You'd never do it. I know that. But he can't know it. A king can't sleep next to a dragon, Cass. Not even a tame one.\""
+   },
+   {
+    "ch": 2,
+    "dir": "laughing, warm, brotherly",
+    "text": "\"Tonight you drink. The King himself is pouring. Tomorrow you can be tired for the rest of your life.\""
+   },
+   {
+    "ch": 2,
+    "dir": "quiet, an apology he means a little",
+    "text": "\"I'm sorry, Cass. I argued against it. I want you to know that.\""
+   },
+   {
+    "ch": 2,
+    "dir": "composed",
+    "text": "\"I'm the Lord Commander of the Dawn Guard as of this morning.\""
+   },
+   {
+    "ch": 2,
+    "dir": "calling up, cheerful, easy charm",
+    "text": "\"You killed a dragon. Try to look like it.\""
+   },
+   {
+    "ch": 2,
+    "dir": "a flicker, then smooth",
+    "text": "\"Someone had to survive to tell the story.\""
+   }
+  ],
+  "main": true,
+  "approved": {
+   "engine": "Algieba",
+   "file": "samples/s-0026_HALDEN_B_algieba.mp3"
+  }
+ },
+ {
+  "id": "MARTA_FENN",
+  "req": "s-0027",
+  "who": "Widow Marta Fenn, Rook's foster mother at the hill farm",
+  "age": "",
+  "brief": "Broad, practical farm woman, gruff warmth; calls Rook \"love\".",
+  "chapters": [
+   12,
+   19,
+   21,
+   29,
+   35,
+   41
+  ],
+  "takes": [
+   {
+    "take": "A",
+    "engine": "Gacrux",
+    "file": "samples/s-0027_MARTA_FENN_A_gacrux.mp3"
+   },
+   {
+    "take": "B",
+    "engine": "Callirrhoe",
+    "file": "samples/s-0027_MARTA_FENN_B_callirrhoe.mp3"
+   }
+  ],
+  "lines": [
+   {
+    "ch": 19,
+    "dir": "plain, not unkind",
+    "text": "\"I'm saying it so you know.\""
+   },
+   {
+    "ch": 29,
+    "dir": "firm, plain, protective",
+    "text": "\"I've lived on this hill all my life. I know what they say on the ridges about pale-eyed children and the Church. I know why a soldier pays me every quarter to keep one.\""
+   },
+   {
+    "ch": 29,
+    "dir": "not looking at her",
+    "text": "\"I told him my niece was staying for the winter and she was five, and she'd be going home to my sister's in the hills before the spring.\""
+   },
+   {
+    "ch": 29,
+    "dir": "throwing grain to the hens, offhand",
+    "text": "\"Before the thaw. With the register. Going round all the farms on the lane, asking after children of six for the Kindling.\""
+   }
+  ],
+  "main": true,
+  "approved": {
+   "engine": "Gacrux",
+   "file": "samples/s-0027_MARTA_FENN_A_gacrux.mp3"
+  }
+ },
+ {
+  "id": "BRENNA",
+  "req": "s-0028",
+  "who": "Brenna Vale, Cassian's younger sister, the smith at Tollard (19 in ch 20)",
+  "age": "",
+  "brief": "Young working woman, strong and brisk; a short laugh through the nose that Cassian would know. Businesslike, proud of her work, private about her heart.",
+  "chapters": [
+   20
+  ],
+  "takes": [
+   {
+    "take": "A",
+    "engine": "Pulcherrima",
+    "file": "samples/s-0028_BRENNA_A_pulcherrima.mp3"
+   },
+   {
+    "take": "B",
+    "engine": "Callirrhoe",
+    "file": "samples/s-0028_BRENNA_B_callirrhoe.mp3"
+   }
+  ],
+  "lines": [
+   {
+    "ch": 20,
+    "dir": "amused, a short laugh through the nose; then business",
+    "text": "\"All right. A plain longsword. It'll be a month. I've the company's pikes first. A silver down and the rest when it's done.\""
+   },
+   {
+    "ch": 20,
+    "dir": "amused, a short laugh through the nose; then business",
+    "text": "\"Like Da. When he's telling a lord what he wants before the lord knows he wants it.\""
+   },
+   {
+    "ch": 20,
+    "dir": "snorting, pretending not to care",
+    "text": "\"Somebody's sweet on me and too shy to say. Or mad. Mam thinks it's the toll-keeper's boy.\""
+   },
+   {
+    "ch": 20,
+    "dir": "proud",
+    "text": "\"Da used to put it on everything. He lets me put it on mine now.\""
+   },
+   {
+    "ch": 20,
+    "dir": "pleased, brisk",
+    "text": "\"You'll want a name for it. Soldiers always want a name.\""
+   },
+   {
+    "ch": 20,
+    "dir": "dry",
+    "text": "\"There's a hundred sorts of plain.\""
+   }
+  ],
+  "main": true,
+  "approved": {
+   "engine": "Callirrhoe",
+   "file": "samples/s-0028_BRENNA_B_callirrhoe.mp3"
+  }
+ },
+ {
+  "id": "CRANE",
+  "req": "s-0029",
+  "who": "High Luminant Crane of the Church of the Dawn (old life)",
+  "age": "",
+  "brief": "Older man, a preacher's resonant voice that works a crowd: velvet and soft, then rising and whipping. Pious and dangerous.",
+  "chapters": [
+   2
+  ],
+  "takes": [
+   {
+    "take": "A",
+    "engine": "Sadaltager",
+    "file": "samples/s-0029_CRANE_A_sadaltager.mp3"
+   },
+   {
+    "take": "B",
+    "engine": "Algieba",
+    "file": "samples/s-0029_CRANE_B_algieba.mp3"
+   }
+  ],
+  "lines": [
+   {
+    "ch": 2,
+    "dir": "triumphant",
+    "text": "\"Found unburnt in the ashes of Lessing, where every other soul perished in the beast's fire! Raised by the tainted one! Taught his ways!\""
+   },
+   {
+    "ch": 2,
+    "dir": "triumphant",
+    "text": "\"We cleanse them both, so that nothing of the beast survives!\""
+   },
+   {
+    "ch": 2,
+    "dir": "a preacher's rising cadence, then a dangerous pause",
+    "text": "\"We should have asked who else was answering his prayers.\""
+   }
+  ],
+  "main": true,
+  "approved": {
+   "engine": "Sadaltager",
+   "file": "samples/s-0029_CRANE_A_sadaltager.mp3"
+  }
+ },
+ {
+  "id": "CRANE_YOUNG",
+  "req": "s-0030",
+  "who": "The young acolyte at Wren's Kindling (ch 3) and the Church examiner at the Trials (ch 9). He is young Crane; never named on the page.",
+  "age": "",
+  "brief": "Young man, early 20s: the SAME voice as CRANE, younger and lighter, so an attentive listener can hear who he'll become. Kind, gentle, rehearsed; the smile never leaves the voice.",
+  "chapters": [
+   3,
+   9
+  ],
+  "takes": [
+   {
+    "take": "A",
+    "engine": "Sadaltager",
+    "file": "samples/s-0030_CRANE_YOUNG_A_sadaltager.mp3"
+   },
+   {
+    "take": "B",
+    "engine": "Algieba",
+    "file": "samples/s-0030_CRANE_YOUNG_B_algieba.mp3"
+   }
+  ],
+  "lines": [
+   {
+    "ch": 3,
+    "dir": "gentle; the smile stays where it is",
+    "text": "\"That's... perfectly common, my lady. Many fine ladies are Ninth Grade.\""
+   },
+   {
+    "ch": 3,
+    "dir": "young, kind, rehearsed",
+    "text": "\"Hold it in both hands, my lady,\""
+   },
+   {
+    "ch": 9,
+    "dir": "the examiner; pleasant, smiling",
+    "text": "\"Hold it in both hands. Breathe.\""
+   }
+  ],
+  "main": true,
+  "approved": {
+   "engine": "Sadaltager",
+   "file": "samples/s-0030_CRANE_YOUNG_A_sadaltager.mp3"
+  }
+ },
+ {
+  "id": "MERROW",
+  "req": "s-0031",
+  "who": "Duke Merrow, 50, silver-haired, runs a \"refugee charity\" that trades in children",
+  "age": "",
+  "brief": "Older man, soft-spoken, warm and gracious, genuinely kind-sounding; that is the horror. Never let the menace show.",
+  "chapters": [
+   9,
+   10,
+   11
+  ],
+  "takes": [
+   {
+    "take": "A",
+    "engine": "Algieba",
+    "file": "samples/s-0031_MERROW_A_algieba.mp3"
+   },
+   {
+    "take": "B",
+    "engine": "Achird",
+    "file": "samples/s-0031_MERROW_B_achird.mp3"
+   }
+  ],
+  "lines": [
+   {
+    "ch": 9,
+    "dir": "soft-spoken, kindly",
+    "text": "\"You must come and see them one day, Lady Wren,\""
+   },
+   {
+    "ch": 10,
+    "dir": "at the carriage door, playful",
+    "text": "\"And after the wedding, you must all come out to Sallow Cross and see them,\""
+   },
+   {
+    "ch": 10,
+    "dir": "self-deprecating charm",
+    "text": "\"He keeps my house, and my Refuge, and me. I'm only the purse.\""
+   },
+   {
+    "ch": 10,
+    "dir": "warm, gracious",
+    "text": "\"The champion of the forms,\""
+   },
+   {
+    "ch": 11,
+    "dir": "softly, as if not to wake them; a salesman's warmth",
+    "text": "\"Strong. Healthy. Nobody will come asking after any of them, I promise you that. My steward's very careful.\""
+   },
+   {
+    "ch": 11,
+    "dir": "tender pity, then pricing her in the same breath",
+    "text": "\"She's older than the others, but the face will mend. Ten gold. For this one, ten.\""
+   },
+   {
+    "ch": 11,
+    "dir": "very gently, the way you'd talk to a frightened child; cut off",
+    "text": "\"Let us be sensible. Think of your sister. Think of your father's roof.\""
+   }
+  ],
+  "main": true,
+  "approved": {
+   "engine": "Achird",
+   "file": "samples/s-0031_MERROW_B_achird.mp3"
+  }
+ },
+ {
+  "id": "HOB",
+  "req": "s-0032",
+  "who": "Hob, the Ashgrove stable lad (21 in ch 6), drake-burned; Wren's first informant",
+  "age": "",
+  "brief": "Young working man, slow, wary, loyal; country voice.",
+  "chapters": [
+   6,
+   12,
+   15,
+   16,
+   28,
+   31,
+   34,
+   36,
+   37
+  ],
+  "takes": [
+   {
+    "take": "A",
+    "engine": "Zubenelgenubi",
+    "file": "samples/s-0032_HOB_A_zubenelgenubi.mp3"
+   },
+   {
+    "take": "B",
+    "engine": "Umbriel",
+    "file": "samples/s-0032_HOB_B_umbriel.mp3"
+   }
+  ],
+  "lines": [
+   {
+    "ch": 6,
+    "dir": "21, staring, wary",
+    "text": "\"For what, my lady?\""
+   },
+   {
+    "ch": 12,
+    "dir": "not looking at her, playing dumb",
+    "text": "\"They're saying in Wendle it's a ghost, my lady. The ghost of the east road.\""
+   },
+   {
+    "ch": 16,
+    "dir": "climbing up, giving up on what he meant to say",
+    "text": "\"I'll tell them you're settled,\""
+   },
+   {
+    "ch": 28,
+    "dir": "clicking his tongue at the horse; plain",
+    "text": "\"It's like sitting next to a stove.\""
+   },
+   {
+    "ch": 28,
+    "dir": "halfway home, unexpectedly",
+    "text": "\"You've changed, my lady.\""
+   }
+  ],
+  "main": true,
+  "approved": {
+   "engine": "Zubenelgenubi",
+   "file": "samples/s-0032_HOB_A_zubenelgenubi.mp3"
+  }
+ },
+ {
+  "id": "KING_OSRIC",
+  "req": "s-0033",
+  "who": "King Osric the Third",
+  "age": "",
+  "brief": "Old man, thin; dry and soft but carries perfectly in a great hall. Watchful.",
+  "chapters": [
+   2,
+   9
+  ],
+  "takes": [
+   {
+    "take": "A",
+    "engine": "Rasalgethi",
+    "file": "samples/s-0033_KING_OSRIC_A_rasalgethi.mp3"
+   },
+   {
+    "take": "B",
+    "engine": "Sadaltager",
+    "file": "samples/s-0033_KING_OSRIC_B_sadaltager.mp3"
+   }
+  ],
+  "lines": [
+   {
+    "ch": 9,
+    "dir": "younger in this life; dry amusement",
+    "text": "\"The Dawn has a sense of humour.\""
+   },
+   {
+    "ch": 9,
+    "dir": "younger in this life; dry amusement",
+    "text": "\"A Ninth Grade champion,\""
+   }
+  ],
+  "main": true,
+  "approved": {
+   "engine": "Rasalgethi",
+   "file": "samples/s-0033_KING_OSRIC_A_rasalgethi.mp3"
+  }
+ },
+ {
+  "id": "RODERIC",
+  "req": "s-0069",
+  "who": "Cousin Roderic Ashgrove, heir to the entail",
+  "age": "",
+  "brief": "Young man (16 in ch 4, older later); pleasant, practised kindness, entitled underneath.",
+  "chapters": [
+   4,
+   5,
+   9
+  ],
+  "takes": [
+   {
+    "take": "A",
+    "engine": "Sadachbia",
+    "file": "samples/s-0069_RODERIC_A_sadachbia.mp3"
+   },
+   {
+    "take": "B",
+    "engine": "Iapetus",
+    "file": "samples/s-0069_RODERIC_B_iapetus.mp3"
+   }
+  ],
+  "lines": [
+   {
+    "ch": 4,
+    "dir": "kindly, explaining the weather to a child",
+    "text": "\"You know all this will be mine one day? The house, the land, the name. Your father hasn't any sons.\""
+   },
+   {
+    "ch": 4,
+    "dir": "16, pleasant, practised kindness",
+    "text": "\"You're the little one,\""
+   },
+   {
+    "ch": 5,
+    "dir": "breezy, touching his moustache",
+    "text": "\"It's an animal, uncle. A big lizard. How hard can it be?\""
+   },
+   {
+    "ch": 5,
+    "dir": "insisting, shaken",
+    "text": "\"I'm sure I wounded it. It'll die in a day or two.\""
+   },
+   {
+    "ch": 5,
+    "dir": "18, smug, laughing so everyone knows it's a joke",
+    "text": "\"Ditchend's not your woods, uncle,\""
+   },
+   {
+    "ch": 9,
+    "dir": "wine-warm, cruel as a joke",
+    "text": "\"Most men would have put the wife aside and got one the usual way, years ago. Uncle Edric's sentimental.\""
+   }
+  ],
+  "main": false,
+  "approved": {
+   "engine": "Sadachbia",
+   "file": "samples/s-0069_RODERIC_A_sadachbia.mp3"
+  }
+ },
+ {
+  "id": "NURSE",
+  "req": "s-0035",
+  "who": "The Ashgrove nursery nurse",
+  "age": "",
+  "brief": "Middle-aged country woman, brisk, dismissive, fond.",
+  "chapters": [
+   3
+  ],
+  "takes": [
+   {
+    "take": "A",
+    "engine": "Callirrhoe",
+    "file": "samples/s-0035_NURSE_A_callirrhoe.mp3"
+   },
+   {
+    "take": "B",
+    "engine": "Gacrux",
+    "file": "samples/s-0035_NURSE_B_gacrux.mp3"
+   }
+  ],
+  "lines": [
+   {
+    "ch": 3,
+    "dir": "dismissive",
+    "text": "\"Babies look at everything,\""
+   }
+  ],
+  "main": false,
+  "approved": {
+   "engine": "Gacrux",
+   "file": "samples/s-0035_NURSE_B_gacrux.mp3"
+  }
+ },
+ {
+  "id": "HOLLIN",
+  "req": "s-0036",
+  "who": "Mistress Agathe Hollin, governess, 60",
+  "age": "",
+  "brief": "Old woman, upright as a pike; crisp, dry, exasperated, grudgingly impressed.",
+  "chapters": [
+   4,
+   34
+  ],
+  "takes": [
+   {
+    "take": "A",
+    "engine": "Gacrux",
+    "file": "samples/s-0036_HOLLIN_A_gacrux.mp3"
+   },
+   {
+    "take": "B",
+    "engine": "Despina",
+    "file": "samples/s-0036_HOLLIN_B_despina.mp3"
+   }
+  ],
+  "lines": [
+   {
+    "ch": 4,
+    "dir": "dry, exasperated, grudging",
+    "text": "\"Heaven knows how. I have never seen a child work so hard at anything she so obviously despised.\""
+   },
+   {
+    "ch": 4,
+    "dir": "dry, exasperated, grudging",
+    "text": "\"She is a lady, my lady,\""
+   }
+  ],
+  "main": false,
+  "approved": {
+   "engine": "Gacrux",
+   "file": "samples/s-0036_HOLLIN_A_gacrux.mp3"
+  }
+ },
+ {
+  "id": "MIDWIFE",
+  "req": "s-0037",
+  "who": "The midwife at Wren's birth",
+  "age": "",
+  "brief": "Middle-aged woman, warm, capable; urgent and low over a still baby.",
+  "chapters": [
+   2
+  ],
+  "takes": [
+   {
+    "take": "A",
+    "engine": "Sulafat",
+    "file": "samples/s-0037_MIDWIFE_A_sulafat.mp3"
+   },
+   {
+    "take": "B",
+    "engine": "Callirrhoe",
+    "file": "samples/s-0037_MIDWIFE_B_callirrhoe.mp3"
+   }
+  ],
+  "lines": [
+   {
+    "ch": 2,
+    "dir": "close, smiling",
+    "text": "\"It's a girl, my lady. A healthy little girl.\""
+   }
+  ],
+  "main": false,
+  "approved": {
+   "engine": "Callirrhoe",
+   "file": "samples/s-0037_MIDWIFE_B_callirrhoe.mp3"
+  }
+ },
+ {
+  "id": "HUNTER",
+  "req": "s-0038",
+  "who": "The senior drake-hunter from town",
+  "age": "",
+  "brief": "Middle-aged working man, aggrieved, counts in silver.",
+  "chapters": [
+   5
+  ],
+  "takes": [
+   {
+    "take": "A",
+    "engine": "Orus",
+    "file": "samples/s-0038_HUNTER_A_orus.mp3"
+   },
+   {
+    "take": "B",
+    "engine": "Fenrir",
+    "file": "samples/s-0038_HUNTER_B_fenrir.mp3"
+   }
+  ],
+  "lines": [
+   {
+    "ch": 5,
+    "dir": "aggrieved, hat in hands",
+    "text": "\"That's six silver of heart, my lord, from the Church buyer in town. Clean cut out, it was. Somebody knew what they were doing.\""
+   }
+  ],
+  "main": false,
+  "approved": {
+   "engine": "Orus",
+   "file": "samples/s-0038_HUNTER_A_orus.mp3"
+  }
+ },
+ {
+  "id": "HEADWOMAN",
+  "req": "s-0039",
+  "who": "The headwoman of Lantern Hill, borderfolk",
+  "age": "",
+  "brief": "Older woman, accented borderfolk speech, guarded; her face closes like a door.",
+  "chapters": [
+   7
+  ],
+  "takes": [
+   {
+    "take": "A",
+    "engine": "Gacrux",
+    "file": "samples/s-0039_HEADWOMAN_A_gacrux.mp3"
+   },
+   {
+    "take": "B",
+    "engine": "Kore",
+    "file": "samples/s-0039_HEADWOMAN_B_kore.mp3"
+   }
+  ],
+  "lines": [
+   {
+    "ch": 7,
+    "dir": "a door closing",
+    "text": "\"There are no babies like that here,\""
+   }
+  ],
+  "main": false,
+  "approved": {
+   "engine": "Kore",
+   "file": "samples/s-0039_HEADWOMAN_B_kore.mp3"
+  }
+ },
+ {
+  "id": "LANTERN_WOMAN",
+  "req": "s-0040",
+  "who": "The woman at the last house in Lantern Hill",
+  "age": "",
+  "brief": "Adult woman, borderfolk, a polite smile without much in it; quiet sadness.",
+  "chapters": [
+   7
+  ],
+  "takes": [
+   {
+    "take": "A",
+    "engine": "Vindemiatrix",
+    "file": "samples/s-0040_LANTERN_WOMAN_A_vindemiatrix.mp3"
+   },
+   {
+    "take": "B",
+    "engine": "Achernar",
+    "file": "samples/s-0040_LANTERN_WOMAN_B_achernar.mp3"
+   }
+  ],
+  "lines": [
+   {
+    "ch": 7,
+    "dir": "smiling without much in it",
+    "text": "\"The Dawn never sent us one. We'd have liked a daughter.\""
+   }
+  ],
+  "main": false,
+  "approved": {
+   "engine": "Vindemiatrix",
+   "file": "samples/s-0040_LANTERN_WOMAN_A_vindemiatrix.mp3"
+  }
+ },
+ {
+  "id": "CHARITY_WOMAN",
+  "req": "s-0041",
+  "who": "A woman from Duke Merrow's charity, loading orphans",
+  "age": "",
+  "brief": "Cheerful, brisk, kindly-sounding; unsettling for it.",
+  "chapters": [
+   8
+  ],
+  "takes": [
+   {
+    "take": "A",
+    "engine": "Laomedeia",
+    "file": "samples/s-0041_CHARITY_WOMAN_A_laomedeia.mp3"
+   },
+   {
+    "take": "B",
+    "engine": "Autonoe",
+    "file": "samples/s-0041_CHARITY_WOMAN_B_autonoe.mp3"
+   }
+  ],
+  "lines": [
+   {
+    "ch": 8,
+    "dir": "cheerful",
+    "text": "\"Four, my lady,\""
+   }
+  ],
+  "main": false,
+  "approved": {
+   "engine": "Laomedeia",
+   "file": "samples/s-0041_CHARITY_WOMAN_A_laomedeia.mp3"
+  }
+ },
+ {
+  "id": "HOLM",
+  "req": "s-0042",
+  "who": "Sir Holm, a judge at the King's Trials",
+  "age": "",
+  "brief": "Older knight, dry and fair, curious.",
+  "chapters": [
+   9
+  ],
+  "takes": [
+   {
+    "take": "A",
+    "engine": "Iapetus",
+    "file": "samples/s-0042_HOLM_A_iapetus.mp3"
+   },
+   {
+    "take": "B",
+    "engine": "Charon",
+    "file": "samples/s-0042_HOLM_B_charon.mp3"
+   }
+  ],
+  "lines": [
+   {
+    "ch": 9,
+    "dir": "a judge, a knight; dry, curious",
+    "text": "\"Nobody told me you did anything else.\""
+   },
+   {
+    "ch": 9,
+    "dir": "a judge, a knight; dry, curious",
+    "text": "\"I'd heard you ride,\""
+   }
+  ],
+  "main": false,
+  "approved": {
+   "engine": "Charon",
+   "file": "samples/s-0042_HOLM_B_charon.mp3"
+  }
+ },
+ {
+  "id": "HERALD",
+  "req": "s-0043",
+  "who": "A royal herald",
+  "age": "",
+  "brief": "Formal, ringing, practised proclamation.",
+  "chapters": [
+   9,
+   27
+  ],
+  "takes": [
+   {
+    "take": "A",
+    "engine": "Alnilam",
+    "file": "samples/s-0043_HERALD_A_alnilam.mp3"
+   },
+   {
+    "take": "B",
+    "engine": "Orus",
+    "file": "samples/s-0043_HERALD_B_orus.mp3"
+   }
+  ],
+  "lines": [
+   {
+    "ch": 9,
+    "dir": "formal proclamation to a hall",
+    "text": "\"Master of the champion of the forms: Sir Tobin Rusk, knight, of the household of Ashgrove.\""
+   }
+  ],
+  "main": false,
+  "approved": {
+   "engine": "Orus",
+   "file": "samples/s-0043_HERALD_B_orus.mp3"
+  }
+ },
+ {
+  "id": "FANE",
+  "req": "s-0044",
+  "who": "Master Fane, the Duke's man (steward of his house and his Refuge)",
+  "age": "",
+  "brief": "Thin, dry, precise; a clerk's voice that sizes you up.",
+  "chapters": [
+   11
+  ],
+  "takes": [
+   {
+    "take": "A",
+    "engine": "Iapetus",
+    "file": "samples/s-0044_FANE_A_iapetus.mp3"
+   },
+   {
+    "take": "B",
+    "engine": "Schedar",
+    "file": "samples/s-0044_FANE_B_schedar.mp3"
+   }
+  ],
+  "lines": [
+   {
+    "ch": 11,
+    "dir": "reading the ledger",
+    "text": "\"Wendle. A girl. Twelve, perhaps.\""
+   },
+   {
+    "ch": 11,
+    "dir": "reading the ledger",
+    "text": "\"This one came tonight,\""
+   }
+  ],
+  "main": false,
+  "approved": {
+   "engine": "Iapetus",
+   "file": "samples/s-0044_FANE_A_iapetus.mp3"
+  }
+ },
+ {
+  "id": "TANNER_ELDER",
+  "req": "s-0045",
+  "who": "The elder of the two Tanner's Row brothers",
+  "age": "",
+  "brief": "Rough town man, mocking.",
+  "chapters": [
+   10
+  ],
+  "takes": [
+   {
+    "take": "A",
+    "engine": "Orus",
+    "file": "samples/s-0045_TANNER_ELDER_A_orus.mp3"
+   },
+   {
+    "take": "B",
+    "engine": "Algenib",
+    "file": "samples/s-0045_TANNER_ELDER_B_algenib.mp3"
+   }
+  ],
+  "lines": [
+   {
+    "ch": 10,
+    "dir": "pleased, mocking",
+    "text": "\"Look what's come home.\""
+   }
+  ],
+  "main": false,
+  "approved": {
+   "engine": "Algenib",
+   "file": "samples/s-0045_TANNER_ELDER_B_algenib.mp3"
+  }
+ },
+ {
+  "id": "TANNER_YOUNGER",
+  "req": "s-0070",
+  "who": "The younger Tanner's Row brother",
+  "age": "",
+  "brief": "Rough town man, oily false kindness.",
+  "chapters": [
+   10
+  ],
+  "takes": [
+   {
+    "take": "A",
+    "engine": "Algieba",
+    "file": "samples/s-0070_TANNER_YOUNGER_A_algieba.mp3"
+   },
+   {
+    "take": "B",
+    "engine": "Umbriel",
+    "file": "samples/s-0070_TANNER_YOUNGER_B_umbriel.mp3"
+   }
+  ],
+  "lines": [
+   {
+    "ch": 10,
+    "dir": "false kindness",
+    "text": "\"Where's your mam, little one?\""
+   }
+  ],
+  "main": false,
+  "approved": {
+   "engine": "Umbriel",
+   "file": "samples/s-0070_TANNER_YOUNGER_B_umbriel.mp3"
+  }
+ },
+ {
+  "id": "NIB",
+  "req": "s-0047",
+  "who": "Nib, Quill's runner, about 7",
+  "age": "",
+  "brief": "Small street boy, cocky, quick; pretends nothing touches him.",
+  "chapters": [
+   11,
+   34,
+   36,
+   37,
+   38
+  ],
+  "takes": [
+   {
+    "take": "A",
+    "engine": "Puck",
+    "file": "samples/s-0047_NIB_A_puck.mp3"
+   },
+   {
+    "take": "B",
+    "engine": "Fenrir",
+    "file": "samples/s-0047_NIB_B_fenrir.mp3"
+   }
+  ],
+  "lines": [
+   {
+    "ch": 11,
+    "dir": "a boy trying very hard to sound like nothing at all",
+    "text": "\"Who's asking?\""
+   },
+   {
+    "ch": 11,
+    "dir": "cocky",
+    "text": "\"I can count,\""
+   },
+   {
+    "ch": 11,
+    "dir": "cocky",
+    "text": "\"Where?\""
+   },
+   {
+    "ch": 11,
+    "dir": "handing it over, proud",
+    "text": "\"Your change,\""
+   }
+  ],
+  "main": false,
+  "approved": {
+   "engine": "Puck",
+   "file": "samples/s-0047_NIB_A_puck.mp3"
+  }
+ },
+ {
+  "id": "STEWARD",
+  "req": "s-0048",
+  "who": "The Ashgrove steward",
+  "age": "",
+  "brief": "Older household man, anxious, deferential.",
+  "chapters": [
+   13,
+   15
+  ],
+  "takes": [
+   {
+    "take": "A",
+    "engine": "Umbriel",
+    "file": "samples/s-0048_STEWARD_A_umbriel.mp3"
+   },
+   {
+    "take": "B",
+    "engine": "Iapetus",
+    "file": "samples/s-0048_STEWARD_B_iapetus.mp3"
+   }
+  ],
+  "lines": [
+   {
+    "ch": 15,
+    "dir": "the question that matters",
+    "text": "\"And who leads them?\""
+   }
+  ],
+  "main": false,
+  "approved": {
+   "engine": "Iapetus",
+   "file": "samples/s-0048_STEWARD_B_iapetus.mp3"
+  }
+ },
+ {
+  "id": "NORTH_RIDER",
+  "req": "s-0049",
+  "who": "A rider fleeing south in the Ashfall",
+  "age": "",
+  "brief": "Man shouting from horseback, panicked, out of breath.",
+  "chapters": [
+   13
+  ],
+  "takes": [
+   {
+    "take": "A",
+    "engine": "Fenrir",
+    "file": "samples/s-0049_NORTH_RIDER_A_fenrir.mp3"
+   },
+   {
+    "take": "B",
+    "engine": "Sadachbia",
+    "file": "samples/s-0049_NORTH_RIDER_B_sadachbia.mp3"
+   }
+  ],
+  "lines": [
+   {
+    "ch": 13,
+    "dir": "shouting, riding past",
+    "text": "\"There's drakes on the Millbeck road. There's sellswords holding the bridge so the carts can get over, but they won't hold it long. Don't go north.\""
+   }
+  ],
+  "main": false,
+  "approved": {
+   "engine": "Fenrir",
+   "file": "samples/s-0049_NORTH_RIDER_A_fenrir.mp3"
+  }
+ },
+ {
+  "id": "COMPANY_MAN",
+  "req": "s-0050",
+  "who": "An unnamed Iron Company sellsword at the Millbeck bridge",
+  "age": "",
+  "brief": "Man hoarse with smoke, laughing.",
+  "chapters": [
+   13,
+   17,
+   25,
+   42
+  ],
+  "takes": [
+   {
+    "take": "A",
+    "engine": "Algenib",
+    "file": "samples/s-0050_COMPANY_MAN_A_algenib.mp3"
+   },
+   {
+    "take": "B",
+    "engine": "Zubenelgenubi",
+    "file": "samples/s-0050_COMPANY_MAN_B_zubenelgenubi.mp3"
+   }
+  ],
+  "lines": [
+   {
+    "ch": 13,
+    "dir": "hoarse with smoke, laughing",
+    "text": "\"Ash,\""
+   },
+   {
+    "ch": 13,
+    "dir": "hoarse with smoke, laughing",
+    "text": "\"by the look of him.\""
+   },
+   {
+    "ch": 17,
+    "dir": "from the ring",
+    "text": "\"Oh, he's quick,\""
+   },
+   {
+    "ch": 25,
+    "dir": "from the dark",
+    "text": "\"Bandits,\""
+   }
+  ],
+  "main": false,
+  "approved": {
+   "engine": "Algenib",
+   "file": "samples/s-0050_COMPANY_MAN_A_algenib.mp3"
+  }
+ },
+ {
+  "id": "PETCH",
+  "req": "s-0068",
+  "who": "Petch, the Ashgrove huntsman who leads the levy",
+  "age": "",
+  "brief": "Older countryman, few words, steady.",
+  "chapters": [
+   15,
+   18,
+   31,
+   32
+  ],
+  "takes": [
+   {
+    "take": "A",
+    "engine": "Orus",
+    "file": "samples/s-0068_PETCH_A_orus.mp3"
+   },
+   {
+    "take": "B",
+    "engine": "Sadaltager",
+    "file": "samples/s-0068_PETCH_B_sadaltager.mp3"
+   }
+  ],
+  "lines": [
+   {
+    "ch": 18,
+    "dir": "swallowing",
+    "text": "\"Will went down with a drake. Nobody saw where.\""
+   },
+   {
+    "ch": 18,
+    "dir": "awkward kindness",
+    "text": "\"I'll write. He'll want to know. You look well.\""
+   },
+   {
+    "ch": 18,
+    "dir": "",
+    "text": "\"He was a good lad,\""
+   }
+  ],
+  "main": false,
+  "approved": {
+   "engine": "Orus",
+   "file": "samples/s-0068_PETCH_A_orus.mp3"
+  }
+ },
+ {
+  "id": "RED_LANTERN_MAN",
+  "req": "s-0052",
+  "who": "Hild's night buyer, a red lantern on his sleeve",
+  "age": "",
+  "brief": "Lean man, easy and amused, a sellsword-trader.",
+  "chapters": [
+   16
+  ],
+  "takes": [
+   {
+    "take": "A",
+    "engine": "Achird",
+    "file": "samples/s-0052_RED_LANTERN_MAN_A_achird.mp3"
+   },
+   {
+    "take": "B",
+    "engine": "Algieba",
+    "file": "samples/s-0052_RED_LANTERN_MAN_B_algieba.mp3"
+   }
+  ],
+  "lines": [
+   {
+    "ch": 16,
+    "dir": "easy, a trader",
+    "text": "\"The same. More of the white, if you have it. There's a lot of call for the white.\""
+   }
+  ],
+  "main": false,
+  "approved": {
+   "engine": "Achird",
+   "file": "samples/s-0052_RED_LANTERN_MAN_A_achird.mp3"
+  }
+ },
+ {
+  "id": "GRAIN_MERCHANT",
+  "req": "s-0053",
+  "who": "A grain merchant selling to the Crown's quartermaster",
+  "age": "",
+  "brief": "Oily, ingratiating, pleased with his price.",
+  "chapters": [
+   18
+  ],
+  "takes": [
+   {
+    "take": "A",
+    "engine": "Umbriel",
+    "file": "samples/s-0053_GRAIN_MERCHANT_A_umbriel.mp3"
+   },
+   {
+    "take": "B",
+    "engine": "Charon",
+    "file": "samples/s-0053_GRAIN_MERCHANT_B_charon.mp3"
+   }
+  ],
+  "lines": [
+   {
+    "ch": 18,
+    "dir": "oily, pleased with himself",
+    "text": "\"And a pleasure to serve the Crown, my lord.\""
+   },
+   {
+    "ch": 18,
+    "dir": "oily, pleased with himself",
+    "text": "\"Four coppers the bushel,\""
+   }
+  ],
+  "main": false,
+  "approved": {
+   "engine": "Charon",
+   "file": "samples/s-0053_GRAIN_MERCHANT_B_charon.mp3"
+  }
+ },
+ {
+  "id": "VALE_SMITH",
+  "req": "s-0054",
+  "who": "Cassian's father, the old smith, chest gone bad",
+  "age": "",
+  "brief": "Old working man, gruff and wheezy, short sentences; sharp when something strikes a chord.",
+  "chapters": [
+   20
+  ],
+  "takes": [
+   {
+    "take": "A",
+    "engine": "Algenib",
+    "file": "samples/s-0054_VALE_SMITH_A_algenib.mp3"
+   },
+   {
+    "take": "B",
+    "engine": "Sadaltager",
+    "file": "samples/s-0054_VALE_SMITH_B_sadaltager.mp3"
+   }
+  ],
+  "lines": [
+   {
+    "ch": 20,
+    "dir": "puzzled, wary",
+    "text": "\"Three fingers in front of the cross. Nobody says that but me. Where'd you get that?\""
+   },
+   {
+    "ch": 20,
+    "dir": "puzzled, wary",
+    "text": "\"That's how I say it,\""
+   },
+   {
+    "ch": 20,
+    "dir": "gruff",
+    "text": "\"My hands are fine,\""
+   },
+   {
+    "ch": 20,
+    "dir": "from his stool, watching",
+    "text": "\"You've worked a forge,\""
+   }
+  ],
+  "main": false,
+  "approved": {
+   "engine": "Algenib",
+   "file": "samples/s-0054_VALE_SMITH_A_algenib.mp3"
+  }
+ },
+ {
+  "id": "SIM_DUCKETT",
+  "req": "s-0055",
+  "who": "Sim Duckett, an Iron Company man (Ash borrowed his spare sword)",
+  "age": "",
+  "brief": "Big slow man, country voice; feverish and rambling in ch 20, then shrewd.",
+  "chapters": [
+   20
+  ],
+  "takes": [
+   {
+    "take": "A",
+    "engine": "Umbriel",
+    "file": "samples/s-0055_SIM_DUCKETT_A_umbriel.mp3"
+   },
+   {
+    "take": "B",
+    "engine": "Orus",
+    "file": "samples/s-0055_SIM_DUCKETT_B_orus.mp3"
+   }
+  ],
+  "lines": [
+   {
+    "ch": 20,
+    "dir": "rambling in the fever",
+    "text": "\"He's a liar, that lad. Says he'll give it back.\""
+   },
+   {
+    "ch": 20,
+    "dir": "feverish, peering up",
+    "text": "\"You've a look of a lad we've got,\""
+   },
+   {
+    "ch": 20,
+    "dir": "clear-headed now, suspicious",
+    "text": "\"You've still got my sword,\""
+   }
+  ],
+  "main": false,
+  "approved": {
+   "engine": "Umbriel",
+   "file": "samples/s-0055_SIM_DUCKETT_A_umbriel.mp3"
+  }
+ },
+ {
+  "id": "QUARRY_FARMER",
+  "req": "s-0056",
+  "who": "The hill farmer whose boy the quarry drakes took (ch 21)",
+  "age": "",
+  "brief": "Long, grey, hollow-cheeked man; sleepless, flat with grief.",
+  "chapters": [
+   21
+  ],
+  "takes": [
+   {
+    "take": "A",
+    "engine": "Schedar",
+    "file": "samples/s-0056_QUARRY_FARMER_A_schedar.mp3"
+   },
+   {
+    "take": "B",
+    "engine": "Enceladus",
+    "file": "samples/s-0056_QUARRY_FARMER_B_enceladus.mp3"
+   }
+  ],
+  "lines": [
+   {
+    "ch": 21,
+    "dir": "hollow, sleepless, grief held down",
+    "text": "\"Up on the hill. The old lime workings. There's kilns there, up the back of the cut, and the stone holds the heat. They're in the kilns.\""
+   },
+   {
+    "ch": 21,
+    "dir": "hollow, sleepless, grief held down",
+    "text": "\"There's a big one. The others follow it.\""
+   }
+  ],
+  "main": false,
+  "approved": {
+   "engine": "Enceladus",
+   "file": "samples/s-0056_QUARRY_FARMER_B_enceladus.mp3"
+  }
+ },
+ {
+  "id": "HODGE",
+  "req": "s-0057",
+  "who": "Hodge, an Iron Company man who can't boil water",
+  "age": "",
+  "brief": "Sleepy, slow, good-natured.",
+  "chapters": [
+   23
+  ],
+  "takes": [
+   {
+    "take": "A",
+    "engine": "Enceladus",
+    "file": "samples/s-0057_HODGE_A_enceladus.mp3"
+   },
+   {
+    "take": "B",
+    "engine": "Umbriel",
+    "file": "samples/s-0057_HODGE_B_umbriel.mp3"
+   }
+  ],
+  "lines": [
+   {
+    "ch": 23,
+    "dir": "from the far side, just woken",
+    "text": "\"I knew,\""
+   }
+  ],
+  "main": false,
+  "approved": {
+   "engine": "Enceladus",
+   "file": "samples/s-0057_HODGE_A_enceladus.mp3"
+  }
+ },
+ {
+  "id": "OUTRIDER",
+  "req": "s-0058",
+  "who": "An army outrider bringing word of the Drover",
+  "age": "",
+  "brief": "Young man, out of breath and frightened, trying to report properly.",
+  "chapters": [
+   23
+  ],
+  "takes": [
+   {
+    "take": "A",
+    "engine": "Fenrir",
+    "file": "samples/s-0058_OUTRIDER_A_fenrir.mp3"
+   },
+   {
+    "take": "B",
+    "engine": "Puck",
+    "file": "samples/s-0058_OUTRIDER_B_puck.mp3"
+   }
+  ],
+  "lines": [
+   {
+    "ch": 23,
+    "dir": "shaken, swallowing",
+    "text": "\"I saw them from the high road at dusk. They were in the valley below the ridge, hundreds of them, more, moving all together the same way, like a herd of cattle on a drove road. They don't do that. They've never done that.\""
+   },
+   {
+    "ch": 23,
+    "dir": "hand flat on his chest, frightened",
+    "text": "\"You don't hear it. You feel it. Here. And all of them turned when it called. All at once, like sheep to a dog.\""
+   },
+   {
+    "ch": 23,
+    "dir": "",
+    "text": "\"The lads at the outposts have a name for it already,\""
+   }
+  ],
+  "main": false,
+  "approved": {
+   "engine": "Fenrir",
+   "file": "samples/s-0058_OUTRIDER_A_fenrir.mp3"
+  }
+ },
+ {
+  "id": "CHURCH_MAN",
+  "req": "s-0059",
+  "who": "A Church man at the Drover's body (ch 27)",
+  "age": "",
+  "brief": "Deferential cleric, quick to explain.",
+  "chapters": [
+   27
+  ],
+  "takes": [
+   {
+    "take": "A",
+    "engine": "Charon",
+    "file": "samples/s-0059_CHURCH_MAN_A_charon.mp3"
+   },
+   {
+    "take": "B",
+    "engine": "Iapetus",
+    "file": "samples/s-0059_CHURCH_MAN_B_iapetus.mp3"
+   }
+  ],
+  "lines": [
+   {
+    "ch": 27,
+    "dir": "from the dragon's flank, deferential",
+    "text": "\"Its own fire took the heart, Sir Halden. It happens with the old ones. There's nothing left but ash.\""
+   }
+  ],
+  "main": false,
+  "approved": {
+   "engine": "Iapetus",
+   "file": "samples/s-0059_CHURCH_MAN_B_iapetus.mp3"
+  }
+ },
+ {
+  "id": "NOVICE",
+  "req": "s-0060",
+  "who": "A young novice of the Dawn Sisters",
+  "age": "",
+  "brief": "Girl in her teens, breathless, starry-eyed.",
+  "chapters": [
+   27
+  ],
+  "takes": [
+   {
+    "take": "A",
+    "engine": "Laomedeia",
+    "file": "samples/s-0060_NOVICE_A_laomedeia.mp3"
+   },
+   {
+    "take": "B",
+    "engine": "Zephyr",
+    "file": "samples/s-0060_NOVICE_B_zephyr.mp3"
+   }
+  ],
+  "lines": [
+   {
+    "ch": 27,
+    "dir": "whispering, starry-eyed",
+    "text": "\"The champion of the realm,\""
+   },
+   {
+    "ch": 27,
+    "dir": "whispering, starry-eyed",
+    "text": "\"Oh, Wren. Aren't you proud?\""
+   }
+  ],
+  "main": false,
+  "approved": {
+   "engine": "Laomedeia",
+   "file": "samples/s-0060_NOVICE_A_laomedeia.mp3"
+  }
+ },
+ {
+  "id": "MAGS",
+  "req": "s-0061",
+  "who": "Old Mags from the Ashgrove laundry, who kissed Rusk once",
+  "age": "",
+  "brief": "Old countrywoman, sniffing, defensive, soft underneath.",
+  "chapters": [
+   28,
+   31,
+   38,
+   39
+  ],
+  "takes": [
+   {
+    "take": "A",
+    "engine": "Gacrux",
+    "file": "samples/s-0061_MAGS_A_gacrux.mp3"
+   },
+   {
+    "take": "B",
+    "engine": "Achernar",
+    "file": "samples/s-0061_MAGS_B_achernar.mp3"
+   }
+  ],
+  "lines": [
+   {
+    "ch": 28,
+    "dir": "sniffing, defensive about the cup",
+    "text": "\"I know it's not. I'll do it on Dawnday too.\""
+   },
+   {
+    "ch": 28,
+    "dir": "sniffing, defensive about the cup",
+    "text": "\"He'd have wanted it at midwinter.\""
+   }
+  ],
+  "main": false,
+  "approved": {
+   "engine": "Gacrux",
+   "file": "samples/s-0061_MAGS_A_gacrux.mp3"
+  }
+ },
+ {
+  "id": "VALE_MOTHER",
+  "req": "s-0062",
+  "who": "Cassian's mother, the smith's wife at Ember Cross",
+  "age": "",
+  "brief": "Adult working woman, warm, a lopsided smile you can hear; calls everyone \"love\".",
+  "chapters": [
+   3,
+   20
+  ],
+  "takes": [
+   {
+    "take": "A",
+    "engine": "Callirrhoe",
+    "file": "samples/s-0062_VALE_MOTHER_A_callirrhoe.mp3"
+   },
+   {
+    "take": "B",
+    "engine": "Sulafat",
+    "file": "samples/s-0062_VALE_MOTHER_B_sulafat.mp3"
+   }
+  ],
+  "lines": [
+   {
+    "ch": 3,
+    "dir": "fond laugh, then concern",
+    "text": "\"My only one. We'd hoped for a boy to take the forge, but the Dawn didn't send one.\""
+   },
+   {
+    "ch": 20,
+    "dir": "fond, sighing",
+    "text": "\"Works like a lad. Better than a lad. Ever since we came down here she's had the forge to herself near enough, with his chest.\""
+   },
+   {
+    "ch": 20,
+    "dir": "fond, sighing",
+    "text": "\"Nineteen. All the girls she grew up with are married, back home. She's no time for lads. Never has.\""
+   },
+   {
+    "ch": 20,
+    "dir": "from the door",
+    "text": "\"She does all the swords now. His hands aren't what they were.\""
+   },
+   {
+    "ch": 20,
+    "dir": "the lopsided smile; calling inside",
+    "text": "\"Come in out of the road, then. Bren! Customer!\""
+   },
+   {
+    "ch": 20,
+    "dir": "amused",
+    "text": "\"She's got ears like a hawk,\""
+   }
+  ],
+  "main": false,
+  "approved": {
+   "engine": "Sulafat",
+   "file": "samples/s-0062_VALE_MOTHER_B_sulafat.mp3"
+  }
+ },
+ {
+  "id": "WREN_ASH",
+  "req": "",
+  "who": "Wren disguised as \"Ash\", the lad who joined the Iron Company at the Millbeck bridge (arc 2)",
+  "age": "",
+  "brief": "Aoede, with NO pitch shift and no post-processing: the boy comes from the delivery alone. Low in her own range, short words, Southmarch/country vowels, mumbles rather than explains; a sellsword's plainness, nothing of the lady. It should mostly convince, but not perfectly. Match the approved sample. After Dagny tells the company (ch 23) she keeps the Ash voice with them out of habit, a shade less guarded.",
+  "chapters": [
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   29,
+   30,
+   35,
+   42
+  ],
+  "approved": {
+   "engine": "Aoede",
+   "file": "ch-20_wren-ash-sample-aoede.mp3"
+  },
+  "takes": [],
+  "lines": [],
+  "main": true
+ }
+]

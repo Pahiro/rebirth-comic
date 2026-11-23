@@ -1,0 +1,267 @@
+<!doctype html><!-- Casting page template. Built by audio/tools/casting.py, which fills __VOICES__ from audio/casting/voices.json. --><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Seven Held the World Casting</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Spectral:wght@500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: one column of voice cards, a sticky tally bar on top; A/B takes side by side, stacked on phones. */
+:root{
+  --bg:#eef0f3; --surface:#ffffff; --fg:#1d2430; --muted:#5d6778; --line:#d6dbe3;
+  --accent:#3d5a80; --accent-soft:#e3eaf4; --good:#2f7d4f; --good-soft:#e2f2e8; --warn:#a4561a; --warn-soft:#f8eadf; --bad:#b03434; --bad-soft:#f7e3e3;
+  --display:"Spectral",Georgia,serif; --body:"Inter",system-ui,sans-serif; --mono:"IBM Plex Mono",ui-monospace,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#12161c; --surface:#1b212a; --fg:#e6e9ee; --muted:#9aa4b3; --line:#2c3440;
+  --accent:#8fb0d8; --accent-soft:#23324a; --good:#6fc08f; --good-soft:#1d3327; --warn:#e3a06a; --warn-soft:#3a2a1d; --bad:#e58080; --bad-soft:#3d2222; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#12161c; --surface:#1b212a; --fg:#e6e9ee; --muted:#9aa4b3; --line:#2c3440;
+  --accent:#8fb0d8; --accent-soft:#23324a; --good:#6fc08f; --good-soft:#1d3327; --warn:#e3a06a; --warn-soft:#3a2a1d; --bad:#e58080; --bad-soft:#3d2222; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font:15px/1.5 var(--body);padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:0 48px}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+.wrap{max-width:920px;margin:0 auto}
+header.top{padding-block:28px 8px}
+h1{font:600 30px/1.15 var(--display);margin:0 0 6px;text-wrap:balance}
+.lede{color:var(--muted);margin:0;max-width:62ch}
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);padding-block:12px;border-bottom:1px solid var(--line);display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:18px}
+.tally{display:flex;gap:6px;flex-wrap:wrap;font-variant-numeric:tabular-nums}
+.chip{font:500 12px/1 var(--body);padding:6px 9px;border-radius:999px;background:var(--accent-soft);color:var(--fg);letter-spacing:.02em}
+.chip.good{background:var(--good-soft);color:var(--good)} .chip.warn{background:var(--warn-soft);color:var(--warn)} .chip.bad{background:var(--bad-soft);color:var(--bad)}
+.filters{margin-left:auto;display:flex;gap:4px;flex-wrap:wrap}
+.filters button{font:500 13px var(--body);border:1px solid var(--line);background:var(--surface);color:var(--fg);padding:6px 10px;border-radius:6px;cursor:pointer}
+.filters button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--surface)}
+.status{width:100%;font-size:13px;color:var(--muted)}
+.status.err{color:var(--bad)}
+h2{font:600 13px/1 var(--body);text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin:26px 0 10px}
+.list{display:flex;flex-direction:column;gap:12px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:16px;display:flex;flex-direction:column;gap:12px}
+.card.state-A,.card.state-B,.card.state-ok{border-left:4px solid var(--good)} .card.state-redo{border-left:4px solid var(--bad)}
+.card-head{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
+.vid{font:500 13px var(--mono);color:var(--accent)}
+.who{font:600 18px/1.3 var(--display);flex:1 1 300px;min-width:0}
+.meta{font-size:13px;color:var(--muted)}
+details{font-size:14px} summary{cursor:pointer;color:var(--muted);font-size:13px}
+details p{margin:8px 0 0;max-width:70ch}
+.lines{margin:8px 0 0;padding:0;list-style:none;display:flex;flex-direction:column;gap:6px}
+.lines li{font-size:14px} .lines .d{font-size:12px;color:var(--muted)}
+.takes{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media (max-width:620px){.takes{grid-template-columns:1fr}}
+.take{border:1px solid var(--line);border-radius:8px;padding:10px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.take.picked{border-color:var(--good);background:var(--good-soft)}
+.take-top{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.tlabel{font:600 14px var(--body)} .engine{font:500 13px var(--mono);color:var(--muted)}
+audio{width:100%;height:36px}
+.pick{font:600 13px var(--body);border:1px solid var(--good);color:var(--good);background:transparent;border-radius:6px;padding:7px 10px;cursor:pointer}
+.take.picked .pick{background:var(--good);color:var(--surface)}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:flex-start}
+.redo{font:600 13px var(--body);border:1px solid var(--bad);color:var(--bad);background:transparent;border-radius:6px;padding:7px 10px;cursor:pointer}
+.redo[aria-pressed="true"]{background:var(--bad);color:var(--surface)}
+.clear{font:500 13px var(--body);border:0;background:none;color:var(--muted);text-decoration:underline;cursor:pointer;padding:7px 4px}
+textarea{flex:1 1 260px;min-width:0;font:14px/1.4 var(--body);color:var(--fg);background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:8px;min-height:38px;resize:vertical}
+.flags{display:flex;flex-direction:column;gap:4px}
+.flag{font-size:13px;padding:6px 9px;border-radius:6px;background:var(--warn-soft);color:var(--warn)}
+.flag.info{background:var(--accent-soft);color:var(--fg)}
+button:focus-visible,textarea:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.locked{font-size:13px;color:var(--good);font-weight:600}
+</style>
+<div class="wrap">
+<header class="top">
+  <h1>Seven Held the World casting</h1>
+  <p class="lede">The voices still open are at the top. Pick the take that works, or ask for new samples and say what's wrong. Locked voices are below for reference. Choices save as you make them.</p>
+</header>
+<div class="bar">
+  <div class="tally" id="tally"></div>
+  <div class="filters" role="group" aria-label="Show">
+    <button id="f-all" aria-pressed="true" data-f="all">All</button>
+    <button id="f-open" aria-pressed="false" data-f="open">Undecided</button>
+    <button id="f-redo" aria-pressed="false" data-f="redo">New samples</button>
+    <button id="f-flag" aria-pressed="false" data-f="flag">Clashes</button>
+  </div>
+  <div class="status" id="status">Connecting to the saved choices…</div>
+</div>
+<main id="main"></main>
+</div>
+<script id="data" type="application/json">__VOICES__</script>
+<script>
+(function(){
+const VOICES = JSON.parse(document.getElementById('data').textContent);
+// Voices that are the same person at another age or guise: sharing an engine is intended.
+const FAMILY = id => {
+  if (id === 'WREN_NARRATOR' || id === 'CASSIAN') return id;
+  for (const p of ['WREN_','ROOK_','MARIBEL','HALDEN','CRANE']) if (id.startsWith(p)) return p;
+  return id;
+};
+const byId = Object.fromEntries(VOICES.map(v => [v.id, v]));
+let picks = {};          // id -> {choice, engine, note}
+let db = null, filter = 'all';
+const statusEl = document.getElementById('status');
+const LS = 'casting-picks';
+try { picks = JSON.parse(localStorage.getItem(LS) || '{}') || {}; } catch(e) {}
+
+function engineOf(id){
+  const v = byId[id], p = picks[id];
+  if (v.approved) return v.approved.engine;
+  if (!p || (p.choice !== 'A' && p.choice !== 'B')) return null;
+  const t = v.takes.find(t => t.take === p.choice); return t ? t.engine : null;
+}
+function flagsFor(id){
+  const e = engineOf(id); if (!e) return [];
+  const mine = new Set(byId[id].chapters), out = [];
+  for (const v of VOICES){
+    if (v.id === id || engineOf(v.id) !== e) continue;
+    const shared = v.chapters.filter(c => mine.has(c));
+    const same = FAMILY(v.id) === FAMILY(id);
+    if (same) out.push({info:true, text:`Same engine as ${v.id} (the same person): intended.`});
+    else if (shared.length) out.push({text:`${e} is also picked for ${v.id}, and both speak in ch ${shared.join(', ')}.`});
+    else out.push({info:true, text:`${e} is also picked for ${v.id} (never in the same chapter).`});
+  }
+  return out;
+}
+function state(id){
+  const v = byId[id]; if (v.approved) return 'ok';
+  const p = picks[id]; return p && p.choice ? p.choice : 'open';
+}
+function el(tag, attrs, ...kids){
+  const n = document.createElement(tag);
+  for (const [k,v] of Object.entries(attrs||{})){
+    if (k === 'class') n.className = v; else if (k.startsWith('on')) n.addEventListener(k.slice(2), v);
+    else if (v !== false && v != null) n.setAttribute(k, v === true ? '' : v);
+  }
+  for (const k of kids.flat()) if (k != null) n.append(k.nodeType ? k : document.createTextNode(k));
+  return n;
+}
+
+async function save(id, patch){
+  const prev = picks[id] || {};
+  picks[id] = {...prev, ...patch};
+  try { localStorage.setItem(LS, JSON.stringify(picks)); } catch(e) {}
+  render();
+  if (!db) return;
+  const v = byId[id], p = picks[id];
+  const take = v.takes.find(t => t.take === p.choice);
+  try {
+    await db.doc('decisions/' + id).set({
+      voice: id, request: v.req, choice: p.choice || null,
+      engine: take ? take.engine : null, file: take ? take.file : null,
+      note: p.note || '', at: Date.now()
+    });
+    statusEl.textContent = 'Saved ' + id + '.'; statusEl.className = 'status';
+  } catch(e){
+    statusEl.textContent = "Couldn't save " + id + ' (' + (e && e.code || 'error') + '). It is kept in this browser; try again.';
+    statusEl.className = 'status err';
+  }
+}
+
+function card(v){
+  const st = state(v.id), p = picks[v.id] || {};
+  const flags = flagsFor(v.id);
+  const head = el('div',{class:'card-head'},
+    el('span',{class:'who'}, v.who),
+    el('span',{class:'vid'}, v.id));
+  const meta = el('div',{class:'meta'},
+    (v.age ? 'Age ' + v.age + ' · ' : '') + 'Speaks in ch ' + v.chapters.join(', '));
+  const round2 = v.tried ? el('div',{class:'flag info'}, 'New takes. Rejected before: ' + v.tried.join(', ') + '. Why: ' + v.why) : null;
+  const brief = el('details',{}, el('summary',{},'Voice brief'), el('p',{}, v.brief));
+  const lines = v.lines.length ? el('details',{}, el('summary',{}, 'What the samples read (' + v.lines.length + ' lines)'),
+    el('ul',{class:'lines'}, v.lines.map(l => el('li',{}, l.text, ' ', el('span',{class:'d'}, '(ch ' + l.ch + (l.dir ? ', ' + l.dir : '') + ')'))))) : null;
+  let body;
+  if (v.approved){
+    body = el('div',{class:'takes'}, el('div',{class:'take picked'},
+      el('div',{class:'take-top'}, el('span',{class:'tlabel'},'Approved'), el('span',{class:'engine'}, v.approved.engine)),
+      el('audio',{controls:true, preload:'none', src:v.approved.file}),
+      el('span',{class:'locked'},'Locked in the cast')));
+  } else {
+    body = el('div',{class:'takes'}, v.takes.map(t => el('div',{class:'take' + (p.choice === t.take ? ' picked' : '')},
+      el('div',{class:'take-top'}, el('span',{class:'tlabel'},'Take ' + t.take), el('span',{class:'engine'}, t.engine)),
+      el('audio',{controls:true, preload:'none', src:t.file}),
+      el('button',{class:'pick', id:'pick-' + v.id + '-' + t.take, 'aria-pressed': String(p.choice === t.take),
+        onclick:() => save(v.id, {choice: p.choice === t.take ? null : t.take})},
+        p.choice === t.take ? 'Picked ' + t.take : 'Use take ' + t.take))));
+  }
+  const controls = v.approved ? null : el('div',{class:'row'},
+    el('button',{class:'redo', id:'redo-' + v.id, 'aria-pressed': String(p.choice === 'redo'),
+      onclick:() => save(v.id, {choice: p.choice === 'redo' ? null : 'redo'})}, 'Neither: new samples'),
+    el('textarea',{id:'note-' + v.id, rows:1, placeholder: p.choice === 'redo' ? "What's wrong with both? (too old, too posh, wrong accent…)" : 'Note (optional)',
+      onchange:e => save(v.id, {note: e.target.value.trim()})}, p.note || ''));
+  const flagBox = flags.length ? el('div',{class:'flags'}, flags.map(f => el('div',{class:'flag' + (f.info ? ' info' : '')}, f.text))) : null;
+  return el('section',{class:'card state-' + st, id:'v-' + v.id}, head, meta, round2, brief, lines, body, controls, flagBox);
+}
+
+function render(){
+  const main = document.getElementById('main');
+  const keepScroll = window.scrollY;
+  const counts = {ok:0, open:0, redo:0, picked:0, flag:0};
+  for (const v of VOICES){
+    const s = state(v.id);
+    if (s === 'ok' || s === 'A' || s === 'B') counts.picked++; else if (s === 'redo') counts.redo++; else counts.open++;
+    if (flagsFor(v.id).some(f => !f.info)) counts.flag++;
+  }
+  document.getElementById('tally').replaceChildren(
+    el('span',{class:'chip good'}, counts.picked + ' settled'),
+    el('span',{class:'chip bad'}, counts.redo + ' need new samples'),
+    el('span',{class:'chip'}, counts.open + ' undecided'),
+    counts.flag ? el('span',{class:'chip warn'}, counts.flag + ' clashes') : null);
+  const show = v => filter === 'all' || (filter === 'open' && state(v.id) === 'open') ||
+    (filter === 'redo' && state(v.id) === 'redo') || (filter === 'flag' && flagsFor(v.id).some(f => !f.info));
+  const groups = [
+    ['To decide', VOICES.filter(v => !v.approved)],
+    ['Locked: main cast', VOICES.filter(v => v.approved && v.main)],
+    ['Locked: minor parts', VOICES.filter(v => v.approved && !v.main)]];
+  const kids = [];
+  for (const [name, list] of groups){
+    const shown = list.filter(show);
+    if (shown.length) kids.push(el('h2',{}, name + ' (' + shown.length + ')'), el('div',{class:'list'}, shown.map(card)));
+  }
+  if (!kids.length) kids.push(el('p',{class:'meta'}, 'Nothing here for this filter.'));
+  // Keep a playing sample playing across re-renders.
+  const playing = [...document.querySelectorAll('audio')].find(a => !a.paused);
+  main.replaceChildren(...kids);
+  if (playing){
+    const twin = [...main.querySelectorAll('audio')].find(a => a.getAttribute('src') === playing.getAttribute('src'));
+    if (twin) twin.replaceWith(playing);
+  }
+  window.scrollTo(0, keepScroll);
+}
+
+document.addEventListener('play', e => {
+  for (const a of document.querySelectorAll('audio')) if (a !== e.target) a.pause();
+}, true);
+document.querySelectorAll('.filters button').forEach(b => b.addEventListener('click', () => {
+  filter = b.dataset.f;
+  document.querySelectorAll('.filters button').forEach(x => x.setAttribute('aria-pressed', String(x === b)));
+  render();
+}));
+
+render();
+
+(async () => {
+  const timer = setTimeout(() => {
+    statusEl.textContent = "Saved choices didn't load. Choices you make now stay in this browser only.";
+    statusEl.className = 'status err';
+  }, 10000);
+  try { db = window.claude ? await window.claude.use('db') : null; } catch(e) { db = null; }
+  if (!db){
+    clearTimeout(timer);
+    statusEl.textContent = 'Saving is off in this view (sign in on claude.ai to save). Choices stay in this browser only.';
+    statusEl.className = 'status err';
+    return;
+  }
+  db.collection('decisions').onSnapshot(snap => {
+    clearTimeout(timer);
+    for (const d of snap.docs){
+      const x = d.data(); if (!x || !byId[d.id]) continue;
+      picks[d.id] = {choice: x.choice || null, note: x.note || ''};
+    }
+    try { localStorage.setItem(LS, JSON.stringify(picks)); } catch(e) {}
+    statusEl.textContent = 'Choices save automatically. Claude reads them from here.'; statusEl.className = 'status';
+    render();
+  }, err => {
+    clearTimeout(timer);
+    statusEl.textContent = "Saved choices couldn't load (" + (err && err.code || 'error') + '). Reload the page to try again.';
+    statusEl.className = 'status err';
+  });
+})();
+})();
+</script>
+
+</body></html>
