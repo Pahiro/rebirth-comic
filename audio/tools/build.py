@@ -5,7 +5,7 @@
     build.py all            # every chapter that has a labels file
 
 Inputs:
-  comic/source/ch-NN.md       the prose (canon, read verbatim)
+  prose/chapters/ch-NN.md       the prose (canon, read verbatim)
   audio/labels/ch-NN.txt      who reads each quote, plus directives
   audio/cast.yaml             the voices
 

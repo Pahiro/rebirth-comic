@@ -15,7 +15,7 @@ Scripts are in this skill's `scripts/` directory; run them with `python3` (they 
 
 ```
 <comic>/
-  source/ch-NN.md        prose, one file per chapter
+  ../prose/chapters/ch-NN.md      prose, one file per chapter
   bible.yaml             style, families, characters, locations, constraints
   refsheets.yaml         versions of each character's look; refsheets/<char>-vN.png
   state.yaml             continuity ledger
@@ -57,7 +57,7 @@ Scripts are in this skill's `scripts/` directory; run them with `python3` (they 
    - **Never name a landmark as the background of a camera that stands on it.** From the bridge's roadway, "the bridge behind them" came back as a second bridge. Describe what is beyond it instead (the parapet, the river, the bank). The checker's camera error ("mentions the bridge, but from this camera it is out of frame") is a warning about exactly this: move the camera or change the words.
    - **A dead creature needs "dead, no glow" in its `pose` and in `lighting`.** Its identity line ("eyes glowing dull orange, a mouth glowing red-orange") goes into every prompt and wins otherwise. **Creatures keep their body plan:** give a four-legged beast "low on all four legs" and the number of legs in every action pose. Without that it rears up on two legs, or sprouts a leg from its back when it's lying on its side.
    - **A prop held through a sequence needs its sheet before the first panel.** The hall poker was in eleven panels with no sheet and came out as a different object in each, once as a curved glowing blade. And don't script a prop with a sheet to change shape ("the iron bending"): the sheet and the script then disagree.
-   - **Power effects go to the stage, concretely** (the project's mana rules, e.g. `story/world/mana-visuals.md`). At a breakthrough, name the eyes, the channels on the face and neck, the aura at the body's edge and the sparks' direction. "Ember lines along her arms" alone came back faint.
+   - **Power effects go to the stage, concretely** (the project's mana rules, e.g. `prose/story/world/mana-visuals.md`). At a breakthrough, name the eyes, the channels on the face and neck, the aura at the body's edge and the sparks' direction. "Ember lines along her arms" alone came back faint.
    - **Read one assembled prompt (`--show pXX`) for each new mix of characters.** A matcher bug told the generator that Wren "wears headwear" because her hair line says "no cap". It is fixed now with `find_unnegated`; a contradiction like that only shows up in the assembled text.
    - **Pin quantities that drift with a number and a body landmark**, and use the same words everywhere: "rises exactly to his hips and hides his legs completely", not "waist-high" in one panel and "a ring of wood" in the next.
    - **Everyone the action or blocking names goes in `characters:`.** Otherwise the generator invents a stranger (a white-haired captive in place of Rook). The checker warns when a character's name appears in action, blocking, pose or shot but they aren't listed. Don't name someone in a shot ("from Cassian's eye level") who isn't meant to be in it.
@@ -89,7 +89,7 @@ For a fanfiction.net story, the chapter URL is `https://m.fanfiction.net/s/<stor
 - Use Claude in Chrome, and tell the user that's why. Navigate to the page, then wait until the title no longer contains "Just a moment" before reading it. Fetch one chapter at a time at a normal reading pace.
 - If Chrome isn't available, ask the user to paste the chapter text.
 
-Save the clean prose to `source/ch-NN.md`. Strip the site chrome and author's notes, but keep the story text exactly.
+Save the clean prose to `prose/chapters/ch-NN.md` (this repo; elsewhere `source/`). Strip the site chrome and author's notes, but keep the story text exactly.
 
 ### 2. Build or extend the bible (`bible.yaml`)
 Start from `references/bible-template.yaml`. Read the whole chapter first, then fill in the bible:

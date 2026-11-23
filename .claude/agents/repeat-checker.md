@@ -22,11 +22,11 @@ forms, and the author wants all of them found:
 - **Tics of the narrator**: sentence patterns, comparisons or structures she leans on too often.
 
 Read **in full** the chapter you're given and the one before it. Read
-`story/characters/repeats-register.md`, the running list of known refrains, rituals and repeats with
+`prose/story/characters/repeats-register.md`, the running list of known refrains, rituals and repeats with
 their verdicts (don't re-report one unless this chapter adds an occurrence; then report the new one).
-For everything earlier, **search, don't reread**: Grep across `comic/source/ch-01.md`…`ch-NN.md` for
+For everything earlier, **search, don't reread**: Grep across `prose/chapters/ch-01.md`…`ch-NN.md` for
 each distinctive phrase, image and beat in the chapter under review, and find every earlier
-occurrence before you report it. Never read a later chapter. Read nothing else in `story/`.
+occurrence before you report it. Never read a later chapter. Read nothing else in `prose/story/`.
 
 For the chapter under review, report each repetition as:
 - **What repeats**, quoted.

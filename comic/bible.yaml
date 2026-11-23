@@ -2,7 +2,7 @@
 # The story is original, so nearly every visual detail here is derived (rule 11) and is now
 # canon for the comic. See .claude/skills/webtoon-comic/references/bible-template.yaml.
 title: Seven Held the World   # chosen 2026-11-07 (was "Untitled Rebirth")
-source: original          # our own story; the prose lives in source/ch-NN.md
+source: original          # our own story; the prose lives in prose/chapters/ch-NN.md
 author: Bennet
 # Drive handoff folder: Comic Handoff/<this>. Keep it fixed even when the title changes.
 handoff_folder: Rebirth Comic
@@ -12,8 +12,8 @@ site:
   hero: 01-p23                      # panel behind the title
   deploy: root@192.168.1.219:/var/www/rebirth   # publish.py target; the editor's Publish button uses it
   epigraph: Not yet, little king.
-  prose: all                        # the prose section at /read/: all of source/ch-NN.md, or a list like [1, 2]
-  arcs:                             # groups the parts and the prose chapters on the site (story/plan/outline-arcN.md)
+  prose: all                        # the prose section at /read/: all of prose/chapters/ch-NN.md, or a list like [1, 2]
+  arcs:                             # groups the parts and the prose chapters on the site (prose/story/plan/outline-arcN.md)
     - {n: 1, title: Ninth Grade, chapters: [1, 14]}
     - {n: 2, title: The Iron Company, chapters: [15, 29]}
   blurb: >-
@@ -48,7 +48,7 @@ families:
   vale:
     heritage: northern European-looking, fair skin   # derived; Cassian's family at Ember Cross (matches his heritage)
   borderfolk:
-    heritage: East Asian-looking, warm sun-browned light-brown skin   # story/world/geography.md; dragon-touched children among them are born pale
+    heritage: East Asian-looking, warm sun-browned light-brown skin   # prose/story/world/geography.md; dragon-touched children among them are born pale
 
   tanner:
     heritage: northern European-looking, coarse ruddy skin, the hands and forearms stained brown from the tan pits   # derived; the Tanner's Row brothers
@@ -238,7 +238,7 @@ characters:
         stockings and black leather buckle shoes
       back: plain back of the slate-blue dress, the pinafore tied in a neat bow at the small of her back
     # PLANNED LOOK, arc 3 (Bennet, 2026-11-17): "Ash, no longer hiding". From the disowning / the founding of the
-    # Ninth she fights openly as a woman under the name Ash (story/plan/ending-and-arcs.md). Design image:
+    # Ninth she fights openly as a woman under the name Ash (prose/story/plan/ending-and-arcs.md). Design image:
     # refsheets/design/wren-arc3-ash.png (Bennet's, approved; straps made consistent 2026-11-18). Set these through the ledger at the first panel
     # of the look, with wren.age "about 18"; request her sheet with the design image attached and a --note to keep
     # her face and slight build from her latest sheet. Corrections to the design image, already in the strings:
@@ -571,7 +571,7 @@ characters:
     outfit: a doublet of rich green velvet, a heavy gold chain of office across the chest
 
 
-# How each kind of mana looks (story/world/mana-visuals.md). Panels use these ids in fx: [{power: ...}].
+# How each kind of mana looks (prose/story/world/mana-visuals.md). Panels use these ids in fx: [{power: ...}].
 
   # ---- Chapter 10: The Charity (all derived unless the prose says otherwise) ----
   master_fane:
@@ -637,7 +637,7 @@ characters:
   hooded_buyer:
     aka: [hooded man, buyer, man in a hooded cloak]
     heritage: northern European-looking, fair skin weathered by wind   # derived
-    identity: "the buyer: man, about 45, tall and heavy-set, his face kept in the shadow of his hood: a square jaw, a close-trimmed greying beard, a thin hard mouth; a heavy plain gold ring on the third finger of his left hand"   # derived; comes back in arc 3 (story/world/antagonists.md)
+    identity: "the buyer: man, about 45, tall and heavy-set, his face kept in the shadow of his hood: a square jaw, a close-trimmed greying beard, a thin hard mouth; a heavy plain gold ring on the third finger of his left hand"   # derived; comes back in arc 3 (prose/story/world/antagonists.md)
     hair: hidden under the hood
     outfit:
       base: a long, heavy hooded riding cloak of charcoal-grey oiled wool, the deep hood drawn up and forward, held shut at the chest by his left hand; under it dark-brown leather riding clothes; tall black riding boots caked to the ankle in dark brick-red mud

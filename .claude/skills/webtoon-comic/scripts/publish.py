@@ -8,7 +8,7 @@ writes DIR (default COMIC/site/):
   index.html          title page and the list of parts
   part-NN/index.html  the part as one vertical scroll, with a progress line and a next-part card
   read/index.html     the prose section, separate from the comic: its own contents page of the
-                      chapters (source/ch-NN.md) set by the bible's site.prose: `all`, or a list such as
+                      chapters (prose/chapters/ch-NN.md, beside the comic folder) set by the bible's site.prose: `all`, or a list such as
                       [1, 2, 3]; no prose section when it's unset
   read/ch-NN/index.html  one chapter as a reading page
   part-NN/NN.jpg      the slices
@@ -247,7 +247,7 @@ def og_meta(cfg, title, desc, image, path):
 
 def chapter_title(comic, bible, n):
     for ch in (bible.get("mapping") or {}).get(n, [n]):
-        f = comic / "source" / f"ch-{int(ch):02d}.md"
+        f = comic.parent / "prose" / "chapters" / f"ch-{int(ch):02d}.md"
         if f.exists():
             m = re.match(r"#\s*(?:Chapter\s+\d+\s*[:.]\s*)?(.+)", f.read_text(encoding="utf-8").splitlines()[0])
             if m:
@@ -449,9 +449,9 @@ def main():
     chapters = []
     want = cfg.get("prose")
     if want == "all":
-        want = [int(f.stem.split("-")[1]) for f in (comic / "source").glob("ch-[0-9][0-9].md")]
+        want = [int(f.stem.split("-")[1]) for f in (comic.parent / "prose" / "chapters").glob("ch-[0-9][0-9].md")]
     for n in sorted(int(x) for x in (want or [])):
-        src = comic / "source" / f"ch-{n:02d}.md"
+        src = comic.parent / "prose" / "chapters" / f"ch-{n:02d}.md"
         if not src.exists():
             print(f"prose: no {src}, skipped")
             continue

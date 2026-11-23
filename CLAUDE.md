@@ -1,8 +1,8 @@
 # Untitled Rebirth: working notes for Claude
 
 An original dark-fantasy webtoon. Cassian, a mercenary hero, dies at the Throat and is reborn as
-Wren Ashgrove, the Ninth Grade younger daughter of a baron's house. The story plan is in `story/`,
-the finished prose is in `comic/source/`, and the comic pipeline is the `webtoon-comic` skill in
+Wren Ashgrove, the Ninth Grade younger daughter of a baron's house. The story plan is in `prose/story/`,
+the finished prose is in `prose/chapters/`, and the comic pipeline is the `webtoon-comic` skill in
 `.claude/skills/` (also rsynced to `~/.claude/skills/`). Bennet owns the story; anything not yet
 decided is a proposal for him to sign off.
 
@@ -10,8 +10,8 @@ decided is a proposal for him to sign off.
 
 | Path | What it is |
 |---|---|
-| `story/` | The story bible: plan, world and lore (indexed below). |
-| `comic/source/ch-NN.md` | Finished prose, one file per chapter. **Canon.** The comic is planned from these. |
+| `prose/story/` | The story bible: plan, world and lore (indexed below). |
+| `prose/chapters/ch-NN.md` | Finished prose, one file per chapter. **Canon.** The comic is planned from these. |
 | `comic/parts/part-NN.yaml` | The panel script for one chapter: panels, blocking, lettering. Part N = chapter N. |
 | `comic/parts/part-NN.status.json` | Pipeline status for that part (generated). |
 | `comic/bible.yaml` | Art bible: style, character looks, places, props, dragon balloon styles. |
@@ -20,14 +20,14 @@ decided is a proposal for him to sign off.
 | `comic/panels/NN-pMM.png` | Generated panel art (part NN, panel MM). |
 | `comic/out/`, `comic/site/` | Lettered output and the reader site. |
 | `comic/handoff.json`, `handoff-inbox/` | The Instinct image-generation hand-off (via `handoff.py`). |
-| `comic/archive/` | Earlier and alternative editions of the prose (`source-v1-2026-11-19/`, `source-instinct/`). Not canon. |
+| `prose/archive/` | Earlier and alternative editions of the prose (`source-v1-2026-11-19/`, `source-instinct/`). Not canon. |
 | `docs/comic-handoff.md` | The Drive hand-off folder protocol for image requests. |
-| `story/samples/` (if present) | Older pipeline samples. Not canon. |
+| `prose/story/samples/` (if present) | Older pipeline samples. Not canon. |
 | `audio/` | The full-cast audiobook. `cast.yaml` (voices), `labels/ch-NN.txt` (who reads each quote), `scripts/ch-NN.json` (built by `tools/build.py`; prose verbatim), `tools/handoff_queue.py`, `tools/samples.py` (sends chapters to Instinct via `Comic Handoff/<folder>/audio/`), `queue.json` (what's been sent). After editing a chapter's prose, rebuild its script: a new quote changes the numbering, and the build fails until the labels are fixed. |
 
 `*.yaml.bak` files are backups. Never read lore from them.
 
-## The story bible (`story/`)
+## The story bible (`prose/story/`)
 
 Read **all** of these before writing or outlining a chapter. Lore lives here so that the prose never
 has to explain it.
@@ -52,7 +52,7 @@ has to explain it.
 | `working/revision-arc1-2.md` | The arc 1–2 revision (from 2026-11-19): method, Bennet's decisions, findings, status by batch. |
 
 **Adding lore:** when a question of world-building gets settled (titles, customs, money, the
-calendar...), put it in the file it belongs to, or a new file in `story/` if none fits, and **add a
+calendar...), put it in the file it belongs to, or a new file in `prose/story/` if none fits, and **add a
 row to this table**. A lore file that isn't listed here won't be read.
 
 **Updating threads:** whenever you notice a thread, update `threads.md` in the same piece of work.
@@ -61,14 +61,14 @@ chapter is written. A thread is a line, habit, object or minor character a later
 back to, or a new use of one already listed. Add new ones with their chapter. Add the chapter to
 threads that recur. Move a thread to the ledger in `pacing-review.md` once it has a payoff.
 
-**What wins:** published prose (`comic/source/`) beats the plan. If a plan file contradicts a written
+**What wins:** published prose (`prose/chapters/`) beats the plan. If a plan file contradicts a written
 chapter, fix the plan, or raise it with Bennet if the chapter looks wrong. Check new lore against
 earlier chapters before writing it down (ch 4 had already fixed that there are nine curtsies, and
 which one is the third).
 
-## Before writing a new chapter's prose (`comic/source/ch-NN.md`)
+## Before writing a new chapter's prose (`prose/chapters/ch-NN.md`)
 
-1. Read the whole story bible above and the outline for the current arc (`story/plan/outline-arcN.md`).
+1. Read the whole story bible above and the outline for the current arc (`prose/story/plan/outline-arcN.md`).
    If the arc has no chapter-by-chapter outline yet, write one first and get Bennet's sign-off.
 2. Reread the previous chapter's prose, and any earlier chapter the outline calls back to, so
    echoed lines are quoted exactly.
@@ -83,7 +83,7 @@ which one is the third).
 6. Wren is a grown man's mind in a girl's life. Narration that compares her to her younger self
    should be about what she saw differently, not what she was too young to grasp.
 7. Lore stays off the page. Wren uses a custom (the sixth curtsy, a form of address) without
-   explaining it; the explanation lives in `story/`.
+   explaining it; the explanation lives in `prose/story/`.
 8. **Scene list, signed off before any prose.** Put a table in the arc outline under the chapter's
    entry, one row per scene: *what changes* (what someone learns, decides, loses or gains), *what it
    adds*, *what's lost if it's cut*. A scene that changes nothing is cut. Two scenes that change the
@@ -109,7 +109,7 @@ Run this over the finished prose, fix what it finds, then show Bennet:
 - **The other side's logic:** do villains and bystanders act sensibly from where they stand? Why
   don't they notice, recognise or suspect her? (Fane didn't know her: the bruised face, the cropped
   hair, her face turned away.)
-- **Canon:** search `story/` for the rules the chapter touches (hearts, the seal, ranks, customs,
+- **Canon:** search `prose/story/` for the rules the chapter touches (hearts, the seal, ranks, customs,
   what each character has been told) and check the prose against them and against earlier chapters.
   (Ch 12 had Edric say "not one heart", contradicting ch 6, where Wren leaves the Greywood hearts.)
 - **Voice:** would this character say this, in these words? Edric never says a hard thing straight

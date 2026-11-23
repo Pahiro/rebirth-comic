@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Split a prose chapter (comic/source/ch-NN.md) into narration and dialogue segments.
+"""Split a prose chapter (prose/chapters/ch-NN.md) into narration and dialogue segments.
 
 The prose stays verbatim: the audio script only says who reads each piece and how.
 
@@ -15,7 +15,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
-SOURCE = ROOT / "comic" / "source"
+SOURCE = ROOT / "prose" / "chapters"
 
 
 def paragraphs(text):
