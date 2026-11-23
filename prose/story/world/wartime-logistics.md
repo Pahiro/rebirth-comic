@@ -87,6 +87,28 @@ Ashgrove sits on the King's Road two days from the pass (south). This means:
 
 While Edric manages supplies, the army's losses reach him as names in letters. He reads them to families at the chapel door. The emotional weight and administrative burden are significant.
 
+## Coinage (Bennet, 2026-11-23)
+
+**12 coppers to the silver, 20 silver to the gold.** Never explained on the page; prices only. What
+the prose has fixed, and what it comes to:
+
+| Price | Where | In silver |
+|---|---|---|
+| Grain, four coppers the bushel (normal); eleven and rising (ch 27); "two silver" a famine price | ch 18, 19, 27 | 1/3 → about 1 → 2 |
+| A girth mended, two coppers; a boy's errand, a copper | ch 20, 27 | — |
+| A soldier's pay, a silver a week | ch 17 | 1 a week, about 50 a year |
+| Entry to the Trials, two silver | ch 9 | 2 |
+| A drake heart to the Church buyer, six silver; Rusk's bounty, five | ch 5, 6, 17 | 5–6 |
+| A hired drake-hunter, twelve silver a day | ch 5 | 12 a day (a specialist's rate, and Edric balks) |
+| Strays to the steward, a silver a head; labour boys to the Ironhills, 3 silver; a ridge village pays 4 for a child's keep | ch 10, 11 | 1 / 3 / 4 |
+| **"Ten gold. For this one, ten."** The Duke's asking price at the private sale | ch 11, 12 | **200**: four years of a soldier's pay, sixty-odd labour boys |
+
+Ten gold is meant to be outrageous (kept, Bennet 2026-11-23). The private sale is a different trade
+from the labour line, gold against silver; it is an *asking* price, pitched high to a buyer new to the
+sale (Edric in ch 12: "What did they ask for her?"); and it's what makes Edric, who knows the price of
+everything, burn the settlement. Gold is for land, claims, dowries and great debts: the grain stake and
+the Rake (see Decisions, 2).
+
 ## Decisions (Bennet, 2026-11-13)
 
 1. **Wren's novice pay goes to the house.** Quarterly, in coin, sent under the hospice seal with her
