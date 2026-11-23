@@ -118,7 +118,7 @@ voices:
       can hear who he'll become. Kind, gentle, rehearsed; the smile never leaves the voice.
 
   ROOK_CHILD:
-    who: Rook in the new life, ages 4-6 (ch 11 on)
+    who: Rook in the new life, ages 4-7 (ch 11 on)
     approved: {engine_voice: Leda, sample: results/samples/s-0007_ROOK_CHILD_A_leda.mp3, date: 2026-11-18}
     voice: >-
       Small girl, very direct and quiet, watchful; asks plain questions ("Are you taking me?") and
@@ -151,11 +151,11 @@ voices:
       Adult man, tired, flat and even; talks about people like accounts. Not cruel, worn out. Gives
       orders in a crisis "one line at a time".
   MARIBEL_CHILD:
-    who: Maribel Ashgrove, Wren's elder sister, ages 3-11 (ch 3-5)
+    who: Maribel Ashgrove, Wren's elder sister, ages 3-9 (ch 3-4)
     approved: {engine_voice: Laomedeia, sample: results/samples/s-0012_MARIBEL_CHILD_B_laomedeia.mp3, date: 2026-11-18}
     voice: Little girl; bossy, fierce and loving, prone to grand announcements.
   MARIBEL_GIRL:
-    who: Maribel Ashgrove, ages 12-15 (ch 6-8)
+    who: Maribel Ashgrove, ages 11-15 (ch 5-8)
     approved: {engine_voice: Autonoe, sample: results/samples/s-0011_MARIBEL_GIRL_A_autonoe.mp3, date: 2026-11-18}
     voice: >-
       Girl in her early teens; fierce and protective at night, starting to learn her public face.
@@ -355,3 +355,72 @@ voices:
     who: Cassian's mother, the smith's wife at Ember Cross
     approved: {engine_voice: Sulafat, sample: results/samples/s-0062_VALE_MOTHER_B_sulafat.mp3, date: 2026-11-18}
     voice: Adult working woman, warm, a lopsided smile you can hear; calls everyone "love".
+
+  # --- Arc 3 (ch 30-42), added 2026-11-23; not yet sampled ----------------------------------------
+  LEM:
+    who: Lem the carter of the Dawn Sisters' hospice at Brindle (arc 2-3); Mother Hild's messenger
+    age: 60s
+    voice: >-
+      Old thin countryman, sour and dry, whistles through his teeth. Says as little as he can
+      ("I carry them. I don't read them."), but what he does say is kind underneath.
+  NED_COSTER:
+    who: Ned Coster, an Ashgrove levy man, 20, pulled out from under a drake at the ford (ch 31)
+    age: 20
+    voice: Big plain fair-haired farm lad; shy, goes red, honest and halting.
+  VOSS:
+    who: Baron Aldric Voss of the Ironhills, mine-lord and Edric's creditor (ch 32, 37)
+    age: about 50
+    voice: >-
+      Tall, spare, clever gentleman; light, dry, perfectly pleasant, a magistrate's courtesy. Never
+      raises his voice. The menace is in how reasonable and kind he sounds, even over a child on a
+      cot. Not a growling villain.
+  CLEMENT:
+    who: Brother Clement, a notary of the Church's Court of Debts at Solmere (ch 32, 37)
+    age: about 30
+    voice: >-
+      Young thin priest, careful and precise, gently regretful; a mild bright clerk's voice. In
+      ch 37 it cracks with fear and conscience.
+  THOLE:
+    who: Master Thole, Baron Voss's steward, the buyer from the barn at Sallow Cross (ch 32, 41)
+    age: 40s
+    voice: Thin, hard man of business; in ch 41 thick with grief and outrage for his dead lord.
+  REYNE:
+    who: Tomas Reyne, a Wendle miller's son and grain trader, Maribel's suitor (ch 33-34)
+    age: 26
+    voice: >-
+      Grave, plain, honest young man; practical and exact about grain, awkward with ladies, a
+      small dry smile. Goes red when Maribel offers him tea.
+  CLERK:
+    who: The Church clerk sent to find Rook at Cobb's Ford (ch 35, 41)
+    age: about 35
+    voice: >-
+      Agreeable, ordinary, pleasant man with a walking stick; mild and patient, as to an obstinate
+      servant. The pleasantness is a tool.
+  MINE_GUARD:
+    who: A guard in grey on the stool at the test-room door (ch 37)
+    voice: Rough man, startled, two words.
+  GARROW:
+    who: Garrow, the stout man in the leather apron who holds the children down (ch 37)
+    voice: Stout, frightened, grovelling; a thin voice from a big man.
+  LINNET:
+    who: Linnet, child number 19 from Voss's test-room, about 8; pale-eyed (ch 37-39)
+    age: 8
+    voice: >-
+      Small girl, grey and flat, almost no feeling left in her voice; careful with words, as if
+      each one were new. Must sound distinct from ROOK_CHILD.
+  LISLE:
+    who: Corvin Lisle, the Church's Examiner from the Luminant's office (ch 38-39)
+    age: 40s
+    voice: >-
+      Lean, tired magistrate; clear, dry, level, formal. Reads a writ without colour. Not unkind,
+      and once or twice a reluctant respect shows through.
+  SERVANT:
+    who: An Ashgrove servant in the hall gallery (ch 39)
+    voice: A frightened woman's whisper.
+  DAVY:
+    who: Davy Fenn, Marta's son, 15 (ch 41)
+    age: 15
+    voice: Gangly teenage boy, terrified, voice cracking; awkward kindness.
+  JORY:
+    who: Jory Ludd, an Iron Company sentry who joins the Ninth (ch 42)
+    voice: Ordinary young sellsword; a sentry's challenge, then gaping, then shouting for the captain.

@@ -17,9 +17,12 @@ The only post effect allowed is VHAROTH's reverb and sub-bass layer. A voice wit
 `cast.json` is locked to that engine voice. Update `voice-map.json` to match it.
 
 ## Voice samples first (`samples/requests/`)
-All voices are now approved and locked in `cast.json` (`approved.engine_voice`). Before the
-chapters, make `results/voice-map.json` match those engines exactly. Do any open sample requests
-first, in `request_id` order.
+Voices with `approved` in `cast.json` are locked to `approved.engine_voice`; make
+`results/voice-map.json` match those engines exactly. Arc 3 (chapters 30-42) adds new voices that
+are not approved yet. Do any open sample requests first, in `request_id` order.
+**Don't produce a chapter request that uses a voice without `approved` in `cast.json`.** Bennet
+approves from the samples, and a fresh `cast.json` lands here when he does; then those chapters
+are clear to make. Produce every other request meanwhile.
 - Each `samples/requests/s-NNNN.json` names one `voice`, its `brief`, any approved `related` voices
   (the same person at another age or in another guise: match them), and real `lines` from the
   chapters, with directions.
@@ -30,9 +33,9 @@ first, in `request_id` order.
 - Write `results/samples/batch-<first_id>-<last_id>.done` when a batch is finished.
 
 ## Order
-Produce the requests in `request_id` order (a-0030 first). The first ten are chapters 20–29, which
-Bennet needs first, to review them. Chapters 1–19 come after. Earlier chapter requests (a-0001 to
-a-0029) were withdrawn and must not be produced.
+Produce the requests in `request_id` order. Earlier chapter requests (a-0001 to a-0029) were
+withdrawn and must not be produced. When a chapter has been queued more than once, only its newest
+request counts: skip an older one you haven't made yet, and don't remake one you have.
 
 ## Request file: `requests/<request_id>.json`
 ```json

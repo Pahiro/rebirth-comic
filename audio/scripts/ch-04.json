@@ -900,37 +900,37 @@
    "n": 119,
    "voice": "WREN_NARRATOR",
    "role": "narration",
-   "text": "I let my knees go and sat down in the dirt.",
+   "text": "I let my knees go and sat down in the dirt, and looked up at him, and said nothing at all.",
    "pause_after": 0.5
   },
   {
    "n": 120,
-   "voice": "WREN_CHILD",
-   "role": "dialogue",
-   "text": "\"Oh!\"",
-   "direction": "age 7, putting on her best high little-girl voice",
-   "pause_after": 0.25
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "Master Rusk didn't say anything either, for quite a long time.",
+   "pause_after": 0.5
   },
   {
    "n": 121,
-   "voice": "WREN_NARRATOR",
-   "role": "narration",
-   "text": "I said, in my best high little voice.",
+   "voice": "RUSK",
+   "role": "dialogue",
+   "text": "\"Fell over,\"",
+   "direction": "after a long silence, dry, not fooled",
    "pause_after": 0.25
   },
   {
    "n": 122,
-   "voice": "WREN_CHILD",
-   "role": "dialogue",
-   "text": "\"I fell over.\"",
-   "direction": "age 7, putting on her best high little-girl voice",
-   "pause_after": 0.5
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "he said at last.",
+   "pause_after": 0.25
   },
   {
    "n": 123,
-   "voice": "WREN_NARRATOR",
-   "role": "narration",
-   "text": "Master Rusk didn't say anything for quite a long time.",
+   "voice": "RUSK",
+   "role": "dialogue",
+   "text": "\"Did you, my lady.\"",
+   "direction": "after a long silence, dry, not fooled",
    "pause_after": 0.5
   },
   {
@@ -944,8 +944,8 @@
    "n": 125,
    "voice": "RUSK",
    "role": "dialogue",
-   "text": "\"Fell over,\"",
-   "direction": "wiping his eyes, laughing",
+   "text": "\"Get up,\"",
+   "direction": "wiping his eyes, still laughing",
    "pause_after": 0.25
   },
   {
@@ -953,28 +953,17 @@
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "he said, wiping his eyes with his three-fingered hand.",
-   "pause_after": 0.25
-  },
-  {
-   "n": 127,
-   "voice": "RUSK",
-   "role": "dialogue",
-   "text": "\"Fell over. Get up, my lady.\"",
-   "stress": [
-    "Fell over."
-   ],
-   "direction": "wiping his eyes, laughing",
    "pause_after": 0.5
   },
   {
-   "n": 128,
+   "n": 127,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I got up. He looked across the yard at the groom in the stable door until the groom remembered something he had to do inside.",
    "pause_after": 0.5
   },
   {
-   "n": 129,
+   "n": 128,
    "voice": "RUSK",
    "role": "dialogue",
    "text": "\"Again,\"",
@@ -982,14 +971,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 130,
+   "n": 129,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "he said.",
    "pause_after": 0.25
   },
   {
-   "n": 131,
+   "n": 130,
    "voice": "RUSK",
    "role": "dialogue",
    "text": "\"And this time, don't fall over.\"",
@@ -997,21 +986,21 @@
    "pause_after": 2.0
   },
   {
-   "n": 132,
+   "n": 131,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "He worked it out within a week. I knew he would.",
    "pause_after": 0.5
   },
   {
-   "n": 133,
+   "n": 132,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "He didn't ask the questions I was afraid of. He didn't ask who'd taught me, or where a seven-year-old had learned a step that he said, frowning, wasn't any school he'd ever seen, or how a Ninth Grade girl, which the whole house would have told him by his first supper, could move like that at all. He just watched me, with those slow, sharp old eyes, and on the seventh day, when I'd put him on the ground for the first time, he lay in the dirt looking up at the sky.",
    "pause_after": 0.5
   },
   {
-   "n": 134,
+   "n": 133,
    "voice": "RUSK",
    "role": "dialogue",
    "text": "\"Your lady mother,\"",
@@ -1019,14 +1008,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 135,
+   "n": 134,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "he said to the clouds,",
    "pause_after": 0.25
   },
   {
-   "n": 136,
+   "n": 135,
    "voice": "RUSK",
    "role": "dialogue",
    "text": "\"wants me to teach you to hold a sword like a lady. Something pretty. For a girl to show off at a summer fair.\"",
@@ -1034,14 +1023,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 137,
+   "n": 136,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "He sat up, with a grunt.",
    "pause_after": 0.25
   },
   {
-   "n": 138,
+   "n": 137,
    "voice": "RUSK",
    "role": "dialogue",
    "text": "\"So that's what I'll tell her I'm doing.\"",
@@ -1049,7 +1038,7 @@
    "pause_after": 0.5
   },
   {
-   "n": 139,
+   "n": 138,
    "voice": "WREN_CHILD",
    "role": "dialogue",
    "text": "\"Why?\"",
@@ -1057,21 +1046,21 @@
    "pause_after": 0.25
   },
   {
-   "n": 140,
+   "n": 139,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I said.",
    "pause_after": 0.5
   },
   {
-   "n": 141,
+   "n": 140,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "He looked at me.",
    "pause_after": 0.25
   },
   {
-   "n": 142,
+   "n": 141,
    "voice": "RUSK",
    "role": "dialogue",
    "text": "\"Because if I tell anyone what I've seen in this yard, my lady, they'll take you somewhere and find out how it works. And I've seen what that looks like.\"",
@@ -1079,14 +1068,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 143,
+   "n": 142,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "He got to his feet and dusted off his breeches.",
    "pause_after": 0.25
   },
   {
-   "n": 144,
+   "n": 143,
    "voice": "RUSK",
    "role": "dialogue",
    "text": "\"Besides. I've been waiting forty years for one student worth all of it. I'm not handing you over to a lot of priests.\"",
@@ -1094,28 +1083,28 @@
    "pause_after": 0.5
   },
   {
-   "n": 145,
+   "n": 144,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "He had been singing since the second morning.",
    "pause_after": 0.5
   },
   {
-   "n": 146,
+   "n": 145,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "He had a terrible voice. Deep, cracked and flat, and he sang the old marching songs with the wrong words, very loudly, the whole time we sparred. For a while I thought he just liked singing. It took me a month to realise that from the house, all anyone could hear of my lessons was an old knight bellowing \"The Bold Lancer of Ostmere\" off-key, and that over that racket, nobody could hear the sound of wood hitting wood at a speed no seven-year-old should be able to manage. My mother came down to the yard gate twice that first month and stood there for a while. Both times I fell over a great deal, and Master Rusk sang louder.",
    "pause_after": 2.0
   },
   {
-   "n": 147,
+   "n": 146,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "The night after that first lesson, Maribel was already in my bed when I came up, with the quilt over her head.",
    "pause_after": 0.5
   },
   {
-   "n": 148,
+   "n": 147,
    "voice": "MARIBEL_CHILD",
    "role": "dialogue",
    "text": "\"Nurse says you've got a sword master,\"",
@@ -1123,14 +1112,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 149,
+   "n": 148,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "she said from under it.",
    "pause_after": 0.25
   },
   {
-   "n": 150,
+   "n": 149,
    "voice": "MARIBEL_CHILD",
    "role": "dialogue",
    "text": "\"She says he's a hundred.\"",
@@ -1138,28 +1127,28 @@
    "pause_after": 0.5
   },
   {
-   "n": 151,
+   "n": 150,
    "voice": "WREN_CHILD",
    "role": "dialogue",
    "text": "\"Sixty.\"",
    "pause_after": 0.5
   },
   {
-   "n": 152,
+   "n": 151,
    "voice": "MARIBEL_CHILD",
    "role": "dialogue",
    "text": "\"Is he nice?\"",
    "pause_after": 0.5
   },
   {
-   "n": 153,
+   "n": 152,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I thought about it. About the salute, and the laugh.",
    "pause_after": 0.5
   },
   {
-   "n": 154,
+   "n": 153,
    "voice": "WREN_CHILD",
    "role": "dialogue",
    "text": "\"Yes,\"",
@@ -1167,21 +1156,21 @@
    "pause_after": 0.25
   },
   {
-   "n": 155,
+   "n": 154,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I said, and was surprised to find I meant it.",
    "pause_after": 0.5
   },
   {
-   "n": 156,
+   "n": 155,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "Maribel yawned against my shoulder.",
    "pause_after": 0.25
   },
   {
-   "n": 157,
+   "n": 156,
    "voice": "MARIBEL_CHILD",
    "role": "dialogue",
    "text": "\"Mistress Hollin says I was the best lady she ever finished, and you're the worst.\"",
@@ -1189,14 +1178,14 @@
    "pause_after": 0.5
   },
   {
-   "n": 158,
+   "n": 157,
    "voice": "WREN_CHILD",
    "role": "dialogue",
    "text": "\"She said I was a lady.\"",
    "pause_after": 0.5
   },
   {
-   "n": 159,
+   "n": 158,
    "voice": "MARIBEL_CHILD",
    "role": "dialogue",
    "text": "\"She said it despairingly.\"",
@@ -1207,14 +1196,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 160,
+   "n": 159,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "She was quiet for a while. Then, half asleep, to the ceiling:",
    "pause_after": 0.25
   },
   {
-   "n": 161,
+   "n": 160,
    "voice": "MARIBEL_CHILD",
    "role": "dialogue",
    "text": "\"You'll be careful, won't you? With the swords.\"",
@@ -1222,21 +1211,21 @@
    "pause_after": 0.5
   },
   {
-   "n": 162,
+   "n": 161,
    "voice": "WREN_CHILD",
    "role": "dialogue",
    "text": "\"I'm always careful,\"",
    "pause_after": 0.25
   },
   {
-   "n": 163,
+   "n": 162,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I said.",
    "pause_after": 0.5
   },
   {
-   "n": 164,
+   "n": 163,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "In the dark, under my breastbone, the shard turned over once, as if it were laughing at me.",
