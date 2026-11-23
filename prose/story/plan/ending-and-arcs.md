@@ -246,7 +246,7 @@ LoRA matters. Later chapters could be leaner, at 40–60 panels like most webtoo
 
 ### The old timeline (what Cassian knew)
 - In the war's fifth year, Cassian (26) found a starving 9-year-old standing untouched in the ash
-  of a burned village: **Lessing**, the farm village she'd been sold to (ch 2). He never knew she was
+  of a burned village: **Lessing**, the farm village that took her in when she came down out of the hills (ch 2). He never knew she was
   born at Lantern Hill. Dragonfire had passed over her. She never said where she came from, and
   he never pushed.
 - She followed the Iron Company and wouldn't leave. He saw that she drew mana faster than any
@@ -259,10 +259,32 @@ LoRA matters. Later chapters could be leaner, at 40–60 panels like most webtoo
 - **Rook had been in Merrow's charity before, in the old timeline too.** Merrow's "refugee charity"
   isn't just a slave trade. It quietly buys up dragon-touched children for the Church, the ones the
   Kindling Rite would grade Ninth, and the Church keeps them as a cover-up. In the old timeline,
-  4-year-old Rook was sold on to a farming family as a field hand at Lessing, and she was in their
+  4-year-old Rook's line got its seal: *to Wendle*, then the black trials in Voss's works, which she
+  failed; she got out of the cart taking the failed girls away and came down at Lessing, where a
+  farming family took her in as a field hand (Bennet, 2026-11-23; `characters/rook.md`, what she saw).
+  She was in their
   village when it burned at 9. She was in a cage at 4 and never told him.
 - That's the twist that makes the first honeypot personal: Cassian never knew the worst part of his
   daughter's life. Wren finds the cage he never saw.
+
+### Who ever learns it (Bennet, 2026-11-23)
+- **Nobody, until arc 10.** Cassian never knew; old-life Rook told nobody. The reader can piece it
+  together without being told: the empty seal column (ch 11), the cup rule (ch 2: "She never took a
+  cup from anybody's hand"), number nineteen's practised shake at Voss's dropper (ch 37). "Don't look
+  away. Okay?" on the altar (ch 2) is the rule she learned in the room by the works gate, where she
+  was told to keep her eyes shut and didn't; and on the altar the girl who once ran doesn't.
+- **The habit this Rook doesn't have (ch 42).** She takes Odo's bowl out of a stranger's hands
+  without looking up; Wren notices ("In the old life she'd never once taken a cup from anybody's hand
+  but mine") and doesn't know why it's different.
+- **Arc 10, Auren (proposal).** His time dominion gives "glimpses of moments", and he has watched
+  every loop. Among the first glimpses Wren is given: the room by the works gate at night, a small
+  girl with her eyes open, and the cart. Silent, three or four panels, composed as a mirror of the
+  ch 11 pens (a child awake in the dark behind a door), not a flashback; generated, since it was
+  never on the page. It lands before she breaks the thread: the one thing she did in the barn,
+  "Tonight", kept a child out of that room. Proof, for her alone, that this life counts, and part of
+  what pays for never coming back. It isn't praise: it shows Cassian's blind spot (he asked once, and
+  not again) and leaves Rook a child who survived something and kept it to herself. Nobody says it
+  aloud, and Wren never tells Rook.
 
 ### Together in this timeline
 - **Arc 1–2:** Rook (4–6) is hidden with a foster family on a farm Wren pays for in secret. Wren
