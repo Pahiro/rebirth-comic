@@ -62,11 +62,12 @@
   borderfolk hardest. It's the Church's crime, not something wrong with the people.
 - **Rook's own arc (arc 8):** Merrow's ledger names a borderfolk village on the eastern ridges. When
   Rook goes looking, she's going home to a place she's never seen.
-- **Lessing** (CLAUDE DECIDED 2026-11-20): a borderfolk farm village under the eastern ridges, where the
-  old-life Rook was a field hand from four; it burned in the war's fifth year (ch 2). Not her birth
+- **Lessing** (CLAUDE DECIDED 2026-11-20; route Bennet 2026-11-23): a borderfolk farm village under the
+  eastern ridges, where the old-life Rook came down out of the hills at about five, having got out of a
+  cart from Voss's works (`characters/rook.md`), and was taken in as a field hand; it burned in the war's fifth year (ch 2). Not her birth
   village (Lantern Hill, ch 11).
 - **When the war starts,** the borderfolk villages are the first to burn. In the old life, that's how
-  9-year-old Rook ended up standing in the ash, sold on to a borderfolk farming family.
+  9-year-old Rook ended up standing in the ash, a runaway taken in by a borderfolk farming family.
 
 ## Travel times (for consistency)
 | Route | On horseback | Army on the march |

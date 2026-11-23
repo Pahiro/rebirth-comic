@@ -255,7 +255,8 @@ What makes Wren's narration sound like her. Keep these, but don't lean on them.
 | **Ned Coster wants to thank "a lad"** who pulled him out; Petch: "I'll say it again, if anyone asks" | ch 31 | Alibi; the thank-you in a later arc |
 | **Edric afraid**; "A man ought not to say a thing like that. It is a promise" | ch 31 | The disowning (ch 39) |
 | **Voss's left glove** never comes off | ch 32 | The test-room (ch 37) |
-| **Master Thole's ring and red mud** | ch 11, 32 | Merrow's buyer, new to the private sale the spring of ch 11 (the Duke courts him: "These are the ones I told you of"); his gold buys for the drug work, "two years finding the proportion" (ch 37) |
+| **Master Thole's ring and red mud** | ch 11, 32 | Merrow's buyer, new to the private sale the spring of ch 11 (the Duke courts him: "These are the ones I told you of"); the gold buys plain children for what is never said; the drug work takes pale ones under the seal (ch 37) |
+| **Old-life Rook's route** (never on the page): the seal, the black trials, the cart she got out of, Lessing. Mirrors: number nineteen at Harrow's End, who opens her mouth "the way you'd open a door you'd been told to" (ch 37); the applewood fox, "Foxes are clever. They always get out." (ch 12); "I fell off a wall" (ch 1–2) | ch 1, 2, 11, 12, 37 | Silent mirror only; Wren never learns it. Rook's own arc (arc 8) could brush it if she finds the ledger line |
 | **Eleven sealed wagons**, "paid for the stabling, and for not counting" | ch 32 | Edric's real reason; the convoys (arc 9) |
 | **Clement writes in his little book**, watching the gallery window | ch 32 | He names her in ch 37 |
 | **Isolde's napkin** (ch 31) and **Voss's napkin**, both folded in half | ch 31, 32 | The disowning (ch 39) |

@@ -134,10 +134,17 @@ doesn't, he never looks at in daylight.
   sees the same man at Voss's elbow. **New to the private sale that spring** (Bennet, 2026-11-23): the
   Duke courts him ("These are the ones I told you of… Nobody will come asking after any of them, I
   promise you that. My steward's very careful."). Voss's works already took Merrow's labour boys,
-  *Ironhills, labour, 3 silver*; the gold sale is for the drug work begun that year ("We have been two
-  years finding the proportion", ch 37). "Ten gold" is the Duke's asking price, pitched high to a new
+  *Ironhills, labour, 3 silver*. The gold buys plain children for what is never said (Bennet,
+  2026-11-23: to men like these, the boys are labour and the girls are sold to men; "the face will
+  mend"). The drug work is fed separately, with pale children under the Church's seal: *sent on for the
+  black trials, per W.* ("The pale ones respond best", ch 37). "Ten gold" is the Duke's asking price, pitched high to a new
   buyer (coinage: `wartime-logistics.md`). In ch 41 he is "a man who had been in a pen on a straw floor
   with a duke": his first sale at Sallow Cross was also the last one there.
+- **The old life, Rook's route** (Bennet, 2026-11-23): with nobody in the barn, Rook's line got its
+  seal; she went *to Wendle* and on to the black trials in Voss's test room, failed them, and got out
+  of the cart taking her away to the girls' fate (`characters/rook.md`). Never on the page and never
+  told; the reader sees it only in the mirror of ch 37 (number nineteen's "small, weary, practised
+  shake"; she opens her mouth "the way you'd open a door you'd been told to").
 - **Master Fane**, his steward, keeps the Refuge and the ledger, and writes the private-sale lines in his
   own hand.
 

@@ -80,12 +80,22 @@ ch 1–2, review as your old-life self**, and know only what that Rook knew.
 - **Sixteen at the Throat**, in the twelfth year of the war. Wiry, scowling, cropped black hair, pale
   eyes "the priests made the sign of the Dawn at", scarred arms, the thin white scar through her right
   eyebrow. A spear. Radiant, and terrifying.
-- **Her history, as she knows it:** a cage at four, then sold on to a borderfolk farming family as a
-  field hand at **Lessing**, a farm village under the eastern ridges (ch 2: "Found unburnt in the ashes
-  of Lessing"; CLAUDE DECIDED 2026-11-20, Bennet to confirm: Lessing is not where she was born, which
-  was Lantern Hill, and Cassian never knew Lantern Hill); their village burned in the war's fifth year, and she stood untouched in the ash, nine and
-  starving, the only one left. She has told nobody any of it. Asked about the scar, she says she fell off
-  a wall, grins and changes the subject. The one time Cassian asked her real name she went white and
+- **Her history, as she knows it** (Bennet, 2026-11-23, replacing the "sold on" version of
+  2026-11-20): a cage at four, in Merrow's barn at Sallow Cross. Nobody came for her in that life, so
+  her line got its seal: the Church buyer took her *to Wendle*, and she was *sent on for the black
+  trials, per W.*: the test room in Voss's works at Harrow's End (ch 37), among the first children
+  dosed while they were still "finding the proportion". She had the draconic quality, so the dose
+  didn't kill her, and it didn't take either. A girl who fails the trials is worth one thing to those
+  men, and she was being carted out of the works to it when **she got out**: a child of four or five,
+  out of a closed cart, at night, alone. (What the cart was for is never said, on the page or by her.)
+  She walked toward the hills that looked like home and came down at **Lessing**, a borderfolk farm
+  village under the eastern ridges, where a farming family took her in without asking and worked her
+  as a field hand. Lessing is not where she was born (Lantern Hill, which Cassian never knew). It
+  burned in the war's fifth year, and she stood untouched in the ash, nine and starving, the only one
+  left (ch 2: "Found unburnt in the ashes of Lessing"). She has told nobody any of it. They took her
+  name in the works and gave her a number; she has never said it, or the number, since. Asked about
+  the scar, she says she fell off a wall, grins and changes the subject: the lie of a child who learned
+  that the truth gets you sent back. The one time Cassian asked her real name she went white and
   silent and didn't eat for a day.
 - **The company:** she followed the Iron Company for a week, picking through what they left, and
   couldn't be chased off. They called her Rook; she decided that was her name. They gave her the day
