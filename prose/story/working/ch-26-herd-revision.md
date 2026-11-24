@@ -1,8 +1,9 @@
 # Draft: the herd at Scarrow (ch 25 setup, ch 26 opening)
 
-**Status: draft for Bennet, 2026-11-24. Not in canon yet.** If approved, it replaces the text in
-`prose/chapters/` named below. The ch 25 and ch 26 audio then get rebuilt and requeued. Parts 25 and 26
-aren't built, so no art changes.
+**Status: applied 2026-11-24.** Bennet approved it, including Hodge's death on the page. It's now in
+`prose/chapters/`; this file is kept as the record. One change while applying: the kite's victim is "the
+man on Dagny's right" (the one who put his hand to his breastbone at the call, ch 25), so he isn't in the
+same place as Hodge. Parts 25 and 26 aren't built, so no art changes.
 
 **Why:** the herd phase read too easy. One kind of animal ran onto a spear wall, which is what a spear
 wall is for. The revision gives the line three problems at once, each from a kind in
@@ -11,7 +12,7 @@ wall is for. The revision gives the line three problems at once, each from a kin
 2. **Ash-drakes** pour into the gaps and spit tar.
 3. **Cinder-kites** come down from above, where nobody is looking.
 
-It also shows two of the five dead before the Drover arrives. Hodge dies under a slag-back. The man three
+It also shows two of the five dead before the Drover arrives. Hodge dies under a slag-back. The man on Dagny's right
 places down dies with his hands over his eyes, after a kite rakes his face. So Scarrow's cost isn't all
 Tam's.
 
@@ -105,7 +106,7 @@ paragraph, as now.)*
 > Corin shouted, and the twins stopped shooting into the heap and started shooting up. Somewhere back at the wagons the horses
 > were screaming.
 >
-> A man three places down put his hands up to his face. He'd let go of his spear to do it. A drake came down off the heap at him
+> The man on Dagny's right put his hands up to his face. He'd let go of his spear to do it. A drake came down off the heap at him
 > and he never took them away.
 >
 > "Hold," said Gage, and his voice carried the whole length of our line without his shouting. "Hold. Hold."

@@ -422,6 +422,31 @@ characters:
       wedge-shaped head with small deep-set glossy black eyes and a lipless mouth of short black teeth; the
       throat and the underside of the neck glow a dull ember-red from inside, like a forge seen through
       slate; no wings, no horns, no frills
+  slag_back:
+    aka: [slag-back, drake, beast]
+    # derived (ch 25-26; prose/story/world/bestiary.md): the ash-drake's heavier Cinderlands cousin. It charges
+    # like a ram, and spears break on the brow shield. No tar to speak of. Four legs, always.
+    creature: true
+    identity: >-
+      a slag-back drake: a low, broad, very heavy, wingless reptilian beast the size of a hay cart, about 5 m long
+      from snout to tail-tip and 1.8 m high at the shoulder, twice the bulk of an ash-drake; exactly four short,
+      thick, straight legs like posts, with blunt black claws; a short heavy tail; the whole front of the head
+      covered by one flat blunt shield of bone, like the face of an anvil, with small deep-set dull eyes under
+      its lower edge and a short lipless mouth of black teeth beneath; thick rough uneven plates down the back
+      and flanks like heaped furnace slag, near-black with rust-red at their edges; the throat glows only
+      faintly dull red; no wings, no horns, no spikes, no frills
+  cinder_kite:
+    aka: [kite, kites, beast]
+    # derived (ch 25-26; bestiary.md): a small Cinderlands wyvern. Flocks follow the packs and dive on faces and
+    # horses. No tar and no glow. Two legs and two wings, and the wings are its arms (no forelegs).
+    creature: true
+    identity: >-
+      a cinder-kite: a small wyvern, the body the size of a goose, about 3 m across the wings; exactly two legs
+      and two wings, the wings being its arms, with no forelegs; thin leathery wings the grey of ash, with a
+      smoky orange showing through the skin where the light comes through them; a long thin neck and a long
+      narrow head like a heron's, with a pointed beak-like snout of small teeth and small black eyes; long
+      scaly legs with long hooked black talons; a thin tail as long as the body; dull grey scales; no glow, no
+      fire, no horns, no frills
   rusk_horse:
     aka: [grey horse, horse]   # names the blocking may use (autoplace matches tails to faces by them)
     # Rusk's "grey horse older than I was" (ch 4) and "his old one" (ch 5); matched to 04-p52/p53.

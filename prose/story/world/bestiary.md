@@ -1,6 +1,7 @@
 # Bestiary: drakes and their kinds
 
-Written 2026-11-24 at Bennet's request. **Draft, proposal.** The tiers come from `power-and-seal.md`.
+Written 2026-11-24 at Bennet's request. **The Cinderlands kinds are canon** since the ch 25–26 herd
+revision was applied (2026-11-24). The other lands are still sketches. The tiers come from `power-and-seal.md`.
 What's new here is that drakes come in kinds, that the kinds follow the land they come from, and what
 each kind looks like and does. Like all lore, none of this is explained on the page. Wren names a kind
 the way a soldier would, and the panel shows it.
@@ -40,7 +41,8 @@ frost (ch 23).
 - **Old ash-drakes:** the bridge drake and the gate drake (ch 13), and the quarry drake (ch 21, one milky
   eye, "it had known exactly where the men with crossbows would go").
 
-### Slag-back *(new)*
+### Slag-back
+*On the page from ch 25. `bible.yaml: slag_back`; sheet needed before part 26.*
 - **Look:** a heavier cousin of the ash-drake. Low and broad, the size of a hay cart: about 5 m long and
   1.8 m at the shoulder, twice an ash-drake's weight. Four short legs like posts. The **brow is a single
   blunt shield of bone**, like the face of an anvil. Thick, rough plates down the back that look like heaped
@@ -57,7 +59,8 @@ frost (ch 23).
 - **Comic:** "exactly four legs, low and broad; a flat bone shield over the brow; never horns, never
   spikes". Needs a sheet, with a man standing next to it for scale.
 
-### Cinder-kite *(new)*
+### Cinder-kite
+*On the page from ch 25. `bible.yaml: cinder_kite`; sheet needed before part 26.*
 - **Look:** a small wyvern. **Two legs and two wings**, and the wings are its arms (no forelegs). The body is
   goose-sized, about 3 m across the wings. Leathery wings the grey of ash, with a smoky orange showing
   through the skin against the light. A long thin neck and a narrow head like a heron's. Long hooked
@@ -94,4 +97,4 @@ aren't covered here.
 | 13 | Ash-drakes in the Ashfall. Old ash-drakes at the bridge and the gate |
 | 17, 18 | Ash-drake packs (Thorley's End; tar at Ketter's Ford) |
 | 21 | Old ash-drake at the quarry |
-| 25–26 | The herd at Scarrow. *(Proposed revision: ash-drakes with slag-backs and cinder-kites among them; see `working/ch-26-herd-revision.md`)* |
+| 25–26 | The herd at Scarrow: ash-drakes, with slag-backs and cinder-kites among them. "Packs don't mix" (ch 25). Slag-backs break the spears, and Hodge goes under one; a kite takes the face of the man on Dagny's right (ch 26) |
