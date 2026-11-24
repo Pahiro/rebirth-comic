@@ -3230,3 +3230,142 @@ events:
   - at: 23/p96
     set:
       old_tam.holding: horn_cup
+  # ── Part 24 / chapter 24: The Bride ────────────────────────────────────────
+  - at: 24/p01
+    set:
+      time: dusk
+      weather: still, warm late-summer evening, the smoke going straight up
+      wren.outfit:
+        base: 'dressed as a young sellsword lad, bareheaded (the half-helm is off): a man''s sleeved jerkin of brown leather worn soft and dark at the seams, laced at the front, too big for her across the
+          shoulders and hanging loose to mid-thigh, the stitching gone at the left cuff; under it a plain undyed linen shirt; dark-brown wool breeches; a plain black leather belt with a short knife in a sheath
+          on the right hip and a leather sword frog on the left hip; good black leather knee boots, too fine for a sellsword'
+        back: the plain back of the loose brown leather jerkin, too wide across her shoulders
+      wren.hair: very dark brown hair, almost black, cropped short and ragged at the nape, a little evened out, the blunt fringe; no cap
+      wren.holding: brenna_sword
+      old_tam.holding: tam_ladle
+      gage.holding: ''
+    note: '"The company was out at the foot of the ridges by then" (prose); Ash bareheaded off duty, cleaning the sword on the wagon tongue, as 23/p13.'
+  - at: 24/p07
+    set:
+      wren.holding: hild_stopper
+    note: '"put something in my hand without a word" (prose).'
+  - at: 24/p12
+    set:
+      time: nightfall
+      wren.holding: ''
+      gage.holding: outpost_reports
+      old_tam.holding: ''
+    note: '"reading the outposts'' reports with his finger under the line" (prose).'
+  - at: 24/p16
+    set:
+      time: night, after the second watch changed
+      weather: clear, starry, no moon
+      wren.outfit:
+        base: 'dressed as a young sellsword lad: an old pot-shaped steel half-helm with a single nose-guard and a hammered-out dent in the crown, worn low over her brows so its brim shades her eyes; a man''s
+          sleeved jerkin of brown leather worn soft and dark at the seams, laced at the front, too big for her across the shoulders and hanging loose to mid-thigh, the stitching gone at the left cuff; under
+          it a plain undyed linen shirt; dark-brown wool breeches; a plain black leather belt with a short knife in a sheath on the right hip and a leather sword frog on the left hip; good black leather knee
+          boots, too fine for a sellsword'
+        back: the plain back of the loose brown leather jerkin, too wide across her shoulders; the back of the steel half-helm
+      wren.hair: very dark brown hair, almost black, cropped short, hidden under the steel half-helm; only a few short dark strands show at the nape
+      gage.holding: ''
+    note: Riding out on duty in the half-helm ("Nobody looks at a lad in a dented helm"), as 21/p55.
+  - at: 24/p19
+    set:
+      time: a hazy summer afternoon, weeks before (remembered)
+      weather: hazy and hot
+    note: 'Remembered: "a white figure on a tall bay at the head of a column, riding along the outposts" (prose). Generated, never on the page before.'
+  - at: 24/p20
+    set:
+      time: the small hours of the night
+      weather: clear, starry, no moon
+  - at: 24/p21
+    set:
+      time: an hour after dawn
+      weather: fine late-summer morning, mist lying in the fields
+    note: '"I came into the yard behind the hospice barn an hour after dawn, with the grey lathered and blowing" (prose).'
+  - at: 24/p22
+    set:
+      wren.holding: water_bucket
+  - at: 24/p24
+    set:
+      wren.holding: ''
+  - at: 24/p25
+    set:
+      wren.outfit:
+        base: bareheaded; the jerkin and shirt off and hung over the stall partition; a long strip of plain white linen wound flat and tight three times round her chest like a bandage for a cracked rib, covering
+          her completely from her armpits to the bottom of her ribs; bare shoulders and arms; dark-brown wool breeches, a plain black leather belt with a short knife in a sheath on the right hip, good black
+          leather knee boots
+        back: her bare shoulder blades above the flat white linen strip wound round her ribs; the breeches and belt below
+      wren.hair: very dark brown hair, almost black, cropped short and ragged at the nape, a little evened out, the blunt fringe; no cap
+    note: '"The jerkin. The shirt. The linen." The 23/p06 binding look word for word (wren-v53 reused); back shot from the shoulders up only. After the linen is off she is shown only as hands until she is
+      in the habit.'
+  - at: 24/p33
+    set:
+      sister_agnet.holding: nail_brush
+    note: '"A nail-brush. A stiff one, with a wooden back, the kind the surgeons used" (prose).'
+  - at: 24/p34
+    set:
+      sister_agnet.holding: ''
+      wren.holding: nail_brush
+  - at: 24/p37
+    set:
+      time: morning
+      wren.outfit:
+        base: 'the habit of a Dawn Sisters'' novice: an ankle-length loose gown of undyed mid-grey wool with long plain sleeves and a high round neck, a plain grey wool cord tied at the waist; a close white
+          linen coif covering all her hair and her ears and coming down over her shoulders, tied under the chin with white strings, so only her face shows; black wool stockings and plain black leather shoes;
+          no veil, no jewellery'
+        back: plain back of the grey novice's habit, the white linen coif hanging over the back of her shoulders
+      wren.hair: very dark brown hair, almost black, cropped short, hidden completely under the white linen coif; only the edge of the dark fringe shows at her forehead
+      wren.holding: ''
+    note: '"in my habit and my coif by the time the sun was over the barn roof" (prose); the 22/p82 habit and coif.'
+  - at: 24/p40
+    set:
+      time: mid-morning
+      mother_hild.holding: ''
+  - at: 24/p42
+    set:
+      time: noon
+      weather: hot, bright late-summer noon, dust in the air
+      halden.outfit:
+        base: polished, spotless silver-white full plate armour with gold trim along every edge, a white surcoat over it, a white leather sword belt, a longsword at the left hip in a white scabbard with a
+          gold-capped hilt; bareheaded, no helmet
+        front: a gold embroidered sunburst on the chest of the white surcoat
+        back: plain white back of the surcoat, no emblem
+      halden.holding: halden_helm
+    note: '"He was bare-headed in the sun"; "his helmet under his arm" (prose). 18/p33''s look.'
+  - at: 24/p47
+    set:
+      halden.holding: ''
+    note: Helm left with the squire for the wards (derived).
+  - at: 24/p72
+    set:
+      time: early afternoon
+  - at: 24/p85
+    set:
+      time: mid-afternoon
+  - at: 24/p91
+    set:
+      time: nightfall
+      weather: still evening, the first stars
+      wren.outfit:
+        base: 'dressed as a young sellsword lad: an old pot-shaped steel half-helm with a single nose-guard and a hammered-out dent in the crown, worn low over her brows so its brim shades her eyes; a man''s
+          sleeved jerkin of brown leather worn soft and dark at the seams, laced at the front, too big for her across the shoulders and hanging loose to mid-thigh, the stitching gone at the left cuff; under
+          it a plain undyed linen shirt; dark-brown wool breeches; a plain black leather belt with a short knife in a sheath on the right hip and a leather sword frog on the left hip; good black leather knee
+          boots, too fine for a sellsword'
+        back: the plain back of the loose brown leather jerkin, too wide across her shoulders; the back of the steel half-helm
+      wren.hair: very dark brown hair, almost black, cropped short, hidden under the steel half-helm; only a few short dark strands show at the nape
+    note: '"back at the outposts by dark, in my cap and breeches, with the linen round me three times" (prose): the cap read as the steel half-helm (the bundle''s "cap" is the same).'
+  - at: 24/p92
+    set:
+      gage.holding: outpost_reports
+  - at: 24/p97
+    set:
+      time: night
+      wren.outfit:
+        base: 'dressed as a young sellsword lad, bareheaded (the half-helm is off): a man''s sleeved jerkin of brown leather worn soft and dark at the seams, laced at the front, too big for her across the
+          shoulders and hanging loose to mid-thigh, the stitching gone at the left cuff; under it a plain undyed linen shirt; dark-brown wool breeches; a plain black leather belt with a short knife in a sheath
+          on the right hip and a leather sword frog on the left hip; good black leather knee boots, too fine for a sellsword'
+        back: the plain back of the loose brown leather jerkin, too wide across her shoulders
+      wren.hair: very dark brown hair, almost black, cropped short and ragged at the nape, a little evened out, the blunt fringe; no cap
+      gage.holding: ''
+    note: Helm off to sleep, as 23/p13.

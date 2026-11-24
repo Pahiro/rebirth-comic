@@ -1066,6 +1066,28 @@ characters:
     identity: "Hodge of the Iron Company: man, about 30, long and lanky, a long, slack, sleepy horse face with heavy-lidded eyes and three days of brown stubble"
     hair: unkempt mouse-brown hair sticking up on one side where he slept on it
     outfit: "a sagging grey quilted gambeson unlaced at the neck, brown wool trousers, scuffed boots, a brown blanket round his shoulders"
+  lem:   # derived (ch 24): "the hospice carter, a sour old man called Lem who drove the Sisters' wagon up and down behind the army"
+    aka: [Lem, carter, old carter, old man]
+    heritage: northern European-looking, fair skin weathered brown and red by years on a wagon box
+    identity: "Lem, the Dawn Sisters' hospice carter: old man, about 65, short and wiry, bandy-legged and a little hunched, a narrow sour pinched face with a long hooked nose, a toothless mouth turned down hard at the corners, deep lines, small suspicious watery-blue eyes under bushy white brows, grey-white stubble"
+    hair: thin wispy white hair sticking out from under his hat
+    outfit:
+      base: "a battered, shapeless brown felt hat with a drooping brim; a long patched carter's smock coat of faded grey-brown linen to the knee, belted with a strap; brown wool breeches; old cracked boots; a long carter's whip stuck through his belt"
+      back: "the plain back of the long patched grey-brown smock coat, the whip handle sticking up behind one shoulder"
+  dying_crossbowman:   # derived (ch 24): "a crossbowman from one of the eastern outposts, burned by the herd's outriders four days ago, who wasn't going to see the evening"
+    aka: [dying man, crossbowman, the man in the cot]
+    sheet: false
+    heritage: northern European-looking, fair skin gone grey and waxy
+    identity: "a dying crossbowman: man, about 30, gaunt, his face grey and still and glistening with sweat, sunken cheeks, half his face and his neck on the left side wrapped in yellowed linen dressings over burns, his eyes open and fixed on the roof beams"
+    hair: lank sandy hair dark with sweat
+    outfit: "lying on his back on a hospice cot under a grey wool blanket to the chest, bare-chested, his left shoulder and arm wrapped in yellowed linen dressings over burns, his right arm and hand lying on top of the blanket"
+  legless_boy:   # derived (ch 24): "a boy with no legs"
+    aka: [boy, legless boy]
+    sheet: false
+    heritage: northern European-looking, fair freckled skin
+    identity: "a young soldier, a boy of about 17 with a round freckled face, snub nose and big brown eyes, thin, sitting up in his cot"
+    hair: short red-brown hair, cropped close
+    outfit: "sitting up on a hospice cot in an undyed linen shirt, the grey wool blanket lying flat on the cot below his hips where his legs should be, both legs gone above the knee"
 powers:
   human:
     look: pale, cool white light like moonlight on steel, with small white sparks
@@ -1655,6 +1677,21 @@ props:
     description: "an old wooden pail turned upside down to sit on, its iron hoop rusty"
   gage_stool:   # ch 23: "Gage was on his stool"
     description: "a low folding camp stool of two crossed wooden legs with a worn leather seat"
+  hild_stopper:   # derived (ch 24): "a stopper from a white jar. Plain clay, with the wheel of the dawn pressed into the wax"; "scratched into the wax with a pin, very small"
+    description: "a small plain clay stopper from a white jar, about 4 cm across, the top sealed over with pale yellow wax with an eight-spoked sun wheel pressed into it; on its underside a few tiny scratches in the wax; no readable letters"
+  oat_sack:   # derived (ch 24): "a sack of oats for the company"
+    description: "a fat sack of coarse brown hessian, tied at the neck with twine, oats spilling from a small hole at one corner"
+  nail_brush:   # derived (ch 24): "a stiff one, with a wooden back, the kind the surgeons used"
+    description: "a surgeon's nail-brush: a small oblong block of pale worn wood about 10 cm long, stiff short pale bristles set in rows underneath"
+  halden_helm:   # derived (ch 24): "with his helmet under his arm"; the helm from 18/p78
+    description: "a polished silver-white knight's helm with a gold crest-ridge along the top and a raised visor, carried under the arm"
+  outpost_reports:   # derived (ch 24): "reading the outposts' reports with his finger under the line"
+    description: "a few loose sheets of cheap grey paper written over in different scrawled hands, creased from being carried; no readable letters"
+  ash_bundle:   # derived (ch 24): "the bundle on the floor, the jerkin and the breeches and the cap", the linen "coiled on the top of the pile like a sleeping snake, grey with a week's wear"
+    description: "a heap of a sellsword lad's clothes on a plank floor: a worn brown leather jerkin, a crumpled undyed linen shirt, dark-brown wool breeches, a dented old pot-shaped steel half-helm, black knee boots beside it, and coiled loosely on the very top a long strip of grimy grey-white linen a hand wide, like a sleeping snake"
+  sisters_wagon:   # derived (ch 24): "the Sisters' wagon", driven by Lem
+    sheet: true
+    description: "the Dawn Sisters' hospice wagon: a long four-wheeled farm wagon with a hooped cover of weathered off-white canvas, a big yellow eight-spoked sun wheel painted on each side of the canvas, the plank sides painted faded grey, drawn by two shaggy brown mules in rope-mended harness; a plank driver's bench at the front; nothing else painted on it"
 locations:
   throat_slope:
     setting: exterior
@@ -3263,6 +3300,230 @@ locations:
         water:
           at: [10, 15]
           desc: low over the pool looking back at the stone and the bank
+  outpost_camp:   # derived (ch 24): "a string of outposts along the foot of the ridges where the army could watch the valleys"; Gage "at his tent, with a lamp"; "my place at the end of the tent row, next to Tam's"
+    setting: exterior
+    sheet: true
+    sheet_refs: [prop:tam_pot]
+    details:
+    - {image: refsheets/prop-tam_pot-v1.png, note: "Old Tam's big black iron cook pot hanging from its tall iron tripod over the fire"}
+    description: >-
+      a sellsword company's camp at the end of summer on rough, burned, blackened grass at the foot of steep dark
+      ridges: the bare ridges rise high and black behind the camp, scorched, with dead black trees on their lower
+      slopes; one row of brown and grey canvas tents along the west side; a single larger grey tent at the south end
+      of the row with its door flap tied open; one cook fire in the middle of the camp with Old Tam's big black iron
+      pot hanging from a tall iron tripod over it; one covered supply wagon standing east of the fire with its long
+      wooden tongue resting on the ground, pointing at the fire; a horse line of tethered horses along the east side;
+      a rough track running along the south edge of the camp to a sentry post of piled stones with a pole; nothing
+      else in the camp
+    layout: >-
+      the ridges rise along the north side behind everything; the tent row runs north-south along the west side, the
+      larger captain's tent at its south end; the fire is in the middle; the supply wagon stands east of the fire, its
+      tongue pointing west toward the fire; the horse line is on the east side; the track runs along the south side;
+      exactly one cook fire, exactly one wagon
+    map:
+      size: [40, 40]
+      depth_scale: 0.6
+      landmarks:
+        ridges:
+          line:
+          - [0, 37]
+          - [40, 37]
+          aliases: [ridge, ridges]
+          desc: the steep black burned ridges rising along the north side
+        fire:
+          at: [20, 20]
+          size: [1.6, 1.6]
+          aliases: [cook fire, pot, tripod]
+          desc: the cook fire, with Tam's big black iron pot on its tall iron tripod
+        wagon:
+          at: [26, 20]
+          size: [4, 2]
+          aliases: [supply wagon]
+          desc: the covered supply wagon east of the fire
+        wagon_tongue:
+          line:
+          - [21.6, 20]
+          - [24, 20]
+          aliases: [tongue]
+          desc: the wagon's long wooden tongue lying on the ground, pointing west at the fire; the lad sits on it
+        tent_row:
+          line:
+          - [8, 14]
+          - [8, 32]
+          aliases: [tents, tent row]
+          desc: the row of brown and grey tents along the west side; the lad's place is at its north end, next to Tam's
+        wren_place:
+          at: [9, 31]
+          size: [1, 2]
+          desc: the lad's place at the north end of the tent row, next to Tam's
+        tam_place:
+          at: [9, 28.6]
+          size: [1, 2]
+          desc: Tam's place, just south of the lad's
+        gage_tent:
+          at: [9, 10]
+          size: [4, 4]
+          aliases: [captain's tent, lamp]
+          desc: the captain's larger grey tent at the south end of the row, door flap tied open facing east, a lantern hung inside the door
+        horse_line:
+          line:
+          - [34, 10]
+          - [34, 30]
+          aliases: [horses]
+          desc: the horse line on the east side
+        track:
+          line:
+          - [0, 4]
+          - [40, 4]
+          aliases: [road]
+          desc: the rough track along the south edge, down to the crossroads
+        sentry_post:
+          at: [30, 5]
+          size: [1, 1]
+          aliases: [sentry]
+          desc: the sentry post of piled stones and a pole beside the track
+  night_road:   # derived (ch 24): "the road, and the hooves, and the shape of the hedges going past, and the stars"
+    setting: exterior
+    description: >-
+      a long straight country road at night running between high dark hedges, open fields beyond them, a wide sky
+      full of stars, no lights, no houses, nobody on the road
+  crossroads_hospice:   # derived (ch 24): "the hospice had come up behind the army too, to a barn at a crossroads four hours back down the road"; "a stone trough by the well", "the shed behind the trough, where the Sisters kept the lye and the mops"
+    setting: exterior
+    sheet: true
+    description: >-
+      the Dawn Sisters' field hospice at a country crossroads in late summer: a big old barn of weathered silver-grey
+      oak planks with a steep, mossy, dark thatched roof, about 25 m long, its tall double plank doors in the south
+      gable end open, a big yellow eight-spoked sun wheel freshly painted on the left-hand door; in front of it a
+      trodden yard of dry mud and straw; on the west side of the yard a round stone well with a wooden windlass and,
+      beside it, a long stone horse trough, and behind the trough a small lean-to shed of grey planks with a plank
+      door; on the east side of the yard three rows of square brown canvas tents; a short horse line by the shed;
+      at the south edge of the yard a gap in a low drystone wall where two dusty roads cross; a signpost with no
+      writing on it at the crossing
+    layout: >-
+      the barn stands along the north side of the yard, its doors in the gable end facing south over the yard; the
+      well, the trough and the shed are on the west side, the shed behind the trough; the tents are on the east side;
+      the gate gap and the crossroads are on the south side; exactly one barn, exactly one well, exactly one shed
+    map:
+      size: [40, 40]
+      depth_scale: 0.6
+      landmarks:
+        barn:
+          at: [22, 31]
+          size: [12, 18]
+          aliases: [barn]
+          desc: the big grey plank barn with the thatched roof, the ward inside it
+        barn_doors:
+          at: [22, 22]
+          size: [4, 0.6]
+          aliases: [doors, barn door]
+          desc: the tall open double doors in the barn's south gable end, the sun wheel on the left one
+        well:
+          at: [9, 17]
+          size: [1.6, 1.6]
+          aliases: [well]
+          desc: the round stone well with its windlass
+        trough:
+          at: [9, 14.6]
+          size: [3, 0.8]
+          aliases: [trough]
+          desc: the long stone horse trough beside the well
+        lye_shed:
+          at: [5, 14.6]
+          size: [3, 3]
+          aliases: [shed]
+          desc: the small grey plank lean-to shed behind the trough, its door facing east
+        horse_lines:
+          line:
+          - [4, 22]
+          - [11, 22]
+          aliases: [horse line, horses]
+          desc: the short horse line north of the well
+        tents:
+          at: [33, 15]
+          size: [10, 14]
+          aliases: [tent, tents]
+          desc: three rows of square brown hospital tents on the east side
+        gate:
+          at: [22, 5]
+          size: [4, 1]
+          aliases: [gate, wall]
+          desc: the gap in the low drystone wall on the south side of the yard
+        crossroads:
+          at: [22, 1]
+          size: [8, 2]
+          aliases: [road, roads, signpost]
+          desc: the crossroads beyond the gate, with a blank signpost
+  crossroads_ward:   # derived (ch 24): "the long ward", straw on the floor, "Nobody kneels in a hospice; there isn't room, and there's straw"
+    setting: interior
+    sheet: true
+    description: >-
+      the inside of a big old timber barn turned into a hospital ward: walls of weathered grey oak planks with
+      bright slits of daylight between them, huge dark beams and the underside of a thatched roof high overhead,
+      a trodden earth floor deep in loose straw, and two long rows of full-length hospice cots (each 190 cm long and
+      70 cm wide, a grown man lies on one whole with room to spare; long and narrow, never short or square) with grey
+      blankets packed close together down both side walls, so close there is barely room to stand between them,
+      wounded soldiers in every cot; a narrow straw aisle down the middle; the tall double doors open at the near end,
+      daylight pouring in; a plank wall at the far end
+    layout: >-
+      looking from the doors at the south end, the cots run away from the viewer in two rows along the left and right
+      walls; the narrow aisle runs straight down the middle; the far north end is a blank plank wall; exactly one pair
+      of doors, at the near end
+    map:
+      size: [12, 36]
+      depth_scale: 0.8
+      landmarks:
+        doors:
+          at: [6, 0.5]
+          size: [4, 1]
+          aliases: [doors, door]
+          desc: the tall open double doors at the south end, daylight pouring in
+        west_cots:
+          line:
+          - [2, 3]
+          - [2, 34]
+          aliases: [cots, left row]
+          desc: the row of cots along the west wall
+        east_cots:
+          line:
+          - [10, 3]
+          - [10, 34]
+          aliases: [right row]
+          desc: the row of cots along the east wall
+        aisle:
+          line:
+          - [6, 1]
+          - [6, 35]
+          aliases: [aisle]
+          desc: the narrow straw aisle down the middle
+        boy_cot:
+          at: [2, 9]
+          size: [1.9, 0.7]
+          desc: the legless boy's cot on the west side, near the doors
+        dying_cot:
+          at: [10, 18]
+          size: [1.9, 0.7]
+          desc: the dying crossbowman's cot on the east side, halfway down
+        dressing_cot:
+          at: [2, 24]
+          size: [1.9, 0.7]
+          desc: the cot on the west side where the novice changes a dressing
+        far_wall:
+          line:
+          - [0, 36]
+          - [12, 36]
+          aliases: [end of the ward, far end]
+          desc: the blank plank wall at the north end
+  lye_shed:   # derived (ch 24): "the shed behind the trough, where the Sisters kept the lye and the mops"; "in the half-dark"
+    setting: interior
+    sheet: true
+    description: >-
+      the inside of a small dim lean-to shed of rough grey planks, about 3 m by 3 m, lit only by thin bright cracks
+      of daylight between the planks and the light round the edge of a shut plank door; a plank floor; rough shelves
+      along the back wall with stoneware crocks of lye and soft soap; mops and brooms leaning in one corner; a stack of
+      empty wooden buckets; a row of iron hooks on the side wall; nothing else
+    layout: >-
+      the plank door is in the front (east) wall; the shelves of crocks along the back (west) wall; the mops in the
+      back left corner; the hooks on the left wall; exactly one door
 prompt_state_keys: [time, weather]
 
 constraints:

@@ -6321,7 +6321,7 @@ loc:millbeck_parapet:
   look_hash: 95e0850cbd
   first_needed: 22/p21
   image: refsheets/loc-millbeck_parapet-v1.png
-  approved: false
+  approved: true
   look:
     place: 'standing on top of the old Millbeck bridge at its south end, in high summer:
       a cobbled roadway about 4 m wide, wide enough for a farm cart with room to walk
@@ -6355,7 +6355,7 @@ prop:fenn_gate:
   look_hash: 9d1c951426
   first_needed: 22/p53
   image: refsheets/prop-fenn_gate-v1.png
-  approved: false
+  approved: true
   look:
     object: 'the yard gate of the Fenn farm, at the top of the lane: one single wooden
       five-bar field gate, about 1.2 m high and 3 m wide, of weathered silver-grey
@@ -6373,3 +6373,179 @@ prop:fenn_gate:
       the child''s feet. View 1: from the lane, outside. View 2: side view along the
       line of the wall, the lane on the left and the yard on the right. View 3: from
       the yard, inside, looking out down the lane. No people'
+loc:swale_pool:
+- version: 1
+  look_hash: 1d62ef3e05
+  first_needed: 23/p01
+  image: refsheets/loc-swale_pool-v1.png
+  approved: true
+  look:
+    place: 'a still, dark pool on a quick, shallow, stony river, just below a bend,
+      under tall dark alders that lean out over the water from both banks: on the
+      near side a short steep bank of loose grey river stones about 1.5 m high comes
+      down from the alder roots to the water, and at its foot, at the very edge of
+      the pool, lies one big flat grey stone about 2 m long and 1.5 m wide, a hand
+      above the water, like a step; the pool beyond it is black and smooth, the quick
+      water running in at the bend upstream and out over pebbles downstream; a few
+      low bushes on the bank; nobody else, no camp in sight'
+    layout: the bank of stones is on the near (south) side; the flat stone is at the
+      foot of the bank at the water's edge, in the middle; the pool is north of it;
+      the bend and the quick water are upstream to the east (right, looking at the
+      pool); exactly one flat stone
+    sheet_layout: 'three views of the same spot at night, with a plain featureless
+      grey artist''s mannequin for scale kneeling on the flat stone facing the water:
+      View 1: from the top of the bank behind the stone, looking down over the stone
+      at the pool. View 2: from the water''s edge to the side, looking along the bank
+      at the stone and the bank of loose stones rising behind it to the alder roots.
+      View 3: a plan from above: the bank, the stone, the pool, the bend. No people'
+loc:swale_camp:
+- version: 1
+  look_hash: cfcb87203d
+  first_needed: 23/p02
+  image: refsheets/loc-swale_camp-v1.png
+  approved: true
+  look:
+    place: a sellsword company's camp at the end of summer in a flat meadow of long
+      tawny grass beside a quick, shallow, stony river about 15 m wide, the Swale,
+      with a line of tall dark alders along its near bank; a ford across the river,
+      the crossing, with deep wagon ruts running down into the water; two rough rows
+      of brown and grey canvas tents on the west side of the meadow; a long horse
+      line of tethered horses on a rope between stakes on the east side; a dusty road
+      running east along the meadow's south edge behind a thick, untidy hedge of hawthorn,
+      hazel and brambles; in the middle of the meadow one cook fire in a ring of trodden
+      earth, Old Tam's big black iron pot hanging from a tall iron tripod over it,
+      his meat barrel standing beside it, two felled logs, a few upturned pails and
+      a camp stool round the fire, and one covered supply wagon standing on the north
+      side of the fire with its tailboard toward it; nothing else in the middle of
+      the camp
+    layout: the river and its alders run along the north side; the ford is at the
+      north-east corner; the tents are on the west side; the horse line on the east
+      side; the hedge and the road along the south side; exactly one cook fire, in
+      the middle; the meat barrel stands just south of the fire, the supply wagon
+      just north of it, a felled log on the west side of the fire; exactly one wagon
+prop:meat_barrel:
+- version: 1
+  look_hash: adab5ef388
+  first_needed: 23/p16
+  image: refsheets/prop-meat_barrel-v1.png
+  approved: true
+  look:
+    object: 'Old Tam''s meat barrel: an old oak barrel about 80 cm high and 55 cm
+      across, bound with three rusty iron hoops, its round lid on and a flat stone
+      weighting the lid''s edge; scarred and greasy, standing upright beside the cook
+      fire; a man sits on its lid'
+loc:outpost_camp:
+- version: 1
+  look_hash: d0e561a757
+  first_needed: 24/p01
+  image: refsheets/loc-outpost_camp-v1.png
+  approved: false
+  look:
+    place: 'a sellsword company''s camp at the end of summer on rough, burned, blackened
+      grass at the foot of steep dark ridges: the bare ridges rise high and black
+      behind the camp, scorched, with dead black trees on their lower slopes; one
+      row of brown and grey canvas tents along the west side; a single larger grey
+      tent at the south end of the row with its door flap tied open; one cook fire
+      in the middle of the camp with Old Tam''s big black iron pot hanging from a
+      tall iron tripod over it; one covered supply wagon standing east of the fire
+      with its long wooden tongue resting on the ground, pointing at the fire; a horse
+      line of tethered horses along the east side; a rough track running along the
+      south edge of the camp to a sentry post of piled stones with a pole; nothing
+      else in the camp'
+    layout: the ridges rise along the north side behind everything; the tent row runs
+      north-south along the west side, the larger captain's tent at its south end;
+      the fire is in the middle; the supply wagon stands east of the fire, its tongue
+      pointing west toward the fire; the horse line is on the east side; the track
+      runs along the south side; exactly one cook fire, exactly one wagon
+lem:
+- version: 1
+  look_hash: 30b68cf285
+  first_needed: 24/p04
+  image: refsheets/lem-v1.png
+  approved: false
+  look:
+    heritage: northern European-looking, fair skin weathered brown and red by years
+      on a wagon box
+    identity: 'Lem, the Dawn Sisters'' hospice carter: old man, about 65, short and
+      wiry, bandy-legged and a little hunched, a narrow sour pinched face with a long
+      hooked nose, a toothless mouth turned down hard at the corners, deep lines,
+      small suspicious watery-blue eyes under bushy white brows, grey-white stubble'
+    outfit:
+      base: a battered, shapeless brown felt hat with a drooping brim; a long patched
+        carter's smock coat of faded grey-brown linen to the knee, belted with a strap;
+        brown wool breeches; old cracked boots; a long carter's whip stuck through
+        his belt
+      back: the plain back of the long patched grey-brown smock coat, the whip handle
+        sticking up behind one shoulder
+    hair: thin wispy white hair sticking out from under his hat
+prop:sisters_wagon:
+- version: 1
+  look_hash: 5d0bc2a291
+  first_needed: 24/p04
+  image: refsheets/prop-sisters_wagon-v1.png
+  approved: false
+  look:
+    object: 'the Dawn Sisters'' hospice wagon: a long four-wheeled farm wagon with
+      a hooped cover of weathered off-white canvas, a big yellow eight-spoked sun
+      wheel painted on each side of the canvas, the plank sides painted faded grey,
+      drawn by two shaggy brown mules in rope-mended harness; a plank driver''s bench
+      at the front; nothing else painted on it'
+loc:crossroads_hospice:
+- version: 1
+  look_hash: 661bf7688d
+  first_needed: 24/p21
+  image: refsheets/loc-crossroads_hospice-v1.png
+  approved: false
+  look:
+    place: 'the Dawn Sisters'' field hospice at a country crossroads in late summer:
+      a big old barn of weathered silver-grey oak planks with a steep, mossy, dark
+      thatched roof, about 25 m long, its tall double plank doors in the south gable
+      end open, a big yellow eight-spoked sun wheel freshly painted on the left-hand
+      door; in front of it a trodden yard of dry mud and straw; on the west side of
+      the yard a round stone well with a wooden windlass and, beside it, a long stone
+      horse trough, and behind the trough a small lean-to shed of grey planks with
+      a plank door; on the east side of the yard three rows of square brown canvas
+      tents; a short horse line by the shed; at the south edge of the yard a gap in
+      a low drystone wall where two dusty roads cross; a signpost with no writing
+      on it at the crossing'
+    layout: the barn stands along the north side of the yard, its doors in the gable
+      end facing south over the yard; the well, the trough and the shed are on the
+      west side, the shed behind the trough; the tents are on the east side; the gate
+      gap and the crossroads are on the south side; exactly one barn, exactly one
+      well, exactly one shed
+loc:lye_shed:
+- version: 1
+  look_hash: 9dd3f78c21
+  first_needed: 24/p24
+  image: refsheets/loc-lye_shed-v1.png
+  approved: false
+  look:
+    place: the inside of a small dim lean-to shed of rough grey planks, about 3 m
+      by 3 m, lit only by thin bright cracks of daylight between the planks and the
+      light round the edge of a shut plank door; a plank floor; rough shelves along
+      the back wall with stoneware crocks of lye and soft soap; mops and brooms leaning
+      in one corner; a stack of empty wooden buckets; a row of iron hooks on the side
+      wall; nothing else
+    layout: the plank door is in the front (east) wall; the shelves of crocks along
+      the back (west) wall; the mops in the back left corner; the hooks on the left
+      wall; exactly one door
+loc:crossroads_ward:
+- version: 1
+  look_hash: 130a17890d
+  first_needed: 24/p39
+  image: refsheets/loc-crossroads_ward-v1.png
+  approved: false
+  look:
+    place: 'the inside of a big old timber barn turned into a hospital ward: walls
+      of weathered grey oak planks with bright slits of daylight between them, huge
+      dark beams and the underside of a thatched roof high overhead, a trodden earth
+      floor deep in loose straw, and two long rows of full-length hospice cots (each
+      190 cm long and 70 cm wide, a grown man lies on one whole with room to spare;
+      long and narrow, never short or square) with grey blankets packed close together
+      down both side walls, so close there is barely room to stand between them, wounded
+      soldiers in every cot; a narrow straw aisle down the middle; the tall double
+      doors open at the near end, daylight pouring in; a plank wall at the far end'
+    layout: looking from the doors at the south end, the cots run away from the viewer
+      in two rows along the left and right walls; the narrow aisle runs straight down
+      the middle; the far north end is a blank plank wall; exactly one pair of doors,
+      at the near end
