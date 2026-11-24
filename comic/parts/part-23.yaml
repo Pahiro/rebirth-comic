@@ -83,30 +83,6 @@ panels:
     action: the lad kneels on the flat stone and beats the wet linen on the rock the way laundry girls do, a cake of grey soap beside the knee
     props: [binding_linen]
     lighting: night, starlight, wet stone gleaming
-  - id: p98
-    frame: tall
-    location: swale_pool
-    characters: [wren]
-    facing: {wren: back}
-    pose: {wren: 'kneeling on the flat stone with her back to the camera, shirt off, both hands in her wet hair'}
-    shot: from behind, kneeling on the stone (Gemini, Bennet 2026-11-24)
-    action: kneeling on the flat stone facing the pool, shirt off, the girl rakes the cold water through her cropped hair; the rolled linen lies on the stone beside her
-    props: [binding_linen]
-    lighting: night, starlight on wet skin, breath steaming
-    text:
-      - {type: narration, text: "Then my shirt. Then me, as far as I could."}
-  - id: p99
-    frame: tall
-    location: swale_pool
-    characters: [wren]
-    facing: {wren: back}
-    pose: {wren: 'kneeling on the flat stone with her back to the camera, scrubbing her neck and shoulders with a wet cloth'}
-    shot: from behind, kneeling on the stone (Gemini, Bennet 2026-11-24)
-    action: she scrubs her neck and shoulders with a wet cloth, quickly, in the cold
-    props: [binding_linen]
-    lighting: night, starlight on wet skin, breath steaming
-    text:
-      - {type: narration, text: "In the cold, quickly."}
   - id: p06
     frame: tall
     location: swale_pool
