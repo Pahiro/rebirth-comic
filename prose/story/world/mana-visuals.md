@@ -16,7 +16,9 @@ the skill's `references/action-staging.md`.
 
 **In the story, the colours are common knowledge** (Bennet, 2026-11-19): white for ordinary mana,
 white-gold for the Church's. Ember would be noticed and talked about. See "What the world knows" in
-`power-and-seal.md`.
+`power-and-seal.md`. The exception is fire: among flames and smoke, ember passes for the fire
+itself, and that is her cover (same section). In panels where she's Radiant inside a fire, draw the aura
+so it blends into the surrounding flames at a distance, and is only clearly hers close up.
 
 ## Stage: how much shows
 

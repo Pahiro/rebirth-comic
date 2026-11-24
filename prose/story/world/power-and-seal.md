@@ -106,6 +106,21 @@ page; it shows in what people say and fear.
   white-gold. Anything else would be talked about. So Wren's ember is her most visible tell: at the
   Trials she doesn't edge the blade at all (ch 9, "No edge... the stone can't mark what it doesn't
   hear") and, as Ash, never edges a blade where anyone can see it. Plant it before ch 9.
+  - **Her cover is fire (Bennet, 2026-11-24).** Ember is the one aura that can pass for something
+    else. In smoke, among burning gorse, by a forge or a torch-lit night, "light in smoke reads as fire,
+    if you aren't looking for anything else" (ch 26). It's a smaller risk than a white or white-gold
+    Radiant being seen, and Wren uses it deliberately. Both her Radiant moments in arc 2 happen inside
+    fire: the Ashfall at the bridge (ch 13) and the Drover's burning gorse, whose smoke she'd wanted
+    ("black, the way I'd wanted it", ch 26).
+    **Where it fails:**
+    - **Shape.** Fire doesn't follow a sword. An arc of light along a swing, or a sheet of light for
+      a shield, looks like what it is to anyone who sees it clearly.
+    - **Close to.** Her ember eyes and the light coming off her skin give her away, and smoke doesn't
+      cover them at arm's length. Hence the helm down after the kill.
+    - **Clean air.** Daylight, snow, water and stone have nothing for her to pass as. Arc 4 at sea
+      (Sarneth) and the dark undercity (Hesk, arc 6) take the cover away. Use that.
+    - **People who know dragon fire.** A Church buyer or a Radiant who has seen a true dragon breathe
+      may notice that this "fire" burns the wrong way. It's a later-arc risk, not arc 2's.
 - **An unedged blade drags silk** (ch 9): everyone has watched it happen on the Trials frame year after
   year; that is what the silk is for. A clean unedged cut is not impossible, only never seen: pure
   precision, "the steel going exactly where the silk is weakest". No doctrine or legend about it is
