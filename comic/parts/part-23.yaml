@@ -83,6 +83,19 @@ panels:
     action: the lad kneels on the flat stone and beats the wet linen on the rock the way laundry girls do, a cake of grey soap beside the knee
     props: [binding_linen]
     lighting: night, starlight, wet stone gleaming
+  - id: p07
+    frame: inset
+    location: swale_pool
+    characters: [dagny]
+    pose: {dagny: 'stopped dead on the top of the bank, only her boots and shins in frame'}
+    camera: {at: [7, 5.4], look_at: [10, 4.6], lens: tele, height: low}
+    positions: {dagny: [10, 4.6]}
+    shot: low close shot of two boots on stones
+    action: two big worn leather boots come to a sudden stop on the loose grey stones at the top of the bank
+    blocking: 'only the woman''s two big scuffed brown boots and the bottom of her legs in frame, planted on the loose grey stones; above the frame edge nothing else of her'
+    lighting: night, starlight
+    text:
+      - {type: sfx, text: "crk", pos: top-left}
   - id: p06
     frame: tall
     location: swale_pool
@@ -99,35 +112,7 @@ panels:
     style_ref: panels/20-p96.png
     text:
       - {type: narration, text: "I'd been listening to the river."}
-  - id: p07
-    frame: inset
-    location: swale_pool
-    characters: [dagny]
-    pose: {dagny: 'stopped dead on the top of the bank, only her boots and shins in frame'}
-    camera: {at: [7, 5.4], look_at: [10, 4.6], lens: tele, height: low}
-    positions: {dagny: [10, 4.6]}
-    shot: low close shot of two boots on stones
-    action: two big worn leather boots come to a sudden stop on the loose grey stones at the top of the bank
-    blocking: 'only the woman''s two big scuffed brown boots and the bottom of her legs in frame, planted on the loose grey stones; above the frame edge nothing else of her'
-    lighting: night, starlight
-    text:
-      - {type: sfx, text: "crk", pos: top-left}
-  - id: p08
-    frame: inset
-    location: swale_pool
-    characters: [wren]
-    facing: {wren: back}
-    pose: {wren: 'seen from behind, frozen still, one hand holding the loose end of the linen band at her side'}
-    camera: {at: [10, 7], look_at: [10, 8], lens: tele, height: eye}
-    positions: {wren: [10, 8]}
-    blocking: 'close from behind over one bare shoulder: the girl''s shoulder, the edge of her shoulder blade and the flat pale linen band round her ribs, and her hand at her side frozen holding the loose frayed end of the band; nothing below the band; black water beyond; an open riverbank at night: no stall, no partition, no horses, no barn'
-    shot: close shot from behind over her shoulder
-    action: the girl stops dead with the end of the linen in her hand
-    props: [binding_linen]
-    lighting: night, faint starlight
-    style_ref: panels/20-p96.png
-    text:
-      - {type: narration, text: "I didn't turn round."}
+      - {type: narration, text: "I didn't turn round.", at: [0.786, 0.979]}
   - id: p09
     frame: full
     location: swale_pool
@@ -812,6 +797,23 @@ panels:
     text:
       - {type: song, speaker: offpanel, text: "...and the LADY of WARRENSHIRE, on the HILL where the DRAGON..."}
       - {type: narration, text: "He'd never known the words."}
+  - id: p98
+    frame: wide
+    location: swale_camp
+    characters: [new_man]
+    pose: {new_man: 'sitting on the far side of the ring with a cup, leaning forward and calling across the fire with a sly grin'}
+    camera: {at: [22.6, 15.4], look_at: [17, 21.4], lens: normal, height: eye}
+    positions: {new_man: [17, 21.4]}
+    blocking: 'looking across the fire from the lad''s place: on the far side of the ring a broad young sellsword in a new grey gambeson leans forward and calls across with a sly grin; the men either side of him laugh; one or two others turn their heads and look straight at the camera instead, unsmiling'
+    extras: 'sellswords of the Iron Company in mismatched battered kit either side of him, two laughing, two others turning to look across the fire, not laughing'
+    shot: medium-wide shot across the fire from the lad's place
+    action: one of the new men calls across the fire with a sly grin; some of the men laugh, and a few turn and look across the fire instead
+    props: [horn_cup]
+    lighting: night, firelight
+    text:
+      - {type: speech, speaker: new_man, text: "Off downstream again, Ash?"}
+      - {type: speech, speaker: new_man, text: "Washes on his own, that one. Shy as a nun."}
+      - {type: narration, text: "I knew where that look ended."}
   - id: p60
     frame: full
     location: swale_camp
@@ -821,7 +823,7 @@ panels:
     positions: {wren: [23.4, 15.8], dagny: [23.8, 20.6]}
     blocking: 'the lad, nearer the camera, sits down again in the same place on the ground; across the fire beyond, the very tall woman sits on her pail and watches the lad, steady, not looking away'
     shot: medium shot across the fire
-    action: the lad comes back and sits down; across the fire the axewoman watches and doesn't look away
+    action: the lad sits very still in her place; across the fire the axewoman watches and doesn't look away
     props: [dagny_bucket]
     lighting: night, firelight
     text:
@@ -1064,7 +1066,8 @@ panels:
     props: [dagny_axe]
     lighting: night, last embers
     text:
-      - {type: speech, speaker: dagny, text: "You'll keep the linen on out there.", at: [0.7, 0.757], to: [0.567, 0.175]}
+      - {type: speech, speaker: wren, text: "That wasn't yours to tell."}
+      - {type: speech, speaker: dagny, text: "It was going round. Now it's going round my way."}
   - id: p80
     frame: inset
     location: swale_camp
@@ -1076,6 +1079,7 @@ panels:
     action: the lad looks up
     lighting: night, last embers
     text:
+      - {type: speech, speaker: offpanel, text: "You'll keep the linen on out there."}
       - {type: narration, text: "I hadn't said I wouldn't."}
   - id: p81
     frame: full
