@@ -52,11 +52,11 @@ existed:
 |---|---|---|---|
 | 1, summer | 21 | Millbeck. He holds the far end of the bridge "with a cart on my shoulder", and Gage holds the near end with eleven men. Before first light the big drake comes up out of the river under the near end and takes Gage. "It took three men's work to kill it" | ch 13 |
 | 1, summer | 21 | The fire comes down the valley to Ember Cross and past it, but never into the Ashgrove hills (ch 13). His parents burn in the forge. Brenna lives, marries her miller, and writes him a letter every winter: eleven letters, and he never sends one back | ch 3, 20; `ending-and-arcs.md` |
-| 1, autumn | 21 | *(proposal)* The company chooses **a second captain**. Cassian becomes **sergeant**: this is "their sergeant and then their leader" in the character files | ch 18 ("the captain we had then") |
+| 1, autumn | 21 | The company chooses **a second captain** (unnamed; decided, Bennet 2026-11-24). Cassian becomes **sergeant**, the "their sergeant and then their leader" of the character files. The carter calls him "Sergeant" in the second winter | ch 18 ("the captain we had then"), ch 30 |
 | 1, winter | 21 | Winter quarters at Tollard, where Tam teaches him hedge stew at the pot. **Halden** becomes his shield-brother "since the first winter of the war" | ch 23, ch 2 |
 | 2, winter | 22 | **The horse winter.** Sixty men on the Ashgate road go four days without food. The captain goes wagon to wagon and there's no grain "at any price", because men in good boots sold it the autumn before. They eat the horses. That same midwinter Halden marries a southern lord's daughter at Solmere: "ninety dishes, and swans" | ch 18, 30 |
-| 3, winter | 23 | **Lowrie's Rake** strikes silver, and six men desert in a week to go and dig. Two crawl back in the spring and are taken back | ch 19 |
-| 3 | 23 | *(proposal)* The second captain dies, and **Cassian is captain from here to the Throat**, about ten years | — |
+| 3, winter | 23 | **Lowrie's Rake** strikes silver, and six men desert in a week to go and dig. Two crawl back in the spring, and the captain takes them back | ch 19 |
+| 3 | 23 | The second captain dies, and **Cassian is captain from here to the Throat**: "Ten years of being a captain" (decided, Bennet 2026-11-24) | ch 28 |
 | 4 | 24 | Buys the real Ninefold Draw from a dead man's widow for two months' pay | ch 3 |
 | 5 | 26 | Finds Rook, nine, standing unburnt in the ash of **Lessing**. She follows the company for a week, picking through what they leave behind, and the company names her Rook. He invents a spear style for her | ch 7, 2 |
 | 5–12 | 26–33 | Carried into a Dawn Sisters' tent four times (ch 15). Rook at twelve, told to stay at camp (ch 19). Pulls Halden out of the river at **Ostley** (ch 2) | |
