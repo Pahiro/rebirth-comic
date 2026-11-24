@@ -6,8 +6,9 @@
 - **The triumph took eleven days** to march from the Throat to the capital, Solmere, along the King's
   Road (ch 2).
 - **Snow belongs to the north** ("the way snow falls in the north", ch 1).
-- **Varn has a river.** Cassian pulled Pell out of a gutter there, and pulled Halden out of the river
-  there in a battle (ch 1, ch 2).
+- **Varn** is at the far end of the kingdom from the Eastmarch (ch 17). Cassian pulled Pell out of a gutter
+  there (ch 1), and Wat Fenner kept an inn there (ch 8). Halden was pulled out of the river at **Ostley**,
+  not Varn (ch 2, renamed 2026-11-20).
 - **Cael Morrow** is a battlefield where the Fourth Legion died, seven months before the Throat (ch 1).
 - **Ember Cross is a day's ride from Ashgrove** (ch 3).
 - The kingdom's people are northern European-looking (the bible). Rook is East Asian-looking, a

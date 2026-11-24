@@ -79,8 +79,10 @@ Church's elixirs, which he cannot afford to lose by quarrelling with the Church'
 - In arc 2 the Empire is only a name on a wagon and a southern accent. No scene is about it.
 
 ## Cassian's old life (what Wren remembers)
-- In the old life the Compact formed after Cael Morrow, in the war's fourth year. Its hoarding is why
-  the second winter was hungry (M3): the company ate its horses while Tarrow's barns were full.
+- In the old life the great houses were hoarding by the war's first autumn, which is why the second
+  winter was hungry (M3): the company ate its horses while Tarrow's barns were full. They swore the
+  Compact in the war's third year. (Corrected 2026-11-24: this used to say "after Cael Morrow, in the
+  war's fourth year", but ch 2 and 6 put Cael Morrow in the war's last year. See `old-life.md`.)
 - Cassian blamed quartermasters. He never knew who sat behind them; a sellsword saw only the end of
   the road. That is why Wren's foresight is a soldier's (M1) and why she will have to learn politics from
   Maribel and Quill (arc 3).
