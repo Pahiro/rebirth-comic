@@ -21,6 +21,21 @@ part_title: Tam's Fire
 cover: p70
 panels:
   # ── The river ───────────────────────────────────────────────────────────────
+  - id: p04
+    frame: bleed
+    scene_break: true
+    location: swale_camp
+    characters: [wren]
+    pose: {wren: 'walking quietly away between the dark tents, a roll of linen under one arm'}
+    camera: {at: [16, 12], look_at: [8, 26], lens: normal, height: eye}
+    positions: {wren: [9, 24]}
+    blocking: the lad walks quietly away from the camera between the dark tents toward the black alders and the river, a pale roll of linen under one arm; nobody else awake
+    shot: medium-wide shot through the sleeping camp
+    action: after the camp is asleep, the bareheaded lad slips away between the dark tents toward the river with a roll of pale linen under his arm
+    props: [binding_linen]
+    lighting: night, starlight, a faint red glow from the dead fire
+    text:
+      - {type: narration, text: "Two weeks after Millbeck. The company was on the Swale.", at: [0.303, 0.052]}
   - id: p01
     frame: bleed
     scene_break: true
@@ -31,20 +46,22 @@ panels:
     lighting: night, no moon, faint starlight on the water
     text:
       - {type: narration, text: "I washed at night, downstream, alone."}
+    gap: tight
   - id: p02
-    frame: wide
+    frame: bleed
     location: swale_camp
     characters: [wren]
     pose: {wren: 'standing apart on the bank in the alders, fully dressed, looking away downstream'}
     camera: {at: [10, 27], look_at: [22, 34], lens: wide, height: eye}
     positions: {wren: [12, 30.5]}
-    blocking: 'a dozen sellswords in their wet shirts and breeches splash waist-deep in the quick shallow river in the middle and on the right, shouting and ducking each other; on the left, at the edge of the alders on the bank, the bareheaded lad stands apart, fully dressed, turned away downstream'
-    extras: 'dozens of sellswords of the Iron Company, men and women of mixed ages in mismatched battered kit (quilted gambesons, odd pieces of plate and mail), splashing and shouting waist-deep in the shallow river in their shirts'
+    blocking: a dozen sellswords in their wet shirts and breeches splash waist-deep in the quick shallow river in the middle and on the right, shouting and ducking each other; on the left, at the edge of the alders on the bank, the bareheaded lad stands apart, fully dressed, turned away downstream
+    extras: dozens of sellswords of the Iron Company, men and women of mixed ages in mismatched battered kit (quilted gambesons, odd pieces of plate and mail), splashing and shouting waist-deep in the shallow river in their shirts
     shot: wide shot along the bank at evening
     action: the company bathes together in the river in the evening, splashing and shouting; the lad stands apart on the bank and looks the other way
     lighting: warm low evening sun through the alders, glitter on the water
     text:
       - {type: narration, text: "The company bathed together. I couldn't."}
+    ratio: 1
   - id: p03
     frame: inset
     location: swale_pool
@@ -54,21 +71,6 @@ panels:
     lighting: night, faint starlight
     text:
       - {type: narration, text: "Two strips. One washed each night."}
-  - id: p04
-    frame: wide
-    scene_break: true
-    location: swale_camp
-    characters: [wren]
-    pose: {wren: 'walking quietly away between the dark tents, a roll of linen under one arm'}
-    camera: {at: [16, 12], look_at: [8, 26], lens: normal, height: eye}
-    positions: {wren: [9, 24]}
-    blocking: 'the lad walks quietly away from the camera between the dark tents toward the black alders and the river, a pale roll of linen under one arm; nobody else awake'
-    shot: medium-wide shot through the sleeping camp
-    action: after the camp is asleep, the bareheaded lad slips away between the dark tents toward the river with a roll of pale linen under his arm
-    props: [binding_linen]
-    lighting: night, starlight, a faint red glow from the dead fire
-    text:
-      - {type: narration, text: "Two weeks after Millbeck. The company was on the Swale."}
   - id: p05
     frame: full
     location: swale_pool
@@ -76,13 +78,35 @@ panels:
     pose: {wren: 'kneeling on the flat stone at the water''s edge, sleeves pushed up, beating a wet strip of linen on the stone'}
     camera: {at: [16, 9], look_at: [10, 8], lens: normal, height: eye}
     positions: {wren: [10, 8]}
-    blocking: 'the lad kneels on the big flat stone at the edge of the black pool, seen from the side, sleeves pushed up to the elbows, beating a long wet strip of linen down on the stone; the bank of loose stones rises behind, the alders above'
+    blocking: the lad kneels on the big flat stone at the edge of the black pool, seen from the side, sleeves pushed up to the elbows, beating a long wet strip of linen down on the stone; the bank of loose stones rises behind, the alders above
     shot: medium side shot on the stone
     action: the lad kneels on the flat stone and beats the wet linen on the rock the way laundry girls do, a cake of grey soap beside the knee
     props: [binding_linen]
     lighting: night, starlight, wet stone gleaming
+  - id: p98
+    frame: tall
+    location: swale_pool
+    characters: [wren]
+    facing: {wren: back}
+    pose: {wren: 'kneeling on the flat stone with her back to the camera, shirt off, both hands in her wet hair'}
+    shot: from behind, kneeling on the stone (Gemini, Bennet 2026-11-24)
+    action: kneeling on the flat stone facing the pool, shirt off, the girl rakes the cold water through her cropped hair; the rolled linen lies on the stone beside her
+    props: [binding_linen]
+    lighting: night, starlight on wet skin, breath steaming
     text:
-      - {type: sfx, text: "slap", pos: top-right}
+      - {type: narration, text: "Then my shirt. Then me, as far as I could."}
+  - id: p99
+    frame: tall
+    location: swale_pool
+    characters: [wren]
+    facing: {wren: back}
+    pose: {wren: 'kneeling on the flat stone with her back to the camera, scrubbing her neck and shoulders with a wet cloth'}
+    shot: from behind, kneeling on the stone (Gemini, Bennet 2026-11-24)
+    action: she scrubs her neck and shoulders with a wet cloth, quickly, in the cold
+    props: [binding_linen]
+    lighting: night, starlight on wet skin, breath steaming
+    text:
+      - {type: narration, text: "In the cold, quickly."}
   - id: p06
     frame: tall
     location: swale_pool
@@ -184,7 +208,7 @@ panels:
     text:
       - {type: narration, text: "My hands were shaking. I did it anyway."}
   - id: p13
-    frame: wide
+    frame: bleed
     location: swale_pool
     characters: [wren, dagny]
     facing: {dagny: back}
@@ -211,19 +235,19 @@ panels:
     text:
       - {type: narration, text: "She didn't say anything. Not one word."}
   - id: p15
-    frame: wide
+    frame: bleed
     location: swale_camp
     characters: [wren]
     pose: {wren: 'walking fast along the river bank under the alders in the dark, a wet roll of linen under one arm, a hand pressed flat to her chest'}
     camera: {at: [2, 28], look_at: [14, 30], lens: normal, height: eye}
     positions: {wren: [7, 30]}
-    blocking: 'the lad walks fast along the dark bank under the alders toward the right, a wet roll of linen under one arm, one hand pressed flat on the chest; the river shining faintly on the left; the dark tents far off on the right'
+    blocking: the lad walks fast along the dark bank under the alders toward the right, a wet roll of linen under one arm, one hand pressed flat on the chest; the river shining faintly on the left; the dark tents far off on the right
     shot: side shot along the dark bank
     action: the lad hurries back up the river in the dark, wet linen under one arm, one hand pressed to the chest
     props: [binding_linen]
     lighting: night, starlight on the river
     text:
-      - {type: narration, text: "I'd never once thought about where Dagny washed."}
+      - {type: narration, text: "I'd never once thought about where Dagny washed.", at: [0.699, 0.115]}
   # ── Morning ─────────────────────────────────────────────────────────────────
   - id: p16
     frame: bleed
@@ -262,17 +286,17 @@ panels:
     props: [pot_lid, dagny_bucket]
     lighting: morning, soft gold
     text:
-      - {type: speech, speaker: dagny, text: "Morning, Ash."}
+      - {type: speech, speaker: dagny, text: "Morning, Ash.", at: [0.767, 0.057], to: [0.504, 0.249]}
       - {type: speech, speaker: offpanel, text: "Morning.", pos: below}
   - id: p19
-    frame: wide
+    frame: bleed
     location: swale_camp
     characters: [dagny, wren]
     facing: {dagny: back}
     pose: {dagny: 'walking away toward the horse line, her back to the camera', wren: 'standing by the fire with a full bowl in both hands, not eating, watching her go'}
     camera: {at: [19, 13], look_at: [30, 18], lens: normal, height: eye}
     positions: {wren: [22.5, 15.5], dagny: [29, 19]}
-    blocking: 'the lad stands on the left with a full bowl in both hands; the very tall woman walks away on the right toward the horse line, her back turned, her braids down her back'
+    blocking: the lad stands on the left with a full bowl in both hands; the very tall woman walks away on the right toward the horse line, her back turned, her braids down her back
     shot: medium-wide shot across the fire
     action: the axewoman goes off to see to the horses; the lad stands holding a full bowl and doesn't eat
     props: [company_bowl, tam_pot]
@@ -304,7 +328,7 @@ panels:
     props: [tam_pot, tam_ladle]
     lighting: morning
     text:
-      - {type: speech, speaker: old_tam, text: "You're on the pot today. Wiley's got the flux and Hodge can't boil water without burning it."}
+      - {type: speech, speaker: old_tam, text: "You're on the pot today. Wiley's got the flux and Hodge can't boil water without burning it.", at: [0.716, 0.278], to: [0.406, 0.161]}
       - {type: speech, speaker: old_tam, text: "You're going to learn hedge stew."}
   - id: p22
     frame: inset
@@ -317,7 +341,7 @@ panels:
     action: the bareheaded lad's face, careful and blank, steam drifting across it
     lighting: morning
     text:
-      - {type: speech, speaker: wren, text: "I can't cook, Tam."}
+      - {type: speech, speaker: wren, text: "I can't cook, Tam.", at: [1.149, 0.732], to: [0.553, 0.493], wrap: 0.266}
   - id: p23
     frame: full
     location: swale_camp
@@ -330,7 +354,7 @@ panels:
     props: [tam_ladle]
     lighting: morning
     text:
-      - {type: speech, speaker: old_tam, text: "Nobody can cook. That's why I'm going to teach you."}
+      - {type: speech, speaker: old_tam, text: "Nobody can cook. That's why I'm going to teach you.", at: [0.276, 0.396], to: [0.645, 0.205]}
       - {type: speech, speaker: old_tam, text: "Get your knife."}
   - id: p24
     frame: bleed
@@ -357,7 +381,7 @@ panels:
     props: [forage_sack]
     lighting: late morning sun
     text:
-      - {type: speech, speaker: old_tam, text: "Only the ones I pick. A sellsword who picks his own mushrooms dies of them."}
+      - {type: speech, speaker: old_tam, text: "Only the ones I pick. A sellsword who picks his own mushrooms dies of them.", at: [-0.133, 0.664], to: [0.169, 0.15]}
   - id: p26
     frame: full
     location: swale_camp
@@ -389,7 +413,7 @@ panels:
     frame: full
     location: swale_camp
     characters: [old_tam]
-    pose: {old_tam: 'counting off on his fingers with the ladle in his other hand'}
+    pose: {old_tam: counting off on his fingers with the ladle in his other hand}
     camera: {at: [21.8, 17.6], look_at: [19.6, 16.4], lens: normal, height: eye}
     positions: {old_tam: [19.6, 16.4]}
     shot: medium shot of the cook
@@ -397,7 +421,7 @@ panels:
     props: [tam_ladle]
     lighting: afternoon sun
     text:
-      - {type: speech, speaker: old_tam, text: "Rind first. Into the pot, on its own, till the fat comes out of it."}
+      - {type: speech, speaker: old_tam, text: "Rind first. Into the pot, on its own, till the fat comes out of it.", at: [0.265, 0.501], to: [0.499, 0.166]}
       - {type: speech, speaker: old_tam, text: "Then the bacon. Then the rabbit. *Then* the green stuff."}
   - id: p29
     frame: inset
@@ -438,7 +462,7 @@ panels:
     props: [tam_ladle]
     lighting: afternoon
     text:
-      - {type: speech, speaker: old_tam, text: "*Rind* first. Are you deaf, lad, or are you a lord's son?"}
+      - {type: speech, speaker: old_tam, text: "*Rind* first. Are you deaf, lad, or are you a lord's son?", at: [0.707, 0.533], to: [0.522, 0.29]}
       - {type: speech, speaker: old_tam, text: "You can tell a lord's son. They never listen to anybody who's not a lord."}
   - id: p32
     frame: inset
@@ -451,12 +475,12 @@ panels:
     action: the lad rubs a hand, eyes down, the corner of the mouth not quite straight
     lighting: afternoon
     text:
-      - {type: speech, speaker: wren, text: "Sorry, Tam."}
+      - {type: speech, speaker: wren, text: "Sorry, Tam.", at: [-0.222, 0.645], to: [0.424, 0.357]}
   - id: p33
     frame: full
     location: swale_camp
     characters: [old_tam]
-    pose: {old_tam: 'fishing nettles out of the pot with the ladle'}
+    pose: {old_tam: fishing nettles out of the pot with the ladle}
     camera: {at: [21.8, 17.6], look_at: [19.6, 16.4], lens: normal, height: eye}
     positions: {old_tam: [19.6, 16.4]}
     shot: medium shot
@@ -464,7 +488,7 @@ panels:
     props: [tam_ladle, tam_pot]
     lighting: afternoon
     text:
-      - {type: speech, speaker: old_tam, text: "Don't be sorry. Be listening."}
+      - {type: speech, speaker: old_tam, text: "Don't be sorry. Be listening.", at: [0.271, 0.394], to: [0.551, 0.172]}
       - {type: speech, speaker: old_tam, text: "Again."}
   - id: p34
     frame: inset
@@ -516,20 +540,20 @@ panels:
       - {type: narration, text: "My hands kept wanting to do it right."}
   # ── Annis ───────────────────────────────────────────────────────────────────
   - id: p38
-    frame: wide
+    frame: bleed
     scene_break: true
     location: swale_camp
     characters: [old_tam, wren]
     pose: {old_tam: 'sitting on the meat barrel with his hands on his knees, talking', wren: 'sitting on the ground with a knife in her hand, listening'}
     camera: {at: [26, 13], look_at: [20.5, 16.5], lens: normal, height: eye}
     positions: {old_tam: [20, 15.2], wren: [22, 15.6]}
-    blocking: 'the old cook sits on the meat barrel on the left, hands on his knees, talking; the lad sits on the ground on the right with a short knife; the pot simmers on its tripod behind them'
+    blocking: the old cook sits on the meat barrel on the left, hands on his knees, talking; the lad sits on the ground on the right with a short knife; the pot simmers on its tripod behind them
     shot: medium-wide shot, the pot simmering behind
     action: while the stew cooks, the old cook sits on his meat barrel and talks; the lad sits on the ground with a knife
     props: [meat_barrel, tam_pot, belt_knife]
     lighting: late afternoon, long gold light
     text:
-      - {type: narration, text: "While it cooked, he told me why he'd turned sellsword at forty-two."}
+      - {type: narration, text: "While it cooked, he told me why he'd turned sellsword at forty-two.", at: [0.624, -0.081]}
   - id: p39
     frame: full
     location: swale_camp
@@ -542,7 +566,7 @@ panels:
     props: [meat_barrel]
     lighting: late afternoon
     text:
-      - {type: speech, speaker: old_tam, text: "...no more idea of fighting than a goose!"}
+      - {type: speech, speaker: old_tam, text: "...no more idea of fighting than a goose!", at: [0.683, 0.434], to: [0.52, 0.172]}
       - {type: narration, text: "I knew the story. I knew when to laugh."}
   - id: p40
     frame: full
@@ -557,7 +581,7 @@ panels:
     props: [meat_barrel]
     lighting: late afternoon, firelight on his face
     text:
-      - {type: speech, speaker: old_tam, text: "Annis."}
+      - {type: speech, speaker: old_tam, text: "Annis.", at: [0.738, 0.305], to: [0.529, 0.204]}
   - id: p41
     frame: inset
     location: swale_camp
@@ -580,7 +604,7 @@ panels:
     props: [meat_barrel]
     lighting: late afternoon, firelight
     text:
-      - {type: speech, speaker: old_tam, text: "Her name. Annis. She couldn't cook either."}
+      - {type: speech, speaker: old_tam, text: "Her name. Annis. She couldn't cook either.", at: [0.709, 0.436], to: [0.5, 0.183]}
       - {type: speech, speaker: old_tam, text: "Worst cook in the valley. Burned water."}
   - id: p43
     frame: full
@@ -593,7 +617,7 @@ panels:
     action: the old cook's deeply wrinkled face, laughing softly, looking off at the flames
     lighting: firelight
     text:
-      - {type: speech, speaker: old_tam, text: "I used to do it all, and she used to sit on the step and tell me I was doing it wrong."}
+      - {type: speech, speaker: old_tam, text: "I used to do it all, and she used to sit on the step and tell me I was doing it wrong.", at: [0.715, 0.722], to: [0.459, 0.385]}
       - {type: speech, speaker: old_tam, text: "I didn't mind. I liked her telling me."}
   - id: p44
     frame: full
@@ -620,7 +644,7 @@ panels:
     props: [tam_ladle, tam_pot]
     lighting: late afternoon
     text:
-      - {type: speech, speaker: old_tam, text: "That's why I talk so much at the pot. Somebody has to."}
+      - {type: speech, speaker: old_tam, text: "That's why I talk so much at the pot. Somebody has to.", at: [0.327, 0.508], to: [0.526, 0.206]}
       - {type: speech, speaker: old_tam, text: "Now. Taste that and tell me it's not the best thing you've ever had."}
   - id: p46
     frame: inset
@@ -660,13 +684,13 @@ panels:
     pose: {bram_hessel: 'on the log, jabbing a finger at his brother', corin_hessel: 'on the log, arms folded, unmoved'}
     camera: {at: [19.2, 18.2], look_at: [16.1, 20], lens: normal, height: eye}
     positions: {bram_hessel: [15.9, 19.4], corin_hessel: [16.3, 20.6]}
-    blocking: 'the twins sit side by side on the felled log, the left one jabbing a finger at the right one, the right one with his arms folded; firelight on their faces'
+    blocking: the twins sit side by side on the felled log, the left one jabbing a finger at the right one, the right one with his arms folded; firelight on their faces
     shot: medium two-shot on the log
     action: the twins sit on their log, insulting each other
     lighting: night, firelight
     text:
       - {type: speech, speaker: corin_hessel, text: "He shot it in the backside."}
-      - {type: speech, speaker: bram_hessel, text: "I shot it in the head."}
+      - {type: speech, speaker: bram_hessel, text: "I shot it in the head.", to: [0.667, 0.145], wrap: 0.306}
       - {type: speech, speaker: corin_hessel, text: "It was running *away*. Its head was at the front."}
   - id: p49
     frame: full
@@ -679,10 +703,10 @@ panels:
     action: the twins lean in nose to nose
     lighting: night, firelight
     text:
-      - {type: speech, speaker: bram_hessel, text: "I was in front of it."}
-      - {type: speech, speaker: corin_hessel, text: "You've never been in front of anything in your life. You were behind me."}
-      - {type: speech, speaker: bram_hessel, text: "I was behind you because you were in the way."}
-      - {type: speech, speaker: corin_hessel, text: "That's what being in front means."}
+      - {type: speech, speaker: bram_hessel, text: "I was in front of it.", wrap: 0.283}
+      - {type: speech, speaker: corin_hessel, text: "You've never been in front of anything in your life. You were behind me.", at: [0.328, 0.461], to: [0.541, 0.379]}
+      - {type: speech, speaker: bram_hessel, text: "I was behind you because you were in the way.", to: [0.272, 0.591]}
+      - {type: speech, speaker: corin_hessel, text: "That's what being in front means.", at: [0.396, 0.916], to: [0.462, 0.838]}
   - id: p50
     frame: inset
     tilt: 5
@@ -705,12 +729,12 @@ panels:
     pose: {brother_odo: 'standing, hands folded on his round belly, eyes closed, saying grace'}
     camera: {at: [20, 19], look_at: [20, 22.2], lens: normal, height: eye}
     positions: {brother_odo: [20, 22.2]}
-    blocking: 'the short round monk stands in front of the covered wagon, hands folded on his round belly, eyes closed, his face lit orange from below'
+    blocking: the short round monk stands in front of the covered wagon, hands folded on his round belly, eyes closed, his face lit orange from below
     shot: medium shot of the monk standing
     action: the round monk stands with his hands folded on his belly and his eyes closed and says grace over the second helping
     lighting: night, firelight from below
     text:
-      - {type: speech, speaker: brother_odo, text: "For what the Dawn sends, and for the hands that made it,"}
+      - {type: speech, speaker: brother_odo, text: "For what the Dawn sends, and for the hands that made it,", at: [0.297, 0.443], to: [0.501, 0.182]}
       - {type: speech, speaker: brother_odo, text: "and for the ones not here to eat it, make us thankful."}
   - id: p52
     frame: wide
@@ -742,14 +766,14 @@ panels:
     pose: {old_tam: 'sitting on the barrel, a horn cup raised high, singing with his mouth wide open'}
     camera: {at: [20, 19], look_at: [20, 15.2], lens: normal, height: eye}
     positions: {old_tam: [20, 15.2]}
-    blocking: 'the old cook sits on his barrel across the flames, a horn cup raised high, singing with his head back; sellswords on either side of him laughing and joining in'
+    blocking: the old cook sits on his barrel across the flames, a horn cup raised high, singing with his head back; sellswords on either side of him laughing and joining in
     shot: medium shot across the fire
     action: the old cook sings with his cup raised and his head back, the men either side of him joining in
     extras: grinning sellswords either side of him, cups raised
     props: [horn_cup, meat_barrel]
     lighting: night, firelight
     text:
-      - {type: song, speaker: old_tam, text: "...and the MILLER'S grey MARE had a new HORSE for a FRIEND..."}
+      - {type: song, speaker: old_tam, text: "...and the MILLER'S grey MARE had a new HORSE for a FRIEND...", to: [0.553, 0.283], at: [0.554, 0.486]}
   - id: p55
     frame: full
     location: swale_camp
@@ -762,7 +786,7 @@ panels:
     props: [horn_cup, meat_barrel]
     lighting: night, firelight
     text:
-      - {type: song, speaker: old_tam, text: "OHHH the BOLD LANCER of OSTMEEERE..."}
+      - {type: song, speaker: old_tam, text: "OHHH the BOLD LANCER of OSTMEEERE...", at: [0.606, 0.505], to: [0.593, 0.136]}
   - id: p56
     frame: inset
     gap: pause
@@ -862,7 +886,7 @@ panels:
     action: the axewoman stands over the ring
     lighting: night, ember light
     text:
-      - {type: speech, speaker: dagny, text: "Right."}
+      - {type: speech, speaker: dagny, text: "Right.", at: [0.64, 0.187], to: [0.382, 0.097]}
   - id: p64
     frame: wide
     location: swale_camp
@@ -889,13 +913,13 @@ panels:
     pose: {dagny: 'standing over the fire, her long axe planted head-down beside her, looking out at the ring'}
     camera: {at: [22.4, 17.4], look_at: [23.8, 20.6], lens: normal, height: low}
     positions: {dagny: [23.8, 20.6]}
-    blocking: 'the very tall woman stands full length, the long bearded axe standing on its head beside her, her hand on the end of its haft; the embers below; the dark wagon behind'
+    blocking: the very tall woman stands full length, the long bearded axe standing on its head beside her, her hand on the end of its haft; the embers below; the dark wagon behind
     shot: low full-length shot
     action: the axewoman says it to the whole company
     props: [dagny_axe]
     lighting: night, red ember light from below
     text:
-      - {type: speech, speaker: dagny, text: "Ash is a girl, and if anybody's got something to say about it,"}
+      - {type: speech, speaker: dagny, text: "Ash is a girl, and if anybody's got something to say about it,", at: [0.7, 0.341], to: [0.483, 0.111]}
       - {type: speech, speaker: dagny, text: "they can say it to my axe."}
   - id: p67
     frame: wide
@@ -939,13 +963,13 @@ panels:
     pose: {old_tam: 'standing over her, tipping a full ladle of stew into her bowl so it slops over', wren: 'sitting on the ground, holding up a wooden bowl, looking up at him'}
     camera: {at: [25.6, 15.2], look_at: [22.9, 16.2], lens: normal, height: eye}
     positions: {old_tam: [22.4, 16.6], wren: [23.4, 15.8]}
-    blocking: 'the short old cook stands on the left and leans over the lad, tipping a full ladle into the wooden bowl the lad holds up; stew slops over the rim onto the lad''s hand; the lad sits on the ground on the right, looking up at him'
+    blocking: the short old cook stands on the left and leans over the lad, tipping a full ladle into the wooden bowl the lad holds up; stew slops over the rim onto the lad's hand; the lad sits on the ground on the right, looking up at him
     shot: medium two-shot
     action: the old cook tips a second helping into the lad's bowl, right to the top, so it slops over onto the lad's hand
     props: [tam_ladle, company_bowl]
     lighting: night, ember light
     text:
-      - {type: speech, speaker: old_tam, text: "Then you want feeding. You're thin as a rake."}
+      - {type: speech, speaker: old_tam, text: "Then you want feeding. You're thin as a rake.", to: [0.47, 0.171], at: [0.596, 0.244], wrap: 0.357}
   - id: p71
     frame: inset
     location: swale_camp
@@ -963,30 +987,30 @@ panels:
     frame: full
     location: swale_camp
     characters: [bram_hessel, corin_hessel]
-    pose: {bram_hessel: 'sitting up on the log, pointing at himself', corin_hessel: 'scoffing at him'}
+    pose: {bram_hessel: 'sitting up on the log, pointing at himself', corin_hessel: scoffing at him}
     camera: {at: [19.2, 18.2], look_at: [16.1, 20], lens: normal, height: eye}
     positions: {bram_hessel: [15.9, 19.4], corin_hessel: [16.3, 20.6]}
     shot: medium two-shot on the log
     action: on their log the twins start up again
     lighting: night, ember light
     text:
-      - {type: speech, speaker: bram_hessel, text: "I knew."}
-      - {type: speech, speaker: corin_hessel, text: "You did not."}
-      - {type: speech, speaker: bram_hessel, text: "I knew at the ford. I said to you at the ford."}
+      - {type: speech, speaker: bram_hessel, text: "I knew.", to: [0.248, 0.131]}
+      - {type: speech, speaker: corin_hessel, text: "You did not.", to: [0.694, 0.197]}
+      - {type: speech, speaker: bram_hessel, text: "I knew at the ford. I said to you at the ford.", at: [0.275, 0.417], to: [0.361, 0.275]}
   - id: p73
     frame: full
     location: swale_camp
     characters: [bram_hessel, corin_hessel]
-    pose: {bram_hessel: 'waving his hands', corin_hessel: 'arms folded, triumphant'}
+    pose: {bram_hessel: waving his hands, corin_hessel: 'arms folded, triumphant'}
     camera: {at: [19.2, 18.2], look_at: [16.1, 20], lens: normal, height: eye}
     positions: {bram_hessel: [15.9, 19.4], corin_hessel: [16.3, 20.6]}
     shot: medium two-shot
     action: the twins argue, one waving his hands, the other with his arms folded
     lighting: night, ember light
     text:
-      - {type: speech, speaker: corin_hessel, text: "You said he was a lord's son. You said *look at his boots*."}
-      - {type: speech, speaker: bram_hessel, text: "That's what I *meant*."}
-      - {type: speech, speaker: corin_hessel, text: "That's not what you *said*."}
+      - {type: speech, speaker: corin_hessel, text: "You said he was a lord's son. You said *look at his boots*.", at: [0.652, 0.07], to: [0.733, 0.185]}
+      - {type: speech, speaker: bram_hessel, text: "That's what I *meant*.", at: [0.292, 0.535], to: [0.327, 0.3], wrap: 0.27}
+      - {type: speech, speaker: corin_hessel, text: "That's not what you *said*.", at: [0.633, 0.559], to: [0.719, 0.371]}
   - id: p74
     frame: full
     location: swale_camp
@@ -998,7 +1022,7 @@ panels:
     action: on the far side of the ring a lanky sleepy man props himself up on one elbow in his blanket and raises a finger
     lighting: night, ember light
     text:
-      - {type: speech, speaker: hodge, text: "I knew."}
+      - {type: speech, speaker: hodge, text: "I knew.", at: [0.207, 0.157], to: [0.328, 0.346]}
       - {type: speech, speaker: offpanel, text: "You did not, Hodge, you thought the lad was your cousin.", pos: below}
   - id: p75
     frame: wide
@@ -1052,19 +1076,19 @@ panels:
       - {type: narration, text: "After a while I ate it."}
   # ── The linen ───────────────────────────────────────────────────────────────
   - id: p79
-    frame: wide
+    frame: bleed
     location: swale_camp
     characters: [dagny, wren]
-    pose: {dagny: 'standing by the lad with the long axe on her shoulder, looking away east', wren: 'sitting on the ground by the dying fire'}
+    pose: {dagny: 'standing by the lad with the long axe on her shoulder, looking away east', wren: sitting on the ground by the dying fire}
     camera: {at: [20, 12.5], look_at: [24, 17], lens: normal, height: eye}
     positions: {dagny: [24.4, 16.4], wren: [23.4, 15.8]}
-    blocking: 'the fire almost out, dark shapes going off to their blankets in the background; the very tall woman stands beside the seated lad, on the right, the long axe on her shoulder, looking off to the right toward the dark road east, not at the lad'
+    blocking: the fire almost out, dark shapes going off to their blankets in the background; the very tall woman stands beside the seated lad, on the right, the long axe on her shoulder, looking off to the right toward the dark road east, not at the lad
     shot: medium-wide shot by the dying fire
     action: when the others are going to their blankets the axewoman stops by the lad with the axe on her shoulder, looking east up the dark road
     props: [dagny_axe]
     lighting: night, last embers
     text:
-      - {type: speech, speaker: dagny, text: "You'll keep the linen on out there."}
+      - {type: speech, speaker: dagny, text: "You'll keep the linen on out there.", at: [0.7, 0.757], to: [0.567, 0.175]}
   - id: p80
     frame: inset
     location: swale_camp
@@ -1089,7 +1113,7 @@ panels:
     props: [dagny_axe]
     lighting: night, last embers
     text:
-      - {type: speech, speaker: dagny, text: "This lot can think what it likes. Halden's quartermasters can't, and nor can the herald,"}
+      - {type: speech, speaker: dagny, text: "This lot can think what it likes. Halden's quartermasters can't, and nor can the herald,", at: [0.313, 0.438], to: [0.501, 0.122]}
       - {type: speech, speaker: dagny, text: "nor the next captain who wants a lad for a night patrol and finds a girl. Or asks whose daughter she is."}
   - id: p82
     frame: full
@@ -1103,7 +1127,7 @@ panels:
     props: [dagny_axe]
     lighting: night, last embers
     text:
-      - {type: speech, speaker: dagny, text: "You can leave it off in here. You won't want to."}
+      - {type: speech, speaker: dagny, text: "You can leave it off in here. You won't want to.", at: [0.665, 0.383], to: [0.522, 0.163]}
   - id: p83
     frame: inset
     location: swale_pool
@@ -1139,13 +1163,13 @@ panels:
     pose: {vanguard_outrider: 'jumping down from the horse before it has stopped, into the firelight'}
     camera: {at: [22, 18], look_at: [26, 14], lens: normal, height: eye}
     positions: {vanguard_outrider: [26, 14]}
-    blocking: 'the young outrider drops off his still-moving horse into the low firelight, dust to the knees; behind him the sweating horse, its reins trailing'
+    blocking: the young outrider drops off his still-moving horse into the low firelight, dust to the knees; behind him the sweating horse, its reins trailing
     shot: medium shot
     action: the young outrider jumps off his horse before it has stopped, dust to his knees
     extras: his horse, lathered white with sweat, reins trailing
     lighting: night, low firelight
     text:
-      - {type: speech, speaker: vanguard_outrider, text: "Iron Company? Your captain."}
+      - {type: speech, speaker: vanguard_outrider, text: "Iron Company? Your captain.", at: [0.687, 0.71], to: [0.631, 0.36]}
   - id: p86
     frame: full
     location: swale_camp
