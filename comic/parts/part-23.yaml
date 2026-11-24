@@ -19,6 +19,7 @@
 part: 23
 part_title: Tam's Fire
 cover: p70
+cover_focus: 0.45
 panels:
   # ── The river ───────────────────────────────────────────────────────────────
   - id: p04
@@ -60,7 +61,7 @@ panels:
     action: the company bathes together in the river in the evening, splashing and shouting; the lad stands apart on the bank and looks the other way
     lighting: warm low evening sun through the alders, glitter on the water
     text:
-      - {type: narration, text: "The company bathed together. I couldn't."}
+      - {type: narration, text: "The company bathed together. I couldn't.", at: [0.233, 0.015]}
     ratio: 1
   - id: p03
     frame: inset
@@ -805,14 +806,14 @@ panels:
     camera: {at: [22.6, 15.4], look_at: [17, 21.4], lens: normal, height: eye}
     positions: {new_man: [17, 21.4]}
     blocking: 'looking across the fire from the lad''s place: on the far side of the ring a broad young sellsword in a new grey gambeson leans forward and calls across with a sly grin; the men either side of him laugh; one or two others turn their heads and look straight at the camera instead, unsmiling'
-    extras: 'sellswords of the Iron Company in mismatched battered kit either side of him, two laughing, two others turning to look across the fire, not laughing'
+    extras: sellswords of the Iron Company in mismatched battered kit either side of him, two laughing, two others turning to look across the fire, not laughing
     shot: medium-wide shot across the fire from the lad's place
     action: one of the new men calls across the fire with a sly grin; some of the men laugh, and a few turn and look across the fire instead
     props: [horn_cup]
     lighting: night, firelight
     text:
-      - {type: speech, speaker: new_man, text: "Off downstream again, Ash?"}
-      - {type: speech, speaker: new_man, text: "Washes on his own, that one. Shy as a nun."}
+      - {type: speech, speaker: new_man, text: "Off downstream again, Ash?", at: [0.707, -0.17], to: [0.86, 0.458]}
+      - {type: speech, speaker: new_man, text: "Washes on his own, that one. Shy as a nun.", to: [0.504, 0.397], at: [0.317, 0.841]}
       - {type: narration, text: "I knew where that look ended."}
   - id: p60
     frame: full
@@ -1050,8 +1051,8 @@ panels:
     props: [company_bowl]
     lighting: night, ember light
     text:
-      - {type: narration, text: "I didn't tell them anything. Nobody made me."}
-      - {type: narration, text: "After a while I ate it."}
+      - {type: narration, text: "I didn't tell them anything. Nobody made me.", at: [0.313, 0.718]}
+      - {type: narration, text: "After a while I ate it.", at: [0.267, 0.784]}
   # ── The linen ───────────────────────────────────────────────────────────────
   - id: p79
     frame: bleed
@@ -1066,8 +1067,8 @@ panels:
     props: [dagny_axe]
     lighting: night, last embers
     text:
-      - {type: speech, speaker: wren, text: "That wasn't yours to tell."}
-      - {type: speech, speaker: dagny, text: "It was going round. Now it's going round my way."}
+      - {type: speech, speaker: wren, text: "That wasn't yours to tell.", at: [0.228, 0.062], to: [0.302, 0.426]}
+      - {type: speech, speaker: dagny, text: "It was going round. Now it's going round my way.", at: [0.657, 0.708], to: [0.577, 0.32]}
   - id: p80
     frame: inset
     location: swale_camp
@@ -1175,7 +1176,7 @@ panels:
     action: the very young outrider looks round at the faces round him, frightened and trying not to be
     lighting: night, low firelight from below
     text:
-      - {type: speech, speaker: vanguard_outrider, text: "They're coming down off the ridges. The drakes. East of the pass."}
+      - {type: speech, speaker: vanguard_outrider, text: "They're coming down off the ridges. The drakes. East of the pass.", at: [0.301, 0.46], to: [0.484, 0.21]}
       - {type: speech, speaker: vanguard_outrider, text: "Not in packs, the way they did last year. All of them. Together."}
   - id: p88
     frame: bleed
@@ -1198,7 +1199,7 @@ panels:
     action: the outrider presses one hand flat on his chest
     lighting: night, low firelight
     text:
-      - {type: speech, speaker: vanguard_outrider, text: "And it called. You don't hear it. You feel it. Here."}
+      - {type: speech, speaker: vanguard_outrider, text: "And it called. You don't hear it. You feel it. Here.", at: [0.352, 0.556], to: [0.473, 0.26]}
       - {type: speech, speaker: vanguard_outrider, text: "And all of them turned. All at once, like sheep to a dog."}
   - id: p90
     frame: inset
@@ -1231,7 +1232,7 @@ panels:
     action: the outrider swallows and looks down at the embers
     lighting: night, low firelight
     text:
-      - {type: speech, speaker: vanguard_outrider, text: "The lads at the outposts have a name for it already."}
+      - {type: speech, speaker: vanguard_outrider, text: "The lads at the outposts have a name for it already.", at: [0.398, 0.49], to: [0.485, 0.276]}
   - id: p93
     frame: tall
     location: swale_camp
