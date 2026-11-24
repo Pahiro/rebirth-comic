@@ -1019,6 +1019,21 @@ characters:
     aka: [cob]
     creature: true
     identity: "a stout brown cob: a short, sturdy, thick-necked brown horse with a heavy black mane and shaggy feathered fetlocks, an old plain brown leather saddle and a plain brown bridle"
+  # ---- Part 23 ----
+  vanguard_outrider:   # derived (ch 23): "a young man in a vanguard outrider's coat with dust to the knees"; "He was very young"
+    aka: [outrider, rider, young man]
+    sheet: false
+    heritage: northern European-looking, fair skin, pale under the dust
+    identity: "a vanguard outrider: a very young man, about 18, thin and long-necked, a pale, frightened, beardless face streaked with road dust, wide light-brown eyes"
+    hair: short light-brown hair stuck flat with sweat
+    outfit: "a short riding coat of King's crimson wool to mid-thigh with a small gold sunburst badge on the left breast, grey with dust from the knees down; a plain steel cap hanging from his belt, brown breeches, tall brown riding boots white with dust to the knee"
+  hodge:   # derived (ch 23): "Hodge can't boil water without burning it"; "I knew," said Hodge, from the far side, who'd been asleep
+    aka: [Hodge, sleepy man]
+    sheet: false
+    heritage: northern European-looking, fair skin weathered red
+    identity: "Hodge of the Iron Company: man, about 30, long and lanky, a long, slack, sleepy horse face with heavy-lidded eyes and three days of brown stubble"
+    hair: unkempt mouse-brown hair sticking up on one side where he slept on it
+    outfit: "a sagging grey quilted gambeson unlaced at the neck, brown wool trousers, scuffed boots, a brown blanket round his shoulders"
 powers:
   human:
     look: pale, cool white light like moonlight on steel, with small white sparks
@@ -1592,6 +1607,22 @@ props:
     description: "a plain short knife with a 15 cm steel blade and a worn dark wooden handle"
   hen_eggs:
     description: "two brown hen's eggs"
+  # ---- Part 23 ----
+  meat_barrel:   # derived (ch 23): Tam's meat barrel, which he sits on at the fire ("sat on the meat barrel")
+    sheet: true
+    description: "Old Tam's meat barrel: an old oak barrel about 80 cm high and 55 cm across, bound with three rusty iron hoops, its round lid on and a flat stone weighting the lid's edge; scarred and greasy, standing upright beside the cook fire; a man sits on its lid"
+  pot_lid:   # ch 23: Dagny eats "Tam's porridge out of the pot lid"
+    description: "a round black iron pot lid about 40 cm across with a loop handle in the middle, heaped with grey porridge"
+  forage_sack:   # ch 23: Tam at the hedge "with a sack"
+    description: "an old brown sacking bag, half full, its neck held open"
+  horn_cup:   # ch 23: the cups going round at the fire
+    description: "a plain cup made of a cow's horn, about 12 cm high, with a wooden base, half full of brown ale"
+  dagny_washing:   # ch 23: "a towel over her shoulder. She had a bundle of her own washing under her arm"
+    description: "a rolled bundle of grey and rust-red washing tucked under one arm, and a coarse undyed linen towel slung over the other shoulder"
+  dagny_bucket:   # ch 23: "Dagny sat down on her bucket"
+    description: "an old wooden pail turned upside down to sit on, its iron hoop rusty"
+  gage_stool:   # ch 23: "Gage was on his stool"
+    description: "a low folding camp stool of two crossed wooden legs with a worn leather seat"
 locations:
   throat_slope:
     setting: exterior
@@ -3030,6 +3061,174 @@ locations:
       big black iron pot hung over it on a tripod, packs and saddles on the grass; a stream; green hills all round,
       and high on the hill above, the long white scar of a quarry
     layout: the tents stand on the left; the horse line runs along the right; the cook fire is in the middle between them; the quarry scar is high on the hill in the background; exactly one cook fire
+  # ---- Part 23 ----
+  swale_camp:   # derived (ch 23): "camped on the Swale, a quick shallow river a day east of Brindle, guarding a crossing for the wagons"; the fire "under the alders"
+    setting: exterior
+    sheet: true
+    sheet_refs: [prop:tam_pot, prop:meat_barrel]
+    description: >-
+      a sellsword company's camp at the end of summer in a flat meadow of long tawny grass beside a quick, shallow,
+      stony river about 15 m wide, the Swale, with a line of tall dark alders along its near bank; a ford across
+      the river, the crossing, with deep wagon ruts running down into the water; two rough rows of brown and grey
+      canvas tents on the west side of the meadow; a long horse line of tethered horses on a rope between stakes on
+      the east side; a dusty road running east along the meadow's south edge behind a thick, untidy hedge of hawthorn,
+      hazel and brambles; in the middle of the meadow one cook fire in a ring of trodden earth, Old Tam's big black
+      iron pot hanging from a tall iron tripod over it, his meat barrel standing beside it, two felled logs, a few
+      upturned pails and a camp stool round the fire, and one covered supply wagon standing on the north side of the
+      fire with its tailboard toward it; nothing else in the middle of the camp
+    layout: >-
+      the river and its alders run along the north side; the ford is at the north-east corner; the tents are on the
+      west side; the horse line on the east side; the hedge and the road along the south side; exactly one cook fire,
+      in the middle; the meat barrel stands just south of the fire, the supply wagon just north of it, a felled log
+      on the west side of the fire; exactly one wagon
+    map:
+      size: [40, 40]
+      depth_scale: 0.6
+      landmarks:
+        fire:
+          at: [20, 18]
+          size: [1.6, 1.6]
+          aliases: [cook fire, pot, tripod]
+          desc: the cook fire, with Tam's big black iron pot hanging from a tall iron tripod over it
+        tam_barrel:
+          at: [20, 15.2]
+          size: [0.6, 0.6]
+          aliases: [meat barrel, barrel]
+          desc: Tam's meat barrel, where he sits, just south of the fire
+        gage_stool:
+          at: [16.6, 15.8]
+          size: [0.5, 0.5]
+          aliases: [stool]
+          desc: Gage's camp stool, south-west of the fire
+        wren_place:
+          at: [23.4, 15.8]
+          size: [0.6, 0.6]
+          desc: the lad's place on the ground, south-east of the fire
+        twins_log:
+          line:
+          - [15.6, 18.6]
+          - [16.6, 21.4]
+          aliases: [log]
+          desc: the felled log on the west side of the fire where the twins sit
+        dagny_bucket:
+          at: [23.8, 20.6]
+          size: [0.4, 0.4]
+          aliases: [bucket]
+          desc: Dagny's upturned pail, north-east of the fire
+        wagon:
+          at: [20, 23.6]
+          size: [2, 4]
+          aliases: [supply wagon, wheel]
+          desc: the covered supply wagon on the north side of the fire, its tailboard toward it, Odo's back against its near wheel
+        far_side:
+          at: [15.5, 22.8]
+          size: [2, 1]
+          desc: the far side of the ring, north-west, where Hodge sleeps
+        alders:
+          line:
+          - [0, 30]
+          - [40, 30]
+          aliases: [alder, trees]
+          desc: the line of tall dark alders along the river bank
+        river:
+          line:
+          - [0, 32]
+          - [40, 32]
+          - [40, 40]
+          - [0, 40]
+          aliases: [swale, water]
+          desc: the quick shallow river
+        ford:
+          at: [35, 34]
+          size: [5, 6]
+          aliases: [crossing]
+          desc: the ford, wagon ruts running into the water
+        tents:
+          at: [6, 18]
+          size: [8, 20]
+          aliases: [tent]
+          desc: two rows of brown and grey tents on the west side
+        horse_line:
+          line:
+          - [33, 8]
+          - [33, 26]
+          aliases: [horses]
+          desc: the horse line on the east side
+        hedge:
+          line:
+          - [0, 4]
+          - [40, 4]
+          desc: the thick hedge of hawthorn, hazel and bramble along the south side
+        road_east:
+          line:
+          - [26, 6]
+          - [40, 6]
+          aliases: [road]
+          desc: the dusty road behind the hedge, running east toward the vanguard's lines; it comes in through a gap in the hedge at its west end
+      viewpoints:
+        alders_edge:
+          at: [24, 29.5]
+          desc: at the edge of the alders, out of the firelight, looking north at the river
+        hedge_gap:
+          at: [26, 5]
+          desc: the gap in the hedge where the road comes into the camp
+  swale_pool:   # derived (ch 23): "Below the camp the river went round a bend under alders, and below the bend there was a pool with a flat stone at the edge of it"
+    setting: exterior
+    sheet: true
+    description: >-
+      a still, dark pool on a quick, shallow, stony river, just below a bend, under tall dark alders that lean out
+      over the water from both banks: on the near side a short steep bank of loose grey river stones about 1.5 m high
+      comes down from the alder roots to the water, and at its foot, at the very edge of the pool, lies one big flat
+      grey stone about 2 m long and 1.5 m wide, a hand above the water, like a step; the pool beyond it is black and
+      smooth, the quick water running in at the bend upstream and out over pebbles downstream; a few low bushes on the
+      bank; nobody else, no camp in sight
+    layout: >-
+      the bank of stones is on the near (south) side; the flat stone is at the foot of the bank at the water's edge,
+      in the middle; the pool is north of it; the bend and the quick water are upstream to the east (right, looking at
+      the pool); exactly one flat stone
+    sheet_layout: >-
+      three views of the same spot at night, with a plain featureless grey artist's mannequin for scale kneeling on
+      the flat stone facing the water: View 1: from the top of the bank behind the stone, looking down over the stone
+      at the pool. View 2: from the water's edge to the side, looking along the bank at the stone and the bank of loose
+      stones rising behind it to the alder roots. View 3: a plan from above: the bank, the stone, the pool, the bend.
+      No people
+    map:
+      size: [20, 20]
+      depth_scale: 0.5
+      landmarks:
+        flat_stone:
+          at: [10, 8]
+          size: [2, 1.5]
+          aliases: [stone]
+          desc: the big flat grey stone at the edge of the pool
+        pool:
+          at: [10, 13]
+          size: [14, 8]
+          aliases: [water, river]
+          desc: the still black pool
+        bank_top:
+          line:
+          - [0, 5]
+          - [20, 5]
+          aliases: [bank, top of the bank]
+          desc: the top of the short steep bank of loose stones, under the alder roots, about 1.5 m above the stone
+        bend:
+          at: [18, 13]
+          size: [3, 6]
+          desc: the bend upstream, where the quick water runs in
+        alders:
+          line:
+          - [0, 3.5]
+          - [20, 3.5]
+          aliases: [alder, trees]
+          desc: tall dark alders along the top of the bank
+      viewpoints:
+        above:
+          at: [10, 4.8]
+          desc: on the top of the bank behind the stone, looking down over it at the pool
+        water:
+          at: [10, 15]
+          desc: low over the pool looking back at the stone and the bank
 prompt_state_keys: [time, weather]
 
 constraints:

@@ -3081,3 +3081,134 @@ events:
       novice_tent.place: 'the novices'' tent at the end of the last row: a long tent of brown canvas, its sides down, six full-length hospice cots (each 190 cm long and 70 cm wide, a grown man lies on one whole with room to spare; long and narrow, never short or square), in two rows of three with a grey blanket and a flat linen-covered straw pillow each, a small plain wooden box under the head end of each cot, a tin lamp hung on the centre pole, a trodden grass floor'
       wren.holding: letter_sheet
     note: '"I wrote to Maribel that night, by the lamp in the novices'' tent, with the other girls asleep" (prose).'
+  # ── Part 23 / chapter 23: Tam's Fire ────────────────────────────────────────
+  - at: 23/p01
+    set:
+      time: night, the camp asleep
+      weather: clear late-summer night, cold by the water
+      wren.outfit:
+        base: 'dressed as a young sellsword lad, bareheaded (the half-helm is off): a man''s sleeved jerkin of brown leather worn soft and dark at the seams, laced at the front, too big for her across the
+          shoulders and hanging loose to mid-thigh, the stitching gone at the left cuff; under it a plain undyed linen shirt; dark-brown wool breeches; a plain black leather belt with a short knife in a sheath
+          on the right hip and a leather sword frog on the left hip; good black leather knee boots, too fine for a sellsword'
+        back: the plain back of the loose brown leather jerkin, too wide across her shoulders
+      wren.hair: very dark brown hair, almost black, cropped short and ragged at the nape, a little evened out, the blunt fringe; no cap
+      wren.holding: ''
+      dagny.holding: ''
+      gage.holding: ''
+      old_tam.holding: ''
+      bram_hessel.holding: ''
+      corin_hessel.holding: ''
+    note: '"That fortnight the company was camped on the Swale ... two weeks after Millbeck" (prose). Ash bareheaded off duty, as 22/p21.'
+  - at: 23/p02
+    set:
+      time: evening, low sun
+      weather: warm late-summer evening
+    note: '"The company bathed together when it bathed, in the evening, in whatever river was nearest, shouting" (prose).'
+  - at: 23/p04
+    set:
+      time: night, the camp asleep
+      weather: clear late-summer night, cold by the water
+      wren.holding: binding_linen
+  - at: 23/p07
+    set:
+      dagny.holding: dagny_washing
+    note: '"a towel over her shoulder. She had a bundle of her own washing under her arm" (prose). Dagny keeps her brigandine (derived, no new sheet).'
+  - at: 23/p14
+    set:
+      dagny.holding: ''
+  - at: 23/p16
+    set:
+      time: early morning
+      weather: fine late-summer morning, mist on the river
+      wren.holding: ''
+      old_tam.holding: tam_ladle
+  - at: 23/p17
+    set:
+      dagny.holding: pot_lid
+    note: '"eating Tam''s porridge out of the pot lid, which she always did because she said bowls were for lords" (prose).'
+  - at: 23/p19
+    set:
+      dagny.holding: ''
+      wren.holding: company_bowl
+  - at: 23/p20
+    set:
+      wren.holding: ''
+  - at: 23/p24
+    set:
+      time: late morning
+      weather: fine and warm
+      old_tam.holding: forage_sack
+      wren.holding: belt_knife
+  - at: 23/p27
+    set:
+      time: afternoon
+      old_tam.holding: ''
+  - at: 23/p28
+    set:
+      old_tam.holding: tam_ladle
+  - at: 23/p38
+    set:
+      time: late afternoon
+      old_tam.holding: ''
+  - at: 23/p45
+    set:
+      old_tam.holding: tam_ladle
+  - at: 23/p46
+    set:
+      wren.holding: ''
+  - at: 23/p47
+    set:
+      time: night
+      weather: warm still night, the last of the summer
+      old_tam.holding: horn_cup
+      wren.holding: horn_cup
+      gage.holding: gage_pipe
+      dagny.holding: horn_cup
+    note: '"It was a warm night, the last of the summer ... somebody had bought a cask of ale off a carter" (prose).'
+  - at: 23/p61
+    set:
+      time: late night, the fire burned down to embers
+  - at: 23/p62
+    set:
+      dagny.holding: ''
+  - at: 23/p66
+    set:
+      dagny.holding: dagny_axe
+  - at: 23/p69
+    set:
+      old_tam.holding: tam_ladle
+  - at: 23/p70
+    set:
+      wren.holding: company_bowl
+  - at: 23/p72
+    set:
+      old_tam.holding: ''
+  - at: 23/p75
+    set:
+      dagny.holding: axe_haft
+    note: '"picked up the axe-haft she''d been wrapping all week" (prose).'
+  - at: 23/p79
+    set:
+      dagny.holding: dagny_axe
+      wren.holding: ''
+  - at: 23/p83
+    set:
+      time: grey first light, a later morning
+      wren.holding: binding_linen
+    note: '"I went on binding it every morning, in the last stall or on the river stone" (prose); a flash forward.'
+  - at: 23/p84
+    set:
+      time: after midnight
+      weather: warm still night
+      wren.holding: ''
+      dagny.holding: ''
+  - at: 23/p86
+    set:
+      gage.holding: orders_paper
+  - at: 23/p95
+    set:
+      wren.holding: company_bowl
+      gage.holding: ''
+  - at: 23/p96
+    set:
+      old_tam.holding: horn_cup

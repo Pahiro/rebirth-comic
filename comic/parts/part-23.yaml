@@ -1,0 +1,1282 @@
+# Part 23: Tam's Fire (source/ch-23.md). Late summer, year 2, two weeks after Millbeck; the company on the Swale.
+# The river: washing downstream at night; Dagny comes round the bend at the wrong moment, turns her back, waits,
+# goes down to the stone herself. Not a word. Morning: "Morning, Ash." Tam's lesson: hedge stew, rind first, the
+# ladle on the knuckles, "Are you deaf, lad, or are you a lord's son?"; she knows it from him (Tollard, the old life)
+# and has to get it wrong; he watches her hands. Annis: the name she never asked in twelve years. Tam's fire: the
+# twins, Odo's grace, Tam's songs, The Bold Lancer of Ostmere with the wrong words (9/p107 faded: Rusk crossing the
+# courtyard; never pointed at); she walks out to the alders and comes back. Dagny stands: "Ash is a girl..."; Tam's
+# second helping, "Lass."; the twins and Hodge knew; Odo's look; Gage waits. Dagny at the end: "You'll keep the linen
+# on out there" (binding for the road, not the company). The rider from the east: the herd, the thing on the ridge
+# that calls (imagined, generated: a vast shape too far and dark to make out; the Drover is never drawn here); 13/p91
+# faded (Millbeck, the drakes going east all at once); "They're calling it the Drover." Tam's wink; the bowl lifted.
+# Looks: Wren as Ash bareheaded (22/p21's outfit); everyone else unchanged. Dagny keeps her brigandine at the river
+# (derived; no new sheet).
+# New: swale_camp (sheet, map with the fire ring's seats), swale_pool (sheet, map); props meat_barrel (sheet), pot_lid,
+# forage_sack, horn_cup, dagny_washing, dagny_bucket, gage_stool; characters vanguard_outrider, hodge (no sheets).
+# Memory panels made locally with memory_panel.py (not sent to Instinct): p56 from 09-p107, p91 from 13-p91.
+# The bare-back moment is never drawn: the stone from far off in the dark, hands, boots, faces.
+# DRAFT 2026-11-24 for Bennet's review.
+part: 23
+part_title: Tam's Fire
+cover: p70
+panels:
+  # ── The river ───────────────────────────────────────────────────────────────
+  - id: p01
+    frame: bleed
+    scene_break: true
+    location: swale_pool
+    camera: {at: [16, 3], look_at: [8, 13], lens: wide, height: high}
+    shot: high wide shot down through the alders at the pool at night
+    action: a still black pool below a bend in a quick stony river, tall dark alders leaning over it, the one big flat grey stone at the water's edge pale in the starlight; nobody there
+    lighting: night, no moon, faint starlight on the water
+    text:
+      - {type: narration, text: "I washed at night, downstream, alone."}
+  - id: p02
+    frame: wide
+    location: swale_camp
+    characters: [wren]
+    pose: {wren: 'standing apart on the bank in the alders, fully dressed, looking away downstream'}
+    camera: {at: [10, 27], look_at: [22, 34], lens: wide, height: eye}
+    positions: {wren: [12, 30.5]}
+    blocking: 'a dozen sellswords in their wet shirts and breeches splash waist-deep in the quick shallow river in the middle and on the right, shouting and ducking each other; on the left, at the edge of the alders on the bank, the bareheaded lad stands apart, fully dressed, turned away downstream'
+    extras: 'dozens of sellswords of the Iron Company, men and women of mixed ages in mismatched battered kit (quilted gambesons, odd pieces of plate and mail), splashing and shouting waist-deep in the shallow river in their shirts'
+    shot: wide shot along the bank at evening
+    action: the company bathes together in the river in the evening, splashing and shouting; the lad stands apart on the bank and looks the other way
+    lighting: warm low evening sun through the alders, glitter on the water
+    text:
+      - {type: narration, text: "The company bathed together. I couldn't."}
+  - id: p03
+    frame: inset
+    location: swale_pool
+    shot: close shot of a strip of linen hung on a bush in the dark
+    action: a long strip of pale undyed linen hung to dry over a low dark bush, pale against the night
+    props: [binding_linen]
+    lighting: night, faint starlight
+    text:
+      - {type: narration, text: "Two strips. One washed each night."}
+  - id: p04
+    frame: wide
+    scene_break: true
+    location: swale_camp
+    characters: [wren]
+    pose: {wren: 'walking quietly away between the dark tents, a roll of linen under one arm'}
+    camera: {at: [16, 12], look_at: [8, 26], lens: normal, height: eye}
+    positions: {wren: [9, 24]}
+    blocking: 'the lad walks quietly away from the camera between the dark tents toward the black alders and the river, a pale roll of linen under one arm; nobody else awake'
+    shot: medium-wide shot through the sleeping camp
+    action: after the camp is asleep, the bareheaded lad slips away between the dark tents toward the river with a roll of pale linen under his arm
+    props: [binding_linen]
+    lighting: night, starlight, a faint red glow from the dead fire
+    text:
+      - {type: narration, text: "Two weeks after Millbeck. The company was on the Swale."}
+  - id: p05
+    frame: full
+    location: swale_pool
+    characters: [wren]
+    pose: {wren: 'kneeling on the flat stone at the water''s edge, sleeves pushed up, beating a wet strip of linen on the stone'}
+    camera: {at: [16, 9], look_at: [10, 8], lens: normal, height: eye}
+    positions: {wren: [10, 8]}
+    blocking: 'the lad kneels on the big flat stone at the edge of the black pool, seen from the side, sleeves pushed up to the elbows, beating a long wet strip of linen down on the stone; the bank of loose stones rises behind, the alders above'
+    shot: medium side shot on the stone
+    action: the lad kneels on the flat stone and beats the wet linen on the rock the way laundry girls do, a cake of grey soap beside the knee
+    props: [binding_linen]
+    lighting: night, starlight, wet stone gleaming
+    text:
+      - {type: sfx, text: "slap", pos: top-right}
+  - id: p06
+    frame: bleed
+    location: swale_pool
+    characters: [wren]
+    pose: {wren: 'standing on the flat stone with her back to the bank, head bowed, a small dark silhouette, her arms working at her chest'}
+    camera: {at: [4, 4.8], look_at: [10, 9], lens: normal, height: high}
+    positions: {wren: [10, 8]}
+    blocking: 'seen from far up the bank in near darkness: the flat stone and the black pool, and on the stone a small dark figure with its back to the camera, nothing but a dark silhouette of head and shoulders and a faint pale band of linen across it, no detail at all; the rest lost in shadow'
+    shot: long shot from the bank, the figure small and dark
+    action: in the dark, a small figure stands on the stone with its back to the bank, rebinding; it is only a silhouette against the faint shine of the water
+    lighting: very dark, the only light a faint starlight shine on the water behind the figure
+    text:
+      - {type: narration, text: "I'd been listening to the river."}
+  - id: p07
+    frame: inset
+    location: swale_pool
+    characters: [dagny]
+    pose: {dagny: 'stopped dead on the top of the bank, only her boots and shins in frame'}
+    camera: {at: [7, 5.4], look_at: [10, 4.6], lens: tele, height: low}
+    positions: {dagny: [10, 4.6]}
+    shot: low close shot of two boots on stones
+    action: two big worn leather boots come to a sudden stop on the loose grey stones at the top of the bank
+    blocking: 'only the woman''s two big scuffed brown boots and the bottom of her legs in frame, planted on the loose grey stones; above the frame edge nothing else of her'
+    lighting: night, starlight
+    text:
+      - {type: sfx, text: "crk", pos: top-left}
+  - id: p08
+    frame: inset
+    location: swale_pool
+    characters: [wren]
+    pose: {wren: 'frozen, the end of a strip of linen held in one hand, only the hand and wrist in frame'}
+    shot: extreme close-up of a hand holding a linen end
+    action: a slim hand frozen in the dark, holding the end of a strip of pale linen; beyond it only black water
+    blocking: 'exactly one hand, the lad''s: slim and young, a wet linen shirt cuff at the wrist, holding the frayed end of the linen strip; nothing else of the body in frame; black water beyond'
+    props: [binding_linen]
+    lighting: night, starlight
+    text:
+      - {type: narration, text: "I didn't turn round."}
+  - id: p09
+    frame: full
+    location: swale_pool
+    characters: [wren]
+    pose: {wren: 'standing very still, face in profile, eyes wide, not turning her head'}
+    camera: {at: [13, 9], look_at: [10, 8], lens: tele, height: eye}
+    positions: {wren: [10, 8]}
+    blocking: 'a close-up of the lad''s face only, in profile, framed at the chin, the neck and shoulders out of frame; only darkness behind'
+    shot: close-up of the lad's face in profile
+    action: the lad's face in profile in the dark, eyes wide, breath held, not turning
+    lighting: night, faint starlight on one cheek
+    text:
+      - {type: narration, text: "Whoever it was had seen what there was to see."}
+  - id: p10
+    frame: inset
+    location: swale_pool
+    characters: [dagny]
+    pose: {dagny: 'turning round on the spot at the top of the bank, only her boots and shins in frame'}
+    camera: {at: [7, 5.4], look_at: [10, 4.6], lens: tele, height: low}
+    positions: {dagny: [10, 4.6]}
+    shot: low close shot of the same two boots turning
+    action: the same two big boots half-turn on the loose stones, the toes now pointing back up the bank
+    blocking: 'only the woman''s two big scuffed brown boots and the bottom of her legs, turning on the loose grey stones, the toes now pointing back up the bank'
+    lighting: night, starlight
+    text:
+      - {type: narration, text: "Not leave. Turn round."}
+  - id: p11
+    frame: full
+    location: swale_pool
+    characters: [dagny]
+    facing: {dagny: back}
+    pose: {dagny: 'standing on the top of the bank with her back to the pool, waiting, a towel over one shoulder and a bundle of washing under her arm'}
+    camera: {at: [10, 12], look_at: [10, 4.5], lens: normal, height: low}
+    positions: {dagny: [10, 4.6]}
+    blocking: 'looking up from the water''s edge: at the top of the bank of loose stones, under the dark alders, the very tall broad woman stands with her back to the camera and the pool, still, waiting; her two long copper-red braids hang down her back; a towel over one shoulder, a bundle of washing under one arm'
+    shot: low shot looking up the bank at her back
+    action: the big axewoman stands on the top of the bank with her back to the pool, waiting, not moving
+    props: [dagny_washing]
+    lighting: night, starlight, the alders black above her
+  - id: p12
+    frame: inset
+    location: swale_pool
+    characters: [wren]
+    pose: {wren: 'tucking in the end of the linen with shaking fingers, only the hands in frame'}
+    shot: extreme close-up of hands
+    action: two slim shaking hands tuck the end of a pale linen band in firmly under the rest
+    blocking: 'exactly two hands, the lad''s, slim and young, with wet cuffs of an undyed shirt at the wrists, tucking a frayed linen end under a tight band of linen; only the hands and the linen fill the frame'
+    props: [binding_linen]
+    lighting: night, starlight
+    text:
+      - {type: narration, text: "My hands were shaking. I did it anyway."}
+  - id: p13
+    frame: wide
+    location: swale_pool
+    characters: [wren, dagny]
+    facing: {dagny: back}
+    pose: {wren: 'climbing up the loose stones of the bank past the woman, in a wet shirt and the loose jerkin, a wet roll of linen under her arm, eyes down', dagny: 'standing with her back to the pool, not turning, a towel over one shoulder'}
+    camera: {at: [3, 9], look_at: [10, 5], lens: normal, height: eye}
+    positions: {wren: [9, 5.5], dagny: [11, 4.6]}
+    blocking: 'the bank of loose stones rising from the flat stone on the left: the lad climbs up the stones past the very tall woman, the lad on the left, the woman on the right at the top of the bank with her back to the pool and to the lad; she stands a head and a half taller; neither looks at the other'
+    shot: side shot along the bank
+    action: the lad climbs up past the axewoman in the dark with eyes down; she stands with her back turned and doesn't look
+    props: [dagny_washing, binding_linen]
+    lighting: night, starlight
+  - id: p14
+    frame: full
+    location: swale_pool
+    characters: [dagny]
+    pose: {dagny: 'kneeling on the flat stone at the edge of the pool, untying the leather thong at the end of one braid'}
+    camera: {at: [16, 9], look_at: [10, 8], lens: normal, height: eye}
+    positions: {dagny: [10, 8]}
+    blocking: 'the very tall woman kneels on the big flat stone at the edge of the black pool, seen from the side, her washing bundle and towel set down on the stone beside her, beginning to untie the thong at the end of one long copper-red braid; the bank of loose stones and the alders behind; nobody else'
+    shot: medium side shot on the stone
+    action: the axewoman kneels on the flat stone where the lad knelt and begins to unbraid her hair, saying nothing
+    props: [dagny_washing]
+    lighting: night, starlight
+    text:
+      - {type: narration, text: "She didn't say anything. Not one word."}
+  - id: p15
+    frame: wide
+    location: swale_camp
+    characters: [wren]
+    pose: {wren: 'walking fast along the river bank under the alders in the dark, a wet roll of linen under one arm, a hand pressed flat to her chest'}
+    camera: {at: [2, 28], look_at: [14, 30], lens: normal, height: eye}
+    positions: {wren: [7, 30]}
+    blocking: 'the lad walks fast along the dark bank under the alders toward the right, a wet roll of linen under one arm, one hand pressed flat on the chest; the river shining faintly on the left; the dark tents far off on the right'
+    shot: side shot along the dark bank
+    action: the lad hurries back up the river in the dark, wet linen under one arm, one hand pressed to the chest
+    props: [binding_linen]
+    lighting: night, starlight on the river
+    text:
+      - {type: narration, text: "I'd never once thought about where Dagny washed."}
+  # ── Morning ─────────────────────────────────────────────────────────────────
+  - id: p16
+    frame: bleed
+    scene_break: true
+    location: swale_camp
+    characters: [old_tam]
+    pose: {old_tam: 'stirring the big pot on its tripod over the fire'}
+    camera: {at: [30, 8], look_at: [18, 22], lens: wide, height: high}
+    positions: {old_tam: [20, 16.4]}
+    extras: 'dozens of sellswords of the Iron Company, men and women of mixed ages in mismatched battered kit (quilted gambesons, odd pieces of plate and mail), sitting round the fire eating from bowls'
+    shot: high wide shot over the camp at dawn
+    action: morning on the Swale, mist lying on the quick river under the alders, the brown tents, the cook fire smoking with the old cook stirring the big pot and the company eating round it
+    props: [tam_pot, meat_barrel]
+    lighting: early morning, pale gold light through mist
+  - id: p17
+    frame: full
+    location: swale_camp
+    characters: [dagny]
+    pose: {dagny: 'sitting on her upturned pail eating porridge out of a black pot lid, looking up from it at someone just out of frame on the left, a moment too long'}
+    camera: {at: [22.6, 18], look_at: [23.8, 20.6], lens: normal, height: eye}
+    positions: {dagny: [23.8, 20.6]}
+    blocking: 'the very tall woman sits on an upturned pail, a round black iron lid heaped with porridge on her knees, a spoon in her hand; she has looked up from it and holds the look toward the left, steady and unreadable; the dark supply wagon behind her'
+    shot: medium shot of the axewoman eating
+    action: the axewoman eats porridge out of a black iron lid and looks up, a moment longer than she would at anyone else
+    props: [pot_lid, dagny_bucket]
+    lighting: morning, soft gold
+  - id: p18
+    frame: full
+    location: swale_camp
+    characters: [dagny]
+    pose: {dagny: 'looking back down at the porridge in the pot lid, eating'}
+    camera: {at: [22.6, 18], look_at: [23.8, 20.6], lens: normal, height: eye}
+    positions: {dagny: [23.8, 20.6]}
+    shot: medium shot, the same framing
+    action: the axewoman looks back down at her porridge and eats
+    props: [pot_lid, dagny_bucket]
+    lighting: morning, soft gold
+    text:
+      - {type: speech, speaker: dagny, text: "Morning, Ash."}
+      - {type: speech, speaker: offpanel, text: "Morning.", pos: below}
+  - id: p19
+    frame: wide
+    location: swale_camp
+    characters: [dagny, wren]
+    facing: {dagny: back}
+    pose: {dagny: 'walking away toward the horse line, her back to the camera', wren: 'standing by the fire with a full bowl in both hands, not eating, watching her go'}
+    camera: {at: [19, 13], look_at: [30, 18], lens: normal, height: eye}
+    positions: {wren: [22.5, 15.5], dagny: [29, 19]}
+    blocking: 'the lad stands on the left with a full bowl in both hands; the very tall woman walks away on the right toward the horse line, her back turned, her braids down her back'
+    shot: medium-wide shot across the fire
+    action: the axewoman goes off to see to the horses; the lad stands holding a full bowl and doesn't eat
+    props: [company_bowl, tam_pot]
+    lighting: morning
+  # ── Tam's lesson ────────────────────────────────────────────────────────────
+  - id: p20
+    frame: full
+    location: swale_camp
+    characters: [old_tam]
+    pose: {old_tam: 'looking across the pot with his ladle raised, blue eyes screwed up'}
+    camera: {at: [20, 20.5], look_at: [20, 16.4], lens: normal, height: eye}
+    positions: {old_tam: [20, 16.4]}
+    blocking: 'the old cook stands behind the big black pot on its tripod, looking straight across it at the camera, the long ladle raised in one hand; steam rising between'
+    shot: medium shot across the pot
+    action: the old cook looks across the pot with his ladle in his hand and his blue eyes screwed up
+    props: [tam_pot, tam_ladle]
+    lighting: morning, steam lit gold
+    text:
+      - {type: speech, speaker: old_tam, text: "Lad."}
+  - id: p21
+    frame: full
+    location: swale_camp
+    characters: [old_tam]
+    pose: {old_tam: 'pointing the ladle at someone out of frame, talking'}
+    camera: {at: [20, 20.5], look_at: [20, 16.4], lens: normal, height: eye}
+    positions: {old_tam: [20, 16.4]}
+    shot: medium close shot
+    action: the old cook points the ladle across the pot
+    props: [tam_pot, tam_ladle]
+    lighting: morning
+    text:
+      - {type: speech, speaker: old_tam, text: "You're on the pot today. Wiley's got the flux and Hodge can't boil water without burning it."}
+      - {type: speech, speaker: old_tam, text: "You're going to learn hedge stew."}
+  - id: p22
+    frame: inset
+    location: swale_camp
+    characters: [wren]
+    pose: {wren: 'looking back across the pot, careful, face blank'}
+    camera: {at: [20, 14], look_at: [21, 18.8], lens: tele, height: eye}
+    positions: {wren: [21, 18.8]}
+    shot: close-up of the lad
+    action: the bareheaded lad's face, careful and blank, steam drifting across it
+    lighting: morning
+    text:
+      - {type: speech, speaker: wren, text: "I can't cook, Tam."}
+  - id: p23
+    frame: full
+    location: swale_camp
+    characters: [old_tam]
+    pose: {old_tam: 'turning away with the ladle over his shoulder, grinning'}
+    camera: {at: [20, 20.5], look_at: [20, 16.4], lens: normal, height: eye}
+    positions: {old_tam: [20, 16.4]}
+    shot: medium shot
+    action: the old cook turns away, the ladle over his shoulder, grinning
+    props: [tam_ladle]
+    lighting: morning
+    text:
+      - {type: speech, speaker: old_tam, text: "Nobody can cook. That's why I'm going to teach you."}
+      - {type: speech, speaker: old_tam, text: "Get your knife."}
+  - id: p24
+    frame: bleed
+    location: swale_camp
+    characters: [old_tam, wren]
+    pose: {old_tam: 'standing at the hedge with a sack, glaring into it as if it owed him money', wren: 'standing behind him with a knife, waiting'}
+    camera: {at: [12, 9], look_at: [16, 4], lens: normal, height: eye}
+    positions: {old_tam: [15, 5], wren: [12.5, 6.5]}
+    blocking: 'the short bow-legged old cook stands on the right in front of the thick tangled hedge of hawthorn, hazel and brambles, an old sack in one hand, glaring into the hedge; the lad stands a step behind him on the left with a short knife'
+    shot: medium-wide shot at the hedge
+    action: at the edge of the camp the old cook stands with a sack and glares into the hedge as if it owed him money; the lad waits behind him with a knife
+    props: [forage_sack, belt_knife]
+    lighting: late morning sun
+    text:
+      - {type: narration, text: "Hedge stew is whatever's in the hedge."}
+  - id: p25
+    frame: inset
+    location: swale_camp
+    characters: [old_tam]
+    pose: {old_tam: 'holding out a few small brown mushrooms on his open palm, only his hand and forearm in frame'}
+    shot: close-up of an old hand holding mushrooms
+    action: an old, brown, deeply wrinkled hand holds out three small brown mushrooms on its palm; beyond it the green hedge, nettle tops and a sack
+    blocking: 'exactly one hand, the old cook''s: brown, thick-fingered and deeply wrinkled, an oxblood-red rolled wool sleeve at the forearm; the sack and the hedge behind'
+    props: [forage_sack]
+    lighting: late morning sun
+    text:
+      - {type: speech, speaker: old_tam, text: "Only the ones I pick. A sellsword who picks his own mushrooms dies of them."}
+  - id: p26
+    frame: full
+    location: swale_camp
+    characters: [bram_hessel, corin_hessel]
+    pose: {bram_hessel: 'holding up a dead rabbit by the ears and pointing at himself', corin_hessel: 'pointing at himself too, indignant'}
+    camera: {at: [20, 12], look_at: [19.4, 16], lens: normal, height: eye}
+    positions: {bram_hessel: [18.6, 16.4], corin_hessel: [20.6, 16.4]}
+    blocking: 'the twins stand side by side by the open meat barrel, the one on the left holding up a dead brown rabbit by the ears and jabbing a thumb at his own chest, the one on the right jabbing a thumb at his own chest too; between them the open barrel with half a side of bacon in it'
+    shot: medium two-shot by the barrel
+    action: the twins both claim the rabbit, each pointing at himself; the lid is off the barrel and half a side of bacon shows in it
+    props: [meat_barrel]
+    lighting: midday
+  - id: p27
+    frame: full
+    location: swale_camp
+    characters: [wren, old_tam]
+    pose: {wren: 'standing at the pot with a knife in one hand, looking down into it', old_tam: 'standing close beside her at the pot, arms folded, watching'}
+    camera: {at: [22.8, 14.2], look_at: [20, 18], lens: normal, height: eye}
+    positions: {wren: [20.9, 17], old_tam: [19.6, 16.4]}
+    blocking: 'over the lad''s right shoulder from behind: the lad stands at the big pot on its tripod on the right, knife in hand, looking down into it; the short old cook stands close at the lad''s left with his arms folded, watching; the fire under the pot'
+    shot: over-the-shoulder shot at the pot
+    action: the lad stands at the pot with a knife; the old cook stands close beside, arms folded, the way he stands for every new lad
+    props: [tam_pot, belt_knife]
+    lighting: afternoon sun
+    text:
+      - {type: narration, text: "I'd made it a hundred times."}
+      - {type: narration, text: "He'd taught me. At Tollard, in the first winter of the war. The first time."}
+  - id: p28
+    frame: full
+    location: swale_camp
+    characters: [old_tam]
+    pose: {old_tam: 'counting off on his fingers with the ladle in his other hand'}
+    camera: {at: [21.8, 17.6], look_at: [19.6, 16.4], lens: normal, height: eye}
+    positions: {old_tam: [19.6, 16.4]}
+    shot: medium shot of the cook
+    action: the old cook counts the order off on his thick fingers
+    props: [tam_ladle]
+    lighting: afternoon sun
+    text:
+      - {type: speech, speaker: old_tam, text: "Rind first. Into the pot, on its own, till the fat comes out of it."}
+      - {type: speech, speaker: old_tam, text: "Then the bacon. Then the rabbit. *Then* the green stuff."}
+  - id: p29
+    frame: inset
+    location: swale_camp
+    characters: [wren]
+    pose: {wren: 'dropping a handful of green nettle tops into the pot, only her hand in frame'}
+    camera: {at: [21.4, 16.2], look_at: [20, 18], lens: tele, height: high}
+    positions: {wren: [20.9, 17]}
+    shot: close shot of a hand over the pot
+    action: a slim young hand drops a handful of green nettle tops into the empty black pot
+    blocking: 'exactly one hand, the lad''s, slim and young, a brown leather cuff at the wrist; the black iron pot below with nothing in it yet'
+    props: [tam_pot]
+    lighting: afternoon
+  - id: p30
+    frame: full
+    tilt: -4
+    location: swale_camp
+    characters: [old_tam, wren]
+    pose: {old_tam: 'rapping the back of her hand with the wooden ladle', wren: 'snatching her hand back from the pot'}
+    camera: {at: [20.3, 14], look_at: [20.3, 17], lens: normal, height: eye}
+    positions: {old_tam: [19.6, 16.4], wren: [20.9, 17]}
+    blocking: 'the old cook on the left raps the back of the lad''s hand with his long wooden ladle; the lad on the right snatches the hand back; the pot between them'
+    shot: medium two-shot, quick
+    action: the old cook raps the lad's knuckles with the ladle
+    props: [tam_ladle, tam_pot]
+    lighting: afternoon
+    text:
+      - {type: sfx, text: "TOK", pos: top-right, angle: -8}
+  - id: p31
+    frame: full
+    location: swale_camp
+    characters: [old_tam]
+    pose: {old_tam: 'shaking the ladle at someone, scowling'}
+    camera: {at: [21.8, 17.6], look_at: [19.6, 16.4], lens: normal, height: eye}
+    positions: {old_tam: [19.6, 16.4]}
+    shot: medium close shot
+    action: the old cook scowls and shakes the ladle
+    props: [tam_ladle]
+    lighting: afternoon
+    text:
+      - {type: speech, speaker: old_tam, text: "*Rind* first. Are you deaf, lad, or are you a lord's son?"}
+      - {type: speech, speaker: old_tam, text: "You can tell a lord's son. They never listen to anybody who's not a lord."}
+  - id: p32
+    frame: inset
+    location: swale_camp
+    characters: [wren]
+    pose: {wren: 'rubbing her knuckles, eyes down'}
+    camera: {at: [19, 15], look_at: [20.9, 17], lens: tele, height: eye}
+    positions: {wren: [20.9, 17]}
+    shot: close-up
+    action: the lad rubs a hand, eyes down, the corner of the mouth not quite straight
+    lighting: afternoon
+    text:
+      - {type: speech, speaker: wren, text: "Sorry, Tam."}
+  - id: p33
+    frame: full
+    location: swale_camp
+    characters: [old_tam]
+    pose: {old_tam: 'fishing nettles out of the pot with the ladle'}
+    camera: {at: [21.8, 17.6], look_at: [19.6, 16.4], lens: normal, height: eye}
+    positions: {old_tam: [19.6, 16.4]}
+    shot: medium shot
+    action: the old cook fishes the nettles back out of the pot with the ladle and flicks them onto a tin plate
+    props: [tam_ladle, tam_pot]
+    lighting: afternoon
+    text:
+      - {type: speech, speaker: old_tam, text: "Don't be sorry. Be listening."}
+      - {type: speech, speaker: old_tam, text: "Again."}
+  - id: p34
+    frame: inset
+    location: swale_camp
+    shot: close-up looking down into the pot
+    action: thick oats and broth in the black pot, a dark scorched crust just catching on the bottom at one edge, a thin curl of smoke
+    props: [tam_pot]
+    lighting: afternoon, firelight under the pot
+    style_ref: panels/22-p24.png
+    text:
+      - {type: narration, text: "I let the oats catch. Just a little."}
+  - id: p35
+    frame: full
+    location: swale_camp
+    characters: [old_tam, wren]
+    pose: {old_tam: 'lecturing at length, waving the ladle', wren: 'listening with her head bowed, stirring'}
+    camera: {at: [24, 15], look_at: [20.2, 16.8], lens: normal, height: eye}
+    positions: {old_tam: [19.6, 16.4], wren: [20.9, 17]}
+    blocking: 'the old cook on the left lectures, waving the ladle; the lad on the right stirs the pot with head bowed, listening'
+    shot: medium two-shot at the pot
+    action: the old cook tells the lad about the oats at great length, waving the ladle; the lad stirs and takes it
+    props: [tam_ladle, tam_pot]
+    lighting: afternoon
+    text:
+      - {type: narration, text: "He told me about it for some time."}
+  - id: p36
+    frame: inset
+    location: swale_camp
+    characters: [old_tam]
+    pose: {old_tam: 'his eyes lowered, watching something below the frame very closely'}
+    camera: {at: [21.8, 17.6], look_at: [19.6, 16.4], lens: tele, height: eye}
+    positions: {old_tam: [19.6, 16.4]}
+    shot: close-up of the old cook's eyes
+    action: the old cook's screwed-up blue eyes lowered, watching something below the frame very closely
+    lighting: afternoon
+    text:
+      - {type: narration, text: "He was watching my hands, not the pot."}
+  - id: p37
+    frame: inset
+    location: swale_camp
+    characters: [wren]
+    pose: {wren: 'holding a fist of oats over the pot and stopping, only her hands in frame'}
+    shot: close-up of a hand over the pot
+    action: a slim young hand full of oats stops over the pot, held back, a few grains falling
+    blocking: 'exactly one hand, the lad''s, slim and young, a brown leather cuff at the wrist, closed round a fist of oats above the black pot'
+    props: [tam_pot]
+    lighting: afternoon
+    text:
+      - {type: narration, text: "My hands kept wanting to do it right."}
+  # ── Annis ───────────────────────────────────────────────────────────────────
+  - id: p38
+    frame: wide
+    scene_break: true
+    location: swale_camp
+    characters: [old_tam, wren]
+    pose: {old_tam: 'sitting on the meat barrel with his hands on his knees, talking', wren: 'sitting on the ground with a knife in her hand, listening'}
+    camera: {at: [26, 13], look_at: [20.5, 16.5], lens: normal, height: eye}
+    positions: {old_tam: [20, 15.2], wren: [22, 15.6]}
+    blocking: 'the old cook sits on the meat barrel on the left, hands on his knees, talking; the lad sits on the ground on the right with a short knife; the pot simmers on its tripod behind them'
+    shot: medium-wide shot, the pot simmering behind
+    action: while the stew cooks, the old cook sits on his meat barrel and talks; the lad sits on the ground with a knife
+    props: [meat_barrel, tam_pot, belt_knife]
+    lighting: late afternoon, long gold light
+    text:
+      - {type: narration, text: "While it cooked, he told me why he'd turned sellsword at forty-two."}
+  - id: p39
+    frame: full
+    location: swale_camp
+    characters: [old_tam]
+    pose: {old_tam: 'sitting on the barrel, flapping both elbows like wings, laughing'}
+    camera: {at: [22.4, 15.2], look_at: [20, 15.2], lens: normal, height: eye}
+    positions: {old_tam: [20, 15.2]}
+    shot: medium shot
+    action: the old cook flaps his elbows like a goose, laughing at his own joke
+    props: [meat_barrel]
+    lighting: late afternoon
+    text:
+      - {type: speech, speaker: old_tam, text: "...no more idea of fighting than a goose!"}
+      - {type: narration, text: "I knew the story. I knew when to laugh."}
+  - id: p40
+    frame: full
+    location: swale_camp
+    characters: [old_tam]
+    pose: {old_tam: 'sitting still on the barrel, looking into the fire, not laughing'}
+    camera: {at: [22.4, 15.2], look_at: [20, 15.2], lens: normal, height: eye}
+    positions: {old_tam: [20, 15.2]}
+    gap: pause
+    shot: medium shot, the same framing
+    action: the old cook has stopped laughing; he sits still and stares off at the flames
+    props: [meat_barrel]
+    lighting: late afternoon, firelight on his face
+    text:
+      - {type: speech, speaker: old_tam, text: "Annis."}
+  - id: p41
+    frame: inset
+    location: swale_camp
+    characters: [wren]
+    pose: {wren: 'looking up sharply'}
+    camera: {at: [20.6, 15.3], look_at: [22, 15.6], lens: tele, height: low}
+    positions: {wren: [22, 15.6]}
+    shot: close-up
+    action: the lad looks up sharply
+    lighting: late afternoon
+  - id: p42
+    frame: full
+    location: swale_camp
+    characters: [old_tam]
+    pose: {old_tam: 'smiling into the fire, his cap pushed back'}
+    camera: {at: [22.4, 15.2], look_at: [20, 15.2], lens: normal, height: eye}
+    positions: {old_tam: [20, 15.2]}
+    shot: medium close shot
+    action: the old cook smiles at the flames off to one side
+    props: [meat_barrel]
+    lighting: late afternoon, firelight
+    text:
+      - {type: speech, speaker: old_tam, text: "Her name. Annis. She couldn't cook either."}
+      - {type: speech, speaker: old_tam, text: "Worst cook in the valley. Burned water."}
+  - id: p43
+    frame: full
+    location: swale_camp
+    characters: [old_tam]
+    pose: {old_tam: 'laughing softly, eyes wet, looking into the fire'}
+    camera: {at: [21.6, 16.4], look_at: [20, 15.2], lens: tele, height: eye}
+    positions: {old_tam: [20, 15.2]}
+    shot: close shot of his face
+    action: the old cook's deeply wrinkled face, laughing softly, looking off at the flames
+    lighting: firelight
+    text:
+      - {type: speech, speaker: old_tam, text: "I used to do it all, and she used to sit on the step and tell me I was doing it wrong."}
+      - {type: speech, speaker: old_tam, text: "I didn't mind. I liked her telling me."}
+  - id: p44
+    frame: full
+    location: swale_camp
+    characters: [wren]
+    pose: {wren: 'sitting on the ground, the knife still in her hand, very still'}
+    camera: {at: [24, 14], look_at: [22, 15.6], lens: normal, height: eye}
+    positions: {wren: [22, 15.6]}
+    shot: medium shot
+    action: the lad sits on the ground with the knife in hand, very still
+    props: [belt_knife]
+    lighting: late afternoon
+    text:
+      - {type: narration, text: "Twelve years. I'd never once asked her name."}
+  - id: p45
+    frame: full
+    location: swale_camp
+    characters: [old_tam]
+    pose: {old_tam: 'getting up off the barrel with a groan, a hand on his back, ladle in the other'}
+    camera: {at: [22.4, 15.2], look_at: [20, 15.6], lens: normal, height: eye}
+    positions: {old_tam: [20, 15.6]}
+    shot: medium shot
+    action: the old cook heaves himself up off the barrel, a hand on his back, and reaches for the pot with the ladle
+    props: [tam_ladle, tam_pot]
+    lighting: late afternoon
+    text:
+      - {type: speech, speaker: old_tam, text: "That's why I talk so much at the pot. Somebody has to."}
+      - {type: speech, speaker: old_tam, text: "Now. Taste that and tell me it's not the best thing you've ever had."}
+  - id: p46
+    frame: inset
+    location: swale_camp
+    characters: [wren]
+    pose: {wren: 'tasting from the wooden ladle, eyes closed'}
+    camera: {at: [24, 16.5], look_at: [21, 17], lens: tele, height: eye}
+    positions: {wren: [21, 17]}
+    shot: close-up
+    action: the lad tastes the stew from the long wooden ladle, eyes closed
+    props: [tam_ladle]
+    lighting: late afternoon
+    text:
+      - {type: narration, text: "It was. It always had been."}
+  # ── The fire ────────────────────────────────────────────────────────────────
+  - id: p47
+    frame: bleed
+    scene_break: true
+    location: swale_camp
+    characters: [old_tam, bram_hessel, corin_hessel, dagny, brother_odo, gage, wren]
+    pose: {old_tam: 'on his barrel', bram_hessel: 'on the log', corin_hessel: 'on the log', dagny: 'on her pail', brother_odo: 'on the ground, back against the wagon wheel', gage: 'on his stool', wren: 'on the ground in her place'}
+    camera: {at: [32, 8], look_at: [19, 19], lens: wide, height: high}
+    positions: {old_tam: [20, 15.2], bram_hessel: [15.9, 19.4], corin_hessel: [16.3, 20.6], dagny: [23.8, 20.6], brother_odo: [20, 22.2], gage: [16.6, 15.8], wren: [23.4, 15.8]}
+    blocking: 'a big ring of sixty sellswords round one cook fire in the middle of the meadow, the pot on its tripod, cups going round; sparks rising into the dark under the tall alders; the dark river beyond; the covered wagon on the far side of the fire'
+    extras: 'dozens of sellswords of the Iron Company, men and women of mixed ages in mismatched battered kit (quilted gambesons, odd pieces of plate and mail), sitting round the fire in a big ring, cups going round'
+    shot: high wide shot over the whole company round the fire
+    action: the whole company sits round the fire in a ring on a warm night, stew in them and ale going round, sparks going up into the dark under the alders
+    props: [tam_pot, meat_barrel]
+    lighting: night, the big orange fire the only light, sparks
+    text:
+      - {type: narration, text: "That night the whole company was at the fire."}
+    focus: [0.5, 0.3]
+  - id: p48
+    frame: full
+    location: swale_camp
+    characters: [bram_hessel, corin_hessel]
+    pose: {bram_hessel: 'on the log, jabbing a finger at his brother', corin_hessel: 'on the log, arms folded, unmoved'}
+    camera: {at: [19.2, 18.2], look_at: [16.1, 20], lens: normal, height: eye}
+    positions: {bram_hessel: [15.9, 19.4], corin_hessel: [16.3, 20.6]}
+    blocking: 'the twins sit side by side on the felled log, the left one jabbing a finger at the right one, the right one with his arms folded; firelight on their faces'
+    shot: medium two-shot on the log
+    action: the twins sit on their log, insulting each other
+    lighting: night, firelight
+    text:
+      - {type: speech, speaker: corin_hessel, text: "He shot it in the backside."}
+      - {type: speech, speaker: bram_hessel, text: "I shot it in the head."}
+      - {type: speech, speaker: corin_hessel, text: "It was running *away*. Its head was at the front."}
+  - id: p49
+    frame: full
+    location: swale_camp
+    characters: [bram_hessel, corin_hessel]
+    pose: {bram_hessel: 'leaning in, triumphant', corin_hessel: 'leaning in, nose to nose with his brother'}
+    camera: {at: [19.2, 18.2], look_at: [16.1, 20], lens: normal, height: eye}
+    positions: {bram_hessel: [15.9, 19.4], corin_hessel: [16.3, 20.6]}
+    shot: medium two-shot, closer
+    action: the twins lean in nose to nose
+    lighting: night, firelight
+    text:
+      - {type: speech, speaker: bram_hessel, text: "I was in front of it."}
+      - {type: speech, speaker: corin_hessel, text: "You've never been in front of anything in your life. You were behind me."}
+      - {type: speech, speaker: bram_hessel, text: "I was behind you because you were in the way."}
+      - {type: speech, speaker: corin_hessel, text: "That's what being in front means."}
+  - id: p50
+    frame: inset
+    tilt: 5
+    location: swale_camp
+    characters: [bram_hessel, corin_hessel]
+    pose: {bram_hessel: 'a turnip bouncing off his head, flinching', corin_hessel: 'pointing at his brother, delighted'}
+    camera: {at: [19.2, 18.2], look_at: [16.1, 20], lens: normal, height: eye}
+    positions: {bram_hessel: [15.9, 19.4], corin_hessel: [16.3, 20.6]}
+    shot: medium two-shot, quick
+    action: a thrown turnip bounces off one twin's head; the other points at him, delighted
+    extras: a turnip in mid-air bouncing off the left twin's head
+    lighting: night, firelight
+    text:
+      - {type: sfx, text: "THOK", pos: top-left}
+      - {type: speech, speaker: corin_hessel, text: "That proves it."}
+  - id: p51
+    frame: full
+    location: swale_camp
+    characters: [brother_odo]
+    pose: {brother_odo: 'standing, hands folded on his round belly, eyes closed, saying grace'}
+    camera: {at: [20, 19], look_at: [20, 22.2], lens: normal, height: eye}
+    positions: {brother_odo: [20, 22.2]}
+    blocking: 'the short round monk stands in front of the covered wagon, hands folded on his round belly, eyes closed, his face lit orange from below'
+    shot: medium shot of the monk standing
+    action: the round monk stands with his hands folded on his belly and his eyes closed and says grace over the second helping
+    lighting: night, firelight from below
+    text:
+      - {type: speech, speaker: brother_odo, text: "For what the Dawn sends, and for the hands that made it,"}
+      - {type: speech, speaker: brother_odo, text: "and for the ones not here to eat it, make us thankful."}
+  - id: p52
+    frame: wide
+    location: swale_camp
+    camera: {at: [22, 22], look_at: [21, 15], lens: wide, height: eye}
+    blocking: 'a ring of hard-bitten sellswords round the fire, heads bowed, some with eyes closed, some looking at their cups'
+    extras: 'dozens of sellswords of the Iron Company, men and women of mixed ages in mismatched battered kit (quilted gambesons, odd pieces of plate and mail), sitting round the fire with heads bowed, murmuring'
+    shot: wide shot of the ring, heads bowed
+    action: round the fire the sellswords bow their heads and murmur, even the ones who don't believe in anything
+    lighting: night, firelight
+    text:
+      - {type: speech, speaker: offpanel, text: "Thankful."}
+  - id: p53
+    frame: inset
+    location: swale_camp
+    characters: [brother_odo]
+    pose: {brother_odo: 'sitting on the ground against the wagon wheel, wiping his eyes with the back of a hand'}
+    camera: {at: [20, 19.6], look_at: [20, 22.2], lens: tele, height: eye}
+    positions: {brother_odo: [20, 22.2]}
+    shot: close shot
+    action: the round monk, sitting again, wipes his eyes with the back of his hand
+    lighting: night, firelight
+    text:
+      - {type: narration, text: "Nobody ever mentioned it."}
+  - id: p54
+    frame: full
+    location: swale_camp
+    characters: [old_tam]
+    pose: {old_tam: 'sitting on the barrel, a horn cup raised high, singing with his mouth wide open'}
+    camera: {at: [20, 19], look_at: [20, 15.2], lens: normal, height: eye}
+    positions: {old_tam: [20, 15.2]}
+    blocking: 'the old cook sits on his barrel across the flames, a horn cup raised high, singing with his head back; sellswords on either side of him laughing and joining in'
+    shot: medium shot across the fire
+    action: the old cook sings with his cup raised and his head back, the men either side of him joining in
+    extras: grinning sellswords either side of him, cups raised
+    props: [horn_cup, meat_barrel]
+    lighting: night, firelight
+    text:
+      - {type: song, speaker: old_tam, text: "...and the MILLER'S grey MARE had a new HORSE for a FRIEND..."}
+  - id: p55
+    frame: full
+    location: swale_camp
+    characters: [old_tam]
+    pose: {old_tam: 'standing up on the barrel''s edge, one hand flat on his heart, the cup held out, singing loudly'}
+    camera: {at: [20, 19], look_at: [20, 15.2], lens: normal, height: low}
+    positions: {old_tam: [20, 15.2]}
+    shot: low medium shot
+    action: the old cook clears his throat, puts a hand on his heart and starts a new song very loudly
+    props: [horn_cup, meat_barrel]
+    lighting: night, firelight
+    text:
+      - {type: song, speaker: old_tam, text: "OHHH the BOLD LANCER of OSTMEEERE..."}
+  - id: p56
+    frame: inset
+    gap: pause
+    location: palace_courtyard
+    shot: wide shot of an old knight walking away across a torchlit courtyard, as a faded memory
+    action: an old knight walks away across torchlit flagstones toward a dark arch, his head up; the image washed out like a memory, edges fading to white
+    lighting: faded, desaturated memory tones with a soft white vignette
+    style_ref: false
+    text:
+      - {type: narration, text: "All the wrong words too."}
+  - id: p57
+    frame: inset
+    location: swale_camp
+    characters: [wren]
+    pose: {wren: 'sitting very still, face gone blank'}
+    camera: {at: [21.6, 17.6], look_at: [23.4, 15.8], lens: tele, height: eye}
+    positions: {wren: [23.4, 15.8]}
+    shot: close-up
+    action: the lad's face in the firelight, gone very still
+    lighting: night, firelight
+    text:
+      - {type: narration, text: "He was under the yew at Ashgrove now."}
+  - id: p58
+    frame: full
+    location: swale_camp
+    characters: [wren]
+    facing: {wren: back}
+    pose: {wren: 'walking away out of the firelight, her back to the camera'}
+    camera: {at: [22, 13], look_at: [24, 29], lens: normal, height: eye}
+    positions: {wren: [24, 22]}
+    blocking: 'from behind the fire: the lad walks away from the camera, out of the orange light toward the black wall of alders, back turned'
+    shot: medium shot from behind
+    action: the lad gets up and walks out of the firelight toward the dark alders
+    lighting: night, firelight fading into dark
+  - id: p59
+    frame: tall
+    location: swale_camp
+    characters: [wren]
+    facing: {wren: back}
+    pose: {wren: 'standing alone at the edge of the alders, arms folded, back to the fire, looking at the river'}
+    camera: {at: [24, 26], look_at: [24, 32], lens: normal, height: eye}
+    positions: {wren: [24, 29.4]}
+    blocking: 'the lad stands alone, small, at the edge of the black alders, arms folded, back to the camera, looking out at the dark river; a faint orange glow from behind on the lad''s shoulders'
+    shot: from behind, the lad small against the dark river
+    action: the lad stands alone in the dark at the edge of the alders, arms folded, looking at the river
+    lighting: night, the river faintly shining, warm glow on the back
+    text:
+      - {type: song, speaker: offpanel, text: "...and the LADY of WARRENSHIRE, on the HILL where the DRAGON..."}
+      - {type: narration, text: "He'd never known the words."}
+  - id: p60
+    frame: full
+    location: swale_camp
+    characters: [dagny, wren]
+    pose: {dagny: 'sitting on her pail across the fire, watching steadily', wren: 'coming back into the firelight and sitting down in her place'}
+    camera: {at: [26, 13], look_at: [23.6, 18], lens: normal, height: eye}
+    positions: {wren: [23.4, 15.8], dagny: [23.8, 20.6]}
+    blocking: 'the lad, nearer the camera, sits down again in the same place on the ground; across the fire beyond, the very tall woman sits on her pail and watches the lad, steady, not looking away'
+    shot: medium shot across the fire
+    action: the lad comes back and sits down; across the fire the axewoman watches and doesn't look away
+    props: [dagny_bucket]
+    lighting: night, firelight
+    text:
+      - {type: narration, text: "Dagny didn't look away."}
+  # ── Dagny stands ────────────────────────────────────────────────────────────
+  - id: p61
+    frame: wide
+    scene_break: true
+    location: swale_camp
+    characters: [old_tam, gage, bram_hessel]
+    pose: {old_tam: 'slumped on his barrel with a cup, hoarse and quiet', gage: 'on his stool, elbows on his knees, an unlit pipe in his teeth, looking at the coals', bram_hessel: 'slumped on the log'}
+    camera: {at: [22.5, 21.5], look_at: [18, 15], lens: wide, height: eye}
+    positions: {old_tam: [20, 15.2], gage: [16.6, 15.8], bram_hessel: [15.9, 19.4]}
+    extras: 'dozens of sellswords of the Iron Company, men and women of mixed ages in mismatched battered kit (quilted gambesons, odd pieces of plate and mail), slumped round the low fire, one snoring'
+    shot: wide shot, the fire burned low
+    action: late; the fire burned down to coals; the old cook slumped on his barrel with a cup, a twin dozing on the log, a man snoring, the captain on his stool with his cold pipe, looking at the coals
+    props: [meat_barrel, gage_stool, gage_pipe]
+    lighting: night, low red embers
+  - id: p62
+    frame: full
+    location: swale_camp
+    characters: [dagny]
+    pose: {dagny: 'standing up from her pail, still rising, very tall'}
+    camera: {at: [23, 19], look_at: [23.8, 20.6], lens: normal, height: low}
+    positions: {dagny: [23.8, 20.6]}
+    shot: low shot looking up
+    action: the axewoman puts down her cup and stands up, and goes on standing up, enormous against the dark
+    props: [dagny_bucket]
+    lighting: night, low red ember light from below
+  - id: p63
+    frame: full
+    location: swale_camp
+    characters: [dagny]
+    pose: {dagny: 'standing tall, looking round the ring'}
+    camera: {at: [22, 18], look_at: [23.8, 20.6], lens: normal, height: low}
+    positions: {dagny: [23.8, 20.6]}
+    shot: low medium shot
+    action: the axewoman stands over the ring
+    lighting: night, ember light
+    text:
+      - {type: speech, speaker: dagny, text: "Right."}
+  - id: p64
+    frame: wide
+    location: swale_camp
+    camera: {at: [24, 21], look_at: [18, 15], lens: wide, height: high}
+    blocking: 'from just behind the standing woman''s shoulder, looking down across the low fire: the whole ring of faces turned up toward the camera, waiting'
+    extras: 'dozens of sellswords of the Iron Company, men and women of mixed ages in mismatched battered kit (quilted gambesons, odd pieces of plate and mail), all turned to look up at someone standing'
+    shot: high shot over her shoulder
+    action: every face round the fire turns up to look at her
+    lighting: night, ember light on the faces
+  - id: p65
+    frame: full
+    location: swale_camp
+    characters: [dagny]
+    pose: {dagny: 'turning her head slowly, looking round the ring face by face'}
+    camera: {at: [20, 19], look_at: [23.8, 20.6], lens: normal, height: eye}
+    positions: {dagny: [23.8, 20.6]}
+    shot: medium close shot
+    action: the axewoman looks slowly round the whole ring, one face after another, the way a captain does before bad news
+    lighting: night, ember light
+  - id: p66
+    frame: tall
+    location: swale_camp
+    characters: [dagny]
+    pose: {dagny: 'standing over the fire, her long axe planted head-down beside her, looking out at the ring'}
+    camera: {at: [22.4, 17.4], look_at: [23.8, 20.6], lens: normal, height: low}
+    positions: {dagny: [23.8, 20.6]}
+    blocking: 'the very tall woman stands full length, the long bearded axe standing on its head beside her, her hand on the end of its haft; the embers below; the dark wagon behind'
+    shot: low full-length shot
+    action: the axewoman says it to the whole company
+    props: [dagny_axe]
+    lighting: night, red ember light from below
+    text:
+      - {type: speech, speaker: dagny, text: "Ash is a girl, and if anybody's got something to say about it,"}
+      - {type: speech, speaker: dagny, text: "they can say it to my axe."}
+  - id: p67
+    frame: wide
+    gap: pause
+    location: swale_camp
+    camera: {at: [32, 10], look_at: [19, 19], lens: wide, height: high}
+    extras: 'dozens of sellswords of the Iron Company, men and women of mixed ages in mismatched battered kit (quilted gambesons, odd pieces of plate and mail), sitting very still round the fire, silent'
+    shot: high wide shot of the silent ring
+    action: nobody speaks; the ring of sellswords sits silent round the low fire, the river dark under the alders
+    lighting: night, ember light
+    text:
+      - {type: sfx, text: "krk", pos: bottom-left}
+  - id: p68
+    frame: inset
+    location: swale_camp
+    characters: [wren]
+    pose: {wren: 'sitting perfectly still, both hands round a horn cup'}
+    camera: {at: [22.4, 17.4], look_at: [23.4, 15.8], lens: tele, height: eye}
+    positions: {wren: [23.4, 15.8]}
+    shot: close shot
+    action: the lad sits perfectly still, both hands round a cup
+    props: [horn_cup]
+    lighting: night, ember light
+    text:
+      - {type: narration, text: "Sixty faces. I'd watched them die."}
+  - id: p69
+    frame: full
+    location: swale_camp
+    characters: [old_tam]
+    pose: {old_tam: 'getting up off the barrel with the ladle in his hand'}
+    camera: {at: [22, 18], look_at: [20, 15.2], lens: normal, height: eye}
+    positions: {old_tam: [20, 15.2]}
+    shot: medium shot
+    action: the old cook gets up off his barrel with the ladle
+    props: [tam_ladle, meat_barrel]
+    lighting: night, ember light
+  - id: p70
+    frame: full
+    location: swale_camp
+    characters: [old_tam, wren]
+    pose: {old_tam: 'standing over her, tipping a full ladle of stew into her bowl so it slops over', wren: 'sitting on the ground, holding up a wooden bowl, looking up at him'}
+    camera: {at: [25.6, 15.2], look_at: [22.9, 16.2], lens: normal, height: eye}
+    positions: {old_tam: [22.4, 16.6], wren: [23.4, 15.8]}
+    blocking: 'the short old cook stands on the left and leans over the lad, tipping a full ladle into the wooden bowl the lad holds up; stew slops over the rim onto the lad''s hand; the lad sits on the ground on the right, looking up at him'
+    shot: medium two-shot
+    action: the old cook tips a second helping into the lad's bowl, right to the top, so it slops over onto the lad's hand
+    props: [tam_ladle, company_bowl]
+    lighting: night, ember light
+    text:
+      - {type: speech, speaker: old_tam, text: "Then you want feeding. You're thin as a rake."}
+  - id: p71
+    frame: inset
+    location: swale_camp
+    characters: [old_tam]
+    pose: {old_tam: 'looking down, gruff, the ladle held up'}
+    camera: {at: [23.4, 15.4], look_at: [22.4, 16.6], lens: tele, height: low}
+    positions: {old_tam: [22.4, 16.6]}
+    shot: close-up from below
+    action: the old cook looks down, gruff
+    props: [tam_ladle]
+    lighting: night, ember light
+    text:
+      - {type: speech, speaker: old_tam, text: "Lass."}
+  - id: p72
+    frame: full
+    location: swale_camp
+    characters: [bram_hessel, corin_hessel]
+    pose: {bram_hessel: 'sitting up on the log, pointing at himself', corin_hessel: 'scoffing at him'}
+    camera: {at: [19.2, 18.2], look_at: [16.1, 20], lens: normal, height: eye}
+    positions: {bram_hessel: [15.9, 19.4], corin_hessel: [16.3, 20.6]}
+    shot: medium two-shot on the log
+    action: on their log the twins start up again
+    lighting: night, ember light
+    text:
+      - {type: speech, speaker: bram_hessel, text: "I knew."}
+      - {type: speech, speaker: corin_hessel, text: "You did not."}
+      - {type: speech, speaker: bram_hessel, text: "I knew at the ford. I said to you at the ford."}
+  - id: p73
+    frame: full
+    location: swale_camp
+    characters: [bram_hessel, corin_hessel]
+    pose: {bram_hessel: 'waving his hands', corin_hessel: 'arms folded, triumphant'}
+    camera: {at: [19.2, 18.2], look_at: [16.1, 20], lens: normal, height: eye}
+    positions: {bram_hessel: [15.9, 19.4], corin_hessel: [16.3, 20.6]}
+    shot: medium two-shot
+    action: the twins argue, one waving his hands, the other with his arms folded
+    lighting: night, ember light
+    text:
+      - {type: speech, speaker: corin_hessel, text: "You said he was a lord's son. You said *look at his boots*."}
+      - {type: speech, speaker: bram_hessel, text: "That's what I *meant*."}
+      - {type: speech, speaker: corin_hessel, text: "That's not what you *said*."}
+  - id: p74
+    frame: full
+    location: swale_camp
+    characters: [hodge]
+    pose: {hodge: 'propped up on one elbow in his blanket on the ground, half asleep, one finger raised'}
+    camera: {at: [18, 20], look_at: [15.5, 22.8], lens: normal, height: eye}
+    positions: {hodge: [15.5, 22.8]}
+    shot: medium shot of a sleepy man on the far side
+    action: on the far side of the ring a lanky sleepy man props himself up on one elbow in his blanket and raises a finger
+    lighting: night, ember light
+    text:
+      - {type: speech, speaker: hodge, text: "I knew."}
+      - {type: speech, speaker: offpanel, text: "You did not, Hodge, you thought the lad was your cousin.", pos: below}
+  - id: p75
+    frame: wide
+    location: swale_camp
+    characters: [dagny]
+    pose: {dagny: 'sitting on her pail, wrapping leather round a long axe haft, not looking up'}
+    camera: {at: [26, 12], look_at: [19, 20], lens: wide, height: eye}
+    positions: {dagny: [23.8, 20.6]}
+    blocking: 'the ring laughing round the low fire, a cup passing from hand to hand; on the right the very tall woman sits on her pail wrapping leather round a long bare axe haft across her knees, eyes on her work'
+    extras: 'dozens of sellswords of the Iron Company, men and women of mixed ages in mismatched battered kit (quilted gambesons, odd pieces of plate and mail), laughing round the fire, a cup passing hand to hand'
+    shot: wide shot round the fire
+    action: somebody laughs, then several; the cup comes round again; the axewoman sits down on her pail and goes on wrapping her axe haft and doesn't look at the lad once
+    props: [horn_cup, axe_haft, dagny_bucket]
+    lighting: night, ember light
+  - id: p76
+    frame: inset
+    location: swale_camp
+    characters: [brother_odo]
+    pose: {brother_odo: 'sitting against the wagon wheel, eyes open, looking across the fire very kindly'}
+    camera: {at: [21.6, 17], look_at: [20, 22.2], lens: tele, height: eye}
+    positions: {brother_odo: [20, 22.2]}
+    shot: close shot of the monk
+    action: against the wagon wheel the round monk opens his eyes and looks across the fire very kindly
+    lighting: night, ember light
+  - id: p77
+    frame: full
+    location: swale_camp
+    characters: [gage]
+    pose: {gage: 'sitting on his stool, elbows on his knees, an unlit pipe in his teeth, looking only at the coals'}
+    camera: {at: [19, 17.5], look_at: [16.6, 15.8], lens: normal, height: eye}
+    positions: {gage: [16.6, 15.8]}
+    shot: medium shot of the captain
+    action: 'the captain hasn''t moved: elbows on his knees, cold pipe in his teeth, looking at the coals'
+    props: [gage_stool, gage_pipe]
+    lighting: night, red ember light
+    text:
+      - {type: narration, text: "He'd been waiting since the autumn."}
+  - id: p78
+    frame: full
+    location: swale_camp
+    characters: [wren]
+    pose: {wren: 'sitting on the ground with a full bowl in her lap, stew slopped onto one hand, looking down at it'}
+    camera: {at: [25, 14.6], look_at: [23.4, 15.8], lens: normal, height: eye}
+    positions: {wren: [23.4, 15.8]}
+    shot: medium shot
+    action: the lad sits with the brimming bowl in the lap, stew slopped over one hand, and says nothing
+    props: [company_bowl]
+    lighting: night, ember light
+    text:
+      - {type: narration, text: "I didn't tell them anything. Nobody made me."}
+      - {type: narration, text: "After a while I ate it."}
+  # ── The linen ───────────────────────────────────────────────────────────────
+  - id: p79
+    frame: wide
+    location: swale_camp
+    characters: [dagny, wren]
+    pose: {dagny: 'standing by the lad with the long axe on her shoulder, looking away east', wren: 'sitting on the ground by the dying fire'}
+    camera: {at: [20, 12.5], look_at: [24, 17], lens: normal, height: eye}
+    positions: {dagny: [24.4, 16.4], wren: [23.4, 15.8]}
+    blocking: 'the fire almost out, dark shapes going off to their blankets in the background; the very tall woman stands beside the seated lad, on the right, the long axe on her shoulder, looking off to the right toward the dark road east, not at the lad'
+    shot: medium-wide shot by the dying fire
+    action: when the others are going to their blankets the axewoman stops by the lad with the axe on her shoulder, looking east up the dark road
+    props: [dagny_axe]
+    lighting: night, last embers
+    text:
+      - {type: speech, speaker: dagny, text: "You'll keep the linen on out there."}
+  - id: p80
+    frame: inset
+    location: swale_camp
+    characters: [wren]
+    pose: {wren: 'looking up at someone standing beside her'}
+    camera: {at: [24.4, 16.6], look_at: [23.4, 15.8], lens: tele, height: high}
+    positions: {wren: [23.4, 15.8]}
+    shot: close shot from above
+    action: the lad looks up
+    lighting: night, last embers
+    text:
+      - {type: narration, text: "I hadn't said I wouldn't."}
+  - id: p81
+    frame: full
+    location: swale_camp
+    characters: [dagny]
+    pose: {dagny: 'standing with the axe on her shoulder, looking off east, talking without looking down'}
+    camera: {at: [23.6, 15.2], look_at: [24.4, 16.4], lens: normal, height: low}
+    positions: {dagny: [24.4, 16.4]}
+    shot: low medium shot
+    action: the axewoman talks without looking down, her eyes on the dark to the east
+    props: [dagny_axe]
+    lighting: night, last embers
+    text:
+      - {type: speech, speaker: dagny, text: "This lot can think what it likes. Halden's quartermasters can't, and nor can the herald,"}
+      - {type: speech, speaker: dagny, text: "nor the next captain who wants a lad for a night patrol and finds a girl. Or asks whose daughter she is."}
+  - id: p82
+    frame: full
+    location: swale_camp
+    characters: [dagny]
+    pose: {dagny: 'hitching the axe higher on her shoulder, turning to go'}
+    camera: {at: [23.6, 15.2], look_at: [24.4, 16.4], lens: normal, height: low}
+    positions: {dagny: [24.4, 16.4]}
+    shot: low medium shot
+    action: the axewoman hitches the axe and turns to go
+    props: [dagny_axe]
+    lighting: night, last embers
+    text:
+      - {type: speech, speaker: dagny, text: "You can leave it off in here. You won't want to."}
+  - id: p83
+    frame: inset
+    location: swale_pool
+    characters: [wren]
+    pose: {wren: 'winding a band of linen tight, only her hands and wrists in frame'}
+    shot: close-up of hands pulling linen tight, at dawn
+    action: two slim hands pull a long band of pale linen tight and tuck the end, grey dawn light on the river beyond
+    blocking: 'exactly two hands, the lad''s, slim and young, with the cuffs of an undyed linen shirt at the wrists, pulling the linen band tight; nothing else of the body in frame; grey water beyond'
+    props: [binding_linen]
+    lighting: grey first light
+    text:
+      - {type: narration, text: "I went on binding it. For the road, not the company."}
+  # ── The rider ───────────────────────────────────────────────────────────────
+  - id: p84
+    frame: bleed
+    scene_break: true
+    location: swale_camp
+    characters: [vanguard_outrider]
+    pose: {vanguard_outrider: 'galloping a lathered horse along the dark road toward the camp, bent low over its neck'}
+    camera: {at: [24, 8], look_at: [38, 6], lens: wide, height: eye}
+    positions: {vanguard_outrider: [34, 6]}
+    blocking: 'along the dusty road behind the black hedge, a lone rider gallops toward the camera out of the dark east, bent low over a horse white with sweat; a sentry with a spear on the left in the gap of the hedge, calling out'
+    shot: wide shot down the dark road
+    action: after midnight a rider comes pushing his horse too hard up the road from the east; the sentry calls out
+    extras: a sentry with a spear in the gap of the hedge, calling out; the rider's horse, lathered white with sweat
+    lighting: night, starlight, dust
+    text:
+      - {type: sfx, text: "DDRUM DDRUM DDRUM", pos: top-right}
+  - id: p85
+    frame: full
+    location: swale_camp
+    characters: [vanguard_outrider]
+    pose: {vanguard_outrider: 'jumping down from the horse before it has stopped, into the firelight'}
+    camera: {at: [22, 18], look_at: [26, 14], lens: normal, height: eye}
+    positions: {vanguard_outrider: [26, 14]}
+    blocking: 'the young outrider drops off his still-moving horse into the low firelight, dust to the knees; behind him the sweating horse, its reins trailing'
+    shot: medium shot
+    action: the young outrider jumps off his horse before it has stopped, dust to his knees
+    extras: his horse, lathered white with sweat, reins trailing
+    lighting: night, low firelight
+    text:
+      - {type: speech, speaker: vanguard_outrider, text: "Iron Company? Your captain."}
+  - id: p86
+    frame: full
+    location: swale_camp
+    characters: [gage, vanguard_outrider]
+    pose: {gage: 'standing, holding a folded paper without opening it, looking at the outrider', vanguard_outrider: 'standing in front of him, breathing hard'}
+    camera: {at: [22, 12.5], look_at: [19.5, 15.4], lens: normal, height: eye}
+    positions: {gage: [18.4, 15.8], vanguard_outrider: [20.4, 15]}
+    blocking: 'the thick-set captain stands on the left with a folded paper in his hand, unopened, looking hard at the young outrider on the right, who breathes hard'
+    shot: medium two-shot
+    action: the captain stands; the outrider gives him a paper; the captain doesn't open it
+    props: [orders_paper]
+    lighting: night, low firelight
+    text:
+      - {type: speech, speaker: gage, text: "Tell me."}
+  - id: p87
+    frame: full
+    location: swale_camp
+    characters: [vanguard_outrider]
+    pose: {vanguard_outrider: 'standing at the fire, looking round at all the faces, frightened and trying not to be'}
+    camera: {at: [18.4, 15.8], look_at: [20.4, 15], lens: normal, height: eye}
+    positions: {vanguard_outrider: [20.4, 15]}
+    shot: medium close shot of the outrider
+    action: the very young outrider looks round at the faces round him, frightened and trying not to be
+    lighting: night, low firelight from below
+    text:
+      - {type: speech, speaker: vanguard_outrider, text: "They're coming down off the ridges. The drakes. East of the pass."}
+      - {type: speech, speaker: vanguard_outrider, text: "Not in packs, the way they did last year. All of them. Together."}
+  - id: p88
+    frame: bleed
+    location: ridge_overlook
+    shot: high wide shot over a valley at dusk from a ridge road
+    action: a long valley below a ridge at dusk, and filling the valley floor hundreds of dark, low, four-legged drakes moving all together the same way like a herd of cattle on a drove road, a river of backs; on the ridge line beyond, against the last red of the sky, one vast dark shape far too big to be a drake, too far off and too dark to make out at all, only its size
+    lighting: dusk, the last red in the sky, the valley in blue shadow
+    style_ref: panels/13-p91.png
+    text:
+      - {type: speech, speaker: offpanel, text: "Hundreds of them, more. Moving all together, like cattle on a drove road."}
+      - {type: speech, speaker: offpanel, text: "There's something behind them. On the ridge. Bigger than anything."}
+  - id: p89
+    frame: full
+    location: swale_camp
+    characters: [vanguard_outrider]
+    pose: {vanguard_outrider: 'one hand pressed flat on his chest, eyes wide'}
+    camera: {at: [18.4, 15.8], look_at: [20.4, 15], lens: tele, height: eye}
+    positions: {vanguard_outrider: [20.4, 15]}
+    shot: close shot
+    action: the outrider presses one hand flat on his chest
+    lighting: night, low firelight
+    text:
+      - {type: speech, speaker: vanguard_outrider, text: "And it called. You don't hear it. You feel it. Here."}
+      - {type: speech, speaker: vanguard_outrider, text: "And all of them turned. All at once, like sheep to a dog."}
+  - id: p90
+    frame: inset
+    location: swale_camp
+    characters: [wren]
+    pose: {wren: 'sitting very still, eyes wide'}
+    camera: {at: [22, 17.5], look_at: [23.4, 15.8], lens: tele, height: eye}
+    positions: {wren: [23.4, 15.8]}
+    shot: close-up
+    action: the lad sits very still, eyes wide
+    lighting: night, low firelight
+  - id: p91
+    frame: wide
+    gap: pause
+    location: millbeck_bridge
+    shot: wide shot of a bridge at first light, as a faded memory
+    action: the last cart rolls over an old stone bridge in grey first light; far off, the drakes go away east along the ridge road all together; the image washed out like a memory, edges fading to white
+    lighting: faded, desaturated memory tones with a soft white vignette
+    style_ref: false
+    text:
+      - {type: narration, text: "At Millbeck they'd gone back east all at once."}
+  - id: p92
+    frame: full
+    location: swale_camp
+    characters: [vanguard_outrider]
+    pose: {vanguard_outrider: 'swallowing, looking down at the embers'}
+    camera: {at: [18.4, 15.8], look_at: [20.4, 15], lens: normal, height: eye}
+    positions: {vanguard_outrider: [20.4, 15]}
+    shot: medium close shot
+    action: the outrider swallows and looks down at the embers
+    lighting: night, low firelight
+    text:
+      - {type: speech, speaker: vanguard_outrider, text: "The lads at the outposts have a name for it already."}
+  - id: p93
+    frame: tall
+    location: swale_camp
+    characters: [gage, old_tam, dagny]
+    pose: {gage: 'standing with the unopened paper', old_tam: 'on his barrel, cup in his hands', dagny: 'on her pail'}
+    camera: {at: [20.4, 13], look_at: [20, 20], lens: wide, height: high}
+    positions: {gage: [18.4, 15.8], old_tam: [20, 15.2], dagny: [23.8, 20.6]}
+    blocking: 'from high behind the outrider: the whole ring of faces round the low red fire turned up toward the camera, silent; the captain standing with the paper on the left; the dark alders and the river beyond'
+    extras: 'dozens of sellswords of the Iron Company, men and women of mixed ages in mismatched battered kit (quilted gambesons, odd pieces of plate and mail), sitting very still round the low fire, faces turned up'
+    shot: high shot over the ring
+    action: the whole company sits silent round the embers, every face turned to the outrider
+    props: [orders_paper, meat_barrel]
+    lighting: night, low red embers
+    text:
+      - {type: speech, speaker: offpanel, text: "They're calling it the Drover.", pos: above}
+  # ── After ───────────────────────────────────────────────────────────────────
+  - id: p94
+    frame: wide
+    scene_break: true
+    location: swale_camp
+    camera: {at: [30, 14], look_at: [19, 18], lens: wide, height: eye}
+    extras: 'dozens of sellswords of the Iron Company, men and women of mixed ages in mismatched battered kit (quilted gambesons, odd pieces of plate and mail), sitting close round the coals, talking low, some standing'
+    shot: wide shot, the rider gone
+    action: the rider gone; nobody goes to bed; the company sits close round the coals and talks quietly the way soldiers do; nobody sings
+    lighting: night, coals
+    text:
+      - {type: narration, text: "Tam didn't sing."}
+  - id: p95
+    frame: full
+    location: swale_camp
+    characters: [wren]
+    pose: {wren: 'sitting with an empty bowl in her lap, staring at the coals'}
+    camera: {at: [25, 14.6], look_at: [23.4, 15.8], lens: normal, height: eye}
+    positions: {wren: [23.4, 15.8]}
+    shot: medium shot
+    action: the lad sits with an empty bowl in the lap and stares into the coals
+    props: [company_bowl]
+    lighting: night, coals
+    text:
+      - {type: narration, text: "I'd never seen it. Not in the old life."}
+      - {type: narration, text: "I didn't know what was coming."}
+  - id: p96
+    frame: full
+    location: swale_camp
+    characters: [old_tam]
+    pose: {old_tam: 'sitting on his barrel with a cup in both hands, winking, lifting the cup a little'}
+    camera: {at: [22.8, 17.6], look_at: [20, 15.2], lens: normal, height: eye}
+    positions: {old_tam: [20, 15.2]}
+    shot: medium shot across the coals
+    action: across the coals the old cook on his barrel catches the lad looking, winks, and lifts his cup a little
+    props: [horn_cup, meat_barrel]
+    lighting: night, coals, red light on his face
+  - id: p97
+    frame: inset
+    location: swale_camp
+    characters: [wren]
+    pose: {wren: 'lifting the empty bowl back a little, toward someone across the fire'}
+    camera: {at: [21, 16.4], look_at: [23.4, 15.8], lens: normal, height: eye}
+    positions: {wren: [23.4, 15.8]}
+    shot: close shot
+    action: the lad lifts the empty bowl back
+    props: [company_bowl]
+    lighting: night, coals
