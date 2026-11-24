@@ -3065,7 +3065,9 @@ locations:
   swale_camp:   # derived (ch 23): "camped on the Swale, a quick shallow river a day east of Brindle, guarding a crossing for the wagons"; the fire "under the alders"
     setting: exterior
     sheet: true
-    sheet_refs: [prop:tam_pot, prop:meat_barrel]
+    sheet_refs: [prop:tam_pot]   # the barrel is described, not attached: its sheet comes in the same round
+    details:
+    - {image: refsheets/prop-tam_pot-v1.png, note: "Old Tam's big black iron cook pot hanging from its tall iron tripod over the fire"}
     description: >-
       a sellsword company's camp at the end of summer in a flat meadow of long tawny grass beside a quick, shallow,
       stony river about 15 m wide, the Swale, with a line of tall dark alders along its near bank; a ford across
