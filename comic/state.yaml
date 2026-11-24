@@ -3109,6 +3109,24 @@ events:
       time: night, the camp asleep
       weather: clear late-summer night, cold by the water
       wren.holding: binding_linen
+  - at: 23/p06
+    set:
+      wren.outfit:
+        base: bareheaded; the jerkin and shirt off and hung over the stall partition; a long strip of plain white linen wound flat and tight three times round her chest like a bandage for a cracked rib, covering
+          her completely from her armpits to the bottom of her ribs; bare shoulders and arms; dark-brown wool breeches, a plain black leather belt with a short knife in a sheath on the right hip, good black
+          leather knee boots
+        back: her bare shoulder blades above the flat white linen strip wound round her ribs; the breeches and belt below
+      wren.holding: ''
+    note: '"standing on the stone with my shirt off and my back to the bank, the linen half round me" (prose). The 20/p96 look word for word, so its sheet (wren-v53) is reused; only from behind or shoulders up.'
+  - at: 23/p13
+    set:
+      wren.outfit:
+        base: 'dressed as a young sellsword lad, bareheaded (the half-helm is off): a man''s sleeved jerkin of brown leather worn soft and dark at the seams, laced at the front, too big for her across the
+          shoulders and hanging loose to mid-thigh, the stitching gone at the left cuff; under it a plain undyed linen shirt; dark-brown wool breeches; a plain black leather belt with a short knife in a sheath
+          on the right hip and a leather sword frog on the left hip; good black leather knee boots, too fine for a sellsword'
+        back: the plain back of the loose brown leather jerkin, too wide across her shoulders
+      wren.holding: binding_linen
+    note: '"put on my wet shirt, and picked up the dirty linen" (prose).'
   - at: 23/p07
     set:
       dagny.holding: dagny_washing

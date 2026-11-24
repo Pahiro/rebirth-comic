@@ -84,16 +84,19 @@ panels:
     text:
       - {type: sfx, text: "slap", pos: top-right}
   - id: p06
-    frame: bleed
+    frame: tall
     location: swale_pool
     characters: [wren]
-    pose: {wren: 'standing on the flat stone with her back to the bank, head bowed, a small dark silhouette, her arms working at her chest'}
-    camera: {at: [4, 4.8], look_at: [10, 9], lens: normal, height: high}
+    facing: {wren: back}
+    pose: {wren: 'seen from behind, from the shoulders up, standing on the flat stone facing the pool, pulling the last turn of linen tight round her chest with both hands, head bowed a little'}
+    camera: {at: [10, 6.2], look_at: [10, 9], lens: normal, height: eye}
     positions: {wren: [10, 8]}
-    blocking: 'seen from far up the bank in near darkness: the flat stone and the black pool, and on the stone a small dark figure with its back to the camera, nothing but a dark silhouette of head and shoulders and a faint pale band of linen across it, no detail at all; the rest lost in shadow'
-    shot: long shot from the bank, the figure small and dark
-    action: in the dark, a small figure stands on the stone with its back to the bank, rebinding; it is only a silhouette against the faint shine of the water
-    lighting: very dark, the only light a faint starlight shine on the water behind the figure
+    blocking: 'medium close-up from behind, like a figure seen over a wall: the girl''s cropped dark head and bare shoulders and shoulder blades, a band of pale linen wound flat round her ribs, both hands at her sides pulling the ends of the linen tight; the bottom edge of the frame cuts her off just below the linen band; her shirt and jerkin lie on the stone out of frame; beyond her only the black pool shining faintly under the stars and the dark alders across the water; an open riverbank at night: no stall, no partition, no horses, no barn'
+    shot: medium close-up from behind, framed from the shoulders up, from the top of the bank
+    action: on the stone at the edge of the black pool, seen from behind, the girl pulls the linen band tight round her ribs, her shoulder blades tense, her breath faintly steaming in the cold
+    props: [binding_linen]
+    lighting: night, cold faint starlight from the water on her shoulders, deep shadow
+    style_ref: panels/20-p96.png
     text:
       - {type: narration, text: "I'd been listening to the river."}
   - id: p07
@@ -113,12 +116,16 @@ panels:
     frame: inset
     location: swale_pool
     characters: [wren]
-    pose: {wren: 'frozen, the end of a strip of linen held in one hand, only the hand and wrist in frame'}
-    shot: extreme close-up of a hand holding a linen end
-    action: a slim hand frozen in the dark, holding the end of a strip of pale linen; beyond it only black water
-    blocking: 'exactly one hand, the lad''s: slim and young, a wet linen shirt cuff at the wrist, holding the frayed end of the linen strip; nothing else of the body in frame; black water beyond'
+    facing: {wren: back}
+    pose: {wren: 'seen from behind, frozen still, one hand holding the loose end of the linen band at her side'}
+    camera: {at: [10, 7], look_at: [10, 8], lens: tele, height: eye}
+    positions: {wren: [10, 8]}
+    blocking: 'close from behind over one bare shoulder: the girl''s shoulder, the edge of her shoulder blade and the flat pale linen band round her ribs, and her hand at her side frozen holding the loose frayed end of the band; nothing below the band; black water beyond; an open riverbank at night: no stall, no partition, no horses, no barn'
+    shot: close shot from behind over her shoulder
+    action: the girl stops dead with the end of the linen in her hand
     props: [binding_linen]
-    lighting: night, starlight
+    lighting: night, faint starlight
+    style_ref: panels/20-p96.png
     text:
       - {type: narration, text: "I didn't turn round."}
   - id: p09
@@ -128,9 +135,9 @@ panels:
     pose: {wren: 'standing very still, face in profile, eyes wide, not turning her head'}
     camera: {at: [13, 9], look_at: [10, 8], lens: tele, height: eye}
     positions: {wren: [10, 8]}
-    blocking: 'a close-up of the lad''s face only, in profile, framed at the chin, the neck and shoulders out of frame; only darkness behind'
-    shot: close-up of the lad's face in profile
-    action: the lad's face in profile in the dark, eyes wide, breath held, not turning
+    blocking: 'a close-up of the girl''s face only, in profile, framed at the chin, the top of one bare shoulder at the bottom edge; only darkness behind; an open riverbank at night: no stall, no partition, no horses, no barn'
+    shot: close-up of her face in profile
+    action: the girl's face in profile in the dark, eyes wide, breath held, not turning
     lighting: night, faint starlight on one cheek
     text:
       - {type: narration, text: "Whoever it was had seen what there was to see."}
@@ -164,12 +171,16 @@ panels:
     frame: inset
     location: swale_pool
     characters: [wren]
-    pose: {wren: 'tucking in the end of the linen with shaking fingers, only the hands in frame'}
-    shot: extreme close-up of hands
-    action: two slim shaking hands tuck the end of a pale linen band in firmly under the rest
-    blocking: 'exactly two hands, the lad''s, slim and young, with wet cuffs of an undyed shirt at the wrists, tucking a frayed linen end under a tight band of linen; only the hands and the linen fill the frame'
+    facing: {wren: back}
+    pose: {wren: 'seen from behind, tucking the end of the linen in under the band at her side with shaking fingers'}
+    camera: {at: [10, 7], look_at: [10, 8], lens: tele, height: eye}
+    positions: {wren: [10, 8]}
+    blocking: 'close from behind: the flat pale linen band round the girl''s ribs and her slim fingers tucking the frayed end in hard at her side; the edge of her bare back and shoulder blade above; nothing below the band; an open riverbank at night: no stall, no partition, no horses, no barn'
+    shot: close shot from behind
+    action: her shaking fingers tuck the end of the linen in hard
     props: [binding_linen]
     lighting: night, starlight
+    style_ref: panels/20-p96.png
     text:
       - {type: narration, text: "My hands were shaking. I did it anyway."}
   - id: p13
