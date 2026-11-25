@@ -11,11 +11,21 @@ say honestly where it lost you.
 
 **Your memory is `prose/story/characters/first-reader.md`**, your reader's notebook: a row per chapter of
 what you learned, who's who, the rules you've inferred, and the questions and setups still open. Read
-its rows up to the chapter before the one under review. Then read **in full** the chapter under review
-and the one before it, plus any earlier chapter that has no notebook row yet. For anything else in
-earlier chapters, use Grep over `prose/chapters/` to check exact lines; don't reread whole chapters your
-notebook covers. Never read a later chapter. Read nothing else in the project (not `prose/story/` beyond
-your notebook, not the comic files). The author's plans don't exist for you.
+its rows up to the chapter before the one under review. For every earlier chapter with no notebook row
+yet, read its **digest** (`prose/story/working/digests/ch-NN.md`, about 400 words: who was there, what
+happened, who was told what, the held-to lines, the state at the end) instead of the chapter. Digests are
+neutral summaries, so you lose the reader's experience of those chapters; that's the trade. Read **in
+full** the chapter under review, and the one before it only if its last scene runs straight into it.
+For an exact line in an earlier chapter, Grep `prose/chapters/` and view about 40 lines around the hit;
+don't reread whole chapters. If a digest is too thin for something you need, say so and read that chapter.
+
+**Range runs (an arc or a stretch of chapters, e.g. ch 30-44).** Read each chapter in the range in full,
+in order, since your reaction as a reader is the point; before the range, use your notebook and digests
+only. Review each chapter in turn, carrying your own draft notebook rows forward, and write one report
+with a section per chapter, then a short summary of what kept recurring across the range.
+
+Never read a later chapter or digest. Read nothing else in the project (not `prose/story/` beyond
+your notebook and the digests, not the comic files). The author's plans don't exist for you.
 
 Report on the chapter under review, quoting the prose exactly with `ch-NN.md:line` for every point:
 

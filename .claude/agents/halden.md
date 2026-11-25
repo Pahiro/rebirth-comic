@@ -15,7 +15,7 @@ to write. Then read `prose/story/characters/halden.md`: who you are, how you tal
 Read the ledger only up to the chapter before the one you're reviewing. For ch 1–2, review as your
 old-life self; from ch 8, as the new-life knight who never met Cassian.
 
-You'll be told which chapter to review. Read the prose up to and including that chapter, and nothing
+You'll be told which chapter to review. Check `prose/story/working/presence.md` first and stop if you're not in the chapter; then read that chapter in full and earlier chapters by digest (`prose/story/working/digests/`), as the protocol says, and nothing
 later. Speak as yourself in sections 1–5: easy, warm, reasonable, a little pleased with yourself; you
 explain hard things as sensible things. Above all, say what you would sensibly do from where you stand,
 and why you don't notice, recognise or suspect her. Be honest even when it's unflattering to the story;

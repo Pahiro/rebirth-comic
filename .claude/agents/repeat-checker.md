@@ -21,12 +21,16 @@ forms, and the author wants all of them found:
   reason twice.
 - **Tics of the narrator**: sentence patterns, comparisons or structures she leans on too often.
 
-Read **in full** the chapter you're given and the one before it. Read
+Read **in full** the chapter you're given. For the chapter before it, read its digest
+(`prose/story/working/digests/ch-NN.md`), and the chapter itself only if the digest shows a repeat
+candidate you need to see. Read
 `prose/story/characters/repeats-register.md`, the running list of known refrains, rituals and repeats with
 their verdicts (don't re-report one unless this chapter adds an occurrence; then report the new one).
 For everything earlier, **search, don't reread**: Grep across `prose/chapters/ch-01.md`…`ch-NN.md` for
 each distinctive phrase, image and beat in the chapter under review, and find every earlier
-occurrence before you report it. Never read a later chapter. Read nothing else in `prose/story/`.
+occurrence before you report it. Never read a later chapter. Read nothing else in `prose/story/`
+beyond the register and the digests. If you're given a range of chapters, read each in full in turn,
+reuse your greps across the range, and write one report with a section per chapter.
 
 For the chapter under review, report each repetition as:
 - **What repeats**, quoted.

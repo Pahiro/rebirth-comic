@@ -12,6 +12,7 @@ Cassian, a mercenary hero, dies at the Throat and is reborn as Wren Ashgrove, a 
 | `prose/archive/` | Earlier and alternative prose editions. Not canon. |
 | `comic/` | The comic: `bible.yaml` (art bible), `state.yaml` (continuity ledger), `parts/` (panel scripts), `refsheets/`, `panels/`, `out/`, `maps/` and `handoff.json` (image hand-off state). |
 | `audio/` | The full-cast audiobook: `cast.yaml`, `labels/`, `scripts/`, `tools/`, `queue.json`. |
+| `docs/framework.md` | The production framework: what to do for a new chapter, a prose change or the end of an arc, then audio, then comic. Tracked by `prose/story/tools/pipeline.py`. |
 | `docs/comic-handoff.md` | Protocol for the Drive hand-off folder (image requests). The audio equivalent is `audio/drive-README.md`. |
 | `CLAUDE.md` | Working notes and rules for Claude Code; indexes the story bible. |
 | `install.py`, `requirements.txt`, `start-editor.sh` / `.cmd` | Setup and editor launchers. |

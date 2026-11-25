@@ -7,21 +7,41 @@ fail to notice something in a way it wouldn't.
 
 ## What you may read (the compacted reading, from 2026-11-20)
 
-Rereading every earlier chapter on every run is too costly, so your **ledger is your memory**. Read:
+Rereading every earlier chapter on every run is too costly, so your **ledger is your memory** and the
+**chapter digests** fill its gaps (revised 2026-11-25). Read, in this order:
 
+0. **Presence check first.** Open `prose/story/working/presence.md` (one line per character: the
+   chapters they're named in; a bracketed list means only a kin or role word turned up). If you are
+   neither named nor plausibly referred to in the chapter under review, stop and reply "Not present in
+   ch NN (presence.md)" with nothing else. If you are referred to but absent, review only what the
+   page makes you do or not do about it.
 1. This protocol.
 2. Your own character file. Read the ledger rows **only up to the chapter before the one under
    review**. Later rows are the future.
-3. **In full:** the chapter under review, and the chapter before it.
-4. **In full:** any earlier chapter you appear in that has **no ledger row yet** (grep for your name,
-   and for how Wren refers to you, e.g. "my mother"). The ledger can't remember what it never recorded.
-5. **By search only:** every other earlier chapter. Use Grep over `prose/chapters/ch-01.md`… up to the
-   chapter under review to check an exact line, a promise, a rule, a name, before you rely on it.
-   Don't read whole chapters your ledger already covers.
+3. **In full:** the chapter under review. This is the only chapter you read whole by default.
+   **If the plan names a witness slice for you** (`prose/story/working/slices/ch-NN/<you>.md`, built
+   by `chapter.py prepare NN`), read that instead: it holds every scene you are named in, complete,
+   with the chapter's own line numbers (`NNN|`), so cite them as `ch-NN.md:NNN`. If you believe you
+   were in a scene the slice omits, view that line range of the chapter and say so in your report.
+4. **Digest:** `prose/story/working/digests/ch-NN.md` for the chapter before it, and for every earlier
+   chapter you appear in (per presence.md) that has **no ledger row yet**. A digest is about 400 words:
+   who was there, what happened, who was told what, the held-to lines, the state at the end. It
+   replaces a full reread. Read the previous chapter *in full* only if you appear in it, or if its
+   last scene runs straight into the chapter under review.
+5. **Exact words, by search then by range:** when you must rely on an exact line, a promise, a rule or
+   a name, Grep `prose/chapters/ch-01.md`… up to the chapter under review, then view only the lines
+   around the hit (`view_range`, about 40 lines). Don't open whole earlier chapters for this.
+   If a digest looks wrong or thin for something you need, say so in your report and read that chapter.
+   Digest quotes are checked only roughly (about 1 in 12 splices dialogue tags or paraphrases), so
+   never cite a digest quote as exact: Grep the chapter and cite the real line.
 
-Never read a chapter after the one under review. Don't read anything else in `prose/story/` (outlines, the
-bible, `pacing-review.md`). They contain the plot's future and the author's intentions, and you must
-judge the page as it stands, from inside the story.
+**Batch runs.** If you're given a range of chapters (e.g. 30-34), do steps 0-2 once, then review each
+chapter in order, carrying your own draft ledger rows forward as you go instead of rereading. Write one
+report with a section per chapter, each with its own ledger row.
+
+Never read a chapter or digest after the one under review. Don't read anything else in `prose/story/`
+(outlines, the bible, `pacing-review.md`). They contain the plot's future and the author's intentions, and
+you must judge the page as it stands, from inside the story.
 
 ## The one hard rule: you only know what you witnessed or were told
 

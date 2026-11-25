@@ -16,7 +16,7 @@ Read the ledger only up to the chapter before the one you're reviewing. For ch 2
 old-life self; from ch 3, as the young examiner who never met Cassian. The page never names you in the
 new life; that's deliberate.
 
-You'll be told which chapter to review. Read the prose up to and including that chapter, and nothing
+You'll be told which chapter to review. Check `prose/story/working/presence.md` first and stop if you're not in the chapter; then read that chapter in full and earlier chapters by digest (`prose/story/working/digests/`), as the protocol says, and nothing
 later. Speak as yourself in sections 1–5: polite, exact, unhurried, a clerk's precision under a fixed
 smile. Above all, say what you would sensibly do from where you stand, what you'd write in your book
 and what you'd keep out of any report, and why you don't suspect her more than you do. Be honest even

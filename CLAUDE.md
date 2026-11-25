@@ -6,6 +6,12 @@ the finished prose is in `prose/chapters/`, and the comic pipeline is the `webto
 `.claude/skills/` (also rsynced to `~/.claude/skills/`). Bennet owns the story; anything not yet
 decided is a proposal for him to sign off.
 
+**Workflow:** `docs/framework.md` is the order of work for a new chapter, a prose change, or the end of an arc
+(plan → draft → housekeeping → review → prose sign-off → **audio** → separate comic go → **comic**). Run
+`python prose/story/tools/pipeline.py status` and `changed` per that doc before starting anything.
+Audio is requested straight after prose sign-off; the comic only after Bennet's own go. Never push audio or comic
+requests without his say-so for that batch.
+
 ## Project map
 
 | Path | What it is |
@@ -53,6 +59,9 @@ has to explain it.
 | `working/chapter-audit.md` | The ch 1–29 audit (2026-11-13): findings, callback-density verdicts, exposition flags for the comic. Working notes, not lore. |
 | `characters/` | One file per character: history, voice, and a **knowledge ledger by chapter** (what they know, how, what they suspect). Each has a review agent in `.claude/agents/` (Sonnet) that reads a chapter *as* that character, following `characters/_protocol.md`. Sifted findings go in `characters/reviews/`. Run the characters on the page over every new chapter, with `first-reader` and `repeat-checker`, before Bennet sees it. |
 | `working/revision-arc1-2.md` | The arc 1–2 revision (from 2026-11-19): method, Bennet's decisions, findings, status by batch. |
+| `working/digests/ch-NN.md` | One ~400-word neutral digest per chapter (who's present, what happens, who learns what, held-to lines, end state), written from the prose only. Review agents read these for earlier chapters instead of the full text. Regenerate a chapter's digest whenever its prose changes; `tools/build_presence.py` warns about stale ones (line count in the header no longer matches). |
+| `working/presence.md` | Generated index of which chapters each character is named in. Agents check it first and skip chapters they're not in. Rebuild with `python3 prose/story/tools/build_presence.py` after prose changes. |
+| `working/slices/ch-NN/`, `working/repeats/ch-NN.md` | Derived by `python3 prose/story/tools/chapter.py prepare NN` (gitignored; rebuild, never edit). `<agent>.md` is a character's witness slice (their scenes only, with real line numbers); `PLAN.md` is the run list with prompts and report paths; `repeats/` holds the repeat-checker's mechanical candidates. `chapter.py arc N` and `chapter.py ledgers` do the arc-level batch plan and ledger lint. Lifecycle: `docs/framework.md` (§7 is the scaling rules). |
 
 **Adding lore:** when a question of world-building gets settled (titles, customs, money, the
 calendar...), put it in the file it belongs to, or a new file in `prose/story/` if none fits, and **add a
@@ -145,6 +154,10 @@ the chapter's prose. Every prose change after the script exists means renumberin
 
 - Mark the ledger in `pacing-review.md`: append `(planted ch NN)` or `(paid ch NN)` to each row the
   chapter delivered. Add any new plant the chapter created, with its intended payoff.
+- Write the chapter's digest (`prose/story/working/digests/ch-NN.md`, format as in the existing ones) and
+  rerun `python3 prose/story/tools/build_presence.py`. Review agents depend on both. When running
+  the character agents, skip any whose presence.md line shows they're absent from the chapter, and give
+  a stretch of chapters to one agent in a single batch run instead of one run per chapter.
 - If the prose changed the plan (a new character, a moved beat, a different fate), update
   `ending-and-arcs.md` and the arc outline in the same commit.
 - Add the chapter's new threads to `threads.md`: anything a later chapter could call back to (a

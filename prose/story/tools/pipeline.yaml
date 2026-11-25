@@ -1,0 +1,30 @@
+# Settings for prose/story/tools/chapter.py (review preparation). Edit freely. Stage tracking is pipeline.py.
+
+# First chapter of each arc. An arc ends the chapter before the next one starts.
+# Add the next arc here when its outline is signed off (pipeline.py has its own DEFAULT_ARCS: keep in step).
+arcs:
+  1: 1
+  2: 15
+  3: 30
+  4: 45
+
+# Review thresholds (chapter.py prepare).
+review:
+  # A character whose scenes cover at least this share of the chapter's lines reads the whole chapter.
+  full_read_fraction: 0.7
+  # Named in no more than this many paragraphs, none of them with dialogue: a mention, no agent run.
+  mention_max_paragraphs: 2
+  # A character file bigger than this (bytes) needs a `## Current state` block (see docs/chapter-pipeline.md).
+  ledger_warn_bytes: 20000
+
+# Which model tier each reviewer runs on. `major` characters carry the story and get the best model.
+# `minor` characters and the mechanical reviewers can run on a cheaper one (set `model:` in their
+# .claude/agents file, or pass it when you launch them).
+tiers:
+  major: [edric, isolde, maribel, rook, rusk, quill, halden, gage, merrow, voss, mother-hild, brenna]
+  minor: [brother-odo, clement, crane, crewe, dagny, fane, hessel-twins, hob, lem, linnet, lisle, nib,
+          nurse, old-tam, petch, roderic, sim-duckett]
+  mechanical: [repeat-checker]
+
+# Reviewers that run on every chapter regardless of presence.
+always: [first-reader, repeat-checker]
