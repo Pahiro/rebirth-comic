@@ -84,7 +84,7 @@
    "n": 10,
    "voice": "WREN_NARRATOR",
    "role": "narration",
-   "text": "He crossed the room. I felt the bed give as he sat, and his plump hand came down on my forehead, quite kind, quite warm.",
+   "text": "He crossed the room. I felt the bed give as he sat, and his plump hand came down on my forehead, quite kind, warm.",
    "pause_after": 0.25
   },
   {
@@ -825,7 +825,7 @@
    "n": 108,
    "voice": "WREN_NARRATOR",
    "role": "narration",
-   "text": "He said it quite lightly. He held up the left hand in the lamplight and turned it, as a jeweller turns a stone.",
+   "text": "He said it lightly. He held up the left hand in the lamplight and turned it, as a jeweller turns a stone.",
    "pause_after": 0.5
   },
   {
@@ -855,11 +855,26 @@
    "n": 112,
    "voice": "WREN_NARRATOR",
    "role": "narration",
-   "text": "He looked at the hand.",
+   "text": "He turned the hand in the light.",
    "pause_after": 0.25
   },
   {
    "n": 113,
+   "voice": "VOSS",
+   "role": "dialogue",
+   "text": "\"The grey was the sickness. The black is the remedy.\"",
+   "direction": "turning the black hand in the lamplight; smiling; a dying man's reasonableness",
+   "pause_after": 0.25
+  },
+  {
+   "n": 114,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "He looked at the hand.",
+   "pause_after": 0.25
+  },
+  {
+   "n": 115,
    "voice": "VOSS",
    "role": "dialogue",
    "text": "\"It has not cured me. It has made me last. And it needs a certain quality, you see, in quantity, that I have not been able to find. The children have a little. It is not enough. It is a thing, I think, like a seed. It wants something that has been alive for a very long time.\"",
@@ -867,7 +882,7 @@
    "pause_after": 0.5
   },
   {
-   "n": 114,
+   "n": 116,
    "voice": "CLEMENT",
    "role": "dialogue",
    "text": "\"My lord,\"",
@@ -875,14 +890,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 115,
+   "n": 117,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "said Clement, from the wall. His voice cracked.",
    "pause_after": 0.5
   },
   {
-   "n": 116,
+   "n": 118,
    "voice": "VOSS",
    "role": "dialogue",
    "text": "\"And you, my dear,\"",
@@ -890,14 +905,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 117,
+   "n": 119,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "said Voss,",
    "pause_after": 0.25
   },
   {
-   "n": 118,
+   "n": 120,
    "voice": "VOSS",
    "role": "dialogue",
    "text": "\"have it in a quantity that I had not thought possible.\"",
@@ -905,14 +920,14 @@
    "pause_after": 0.5
   },
   {
-   "n": 119,
+   "n": 121,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "The lamp hissed. I lay on the canvas with the lilies thick in my throat and the thing in me, behind the door, awake, awake, and listening.",
    "pause_after": 0.5
   },
   {
-   "n": 120,
+   "n": 122,
    "voice": "VOSS",
    "role": "dialogue",
    "text": "\"The draught brings it up,\"",
@@ -920,14 +935,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 121,
+   "n": 123,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "said Voss.",
    "pause_after": 0.25
   },
   {
-   "n": 122,
+   "n": 124,
    "voice": "VOSS",
    "role": "dialogue",
    "text": "\"A great deal of it. The cup holds it where it is. And then I take what I need.\"",
@@ -935,14 +950,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 123,
+   "n": 125,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "He lifted the dropper, and looked at it.",
    "pause_after": 0.25
   },
   {
-   "n": 124,
+   "n": 126,
    "voice": "VOSS",
    "role": "dialogue",
    "text": "\"I am told you will feel very little. I've been told it with great conviction, by a man who has never had it done. I believe it is true. I give you my word that it will be quite quick.\"",
@@ -950,7 +965,7 @@
    "pause_after": 0.5
   },
   {
-   "n": 125,
+   "n": 127,
    "voice": "WREN_YOUNG",
    "role": "dialogue",
    "text": "\"And then?\"",
@@ -958,21 +973,21 @@
    "pause_after": 0.25
   },
   {
-   "n": 126,
+   "n": 128,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I said.",
    "pause_after": 0.5
   },
   {
-   "n": 127,
+   "n": 129,
    "voice": "WREN_NARRATOR",
    "role": "narration",
-   "text": "I had not meant to speak. It came out in a voice that I hardly knew, quite flat.",
+   "text": "I had not meant to speak. It came out in a voice that I hardly knew, flat.",
    "pause_after": 0.5
   },
   {
-   "n": 128,
+   "n": 130,
    "voice": "VOSS",
    "role": "dialogue",
    "text": "\"Fever,\"",
@@ -980,14 +995,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 129,
+   "n": 131,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "said Voss, with real regret.",
    "pause_after": 0.25
   },
   {
-   "n": 130,
+   "n": 132,
    "voice": "VOSS",
    "role": "dialogue",
    "text": "\"The red lung. It comes on so fast. I shall write to your father myself. I shall say that you were a most gallant girl. I will tear up the paper in front of the Court, as a sign of my sorrow.\"",
@@ -995,14 +1010,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 131,
+   "n": 133,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "He bent over me.",
    "pause_after": 0.25
   },
   {
-   "n": 132,
+   "n": 134,
    "voice": "VOSS",
    "role": "dialogue",
    "text": "\"I am not a cruel man, Lady Wren. I should like that to be understood.\"",
@@ -1010,7 +1025,7 @@
    "pause_after": 0.5
   },
   {
-   "n": 133,
+   "n": 135,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "Ten, I thought. Nine. Eight.",
@@ -1021,7 +1036,7 @@
    "pause_after": 0.5
   },
   {
-   "n": 134,
+   "n": 136,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I had never counted down to a thing in my life. I had counted up. I counted up, from the Throat, in my head, as a soldier counts the beams in a roof: one, and the other, and the other. And I did it now, backwards, with my face to the vault, in a stranger's cellar, on a cot, with a child's weary shake in my eyes. Seven. Six.",
@@ -1031,42 +1046,42 @@
    "pause_after": 0.5
   },
   {
-   "n": 135,
+   "n": 137,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "Rathe had stepped to the end of the cot with a small silver quill in his fingers. He bent over my left arm and touched the crook of the elbow, quite gently, with his plump thumb, to find a place.",
    "pause_after": 0.5
   },
   {
-   "n": 136,
+   "n": 138,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "Five.",
    "pause_after": 0.5
   },
   {
-   "n": 137,
+   "n": 139,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I didn't say a word. I put my hand over the knife.",
    "pause_after": 2.0
   },
   {
-   "n": 138,
+   "n": 140,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "It was a very short fight.",
    "pause_after": 0.5
   },
   {
-   "n": 139,
+   "n": 141,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I'd like to say that it was a clever one. It was a thing I'd done a thousand times on a thousand fields, and my hands did it before I knew that I had decided. The right hand came out of the slack of the strap and into my left sleeve for the peeling knife, a bone handle and six inches of steel as thin as a leaf. I cut the left strap at the wrist with the first pass and the one at my ankle with the second, and Rathe, with the quill in his fingers, looked down at me with his bright small eyes and said",
    "pause_after": 0.25
   },
   {
-   "n": 140,
+   "n": 142,
    "voice": "RATHE",
    "role": "dialogue",
    "text": "\"Oh,\"",
@@ -1074,28 +1089,28 @@
    "pause_after": 0.25
   },
   {
-   "n": 141,
+   "n": 143,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "in a voice of mild surprise.",
    "pause_after": 0.5
   },
   {
-   "n": 142,
+   "n": 144,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I took the quill from his hand and drove it into his thigh.",
    "pause_after": 0.5
   },
   {
-   "n": 143,
+   "n": 145,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "He screamed. It was a high thin scream, like a hare's, and he went back against the cot with both hands round his leg and the pink gone out of his face, and I came off the canvas in a crouch with the knife low in my left hand.",
    "pause_after": 0.5
   },
   {
-   "n": 144,
+   "n": 146,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "The man by the door had a cudgel. He came off the wall with it up, and I put the little knife in under his arm as he lifted, in the soft place, where it goes in like a pin into cloth, and went past him as he fell. He made a sound that was only breath. The second at the stair had drawn. He had a short sword, a plain one. He came at me in the narrow way that a man comes who's had the job of standing at a door, and he was not afraid. I stepped inside the swing, as I'd done on the walls, and took his wrist, and he had a good arm, but I had something in me that had been shut up for three days and was glad of the work, and I turned it in a way that a wrist doesn't go, and put him against the brick with the knife at his throat.",
@@ -1105,14 +1120,14 @@
    "pause_after": 0.5
   },
   {
-   "n": 145,
+   "n": 147,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "He looked at me. He was not much more than a boy.",
    "pause_after": 0.5
   },
   {
-   "n": 146,
+   "n": 148,
    "voice": "WREN_YOUNG",
    "role": "dialogue",
    "text": "\"Don't,\"",
@@ -1120,35 +1135,35 @@
    "pause_after": 0.25
   },
   {
-   "n": 147,
+   "n": 149,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I said.",
    "pause_after": 0.5
   },
   {
-   "n": 148,
+   "n": 150,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "He did not.",
    "pause_after": 0.5
   },
   {
-   "n": 149,
+   "n": 151,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I let him down. He slid along the wall and lay there, holding his arm, with his eyes shut.",
    "pause_after": 0.5
   },
   {
-   "n": 150,
+   "n": 152,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "Behind me Garrow had gone to his knees with both hands over his face.",
    "pause_after": 0.25
   },
   {
-   "n": 151,
+   "n": 153,
    "voice": "GARROW",
    "role": "dialogue",
    "text": "\"My lady,\"",
@@ -1156,14 +1171,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 152,
+   "n": 154,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "he was saying, in a thin voice,",
    "pause_after": 0.25
   },
   {
-   "n": 153,
+   "n": 155,
    "voice": "GARROW",
    "role": "dialogue",
    "text": "\"my lady, I only hold the shoulders. I only hold the shoulders, my lady, I've never...\"",
@@ -1171,7 +1186,7 @@
    "pause_after": 0.5
   },
   {
-   "n": 154,
+   "n": 156,
    "voice": "VOSS",
    "role": "dialogue",
    "text": "\"Be quiet, Garrow,\"",
@@ -1179,28 +1194,28 @@
    "pause_after": 0.25
   },
   {
-   "n": 155,
+   "n": 157,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "said Baron Voss.",
    "pause_after": 0.5
   },
   {
-   "n": 156,
+   "n": 158,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "He hadn't moved.",
    "pause_after": 0.5
   },
   {
-   "n": 157,
+   "n": 159,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "He was standing exactly where he'd been, at the foot of the twelfth cot with the black hand held a little out from his side and the napkin in the other, watching the whole of it with the polite attention of a man at a tournament. Thole was behind him, with his back to the stair door and a long knife drawn, and his face had gone the colour of cheese.",
    "pause_after": 0.5
   },
   {
-   "n": 158,
+   "n": 160,
    "voice": "THOLE",
    "role": "dialogue",
    "text": "\"My lord!\"",
@@ -1208,14 +1223,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 159,
+   "n": 161,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "said Thole.",
    "pause_after": 0.25
   },
   {
-   "n": 160,
+   "n": 162,
    "voice": "THOLE",
    "role": "dialogue",
    "text": "\"Back! She's...\"",
@@ -1223,7 +1238,7 @@
    "pause_after": 0.5
   },
   {
-   "n": 161,
+   "n": 163,
    "voice": "VOSS",
    "role": "dialogue",
    "text": "\"I see what she is.\"",
@@ -1231,14 +1246,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 162,
+   "n": 164,
    "voice": "WREN_NARRATOR",
    "role": "narration",
-   "text": "He did not raise his voice. He had gone, I saw, very slightly pale about the nostrils. He wasn't afraid. It was the look of a man who has just seen a long-expected thing appear at last, and finds that it is quite as he had feared.",
+   "text": "He did not raise his voice. He had gone, I saw, very slightly pale about the nostrils. He wasn't afraid. It was the look of a man who has just seen a long-expected thing appear at last, and finds that it is as he had feared.",
    "pause_after": 0.25
   },
   {
-   "n": 163,
+   "n": 165,
    "voice": "VOSS",
    "role": "dialogue",
    "text": "\"It is a considerable disappointment, my dear. I had expected you to be sensible.\"",
@@ -1246,7 +1261,7 @@
    "pause_after": 0.5
   },
   {
-   "n": 164,
+   "n": 166,
    "voice": "WREN_YOUNG",
    "role": "dialogue",
    "text": "\"Let the child go.\"",
@@ -1254,7 +1269,7 @@
    "pause_after": 0.5
   },
   {
-   "n": 165,
+   "n": 167,
    "voice": "VOSS",
    "role": "dialogue",
    "text": "\"I shall do no such thing.\"",
@@ -1262,14 +1277,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 166,
+   "n": 168,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "He took a step.",
    "pause_after": 0.25
   },
   {
-   "n": 167,
+   "n": 169,
    "voice": "VOSS",
    "role": "dialogue",
    "text": "\"She has had her dose. You'd do her only harm.\"",
@@ -1277,7 +1292,7 @@
    "pause_after": 0.5
   },
   {
-   "n": 168,
+   "n": 170,
    "voice": "WREN_YOUNG",
    "role": "dialogue",
    "text": "\"Her name.\"",
@@ -1285,7 +1300,7 @@
    "pause_after": 0.5
   },
   {
-   "n": 169,
+   "n": 171,
    "voice": "VOSS",
    "role": "dialogue",
    "text": "\"I beg your pardon?\"",
@@ -1293,7 +1308,7 @@
    "pause_after": 0.5
   },
   {
-   "n": 170,
+   "n": 172,
    "voice": "WREN_YOUNG",
    "role": "dialogue",
    "text": "\"What is her name?\"",
@@ -1301,14 +1316,14 @@
    "pause_after": 0.5
   },
   {
-   "n": 171,
+   "n": 173,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "For the first time since I had come in, the baron looked puzzled. He looked at the child on the cot, and at Garrow, and at the pen in Clement's hand.",
    "pause_after": 0.5
   },
   {
-   "n": 172,
+   "n": 174,
    "voice": "VOSS",
    "role": "dialogue",
    "text": "\"Nineteen,\"",
@@ -1316,14 +1331,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 173,
+   "n": 175,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "he said, slowly.",
    "pause_after": 0.25
   },
   {
-   "n": 174,
+   "n": 176,
    "voice": "VOSS",
    "role": "dialogue",
    "text": "\"The numbers are the cots.\"",
@@ -1331,7 +1346,7 @@
    "pause_after": 0.5
   },
   {
-   "n": 175,
+   "n": 177,
    "voice": "WREN_YOUNG",
    "role": "dialogue",
    "text": "\"And the one before her. And the one before that.\"",
@@ -1339,14 +1354,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 176,
+   "n": 178,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I heard my voice, quite level, from a very great distance.",
    "pause_after": 0.25
   },
   {
-   "n": 177,
+   "n": 179,
    "voice": "WREN_YOUNG",
    "role": "dialogue",
    "text": "\"And the two who died in the winter, who were here last year. A lady from the south, with a lease. A clerk.\"",
@@ -1354,14 +1369,14 @@
    "pause_after": 0.5
   },
   {
-   "n": 178,
+   "n": 180,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "His face did not change. It was a long, intelligent, tranquil face, a magistrate's, and for one second I saw behind it something that wasn't tranquil at all, small and hard and very old, like a stone in a fruit.",
    "pause_after": 0.5
   },
   {
-   "n": 179,
+   "n": 181,
    "voice": "VOSS",
    "role": "dialogue",
    "text": "\"They asked a great many questions,\"",
@@ -1369,14 +1384,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 180,
+   "n": 182,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "said Voss.",
    "pause_after": 0.25
   },
   {
-   "n": 181,
+   "n": 183,
    "voice": "VOSS",
    "role": "dialogue",
    "text": "\"I was patient. I am always patient.\"",
@@ -1384,14 +1399,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 182,
+   "n": 184,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "His black hand lay open at his side, the fingers moving.",
    "pause_after": 0.25
   },
   {
-   "n": 183,
+   "n": 185,
    "voice": "VOSS",
    "role": "dialogue",
    "text": "\"I should not like to see it end here, with a girl of Ninth Grade and a kitchen knife, on a stone floor. I think you can see how it is. There is no door. There is a stair, and my men, and a house full of servants. Put it down, and sit. And I shall do what I've said.\"",
@@ -1399,31 +1414,38 @@
    "pause_after": 0.5
   },
   {
-   "n": 184,
+   "n": 186,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "He took another step.",
    "pause_after": 0.5
   },
   {
-   "n": 185,
+   "n": 187,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I looked at the stair. Thole stood in front of it with his long knife out, and the great door was barred from above, and the grating in the wall was pinned from the wrong side, with four rusted pins I could not have drawn in a minute. There was no door. He was right about that, too.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 188,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I'm not able to say what it was. It was not the hand. I did not see it move. It was the old, small, dreadful thing that I'd known on a bridge, and on a wall, and in a pen: the instant when a man who has been talking stops, and the whole of the air in the room goes still, like a bird's breath.",
    "pause_after": 0.5
   },
   {
-   "n": 186,
+   "n": 189,
    "voice": "WREN_NARRATOR",
    "role": "narration",
-   "text": "I took the knife in my left hand and lifted it.",
+   "text": "The black hand came out of the lamplight at the height of my throat.",
    "pause_after": 0.5
   },
   {
-   "n": 187,
+   "n": 190,
    "voice": "WREN_NARRATOR",
    "role": "narration",
-   "text": "A lady may show a blade, said Mistress Hollin, in my head, with a needle, drawing out a splinter. She may never cross one.",
+   "text": "I had the little knife up before I knew it. A lady may show a blade, the saying went, in Mistress Hollin's dry voice. She may never cross one.",
    "stress": [
     "A lady may show a blade,",
     "She may never cross one."
@@ -1431,28 +1453,28 @@
    "pause_after": 0.5
   },
   {
-   "n": 188,
+   "n": 191,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I crossed it.",
    "pause_after": 2.0
   },
   {
-   "n": 189,
+   "n": 192,
    "voice": "WREN_NARRATOR",
    "role": "narration",
-   "text": "The hand came out of the lamplight at the height of my chest, a black blur, and closed on the blade.",
+   "text": "The hand closed on the blade.",
    "pause_after": 0.5
   },
   {
-   "n": 190,
+   "n": 193,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "It did not cut. I felt it through the steel: not flesh at all, but a hard, cold, humming thing, a grip like an iron glove. The knife stopped dead. It did not move, though I put my whole weight behind it. He was a man of fifty with a long clever face, and he held a woman's knife in his bare black hand and smiled at me.",
    "pause_after": 0.5
   },
   {
-   "n": 191,
+   "n": 194,
    "voice": "VOSS",
    "role": "dialogue",
    "text": "\"It does something to the hand,\"",
@@ -1460,14 +1482,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 192,
+   "n": 195,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "said Voss, almost apologetically.",
    "pause_after": 0.25
   },
   {
-   "n": 193,
+   "n": 196,
    "voice": "VOSS",
    "role": "dialogue",
    "text": "\"I'm told it is the price of seeing the thing through oneself.\"",
@@ -1475,14 +1497,14 @@
    "pause_after": 0.5
   },
   {
-   "n": 194,
+   "n": 197,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "And the thing that I had been holding at the bottom of me for three days, behind a door, with my whole weight, went to him.",
    "pause_after": 0.5
   },
   {
-   "n": 195,
+   "n": 198,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I felt it go. It was no choice. It leaped to the black hand as iron leaps to a lodestone, and I heard it in the air of the room, the long high wire, the struck glass. And in that second, I understood what he'd been trying to tell me: that the hand was not a hand. It was a door. He'd been pressing his palm on mine for a week, and I had held and held, and I had not known that what he was doing was waiting.",
@@ -1492,56 +1514,56 @@
    "pause_after": 0.5
   },
   {
-   "n": 196,
+   "n": 199,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I let go of the knife.",
    "pause_after": 0.5
   },
   {
-   "n": 197,
+   "n": 200,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I let go of it, and my hand went down by itself to my boot, as it had gone down on a thousand fields, and came up with Hob's. I saw him see it. I saw the smile start to go, a hair, at one corner. I went in under his arm, and put my shoulder in his chest, and the knife in his throat.",
    "pause_after": 0.5
   },
   {
-   "n": 198,
+   "n": 201,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "It went in as a knife goes into a loaf.",
    "pause_after": 0.5
   },
   {
-   "n": 199,
+   "n": 202,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "He went backwards across the table with his hands in the air. The lamp rocked. The cup went over and a black thread of something thick and slow as tar ran across the cloth, and the dropper rolled, and smashed on the flags. He lay on the table among the spilled things with the blood going out of his neck in a hot dark rope, and the black hand opened slowly in the lamplight and closed on nothing, and the long fingers curled, once, like a spider dying.",
    "pause_after": 0.5
   },
   {
-   "n": 200,
+   "n": 203,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "He did not say anything. He looked up at the vault, with an expression of faint, polite surprise, as a man looks at a clock that has stopped. After a while he stopped looking at it.",
    "pause_after": 2.0
   },
   {
-   "n": 201,
+   "n": 204,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I stood in the middle of the round room with my hand on the hilt and didn't breathe.",
    "pause_after": 0.5
   },
   {
-   "n": 202,
+   "n": 205,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "It was very quiet. The lamp had steadied. In the quiet I heard the small, thin noise of a man crying, which was Garrow, and the whimper of Rathe, curled round his leg by the cot with the quill still in it, and a drip. It was Voss. It was running off the end of the table onto the flags.",
    "pause_after": 0.5
   },
   {
-   "n": 203,
+   "n": 206,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "Nothing, I thought. I had killed a baron, in the presence of a notary, in the heart of the Church's own works. It was a thing I could not have done more completely if I'd planned it for a year. There was nothing in me at all. I thought: I'll feel it in a minute.",
@@ -1552,7 +1574,7 @@
    "pause_after": 0.5
   },
   {
-   "n": 204,
+   "n": 207,
    "voice": "THOLE",
    "role": "dialogue",
    "text": "\"My lord,\"",
@@ -1560,14 +1582,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 205,
+   "n": 208,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "said Thole, in a high thin voice from the door.",
    "pause_after": 0.25
   },
   {
-   "n": 206,
+   "n": 209,
    "voice": "THOLE",
    "role": "dialogue",
    "text": "\"My lord...\"",
@@ -1578,21 +1600,21 @@
    "pause_after": 0.5
   },
   {
-   "n": 207,
+   "n": 210,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "He had backed to the stair. He stood with the long knife out in front of him, shaking, and his eyes on the table, and then on me, and then, suddenly, with real terror, on the door. He turned, and ran.",
    "pause_after": 0.5
   },
   {
-   "n": 208,
+   "n": 211,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I heard him on the stair. I heard him shout, up the whole well of the stone:",
    "pause_after": 0.25
   },
   {
-   "n": 209,
+   "n": 212,
    "voice": "THOLE",
    "role": "dialogue",
    "text": "\"Murder! The baron! The novice, she's killed him...\"",
@@ -1603,46 +1625,46 @@
    "pause_after": 0.25
   },
   {
-   "n": 210,
-   "voice": "WREN_NARRATOR",
-   "role": "narration",
-   "text": "and the bar come off the door at the head of it, and a rush of boots, going the wrong way, up and out. A bell began to ring, a flat harsh handbell, in the yard.",
-   "pause_after": 0.5
-  },
-  {
-   "n": 211,
-   "voice": "WREN_NARRATOR",
-   "role": "narration",
-   "text": "Time, I thought. There's no time.",
-   "stress": [
-    "Time,",
-    "There's no time."
-   ],
-   "pause_after": 0.5
-  },
-  {
-   "n": 212,
-   "voice": "WREN_NARRATOR",
-   "role": "narration",
-   "text": "The grating in the wall was moving.",
-   "pause_after": 0.5
-  },
-  {
    "n": 213,
    "voice": "WREN_NARRATOR",
    "role": "narration",
-   "text": "It came out of the stone with a small, dry, iron grind. A pair of hands set it down on the flags, as gently as a man puts down a sleeping child, and a dark head came through the hole on its hands and knees, and then another, narrow, with a streak of black on its nose. Hob stood up in the middle of the cellar with the long kitchen knife in his one hand and the cold of a drain in his clothes and looked at the room.",
+   "text": "and the door at the head of it slam, and the bar drop across it from the outside. He had shut us in with the dead until he had men enough to open it. Boots went the wrong way, up and out, for the dogs and the axes. A bell began to ring, a flat harsh handbell, in the yard.",
    "pause_after": 0.5
   },
   {
    "n": 214,
    "voice": "WREN_NARRATOR",
    "role": "narration",
-   "text": "He looked at the cots. He looked at Voss. He looked at the man on the floor at the foot of the stair, and at me.",
+   "text": "Time, I thought. There's a little time. Not much.",
+   "stress": [
+    "Time,",
+    "There's a little time. Not much."
+   ],
    "pause_after": 0.5
   },
   {
    "n": 215,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "The grating in the wall was moving.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 216,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "It came out of the stone with a small, dry, iron grind. A pair of hands set it down on the flags, as gently as a man puts down a sleeping child, and a dark head came through the hole on its hands and knees, and then another, narrow, with a streak of black on its nose. Hob stood up in the middle of the cellar with the long kitchen knife in his one hand and the cold of a drain in his clothes and looked at the room.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 217,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "He looked at the cots. He looked at Voss. He looked at the man on the floor at the foot of the stair, and at me.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 218,
    "voice": "HOB",
    "role": "dialogue",
    "text": "\"My lady,\"",
@@ -1650,14 +1672,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 216,
+   "n": 219,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "said Hob.",
    "pause_after": 0.5
   },
   {
-   "n": 217,
+   "n": 220,
    "voice": "WREN_YOUNG",
    "role": "dialogue",
    "text": "\"I'm all right.\"",
@@ -1665,7 +1687,7 @@
    "pause_after": 0.5
   },
   {
-   "n": 218,
+   "n": 221,
    "voice": "HOB",
    "role": "dialogue",
    "text": "\"You're not.\"",
@@ -1673,14 +1695,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 219,
+   "n": 222,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "He said it flatly.",
    "pause_after": 0.25
   },
   {
-   "n": 220,
+   "n": 223,
    "voice": "HOB",
    "role": "dialogue",
    "text": "\"You're bleeding.\"",
@@ -1688,14 +1710,14 @@
    "pause_after": 0.5
   },
   {
-   "n": 221,
+   "n": 224,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I looked down. I had cut my hand on the knife. It was a long shallow cut across the palm, and it was running down my wrist. I didn't remember doing it.",
    "pause_after": 0.5
   },
   {
-   "n": 222,
+   "n": 225,
    "voice": "HOB",
    "role": "dialogue",
    "text": "\"The drain,\"",
@@ -1703,14 +1725,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 223,
+   "n": 226,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "said Hob.",
    "pause_after": 0.25
   },
   {
-   "n": 224,
+   "n": 227,
    "voice": "HOB",
    "role": "dialogue",
    "text": "\"It's the way. They're at the yard door, forty of them. The guard's got dogs.\"",
@@ -1718,14 +1740,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 225,
+   "n": 228,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "He took my arm. He had never in his life touched me except to give me a leg up, and I felt the shake in his fingers go all the way up his arm.",
    "pause_after": 0.5
   },
   {
-   "n": 226,
+   "n": 229,
    "voice": "WREN_YOUNG",
    "role": "dialogue",
    "text": "\"The child,\"",
@@ -1733,35 +1755,35 @@
    "pause_after": 0.25
   },
   {
-   "n": 227,
+   "n": 230,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I said.",
    "pause_after": 0.5
   },
   {
-   "n": 228,
+   "n": 231,
    "voice": "HOB",
    "role": "dialogue",
    "text": "\"What child?\"",
    "pause_after": 0.5
   },
   {
-   "n": 229,
+   "n": 232,
    "voice": "WREN_YOUNG",
    "role": "dialogue",
    "text": "\"There.\"",
    "pause_after": 0.5
   },
   {
-   "n": 230,
+   "n": 233,
    "voice": "WREN_NARRATOR",
    "role": "narration",
-   "text": "He turned. He saw her, on the eleventh cot, with her pale open eyes on the vault, quite still, and the dropper's glass in her hair. He took a long breath.",
+   "text": "He turned. He saw her, on the eleventh cot, with her pale open eyes on the vault, still, and the dropper's glass in her hair. He took a long breath.",
    "pause_after": 0.5
   },
   {
-   "n": 231,
+   "n": 234,
    "voice": "HOB",
    "role": "dialogue",
    "text": "\"Nib,\"",
@@ -1769,14 +1791,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 232,
+   "n": 235,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "said Hob.",
    "pause_after": 0.5
   },
   {
-   "n": 233,
+   "n": 236,
    "voice": "NIB",
    "role": "dialogue",
    "text": "\"I see her.\"",
@@ -1784,21 +1806,21 @@
    "pause_after": 0.5
   },
   {
-   "n": 234,
+   "n": 237,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "Nib had come up out of the hole behind him. He stood by the cots in his shirt with his black face and his gap-toothed mouth shut hard, and for once in his life he didn't say a word. He went straight to the eleventh cot and began to undo the straps with his small quick fingers, one by one, with Garrow, kneeling, a yard away with his hands over his face. Nib did not look at him.",
    "pause_after": 0.5
   },
   {
-   "n": 235,
+   "n": 238,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "The girl turned her head and looked at him.",
    "pause_after": 0.5
   },
   {
-   "n": 236,
+   "n": 239,
    "voice": "NIB",
    "role": "dialogue",
    "text": "\"What's your name?\"",
@@ -1806,21 +1828,21 @@
    "pause_after": 0.25
   },
   {
-   "n": 237,
+   "n": 240,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "said Nib.",
    "pause_after": 0.5
   },
   {
-   "n": 238,
+   "n": 241,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "She didn't answer. She looked at him. Her eyes, in the lamplight, were the colour of rain.",
    "pause_after": 0.5
   },
   {
-   "n": 239,
+   "n": 242,
    "voice": "LINNET",
    "role": "dialogue",
    "text": "\"I haven't got one,\"",
@@ -1828,14 +1850,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 240,
+   "n": 243,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "she said, at last, in a careful, flat little voice. It was the first thing I had heard her say.",
    "pause_after": 0.25
   },
   {
-   "n": 241,
+   "n": 244,
    "voice": "LINNET",
    "role": "dialogue",
    "text": "\"It's the number.\"",
@@ -1843,7 +1865,7 @@
    "pause_after": 0.5
   },
   {
-   "n": 242,
+   "n": 245,
    "voice": "NIB",
    "role": "dialogue",
    "text": "\"I know.\"",
@@ -1851,7 +1873,7 @@
    "pause_after": 0.5
   },
   {
-   "n": 243,
+   "n": 246,
    "voice": "LINNET",
    "role": "dialogue",
    "text": "\"It's nineteen.\"",
@@ -1859,7 +1881,7 @@
    "pause_after": 0.5
   },
   {
-   "n": 244,
+   "n": 247,
    "voice": "NIB",
    "role": "dialogue",
    "text": "\"I know.\"",
@@ -1867,14 +1889,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 245,
+   "n": 248,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "Nib got the last buckle.",
    "pause_after": 0.25
   },
   {
-   "n": 246,
+   "n": 249,
    "voice": "NIB",
    "role": "dialogue",
    "text": "\"Nobody who has a name has to keep it. It's only a thing. You get another. Anybody can.\"",
@@ -1882,14 +1904,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 247,
+   "n": 250,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "He took her under the arms, and she came up off the canvas like a thing made of paper.",
    "pause_after": 0.25
   },
   {
-   "n": 248,
+   "n": 251,
    "voice": "NIB",
    "role": "dialogue",
    "text": "\"Do you want one?\"",
@@ -1897,7 +1919,7 @@
    "pause_after": 0.5
   },
   {
-   "n": 249,
+   "n": 252,
    "voice": "LINNET",
    "role": "dialogue",
    "text": "\"I don't know.\"",
@@ -1905,14 +1927,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 250,
+   "n": 253,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "She thought.",
    "pause_after": 0.25
   },
   {
-   "n": 251,
+   "n": 254,
    "voice": "LINNET",
    "role": "dialogue",
    "text": "\"I've never been anything.\"",
@@ -1920,7 +1942,7 @@
    "pause_after": 0.5
   },
   {
-   "n": 252,
+   "n": 255,
    "voice": "NIB",
    "role": "dialogue",
    "text": "\"Linnet,\"",
@@ -1928,14 +1950,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 253,
+   "n": 256,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "said Nib, over his shoulder, to nobody, quite fast, with his face turned away.",
    "pause_after": 0.25
   },
   {
-   "n": 254,
+   "n": 257,
    "voice": "NIB",
    "role": "dialogue",
    "text": "\"It's a bird. A small brown one. It's the one that sings when nobody's looking.\"",
@@ -1943,14 +1965,14 @@
    "pause_after": 0.5
   },
   {
-   "n": 255,
+   "n": 258,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "She said it, once, under her breath, as if it were a thing she'd been given to hold.",
    "pause_after": 0.25
   },
   {
-   "n": 256,
+   "n": 259,
    "voice": "LINNET",
    "role": "dialogue",
    "text": "\"Linnet.\"",
@@ -1958,7 +1980,7 @@
    "pause_after": 0.5
   },
   {
-   "n": 257,
+   "n": 260,
    "voice": "NIB",
    "role": "dialogue",
    "text": "\"It's yours.\"",
@@ -1966,7 +1988,7 @@
    "pause_after": 0.5
   },
   {
-   "n": 258,
+   "n": 261,
    "voice": "LINNET",
    "role": "dialogue",
    "text": "\"All right,\"",
@@ -1974,21 +1996,21 @@
    "pause_after": 0.25
   },
   {
-   "n": 259,
+   "n": 262,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "said Linnet.",
    "pause_after": 0.5
   },
   {
-   "n": 260,
+   "n": 263,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I turned away. I had to. Hob had taken my arm again and was walking me towards the hole.",
    "pause_after": 0.5
   },
   {
-   "n": 261,
+   "n": 264,
    "voice": "WREN_YOUNG",
    "role": "dialogue",
    "text": "\"There's more,\"",
@@ -1996,14 +2018,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 262,
+   "n": 265,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I said. I heard my own voice go up.",
    "pause_after": 0.25
   },
   {
-   "n": 263,
+   "n": 266,
    "voice": "WREN_YOUNG",
    "role": "dialogue",
    "text": "\"There are more of them. In the cottages. Forty. Hob, there are forty...\"",
@@ -2011,7 +2033,7 @@
    "pause_after": 0.5
   },
   {
-   "n": 264,
+   "n": 267,
    "voice": "HOB",
    "role": "dialogue",
    "text": "\"I know.\"",
@@ -2019,7 +2041,7 @@
    "pause_after": 0.5
   },
   {
-   "n": 265,
+   "n": 268,
    "voice": "WREN_YOUNG",
    "role": "dialogue",
    "text": "\"I can't take them.\"",
@@ -2027,7 +2049,7 @@
    "pause_after": 0.5
   },
   {
-   "n": 266,
+   "n": 269,
    "voice": "HOB",
    "role": "dialogue",
    "text": "\"No.\"",
@@ -2035,7 +2057,7 @@
    "pause_after": 0.5
   },
   {
-   "n": 267,
+   "n": 270,
    "voice": "WREN_YOUNG",
    "role": "dialogue",
    "text": "\"I can't.\"",
@@ -2043,14 +2065,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 268,
+   "n": 271,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "It came out of me like a wave.",
    "pause_after": 0.25
   },
   {
-   "n": 269,
+   "n": 272,
    "voice": "WREN_YOUNG",
    "role": "dialogue",
    "text": "\"I had a knife. I haven't a horse. I can't...\"",
@@ -2058,7 +2080,7 @@
    "pause_after": 0.5
   },
   {
-   "n": 270,
+   "n": 273,
    "voice": "HOB",
    "role": "dialogue",
    "text": "\"My lady,\"",
@@ -2066,21 +2088,21 @@
    "pause_after": 0.25
   },
   {
-   "n": 271,
+   "n": 274,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "said Hob.",
    "pause_after": 0.5
   },
   {
-   "n": 272,
+   "n": 275,
    "voice": "WREN_NARRATOR",
    "role": "narration",
-   "text": "He said it quite gently. He was a tall thin freckled man with one arm, in the lamplight, with a drain's slime on his coat, and he looked at me as a man looks at a horse that is going to bolt.",
+   "text": "He said it gently. He was a tall thin freckled man with one arm, in the lamplight, with a drain's slime on his coat, and he looked at me as a man looks at a horse that is going to bolt.",
    "pause_after": 0.5
   },
   {
-   "n": 273,
+   "n": 276,
    "voice": "HOB",
    "role": "dialogue",
    "text": "\"Nib's got her,\"",
@@ -2088,14 +2110,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 274,
+   "n": 277,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "he said.",
    "pause_after": 0.25
   },
   {
-   "n": 275,
+   "n": 278,
    "voice": "HOB",
    "role": "dialogue",
    "text": "\"Nib'll get her to Quill. And Quill'll know what to do with the rest.\"",
@@ -2103,14 +2125,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 276,
+   "n": 279,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "He drew a breath.",
    "pause_after": 0.25
   },
   {
-   "n": 277,
+   "n": 280,
    "voice": "HOB",
    "role": "dialogue",
    "text": "\"You've done enough. Come on.\"",
@@ -2118,21 +2140,21 @@
    "pause_after": 2.0
   },
   {
-   "n": 278,
+   "n": 281,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I went to the wall first.",
    "pause_after": 0.5
   },
   {
-   "n": 279,
+   "n": 282,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I'd forgotten him. He stood there, white to the lips, at his little desk, with the book open on it and the pen in his fingers, as he had stood for the whole of it. He hadn't moved. He'd been standing there, I think, since I took the quill out of Rathe's hand.",
    "pause_after": 0.5
   },
   {
-   "n": 280,
+   "n": 283,
    "voice": "CLEMENT",
    "role": "dialogue",
    "text": "\"Lady Wren,\"",
@@ -2140,14 +2162,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 281,
+   "n": 284,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "said Brother Clement.",
    "pause_after": 0.5
   },
   {
-   "n": 282,
+   "n": 285,
    "voice": "WREN_YOUNG",
    "role": "dialogue",
    "text": "\"Brother.\"",
@@ -2155,7 +2177,7 @@
    "pause_after": 0.5
   },
   {
-   "n": 283,
+   "n": 286,
    "voice": "CLEMENT",
    "role": "dialogue",
    "text": "\"I have it all down.\"",
@@ -2163,14 +2185,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 284,
+   "n": 287,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "His voice was a dry whisper. He looked at the page. He seemed to be reading it, in a stunned way, as if it had been written by someone else.",
    "pause_after": 0.25
   },
   {
-   "n": 285,
+   "n": 288,
    "voice": "CLEMENT",
    "role": "dialogue",
    "text": "\"From the entry. Everything that was said.\"",
@@ -2178,7 +2200,7 @@
    "pause_after": 0.5
   },
   {
-   "n": 286,
+   "n": 289,
    "voice": "WREN_YOUNG",
    "role": "dialogue",
    "text": "\"Then you'll write the rest.\"",
@@ -2186,7 +2208,7 @@
    "pause_after": 0.5
   },
   {
-   "n": 287,
+   "n": 290,
    "voice": "CLEMENT",
    "role": "dialogue",
    "text": "\"I shall have to.\"",
@@ -2194,14 +2216,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 288,
+   "n": 291,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "He swallowed.",
    "pause_after": 0.25
   },
   {
-   "n": 289,
+   "n": 292,
    "voice": "CLEMENT",
    "role": "dialogue",
    "text": "\"I shall have to say that you killed a baron. I shall have to give the Court your name. It is written.\"",
@@ -2209,14 +2231,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 290,
+   "n": 293,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "His eyes lifted to mine. They were dark and bright and quite terrified.",
    "pause_after": 0.25
   },
   {
-   "n": 291,
+   "n": 294,
    "voice": "CLEMENT",
    "role": "dialogue",
    "text": "\"I must tell the truth.\"",
@@ -2224,7 +2246,7 @@
    "pause_after": 0.5
   },
   {
-   "n": 292,
+   "n": 295,
    "voice": "WREN_YOUNG",
    "role": "dialogue",
    "text": "\"Then tell all of it,\"",
@@ -2232,14 +2254,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 293,
+   "n": 296,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I said.",
    "pause_after": 0.25
   },
   {
-   "n": 294,
+   "n": 297,
    "voice": "WREN_YOUNG",
    "role": "dialogue",
    "text": "\"Write that there were twelve cots. Write that the girl on the eleventh was eight. Write that he put the dropper in her mouth, and that the numbers are the cots.\"",
@@ -2247,14 +2269,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 295,
+   "n": 298,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I looked at the black cup, on its side on the cloth, and the thread of black running across it.",
    "pause_after": 0.25
   },
   {
-   "n": 296,
+   "n": 299,
    "voice": "WREN_YOUNG",
    "role": "dialogue",
    "text": "\"Write what is in that. Write that the Physician held a quill to a novice's arm, in this room, and that the Baron said that he would write to my father, and say that I had been very gallant.\"",
@@ -2262,7 +2284,7 @@
    "pause_after": 0.5
   },
   {
-   "n": 297,
+   "n": 300,
    "voice": "CLEMENT",
    "role": "dialogue",
    "text": "\"I...\"",
@@ -2270,14 +2292,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 298,
+   "n": 301,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "He stopped.",
    "pause_after": 0.25
   },
   {
-   "n": 299,
+   "n": 302,
    "voice": "CLEMENT",
    "role": "dialogue",
    "text": "\"I'm a notary of the Court of Debts. I was told it was an examination. Under the seal.\"",
@@ -2285,14 +2307,14 @@
    "pause_after": 0.5
   },
   {
-   "n": 300,
+   "n": 303,
    "voice": "WREN_YOUNG",
    "role": "dialogue",
    "text": "\"You were told.\"",
    "pause_after": 0.5
   },
   {
-   "n": 301,
+   "n": 304,
    "voice": "CLEMENT",
    "role": "dialogue",
    "text": "\"Yes.\"",
@@ -2300,7 +2322,7 @@
    "pause_after": 0.5
   },
   {
-   "n": 302,
+   "n": 305,
    "voice": "WREN_YOUNG",
    "role": "dialogue",
    "text": "\"Did you believe it?\"",
@@ -2308,14 +2330,14 @@
    "pause_after": 0.5
   },
   {
-   "n": 303,
+   "n": 306,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "He didn't answer. He stood with his head bowed and the ink spreading on the page under his pen, and I understood that he had been asking himself that for a very long time.",
    "pause_after": 0.5
   },
   {
-   "n": 304,
+   "n": 307,
    "voice": "WREN_YOUNG",
    "role": "dialogue",
    "text": "\"Go home, Brother,\"",
@@ -2323,14 +2345,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 305,
+   "n": 308,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I said.",
    "pause_after": 0.25
   },
   {
-   "n": 306,
+   "n": 309,
    "voice": "WREN_YOUNG",
    "role": "dialogue",
    "text": "\"Write your book.\"",
@@ -2338,21 +2360,21 @@
    "pause_after": 0.5
   },
   {
-   "n": 307,
+   "n": 310,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I went to the hole.",
    "pause_after": 0.5
   },
   {
-   "n": 308,
+   "n": 311,
    "voice": "WREN_NARRATOR",
    "role": "narration",
-   "text": "I went down on my knees, and in. Hob came behind me. Nib was ahead, a small shape in the dark, with a smaller one on his back, and I heard her say, in her careful voice, quite near,",
+   "text": "I went down on my knees, and in. Hob came behind me. Nib was ahead, a small shape in the dark, with a smaller one on his back, and I heard her say, in her careful voice, near,",
    "pause_after": 0.25
   },
   {
-   "n": 309,
+   "n": 312,
    "voice": "LINNET",
    "role": "dialogue",
    "text": "\"It smells.\"",
@@ -2360,7 +2382,7 @@
    "pause_after": 0.5
   },
   {
-   "n": 310,
+   "n": 313,
    "voice": "NIB",
    "role": "dialogue",
    "text": "\"It's a drain,\"",
@@ -2368,21 +2390,21 @@
    "pause_after": 0.25
   },
   {
-   "n": 311,
+   "n": 314,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "said Nib.",
    "pause_after": 0.5
   },
   {
-   "n": 312,
+   "n": 315,
    "voice": "LINNET",
    "role": "dialogue",
    "text": "\"It's lilies.\"",
    "pause_after": 0.5
   },
   {
-   "n": 313,
+   "n": 316,
    "voice": "NIB",
    "role": "dialogue",
    "text": "\"That's the room.\"",
@@ -2390,14 +2412,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 314,
+   "n": 317,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "He was breathing hard.",
    "pause_after": 0.25
   },
   {
-   "n": 315,
+   "n": 318,
    "voice": "NIB",
    "role": "dialogue",
    "text": "\"It's only the room. We'll be out of it in a minute.\"",
@@ -2405,14 +2427,14 @@
    "pause_after": 0.5
   },
   {
-   "n": 316,
+   "n": 319,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "We were in the drain. It was cold and wet. It smelled of iron and of old straw. It ran down at a slant, smooth with a century of water, and the light from the cellar fell away behind me in a long thin square, and went, and I went down into the dark on my hands and knees with a cut palm and Voss's blood on my cuff and the bell going in the yard overhead, a flat harsh hammer, and the shouting.",
    "pause_after": 0.5
   },
   {
-   "n": 317,
+   "n": 320,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "A hundred and eight, I thought. A hundred and eight strides to the beck.",
@@ -2423,28 +2445,28 @@
    "pause_after": 0.5
   },
   {
-   "n": 318,
+   "n": 321,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I counted them. It was the only thing that I could do. I counted every one.",
    "pause_after": 0.5
   },
   {
-   "n": 319,
+   "n": 322,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "At the hundred and fifth my hand hit a stone, a loose flat one, set in the wall by a boy who'd wanted to know the place, and I put my forehead against the cold of the drain, and was sick.",
    "pause_after": 0.5
   },
   {
-   "n": 320,
+   "n": 323,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "Nobody said anything. Hob put his hand on my back, and kept it there, and waited, as he had waited with a grey horse for a long time in a stable, until I had done.",
    "pause_after": 0.5
   },
   {
-   "n": 321,
+   "n": 324,
    "voice": "NIB",
    "role": "dialogue",
    "text": "\"It's all right,\"",
@@ -2452,14 +2474,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 322,
+   "n": 325,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "said Nib. He said it from the dark, very small, with a child on his back who had said nothing at all.",
    "pause_after": 0.25
   },
   {
-   "n": 323,
+   "n": 326,
    "voice": "NIB",
    "role": "dialogue",
    "text": "\"It's all right, my lady. It's only a drain. It comes out.\"",
@@ -2467,28 +2489,35 @@
    "pause_after": 0.5
   },
   {
-   "n": 324,
+   "n": 327,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I got up.",
    "pause_after": 0.5
   },
   {
-   "n": 325,
+   "n": 328,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "It came out in the beck, in a gully at the back of the works, under the spoil, in a night with stars, and the horses were there. It was cold. I stood in the dry stones of the stream with my hands hanging, and my sleeve black to the elbow, and I looked back, once, up the hill, at the lights moving in the yard, and a round black cone against the stars.",
    "pause_after": 0.5
   },
   {
-   "n": 326,
+   "n": 329,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I did not look at the cottages.",
    "pause_after": 0.5
   },
   {
-   "n": 327,
+   "n": 330,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "Up the hill I heard the dogs start, and, very faint, the bar go back on the cellar door. Thole had barred us in to keep us there, and nobody in that house had given a thought to the drain in a hundred years.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 331,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I'd never in my life been so cold.",
