@@ -11,7 +11,7 @@
 # MEMORY PANELS (made locally with memory_panel.py, never sent to Instinct):
 #   p22  <- 02-p11 (Rook at sixteen, the white scar, the grin) crop 150,0,950,760 --mirror (scar to her right brow, as ch 11)
 #   p66  <- 08-p79 (the woman lifting the pale boy into the cart)
-#   p69  <- 07-p42 (the headwoman's face closing like a door)
+#   p69  <- 07-p38 crop 0,640,800,1448 (Lantern Hill in its doorways, the headwoman in front; the tinker's report, ch 7) — was 07-p42, cut 2026-11-20
 # SHEETS: round 1 is every new character, place and prop plus the first of each chained look; the --note
 # sheets go alone:
 #   handoff.py comic 11 sheets --only rook --note "A different age: a tiny, starved four-year-old child, about 95 cm tall, with a small child's body and proportions. From the attached earlier sheet keep ONLY her heritage, her pale colourless eyes and the shape of her face; NOT her height, build, scars, outfit, spear or injuries."
@@ -262,7 +262,7 @@ panels:
     lighting: near darkness, faint grey shapes
     text:
       - {type: narration, text: "She'd crawled out of the heap of sleepers at the back of the pen without a sound.", at: [0.304, 0.85]}
-      - {type: narration, text: "I'd been a soldier for twenty years and I hadn't heard her come.", at: [0.645, 0.969]}
+      - {type: narration, text: "I'd been a soldier for fifteen years and I hadn't heard her come.", at: [0.645, 0.969]}
       - {type: whisper, speaker: rook, text: "You're warm.", at: [0.768, 0.736], to: [0.577, 0.622]}
   - id: p19
     frame: tall
@@ -857,13 +857,13 @@ panels:
     frame: inset
     location: lantern_hill
     characters: [wren, headwoman]
-    shot: memory panel (07-p42)
-    action: memory of the headwoman's face closing like a door
+    shot: memory panel (07-p38)
+    action: memory of the Lantern Hill headwoman standing guarded in her doorway
     lighting: faded memory tones
     text:
-      - {type: narration, text: "Lantern Hill. Four years ago I'd watched the headwoman's face close like a door, because she'd thought I was the Church.", at: [0.484, 0.919]}
-      - {type: narration, text: "Then the kind man had come up the ridge road in grey,", at: [0.416, 1.178]}
-      - {type: narration, text: "and a village that counted its hens had paid him four silver to hide her better.", at: [0.406, 1.409]}
+      - {type: narration, text: "Lantern Hill. Four years ago a tinker had come back to Quill's counter with it: the headwoman's face had closed like a door, because she'd thought he was the Church.", at: [-0.07, 0.568]}
+      - {type: narration, text: "Then the kind man had come up the ridge road in grey,", at: [-0.115, 0.887]}
+      - {type: narration, text: "and a village that counted its hens had paid him four silver to hide her better.", at: [-0.117, 1.11]}
   - id: p70
     frame: inset
     overlap: 0.15
@@ -875,7 +875,7 @@ panels:
     lighting: warm candlelight on the page
     style_ref: panels/06-p85.png
     text:
-      - {type: narration, text: "The seal column, on her line, was empty."}
+      - {type: narration, text: "The seal column, on her line, was empty.", at: [0.327, 0.997]}
   - id: p71
     frame: full
     gap: pause
@@ -1116,7 +1116,7 @@ panels:
     lighting: grey dawn light
     text:
       - {type: speech, speaker: offpanel, text: "Is she here?", at: [1.049, 0.491]}
-      - {type: narration, text: "He'd guessed there was a she, four years ago on the ridge,", at: [-0.043, 0.983]}
+      - {type: narration, text: "He'd guessed there was a she, four years ago on the Wendle road,", at: [-0.043, 0.983]}
       - {type: narration, text: "and in four years I'd never told him anything more than that she was somebody I owed.", at: [-0.027, 1.271]}
       - {type: speech, speaker: wren, text: "Yes.", at: [0.856, 0.815], to: [0.554, 0.492]}
   - id: p92
@@ -1219,6 +1219,17 @@ panels:
       - {type: narration, text: "and held it without opening it, the way he'd held the purse.", at: [0.66, 0.998]}
       - {type: speech, speaker: wren, text: "Under the floor. Next to the other one.", to: [0.237, 0.555], at: [0.297, 1.28]}
     focus: [0.5, 0]
+  - id: p102
+    frame: half
+    location: quill_shop
+    characters: [wren, quill]
+    props: [brass_button, button_tin]
+    pose: {wren: 'only her sooty hand in frame, setting a single brass button down on the counter', quill: 'only his ink-stained hand in frame, lifting the lid off a small dented tin'}
+    shot: insert close-up on the counter top
+    action: a girl's sooty hand sets one dull brass soldier's button down on the worn wooden counter; beside it the pawnbroker's ink-stained hand has the little dented button tin open, ready to drop it in
+    lighting: cold grey morning light from the open back door
+    text:
+      - {type: narration, text: "He looked at it a moment, and dropped it in the tin, and put the lid on."}
   - id: p100
     frame: half
     location: quill_yard

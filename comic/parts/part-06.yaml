@@ -63,7 +63,7 @@ panels:
     action: the old knight rinses a wooden bucket in the stone water trough, sleeves rolled; the little girl waits a few steps behind him, very straight
     lighting: soft late-spring afternoon light
     text:
-      - {type: narration, text: "I told him first. That was the bargain, and I kept it."}
+      - {type: narration, text: "I told him first. That was what I'd promised him, and I kept it."}
       - {type: narration, text: "The first time, I was nine."}
   - id: p06
     frame: full
@@ -88,7 +88,7 @@ panels:
     action: the old knight's weathered face, eyes on the water, thinking; his hands are still in the trough
     lighting: soft afternoon light reflected off the water
     text:
-      - {type: narration, text: "He'd seen the ash in the streambed. He'd never asked me what it was, and he didn't ask now."}
+      - {type: narration, text: "He'd seen the ash in the streambed, and never asked what it was."}
       - {type: speech, text: "No.", speaker: rusk}
   - id: p08
     frame: full
@@ -141,14 +141,13 @@ panels:
     location: greywood
     characters: [rusk, wren]
     props: [hooded_lantern]
-    pose: {rusk: 'standing in front of her, dismounted, breathing hard, the lantern held low at his side', wren: 'standing still, hugging the sacking bundle'}
+    pose: {rusk: 'standing in front of her, dismounted, breathing hard, the lantern held low at his side, not looking at her but up through the bare branches at a thin moon', wren: 'standing still, hugging the sacking bundle, looking up at him'}
     blocking: the old knight on the left, towering over her; the little girl on the right looking up at him
     shot: medium shot, slightly low
-    action: the old knight stands in front of the little girl on the dark path, breathing hard, stern; she looks up at him and doesn't move
+    action: the old knight stands in front of the little girl on the dark path, breathing hard, and doesn't look at her; he looks up through the branches at what there is of the moon; she looks up at him and doesn't move
     lighting: night, lantern light from below
     text:
-      - {type: speech, text: "I could tell your father. He'd lock you in.", speaker: rusk, at: [0.357, 0.276], to: [0.372, 0.177]}
-      - {type: speech, text: "And you'd climb out of a window and go on your own, and nobody would know where to look for you.", speaker: rusk, at: [0.321, 0.647]}
+      - {type: narration, text: "He didn't look at me. He looked up through the branches, at what there was of the moon."}
     frame: full
   - id: p13
     frame: inset
@@ -160,8 +159,21 @@ panels:
     action: the old knight's weathered face in the lantern light, grave and frightened for her
     lighting: night, lantern light from below
     text:
-      - {type: speech, text: "I saw what you left in that streambed, my lady.", speaker: rusk, to: [0.509, 0.64]}
-      - {type: speech, text: "If your father knew, he'd lock you up. If the Church knew, they'd do worse.", speaker: rusk}
+      - {type: speech, text: "I rode with a man once who ate drake hearts. A good knight, before.", speaker: rusk, to: [0.509, 0.64]}
+      - {type: speech, text: "A little stronger for a month after each one, and then nothing, and then another heart, chasing the first.", speaker: rusk, at: [-0.186, 0.664], to: [0.495, 0.535]}
+  - id: p88
+    frame: full
+    location: greywood
+    characters: [rusk, wren]
+    props: [hooded_lantern]
+    pose: {rusk: his eyes come down at last from the branches to the sacking bundle in the little girl's arms, wren: 'standing very still, hugging the sacking bundle'}
+    blocking: the old knight on the right, looking down at the bundle; the little girl on the left, small, holding it
+    shot: medium two-shot on the dark path, low lantern light
+    action: after a long quiet the old knight looks down from the moon to the bundle the little girl is hugging, and speaks the rest of it, low
+    lighting: night, lantern light from below
+    text:
+      - {type: speech, speaker: rusk, text: "He was never right again. In the end the Church came for him, and nobody saw him after.", at: [0.671, 0.518], to: [0.579, 0.21]}
+      - {type: speech, speaker: rusk, text: "He chewed them, my lady. Like a dog with a bone. I never saw one go to ash.", to: [0.52, 0.305]}
   - id: p14
     location: greywood
     characters: [rusk, wren, rusk_horse]
@@ -172,8 +184,9 @@ panels:
     action: the old knight turns away from the little girl to take his horse's bridle, not looking at her; she watches him
     lighting: night, lantern light
     text:
-      - {type: speech, text: "Small ones. Only the small ones. Home before first light.", speaker: rusk, at: [0.309, 0.212], to: [0.541, 0.263]}
-      - {type: speech, text: "And if you're not back by first light, I come in after you, and then you'll have me to look after as well.", speaker: rusk, at: [0.506, 0.863], to: [0.504, 0.64]}
+      - {type: speech, text: "I could tell your father. And you'd climb out of a window and go on your own, and nobody would know where to look for you.", speaker: rusk, at: [0.309, 0.212], to: [0.541, 0.263]}
+      - {type: speech, text: "Small ones. Only the small ones. Home before first light.", speaker: rusk}
+      - {type: speech, text: "And if you're not back by first light, I come in after you.", speaker: rusk, at: [0.506, 0.863], to: [0.504, 0.64]}
     frame: full
   - id: p15
     frame: wide
@@ -201,7 +214,7 @@ panels:
     action: the old knight waits under the apple trees with his old grey horse, a shuttered lantern throwing a single thin beam on the grass, a long bundle wrapped in sacking under his arm; the little girl drops lightly down from the top of the orchard wall
     lighting: night, moonlight, the thin yellow beam of the hooded lantern
     text:
-      - {type: narration, text: "That was how it went, for three years."}
+      - {type: narration, text: "That was how it went, from then on."}
       - {type: narration, text: "I'd feel one come, a coal in a banked fire somewhere out in the dark, and I'd tell him.", at: [0.605, 0.119]}
   - id: p17
     frame: wide
@@ -240,7 +253,7 @@ panels:
     lighting: night, moonlight
     text:
       - {type: narration, text: "He never came closer than that. I asked him once why not."}
-      - {type: speech, speaker: rusk, text: "Because if I'm there, I'll try to help. And then you'll have to look after me as well as the drake.", at: [0.721, 0.335], to: [0.523, 0.211]}
+      - {type: speech, speaker: rusk, text: "Because if I'm there, I'll try to help. And then you'll have me to look after as well as the drake.", at: [0.721, 0.335], to: [0.523, 0.211]}
       - {type: speech, speaker: rusk, text: "And I'm too old to be looked after.", at: [0.31, 0.537], to: [0.336, 0.434]}
   - id: p20
     frame: inset
@@ -390,8 +403,7 @@ panels:
     action: the old knight kneels in the lantern light pulling a needle and thread with his maimed hand, his mouth open, singing; the little girl sits above him on the stump gripping its edge, scowling at him, more annoyed than hurt
     lighting: night, warm yellow lantern light from below
     text:
-      - {type: song, speaker: rusk, text: "Oh, the miller had a daughter, and the daughter had a goat...", to: [0.672, 0.231], at: [0.699, -0.017]}
-      - {type: narration, text: "He sang, very quietly, with all the wrong words, so that I'd have something to be annoyed about instead of the needle."}
+      - {type: narration, text: "He talked the whole time, about a horse he'd had at Callow that bit bishops, so that I'd have something to be annoyed about instead of the needle."}
   - id: p32
     frame: inset
     overlap: 0.15
@@ -403,7 +415,21 @@ panels:
     action: the old knight's weathered, three-fingered hand pulls a needle and thread up into the lantern light; the hand trembles
     lighting: night, warm yellow lantern light
     text:
-      - {type: narration, text: "His hands shook the whole time. I don't think he knew I could see."}
+      - {type: narration, text: "His hands shook."}
+  - id: p89
+    frame: full
+    location: greywood
+    characters: [rusk, wren]
+    props: [hooded_lantern]
+    pose: {rusk: 'sitting back on his heels, the needle put away, looking at her gravely', wren: 'sitting against the charred trunk, her stitched thigh stretched out, soot-black, looking back at him'}
+    blocking: the old knight on the right sitting back on his heels; the little girl on the left against the tree, her bandaged leg between them
+    shot: medium two-shot in the grey dawn
+    action: the stitches tied off, the old knight sits back on his heels and gives her one word of advice; she looks at him without answering
+    lighting: the first grey of dawn, the lantern's yellow light
+    text:
+      - {type: narration, text: "I'd hoped the heart would close it, the way the first had closed my ribs. It didn't. That had been the breakthrough, not the heart.", at: [0.331, 0.01]}
+      - {type: speech, speaker: rusk, text: "Smaller. Smaller than that one.", to: [0.533, 0.19], at: [0.269, 0.169]}
+      - {type: narration, text: "As if I could choose.", at: [0.698, 0.305]}
   - id: p33
     frame: inset
     overlap: 0.15
@@ -465,8 +491,8 @@ panels:
     action: the little girl kneels beside the drake's body with a dead grey heart in her lap, staring down at her own open hands
     lighting: night, moonlight
     text:
-      - {type: narration, text: "Each one was worth less than the last. Cassian had seen hunters eat drake hearts in the war, the desperate ones."}
-      - {type: narration, text: "A little stronger for a month, then nothing, then another heart, chasing the first one for the rest of their lives."}
+      - {type: narration, text: "Each one was worth less than the last."}
+      - {type: narration, text: "Master Rusk's knight had chased the first one for the rest of his life."}
   - id: p38
     frame: inset
     overlap: 0.15
@@ -476,7 +502,7 @@ panels:
     action: the little girl's eyes in the dark, still faintly ember-orange, staring at nothing
     lighting: dark, the faint ember glow of her eyes
     text:
-      - {type: narration, text: "I told myself I wasn't like them. I told myself I needed it."}
+      - {type: narration, text: "I told myself I wasn't like him. I told myself I needed it."}
       - {type: narration, text: "I didn't let myself think about which of those was true."}
   - id: p39
     frame: wide
@@ -514,8 +540,8 @@ panels:
     action: in the cold nursery the fire is out; the little girl lies on top of the quilt in her thin nightdress, perfectly comfortable; beside her the older girl is buried under the quilt to the nose, shivering, frost feathering the window above them
     lighting: cold blue winter moonlight through a frosted window
     text:
-      - {type: narration, text: "The hearts changed me in small ways, at first. I stopped feeling the cold."}
-      - {type: speech, speaker: maribel, text: "The fire's OUT. How are you not freezing?"}
+      - {type: narration, text: "The hearts changed me in small ways, at first. The nursery fire could go out in January and I wouldn't notice."}
+      - {type: speech, speaker: maribel, text: "The fire's OUT, and you're lying on top of the blankets letting the warm out!"}
   - id: p42
     frame: inset
     overlap: 0.15
@@ -525,7 +551,7 @@ panels:
     action: the little girl lies with her eyes open in the dark, listening, one ear turned to the floor
     lighting: dark, cold moonlight
     text:
-      - {type: narration, text: "I could hear the cook swearing in the kitchen two floors down, and the horses shifting in their stalls across the yard."}
+      - {type: narration, text: "I could hear the horses shifting in their stalls across the yard."}
   - id: p43
     frame: full
     location: edric_study
@@ -538,6 +564,31 @@ panels:
     text:
       - {type: narration, text: "And once, my father in his study, adding up a column of numbers under his breath and getting it wrong."}
       - {type: whisper, speaker: lord_edric, text: "...thirty-four, and nine, forty-five...", to: [0.553, 0.367]}
+  - id: p90
+    frame: full
+    scene_break: true
+    location: practice_yard
+    characters: [rusk, wren]
+    props: [rusk_waster, oak_sword]
+    beat: impact
+    pose: {rusk: his maimed three-fingered hand open where the waster has just slipped out of it, wren: 'her small hand closed round the hilt of the falling waster, caught a foot above the ground, without looking'}
+    blocking: the old knight on the right, his hand still open; the little girl on the left, crouched, the caught waster in her hand between them
+    shot: medium shot low across the yard
+    action: the old knight's wooden waster slips from his three-fingered hand mid-lesson, and the little girl catches it before it hits the ground, fast, without seeming to look
+    lighting: bright morning light
+    text:
+      - {type: narration, text: "In the yard, Master Rusk stopped calling a halt when I was tired, because I wasn't, any more."}
+      - {type: narration, text: "One morning his waster slipped out of his three-fingered hand and I caught it before it hit the ground.", wrap: 0.521}
+  - id: p91
+    frame: inset
+    location: practice_yard
+    characters: [rusk]
+    pose: {rusk: 'looking down at something below the frame for a long moment, his face unreadable'}
+    shot: close-up of the old knight looking down
+    action: the old knight looks at the little girl's hand round the hilt for a long while, his face giving nothing away
+    lighting: bright morning light
+    text:
+      - {type: narration, text: "He looked at my hand round the hilt for a while. Then he said we'd do footwork.", at: [0.416, 0.96]}
   - id: p44
     frame: tall
     location: greywood
@@ -549,7 +600,7 @@ panels:
     lighting: the grey of first dawn, her ember eyes the only colour
     text:
       - {type: narration, text: "My eyes took longer to fade, after. After the first heart, the time it takes to say a prayer."}
-      - {type: narration, text: "After the sixth, I sat by a pool in the Greywood until the sky went grey before I dared go home."}
+      - {type: narration, text: "After the sixth, I sat by a pool in the Greywood until the sky began to grey, and heard Master Rusk coming in after me, as he'd said he would."}
   - id: p45
     frame: full
     scene_break: true
@@ -573,7 +624,7 @@ panels:
     action: the mother's slender pale fingers rest on the back of the little girl's neck as she works the braid
     lighting: soft grey morning light
     text:
-      - {type: narration, text: "Her fingers were cold on the back of my neck, the way they always were. I couldn't feel the cold in them at all.", at: [1.039, 0.048]}
+      - {type: narration, text: "Her fingers on the back of my neck had made me flinch since I was six. They didn't now. I couldn't feel the cold in them.", at: [1.039, 0.048]}
       - {type: speech, speaker: wren, text: "Am I?", at: [0.861, 0.683]}
   - id: p47
     frame: full
@@ -596,7 +647,7 @@ panels:
     action: the little girl sits alone on the stool with one hand laid on her own shoulder where her mother's hand had been; the door stands open on an empty corridor
     lighting: soft grey morning light
     text:
-      - {type: narration, text: "I couldn't feel the cold any more. I could still feel that."}
+      - {type: narration, text: "I sat there with my hand on my shoulder where hers had been. I could still feel that."}
   - id: p49
     frame: wide
     scene_break: true
@@ -620,7 +671,7 @@ panels:
     action: the lord holds a small purse out across his desk and looks up at the old knight very hard; the old knight stands with his cap in his hands, face perfectly bland
     lighting: daylight from the narrow window
     text:
-      - {type: narration, text: "My father paid him five silver every time, and every time he looked at him a little harder."}
+      - {type: narration, text: "The next time the hunters found a dead drake with no heart in it, my father paid him five silver and looked at him very hard."}
       - {type: speech, speaker: lord_edric, text: "Three drakes in a year, Master Rusk. At your age.", at: [0.27, 0.206], to: [0.23, 0.3]}
       - {type: speech, speaker: rusk, text: "Lucky, my lord. I've always been lucky."}
   - id: p51
@@ -633,8 +684,9 @@ panels:
     action: late at night the lord stands behind his desk with one hand flat on an open ledger, looking at the old knight; the old knight stands with his cap in his hands
     lighting: night, a single candle on the desk
     text:
-      - {type: narration, text: "That night my father sent for him again. I heard every word from two floors up. I could hear everything, by then."}
-      - {type: speech, text: "Six silver a heart, the Church buyer pays. Every drake you've brought me, Master Rusk, and not one of them with a heart in it.", speaker: lord_edric, at: [0.319, 0.436], to: [0.301, 0.257]}
+      - {type: narration, text: "That night my father sent for him. I heard it from the nursery."}
+      - {type: speech, text: "Five silver to you. Twelve a day to the hunters, and they'd stay a week. And six silver a heart, the Church buyer pays.", speaker: lord_edric, at: [0.319, 0.436], to: [0.301, 0.257]}
+      - {type: speech, text: "Not one of them with a heart in it, Master Rusk.", speaker: lord_edric}
     frame: full
   - id: p52
     frame: inset
@@ -655,7 +707,7 @@ panels:
     action: the lord sits down heavily in his chair behind the desk and rubs his brow, tired, not looking up
     lighting: night, a single candle
     text:
-      - {type: speech, text: "I'm not a rich man. And I'll not ask a man who was promised a lordship three times where his six silver goes.", speaker: lord_edric, at: [0.725, 0.509], to: [0.602, 0.351]}
+      - {type: speech, text: "I'm not a fool. And I'm not a rich man, and you come cheaper than hunters.", speaker: lord_edric, at: [0.725, 0.509], to: [0.602, 0.351]}
       - {type: speech, text: "Whatever you're doing with them, I don't want to know. And the Church had better not either.", speaker: lord_edric, at: [0.289, 0.769], to: [0.366, 0.567]}
     frame: full
   - id: p54
@@ -682,8 +734,22 @@ panels:
     action: the short round old laundress stands on tiptoe to kiss the big old knight on the cheek in front of everyone; he stands rigid, red to the tips of his ears, looking as if he would rather be eaten; servants grin behind them
     lighting: bright daylight
     text:
-      - {type: narration, text: "By the fifth, Master Rusk was the finest drake-hunter in the Eastmarch. He hated it."}
-      - {type: narration, text: "Old Mags kissed him on both cheeks every single time, in front of everybody.", at: [0.347, 0.496]}
+      - {type: narration, text: "By the fifth, Master Rusk was the finest drake-hunter in the Eastmarch."}
+      - {type: narration, text: "Old Mags kissed him on both cheeks every time, in front of everybody, and every time he went red to the ears.", at: [0.347, 0.496]}
+  - id: p92
+    frame: full
+    location: edric_study
+    characters: [lord_edric, rusk]
+    props: [letter_sheet]
+    pose: {lord_edric: 'behind his desk holding up a letter with a heavy seal, eyebrows raised', rusk: 'standing before the desk, shaking his head'}
+    blocking: the lord at his desk on the left holding up a letter; the old knight standing on the right
+    shot: medium two-shot across the desk
+    action: the lord holds up another lord's letter asking to borrow his drake-hunter; the old knight shakes his head
+    lighting: daylight from the study window
+    text:
+      - {type: narration, text: "Lords from three valleys over wrote to ask if they could borrow him. He wouldn't go."}
+      - {type: speech, speaker: rusk, text: "Too old to be lent out, my lord.", at: [0.532, 0.66], to: [0.692, 0.275]}
+      - {type: narration, text: "I knew why. A drake-hunter famous in three valleys is a man the Church buyer asks about."}
   - id: p56
     frame: full
     location: practice_yard
@@ -760,7 +826,7 @@ panels:
       - {type: narration, text: "I couldn't answer him."}
     frame: full
   - id: p62
-    frame: wide
+    frame: bleed
     location: greywood
     characters: []
     style_ref: panels/06-p71.png
@@ -769,9 +835,22 @@ panels:
     action: in the morning, three hunters lead a mule cart down a woodland track, a whole dead grey drake lashed across the cart, its chest unopened
     lighting: hazy morning light
     text:
-      - {type: narration, text: "I didn't stop. The ones in the Greywood, where the hunters would find them and my father would pay for them, I left whole.", at: [0.278, -0.105]}
-      - {type: narration, text: "The ones further out, over the ridge where nobody went looking, I mostly didn't.", at: [0.215, 0.66]}
-      - {type: narration, text: "The ones I left went to the Church buyer in Wendle, and into the Church's elixirs. I tried not to think about that either.", at: [0.656, 1.087]}
+      - {type: narration, text: "I didn't stop. The ones in the Greywood, where the hunters would find them and my father would pay for them, I left whole.", at: [0.412, 0], wrap: 0.793}
+      - {type: narration, text: "The ones further out, over the ridge, where nobody went looking and a heart left in the carcass would only rot, I mostly didn't.", at: [0.344, 0.814]}
+      - {type: narration, text: "The hearts I left went with the hunters to the Church buyer in Wendle, and into the Church's elixirs. I tried not to think about that either.", at: [0.527, 1.202], wrap: 0.793}
+  - id: p93
+    frame: inset
+    overlap: 0.15
+    location: practice_yard
+    characters: [lord_edric, hunter]
+    props: [coin_purse]
+    pose: {lord_edric: 'counting coins into a hunter''s palm himself, his face shut', hunter: 'holding out a hand, cap in the other'}
+    shot: medium shot in the yard
+    action: the lord pays a hunter in an oilskin coat for a drake himself, counting the coins out, saying nothing
+    lighting: grey morning light
+    text:
+      - {type: narration, text: "My father paid the hunters for the Greywood drakes himself, after that, and never said a word about it to Master Rusk.", at: [0.042, 1.029]}
+      - {type: narration, text: "I think he thought he'd been heard.", at: [0.513, 1.252]}
   - id: p63
     frame: full
     scene_break: true
@@ -795,8 +874,8 @@ panels:
     action: the young groom crouches in the straw by a saddle, trying to pull a girth strap tight with his teeth, his right arm useless in a sling; the right side of his face is shiny, tight burn scar
     lighting: dusty afternoon light slanting through the stable
     text:
-      - {type: narration, text: "Hob was the first. He'd lived, the way the physician said he would, and he'd never used his arm again."}
-      - {type: narration, text: "A one-armed groom couldn't do a groom's work. He'd have been turned off by the next spring."}
+      - {type: narration, text: "Hob was the first. He'd lived. My father had kept him on, at the yard gate and in the tack room, at half a groom's wage."}
+      - {type: narration, text: "Half a wage doesn't keep a man. Everybody knew it, and so did Hob."}
   - id: p65
     frame: full
     location: ashgrove_stables
@@ -807,8 +886,9 @@ panels:
     action: the little girl stands in front of the lanky young groom, the top of her head only reaching his chest; he stares down at her
     lighting: dusty afternoon light
     text:
-      - {type: speech, speaker: wren, text: "I can't pay you much. But I can pay you more than nothing, every month, as long as you want it.", at: [0.301, 0.59], to: [0.314, 0.452]}
+      - {type: speech, speaker: wren, text: "I can pay you the other half. Every month, as long as you want it.", at: [0.301, 0.59], to: [0.314, 0.452]}
       - {type: speech, speaker: groom, text: "For what, my lady?", at: [0.702, 0.801], to: [0.679, 0.71]}
+      - {type: narration, text: "It was Master Rusk's bounty money. I thought he'd have liked that, if I'd ever told him."}
   - id: p66
     frame: full
     location: ashgrove_stables
@@ -819,9 +899,9 @@ panels:
     action: the little girl looks steadily up at the groom; he looks down at the burn scar on his own arm in its sling, something changing in his face
     lighting: dusty afternoon light
     text:
-      - {type: speech, speaker: wren, text: "For telling me things. Who rides in. Who rides out. What they talk about while you're taking their horses.", to: [0.282, 0.569]}
+      - {type: speech, speaker: wren, text: "For telling me things. Who rides in at that gate. Who rides out. What they talk about while you're holding their horses.", to: [0.282, 0.569]}
       - {type: speech, speaker: groom, text: "All right."}
-      - {type: narration, text: "He never asked me why. I think he knew who'd killed the drake. I think he'd always known."}
+      - {type: narration, text: "He slept over the stables, through the boards from Master Rusk. He'd have heard the grey go out at night, every time. He'd never said a word about it to anyone."}
   - id: p67
     frame: half
     location: manor_laundry
@@ -878,7 +958,7 @@ panels:
     lighting: cold grey dawn
     text:
       - {type: narration, text: "The money had to go somewhere, and the drakes didn't only have hearts."}
-      - {type: narration, text: "The hunters took the scales, when they found the bodies. But I found the bodies first.", at: [0.683, 1.053]}
+      - {type: narration, text: "The hunters took them from the drakes they found. Nobody found the ones over the ridge but me.", at: [0.683, 1.053]}
   - id: p72
     frame: tall
     location: wendle_lane
@@ -889,8 +969,8 @@ panels:
     action: the little girl walks down a narrow, dingy back lane with a lumpy sack over her shoulder, past the high tannery wall hung with hides, toward a small shop with a sign of three brass balls
     lighting: grey market-day light, deep shadow in the lane
     text:
-      - {type: narration, text: "The man I sold them to was called Quill. He kept a pawnshop in Wendle, an hour's ride west,"}
-      - {type: narration, text: "in a narrow street behind the tannery where nobody went who didn't need to."}
+      - {type: narration, text: "It was Hob who told me where to take them: a pawnbroker behind the tannery in Wendle, who'd buy what a hunter didn't want to declare, and not ask."}
+      - {type: narration, text: "His name was Quill. Master Rusk took me to Wendle on market day, the spring I was ten, to buy a new girth for the grey."}
   - id: p86
     frame: inset
     location: quill_shop
@@ -948,6 +1028,7 @@ panels:
     lighting: thin window light
     text:
       - {type: speech, speaker: wren, text: "Fourteen. That's what the armourers on Gold Street pay, less what they pay the carter, less a third for you because you're a thief.", to: [0.478, 0.502]}
+      - {type: narration, text: "I knew the price. I'd stood behind Old Tam on Gold Street, the last winter of the war, and learned what a fence takes by watching him lose."}
   - id: p77
     frame: inset
     overlap: 0.15
@@ -972,7 +1053,7 @@ panels:
     lighting: thin window light
     text:
       - {type: speech, speaker: wren, text: "Twelve."}
-      - {type: speech, speaker: quill, text: "Ten, and I'll throw in what you really came for."}
+      - {type: speech, speaker: quill, text: "Ten. And what else?"}
   - id: p79
     frame: full
     location: quill_shop
@@ -983,8 +1064,8 @@ panels:
     action: the pawnbroker leans on the counter on his elbows, pen in hand, with a sly, knowing smile
     lighting: thin window light
     text:
-      - {type: speech, speaker: quill, text: "Nobody brings me drake scales and wants silver. Not a little lady from one of the houses with a ribbon in her hair.", to: [0.639, 0.352]}
-      - {type: speech, speaker: quill, text: "You can't spend silver without your mother asking where you got it. Everybody wants something else.", to: [0.625, 0.372]}
+      - {type: speech, speaker: quill, text: "Nobody your size brings me drake scales for the silver, little miss.", to: [0.639, 0.352]}
+      - {type: speech, speaker: quill, text: "You can't spend it without your mother asking. Everybody wants something else.", to: [0.625, 0.372]}
   - id: p80
     frame: full
     location: quill_shop
@@ -998,6 +1079,18 @@ panels:
     text:
       - {type: speech, speaker: wren, text: "What does the Church buyer pay for, in Wendle? Not just hearts. Everything. And who sells it to him.", at: [0.288, 0.096], to: [0.24, 0.256]}
       - {type: speech, speaker: quill, text: "That's an odd question, little miss.", at: [0.681, 0.336], to: [0.699, 0.254]}
+      - {type: speech, speaker: wren, text: "Eight silver, then, and you answer it every month, for as long as I keep bringing you scales."}
+  - id: p94
+    frame: inset
+    location: quill_shop
+    characters: [quill]
+    pose: {quill: 'at the shop door, turning the hanging sign round to closed'}
+    shot: medium shot of the pawnbroker at his shop door
+    action: the pawnbroker gets up, goes to the shop door and turns the hanging wooden sign round, then comes back to the counter to talk low
+    lighting: thin greenish light from the bow window
+    text:
+      - {type: narration, text: "He got up and turned the sign on the door round, and came back, and told me, low: hearts, mostly, and the eye-plates, and now and then a hide.", at: [-0.038, 0.008]}
+      - {type: narration, text: "It wasn't much. It was a start.", at: [0.378, 0.976]}
   - id: p81
     frame: full
     location: quill_shop
@@ -1009,7 +1102,7 @@ panels:
     action: the pawnbroker writes a long line in his ledger in a small cramped hand and blots it; the little girl watches every stroke
     lighting: thin window light
     text:
-      - {type: speech, speaker: wren, text: "Ten silver, and you'll answer that question every month, for as long as I keep bringing you scales.", at: [0.295, 0.086], to: [0.282, 0.258]}
+      - {type: narration, text: "When he'd finished he wrote a long line in the ledger in a small, cramped hand, and blotted it, and closed the book."}
   - id: p82
     frame: full
     location: quill_shop
@@ -1037,10 +1130,11 @@ panels:
     pose: {quill: 'pushing a small stack of silver coins across the counter, grinning', wren: reaching for the coins}
     blocking: the pawnbroker on the right pushing the coins across; the little girl on the left reaching for them
     shot: medium shot
-    action: the pawnbroker grins and pushes a stack of ten silver coins across the counter to the little girl
+    action: the pawnbroker grins and pushes a small stack of eight silver coins across the counter to the little girl
     lighting: thin window light
     text:
       - {type: speech, speaker: quill, text: "Come back any time, little miss.", to: [0.652, 0.107]}
+      - {type: narration, text: "He never asked me about hearts again."}
   - id: p87
     frame: tall
     location: manor_kitchen
@@ -1052,11 +1146,34 @@ panels:
     action: through the open low arched back door of the manor kitchen, a skinny ginger-haired boy of about seven on the step outside holds up a scrap of paper folded very small; a little girl inside the doorway, seen from behind, reaches out to take it and holds out a heel of bread to him
     lighting: cold early-morning light from the yard outside, the kitchen dim behind the camera
     text:
-      - {type: narration, text: "Between market days, if there was something that wouldn't keep,"}
-      - {type: narration, text: "a small boy would turn up at the kitchen door at Ashgrove with a scrap of paper folded very small."}
+      - {type: narration, text: "I'd told him the kitchen door at Ashgrove, and Cook's name. Between market days, if there was something that wouldn't keep,"}
+      - {type: narration, text: "a small boy would jump down off the back of the Wendle carrier's cart and turn up there with a scrap of paper folded very small."}
       - {type: narration, text: "He never came to the front. He never once got a message wrong.", at: [0.51, 0.546]}
-      - {type: narration, text: "I came back every month for two years. He cheated me every time, a little, and I let him, a little."}
     focus: [0.6, 0.5]
+  - id: p95
+    frame: bleed
+    scene_break: true
+    location: country_road
+    characters: [rusk, rusk_horse, wren]
+    pose: {rusk: 'riding the old grey at a walk, a new leather girth slung across his saddle, looking straight ahead at the hedges', wren: 'riding pillion behind him, looking at the back of his head'}
+    blocking: the old knight on the grey in the middle of the frame riding left, a new girth over his saddle; the little girl up behind him
+    shot: wide shot along a country road between hedges
+    action: on the road home from Wendle the old knight rides at a walk with a new girth across his saddle, the little girl behind him, neither speaking for a mile
+    lighting: late afternoon light
+    text:
+      - {type: narration, text: "On the road home Master Rusk rode for a mile without speaking, with the new girth across his saddle.", at: [0.365, -0.081], wrap: 0.815}
+      - {type: speech, speaker: rusk, text: "Quill gives a fair weight, for a thief. Count your change.", at: [0.321, 0.729], to: [0.445, 0.404]}
+  - id: p96
+    frame: inset
+    location: country_road
+    characters: [wren]
+    pose: {wren: 'riding pillion, her eyes wide, then narrowing'}
+    shot: close-up of the little girl behind his shoulder
+    action: the little girl stares at the back of the old knight's head
+    lighting: late afternoon light
+    text:
+      - {type: narration, text: "I hadn't told him where I'd been."}
+      - {type: narration, text: "He found something the grey needed most market days after that, and took me with him.", at: [0.437, 0.737]}
   - id: p85
     frame: inset
     overlap: 0.15
@@ -1067,4 +1184,5 @@ panels:
     action: a loose floorboard lifted up behind the counter, and in the dark space below it a second battered black ledger lying open on a page of cramped handwriting
     lighting: dim, a slant of light across the open page
     text:
-      - {type: narration, text: "And the second ledger under his floor grew a page for me that he never showed anyone."}
+      - {type: narration, text: "I came back every market day. Quill cheated me every time, a little, and I let him, a little,"}
+      - {type: narration, text: "and the second ledger under his floor grew a page for me that he never showed anyone."}

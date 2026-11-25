@@ -100,6 +100,19 @@ panels:
       - {type: narration, text: "He took my purse out from under the counter and put it on the table,", at: [0.33, 0.915]}
       - {type: narration, text: "and untied it, and began counting silver out of it into piles.", at: [0.457, 1.108]}
       - {type: narration, text: "A silver a child. He didn't cheat me. It was the first time.", at: [0.494, 1.304]}
+  - id: p98
+    frame: full
+    location: quill_back_room
+    characters: [quill, wren]
+    props: [coin_purse]
+    pose: {quill: 'at the end of the table, still counting silver into piles, not looking up', wren: 'standing across the table from him, bruised, cropped, in the big coat'}
+    blocking: the pawnbroker at the table on the right, eyes on his piles of silver; the girl standing across from him on the left
+    shot: medium two-shot across the scarred table
+    action: the pawnbroker keeps counting coins into piles and speaks without looking up; the girl answers him steadily
+    lighting: grey light
+    text:
+      - {type: speech, speaker: quill, text: "I told your knight. Every word. I'd do it again.", to: [0.678, 0.29], at: [0.65, 0.159]}
+      - {type: speech, speaker: wren, text: "I know. I'm not sorry you did.", at: [0.234, 0.407], to: [0.261, 0.301]}
   - id: p07
     frame: half
     gap: pause
@@ -269,7 +282,7 @@ panels:
     action: memory of Rook at sixteen at the bottom of the mountain, tears through the ash
     lighting: faded memory tones
     text:
-      - {type: narration, text: "I'd done this to her before. Not in this life. At the bottom of a mountain,", at: [1.097, 0.087]}
+      - {type: narration, text: "I'd done this to her before. Not in this life. Halfway up a mountain,", at: [1.097, 0.087]}
       - {type: narration, text: "with the ash coming down, I'd told her to stay alive, that was an order, and walked up into the smoke.", at: [1.097, 0.377]}
       - {type: narration, text: "She'd been crying. She'd have put her spear through anyone who said so.", at: [1.081, 0.667]}
   - id: p21
@@ -326,12 +339,12 @@ panels:
     characters: [rusk, wren, rusk_horse]
     pose: {rusk: riding the grey up the drive with the girl in front of him, wren: sitting in front of him in his coat}
     extras: the forecourt full of tired men and muddy horses just come back from a search, a groom running toward the steps, a man pointing
-    blocking: the grey comes up the drive toward the camera in the middle; the forecourt is full of men and horses on both sides; the house front behind
-    shot: wide shot of the forecourt from the steps
+    blocking: camera low on the drive behind the horse; the grey rides away from the camera up the drive toward the house in the middle, the old knight and the girl seen from behind; the forecourt ahead is full of men and horses on both sides; the house front at the far end, facing the camera
+    shot: wide shot from the drive behind the horse, looking up toward the house
     action: the old grey horse comes up the drive with the old knight and the girl in his coat; the forecourt is full of muddy horses and men back from the search; someone shouts and someone runs
     lighting: grey early afternoon
     text:
-      - {type: narration, text: "We came up the drive at Ashgrove a little after noon,"}
+      - {type: narration, text: "We came up the drive at Ashgrove a little after noon,", at: [0.309, 0.05]}
       - {type: narration, text: "and the yard was full of horses, my father's men coming back from the west road with nothing."}
       - {type: narration, text: "Somebody shouted. Somebody ran.", at: [0.629, 0.967]}
   - id: p26
@@ -439,6 +452,17 @@ panels:
       - {type: narration, text: "Then she turned and went back up the steps into the house,"}
       - {type: narration, text: "and I saw that the front of her good green gown was creased all the way down, in straight hard lines,"}
       - {type: narration, text: "as if she'd held it in her fists all night and never once let go."}
+  - id: p99
+    frame: inset
+    overlap: 0.15
+    location: ashgrove_manor
+    characters: [nurse]
+    pose: {nurse: 'standing just inside the front door, her market basket still on her arm, lips pressed tight together, looking at the girl'}
+    shot: medium close-up of the old nurse inside the doorway
+    action: just inside the front door the old nurse waits with her basket still on her arm; she looks at the girl for a long moment, presses her lips together, and turns away to see about the water
+    lighting: grey morning light from the open door
+    text:
+      - {type: narration, text: "Nurse was waiting inside the door, with her basket still on her arm. She pressed her lips together, and went to see about the water.", at: [0.468, 0.97]}
 
   # ---- The third stair ----
   - id: p35
@@ -537,7 +561,8 @@ panels:
     action: the open iron-bound strongbox and the short neat stacks of counted silver beside the open account book, the candle stub guttering
     lighting: candlelight, the grey of morning at the window
     text:
-      - {type: speech, speaker: offpanel, text: "Ten gold, my lord. She heard him say it.", at: [-0.118, 0.114]}
+      - {type: speech, speaker: offpanel, text: "Ten gold, my lord.", at: [-0.118, 0.114]}
+      - {type: narration, text: "He didn't say how he knew that. My father didn't ask."}
       - {type: narration, text: "My father didn't say anything else for a long time. I knew what he was doing.", at: [-0.073, 0.868]}
       - {type: narration, text: "He'd sat up all night with the strongbox, waiting to be told what I cost, and now he had been.", at: [0.504, 1.131]}
   - id: p43
@@ -585,8 +610,7 @@ panels:
     lighting: candlelight
     text:
       - {type: speech, speaker: rusk, text: "No, my lord."}
-      - {type: narration, text: "He didn't explain it. Even then. He'd let my father think the worst of him for six years to keep my secret,", at: [0.362, 0.845]}
-      - {type: narration, text: "and he wasn't going to take it back now, when it would have cost him nothing but the truth.", at: [0.32, 0.962]}
+      - {type: narration, text: "He didn't explain it. Even then.", at: [0.362, 0.845]}
   - id: p47
     frame: wide
     location: edric_study
@@ -687,6 +711,7 @@ panels:
     text:
       - {type: narration, text: "He didn't ask how I'd got out. He didn't ask anything.", at: [1.101, 0.09]}
       - {type: narration, text: "He never said the Duke's name in that house again, not once, not as long as I lived there.", at: [1.033, 0.703]}
+      - {type: narration, text: "My mother argued with him that night, behind their door. It was the only time I ever heard her do it."}
   - id: p55
     frame: full
     location: great_hall
@@ -745,6 +770,8 @@ panels:
     action: the elder sister asks, her eyes bright and hard
     lighting: candlelight
     text:
+      - {type: speech, speaker: maribel, text: "I lay on my side of the bed. All night. You knew I would."}
+      - {type: speech, speaker: offpanel, text: "I knew."}
       - {type: speech, speaker: maribel, text: "You said you'd do something.", at: [-0.111, 0.371], to: [0.493, 0.485]}
       - {type: speech, speaker: offpanel, text: "I did.", at: [-0.02, 0.932]}
   - id: p60
@@ -771,7 +798,7 @@ panels:
     action: in the dark the elder sister cries into her pillow without a sound, her shoulders shaking; the younger lies beside her and lets her
     lighting: night, faint moonlight, the candle out
     text:
-      - {type: narration, text: "She blew the candle out. In the dark she cried, the angry kind that doesn't make any noise,"}
+      - {type: narration, text: "She blew the candle out. In the dark she cried, hard and silent and furious,"}
       - {type: narration, text: "for a long time, and I lay beside her and let her."}
   - id: p62
     frame: wide
@@ -929,6 +956,7 @@ panels:
     style_ref: panels/08-p25.png
     text:
       - {type: narration, text: "It was the first week of spring. There wasn't going to be any frost. I didn't say so. Neither did he."}
+      - {type: narration, text: "The book was under Quill's floor, next to his own. There was nowhere safer than with a man whose whole trade was not being looked at. It stayed."}
 
   # ---- The ghost of the east road ----
   - id: p74

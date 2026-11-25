@@ -446,14 +446,14 @@ panels:
     gap: pause
     location: quarry_rim
     characters: [wren, quarry_drake]
-    pose: {wren: "driving in under the drake's jaw, the sword thrust into its chest behind the shoulder right up to the cross, his whole weight leaning on it, body one long diagonal from back foot to hilt", quarry_drake: "reared up over him, head thrown back, blind"}
+    pose: {wren: "driving in under the drake's jaw, the sword thrust into its chest behind the shoulder, his whole weight leaning on it, body one long diagonal from back foot to hilt", quarry_drake: "reared up over him, head thrown back, blind"}
     beat: impact
     react: [grit and grass torn up under his planted back foot, the old scales cracking round the sword]
     fx: [{power: wren, from: under the skin of his forearms, to: the hilt, flow: strike, shape: "ember lines bright under the skin of both arms, no light outside the body"}]
     camera: {at: [3, 41], look_at: [8, 44], lens: wide, height: low}
     positions: {wren: [6, 43], quarry_drake: [8, 44]}
     shot: worm's-eye shot from the ground under the rearing drake
-    action: the lad goes in under the rearing drake's jaw and drives the sword into its chest behind the shoulder right up to the cross, leaning his whole weight on it, the huge pale body towering over him against the sky
+    action: the lad goes in under the rearing drake's jaw and drives the sword into its chest behind the shoulder, leaning his whole weight on it, the huge pale body towering over him against the sky
     lighting: the sun behind the drake, the lad in its shadow, the ember lines in his arms
     props: [brenna_sword]
   - id: p36
@@ -910,6 +910,18 @@ panels:
     shot: medium shot of the groom and the cob
     action: by the hen-house the one-armed groom has become deeply interested in the cob's left forefoot, studying it closely
     lighting: bright spring sun
+  - id: p103
+    frame: inset
+    overlap: 0.15
+    location: fenn_farm
+    characters: [davy_fenn]
+    facing: {davy_fenn: back}
+    pose: {davy_fenn: 'at the woodpile with his back to the yard, a wooden yoke still over his shoulders, bent over the logs as if busy'}
+    shot: medium shot of a lanky farm boy at the woodpile, seen from behind
+    action: the farm boy has come out of the byre with a yoke over his shoulders, seen the lad, and found something that needs doing at the woodpile, with his back firmly to the yard
+    lighting: bright spring sun
+    text:
+      - {type: narration, text: "Davy had found something that needed doing at the woodpile, with his back to the yard."}
   # ── Behind the barn ─────────────────────────────────────────────────────────
   - id: p77
     frame: wide
@@ -1089,16 +1101,29 @@ panels:
     text:
       - {type: narration, text: "A thread. It led straight to our door."}
   # ── The lady cried ──────────────────────────────────────────────────────────
+  - id: p104
+    frame: full
+    scene_break: true
+    location: fenn_farm
+    characters: [rook, marta_fenn, wren]
+    props: [hen_eggs, captain_painted]
+    pose: {rook: 'holding up an egg in each hand to the widow, the wooden horse tucked under her arm', marta_fenn: 'taking the eggs from her, but looking over them at the lad, steady and unreadable', wren: 'standing by the brambles in the background, watching'}
+    blocking: the small girl on the left hands up two eggs; the widow in the middle takes them, her eyes over the eggs on the lad; the lad small by the brambles on the right
+    shot: medium-wide shot across the yard
+    action: the small girl gives the eggs to the widow; the widow takes them and looks over them at the lad for a long moment, the way a woman looks at something she decided about a while ago, then turns to carry them to the farmhouse door
+    lighting: bright spring sun
+    text:
+      - {type: narration, text: "Whatever she'd decided we were, she'd decided it a while since. It was none of her business while the quarters were paid."}
   - id: p93
     frame: full
     location: fenn_farm
     characters: [rook, wren]
-    pose: {rook: 'standing in front of the lad, an egg in each hand, the wooden horse tucked under her arm', wren: looking down at her}
+    pose: {rook: 'standing in front of the lad, empty-handed, the wooden horse tucked under her arm', wren: looking down at her}
     blocking: the small girl stands in front of the lad by the brambles, looking up; the lad on the right looks down at her
     shot: medium two-shot from the side
-    action: the small girl comes and stands in front of the lad with an egg in each hand and the wooden horse under her arm
+    action: the small girl, her hands empty now, comes and stands in front of the lad with the wooden horse under her arm
     lighting: bright spring sun
-    props: [hen_eggs, captain_painted]
+    props: [captain_painted]
     text:
       - {type: speech, speaker: rook, text: "The lady cried.", to: [0.276, 0.264], wrap: 0.227}
   - id: p94

@@ -1,11 +1,11 @@
 # Part 13: Ashfall (source/ch-13.md). The last ordinary day: the carved hare at Cobb's Ford ("It's a rabbit."
 # / "Hares are fast. Nothing catches them."), Rusk on the stone, "Well. It's a start."; he sings on the way
-# home, and she lets him; eleven days. The bell tower: the ridges come down ten days early and the fire
+# home, and she lets him; eleven days. The bell tower: the ridges come down eleven days early and the fire
 # comes west, toward Ashgrove; something huge crosses the stars; she rings the bell. The farms come up in
 # the dark; Edric on the steps in his shirt, his father's sword; the cellar door barred. The drake through
 # the hall windows; Rusk and Wren draw it off ("Wren. Come back.") and kill it in the forecourt, side by
 # side; Isolde's look and Rusk's nod; the bar goes across. The rider's news; "Go down to your mother. Go
-# on. I'll hold the gate." / "I will." The third lie; the salute half returned with a poker; she counts it
+# on. I'll hold the gate." / "I will." The only lie; the salute half returned with a poker; she counts it
 # and goes. Tack room, the bay, the road north against the carts in falling ash; the forced breakthrough in
 # the saddle: the light comes out of her hands. The Millbeck bridge in the last hour of dark; Dagny's
 # braids (she looks away); Gage with his back to the river; the old drake out of the Corran and the red
@@ -203,7 +203,7 @@ panels:
     lighting: night, the horizon blazing orange
     style_ref: panels/12-p77.png
     text:
-      - {type: narration, text: "Ten days early."}
+      - {type: narration, text: "Eleven days early."}
   - id: p16
     frame: inset
     location: belfry
@@ -820,7 +820,7 @@ panels:
     lighting: orange glow
     text:
       - {type: speech, speaker: wren, text: "I will."}
-      - {type: narration, text: "That was the third lie.", at: [1.093, 0.513]}
+      - {type: narration, text: "That was the only lie I ever told him.", at: [1.093, 0.513]}
   - id: p54
     frame: tall
     gap: pause
@@ -855,6 +855,8 @@ panels:
     action: in the middle of the forecourt, with the dead drake behind him and the fire in the east, the old knight gives the old salute, hilt to his lips, blade to
       his brow
     lighting: orange sky behind him, lantern light on his face
+    text:
+      - {type: narration, text: "He didn't look at me to see if it was true. He knew it wasn't."}
   - id: p55
     frame: inset
     location: manor_front

@@ -1,0 +1,602 @@
+[
+ {
+  "id": "p29",
+  "after": "p28",
+  "before": "p30",
+  "at": "2026-11-20 21:34:29",
+  "art": [
+   "07-p29.png"
+  ],
+  "lines": [
+   "  - id: p29",
+   "    frame: full",
+   "    scene_break: true",
+   "    location: tack_room",
+   "    characters: [rusk, wren]",
+   "    pose: {rusk: 'sitting on an upturned bucket mending a bridle with an awl and thread, not looking up', wren: standing in front of him}",
+   "    blocking: the old knight sits on an upturned bucket on the right with a bridle across his knees; the little girl stands on the left",
+   "    shot: medium shot in the cramped tack room",
+   "    action: the old knight sits on an upturned bucket mending a bridle across his knees, not looking up; the little girl stands in front of him",
+   "    lighting: dusty light from the small window",
+   "    text:",
+   "      - {type: narration, text: \"I told Master Rusk first. I needed to go east, for a few days, and I couldn't tell him why.\"}",
+   "      - {type: speech, speaker: rusk, text: \"Is it a drake?\"}",
+   "      - {type: speech, speaker: wren, text: \"No.\"}"
+  ],
+  "reason": "Instinct edition prose (2026-11-20): the ridge trip is cut"
+ },
+ {
+  "id": "p30",
+  "after": "p29",
+  "before": "p31",
+  "at": "2026-11-20 21:34:29",
+  "art": [
+   "07-p30.png"
+  ],
+  "lines": [
+   "  - id: p30",
+   "    frame: inset",
+   "    overlap: 0.15",
+   "    location: tack_room",
+   "    characters: [rusk]",
+   "    pose: {rusk: biting off a thread}",
+   "    shot: close shot of the old knight biting off his thread",
+   "    action: the old knight ties off a stitch and bites the thread, thinking",
+   "    lighting: dusty window light",
+   "    text:",
+   "      - {type: speech, speaker: rusk, text: \"Is it dangerous?\"}",
+   "      - {type: speech, speaker: offpanel, text: \"I don't know.\"}"
+  ],
+  "reason": "Instinct edition prose (2026-11-20): the ridge trip is cut"
+ },
+ {
+  "id": "p31",
+  "after": "p30",
+  "before": "p32",
+  "at": "2026-11-20 21:34:29",
+  "art": [
+   "07-p31.png"
+  ],
+  "lines": [
+   "  - id: p31",
+   "    frame: full",
+   "    location: tack_room",
+   "    characters: [rusk, wren]",
+   "    pose: {rusk: 'putting the bridle down, looking up at her at last', wren: 'standing, surprised'}",
+   "    blocking: the old knight on the right looking up; the little girl on the left",
+   "    shot: medium shot",
+   "    action: the old knight puts the bridle down and looks up at the little girl at last, gruff and resigned",
+   "    lighting: dusty window light",
+   "    text:",
+   "      - {type: speech, speaker: rusk, text: \"Lord Haskett at Rawley's been writing to your father for a month, asking to borrow his drake-hunter.\", at: [0.382, 0.502], to: [0.551, 0.374]}",
+   "      - {type: speech, speaker: rusk, text: \"There's one taking his cattle, out on the ridge road. Two days east.\", at: [0.655, 0.734], to: [0.661, 0.547]}",
+   "      - {type: speech, speaker: rusk, text: \"I suppose I could say yes.\", at: [0.307, 0.924]}"
+  ],
+  "reason": "Instinct edition prose (2026-11-20): the ridge trip is cut"
+ },
+ {
+  "id": "p34",
+  "after": "p33",
+  "before": "p35",
+  "at": "2026-11-20 21:34:29",
+  "art": [
+   "07-p34.png"
+  ],
+  "lines": [
+   "  - id: p34",
+   "    frame: wide",
+   "    location: country_road",
+   "    characters: [rusk, wren, rusk_horse]",
+   "    pose: {rusk: riding the grey horse, wren: 'riding behind him in boy''s clothes, holding on', rusk_horse: walking east down the road}",
+   "    shot: wide shot from behind the riders, heading away down an empty country road at dawn",
+   "    action: the old grey horse carries the old knight away down an empty country road at dawn, toward the low sun with a small figure in a stable boy's cap and coat riding behind him",
+   "    lighting: dawn, low gold light ahead of them",
+   "    text:",
+   "      - {type: narration, text: \"So I went east with Master Rusk, in a stable boy's breeches and coat, with my braid pinned up under a cap.\", at: [0.604, -0.081]}",
+   "      - {type: narration, text: \"Maribel told the house I'd taken to my bed with a summer fever, and that she'd nurse me herself.\", at: [0.644, 1.045]}"
+  ],
+  "reason": "Instinct edition prose (2026-11-20): the ridge trip is cut"
+ },
+ {
+  "id": "p35",
+  "after": "p34",
+  "before": "p36",
+  "at": "2026-11-20 21:34:29",
+  "art": [
+   "07-p35.png"
+  ],
+  "lines": [
+   "  - id: p35",
+   "    frame: tall",
+   "    scene_break: true",
+   "    tilt: -4",
+   "    location: eastern_ridge_road",
+   "    characters: [wren, ash_drake]",
+   "    pose: {wren: ducking low under the drake's lunge and driving the sword up into its throat, ash_drake: 'lunging down at her from a rock, jaws open'}",
+   "    blocking: the drake lunges from a rock above on the right; the little girl ducks under it on the left",
+   "    shot: low shot from the stony track",
+   "    foreground: the little girl's two fists and the sword thrusting upward",
+   "    beat: impact",
+   "    react: [loose stones and grit thrown out from under her boots, gorse flattened round them]",
+   "    fx: [{power: wren, from: her chest, to: the blade, flow: strike, shape: ember lines up her arms and a thin bright line of ember along the edge of the blade}]",
+   "    action: the drake lunges down off a rock with its jaws open; the little girl, in boy's clothes, ducks under it and drives the short sword straight up into its glowing throat; grit sprays from under her boots",
+   "    lighting: night, moonlight and the flare of the drake's throat",
+   "    text:",
+   "      - {type: narration, text: \"There was a drake on the ridge road. I killed it the first night.\"}"
+  ],
+  "reason": "Instinct edition prose (2026-11-20): the ridge trip is cut"
+ },
+ {
+  "id": "p36",
+  "after": "p35",
+  "before": "p37",
+  "at": "2026-11-20 21:34:29",
+  "art": [
+   "07-p36.png"
+  ],
+  "lines": [
+   "  - id: p36",
+   "    frame: inset",
+   "    overlap: 0.15",
+   "    location: eastern_ridge_road",
+   "    characters: [wren]",
+   "    props: [drake_heart]",
+   "    shot: close shot of the heart in the little girl's hands",
+   "    action: a drake's heart in the little girl's hands, its glow faint, only warming her fingers",
+   "    lighting: night, a faint orange glow",
+   "    text:",
+   "      - {type: narration, text: \"I took its heart, and it warmed my hands, and that was all.\"}"
+  ],
+  "reason": "Instinct edition prose (2026-11-20): the ridge trip is cut"
+ },
+ {
+  "id": "p37",
+  "after": "p36",
+  "before": "p38",
+  "at": "2026-11-20 21:34:29",
+  "art": [
+   "07-p37.png"
+  ],
+  "lines": [
+   "  - id: p37",
+   "    frame: bleed",
+   "    scene_break: true",
+   "    location: lantern_hill",
+   "    characters: [rusk, wren, rusk_horse]",
+   "    pose: {rusk: riding up onto the shelf, wren: 'riding behind him, staring', rusk_horse: walking}",
+   "    extras: goats on the hillside above",
+   "    shot: wide shot of the village from the end of the track, the riders small in the foreground on the left",
+   "    action: the riders come up onto the grassy shelf where the village stands, alive, low turf-roofed stone houses with smoke rising from the chimneys and faded red and white paper lanterns over every door; goats on the hillside above; a stream running past in its stone channel",
+   "    lighting: bright mountain daylight",
+   "    text:",
+   "      - {type: narration, text: \"Then we rode on to Lantern Hill.\"}",
+   "      - {type: narration, text: \"It was there. I'd only ever seen it burned.\"}"
+  ],
+  "reason": "Instinct edition prose (2026-11-20): the ridge trip is cut"
+ },
+ {
+  "id": "p39",
+  "after": "p38",
+  "before": "p40",
+  "at": "2026-11-20 21:34:29",
+  "art": [
+   "07-p39.png"
+  ],
+  "lines": [
+   "  - id: p39",
+   "    frame: full",
+   "    location: lantern_hill",
+   "    characters: [wren, headwoman]",
+   "    pose: {wren: 'standing in front of the headwoman, cap in hand', headwoman: 'listening, arms folded'}",
+   "    blocking: the little girl in boy's clothes on the left, cap in her hands; the headwoman on the right",
+   "    shot: medium shot",
+   "    action: the little girl in her boy's clothes speaks to the headwoman, cap in her hands; the headwoman listens with her arms folded",
+   "    lighting: daylight",
+   "    text:",
+   "      - {type: speech, speaker: wren, text: \"My mistress at Ashgrove wants a wet nurse. She's asking after women who've had babies this year.\", at: [0.343, 0.054], to: [0.293, 0.225]}",
+   "      - {type: narration, text: \"It was a bad lie, and I knew it as I told it.\", at: [0.564, 0.344]}"
+  ],
+  "reason": "Instinct edition prose (2026-11-20): the ridge trip is cut"
+ },
+ {
+  "id": "p40",
+  "after": "p39",
+  "before": "p41",
+  "at": "2026-11-20 21:34:29",
+  "art": [
+   "07-p40.png"
+  ],
+  "lines": [
+   "  - id: p40",
+   "    frame: tall",
+   "    location: borderfolk_house",
+   "    characters: [borderfolk_mother, wren]",
+   "    pose: {borderfolk_mother: lifting a baby out of a basket, wren: leaning in to look}",
+   "    extras: a plump baby girl with a fuzz of black hair in her mother's arms",
+   "    shot: medium shot by the hearth",
+   "    action: a young borderfolk mother lifts her sleepy baby girl out of a basket by the fire; the little girl leans in close to look",
+   "    lighting: warm firelight inside the house",
+   "    text:",
+   "      - {type: narration, text: \"There'd been three babies born at Lantern Hill since the winter. Two boys and a girl.\"}"
+  ],
+  "reason": "Instinct edition prose (2026-11-20): the ridge trip is cut"
+ },
+ {
+  "id": "p42",
+  "after": "p41",
+  "before": "p43",
+  "at": "2026-11-20 21:34:29",
+  "art": [
+   "07-p42.png"
+  ],
+  "lines": [
+   "  - id: p42",
+   "    frame: full",
+   "    location: lantern_hill",
+   "    characters: [wren, headwoman]",
+   "    pose: {wren: 'looking up at the headwoman, urgent', headwoman: 'face closing, chin lifting'}",
+   "    blocking: the little girl on the left; the headwoman on the right",
+   "    shot: medium close shot",
+   "    action: outside again, the little girl asks again, too eagerly; the headwoman's face closes like a door",
+   "    lighting: daylight",
+   "    text:",
+   "      - {type: speech, speaker: wren, text: \"There's no other girl? Born this year? With pale eyes?\", at: [0.33, 0.603], to: [0.357, 0.494]}",
+   "      - {type: speech, speaker: headwoman, text: \"There are no babies like that here.\", at: [0.695, 0.771], to: [0.697, 0.654]}"
+  ],
+  "reason": "Instinct edition prose (2026-11-20): the ridge trip is cut"
+ },
+ {
+  "id": "p43",
+  "after": "p42",
+  "before": "p44",
+  "at": "2026-11-20 21:34:29",
+  "art": [
+   "07-p43.png"
+  ],
+  "lines": [
+   "  - id: p43",
+   "    frame: full",
+   "    location: lantern_hill",
+   "    characters: [hen_woman, rusk, wren, rusk_horse]",
+   "    pose: {hen_woman: holding out a tin cup of water, rusk: standing by the well holding the horse, wren: taking the cup, rusk_horse: drinking from a bucket}",
+   "    extras: a few brown hens pecking round her feet",
+   "    blocking: the woman on the left by the well, handing over the cup; the little girl in the middle taking it; the old knight on the right with the horse drinking",
+   "    shot: medium-wide shot at the well by the last house",
+   "    action: at the last house a broad, sun-browned older woman with grain scattered round her feet hands a cup of water to the little girl; the old knight's horse drinks from the bucket at the well",
+   "    lighting: warm afternoon light",
+   "    text:",
+   "      - {type: narration, text: \"At the last house, a woman was scattering grain for her hens. She gave us water without being asked.\"}",
+   "      - {type: speech, speaker: rusk, text: \"You've no little ones yourself?\", to: [0.62, 0.12], at: [0.598, 0.665]}"
+  ],
+  "reason": "Instinct edition prose (2026-11-20): the ridge trip is cut"
+ },
+ {
+  "id": "p45",
+  "after": "p44",
+  "before": "p46",
+  "at": "2026-11-20 21:34:29",
+  "art": [
+   "07-p45.png"
+  ],
+  "lines": [
+   "  - id: p45",
+   "    frame: inset",
+   "    overlap: 0.15",
+   "    location: lantern_hill",
+   "    characters: [wren]",
+   "    shot: close shot of the little girl looking back over her shoulder at the village",
+   "    action: the little girl looks back over her shoulder at the headwoman's house, frowning, thinking hard",
+   "    lighting: afternoon light",
+   "    text:",
+   "      - {type: narration, text: \"I didn't think anything of it. I was thinking about the headwoman's face.\"}"
+  ],
+  "reason": "Instinct edition prose (2026-11-20): the ridge trip is cut"
+ },
+ {
+  "id": "p46",
+  "after": "p45",
+  "before": "p47",
+  "at": "2026-11-20 21:34:29",
+  "art": [
+   "07-p46.png"
+  ],
+  "lines": [
+   "  - id: p46",
+   "    frame: wide",
+   "    scene_break: true",
+   "    location: eastern_ridge_road",
+   "    characters: [rusk, wren, rusk_horse]",
+   "    pose: {rusk: 'riding, looking straight ahead, grim', wren: riding behind him, rusk_horse: walking down the track}",
+   "    shot: wide side-on shot along the ridge track",
+   "    action: the old knight and the little girl ride down the stony ridge track on the grey, the village small behind them on its shelf",
+   "    lighting: late afternoon",
+   "    text:",
+   "      - {type: speech, speaker: rusk, text: \"She thought we were Church. Didn't you see it? The minute you said 'pale eyes'.\", at: [0.549, -0.38], to: [0.522, 0.014]}",
+   "    focus: [0.5, 0]"
+  ],
+  "reason": "Instinct edition prose (2026-11-20): the ridge trip is cut"
+ },
+ {
+  "id": "p47",
+  "after": "p46",
+  "before": "p48",
+  "at": "2026-11-20 21:34:29",
+  "art": [
+   "07-p47.png"
+  ],
+  "lines": [
+   "  - id: p47",
+   "    frame: full",
+   "    location: eastern_ridge_road",
+   "    characters: [rusk]",
+   "    pose: {rusk: 'riding, eyes on the track ahead'}",
+   "    shot: medium close shot of the old knight riding",
+   "    action: the old knight rides with his eyes on the track ahead, his face heavy with something old",
+   "    lighting: late afternoon",
+   "    text:",
+   "      - {type: speech, speaker: rusk, text: \"The Church sends men out to the border villages, every few years. Looking for children that are... touched. The ones with the eyes.\", at: [0.683, 0.429], to: [0.586, 0.248]}",
+   "      - {type: speech, speaker: rusk, text: \"They take them away to be raised in the Light.\", at: [0.341, 0.719], to: [0.375, 0.608]}"
+  ],
+  "reason": "Instinct edition prose (2026-11-20): the ridge trip is cut"
+ },
+ {
+  "id": "p48",
+  "after": "p47",
+  "before": "p49",
+  "at": "2026-11-20 21:34:29",
+  "art": [
+   "07-p48.png"
+  ],
+  "lines": [
+   "  - id: p48",
+   "    frame: full",
+   "    location: eastern_ridge_road",
+   "    characters: [rusk, wren]",
+   "    pose: {rusk: 'riding, glancing back over his shoulder at her', wren: 'riding behind him, staring at nothing'}",
+   "    shot: close shot of the two of them on the horse",
+   "    action: the old knight glances back over his shoulder; behind him the little girl stares at nothing, very pale",
+   "    lighting: late afternoon",
+   "    text:",
+   "      - {type: speech, speaker: rusk, text: \"I was a knight thirty years, my lady. I never once saw one of those children again.\", to: [0.68, 0.15], at: [0.684, 0.461]}",
+   "      - {type: speech, speaker: rusk, text: \"So if there was a child like that, in a place like that, the last thing anybody would do is show it to a stranger.\", to: [0.683, 0.208], at: [0.531, 0.972]}"
+  ],
+  "reason": "Instinct edition prose (2026-11-20): the ridge trip is cut"
+ },
+ {
+  "id": "p49",
+  "after": "p48",
+  "before": "p50",
+  "at": "2026-11-20 21:34:29",
+  "art": [
+   "07-p49.png"
+  ],
+  "lines": [
+   "  - id: p49",
+   "    frame: wide",
+   "    scene_break: true",
+   "    location: ridge_village",
+   "    characters: [rusk, wren]",
+   "    pose: {rusk: standing back with the horse, wren: 'standing at a doorway, cap in hand'}",
+   "    extras: a borderfolk woman closing her door in the little girl's face",
+   "    shot: wide shot of the hamlet on the slope",
+   "    action: in a tiny hamlet on a slope the little girl stands at a doorway with her cap in her hand while the woman inside shuts the door on her; the old knight waits back on the path with the horse",
+   "    lighting: grey overcast daylight",
+   "    text:",
+   "      - {type: narration, text: \"We rode the ridge for two more days. I told him the drake had a mate. It was the first lie I'd ever told him.\"}",
+   "      - {type: narration, text: \"He knew it, and said 'Right', and rode where I pointed.\", at: [0.408, 0.524], wrap: 0.359}",
+   "      - {type: narration, text: \"Five villages. Everywhere, doors that closed when I said the wrong word.\", at: [0.697, 1.02]}"
+  ],
+  "reason": "Instinct edition prose (2026-11-20): the ridge trip is cut"
+ },
+ {
+  "id": "p50",
+  "after": "p49",
+  "before": "p51",
+  "at": "2026-11-20 21:34:29",
+  "art": [
+   "07-p50.png"
+  ],
+  "lines": [
+   "  - id: p50",
+   "    frame: tall",
+   "    location: village_loft",
+   "    characters: [wren]",
+   "    pose: {wren: 'climbing up through the hole in the loft floor at the top of the ladder, staring'}",
+   "    extras: a small wooden cradle in the straw under the eaves",
+   "    shot: medium shot from inside the dim loft as the little girl's head and shoulders come up through the floor",
+   "    action: the little girl climbs up through the square hole in the floor of a dim hayloft and stops dead, staring at a small wooden cradle in the straw under the eaves",
+   "    lighting: dim, thin light through gaps in the eaves",
+   "    text:",
+   "      - {type: narration, text: \"In the fourth village, I heard a baby crying in a loft, above a house where the woman swore there was no baby.\"}"
+  ],
+  "reason": "Instinct edition prose (2026-11-20): the ridge trip is cut"
+ },
+ {
+  "id": "p52",
+  "after": "p51",
+  "before": "p53",
+  "at": "2026-11-20 21:34:29",
+  "art": [
+   "07-p52.png"
+  ],
+  "lines": [
+   "  - id: p52",
+   "    frame: full",
+   "    location: village_loft",
+   "    characters: [wren, loft_mother]",
+   "    pose: {wren: backing away from the cradle with both hands raised, loft_mother: 'coming up the ladder behind her with a hay-fork, white-faced'}",
+   "    extras: the cradle in the straw between them",
+   "    blocking: the little girl on the left backing away from the cradle with her hands up; the woman on the right, up through the hole in the floor, holding a hay-fork",
+   "    shot: medium shot in the loft",
+   "    action: the little girl backs away from the cradle with both hands raised; a borderfolk woman has come up the ladder behind her, white with fear, holding a hay-fork",
+   "    lighting: dim loft light",
+   "    text:",
+   "      - {type: narration, text: \"Then I saw it was a boy. A year old, at least. Not her.\"}"
+  ],
+  "reason": "Instinct edition prose (2026-11-20): the ridge trip is cut"
+ },
+ {
+  "id": "p53",
+  "after": "p52",
+  "before": "p54",
+  "at": "2026-11-20 21:34:29",
+  "art": [
+   "07-p53.png"
+  ],
+  "lines": [
+   "  - id: p53",
+   "    frame: full",
+   "    location: eastern_ridge_road",
+   "    characters: [wren]",
+   "    pose: {wren: 'lying on her back in the bracken, one hand flat on her chest, eyes open'}",
+   "    shot: high shot looking down on the little girl lying in the bracken at night",
+   "    fx: [{power: wren, from: under her hand on her chest, flow: hold, shape: the faintest ember glow showing between her fingers}]",
+   "    action: the little girl lies awake on her back in the bracken under the stars with one hand flat on her chest, the faintest ember glow between her fingers, reaching out for something",
+   "    lighting: night, starlight",
+   "    text:",
+   "      - {type: narration, text: \"I lay awake every night with my hand on my chest and reached out for anything that felt the way Rook had felt to me.\"}",
+   "      - {type: narration, text: \"There was nothing. Or there was something, and it was too small. A spark in a cradle somewhere, among a hundred hearth-fires.\"}",
+   "      - {type: narration, text: \"I didn't know which. I still don't.\"}"
+  ],
+  "reason": "Instinct edition prose (2026-11-20): the ridge trip is cut"
+ },
+ {
+  "id": "p54",
+  "after": "p53",
+  "before": "p55",
+  "at": "2026-11-20 21:34:29",
+  "art": [
+   "07-p54.png"
+  ],
+  "lines": [
+   "  - id: p54",
+   "    frame: bleed",
+   "    scene_break: true",
+   "    location: ridge_overlook",
+   "    characters: [rusk, wren, rusk_horse]",
+   "    facing: {rusk: back, wren: back}",
+   "    pose: {rusk: 'sitting on the grey horse, seen from behind', wren: 'sitting behind him, seen from behind', rusk_horse: standing still on the crest}",
+   "    shot: very wide shot from behind the riders, small at the bottom of the frame, looking out east over the borderland",
+   "    action: the old knight and the little girl sit on the grey horse at the top of the ridge, small and seen from behind; below them ridge after ridge fades into blue haze, with dozens of thin threads of grey smoke rising from tiny villages, and on the far horizon the long black line of the Cinderlands glows dull orange",
+   "    lighting: dusk, blue haze and a faint orange glow on the horizon",
+   "    text:",
+   "      - {type: narration, text: \"On the last evening, we stopped at the top of the ridge.\"}",
+   "      - {type: narration, text: \"Dozens of villages. More than I'd counted. More than I could have searched in a year.\"}"
+  ],
+  "reason": "Instinct edition prose (2026-11-20): the ridge trip is cut"
+ },
+ {
+  "id": "p55",
+  "after": "p54",
+  "before": "p56",
+  "at": "2026-11-20 21:34:29",
+  "art": [
+   "07-p55.png"
+  ],
+  "lines": [
+   "  - id: p55",
+   "    frame: full",
+   "    location: ridge_overlook",
+   "    characters: [rusk, wren]",
+   "    pose: {rusk: 'sitting the horse, looking out, not at her', wren: 'sitting behind him, looking out'}",
+   "    shot: close shot of the two of them in profile on the horse",
+   "    action: the old knight and the little girl sit the horse in profile against the dusk sky, both looking out east; he does not turn his head",
+   "    lighting: dusk",
+   "    text:",
+   "      - {type: speech, speaker: rusk, text: \"Who is she?\", to: [0.6, 0.1]}",
+   "      - {type: speech, speaker: wren, text: \"Somebody I owe.\", to: [0.244, 0.266], at: [0.277, 0.423]}"
+  ],
+  "reason": "Instinct edition prose (2026-11-20): the ridge trip is cut"
+ },
+ {
+  "id": "p56",
+  "after": "p55",
+  "before": "p57",
+  "at": "2026-11-20 21:34:29",
+  "art": [
+   "07-p56.png"
+  ],
+  "lines": [
+   "  - id: p56",
+   "    frame: full",
+   "    location: ridge_overlook",
+   "    characters: [wren]",
+   "    pose: {wren: 'looking out over the valleys, cap in her hands'}",
+   "    shot: close shot of the little girl's face in profile",
+   "    action: the little girl's face in profile in the dusk, looking out, very still, the far orange glow in her eyes",
+   "    lighting: dusk",
+   "    text:",
+   "      - {type: narration, text: \"I'd found her once by accident, because everything else had burned.\"}",
+   "      - {type: narration, text: \"If I did everything right this time, nothing would burn. There'd be no ash for her to stand in.\"}"
+  ],
+  "reason": "Instinct edition prose (2026-11-20): the ridge trip is cut"
+ },
+ {
+  "id": "p57",
+  "after": "p56",
+  "before": "p58",
+  "at": "2026-11-20 21:34:29",
+  "art": [
+   "07-p57.png"
+  ],
+  "lines": [
+   "  - id: p57",
+   "    frame: inset",
+   "    overlap: 0.15",
+   "    gap: pause",
+   "    location: ridge_overlook",
+   "    characters: [wren]",
+   "    shot: extreme close-up of the little girl's eyes",
+   "    action: the little girl's eyes, wet, catching the last light",
+   "    lighting: last dusk light",
+   "    text:",
+   "      - {type: narration, text: \"And it meant I'd never find her at all.\"}"
+  ],
+  "reason": "Instinct edition prose (2026-11-20): the ridge trip is cut"
+ },
+ {
+  "id": "p59",
+  "after": "p58",
+  "before": "p60",
+  "at": "2026-11-20 21:34:29",
+  "art": [
+   "07-p59.png"
+  ],
+  "lines": [
+   "  - id: p59",
+   "    frame: full",
+   "    location: ridge_overlook",
+   "    characters: [rusk, wren, rusk_horse]",
+   "    pose: {rusk: 'turning the horse''s head toward home, looking back at her gently', wren: 'sitting behind him, head bowed', rusk_horse: turning}",
+   "    shot: medium shot",
+   "    action: the old knight turns the grey horse's head for home and looks back gently at the little girl behind him; she bows her head",
+   "    lighting: dusk turning to night",
+   "    text:",
+   "      - {type: speech, speaker: rusk, text: \"Come on, my lady. It's a long way home.\", to: [0.577, 0.064], at: [0.67, -0.031]}"
+  ],
+  "reason": "Instinct edition prose (2026-11-20): the ridge trip is cut"
+ },
+ {
+  "id": "p60",
+  "after": "p59",
+  "before": "p61",
+  "at": "2026-11-20 21:34:29",
+  "art": [
+   "07-p60.png"
+  ],
+  "lines": [
+   "  - id: p60",
+   "    frame: wide",
+   "    gap: pause",
+   "    location: eastern_ridge_road",
+   "    characters: [rusk, wren, rusk_horse]",
+   "    pose: {rusk: riding, wren: riding behind him, rusk_horse: walking west}",
+   "    shot: very wide shot, the riders tiny on the dark ridge track",
+   "    action: the grey horse carries its two riders away west along the dark ridge track, tiny under a huge sky full of stars, the lantern-lit ridges behind them",
+   "    lighting: night, starlight",
+   "    text:",
+   "      - {type: narration, text: \"I went home. I didn't find her.\"}"
+  ],
+  "reason": "Instinct edition prose (2026-11-20): the ridge trip is cut"
+ }
+]

@@ -31,7 +31,7 @@ panels:
     action: a mother braids her fourteen-year-old daughter's long dark hair in the nursery, the girl sitting very still on a low stool by the window
     lighting: warm summer morning light through the window
     text:
-      - {type: narration, text: "There was grey in my mother's hair the summer I turned fourteen."}
+      - {type: narration, text: "There was grey in my mother's hair the summer I was fourteen."}
       - {type: narration, text: "I noticed it the way I noticed everything about her:", at: [0.706, 0.218]}
       - {type: narration, text: "from the stool by the nursery window, with my back to her and her cold fingers in my braid.", at: [0.316, 0.344]}
   - id: p02
@@ -190,7 +190,7 @@ panels:
     text:
       - {type: narration, text: "The forms are for anyone. Twelve movements, the Sunwise Twelve, as old as the Church, performed alone in front of three judges,", at: [0.339, 0.036]}
       - {type: narration, text: "and at the end of them a strip of white silk, to be cut clean in a single stroke."}
-      - {type: narration, text: "An unedged blade drags silk. Only a blade with mana on it cuts it clean.", at: [0.713, 0.904]}
+      - {type: narration, text: "An unedged blade drags silk. Everyone had watched it happen on that frame, year after year.", at: [0.713, 0.904]}
       - {type: narration, text: "A lady may show a blade, the saying goes. She may never cross one.", at: [0.714, 1.043]}
 
   # ---- The stable yard (dawn) ----
@@ -420,13 +420,12 @@ panels:
     pose: {wren: 'holding her sword up before her face, studying its edge'}
     fx: [{power: wren, from: the hilt below the frame, to: the blade, flow: hold, shape: 'the faintest hair-thin line of pale light along the edge of the blade, almost colourless, with a single tiny orange spark at its tip'}]
     shot: close-up of her face and the upright blade; her hands and the sword's hilt are below the bottom edge of the frame, out of shot
-    action: the girl studies the edge of her sword held upright before her eyes, only the blade in view; a hair-thin line of pale light runs along its edge, barely there
+    action: the girl studies the edge of her sword held upright before her eyes, only the blade in view; plain bright steel, no light on it at all
     lighting: soft morning light
     text:
       - {type: narration, text: "And the silk. I'd have to cut the silk."}
       - {type: narration, text: "A girl who drags it gets laughed off the sand, and my mother had paid two silver for something better than laughter.", at: [0.658, 0.863]}
-      - {type: speech, speaker: offpanel, text: "A thin edge. The thinnest you can hold. A knight's edge, my lady, not...", at: [0.279, 1.055]}
-      - {type: narration, text: "He didn't say what. He never did."}
+      - {type: speech, speaker: offpanel, text: "No edge. Not a whisper of one. You won't need it for silk, my lady, and the stone can't mark what it doesn't hear.", at: [0.279, 1.055]}
   - id: p32
     frame: inset
     overlap: 0.15
@@ -484,8 +483,6 @@ panels:
     shot: extreme close-up of her eyes
     action: close on the girl's steady grey-green eyes
     lighting: morning light
-    text:
-      - {type: narration, text: "I'd told him one lie before, on the ridge road, the year I looked for Rook. This was the second."}
 
   # ---- The Trials: the bouts ----
   - id: p37
@@ -711,7 +708,6 @@ panels:
     style_ref: panels/08-p25.png
     text:
       - {type: narration, text: "It was past noon. The sun stood straight overhead, white and hard, and the sand threw it back up into your eyes.", at: [0.317, 0.007]}
-      - {type: narration, text: "You couldn't have seen the colour of anything in that light. I'd thought about that for four days.", at: [0.649, 1.04]}
   - id: p54
     frame: tall
     location: tiltyard
@@ -730,11 +726,12 @@ panels:
     props: [trials_sword]
     pose: {wren: 'making a careful, slightly stiff cut, her feet a little awkward'}
     shot: medium-wide shot
-    action: the girl begins the movements, careful and a little stiff, a pretty, ordinary girl's Twelve
+    action: the girl stands ready on the white sand at the start of the movements, sword at the guard, the rehearsed clumsiness already gone out of her stance
     lighting: harsh noon light
     text:
       - {type: narration, text: "I'd like to tell you I meant to do it. I'm not sure I did.", at: [0.711, 0.009]}
-      - {type: narration, text: "I'd meant to do it badly, and I'd rehearsed doing it badly, and somewhere around the fourth movement I stopped.", at: [0.404, 1.018], wrap: 0.772}
+      - {type: narration, text: "I'd meant to do it badly, and I'd rehearsed doing it badly: a stumble in the turn, a guard left open, the middle of the list.", at: [0.404, 1.018], wrap: 0.772}
+    focus: [0.5, 0]
   # p56: MEMORY, made locally once 09-p24 is approved: memory_panel.py comic/panels/09-p24.png comic/panels/09-p56.png
   # p56: MEMORY, made locally: memory_panel.py comic/panels/09-p24.png comic/panels/09-p56.png
   - id: p56
@@ -746,7 +743,7 @@ panels:
     action: the old knight kneeling in the straw in his curtsy, faded like a memory
     lighting: faded memory tones
     text:
-      - {type: narration, text: "It wasn't pride. I think it was the stable yard."}
+      - {type: narration, text: "Then the first movement came, and it wasn't pride. It was the stable yard."}
       - {type: narration, text: "I thought about Master Rusk on one knee in the straw, waiting for somebody to bid him rise,"}
   - id: p57
     frame: inset
@@ -816,12 +813,12 @@ panels:
     extras: a girl's hand on the hilt, out of focus
     fx: [{power: wren, from: the hilt, to: the blade, flow: hold, shape: a hair-thin line of pale light along the edge of the blade, so faint it has no colour at all in the glare: null}]
     shot: extreme close-up along the steel of the blade
-    action: along the steel, in the white glare, a line of light so faint it has no colour
+    action: the girl's plain steel blade sweeps into the final stroke in the white noon glare, no light on it at all, only the clean line of the wrist and the edge going to the silk
     lighting: white noon glare
     style_ref: panels/08-p25.png
     text:
-      - {type: narration, text: "I let the edge come. The thinnest I could hold, down my arm and into the steel and not a hair further."}
-      - {type: narration, text: "For one instant, in the full white noon, a line along the steel too faint to have a colour, and I cut.", at: [0.019, 0.979]}
+      - {type: narration, text: "There was no edge to call, and I didn't call one. A cut like that isn't power.", at: [0.594, 0.068]}
+      - {type: narration, text: "It's the wrist and the line and seven years of mornings, and the steel going exactly where the silk is weakest. I cut.", at: [0.019, 0.979]}
   - id: p63
     frame: wide
     location: tiltyard
@@ -852,12 +849,12 @@ panels:
     characters: []
     props: [stone_stand]
     shot: close-up of the stone on its stand on the judges' table
-    action: the crystal egg on its gilded stand gives one thin flicker of grey light from within
+    action: the crystal egg on its gilded stand sits dark and clear, no light in it at all
     lighting: shade under the awning, one faint grey glimmer in the stone
     style_ref: panels/08-p25.png
     text:
-      - {type: narration, text: "At the end of the table, the stone on its gilded stand flickered once."}
-      - {type: narration, text: "A thin grey light, like a candle at the far end of a hall. Then nothing.", at: [0.522, 0.991]}
+      - {type: narration, text: "At the end of the table, the stone on its gilded stand stayed dark."}
+      - {type: narration, text: "There had been nothing for it to hear.", at: [0.522, 0.991]}
   - id: p66
     frame: full
     location: tiltyard
@@ -894,19 +891,20 @@ panels:
     lighting: shade under the awning
     text:
       - {type: narration, text: "They gave Piers Avery twenty-seven marks of thirty."}
-      - {type: narration, text: "They gave me twenty-eight.", at: [0.48, 0.976]}
+      - {type: narration, text: "They gave me twenty-nine.", at: [0.48, 0.976]}
   - id: p69
     frame: full
     location: tiltyard
-    characters: [halden]
-    pose: {halden: 'leaning back in his chair with his arms folded, smiling, delighted'}
+    characters: [acolyte]
+    props: [stone_stand]
+    pose: {acolyte: 'seated at the judges'' table, writing slowly with a pen on a mark sheet, smiling his fixed polite smile'}
     shot: medium shot
-    action: the young knight leans back in his chair, arms folded, smiling, to see what will happen next
+    action: the shaved-headed Church examiner writes his mark last, slowly, the dark crystal egg on its gilded stand beside him, his polite smile fixed
     lighting: shade under the awning
     text:
-      - {type: narration, text: "Holm had marked me higher than Avery for the form. The examiner had marked me lower, for the stone."}
-      - {type: narration, text: "The youngest knight of the King's household had cast the last mark,"}
-      - {type: narration, text: "and he'd given it to me, smiling, and leaned back in his chair to watch what happened next."}
+      - {type: narration, text: "Holm had written his mark before the silk finished falling."}
+      - {type: narration, text: "The examiner wrote his last, and slowly, with the dark stone beside him telling him nothing."}
+      - {type: narration, text: "One mark off a perfect score was all he could find to take."}
   - id: p70
     frame: wide
     location: tiltyard
@@ -995,8 +993,9 @@ panels:
     action: the old knight and the girl stand side by side, both looking straight ahead, talking without looking at each other
     lighting: afternoon sun
     text:
-      - {type: whisper, speaker: rusk, text: "Too much, my lady.", at: [0.707, 0.01], to: [0.376, 0.191]}
-      - {type: speech, speaker: wren, text: "It was the sun.", at: [1.051, 0.786], to: [0.839, 0.44]}
+      - {type: whisper, speaker: rusk, text: "Middle of the list, my lady.", at: [0.707, 0.01], to: [0.376, 0.191]}
+      - {type: speech, speaker: wren, text: "That was the plan.", at: [1.051, 0.786], to: [0.839, 0.44]}
+      - {type: whisper, speaker: rusk, text: "I saw."}
 
   # ---- The re-test ----
   - id: p77
@@ -1298,6 +1297,7 @@ panels:
     text:
       - {type: narration, text: "They had been in the stands. I'd seen them:", at: [0.234, 0.059]}
       - {type: narration, text: "a row of children in clean grey smocks, high up at the back where the seats were cheapest.", at: [0.678, 0.354]}
+      - {type: narration, text: "The Duke had gone up to them before the forms began, and patted their heads, one after another, and the stands had loved him for it."}
       - {type: narration, text: "I'd looked along the row for pale eyes before I went out on the sand, out of habit. I hadn't seen any.", wrap: 0.767}
   - id: p101
     frame: half
@@ -1338,7 +1338,31 @@ panels:
     lighting: night, orange torchlight glinting on gold
     text:
       - {type: narration, text: "He looked at it in my palm the way he'd looked at the silk."}
-      - {type: speech, speaker: offpanel, text: "It's yours, my lady."}
+  - id: p129
+    frame: full
+    location: palace_courtyard
+    characters: [rusk, wren]
+    props: [champion_sunburst]
+    pose: {rusk: 'looking at the girl, not at the sunburst, his face grave', wren: 'still holding out her open palm with the sunburst in it, meeting his eyes'}
+    blocking: the old knight on the right, looking at the girl; the girl on the left, her palm still held out between them
+    shot: medium two-shot by torchlight
+    action: the old knight lifts his eyes from the sunburst to the girl and speaks quietly about the stone; she answers him plainly
+    lighting: night, orange torchlight
+    text:
+      - {type: speech, speaker: rusk, text: "The stone. The Church's man put it in your hands, and it said nothing."}
+      - {type: speech, speaker: wren, text: "It says nothing about me, Master Rusk. It never has."}
+  - id: p130
+    frame: inset
+    location: palace_courtyard
+    characters: [rusk]
+    props: [champion_sunburst]
+    pose: {rusk: 'turning the little gold sunburst a little in his fingers, frowning at it'}
+    shot: close-up of the old knight's face over the sunburst
+    action: the old knight takes the sunburst and turns it a little in his fingers, frowning, then holds it back out to her
+    lighting: night, orange torchlight glinting on gold
+    text:
+      - {type: speech, speaker: rusk, text: "Aye. That's the part I don't care for. Everything says something."}
+      - {type: speech, speaker: rusk, text: "It's yours, my lady."}
   - id: p104
     frame: half
     location: palace_courtyard
@@ -1555,7 +1579,7 @@ panels:
     text:
       - {type: narration, text: "I sat very still and waited. In the glass, there was the grey at her temple, and her face, and nothing on it at all."}
       - {type: narration, text: "Then she went on, and finished, and tied it off with the black ribbon,", at: [1.117, 0.368], wrap: 0.416}
-      - {type: narration, text: "and pulled hard enough to make my eyes water, the way she always did.", at: [-0.023, 1.065]}
+      - {type: narration, text: "and pulled hard at the end of it, the way she always did.", at: [-0.023, 1.065]}
 
   # ---- Night ----
   - id: p121
@@ -1583,7 +1607,6 @@ panels:
     text:
       - {type: speech, speaker: maribel, text: "Don't."}
       - {type: speech, speaker: maribel, text: "Not you as well."}
-      - {type: narration, text: "I found her hand under the quilt. She held on, hard."}
   - id: p123
     frame: half
     location: river_bedroom
@@ -1618,7 +1641,7 @@ panels:
     style_ref: panels/08-p90.png
     text:
       - {type: narration, text: "He hadn't done anything yet."}
-      - {type: narration, text: "He was twenty, and charming, and he'd given a Ninth Grade girl the last mark because it made a better story."}
+      - {type: narration, text: "He was twenty, and charming, and he'd liked a Ninth Grade girl winning because it made a better story."}
     zoom: 1.8
     focus: [0.4, 0]
   # p126: MEMORY, made locally: memory_panel.py comic/panels/02-p16.png comic/panels/09-p126.png
@@ -1631,7 +1654,7 @@ panels:
     action: Halden kneels offering the golden cup to Cassian, faded like a memory
     lighting: faded memory tones
     text:
-      - {type: narration, text: "In fifteen years he'd pour a cup of wine for the man who'd saved the kingdom,", at: [0.003, 0.004]}
+      - {type: narration, text: "In thirteen years he'd pour a cup of wine for the man who'd saved the kingdom,", at: [0.003, 0.004]}
       - {type: narration, text: "and hold a sword over a girl on a white stone platform.", at: [-0.011, 0.705]}
       - {type: narration, text: "Or he wouldn't. In this life, he might never.", at: [0.758, 0.998]}
   - id: p127

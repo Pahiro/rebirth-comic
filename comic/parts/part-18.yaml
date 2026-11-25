@@ -756,6 +756,7 @@ panels:
     text:
       - {type: narration, text: The current had him., at: [-0.054, 0.689]}
       - {type: narration, text: "There's a thing you learn in a line. You don't stop for the one you've lost. You go to the next one.", at: [0.022, 0.955]}
+      - {type: narration, text: "I'd made that twenty yards at Tempered, no faster. I didn't let myself count what it had cost."}
   - id: p66
     frame: full
     location: ketter_ford
@@ -1080,6 +1081,7 @@ panels:
     text:
       - {type: speech, speaker: petch, text: "He was a good lad.", to: [0.704, 0.275]}
       - {type: speech, speaker: wren, text: "He was.", at: [0.163, 0.11], to: [0.173, 0.351]}
+      - {type: narration, text: "There was more in his face than that. He kept it, the way he'd kept everything for thirty years."}
       - {type: speech, speaker: petch, text: "I'll tell his lordship you're well, my lady. I'll write. He'll want to know. You look well.", at: [0.597, 0.583], to: [0.721, 0.338]}
       - {type: speech, speaker: wren, text: "Thank you, Petch.", to: [0.289, 0.515]}
   - id: p93

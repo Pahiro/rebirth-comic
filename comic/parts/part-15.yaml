@@ -236,6 +236,7 @@ panels:
     text:
     - {type: narration, text: 'That was the question. In another house it would have been the lord, or his son, or his knight.'}
     - {type: narration, text: My father had no son. His knight was under the yew.}
+    - {type: narration, text: "His nephew was in Solmere for the season, with his wife. Nobody suggested him."}
   - id: p16
     frame: full
     location: manor_gate
@@ -578,7 +579,6 @@ panels:
     text:
       - {type: speech, speaker: lady_isolde, text: "And this summer I went out into the ash in my good gown and called your name across the yard...", at: [0.664, 0.448], to: [0.514, 0.257]}
       - {type: speech, speaker: lady_isolde, text: "...like I was no lady at all."}
-      - {type: speech, speaker: lady_isolde, text: "Like I'd forgotten everything my mother taught me to be."}
   # Image made locally: memory_panel.py from 14-p10.png. Not sent to Instinct.
   - id: p43
     frame: inset
@@ -599,8 +599,8 @@ panels:
     action: the mother lifts her eyes from the candle and looks straight at her younger daughter
     lighting: candle flame from below, her eyes bright
     text:
-      - {type: speech, speaker: lady_isolde, text: "I have nearly lost you twice, Wren. Twice in half a year.", at: [0.692, 0.58], to: [0.486, 0.379]}
-      - {type: speech, speaker: lady_isolde, text: "I won't have you a day's ride off among the dying and wait for a third.", at: [0.665, 0.846], to: [0.486, 0.379]}
+      - {type: speech, speaker: lady_isolde, text: "I have nearly lost you twice, Wren.", at: [0.692, 0.58], to: [0.486, 0.379]}
+      - {type: speech, speaker: lady_isolde, text: "I will not wait a day's ride off among the dying for a third.", at: [0.665, 0.846], to: [0.486, 0.379]}
   - id: p45
     frame: inset
     location: nursery
@@ -624,7 +624,8 @@ panels:
     - {type: narration, text: 'I looked at her, and I weighed it. I''m not proud of that.'}
     - {type: narration, text: 'My mother on one side, and what it would cost her, all winter, with nothing to do and her hands in her lap.'}
     - {type: narration, text: 'And on the other side a company on a road somewhere with a captain who''d died once already,', pos: below}
-    - {type: narration, text: 'and a list I''d made at six, and twelve years of a war I knew the end of.', pos: below}
+    - {type: narration, text: 'and a list I''d made at five, and twelve years of a war I knew the end of.', pos: below}
+    - {type: narration, text: 'Under all of it sat the Church. A habit in their own house would hide me, or hand me to them.', pos: below}
   - id: p47
     frame: inset
     location: nursery
@@ -636,6 +637,7 @@ panels:
     text:
       - {type: speech, speaker: wren, text: "I heard you. All of it.", at: [1.09, 0.816], to: [0.484, 0.556]}
       - {type: speech, speaker: wren, text: "But I have to go."}
+      - {type: narration, text: "She didn't ask what I had to go to. I think she was afraid of the answer."}
     focus: [0.5, 0]
   - id: p48
     frame: full
@@ -670,6 +672,7 @@ panels:
     lighting: candle flame
     text:
     - {type: narration, text: 'Maribel looked at her. Really looked at her: at her face in the candlelight, at her hand, the grey at her temple.'}
+    - {type: narration, text: "I watched her do the sum. I'd never seen her do one before."}
   - id: p51
     frame: inset
     location: nursery
@@ -856,7 +859,7 @@ panels:
     text:
       - {type: narration, text: "Somebody had found eight old spears in the armoury."}
       - {type: narration, text: "The rest had pitchforks with the tines hammered straight, and a woodsman's axe,"}
-      - {type: narration, text: "and the rusty halberd that somebody's grandfather had brought home from a war.", at: [0.606, 1.462]}
+      - {type: narration, text: "and the same rusty halberd that somebody's grandfather had brought home from a war.", at: [0.606, 1.462]}
     camera: {at: [22, 33], look_at: [22, 27], lens: tele, height: eye}
     positions: {levy_men: [22, 28]}
   - id: p66
@@ -910,7 +913,7 @@ panels:
     lighting: morning sun
     text:
       - {type: narration, text: "Petch stood in front of them with his boar-spear, in a leather coat that had been his father's."}
-      - {type: narration, text: "He had walked the Greywood beside Master Rusk on every drive for thirty years and never once asked why the hearts were missing.", at: [0.644, 0.802]}
+      - {type: narration, text: "He had walked the Greywood beside Master Rusk on every drive since he'd come, and never once asked why the hearts were missing.", at: [0.644, 0.802]}
     camera: {at: [22, 38], look_at: [22, 31], lens: tele, height: eye}
     positions: {petch: [22, 31]}
   - id: p70
@@ -1094,7 +1097,20 @@ panels:
     lighting: before dawn, dark blue, the small yellow glow of the lantern under the cart
     text:
     - {type: narration, text: 'We left before dawn, because Brindle was a long day and the road would be thick with wagons by noon.'}
+    - {type: narration, text: "I'd ridden up the lane the evening before. Rook was asleep, and I was glad of it."}
     - {type: narration, text: 'Hob had the cart in the yard with my box roped into the back. Beside it, saddled, stood the grey.'}
+  - id: p100
+    frame: inset
+    overlap: 0.15
+    location: manor_kitchen
+    characters: [nurse]
+    pose: {nurse: 'standing in the kitchen doorway in her shawl, bobbing a small curtsy, wiping her eyes with the corner of the shawl'}
+    shot: medium close-up of the old nurse in the lit kitchen doorway
+    action: in the dark before dawn the old nurse stands in the lit kitchen doorway in her shawl, bobs, wipes her eyes with the corner of it, and turns to go in
+    lighting: before dawn, dark blue; warm firelight from the kitchen behind her
+    text:
+      - {type: narration, text: "Nurse stood at the kitchen door in her shawl, and bobbed, and went in before I could say anything.", at: [0.3, 0.03]}
+    focus: [0.5, 0]
   - id: p84
     frame: full
     location: manor_gate
@@ -1261,7 +1277,7 @@ panels:
     lighting: before dawn, mist, cold blue, the black water faintly shining
     text:
       - {type: narration, text: "I pulled up. It was still there. Under the water, under the reeds, under the black mud my father couldn't sell."}
-      - {type: narration, text: "Humming against me, the way nothing had since the bridge, when the door I'd forced on the road had opened and let the light out.", at: [0.629, 0.602]}
+      - {type: narration, text: "Humming against me, the way nothing had since the road to Millbeck, when the door I'd forced had opened and let the light out.", at: [0.629, 0.602]}
   - id: p97
     frame: inset
     location: marsh_road

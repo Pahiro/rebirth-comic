@@ -690,6 +690,32 @@ panels:
     lighting: mid-morning light, the doorway dark behind him
     text:
       - {type: narration, text: He'd watched the whole thing., at: [-0.044, 0.119]}
+  - id: p103
+    frame: full
+    location: fallow_mill
+    characters: [dagny, wren, iron_company]
+    props: [company_waster]
+    pose: {dagny: 'turning the dropped wooden waster over in her big hands, looking at the lad, not the waster', wren: 'standing close beside her, helm pushed back, still breathing hard'}
+    blocking: the big woman on the left, half turned from the ring, the waster in her hands; the lad on the right beside her; the company behind them in the background, arguing among themselves, paying no attention
+    shot: medium two-shot, the arguing ring soft behind them
+    action: while the sellswords argue in the background, the big woman picks up the waster the lad dropped, turns it over in her hands and speaks to him low, just for him
+    lighting: mid-morning light
+    text:
+      - {type: speech, speaker: dagny, text: "That last, at my knee. You knew where you were, down in the dirt."}
+      - {type: speech, speaker: dagny, text: "Most new lads don't.", at: [0.285, 0.41], to: [0.334, 0.222]}
+  - id: p104
+    frame: inset
+    location: fallow_mill
+    characters: [wren, dagny]
+    props: [company_waster]
+    pose: {wren: 'looking up at her, face blank and plain', dagny: 'looking down at the lad a moment longer, then grinning'}
+    blocking: the lad in the foreground on the right, looking up; the big woman on the left, grinning down at him
+    shot: close two-shot, low on the lad
+    action: the lad shrugs it off with one word; the big woman looks at him a moment longer, grins, and lets it go
+    lighting: mid-morning light
+    text:
+      - {type: speech, speaker: wren, text: "Luck.", at: [0.581, 0.638], to: [0.751, 0.417]}
+      - {type: narration, text: "She looked at me a moment longer, and grinned, and let it go.", at: [0.824, 1.126]}
   - id: p58
     frame: bleed
     scene_break: true

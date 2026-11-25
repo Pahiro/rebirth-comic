@@ -720,10 +720,9 @@ panels:
     props: [oak_sword]
     pose: {wren: "sitting in the dirt with her legs out in front of her, the oak sword beside her"}
     shot: medium shot, high angle, looking down at the girl
-    action: the little girl sits in the dirt with her legs stuck out, gazing up with huge innocent eyes and a perfectly fake look of surprise
+    action: the little girl sits in the dirt with her legs stuck out, gazing up at him with wide eyes, saying nothing at all
     lighting: grey light
-    text:
-      - {type: speech, speaker: wren, text: "Oh! I fell over.", pos: top-right, to: [0.55, 0.35]}
+    text: []
   - id: p63
     frame: inset
     overlap: 0.15
@@ -733,7 +732,8 @@ panels:
     action: the old knight stares down with a completely blank expression
     lighting: grey light
     text:
-      - {type: narration, text: "Master Rusk didn't say anything for quite a long time.", pos: below}
+      - {type: narration, text: "Master Rusk didn't say anything either, for quite a long time.", pos: below}
+      - {type: speech, speaker: rusk, text: "Fell over. Did you, my lady.", pos: top-right, to: [0.5, 0.4]}
   - id: p64
     frame: full
     location: practice_yard
@@ -755,7 +755,7 @@ panels:
     action: the old knight wipes tears of laughter from his eyes with his maimed left hand while the little girl gets up off the ground, dusting her skirt
     lighting: grey light
     text:
-      - {type: speech, speaker: rusk, text: "Fell over. FELL OVER. Get up, my lady.", to: [0.3, 0.25], at: [0.286, 0.459]}
+      - {type: speech, speaker: rusk, text: "Get up.", to: [0.3, 0.25], at: [0.286, 0.459]}
       - {type: speech, speaker: rusk, text: "Again. And this time, don't fall over.", pos: bottom-left, to: [0.3, 0.25]}
 
   # ---- The seventh day ----

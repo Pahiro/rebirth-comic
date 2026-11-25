@@ -1,0 +1,45 @@
+[
+ {
+  "id": "p26",
+  "after": "p25",
+  "before": "p27",
+  "at": "2026-11-24 12:38:15",
+  "art": [
+   "22-p26.png"
+  ],
+  "lines": [
+   "  - id: p26",
+   "    frame: wide",
+   "    location: millbeck_parapet",
+   "    characters: [gage, wren]",
+   "    pose: {gage: 'standing on the roadway, leaning forward with both elbows on the parapet top, looking down at the water, cold pipe in his teeth', wren: 'sitting on top of the parapet, sideways along it, back against the end pillar, legs stretched along the parapet top, carving, not looking up'}",
+   "    blocking: 'the lad sits ON TOP of the east parapet''s flat coping at its south end, sideways along it: back against the north face of the squat stone end pillar, legs stretched out along the top of the parapet pointing north, away from the pillar, knees a little up; the river is beyond the parapet on the lad''s right, the cobbled roadway on the lad''s left; the legs never hang over either side; the captain stands on the roadway just to the lad''s left (north of the lad), leaning on the parapet beside the lad''s feet, facing the river; beyond the parapet only the dark river and the far bank; the background is only the river, the far bank and the sky, never any arches: the camera stands on the roadway itself'",
+   "    camera: {at: [29, 22.4], look_at: [32.2, 21.9], lens: normal, height: eye}",
+   "    positions: {gage: [31.7, 22.6], wren: [32.5, 21.0]}",
+   "    shot: medium two-shot from the roadway",
+   "    action: the captain leans on the parapet beside the lad with his elbows on the stone, looking down at the water under the near arch; the lad goes on carving",
+   "    lighting: night, starlight"
+  ]
+ },
+ {
+  "id": "p65",
+  "after": "p64",
+  "before": "p66",
+  "at": "2026-11-24 12:51:21",
+  "art": [
+   "22-p65.png"
+  ],
+  "lines": [
+   "  - id: p65",
+   "    frame: full",
+   "    location: fenn_farm",
+   "    characters: [rook, wren]",
+   "    pose: {rook: 'standing beside the lad, looking up at her face', wren: 'standing at the gate, crying, hands on the bar'}",
+   "    blocking: 'both stand in the dusty lane OUTSIDE the closed gate: the small girl on the right beside the lad, head tipped back, looking up; the lad on the left; behind them one single wooden five-bar gate between two stone gateposts (as on its sheet), the drystone wall running away on both sides, the four carvings still in a row on its top bar, the yard and the farmhouse beyond it'",
+   "    shot: medium shot",
+   "    action: the small girl stands beside the lad and looks up at the wet face with her pale eyes",
+   "    lighting: sun",
+   "    props: [applewood_knight, applewood_fox, applewood_hare, captain_painted, fenn_gate]"
+  ]
+ }
+]

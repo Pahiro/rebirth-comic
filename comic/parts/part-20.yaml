@@ -174,7 +174,7 @@ panels:
     lighting: forge glow on the face, grey daylight behind
     text:
       - {type: speech, speaker: wren, text: "A sword. Gage sent me.", at: [0.771, 0.412], to: [0.505, 0.269]}
-      - {type: narration, text: "I'd thought I was ready for this."}
+      - {type: narration, text: "I'd told myself I was ready for this. I'd told myself the same at Fallow Mill."}
   - id: p13
     frame: full
     location: tollard_forge
@@ -580,6 +580,7 @@ panels:
     lighting: cold white winter light from the tall windows
     text:
       - {type: narration, text: "The second week, the winter fever went through the barns.", at: [0.336, -0.072]}
+      - {type: narration, text: "Brother Odo came to see him twice, and got as far as the chapel porch. Mother Hild's hall was Mother Hild's."}
       - {type: narration, text: "Sister Agnet gave him to me.", at: [0.699, 0.989]}
   - id: p45
     frame: full
@@ -1121,6 +1122,9 @@ panels:
     lighting: late grey winter afternoon
     text:
       - {type: sfx, text: "fweeet", sfx: soft, at: [0.627, 0.081]}
+      - {type: speech, speaker: bram_hessel, text: "What's a lad want with a sword costs more than a horse?"}
+      - {type: speech, speaker: wren, text: "To fight with."}
+      - {type: narration, text: "They thought that over and found it wanting."}
       - {type: speech, speaker: old_tam, text: "Very nice sword. Could you cut onions with it?", at: [0.229, 0.725], to: [0.225, 0.346]}
   - id: p91
     frame: full

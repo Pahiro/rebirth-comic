@@ -168,8 +168,8 @@ panels:
     action: the lad stands in the lantern light and speaks to the seated captain
     lighting: night, lantern light
     text:
-      - {type: speech, speaker: wren, text: "I need the night. And the morning."}
-      - {type: speech, speaker: wren, text: "I'll be back by dark tomorrow."}
+      - {type: speech, speaker: wren, text: "I need the night. And the morning.", at: [0.712, 0.089], to: [0.369, 0.204]}
+      - {type: speech, speaker: wren, text: "I'll be back by dark tomorrow.", at: [0.459, 0.34], to: [0.369, 0.204]}
   - id: p14
     frame: inset
     location: outpost_camp
@@ -204,7 +204,7 @@ panels:
     extras: one sellsword sentry with a spear, a dark cloak, standing by the sentry post, bored
     lighting: night, starlight, a faint glow from the fire far behind
     text:
-      - {type: narration, text: "I waited till the second watch changed."}
+      - {type: narration, text: "I waited till the second watch changed.", at: [0.272, 0.954]}
   # ── The ride ────────────────────────────────────────────────────────────────
   - id: p17
     frame: bleed
@@ -463,8 +463,8 @@ panels:
     action: the big abbess looks the girl up and down, from coif to hem, and nods once, smiling her small closed smile
     lighting: mid-morning, sunlight in bars
     text:
-      - {type: speech, speaker: mother_hild, text: "Good. He's on the road."}
-      - {type: speech, speaker: mother_hild, text: "Smile at him."}
+      - {type: speech, speaker: mother_hild, text: "Good. He's on the road.", at: [0.266, 0.086], to: [0.627, 0.171]}
+      - {type: speech, speaker: mother_hild, text: "Smile at him.", at: [0.687, 0.381], to: [0.627, 0.171]}
   # ── Halden ──────────────────────────────────────────────────────────────────
   - id: p42
     frame: bleed
@@ -503,7 +503,7 @@ panels:
     lighting: noon, bright sun
     text:
       - {type: speech, speaker: halden, text: "Mother. Forgive me, I've brought half the army into your yard."}
-      - {type: speech, speaker: halden, text: "They'll behave."}
+      - {type: speech, speaker: halden, text: "They'll behave.", at: [0.362, 0.481], to: [0.417, 0.275]}
   - id: p45
     frame: half
     location: crossroads_hospice
@@ -513,7 +513,7 @@ panels:
     action: the abbess smiles graciously; her clear pale eyes do nothing at all
     lighting: noon sun
     text:
-      - {type: speech, speaker: mother_hild, text: "Sir Halden. The Dawn's house is honoured."}
+      - {type: speech, speaker: mother_hild, text: "Sir Halden. The Dawn's house is honoured.", at: [1.112, 0.525], to: [0.419, 0.256]}
   - id: p46
     frame: inset
     location: crossroads_hospice
@@ -705,7 +705,7 @@ panels:
     lighting: faded, desaturated memory tones with a soft white vignette
     style_ref: false
     text:
-      - {type: narration, text: "Not the way he'd looked at me in Solmere."}
+      - {type: narration, text: "Not the way he'd looked at me in Solmere.", at: [1.007, 1.025]}
   - id: p66
     frame: tall
     location: crossroads_ward
@@ -742,7 +742,7 @@ panels:
     frame: full
     location: crossroads_ward
     characters: [halden, wren]
-    pose: {halden: 'taking her hand and bowing over it', wren: 'giving him her hand, face composed'}
+    pose: {halden: taking her hand and bowing over it, wren: 'giving him her hand, face composed'}
     camera: {at: [8, 27.6], look_at: [6, 27.4], lens: normal, height: eye}
     positions: {wren: [6, 26.6], halden: [6, 28.2]}
     blocking: side view, the girl on the left and the knight on the right; he takes her hand and bows over it
@@ -750,7 +750,7 @@ panels:
     action: the knight comes and takes the girl's hand and bows over it
     lighting: noon, soft light
     text:
-      - {type: speech, speaker: halden, text: "Lady Wren. I'd hardly have known you."}
+      - {type: speech, speaker: halden, text: "Lady Wren. I'd hardly have known you.", to: [0.461, 0.149], at: [0.405, 0.028]}
       - {type: speech, speaker: wren, text: "Sir Halden."}
   - id: p70
     frame: full
@@ -795,9 +795,9 @@ panels:
     action: the knight gestures east toward the ridges as he talks, eager; the girl walks beside him and looks up
     lighting: early afternoon sun
     text:
-      - {type: speech, speaker: halden, text: "The beast that drives them. The thing the soldiers call the Drover."}
-      - {type: speech, speaker: halden, text: "You'll have heard of it, even here."}
-      - {type: speech, speaker: wren, text: "Even here, Sir Halden."}
+      - {type: speech, speaker: halden, text: "The beast that drives them. The thing the soldiers call the Drover.", at: [0.715, 0.368], to: [0.523, 0.17]}
+      - {type: speech, speaker: halden, text: "You'll have heard of it, even here.", to: [0.589, 0.524]}
+      - {type: speech, speaker: wren, text: "Even here, Sir Halden.", to: [0.281, 0.331], wrap: 0.178}
   - id: p74
     frame: full
     location: crossroads_hospice
@@ -823,7 +823,7 @@ panels:
     frame: full
     location: crossroads_hospice
     characters: [halden, wren]
-    pose: {halden: 'looking down at her kindly', wren: 'looking up at him'}
+    pose: {halden: looking down at her kindly, wren: looking up at him}
     camera: {at: [17.6, 13.4], look_at: [21, 12], lens: normal, height: eye}
     positions: {wren: [19.8, 12], halden: [21, 12]}
     blocking: over the girl's shoulder, the knight looks down at her kindly
@@ -831,8 +831,8 @@ panels:
     action: the knight looks down at the girl kindly, reassuring her
     lighting: early afternoon sun
     text:
-      - {type: speech, speaker: halden, text: "You mustn't be frightened. I shan't be in any danger myself."}
-      - {type: speech, speaker: halden, text: "That's the beauty of it."}
+      - {type: speech, speaker: halden, text: "You mustn't be frightened. I shan't be in any danger myself.", to: [0.536, 0.129]}
+      - {type: speech, speaker: halden, text: "That's the beauty of it.", to: [0.467, 0.253]}
   - id: p77
     frame: full
     location: crossroads_hospice
@@ -842,7 +842,7 @@ panels:
     action: the knight sketches the plan in the air with one gloved hand as he talks
     lighting: early afternoon sun
     text:
-      - {type: speech, speaker: halden, text: "The companies go in first, to break up the herd and bring the beast down to the ground."}
+      - {type: speech, speaker: halden, text: "The companies go in first, to break up the herd and bring the beast down to the ground.", at: [0.558, 0.702], to: [0.379, 0.373]}
       - {type: speech, speaker: halden, text: "And when it's spent itself on them, my Radiants and I go in and finish it."}
   - id: p78
     frame: half

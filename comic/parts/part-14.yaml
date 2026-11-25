@@ -14,7 +14,7 @@
 # cap. Isolde in the ash-grey green gown with her hair down; mourning black. Edric's shirt black down one
 # side; mourning black. Maribel and Old Mags in black. Rusk dead in his good coat with the sunburst.
 # Silent beats for Rusk (Bennet 2026-11-12): Maribel by the kitchen wing, the drake hauled off at dusk,
-# the night vigil in the chapel (Maribel: "You haven't blinked." / "No." / "You will."; eyes brimming, not
+# the night vigil in the chapel (Maribel: "You haven't blinked." / "No." / "I have. All evening. Somebody had to." / "You will."; eyes brimming, not
 # falling, angry; the clenched hands), the grave dug, the coffin carried, earth on the lid, the waster back on
 # the rack and the empty practice yard, the grey in its stall. The retrieval at the dry stream is new prose.
 # The gate broken (manor_gate v2). The orchard burned (orchard.place). The farm in summer (as part 13).
@@ -133,6 +133,7 @@ panels:
     action: at the top of the burned orchard a lady in a ruined green gown, her long hair down, stands in the grey grass holding up a lantern that has gone out, calling
     lighting: grey morning, ash drifting
     text:
+      - {type: narration, text: "Her window looked over the orchard. It had all along."}
       - {type: narration, text: "I had never in my life seen my mother's hair down."}
   - id: p11
     frame: inset
@@ -197,6 +198,17 @@ panels:
     facing: {wren: back}
     action: a woman's hand rests on the girl's hacked-short hair at the nape and shakes
     lighting: grey
+  - id: p68
+    frame: inset
+    overlap: 0.15
+    location: orchard
+    characters: [lady_isolde, wren]
+    pose: {lady_isolde: 'only her ash-grey hands in frame, her thumbs stopped on the girl''s wrist', wren: 'only her forearm and wrist in frame'}
+    shot: insert close-up of a woman's two hands round a girl's wrist
+    action: a woman's ash-smeared hands hold the girl's wrist; her thumbs have found a raw red burn running along the inside of it and stopped there, just for a moment, before they go on
+    lighting: grey light of a smoky dawn
+    text:
+      - {type: narration, text: "Her thumbs found the burn on my wrist, and stopped, and went on. She never asked about it, then or after."}
   - id: p18
     frame: tall
     gap: pause
@@ -219,6 +231,18 @@ panels:
     text:
       - {type: narration, text: "I put my arms round her. I'd never done that either.", at: [0.271, 0.034]}
       - {type: narration, text: "I'd thought it was the armour. I'd thought that was all there was.", at: [0.656, 1.009]}
+  - id: p69
+    frame: full
+    location: orchard
+    characters: [maribel, wren]
+    pose: {maribel: 'putting a blanket round her sister''s shoulders, looking hard at her face, saying nothing', wren: 'standing still, letting her, ash-black and cropped'}
+    blocking: the elder sister on the left at the orchard gate wraps a blanket round the girl on the right
+    shot: medium two-shot at the orchard gate
+    action: at the orchard gate the elder sister, who has been waiting there with a blanket, puts a plain brown wool blanket round the girl without a word and looks at her face a long moment
+    lighting: grey light of a smoky dawn
+    text:
+      - {type: narration, text: "Maribel was waiting at the orchard gate with a blanket, because of course she was."}
+      - {type: narration, text: "What she saw in my face kept her quiet all the way down to the house.", at: [0.723, 0.99]}
 
   # ---- The gate ----
   - id: p20
@@ -365,6 +389,7 @@ panels:
     action: the elder sister leans against the younger's shoulder and stays, while the candles at the bier burn down
     lighting: candles guttering low, the chapel going dark
     text:
+      - {type: speech, speaker: maribel, text: "I have. All evening. Somebody had to."}
       - {type: speech, speaker: maribel, text: "You will.", at: [0.739, 0.27], to: [0.688, 0.378]}
     mirror: true
   - id: p33
@@ -390,7 +415,7 @@ panels:
     action: the next morning the lady, in black, comes up behind the girl on the stool by the nursery window with a black ribbon in her hands
     lighting: pale clear morning through the window
     text:
-      - {type: narration, text: "My mother came in to dress me for the burying, the next morning, the way she always came in to braid my hair.", at: [0.371, 0.005], wrap: 0.812}
+      - {type: narration, text: "My mother came in to dress me for the burying, the next morning. She hadn't come in the mornings since the spring.", at: [0.371, 0.005], wrap: 0.812}
   - id: p35
     frame: inset
     location: nursery
@@ -400,7 +425,8 @@ panels:
     action: the lady's hands lift to begin, over hair too short to braid, and stop
     lighting: morning
     text:
-      - {type: narration, text: "There was nothing to braid."}
+      - {type: narration, text: "A new black ribbon. The other had gone with the braid."}
+      - {type: narration, text: "There was nothing to braid. There hadn't been, all summer."}
   - id: p36
     frame: inset
     location: nursery
@@ -506,6 +532,20 @@ panels:
     shot: close shot looking down into the grave
     action: a spadeful of brown earth falls onto the lid of the plain coffin in the grave
     lighting: shade under the yew
+  - id: p70
+    frame: wide
+    location: chapel_ground
+    characters: [lord_edric, farm_folk]
+    pose: {lord_edric: 'standing at the lych-gate in black, counting coins into a farm man''s palm, his face shut'}
+    blocking: the baron at the left by the lych-gate paying a farm man; the other farm folk going away down the lane in their black, talking among themselves
+    shot: medium-wide shot at the chapel gate after the burying
+    action: the farm folk drift away down the lane talking low; at the gate the baron pays out coins one by one, the way he does the accounts
+    lighting: afternoon summer sun
+    text:
+      - {type: narration, text: "The farms had the story already: Sir Tobin, the drake-hunter of three valleys, taking one more at his own gate.", at: [0.325, -0.155]}
+      - {type: narration, text: "It was even true. Nobody's version of it had me in it.", at: [0.687, 1.106]}
+      - {type: narration, text: "My father paid for the stone, and the chaplain, and the wages owed, out to the quarter.", at: [0.643, 1.43]}
+    focus: [0.5, 0]
   - id: p46
     frame: full
     scene_break: true
@@ -723,7 +763,7 @@ panels:
     lighting: afternoon sun
     text:
       - {type: narration, text: "I'd made a list, the night after Ember Cross, of everybody I was going to save."}
-      - {type: narration, text: "Brannoc Gage. Dagny. Pell. Old Tam. Brother Odo. Rook. I'd crossed off two of them now."}
+      - {type: narration, text: "Brannoc Gage. Dagny. Pell. Old Tam. Brother Odo. Rook. I'd crossed off two of them now: the captain, on his bridge; Rook, on a hill farm with hens."}
   - id: p66
     frame: wide
     location: fenn_farm

@@ -1,0 +1,27 @@
+[
+ {
+  "id": "p08",
+  "after": "p06",
+  "before": "p09",
+  "at": "2026-11-24 17:53:00",
+  "art": [
+   "23-p08.png"
+  ],
+  "lines": [
+   "  - id: p08",
+   "    frame: inset",
+   "    location: swale_pool",
+   "    characters: [wren]",
+   "    facing: {wren: back}",
+   "    pose: {wren: 'seen from behind, frozen still, one hand holding the loose end of the linen band at her side'}",
+   "    camera: {at: [10, 7], look_at: [10, 8], lens: tele, height: eye}",
+   "    positions: {wren: [10, 8]}",
+   "    blocking: 'close from behind over one bare shoulder: the girl''s shoulder, the edge of her shoulder blade and the flat pale linen band round her ribs, and her hand at her side frozen holding the loose frayed end of the band; nothing below the band; black water beyond; an open riverbank at night: no stall, no partition, no horses, no barn'",
+   "    shot: close shot from behind over her shoulder",
+   "    action: the girl stops dead with the end of the linen in her hand",
+   "    props: [binding_linen]",
+   "    lighting: night, faint starlight",
+   "    style_ref: panels/20-p96.png"
+  ]
+ }
+]

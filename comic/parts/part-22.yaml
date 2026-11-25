@@ -219,7 +219,7 @@ panels:
     lighting: warm low evening light
     style_ref: panels/21-p57.png
     text:
-      - {type: narration, text: "The meadow where the carts had waited was full of buttercups."}
+      - {type: narration, text: "The meadow where the carts had waited was full of buttercups.", at: [0.705, 0.228], wrap: 0.459}
   - id: p20
     frame: wide
     location: millbeck_bridge
@@ -289,17 +289,6 @@ panels:
     text:
       - {type: narration, text: "Gage came out onto the bridge about midnight.", at: [0.725, 0.868]}
     blocking: 'looking south down the cobbled roadway, about 4 m wide, wide enough for a cart: the lad sits on top of the east parapet on the LEFT near the south end, back against the end pillar beyond him, legs along the parapet top toward the camera; the captain walks up the middle of the roadway from the bridgehead toward the camera; beyond them the bridgehead, the dark bank and, on the right, the tents with a dim fire glow; the background is only the river, the far bank and the sky, never any arches: the camera stands on the roadway itself'
-  - id: p26
-    frame: wide
-    location: millbeck_parapet
-    characters: [gage, wren]
-    pose: {gage: 'standing on the roadway, leaning forward with both elbows on the parapet top, looking down at the water, cold pipe in his teeth', wren: 'sitting on top of the parapet, sideways along it, back against the end pillar, legs stretched along the parapet top, carving, not looking up'}
-    blocking: 'the lad sits ON TOP of the east parapet''s flat coping at its south end, sideways along it: back against the north face of the squat stone end pillar, legs stretched out along the top of the parapet pointing north, away from the pillar, knees a little up; the river is beyond the parapet on the lad''s right, the cobbled roadway on the lad''s left; the legs never hang over either side; the captain stands on the roadway just to the lad''s left (north of the lad), leaning on the parapet beside the lad''s feet, facing the river; beyond the parapet only the dark river and the far bank; the background is only the river, the far bank and the sky, never any arches: the camera stands on the roadway itself'
-    camera: {at: [29, 22.4], look_at: [32.2, 21.9], lens: normal, height: eye}
-    positions: {gage: [31.7, 22.6], wren: [32.5, 21.0]}
-    shot: medium two-shot from the roadway
-    action: the captain leans on the parapet beside the lad with his elbows on the stone, looking down at the water under the near arch; the lad goes on carving
-    lighting: night, starlight
   - id: p27
     frame: full
     location: millbeck_parapet
@@ -323,9 +312,9 @@ panels:
     action: the lad's face lowered over the carving, eyes down, giving nothing
     lighting: starlight
     text:
-      - {type: speech, speaker: wren, text: "Yes."}
-    camera: {at: [30.4, 21.8], look_at: [32.5, 21.0], lens: normal, height: eye}
-    positions: {wren: [32.5, 21.0]}
+      - {type: speech, speaker: wren, text: "Yes.", to: [0.635, 0.325]}
+    camera: {at: [30.4, 21.8], look_at: [32.5, 21], lens: normal, height: eye}
+    positions: {wren: [32.5, 21]}
     blocking: 'close on the lad sitting on the parapet; behind the lad only the stone end pillar and the dark river; the background is only the river, the far bank and the sky, never any arches: the camera stands on the roadway itself'
   - id: p29
     frame: full
@@ -338,8 +327,8 @@ panels:
     lighting: starlight
     text:
       - {type: speech, speaker: gage, text: "I've thought about it. That night. I had my back to the river.", at: [0.679, 0.073], to: [0.383, 0.256]}
-      - {type: speech, speaker: gage, text: "I always had my back to the river. Never once thought anything'd come out of it."}
-    camera: {at: [30.2, 23.0], look_at: [31.7, 22.6], lens: normal, height: eye}
+      - {type: speech, speaker: gage, text: "I always had my back to the river. Never once thought anything'd come out of it.", at: [0.714, 0.479], to: [0.483, 0.252]}
+    camera: {at: [30.2, 23], look_at: [31.7, 22.6], lens: normal, height: eye}
     positions: {gage: [31.7, 22.6]}
     blocking: 'the captain stands on the roadway leaning on the parapet, seen from the roadway; behind him only the dark river and the flat far bank under the stars; the background is only the river, the far bank and the sky, never any arches: the camera stands on the roadway itself'
   - id: p30
@@ -397,8 +386,9 @@ panels:
     action: a big square scarred hand rests once, heavily, on the shoulder of a brown leather jerkin
     lighting: starlight
     camera: {at: [30.3, 21.8], look_at: [32.1, 21.8], lens: normal, height: eye}
-    positions: {gage: [31.7, 22.6], wren: [32.5, 21.0]}
+    positions: {gage: [31.7, 22.6], wren: [32.5, 21]}
     blocking: 'close on the lad''s shoulder and the captain''s hand; behind them only the dark water and the night sky, never any arches: the camera stands on the roadway itself'
+    mirror: true
   - id: p35
     frame: wide
     location: millbeck_parapet
@@ -475,6 +465,7 @@ panels:
       - {type: narration, text: "I looked."}
     props: [applewood_knight]
     blocking: at the bottom of the frame, in the lad's hands, the little applewood knight (as on his sheet); the little knight is about 9 cm tall, as long as a grown finger; behind the lad the end pillar and the grey dawn sky
+    mirror: true
   - id: p41
     frame: tall
     location: millbeck_parapet
@@ -681,7 +672,7 @@ panels:
     extras: a pair of slim hands; a small girl's scuffed boots
     lighting: sun
     text:
-      - {type: narration, text: "I knew who it was. It was only a name. There was something in the way, in my throat, like a hand."}
+      - {type: narration, text: "I knew who it was. It was only a name. There was something in the way, in my throat, like a hand.", at: [0.348, 0.798]}
   - id: p61
     frame: inset
     location: fenn_farm
@@ -715,16 +706,6 @@ panels:
     shot: medium shot
     action: the girl climbs down off the gate, slowly, one boot and then the other
     lighting: sun
-  - id: p65
-    frame: full
-    location: fenn_farm
-    characters: [rook, wren]
-    pose: {rook: 'standing beside the lad, looking up at her face', wren: 'standing at the gate, crying, hands on the bar'}
-    blocking: 'both stand in the dusty lane OUTSIDE the closed gate: the small girl on the right beside the lad, head tipped back, looking up; the lad on the left; behind them one single wooden five-bar gate between two stone gateposts (as on its sheet), the drystone wall running away on both sides, the four carvings still in a row on its top bar, the yard and the farmhouse beyond it'
-    shot: medium shot
-    action: the small girl stands beside the lad and looks up at the wet face with her pale eyes
-    lighting: sun
-    props: [applewood_knight, applewood_fox, applewood_hare, captain_painted, fenn_gate]
   - id: p66
     frame: inset
     location: fenn_farm

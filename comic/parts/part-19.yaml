@@ -8,7 +8,7 @@
 # "There may be a lady." Captain: "You can have him until I come back." / "Until you come back." Three on
 # the bar. "Are you coming back?" / "Yes." She lifts one hand.
 # Quill's shop by one candle: Nib grown; the purse; the Fenns, the forward grain (M4), Lowrie's Rake for a
-# mule, the Ironhills factor (M7); "You're mad, little miss."; "Whose name?" / "Yours."; the second ledger
+# mule, the Ironhills factor (M7); "You're mad, little miss."; Quill's terms ("One in ten... I never saw you."); "Whose name?" / "Yours."; the second ledger
 # from under the floor. The door: the ghost of the east road, gone for a soldier; "ghosts don't draw pay."
 # The march south in rain (Hild on her mule); three animals on an empty gate; six days with the snow behind;
 # Tollard, the toll-house like a tooth; green fields; two lives a quarter of an hour apart.
@@ -808,8 +808,21 @@ panels:
     lighting: one candle
     text:
       - {type: speech, speaker: wren, text: "Will you do it?", to: [0.239, 0.122]}
-      - {type: speech, speaker: quill, text: "Whose name?", at: [0.722, 0.064], to: [0.752, 0.184]}
-      - {type: speech, speaker: wren, text: "Yours.", to: [0.23, 0.28]}
+      - {type: speech, speaker: quill, text: "One in ten of whatever comes of it."}
+      - {type: speech, speaker: quill, text: "And if anybody with a seal comes asking, I never saw you. I bought grain because grain was cheap, and a claim because a fool was selling."}
+  - id: p97
+    frame: full
+    location: quill_shop
+    characters: [quill, wren]
+    pose: {quill: 'pen poised over the ledger, looking up at the lad', wren: 'standing at the counter, nodding once'}
+    blocking: the pawnbroker on the right behind the counter, pen over the open ledger, looking up; the lad on the left at the counter
+    shot: medium two-shot across the counter from the lad's side
+    action: the lad agrees with one word; the pawnbroker, pen ready over the ledger, looks up and asks the next thing
+    lighting: one candle
+    text:
+      - {type: speech, speaker: wren, text: "Done."}
+      - {type: speech, speaker: quill, text: "Whose name?", to: [0.577, 0.177]}
+      - {type: speech, speaker: wren, text: "Yours.", to: [0.285, 0.254], at: [0.335, 0.381]}
   - id: p73
     frame: full
     location: quill_shop

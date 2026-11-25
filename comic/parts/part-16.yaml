@@ -718,6 +718,7 @@ panels:
     lighting: daylight
     text:
       - {type: narration, text: She never asked me one question.}
+      - {type: narration, text: "She never moved my cot from the others, and never told Mother Hild. A real lung fever, she'd have had to."}
       - {type: narration, text: "I liked her more than anybody in the place.", at: [0.676, 0.862]}
   - id: p64
     frame: full
@@ -1037,7 +1038,7 @@ panels:
     action: the girl's face stays perfectly still
     lighting: lantern glow
     text:
-      - {type: narration, text: "I let her think it. It was a better story than anything I could have told her."}
+      - {type: narration, text: "I let her think it. It had a hole in it you could drive a cart through, but it was her own cart, and those are the stories that hold."}
       - {type: speech, speaker: wren, text: "One more thing.", at: [1.114, 0.481], to: [0.434, 0.623]}
       - {type: speech, speaker: offpanel, text: "There's always one more thing.", at: [1.071, 0.744]}
   - id: p92
