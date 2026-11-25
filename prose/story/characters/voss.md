@@ -2,7 +2,7 @@
 
 Arc 3's villain (ch 31-38). A mine-lord of the Ironhills, creditor of Ashgrove, host of the Church's Examination
 at Harrow's End. Canon comes from the prose (`prose/chapters/`); when this file and the prose disagree, the prose
-wins. *No review agent yet.* Rebuilt 2026-11-25 (Bennet).
+wins. Review agent: `.claude/agents/voss.md`. Rebuilt 2026-11-25 (Bennet).
 
 ## Who he is
 - **Age:** about fifty. Tall, spare, a long quiet clever face, grey brushed-back hair, grey polished eyes "a little paler than my father's", the look of a man who has been indoors. A magistrate's face. Dark plain beautifully cut coats.

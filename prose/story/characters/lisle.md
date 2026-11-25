@@ -2,7 +2,7 @@
 
 The Church's Examiner from the Luminant's office (ch 41-43). A legalist magistrate: lean, brown, clean-shaven, the "smooth tired
 face of a magistrate who has sat on a great many benches"; grey tired eyes, "not unkind". Canon comes from the prose; the prose
-wins. *No review agent yet.* Rebuilt 2026-11-25.
+wins. Review agent: `.claude/agents/lisle.md`. Rebuilt 2026-11-25.
 
 - **How he works:** by the book, and by courtesy within it. "I was told it was a difficult house." He keeps his word (the terms Edric asks for are "already set down"). Reluctant respect shows once ("as one looks at a man who has made a very expensive purchase").
 - **Ch 41:** arrives with twenty Lances, Crewe and Sister Aubrey; reads the writ ("a deposition from a notary, which is held under seal, and will be heard in the proper place"); reads Halden's letter; accepts Edric's declaration; takes the outlaw into custody at once; "That will be in my report" when her eyes flare.

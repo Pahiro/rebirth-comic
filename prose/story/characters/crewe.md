@@ -1,7 +1,7 @@
 # Ser Matthias Crewe
 
 Radiant captain of the Dawn's Lances (ch 41-43); Halden's man. Recurs as Wren's hunter. Canon comes from the prose; the
-prose wins. *No review agent yet.* Created 2026-11-25 (Bennet: "name the Lance captain so he can come back... some
+prose wins. Review agent: `.claude/agents/crewe.md`. Created 2026-11-25 (Bennet: "name the Lance captain so he can come back... some
 connection to Halden").
 
 ## Who he is

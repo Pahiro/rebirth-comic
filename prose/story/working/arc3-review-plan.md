@@ -5,15 +5,15 @@ Follows `docs/framework.md` §3 (end of an arc). Track with `python prose/story/
 
 ## Done
 
-- [x] `first-reader` over ch 1-44: `characters/reviews/arc3-first-reader.md` (findings not yet triaged or fixed).
+- [x] `first-reader` over ch 1-44: `characters/reviews/arc3-first-reader.md` (all findings fixed 2026-11-25; see its "Fixes applied").
 - [x] Continuity review and the Maribel, Edric and Isolde passes: `characters/reviews/arc3-*.md`.
 - [x] Digests for ch 1-44 and `presence.md`.
 
 ## 0. Prep
 
-- [ ] Create review agents for Voss, Lisle, Crewe, Clement and Linnet (character file exists for each; ledgers have 0 rows). Add them to `.claude/agents/`.
+- [x] Create review agents for Voss, Lisle, Crewe, Clement and Linnet (`.claude/agents/`, 2026-11-25). They load as agent types from the next session; this round ran them as general-purpose Sonnet agents reading those files.
 - [ ] Extend the first-reader notebook past ch 8.
-- [ ] Triage the first-reader report with Bennet (lost me / explained away / unearned / how-does-she-know / rules / pace) and fix the prose; regenerate digests and run `pipeline.py refresh` after each edit.
+- [x] Triage the first-reader report with Bennet (lost me / explained away / unearned / how-does-she-know / rules / pace) and fix the prose; regenerate digests and run `pipeline.py refresh` after each edit.
 
 ## 1. Review runs (one batch per agent over its chapters, one report per chapter)
 

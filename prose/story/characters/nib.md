@@ -6,7 +6,7 @@ disagree, the prose wins and this file gets fixed.
 
 ## Who he is (as of ch 6)
 
-- **Age:** "seven or so", when Wren is about ten. He may not know his own birthday.
+- **Age:** "seven or so", when Wren is about ten (ch 6), so about fourteen in arc 3 (Wren 17). The page said "twelve" in ch 34, 36, 39, 40 until 2026-11-25; fixed to fourteen. He may not know his own birthday. The gap in his teeth (ch 6: a milk tooth out) is still there at fourteen: a street boy's knocked-out tooth.
 - **A street child.** Not Quill's son (Bennet, 2026-11-10). **Quill gave him the name.** What he was
   called before, and where his people are *(not yet decided)*. He has nobody else.
 - **Body:** small and skinny for seven. Dirty face, ginger hair hacked short, freckles. **A gap where a
