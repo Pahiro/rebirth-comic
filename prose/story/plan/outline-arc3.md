@@ -156,6 +156,8 @@ Wren and Rook stay 11 years apart. Nobody from Cassian's life remembers him.
 
 **Revision 2026-11-25 (review fixes):** Lisle now arrives on day 65, not 63 (Edric predicts five or six days; Maribel waits out the clerk three days; Nib reaches Quill in two days and returns to the old bridge). The gathering is the night of day 66; Wendle is about day 71; Gage's camp about day 75. Voss's hand reaches for Wren first (real self-defence); Clement's letter says so. Crewe is named by Gage in ch 18 and tests Wren by halting at the Greywood. Wren hides the Greywood pull as her own in her ch 44 speech, on purpose. Lisle's inquiry at Ashgrove is about the escape, not kindness.
 
+**Revision 2026-11-25 (first-reader fixes):** every finding in `characters/reviews/arc3-first-reader.md` fixed in the prose (list there). Plan-level changes: the Roll device is planted in ch 34 ("a house answers for its own, and not for the stranger at its gate"); the fever-ward rule is planted in ch 31; Voss deferred the paper a quarter when Wren left, and it passes to a cousin at Solmere (ch 39); ch 34 counts days from Voss's visit (Clement on its 25th day = day 39).
+
 **Day numbers** (the prose is the authority; days run from Voss's visit): Day 14 Voss; day 17-19 Quill and the marsh;
 days 20-40 lenders and the Order; day 43 the Lane; day 45 she leaves; day 50 she reaches Harrow's End; days 51-54
 the tests; day 55 the quarter-eve (the debt falls due on day 56); day 60 she is home; night of day 64 Maribel returns; day 65 Lisle arrives and strikes; night of day 66 the gathering; days 67-71 she walks to Wendle; days 72-75 to Gage.

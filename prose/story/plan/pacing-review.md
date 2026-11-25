@@ -138,6 +138,8 @@ reader recognises it: an echoed line, an object, or a mirrored panel.
 | Each heart's tell (shown only while she uses it) | arcs 4–10 | All of them at once when Rook finds out (end of Season 2), and her ember eyes at the Sun Altar (arc 9) | Visual |
 | **(new)** Dagny promises to teach Rook to braid "when you've hair worth braiding" | arc 3–8 | Rook's hair is in Dagny's braids at her wedding (epilogue) | Object |
 | "Look after her, Pell." | arc 10 | Joren never learns why | Echoed name |
+| **(new, first-reader fix 2026-11-25)** Isolde reads out an old line from the law books: *"a house answers for its own, and not for the stranger at its gate"*; Edric: "Go on, Isolde" | ch 34 | Edric strikes Wren from the Roll and calls her "a stranger" (ch 41) | Echoed line (planted ch 34) (paid ch 41) |
+| **(new, first-reader fix 2026-11-25)** Ward Three at Brindle, the fever ward: a Church physician's *fever* on the board puts the sick in the Sisters' charge, beyond lord or priest; Hild keeps the Bishop's chaplain in the yard | ch 31 | Rathe writes *fever* on Wren (ch 37); Wren sends it to Quill (ch 39); Hild takes the Ironhills children under that rule (ch 43) | Rule set up, then used (planted ch 31) (paid ch 43) |
 
 ## Emotional beat map by arc
 

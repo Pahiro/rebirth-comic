@@ -166,7 +166,7 @@ What makes Wren's narration sound like her. Keep these, but don't lean on them.
 | **Hew, the slate and his mother's dog**: Wren writes his name on the slate at the end of the row; Agnet stops and reads it and says nothing. "She was on the road, she'd be here by noon" | ch 16 | The name slate again when someone Wren knows dies on the wards, or a slate of names at Scarrow |
 | **Agnet's "Hm."**: her whole answer to the blood on the pillow, and to the syrup | ch 16, 24 (the linen on the pile in the lye shed; she hands over a surgeon's nail-brush) | Her "Hm" is the last word she says on something she has decided not to know; once, in arc 9, she says the whole sentence |
 | **Hild's key ring**, "only one ring that heavy", her hand kept on it "the way a captain keeps his hand on his sword"; the keys at night are how Wren hears the sale | ch 16 | Wren hears the keys again when Hild calls her back (ch 24), or Hild hands the ring over in arc 9 |
-| **Lem the carter and the stopper token** "S.H.B." | ch 24 | Hild's way of calling her back; reuse once in arc 3 when the cover fails |
+| **Lem the carter and the stopper token** "S.H.B." (= Sir Halden Brask, the visitor she's warning of; Wren reads it so: "Tomorrow he'd look at me") | ch 24 | Hild's way of calling her back; reuse once in arc 3 when the cover fails |
 | **Hew's jerkin and the dented half-helm** from the dead men's kit; the sleeve burned away at Scarrow | ch 17, 26–27 | The jerkin is retired after Scarrow; a burned sleeve is something Gage has seen |
 | **The twins**: Corin knocked out his own tooth so they'd match, so you ask, and one lies; the bets ("I'll take it off your body") | ch 17, 25 | Corin's death in arc 7: Bram with no one to bet against |
 | **Dagny rolls her left shoulder** before the big blow | ch 17 | Wren reads it in a spar years later, or watches for it at the Sun Altar |
@@ -277,7 +277,7 @@ What makes Wren's narration sound like her. Keep these, but don't lean on them.
 | **Maribel: "Somebody has to be good at something you can say out loud"**; "Then I'll write the letters" | ch 33, 40, 43 | Maribel's court work; her oats-and-weather code, Wednesdays (ch 40, 43); the miller's son (Reyne) |
 | **Eleven coppers the bushel**; the Compact's ring of lenders | ch 33, 34 | The frost sale; Compact in arcs 4-9 |
 | **Mistress Hollin: "A lady may show a blade. She may never cross one."** Wren crosses it | ch 34, 38 | Voss (ch 38); the disowning |
-| **Hild's "I can only sign"**; the countersigned Order; Sister Hild Brannoch (S.H.B.); "too old to be thanked / too old to be examined" | ch 34, 43 | Hild's fever ward under the Sisters' own law (ch 43); examined by the Luminant's man; returns as a witness (arc 9) |
+| **Hild's "I can only sign"**; the countersigned Order, signed "Hild Brannoch, Mother of Brindle" (ch 34; her letters are signed "—H.", ch 30. Not the ch 24 stopper: "S.H.B." there is Sir Halden Brask, the visitor); "too old to be thanked / too old to be examined" | ch 34, 43 | Hild's fever ward under the Sisters' own law (ch 43); examined by the Luminant's man; returns as a witness (arc 9) |
 | **The Church's register order** (every child by seven; every Ninth Grade novice re-examined) | ch 30, 31, 34, 35 | One policy, two hooks: Rook's lane and Wren's Examination |
 | **The heron** carved for Rook; five animals on the gate bar; the nail holes left behind | ch 35, 43 | Linnet holds it: "He's standing in water." Rook's carved animals travel with the Ninth |
 | **The clerk who asks for a chapel he stands in front of** | ch 35, 40 | The Church's hunt for Rook; Marta's "Take her" (reported by Maribel, ch 40) |
@@ -303,7 +303,7 @@ What makes Wren's narration sound like her. Keep these, but don't lean on them.
 | **"Ten gold"** (Merrow's price in the barn, ch 11; the Church's notice, ch 43) | ch 11, 43 | The Church's price on her |
 | **Sister Aubrey** ("It's only milk"); died in the Greywood | ch 41, 42, 43 | What Wren carries; Quill: "It only gets to be the shape you are" |
 | **Six Lances dead in the Greywood; a gathering unheard of outside the Drover** | ch 42 | The army's fear of a second herder; Lisle's notes (arc 4, 9) |
-| **Quill's mule; "I'd like to be there when it's called"** | ch 43 | Quill brings the wagon (arc 4) |
+| **Quill's mule; the ledgers under his floor, "worth a very great deal on the day somebody's brave enough to call them in. It may be eight years"** | ch 43 | Quill brings the wagon (arc 4) |
 | **Rook: "You're late"; "I thought about it"** | ch 43 | Pays ch 35, 40 |
 | **"Are you taking me?" / "Tonight."** answered | ch 11-12 | Closed by "twenty-eight days" (ch 43) |
 | **"Wherever you are."** | ch 44 | The old-life line (ch 1-2) |
@@ -316,4 +316,10 @@ What makes Wren's narration sound like her. Keep these, but don't lean on them.
 | **Crewe's halt at the Greywood clearing; "a young man in a cap, whom nobody has ever seen by day"** | ch 42 | He tests her; "he was not surprised that something came, only at how it left" |
 | **Wren's hidden half-truth at Gage's fire**: she calls the Greywood gathering proof that "something is gathering them" and does not say it was her | ch 42, 44 | Told to the Ninth when it comes out; a cost to Wren's honesty |
 | **Maribel did not tie the ribbon** (she never learns Wren thinks she did) | ch 40, 43 | Arc 10 reveal |
-| **"We're all ninth."** The Ninth is named | ch 44 | Season 2 |
+| **"We're all ninth."** The Ninth is named; planted on the road the same chapter (Rook: "What did it say?" / "Ninth." / "It's the lowest. The one nobody wants.") | ch 44 | Season 2 |
+| **"You came in on the bed. Like us." / "And then you got up."** Linnet's first words to Wren; "You got up," at the dyer's loft | ch 39, 43 | Linnet's line for Wren whenever someone gets up who shouldn't (a later arc) *(idea)* |
+| **"It hears drakes. It hears what I've eaten."** Wren's read of the wyrmstone; Voss: "I mean to have the rest of it" (the Rake's vein) | ch 36 | The wyrmstone, arc 9 |
+| **Voss's heir**, a cousin at Solmere who "will want money, not a road"; the paper deferred a quarter in writing | ch 39 | Maribel pays it after the frost (arc 3/10 offstage); the cousin as a later creditor *(idea)* |
+| **Edric "told, by nobody"** of grain at Wendle that will sell at the frost; "I have not asked whose" | ch 39 | Edric's chosen not-knowing; arc 10 |
+| **The man who stays**: "I've a wife, lass" | ch 44 | Someone at Gage's fire who didn't come, met again *(idea)* |
+| **The Allards** (mother's farm at Low Skerry) and **Pim** (lost an eye in the front rank at Scarrow) | ch 44 | Low Skerry is an early contract for the Ninth |
