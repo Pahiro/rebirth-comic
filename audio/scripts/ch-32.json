@@ -94,7 +94,7 @@
    "n": 12,
    "voice": "WREN_NARRATOR",
    "role": "narration",
-   "text": "He was young. Thirty, perhaps, or a little less; thin, brown-haired, with a pale, careful face and ink on his forefinger, in the plain black of a notary of the Dawn with a small gold sunburst on his collar. Brother Clement, my father said, of the Court of Debts at Solmere. He bowed over my mother's hand as if he had learned it from a book. He looked at the room, the table, the candles, the places laid, with a mild, bright, attentive eye that missed nothing at all, and I knew that kind of eye. I'd seen it at the Kindling stone.",
+   "text": "He was young. Thirty, perhaps, or a little less; thin, brown-haired, with a pale, earnest face and a pen-callus on his forefinger, in the plain black of a notary of the Dawn with a small gold sunburst on his collar. Brother Clement, my father said, of the Court of Debts at Solmere. He bowed over my mother's hand as if he had learned it from a book. He looked at the room, the table, the candles, the places laid, with a mild, bright, attentive eye that missed nothing at all, and I knew that kind of eye. I'd seen it at the Kindling stone.",
    "pause_after": 0.5
   },
   {
@@ -129,7 +129,7 @@
    "n": 17,
    "voice": "WREN_NARRATOR",
    "role": "narration",
-   "text": "I lowered my eyes. Under the table, past the edge of the cloth, a pair of very good boots were crossed at the ankle. They were clean. A servant had cleaned them that morning. But the clay is a clever thing: it goes into the seams and the welts and the grain of the leather, and you can polish for a week and it comes out in the damp, a faint rust-coloured line along the stitching where the sole meets the upper.",
+   "text": "I lowered my eyes. Under the table, past the edge of the cloth, a pair of very good boots were crossed at the ankle. They were clean. A servant had cleaned them that morning. But the clay is a clever thing: it goes into the seams and the welts and the grain of the leather, and you can polish for a week and it comes out in the damp, a faint rust-coloured line along the stitching where the sole meets the upper. They weren't the same boots; two winters would have worn those out. It was the same clay. Wherever he lived, he walked in it.",
    "pause_after": 0.5
   },
   {
@@ -150,7 +150,7 @@
    "n": 20,
    "voice": "WREN_NARRATOR",
    "role": "narration",
-   "text": "It was a thing I could do. I could be quiet at a table. I'd done it for seventeen years.",
+   "text": "I could be quiet at a table. I'd done it for seventeen years.",
    "pause_after": 0.5
   },
   {
@@ -232,7 +232,7 @@
    "n": 31,
    "voice": "WREN_NARRATOR",
    "role": "narration",
-   "text": "I looked at it, and then, because I couldn't help it, at the left, which lay in his lap in its soft grey leather, quite still, with the fingers slightly curled. He never moved it all through dinner. He ate with the right and drank with the right and used it for everything, and he never once touched the table with the left.",
+   "text": "I looked at it, and then, because I couldn't help it, at the left, which lay in his lap in its soft grey leather, still, with the fingers slightly curled. He never moved it all through dinner. He ate with the right and drank with the right and used it for everything, and he never once touched the table with the left.",
    "pause_after": 0.5
   },
   {
@@ -369,7 +369,7 @@
    "n": 49,
    "voice": "WREN_NARRATOR",
    "role": "narration",
-   "text": "I looked at my plate. Brother Clement, across from me, was looking at me with that mild, bright, attentive eye. Then he looked down at his own plate, and took up his knife, and cut a slice of mutton with great care, and when he put it in his mouth I saw that his lips were moving just a little, very slightly, as a man's do when he is committing a thing to memory.",
+   "text": "I looked at my plate. Brother Clement, across from me, was looking at me with that mild, bright, attentive eye. Then he looked down at his own plate, and took up his knife, and cut a slice of mutton with great care, and when he put it in his mouth I saw that his lips were moving just a little, very slightly, as if committing something to memory.",
    "pause_after": 2.0
   },
   {
@@ -421,7 +421,7 @@
    "n": 56,
    "voice": "VOSS",
    "role": "dialogue",
-   "text": "\"It was not a large purchase. Pike had been shopping it round the Solmere lenders for a month. The Crown's paper is poor, and the east farms are burned, and the whole sum had begun to look like a loss to men with a great many such sums on their books. I looked at it, and I thought: Ashgrove. It is a name I know. And I have a respect for the house, and a feeling that the present difficulty is not a thing it deserves.\"",
+   "text": "\"It was not a large purchase. Pike had been shopping it round the Solmere lenders for a month. The Crown's paper is poor, and the east farms are burned, and the whole sum had begun to look like a loss to men with a great many such sums on their books. I looked at it, and I thought: Ashgrove. It is a name I know. And I have a respect for the house, and a feeling that the present difficulty is not what it deserves.\"",
    "stress": [
     "Ashgrove"
    ],
@@ -575,147 +575,94 @@
    "n": 76,
    "voice": "EDRIC",
    "role": "dialogue",
-   "text": "\"Another gentleman has made me one very like it. A steward from the south. At midwinter.\"",
-   "direction": "his hands flat on the cloth; steadier than usual",
+   "text": "\"I should wish to put it to the commissary,\"",
+   "direction": "his hands flat on the cloth; steadier than usual; putting it off",
    "pause_after": 0.25
   },
   {
    "n": 77,
    "voice": "WREN_NARRATOR",
    "role": "narration",
-   "text": "My father's hands had gone flat on the cloth.",
+   "text": "said my father,",
    "pause_after": 0.25
   },
   {
    "n": 78,
    "voice": "EDRIC",
    "role": "dialogue",
-   "text": "\"The Marquess of Tarrow. I refused him, also.\"",
-   "direction": "his hands flat on the cloth; steadier than usual",
-   "pause_after": 0.5
+   "text": "\"who has the use of that depot.\"",
+   "direction": "his hands flat on the cloth; steadier than usual; putting it off",
+   "pause_after": 0.25
   },
   {
    "n": 79,
-   "voice": "VOSS",
-   "role": "dialogue",
-   "text": "\"Did you.\"",
-   "direction": "not blinking; smooth",
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "His hands had gone flat on the cloth.",
    "pause_after": 0.25
   },
   {
    "n": 80,
-   "voice": "WREN_NARRATOR",
-   "role": "narration",
-   "text": "The baron didn't blink.",
-   "pause_after": 0.25
+   "voice": "EDRIC",
+   "role": "dialogue",
+   "text": "\"And to sleep on it. I am a slow man, Lord Voss.\"",
+   "direction": "his hands flat on the cloth; steadier than usual; putting it off",
+   "pause_after": 0.5
   },
   {
    "n": 81,
-   "voice": "VOSS",
-   "role": "dialogue",
-   "text": "\"I am sorry to hear it. It was a poor idea of his. I should not have asked for so much without giving more.\"",
-   "direction": "not blinking; smooth",
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "There was a silence in the room. A candle guttered. I saw Brother Clement look up from the cloth, and I saw the steward's ring on the table, still.",
    "pause_after": 0.5
   },
   {
    "n": 82,
-   "voice": "EDRIC",
+   "voice": "VOSS",
    "role": "dialogue",
-   "text": "\"Lord Voss.\"",
-   "direction": "quite steady; the longest speech he's made that isn't about money",
+   "text": "\"Of course,\"",
+   "direction": "gently; not blinking; the threat in the courtesy",
    "pause_after": 0.25
   },
   {
    "n": 83,
    "voice": "WREN_NARRATOR",
    "role": "narration",
-   "text": "My father's voice was quite steady.",
-   "pause_after": 0.25
-  },
-  {
-   "n": 84,
-   "voice": "EDRIC",
-   "role": "dialogue",
-   "text": "\"The army eats from that depot. It is not mine to give. It is the Crown's road, in my keeping. I will not put it in a private man's hands. Not for the paper, nor for the house.\"",
-   "direction": "quite steady; the longest speech he's made that isn't about money",
-   "pause_after": 0.5
-  },
-  {
-   "n": 85,
-   "voice": "WREN_NARRATOR",
-   "role": "narration",
-   "text": "It was the longest speech I'd ever heard him make that wasn't about money.",
-   "pause_after": 0.5
-  },
-  {
-   "n": 86,
-   "voice": "WREN_NARRATOR",
-   "role": "narration",
-   "text": "There was a silence in the room. A candle guttered. I saw Brother Clement look up from the cloth, and I saw the steward's ring on the table, quite still.",
-   "pause_after": 0.5
-  },
-  {
-   "n": 87,
-   "voice": "VOSS",
-   "role": "dialogue",
-   "text": "\"I see,\"",
-   "direction": "gently",
-   "pause_after": 0.25
-  },
-  {
-   "n": 88,
-   "voice": "WREN_NARRATOR",
-   "role": "narration",
    "text": "said Voss.",
    "pause_after": 0.5
   },
   {
-   "n": 89,
+   "n": 84,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "He said it gently. He took his napkin from the table and folded it, in half, neatly, and laid it by his plate, and I saw my mother's eyes go to it and then away. He looked at my father with perfect good humour.",
    "pause_after": 0.5
   },
   {
-   "n": 90,
+   "n": 85,
    "voice": "VOSS",
    "role": "dialogue",
-   "text": "\"Then I shall do what the paper says,\"",
-   "direction": "perfect good humour; the threat in the courtesy",
+   "text": "\"Sleep by all means. I should only say that the paper falls due at the turn of the quarter. Six weeks. I shall be sorry to see it come to that.\"",
+   "direction": "gently; not blinking; the threat in the courtesy",
    "pause_after": 0.25
   },
   {
-   "n": 91,
-   "voice": "WREN_NARRATOR",
-   "role": "narration",
-   "text": "he said,",
-   "pause_after": 0.25
-  },
-  {
-   "n": 92,
-   "voice": "VOSS",
-   "role": "dialogue",
-   "text": "\"and no more. It is a matter for the Court, Lord Ashgrove, not for friendship. The paper falls due at the turn of the quarter. Six weeks. I shall be sorry to see it come to that.\"",
-   "direction": "perfect good humour; the threat in the courtesy",
-   "pause_after": 0.25
-  },
-  {
-   "n": 93,
+   "n": 86,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "He rose, and bowed.",
    "pause_after": 0.25
   },
   {
-   "n": 94,
+   "n": 87,
    "voice": "VOSS",
    "role": "dialogue",
    "text": "\"I have never in my life taken a thing that was not offered.\"",
-   "direction": "perfect good humour; the threat in the courtesy",
+   "direction": "gently; not blinking; the threat in the courtesy",
    "pause_after": 0.5
   },
   {
-   "n": 95,
+   "n": 88,
    "voice": "EDRIC",
    "role": "dialogue",
    "text": "\"My lord,\"",
@@ -723,51 +670,51 @@
    "pause_after": 0.25
   },
   {
-   "n": 96,
+   "n": 89,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "said my father.",
    "pause_after": 0.5
   },
   {
-   "n": 97,
+   "n": 90,
    "voice": "VOSS",
    "role": "dialogue",
    "text": "\"Please. We shall dine again before then, I hope. Madam.\"",
-   "direction": "gracious, bowing out",
+   "direction": "perfect good humour; gracious, bowing out",
    "pause_after": 0.25
   },
   {
-   "n": 98,
+   "n": 91,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "He bowed to my mother.",
    "pause_after": 0.25
   },
   {
-   "n": 99,
+   "n": 92,
    "voice": "VOSS",
    "role": "dialogue",
    "text": "\"Young ladies. A most excellent mutton.\"",
-   "direction": "gracious, bowing out",
+   "direction": "perfect good humour; gracious, bowing out",
    "pause_after": 0.5
   },
   {
-   "n": 100,
+   "n": 93,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "He went by behind my chair on his way to the door. His gloved left hand came down for the length of a breath on the carved back of it, as a man steadies himself on a pew, and through the oak, faint and high, I felt something sing, like a plucked wire. Then it was gone. The house had been humming at me all that summer, the marsh, the old wall, the stair, and I put it down to that.",
    "pause_after": 0.5
   },
   {
-   "n": 101,
+   "n": 94,
    "voice": "WREN_NARRATOR",
    "role": "narration",
-   "text": "And the priest rose, and the steward rose, and they went out to their rooms, and the door shut, and my father sat in his chair at the head of the table, with his spectacles in his hand, and looked at nothing at all.",
+   "text": "And the priest rose, and the steward rose, and they went out to their rooms, and the door shut, and my father sat in his chair at the head of the table, and looked at nothing at all.",
    "pause_after": 0.5
   },
   {
-   "n": 102,
+   "n": 95,
    "voice": "ISOLDE",
    "role": "dialogue",
    "text": "\"Edric,\"",
@@ -775,14 +722,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 103,
+   "n": 96,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "said my mother.",
    "pause_after": 0.5
   },
   {
-   "n": 104,
+   "n": 97,
    "voice": "EDRIC",
    "role": "dialogue",
    "text": "\"I am quite well, Isolde.\"",
@@ -790,7 +737,7 @@
    "pause_after": 0.5
   },
   {
-   "n": 105,
+   "n": 98,
    "voice": "ISOLDE",
    "role": "dialogue",
    "text": "\"You are shaking.\"",
@@ -798,7 +745,7 @@
    "pause_after": 0.5
   },
   {
-   "n": 106,
+   "n": 99,
    "voice": "EDRIC",
    "role": "dialogue",
    "text": "\"Yes,\"",
@@ -806,14 +753,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 107,
+   "n": 100,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "said my father.",
    "pause_after": 0.25
   },
   {
-   "n": 108,
+   "n": 101,
    "voice": "EDRIC",
    "role": "dialogue",
    "text": "\"That's the cold.\"",
@@ -821,35 +768,35 @@
    "pause_after": 2.0
   },
   {
-   "n": 109,
+   "n": 102,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I couldn't sleep.",
    "pause_after": 0.5
   },
   {
-   "n": 110,
+   "n": 103,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "Maribel had gone to her room at ten with a face like paper. I had lain in the old nursery for an hour in the dark, with the other bed empty, and listened to the house settle, the stair and the beam, the slow tick of the lime tree in the draught. Then I'd put on my gown and gone out on the gallery in my bare feet, because there was a light below.",
    "pause_after": 0.5
   },
   {
-   "n": 111,
+   "n": 104,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "It was in the hall. A lamp on the table, and two figures by the door. One of them was my father, still in his best coat, with his hands behind him. The other was Petch.",
    "pause_after": 0.5
   },
   {
-   "n": 112,
+   "n": 105,
    "voice": "WREN_NARRATOR",
    "role": "narration",
-   "text": "I stopped at the top of the stairs. I hadn't meant to hear. It was a thing I'd learned young, in the old nursery with the door ajar: never be where you can be seen, and then you can't be blamed for what you've seen.",
+   "text": "I stopped at the top of the stairs. I hadn't meant to hear. I'd learned it young, in the old nursery with the door ajar: never be where you can be seen, and then you can't be blamed for what you've seen.",
    "pause_after": 0.5
   },
   {
-   "n": 113,
+   "n": 106,
    "voice": "EDRIC",
    "role": "dialogue",
    "text": "\"The spring,\"",
@@ -857,14 +804,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 114,
+   "n": 107,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "my father said. His voice was low.",
    "pause_after": 0.25
   },
   {
-   "n": 115,
+   "n": 108,
    "voice": "EDRIC",
    "role": "dialogue",
    "text": "\"The wagons that came through the depot. The sealed ones. How many?\"",
@@ -872,7 +819,7 @@
    "pause_after": 0.5
   },
   {
-   "n": 116,
+   "n": 109,
    "voice": "PETCH",
    "role": "dialogue",
    "text": "\"Eleven, my lord,\"",
@@ -880,14 +827,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 117,
+   "n": 110,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "said Petch.",
    "pause_after": 0.5
   },
   {
-   "n": 118,
+   "n": 111,
    "voice": "EDRIC",
    "role": "dialogue",
    "text": "\"Eleven.\"",
@@ -895,14 +842,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 119,
+   "n": 112,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "A pause.",
    "pause_after": 0.25
   },
   {
-   "n": 120,
+   "n": 113,
    "voice": "EDRIC",
    "role": "dialogue",
    "text": "\"In the spring. And in the summer?\"",
@@ -910,15 +857,15 @@
    "pause_after": 0.5
   },
   {
-   "n": 121,
+   "n": 114,
    "voice": "PETCH",
    "role": "dialogue",
-   "text": "\"Nine. Two more, last month. They don't stop long. A night at the yard, and gone before light.\"",
+   "text": "\"Nine so far. Two of them last month. They don't stop long. A night at the yard, and gone before light.\"",
    "direction": "plain, low",
    "pause_after": 0.5
   },
   {
-   "n": 122,
+   "n": 115,
    "voice": "EDRIC",
    "role": "dialogue",
    "text": "\"The Church's seal on the tilts.\"",
@@ -926,21 +873,21 @@
    "pause_after": 0.5
   },
   {
-   "n": 123,
+   "n": 116,
    "voice": "PETCH",
    "role": "dialogue",
    "text": "\"Aye, my lord.\"",
    "pause_after": 0.5
   },
   {
-   "n": 124,
+   "n": 117,
    "voice": "EDRIC",
    "role": "dialogue",
    "text": "\"And the escort? Always the same?\"",
    "pause_after": 0.5
   },
   {
-   "n": 125,
+   "n": 118,
    "voice": "PETCH",
    "role": "dialogue",
    "text": "\"Four men in grey, my lord. They pay in advance. In silver. I never saw a one of them open a tilt.\"",
@@ -948,14 +895,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 126,
+   "n": 119,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "Petch cleared his throat.",
    "pause_after": 0.25
   },
   {
-   "n": 127,
+   "n": 120,
    "voice": "PETCH",
    "role": "dialogue",
    "text": "\"You were paid for the stabling, my lord. And for not counting.\"",
@@ -963,14 +910,14 @@
    "pause_after": 0.5
   },
   {
-   "n": 128,
+   "n": 121,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "The silence in the hall went on for a good while.",
    "pause_after": 0.5
   },
   {
-   "n": 129,
+   "n": 122,
    "voice": "EDRIC",
    "role": "dialogue",
    "text": "\"I was paid,\"",
@@ -978,14 +925,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 130,
+   "n": 123,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "said my father.",
    "pause_after": 0.25
   },
   {
-   "n": 131,
+   "n": 124,
    "voice": "EDRIC",
    "role": "dialogue",
    "text": "\"Yes.\"",
@@ -993,7 +940,7 @@
    "pause_after": 0.5
   },
   {
-   "n": 132,
+   "n": 125,
    "voice": "PETCH",
    "role": "dialogue",
    "text": "\"My lord, I never said...\"",
@@ -1001,7 +948,7 @@
    "pause_after": 0.5
   },
   {
-   "n": 133,
+   "n": 126,
    "voice": "EDRIC",
    "role": "dialogue",
    "text": "\"No, Petch. You didn't.\"",
@@ -1009,14 +956,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 134,
+   "n": 127,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "He was looking at the lamp.",
    "pause_after": 0.25
   },
   {
-   "n": 135,
+   "n": 128,
    "voice": "EDRIC",
    "role": "dialogue",
    "text": "\"I should like you to find out where they go. After. East of the cross. Quietly. I don't want anyone told, and I don't want to be told why you wish to know. I want you to tell me, and I shall know.\"",
@@ -1024,14 +971,14 @@
    "pause_after": 0.5
   },
   {
-   "n": 136,
+   "n": 129,
    "voice": "PETCH",
    "role": "dialogue",
    "text": "\"Aye, my lord.\"",
    "pause_after": 0.5
   },
   {
-   "n": 137,
+   "n": 130,
    "voice": "EDRIC",
    "role": "dialogue",
    "text": "\"It may be nothing.\"",
@@ -1039,14 +986,14 @@
    "pause_after": 0.5
   },
   {
-   "n": 138,
+   "n": 131,
    "voice": "PETCH",
    "role": "dialogue",
    "text": "\"Aye.\"",
    "pause_after": 0.5
   },
   {
-   "n": 139,
+   "n": 132,
    "voice": "EDRIC",
    "role": "dialogue",
    "text": "\"It is very probably nothing,\"",
@@ -1054,14 +1001,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 140,
+   "n": 133,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "my father said.",
    "pause_after": 0.25
   },
   {
-   "n": 141,
+   "n": 134,
    "voice": "EDRIC",
    "role": "dialogue",
    "text": "\"A convoy of some kind. Perhaps hospital stores. The Church has been generous with the army. They would have the right of the road.\"",
@@ -1069,14 +1016,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 142,
+   "n": 135,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "He took off his spectacles and held them.",
    "pause_after": 0.25
   },
   {
-   "n": 143,
+   "n": 136,
    "voice": "EDRIC",
    "role": "dialogue",
    "text": "\"I have not looked, Petch. For two years I have taken the silver and not looked. I should like to have it said, tonight, that it was a stupid thing to do. Whoever hears.\"",
@@ -1084,7 +1031,7 @@
    "pause_after": 0.5
   },
   {
-   "n": 144,
+   "n": 137,
    "voice": "PETCH",
    "role": "dialogue",
    "text": "\"It was not stupid, my lord.\"",
@@ -1092,7 +1039,7 @@
    "pause_after": 0.5
   },
   {
-   "n": 145,
+   "n": 138,
    "voice": "EDRIC",
    "role": "dialogue",
    "text": "\"It was convenient. That is not the same.\"",
@@ -1100,21 +1047,21 @@
    "pause_after": 0.5
   },
   {
-   "n": 146,
+   "n": 139,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "He put the spectacles back on. Petch took his spear from the wall and went out by the kitchen. The door shut. My father stood in the hall with the lamp. After a while he put out his hand and turned the lamp down, and stood in the dark.",
    "pause_after": 0.5
   },
   {
-   "n": 147,
+   "n": 140,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I went back to my bed. I didn't make a sound.",
    "pause_after": 0.5
   },
   {
-   "n": 148,
+   "n": 141,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "Eleven wagons, I thought. A Church seal on the tilts. Silver in advance.",
@@ -1125,35 +1072,35 @@
    "pause_after": 0.5
   },
   {
-   "n": 149,
+   "n": 142,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I had heard of a wagon like that once, from Quill, over his counter, with the pen turning in his fingers: grey canvas, down off the ridges twice a year and out the east road to Sallow Cross, and the week after it, always, a closed cart coming back. I had found out what the closed cart carried. I had not thought to ask what the grey one did on the way.",
    "pause_after": 2.0
   },
   {
-   "n": 150,
+   "n": 143,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "My mother tried in the morning.",
    "pause_after": 0.5
   },
   {
-   "n": 151,
+   "n": 144,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I found her in the morning room at eight, at the escritoire, in her dark gown with the lamp still lit beside her. She'd been up. There were four letters on the blotter and a fifth half written, in her small, upright, finished hand, and the pen had stopped halfway through a word. She was reading something with her mouth very thin.",
    "pause_after": 0.5
   },
   {
-   "n": 152,
+   "n": 145,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "She looked up when I came in. She didn't say good morning. She said,",
    "pause_after": 0.25
   },
   {
-   "n": 153,
+   "n": 146,
    "voice": "ISOLDE",
    "role": "dialogue",
    "text": "\"I have asked Brother Clement to breakfast.\"",
@@ -1161,7 +1108,7 @@
    "pause_after": 0.5
   },
   {
-   "n": 154,
+   "n": 147,
    "voice": "WREN_YOUNG",
    "role": "dialogue",
    "text": "\"Mother...\"",
@@ -1169,7 +1116,7 @@
    "pause_after": 0.5
   },
   {
-   "n": 155,
+   "n": 148,
    "voice": "ISOLDE",
    "role": "dialogue",
    "text": "\"There is a canon.\"",
@@ -1177,14 +1124,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 156,
+   "n": 149,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "She laid the page down.",
    "pause_after": 0.25
   },
   {
-   "n": 157,
+   "n": 150,
    "voice": "ISOLDE",
    "role": "dialogue",
    "text": "\"The Indulgence of the Levy. A house with men under arms in the Crown's service may not be pressed for debt in the season of the field. It is very old. It was made in the first years of the Sunburst, and nobody has put it to the test in a century, but it is canon, and it binds the Court of Debts.\"",
@@ -1192,14 +1139,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 158,
+   "n": 151,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "She stopped.",
    "pause_after": 0.25
   },
   {
-   "n": 159,
+   "n": 152,
    "voice": "ISOLDE",
    "role": "dialogue",
    "text": "\"I have been looking for it since two in the morning. It was in your grandfather's library. I want to put it to the Church's own notary, in the Church's own words, before he has a cup of tea.\"",
@@ -1207,14 +1154,14 @@
    "pause_after": 0.5
   },
   {
-   "n": 160,
+   "n": 153,
    "voice": "WREN_YOUNG",
    "role": "dialogue",
    "text": "\"He'll say...\"",
    "pause_after": 0.5
   },
   {
-   "n": 161,
+   "n": 154,
    "voice": "ISOLDE",
    "role": "dialogue",
    "text": "\"He'll say what he says. I'll have said it first.\"",
@@ -1222,21 +1169,21 @@
    "pause_after": 0.5
   },
   {
-   "n": 162,
+   "n": 155,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I sat down. I'd never seen her so alive. She sat as straight as ever, but there was a colour in her face, a dull high red on the cheekbones, and a stiff, dreadful energy, like a woman running at a wall.",
    "pause_after": 0.5
   },
   {
-   "n": 163,
+   "n": 156,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "Brother Clement came in at nine. He took his tea standing. He listened to my mother put it, to the end, in a perfectly level voice, with the book open in front of her and her finger under the line, and he said",
    "pause_after": 0.25
   },
   {
-   "n": 164,
+   "n": 157,
    "voice": "CLEMENT",
    "role": "dialogue",
    "text": "\"Yes\"",
@@ -1244,14 +1191,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 165,
+   "n": 158,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "twice, and",
    "pause_after": 0.25
   },
   {
-   "n": 166,
+   "n": 159,
    "voice": "CLEMENT",
    "role": "dialogue",
    "text": "\"Quite,\"",
@@ -1259,14 +1206,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 167,
+   "n": 160,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "and at the end he put the cup down and smiled, with a kind of gentle regret that I had never seen on a face before.",
    "pause_after": 0.5
   },
   {
-   "n": 168,
+   "n": 161,
    "voice": "CLEMENT",
    "role": "dialogue",
    "text": "\"Lady Ashgrove, that is a most excellent point.\"",
@@ -1274,7 +1221,7 @@
    "pause_after": 0.5
   },
   {
-   "n": 169,
+   "n": 162,
    "voice": "ISOLDE",
    "role": "dialogue",
    "text": "\"Thank you.\"",
@@ -1282,7 +1229,7 @@
    "pause_after": 0.5
   },
   {
-   "n": 170,
+   "n": 163,
    "voice": "CLEMENT",
    "role": "dialogue",
    "text": "\"It is, however, the Indulgence of the Levy as regards debts owing to the Crown.\"",
@@ -1290,22 +1237,22 @@
    "pause_after": 0.25
   },
   {
-   "n": 171,
+   "n": 164,
    "voice": "WREN_NARRATOR",
    "role": "narration",
-   "text": "He said it as a man says a thing he has said many times, to a great many people, in a great many rooms.",
+   "text": "He said it as if he had said it many times, to a great many people, in a great many rooms.",
    "pause_after": 0.25
   },
   {
-   "n": 172,
+   "n": 165,
    "voice": "CLEMENT",
    "role": "dialogue",
-   "text": "\"It protects a house from the Crown's own exactions in the season of the field. It was never extended to private paper. The Court has been quite clear on that. It was tested, in fact, at Marren, in the year before last. A very similar case.\"",
+   "text": "\"It protects a house from the Crown's own exactions in the season of the field. It was never extended to private paper. The Court has been clear on that. It was tested, in fact, at Marren, in the year before last. A very similar case.\"",
    "direction": "a thing he has said in many rooms; kindly, exact",
    "pause_after": 0.5
   },
   {
-   "n": 173,
+   "n": 166,
    "voice": "ISOLDE",
    "role": "dialogue",
    "text": "\"I see.\"",
@@ -1313,7 +1260,7 @@
    "pause_after": 0.5
   },
   {
-   "n": 174,
+   "n": 167,
    "voice": "CLEMENT",
    "role": "dialogue",
    "text": "\"I am so sorry.\"",
@@ -1321,14 +1268,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 175,
+   "n": 168,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "He was. It was the dreadful thing.",
    "pause_after": 0.25
   },
   {
-   "n": 176,
+   "n": 169,
    "voice": "CLEMENT",
    "role": "dialogue",
    "text": "\"I wish very much that it were otherwise.\"",
@@ -1336,7 +1283,7 @@
    "pause_after": 0.5
   },
   {
-   "n": 177,
+   "n": 170,
    "voice": "ISOLDE",
    "role": "dialogue",
    "text": "\"There is also the guarantee of a kinsman,\"",
@@ -1344,14 +1291,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 178,
+   "n": 171,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "said my mother.",
    "pause_after": 0.25
   },
   {
-   "n": 179,
+   "n": 172,
    "voice": "ISOLDE",
    "role": "dialogue",
    "text": "\"A cousin of my husband's. Lord Tallis. He has said he will stand surety for the principal.\"",
@@ -1359,7 +1306,7 @@
    "pause_after": 0.5
   },
   {
-   "n": 180,
+   "n": 173,
    "voice": "CLEMENT",
    "role": "dialogue",
    "text": "\"I shall be glad to see the instrument. The Court accepts a surety from a house of the first rank.\"",
@@ -1367,14 +1314,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 181,
+   "n": 174,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "He bowed.",
    "pause_after": 0.25
   },
   {
-   "n": 182,
+   "n": 175,
    "voice": "CLEMENT",
    "role": "dialogue",
    "text": "\"Lord Tallis's rank, I believe, is the fourth.\"",
@@ -1382,7 +1329,7 @@
    "pause_after": 0.5
   },
   {
-   "n": 183,
+   "n": 176,
    "voice": "ISOLDE",
    "role": "dialogue",
    "text": "\"I see,\"",
@@ -1390,14 +1337,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 184,
+   "n": 177,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "my mother said again.",
    "pause_after": 0.5
   },
   {
-   "n": 185,
+   "n": 178,
    "voice": "CLEMENT",
    "role": "dialogue",
    "text": "\"I will carry the letter to the Court myself, Lady Ashgrove, if you wish it. And I shall mention the Indulgence. It will do no harm.\"",
@@ -1405,14 +1352,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 186,
+   "n": 179,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "He took up his hat.",
    "pause_after": 0.25
   },
   {
-   "n": 187,
+   "n": 180,
    "voice": "CLEMENT",
    "role": "dialogue",
    "text": "\"I think you have done everything a lady could.\"",
@@ -1420,7 +1367,7 @@
    "pause_after": 0.5
   },
   {
-   "n": 188,
+   "n": 181,
    "voice": "ISOLDE",
    "role": "dialogue",
    "text": "\"Thank you, Brother.\"",
@@ -1428,21 +1375,21 @@
    "pause_after": 0.5
   },
   {
-   "n": 189,
+   "n": 182,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "She said it in a perfectly even voice. She sat there in the morning room with the book in front of her and her hands folded, and when he had gone out and shut the door she took the half-written letter and laid it face down on the blotter, and sat looking at the back of it.",
    "pause_after": 0.5
   },
   {
-   "n": 190,
+   "n": 183,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I don't know how long. Nobody came in.",
    "pause_after": 0.5
   },
   {
-   "n": 191,
+   "n": 184,
    "voice": "WREN_YOUNG",
    "role": "dialogue",
    "text": "\"Mother.\"",
@@ -1450,7 +1397,7 @@
    "pause_after": 0.5
   },
   {
-   "n": 192,
+   "n": 185,
    "voice": "ISOLDE",
    "role": "dialogue",
    "text": "\"I am quite well.\"",
@@ -1458,14 +1405,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 193,
+   "n": 186,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "She didn't turn her head.",
    "pause_after": 0.25
   },
   {
-   "n": 194,
+   "n": 187,
    "voice": "ISOLDE",
    "role": "dialogue",
    "text": "\"Go and see to your sister, Wren. She'll be at the window.\"",
@@ -1473,14 +1420,14 @@
    "pause_after": 0.5
   },
   {
-   "n": 195,
+   "n": 188,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I went. I stopped at the door.",
    "pause_after": 0.5
   },
   {
-   "n": 196,
+   "n": 189,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I wanted very much to say, I'll fix it. I wanted to say, there is a thing I've done, and a man called Quill, and there will be grain in the Ashgrove barns by the frost. I wanted to put my hand on her shoulder. She'd have flinched. We were not a house that touched.",
@@ -1491,7 +1438,7 @@
    "pause_after": 0.5
   },
   {
-   "n": 197,
+   "n": 190,
    "voice": "WREN_YOUNG",
    "role": "dialogue",
    "text": "\"I'll see to her,\"",
@@ -1499,98 +1446,128 @@
    "pause_after": 0.25
   },
   {
-   "n": 198,
+   "n": 191,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I said.",
    "pause_after": 0.5
   },
   {
-   "n": 199,
+   "n": 192,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I went out, and left her sitting very upright in the grey light with the book open on the desk, and her hands folded, and the whole of her listening to a house that was no longer hers.",
    "pause_after": 2.0
   },
   {
-   "n": 200,
+   "n": 193,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "They left at noon.",
    "pause_after": 0.5
   },
   {
-   "n": 201,
+   "n": 194,
    "voice": "WREN_NARRATOR",
    "role": "narration",
-   "text": "I watched from the gallery, as I'd watched them come. The baron had spent an hour that morning in the depot yard, in his gloves, looking at the sheds and the stable and the loading dock, with the steward beside him, and my father had stood in the doorway of the counting-house and not gone out. Then they came up the drive again, seven horses, and mounted at the foot of the steps, and the baron raised his hat to the house.",
+   "text": "I watched from the gallery, as I'd watched them come. The baron had spent an hour that morning in the depot yard, in his gloves, looking at the sheds and the stable and the loading dock, with the steward beside him, and my father had stood in the doorway of the counting-house and not gone out. Then they came up the drive again, seven horses, and my father went down the steps to them, in his best coat, and took the baron a few paces aside, with his hands behind him. He spoke low, and not long, to the baron's boots rather than his face. I caught none of it. I caught the baron's answer, because that voice carried.",
    "pause_after": 0.5
   },
   {
-   "n": 202,
+   "n": 195,
+   "voice": "VOSS",
+   "role": "dialogue",
+   "text": "\"The commissary. Yes. I had thought you might say the Crown.\"",
+   "direction": "low, overheard from the gallery; dry, courteous",
+   "pause_after": 0.25
+  },
+  {
+   "n": 196,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "He smiled.",
+   "pause_after": 0.25
+  },
+  {
+   "n": 197,
+   "voice": "VOSS",
+   "role": "dialogue",
+   "text": "\"A man should be careful of what he has been lent. Well.\"",
+   "direction": "low, overheard from the gallery; dry, courteous",
+   "pause_after": 0.5
+  },
+  {
+   "n": 198,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "They mounted at the foot of the steps, and the baron raised his hat to the house.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 199,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "The priest was the last.",
    "pause_after": 0.5
   },
   {
-   "n": 203,
+   "n": 200,
    "voice": "WREN_NARRATOR",
    "role": "narration",
-   "text": "He took the reins from the groom and stood a moment by the cob's head, looking up at the house. Not at my father, standing in the doorway. Not at my mother, who hadn't come down. At the gallery. At the long, curtained window, behind which I was standing with my hand on the cloth.",
+   "text": "He took the reins from the groom and stood a moment by the cob's head, looking up at the house. Not at my father, standing on the step. Not at my mother, who hadn't come down. At the gallery. At the long, curtained window, behind which I was standing with my hand on the cloth.",
    "pause_after": 0.5
   },
   {
-   "n": 204,
+   "n": 201,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "He couldn't have seen me. I was behind the curtain. I'd been behind it for years.",
    "pause_after": 0.5
   },
   {
-   "n": 205,
+   "n": 202,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "He smiled, a small, grave, courteous smile. And he took a little book from his sleeve and a stub of pencil, and wrote something down.",
    "pause_after": 0.5
   },
   {
-   "n": 206,
+   "n": 203,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I watched them ride away down the drive, between the stumps of the limes, with the grey light on their backs, and I stood there until the last of them was past the new gate posts and out of sight. Then I put my hand to my mouth, and found it was cold.",
    "pause_after": 0.5
   },
   {
-   "n": 207,
+   "n": 204,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "Six weeks.",
    "pause_after": 0.5
   },
   {
-   "n": 208,
+   "n": 205,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I had been counting since the library. The grain wouldn't sell till the first frost. Lowrie's Rake wouldn't strike for a season. I'd known that, and I had thought, with the blind, comfortable arrogance of a woman who'd spent two years thinking she knew how wars went, that it would be enough.",
    "pause_after": 0.5
   },
   {
-   "n": 209,
+   "n": 206,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "It wasn't going to be enough.",
    "pause_after": 0.5
   },
   {
-   "n": 210,
+   "n": 207,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "There was no law left to try. My mother had tried it, in the morning, in the proper words, and been answered. And on the far side of the six weeks was a man who hadn't taken the thing he hadn't been offered, in a pair of grey gloves, who had folded his napkin in half like my mother and put it beside his plate.",
    "pause_after": 0.5
   },
   {
-   "n": 211,
+   "n": 208,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I went down and found my sister.",
