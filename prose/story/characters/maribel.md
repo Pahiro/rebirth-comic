@@ -120,3 +120,53 @@ the chapter and how she learned it; what she suspects; what she has decided; wha
 ### Ch 8 onward
 
 *(To be filled from review. Not yet written.)*
+
+## Arc 3 ledger (ch 30-44; updated 2026-11-25 from the prose and `reviews/arc3-maribel.md`)
+
+*Written from the prose; the prose wins where this disagrees. Chapter numbers only (line numbers drift). Findings and open gaps: `reviews/arc3-maribel.md`.*
+
+**Where she stands at the start of the arc.** Twenty (three years older than Wren, who is seventeen). Her betrothal to Merrow collapsed in arc 1 and she has not married. She is Wren's
+partner in the family's war against the debt (Wren's weapons are on the battlefield, Maribel's in the courts), and she writes Father's letters to the commissary. She still
+holds to her rule: she does not ask what the soldier does.
+
+**Ch 31-32.** Meets Wren at the door ("I'm not going to ask where you've been"). Learns the debt has doubled and that Voss holds it. At Voss's dinner hears him offer to tear up the
+paper for the depot and tolls, and Father refuse ("The army eats from that depot"). Sees Mother fold her napkin when Halden is named, and again when Voss folds his.
+
+**Ch 33.** Told by Wren, through Quill, that there is grain and a claim in the hill farms and has been since Wren was fifteen (a second secret taken without a fight). Says the old line
+back to her, turned over: "You're the cleverest person in this whole house", then "Then I'll write the letters... Somebody in this family has to be good at something you can say out loud."
+Brings Tomas Reyne; he stays nine days and nobody asks him to leave.
+**Holding to:** "Then I'll write the letters."
+
+**Ch 34.** Writes nineteen letters in nineteen voices; Reyne reads the Compact in the seals ("They don't have to say no. They only have to be busy"). Hears Clement name the lane when he
+reads the Order ("The House of Ashgrove's visits to Cobb's Ford are, I am told, a good deal remarked on in that lane"). He does not look at her; she makes a small sound. Sits up the night in the
+library, her cold hand on Wren's, and falls asleep on her shoulder while Mother searches the canon.
+**Holding to:** "I'll write the twentieth."
+
+**Ch 36.** Says her goodbye in the nursery at six; Wren says a fortnight; Maribel says "I'll count it" and asks nothing else.
+
+**Ch 39.** Counts sixteen days ("I said a fortnight. It was sixteen days."). On the stair in the dark, in her stockings: takes Wren's rag-wrapped hand to the lamp ("Are you hurt? Never mind. Is it *over*?").
+Told to go to Cobb's Ford at dawn like any first Dawnday and bring Rook out by the hill road to a boy in a cap, and tell no one; says only "There'll be a clerk on that lane. You heard what Brother Clement said about the visits."
+Agrees; "I'll need the grey cloak. And Mags." / "I haven't the time to be thanked."
+
+**Ch 40.** Waits out the Church's clerk at Marta's kitchen for three days. Marta says "Take her" unasked. Takes Rook out on the fourth morning, in her own cloak, on the groom's saddle, to Nib at the old bridge
+(Rook, to Nib: "You're late."). Back after midnight on the fourth night, after Mother has waited and brushed Wren's hair.
+- *The cold-feet scene.* Confesses: she has known since Wren was four ("you were cold as a stone, with the window open behind you and your face wet... I thought, *I do not want to know*"); "I was afraid of what I'd have to do if I knew."
+  She went down to Father's library door the night before with her hand up to knock; she had put together what "being taken" meant and where Wren would go on the road; she stood until her arm shook and did not knock.
+- *Is shown the power:* the candle bends to Wren's palm, the frost on the sill runs to water, Wren's eyes go gold. Told: something that "isn't only human"; born in her; she has chosen some more of it; the Church wants it; Voss was killed with a knife ("Hob's. In my boot"). **Not told** of the rebirth (Bennet, 2026-11-25).
+- *Says:* "You ought to have asked me... I'd have said, *I'll carry anything but not knowing what it is.*" / "I'm frightened of you. And I'm not." / "Whatever it is, it's still got to ask me whether I'm cold." / "I'm going to get this house out of debt by spring... you are going to come home."
+  Plans the code with Quill (the price of oats in Wendle, and whether it rains).
+- *Learns:* that Mother braided Wren every morning until the braid was cut and watched from the glass; "I was jealous for three years. I didn't know she was afraid."
+- Takes the sword from the loft behind the second beam and gives it to Hob in the stable before light; asks nothing ("I'm not asking"). **Last words to Wren:** "I'm glad you're warm."
+
+**Ch 41.** In the hall, in grey, held by Mags. When Father strikes the name she tears loose and cries "*Father*—you *can't*... She didn't—you don't *know*—she was—" and **stops herself**: she has every word, and she knows what it would cost with the Lances on the wall. Father: "Be silent." / "You will go to your room." Mags takes her. She does not see the dawnmilk or the cart.
+
+**Ch 43.** Her note reaches Wren in Wendle through Quill, in the bottom of Reyne's sample sack under the oats, where no Examiner has looked: "Oats eleven and a half. Very fair, with a light wind. Hens laying well. Mother has lost a black ribbon off her glass,
+and says she never had one. M." She means it as news of the house. It tells Wren who tied the ribbon on the sword. She will write on Wednesdays. **Does not know** that Mother tied it, or that Wren does.
+
+**What she suspects, and has decided not to ask.** That Father has a plan he will not say, and that it will cost Wren (said aloud, ch 40); that Mother knows more than she says; what Wren did in the Ironhills beyond the knife; and who Rook is to her.
+**Holding to (echo-check):** "I'm not going to ask where you've been" (ch 31); "I'm not asking" (ch 40, the sword, once); "I'll write the twentieth" (ch 34); "I was afraid of what I'd have to do if I knew" (ch 40); "I'm frightened of you. And I'm not" (ch 40).
+
+**Open gaps (proposals for Bennet, from the review).**
+1. When did she first suspect "money"? Option A: she guessed a hoard from the grain Wren told Father to hold at midwinter. Option B: she took it as a miracle and asked later.
+2. Reyne: the page makes them a couple before they are (ch 40, "I'm going to marry Tomas"). Proposal: the marriage is not new to her, only unsaid; ch 34's nine days is the beat.
+3. The ladder on the end wall of the house (ch 31) is still there in ch 41; she would have had it mended. Left as a sign that nobody came back to the leads.

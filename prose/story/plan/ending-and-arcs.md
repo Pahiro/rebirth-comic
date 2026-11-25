@@ -220,7 +220,7 @@ LoRA matters. Later chapters could be leaner, at 40–60 panels like most webtoo
 |---|---|---|---|---|---|
 | **1** | 1. Ninth Grade | 1–14 | 0–15 | Rebirth, the bargain, the first drake, the trials, Merrow's charity and **finding Rook (4)**, Rusk's death. | Vharoth wakes |
 | | 2. The Iron Company | 15–29 | 15–17 | Mercenary in disguise in the war's first campaigns. Gage and the brothers who don't know her. Rook (4–6) is hidden with a foster family; Wren visits as "the soldier", with a carved animal each time. Brenna forges her sword. Her first true dragon. **Old Tam dies, ten years early, because she saved Gage.** Ends on **Rook's first breath** (6): kept from the Kindling Rite, where the Church takes pale-eyed children, she's taught the Ninefold Draw by Wren on the hill the morning the village children go down to the stone. No Kindling on any register is one of the threads that lead to the Fenns' door in arc 3. | — |
-| | 3. The Marriage Market | 30–42 | 17–18 | Ashgrove's debts; Baron Voss. She fixes the finances with future knowledge, catches Voss in the act, and is **cast out**. Her enemies come asking at the Fenns' door; Marta: "Take her." She takes Rook (7), who has already packed, and **founds her own company, the Ninth.** The Fenns live. *Season 1 ends.* | — |
+| | 3. The Examination | 30–44 | 17–18 | Ashgrove's debts; Baron Voss, creditor and the Church's agent. The Church, its eye back on her after the Gazette and Merrow's raving, orders her to an Examination under Voss's roof. She passes every test she can beat; Voss's hand finds her; she kills him in self-defence. Her father strikes her name from the Roll in front of the Church (the only legal door), the Church takes her and forces dawnmilk, and she escapes twenty Lances by letting the Drover's pull loose in the Greywood. Maribel fetches Rook before the Church comes. She **founds her own company, the Ninth.** The Fenns live. *Season 1 ends.* | — |
 | **2** | 4. The Drowned Queen | 43–58 | 18–19 | The Saltreach sea war and the Church hatchery. **Rook is lost at sea** (see below). Sarneth dies in Wren's grief. | **Sarneth** (battle) |
 | | 5. The Living Mountain | 59–74 | 19–21 | The tribal war. Halden's village order; **Joren is branded** and drifts into the Ninth. Rook (8–10) takes up the spear. | **Ostrakar** (willing) |
 | | 6. The Ghost of Solmere | 75–88 | 21–22 | Capital intrigue and honeypots. Hesk in the undercity. **Midpoint reveal:** the earlier regressors and what the Elders are. *Season 2 ends* on Rook seeing Wren's shadow move wrong, discovering the hearts Wren has hidden from her, and stepping back from her for the first time. | **Hesk** (willing) |
@@ -270,10 +270,10 @@ LoRA matters. Later chapters could be leaner, at 40–60 panels like most webtoo
 ### Who ever learns it (Bennet, 2026-11-23)
 - **Nobody, until arc 10.** Cassian never knew; old-life Rook told nobody. The reader can piece it
   together without being told: the empty seal column (ch 11), the cup rule (ch 2: "She never took a
-  cup from anybody's hand"), number nineteen's practised shake at Voss's dropper (ch 37). "Don't look
+  cup from anybody's hand"), number nineteen's practised shake at Voss's dropper (ch 38). "Don't look
   away. Okay?" on the altar (ch 2) is the rule she learned in the room by the works gate, where she
   was told to keep her eyes shut and didn't; and on the altar the girl who once ran doesn't.
-- **The habit this Rook doesn't have (ch 42).** She takes Odo's bowl out of a stranger's hands
+- **The habit this Rook doesn't have (ch 44).** She takes Odo's bowl out of a stranger's hands
   without looking up; Wren notices ("In the old life she'd never once taken a cup from anybody's hand
   but mine") and doesn't know why it's different.
 - **Arc 10, Auren (proposal).** His time dominion gives "glimpses of moments", and he has watched

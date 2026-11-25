@@ -1,46 +1,73 @@
 @narrator WREN_NARRATOR
-@para "I have read your letter" HILD | her letter: dry, square, honest
-@para "It is no use." HILD | her letter: plain
-@para "I want you to hear it plainly" HILD | her letter: hard, unsparing, weary
-@para "I am too old to be examined." HILD | her letter: one line, flat
-@para "Do whatever you are going to do" HILD | her letter: quiet, a blessing in disguise
+@para "I have read your letter" HILD | her letter: small, square, unwilling, kind underneath
+@para "It is no use. The paper" HILD | her letter: plain and sorry
+@para "I want you to hear it plainly" HILD | her letter: low, fast, ashamed
+@para "I am too old to be examined." HILD | her letter: one dry line
+@para "Do whatever you are going to do" HILD | her letter: an old woman's last permission
 @para "H." HILD | her letter: the initial
-q1 REYNE | reading over her shoulder; hopeful
-q2-3 MARIBEL | dry
-q4-6 REYNE | white about the mouth; working it out, angry
-q7 MARIBEL | tired, accusing a little
-q8 REYNE
-q9 MARIBEL | flat
-q10-11 REYNE | looking at her; quiet
-q12 MARIBEL | a small tired laugh; taking up the pen
-q13 LEM | sour, over the head of a hen
-q14 WREN_YOUNG | careful
-q15-17 LEM | dry; then gruffly honest about the Mother's face
-q18 HOB | tired, warning
-q19 NIB | bursting with it
-q20 HOB | weary
-q21 NIB | delighted
-q22-23 WREN_YOUNG | quiet, all business
-q24-25 HOB | to his boots; plain, steady, more words than he's used in years
-q26 WREN_YOUNG | quiet
-q27-29 NIB | no longer grinning; chin on knees; small and plain
-q30-32 NIB | proud of his work, then the words land
-q33 HOB | quietly
-q34 NIB
-q35-37 NIB | wiping his nose; frightened, matter-of-fact
-q38 WREN_YOUNG | cold
-q39-41 HOB | plain report; rubbing his face
-q42 WREN_YOUNG | flat
-q43-44 HOB | plain, then stopping
-q45 WREN_YOUNG | quiet
-q46-47 HOB | very quiet; the long freckled face gone still
-q48 NIB | small
-q49-50 HOB | alarmed; her name for the first time, then correcting himself
-q51 WREN_YOUNG | tight
-q52-53 HOB | not knowing the word; frightened
-q54-55 WREN_YOUNG | controlled, gentle
-q56 NIB | a small flat voice she has never heard from him
-q57-58 HOLLIN | memory, faint: drawing out a splinter; dry
-q59 WREN_GIRL | memory, faint: age 8, dutiful
-q60 HOLLIN | memory, faint: over her spectacles; dry, kind
-q61 WREN_YOUNG | alone in the dark; low, to herself
+q1 REYNE | reading over her shoulder; pleased, plain
+q2-3 MARIBEL | dry; a lady's bright confidence
+q4-6 REYNE | white about the mouth; then quiet and flat
+q7 MARIBEL | quiet
+q8 REYNE | low
+q9 MARIBEL | level
+q10-11 REYNE | gently; the hard truth
+q12 MARIBEL | a small tired laugh
+q13 LEM | dry; holding the mule's reins
+q14 WREN_YOUNG | quiet
+q15-17 LEM | sour and dry; kind underneath
+q18-19 PETCH | heavy; the voice of a man announcing a death
+q20 WREN_YOUNG | sharp
+q21 PETCH | gruff
+q22 WREN_YOUNG
+q23 PETCH
+q24-25 WREN_YOUNG | quick, low orders
+q26 EDRIC | quiet; carrying no more than a yard
+q27-28 CLEMENT | bowing to each in turn; mild, unhappy
+q29 WREN_NOVICE | demure, level
+q30-31 CLEMENT | taking out the case; reluctant
+q32 EDRIC | quiet
+q33 ISOLDE | controlled
+q34 CLEMENT | polite
+q35 ISOLDE | flat
+q36-37 CLEMENT | dry and good-natured; reading the terms
+q38 EDRIC | quiet
+q39 CLEMENT
+q40 EDRIC | not letting it go
+q41 CLEMENT | honest, which is the worst of it
+q42 EDRIC | low
+q43-46 CLEMENT | gently; then the lever, not looking at Maribel
+q47 EDRIC | steady
+q48 CLEMENT
+q49 EDRIC
+q50-51 CLEMENT | picking up his hat; sorry, truly
+q52-53 ISOLDE | perfectly even; then a woman asking for the lamp
+q54 EDRIC | quiet
+q55 ISOLDE | low
+q56-59 ISOLDE | without any colour at all; then very low, apologising
+q60-64 EDRIC | worn out and plain; laying out the sum
+q65 WREN_YOUNG | low
+q66-72 EDRIC | flat; then for once not sideways, almost ashamed
+q73-75 WREN_YOUNG | the part that is true
+q76 EDRIC | quiet
+q77 WREN_YOUNG | steady
+q78-79 EDRIC | a short dry breath of a laugh; then very quiet
+q80-82 EDRIC | turning his spectacles over; honest
+q83 WREN_YOUNG | quiet
+q84-88 EDRIC | tired and old; a father's order, almost humour
+q89 WREN_YOUNG | at the door
+q90-91 EDRIC | not looking up; dry
+q92 HOB | slow; to his boots
+q93 WREN_YOUNG
+q94 HOB
+q95 WREN_YOUNG
+q96-97 HOB | flat country voice
+q98 WREN_YOUNG
+q99-100 HOB | nodding slowly
+q101 NIB | a boy working out the price
+q102 WREN_YOUNG | low
+q103-105 NIB | quick, cocky, then picking at his foot
+q106-107 WREN_YOUNG | firm
+q108 NIB
+q109 WREN_YOUNG | firm
+q110-111 NIB | grinning with the gap

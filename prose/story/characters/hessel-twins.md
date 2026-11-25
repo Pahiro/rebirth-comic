@@ -88,3 +88,8 @@ differ, say which.
 ### Ch 13 onward
 
 *(To be filled from review. Not yet written.)*
+
+## Arc 3 ledger (ch 30, 44; rebuilt 2026-11-25)
+
+- **Ch 30:** Bram works out Ash is the Gazette's Lady Wren and keeps it to himself.
+- **Ch 44:** Corin: "*Lady Wren?*"; Bram: "I told you at the Gazette. I said *look at his boots*" (Corin: "You said *his* about *Hodge*"); "Ash, then. It's both." At the walk-out: "We were *always* coming. I'd like that on the record." / "I made a *mental* note." They are among the founders; Corin dies in arc 7.

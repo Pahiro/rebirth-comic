@@ -148,3 +148,11 @@ chapter and how he learned it; what he suspects; what he has decided; what chang
 ### Ch 8 onward
 
 *(To be filled from review. Not yet written.)*
+
+## Arc 3 ledger (ch 33-44; rebuilt 2026-11-25)
+
+- **Ch 33:** the Rake's price; "I'd not call it mad."
+- **Ch 36:** Voss names him without knowing it: "a rogue in Wendle... a claim called Lowrie's Rake, which he bought off an old man for a mule. I should like very much to know who sent him."
+- **Ch 39, 43:** receives Nib and Linnet two days after the Forty-Mile Stone and sends Nib back to wait at the old bridge; sends a runner to Hild by the beck road (her carts leave nine days before Wren arrives; result unknown); finds Rook a second house (a dyer's at the far end of Wendle, a stout silent woman); is the one who has Wren's sword waiting through Hob; the notice with its ten gold. Tells her at the table: "You didn't [lie to yourself beforehand]. You knew what you were buying... It only gets to be the shape you are."
+- **Ch 44:** the coal barge; "Eleven silver, little miss, for the passage. I'll put it on your account"; will come "when I can" with a wagon as quartermaster ("A woman can't run a company on a smock and a bad conscience"). Keeps Merrow's ledger and his own under the floor.
+- **Maribel's code** (grain, oats, the weather) goes through him from ch 40.

@@ -438,3 +438,34 @@ voices:
     who: Jory Ludd, an Iron Company sentry who joins the Ninth (ch 42)
     approved: {engine_voice: Zubenelgenubi, sample: results/samples/s-0084_JORY_A_zubenelgenubi.mp3, date: 2026-11-23}
     voice: Ordinary young sellsword; a sentry's challenge, then gaping, then shouting for the captain.
+
+  # --- Arc 3 rebuild (ch 34-44), added 2026-11-25; not yet sampled ---------------------------------
+  # engine_voice here is a proposal, not an approved voice. Cast through audio/tools/casting.py first.
+  CREWE:
+    who: Ser Matthias Crewe, Radiant captain of the Dawn's Lances; Halden's former vanguard captain (ch 41-42)
+    proposed: {engine_voice: Pulcherrima}
+    age: mid 30s
+    voice: >-
+      Easy, friendly, pleasant man with a soldier's calm; courteous to the point of kindness, never
+      raises his voice. The pleasantness is a tool: he never believes a word of it. Halden's captain.
+  RATHE:
+    who: Physician Rathe, the Church's physician at Harrow's End (ch 36-38)
+    proposed: {engine_voice: Charon}
+    age: about 50
+    voice: >-
+      Stout, pink, cheerful, kindly; a voice like a man who sells a very good cheese. Soft and
+      reassuring over a needle. At the end he screams like a hare.
+  AUBREY:
+    who: Sister Aubrey, the Dawn Sisters' physician with the Lances' column (ch 41-42)
+    proposed: {engine_voice: Vindemiatrix}
+    age: about 40
+    voice: Plain, square-faced woman; low and apologetic; "It's only milk." Ashamed and doing the job.
+  DOBB:
+    who: Dobb, the Ashgrove toll-keeper at the Millbeck cross depot (ch 42)
+    proposed: {engine_voice: Orus}
+    voice: Older countryman, flat and careful; says one thing and means another.
+  SERGEANT:
+    who: The Church's grey-coat sergeant who escorts Wren to Harrow's End (ch 36-38)
+    proposed: {engine_voice: Algenib}
+    voice: Man of forty with a face like a closed door; two or three words, no feeling.
+

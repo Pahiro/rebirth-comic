@@ -132,3 +132,10 @@ Nothing here carries into the new timeline; he remembers none of it.
 ### Ch 8 onward
 
 *(To be filled from review. Not yet written.)*
+
+## Arc 3 ledger (ch 30, 41-43; rebuilt 2026-11-25)
+
+- **Ch 30:** the Gazette announces his engagement to Seraphine Tarrow and his "honourable release" of Lady Wren.
+- **Ch 41:** a letter in his own words is read by Lisle in the Ashgrove hall: "I knew the Lady Wren Ashgrove as a novice at Brindle... where she served the wounded with a devotion that I have never forgotten... I beg the Church to take her alive and to deal with her in all mercy, that she may be led back to the Light... I send my own captain." The mercy is a performance (his old habit, "a better story"); it makes him the man who forgave her and sends Ser Matthias Crewe, his former vanguard captain, to handle her gently and alive.
+- **Ch 43:** a page of the Gazette pasted at the foot of the notice post: *The Champion of the Realm Prays for Mercy.*
+- **What he is afraid of (not on the page):** she is the one person outside the Iron Company who saw what he did at Ketter's Ford, and he told her the Scarrow plan "the way you tell a glass". He wants her quiet, alive and in the hands of someone he trusts.

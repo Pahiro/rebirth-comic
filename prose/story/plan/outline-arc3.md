@@ -1,429 +1,462 @@
-# Arc 3 outline: The Marriage Market (v0.2 DRAFT, 13 chapters, NOT signed off)
+# Arc 3 outline: The Examination (v0.3, 15 chapters; scene lists signed off 2026-11-25; prose drafted)
 
-Chapters 30–42, the end of Season 1. Wren is 17 at the start and 18 at the end; Rook goes from 6 to 7.
+Chapters 30-44, the end of Season 1. Wren is 17 at the start and 18 at the end; Rook goes from 6 to 7.
 About a year, from the spring Rook breathes (ch 29) to the next winter. Narration stays first person,
 past tense: Wren. By now the "I" is Wren's, and the arc is about her losing the last thing she still
 asked permission for: a family to answer to.
 
-**Status.** Everything here is a proposal assembled from `ending-and-arcs.md`, `supporting-cast.md`,
-`antagonists.md`, `pacing-review.md`, `threads.md` and `outline-arc2.md`. Nothing is signed off. Per
-CLAUDE.md, no prose is written until Bennet signs off this outline and the scene lists (step 8) and
-timelines (step 9) for each chapter. Names marked *(new)* are proposals.
+**Status.** Rebuilt 2026-11-25 from a long design discussion with Bennet (the chapter-audit style review
+after the audiobook: Wren's *planned* killing of Voss carried less weight than the disowning; Edric, Hob and
+Nib did not react to it; Wren was too calm; and "saving the children" repeated arc 1). This replaces
+`outline-arc3.md` v0.2 (the marriage-market-free "creditor" version). Scene lists signed off 2026-11-25; prose drafted the same day for review (see **As written**). Chapters 30-35 exist as
+prose and need only the small edits listed. Chapters 36-44 are rebuilt from a clean page; the old ch 36-42
+prose is kept in git as the superseded draft.
 
-**Timeline as written (ch 33–42).** Voss's visit is day 14, so quarter-day is day 56 and the quarter-eve night is day 55. Wren rides five days each way to the Ironhills; the return takes five more; the Church's Examiner arrives on about day 64 and Edric strikes her name the next morning (day 65). The day numbers in the scene lists above are approximate; the prose is the authority.
+**Old v0.2 ch 36-42 are superseded.** Their audio scripts and labels (`audio/scripts/ch-36..42.json`) are
+rebuilt after the new prose is accepted.
 
-**Changes made while drafting (for Bennet to accept or change):** the ch 37 fight kills Voss and four guards and leaves Garrow and Brother Clement alive as witnesses; Thole survives and appears at the Fenns' (ch 41); six more children plus Linnet (no. 19) are freed, and forty-three others are left in the cottages (to be paid in a later arc); Edric learns what Wren did from Wren herself (ch 38), says "I thought you might", and secretly has the freed children taken to Quill (ch 39); Hild is Sister Hild Brannoch (S.H.B.); Isolde's ribbon is recognised by Wren as her mother's but she believes Maribel took it (ch 40); Gage gives Wren his tin of tobacco (ch 42); the Ninth begins with eight who walk out; Quill does not appear in ch 42.
+## As written (prose drafted 2026-11-25; for Bennet's review)
 
-**New names in the ch 30–42 drafts** *(for Bennet to accept or change)*: **Tomas Reyne**, the grain merchant's son (ch 33); **Harrow's End**, Voss's mining town, and its overseer **Garrow** (ch 34, 37); **Linnet**, the girl who was no. 19 (ch 38); **Examiner Corvin Lisle** (ch 38); **Sister Hild Brannoch** (ch 38); **Pellam's Mill**, the company's camp (ch 42); the eight who found the Ninth: Merrick, the two Allards, Pim, Jory Ludd, Dagny, Bram and Corin (ch 42); **Master Josiah Pike**, the Solmere moneylender
-(ch 31); **Master Thole**, Voss's steward, the hooded buyer from ch 11 (ch 32); **Brother Clement**, notary of
-the Court of Debts at Solmere; **Lord Tallis**, a cousin of Edric's of the fourth rank, who offers surety
-(ch 32); the Indulgence of the Levy, an old canon that covers Crown debts only, and the case at Marren
-(ch 32). Voss's left hand is always gloved (a plant, not explained).
+Signed off 2026-11-25. Ch 34 and 36-44 are written; ch 30, 31, 32 and 35 carry the small edits listed below. Where the
+prose differs from the scene lists in this file, **the prose is the authority**; the differences are:
+
+- **Ch 30-32, 35 (edits).** Hild's slip gains a line about the Luminant's office reading novices' rolls (ch 30). Edric: "a novice is
+  the Church's before she is anyone's" (ch 31). Voss: "the Church is rarely indifferent to a novice from a house that owes," and his gloved left hand
+  rests on the back of Wren's chair and "sings, like a plucked wire" (ch 32). The "When I've killed a baron" thought is cut and Marta
+  names the shepherd's hut above Tarn Beck as a bolt-hole (ch 35).
+- **Ch 34.** Hild's letter is kept; Clement brings the Order on day 39 in the rain, alone; Hild has countersigned it; Voss's terms are
+  carried in it; Clement's hint about "the House's visits to Cobb's Ford" is the lever on Rook. Edric says "That is what Rusk said" ("I'll deal
+  with it"). Isolde folds her napkin. Hob and Nib's scouting trip is gone.
+- **Ch 36.** The escort is four men in grey (the convoy escort Petch described). Voss says "a rogue in Wendle has the only other face of the
+  vein... I should like very much to know who sent him" (that is Quill and Wren). The fever draught is a hollow silver quill into the arm; Nib sees the
+  guest's vial is cloudy.
+- **Ch 37.** She grounds the surge into the floor; the hill hums back and, for a breath, drakes answer in the dark (the Drover's pull, planted). Nib
+  sees her eyes: "It's only gold... I don't mind a bit." Rathe writes "no response of the quickened kind." Clement offers to carry a letter. The chapel
+  closes the Examination on the quarter-eve itself; Voss's laying on of hands; "Tonight, if the fever shows, you must send her down."
+  Hob gives her a boot knife; Nib's peeling knife is strapped along her forearm.
+- **Ch 38.** She chooses to be carried to the only door nobody is watching (the grating). She kills one guard, subdues another, stabs Rathe's thigh with his own
+  quill, kills Voss with Hob's boot knife after his black hand stops the first blade. Hob and Nib arrive through the drain *after* the kill. Nib frees and names
+  Linnet. Clement writes it all down. Thole escapes up the stair.
+- **Ch 39.** Edric learns first from **Clement's own letter** (not a Church letter). "Are you hurt?"; "I let you go." Wren asks Maribel to fetch Rook without telling her why. Isolde
+  stands on the landing with a basin and puts her hand on Wren's head. Nib leaves with Linnet at the Forty-Mile Stone.
+- **Ch 40.** Four days of waiting. Isolde brushes her cropped hair on the fourth night; the black ribbon is in her pocket and her eyes go once to the beam where the sword hangs. Maribel returns after midnight, four days out (the clerk was on the lane three days; Nib had waited two nights under the old bridge), tells Wren how
+  Rook went to Nib at the old bridge ("You're late"), and is shown the power: the candle bends, the frost melts, Wren's eyes go gold. "I'm frightened of you. And I'm not." Maribel
+  will carry the sword to Hob. The blue gown is on the chair at dawn; twenty horses are on the road.
+- **Ch 41.** Lisle, twenty Lances, **Ser Matthias Crewe** (Halden's former captain at Ketter's Ford; scar on the jaw). Lisle reads Halden's letter of mercy. Edric strikes her
+  name and asks, in return, that the House be released, the depot stay the Crown's, and the Church make no inquiry into any person who ever showed her kindness. Maribel nearly says it and
+  stops herself. Wren's eyes flare; Lisle: "That will be in my report." Sister Aubrey doses her in the yard with the Lances holding her head; she fakes being out. Petch's fourteen, fists to their
+  breasts. Hob mouths "Ten." Isolde at the curtain.
+- **Ch 42.** Cassian had once ridden *escort* for the Church (not been prisoner). Night 1 at the Millbeck depot (Dobb, the toll-keeper: "the best of what we have"). Night 2 at the old charcoal pits in the Greywood
+  (Crewe knows the wood). She picks the cart lock with Mags's hairpin. The pull: dozens of ash-drakes, wyverns, a mire-serpent, a slag-back and a one-eyed old leader, packs that never mix. Crewe's light cuts them
+  down, but the old drake overturns the cart. **Six Lances and Sister Aubrey die;** Wren hears Aubrey and does not turn. Crewe finds the hairpin.
+- **Ch 43.** The milk wears off on day 3; she breaks the cuff on a milestone; she refuses to be Ash again. The notice: ten gold, alive, a mole on the right cheek. Quill: "You didn't lie to yourself beforehand... It only gets to be the shape you are."
+  Hild's carts left under the Sisters' own fever law nine days before Wren reaches Wendle; whether any child is saved is not yet known (the count comes later, e.g. in Maribel's oats notes). Rook: "You're late... I thought about it." Maribel's note: "Oats eleven and a half."
+- **Ch 44.** Quill's coal barge. The Iron Company's sentry (Jory Ludd) reads the notice on the tree; Gage: "Is this you?" Linnet: "Who had it first?" Wren asks Gage for three things, speaks terms
+  (never sent in first; no paper; even shares; nobody left behind), and Dagny, who lost a brother at Ketter's, steps forward. Eight walk out with Odo's pot. "We're all ninth." "Wherever you are."
+
+**Done 2026-11-25:** character files for Edric, Maribel, Isolde (ledgers revised after the arc 3 review, `characters/reviews/arc3-*.md`), Hob, Nib, Hild, Voss, Crewe, Lisle, Clement and Linnet; continuity fixes (see the revision note below). **Not yet done:** the real isolated review agents run per chapter (the passes above were written by Claude, not blind), review agents for Crewe, Lisle, Clement and Linnet, the comic (nothing exists for ch 30+; waits for Bennet's sign-off), and the audio for ch 30-44 plus the ch 18 label for Gage's new line about Crewe (below).
+
+## What changed, in one paragraph
+
+Wren no longer *chooses* to kill Voss. The Church, whose attention has come back to her now that the war has
+eased, orders her as a novice to an "Examination" at Harrow's End under Voss's roof. Voss is its agent and her
+host. His own reason is private: his black hand is a failed cure and he needs a body that carries a real
+dragon heart. The Church's reason is different and Wren never learns it. She goes because the house, Rook and
+the debt are all leashed to the Order, and because she believes she can pass as an ordinary Ninth Grade girl.
+She passes the stone, the rare stone and the draught, and is undone by something she could not know: Voss's
+hand. She kills him in self-defence when he moves on her. She goes home, and her father strikes her name from
+the Roll in front of the Church. The Church takes her at once, forces dawnmilk on her, and she escapes
+twenty Lances by letting the Drover's pull loose in drake country. She finds Rook and Hob and Nib at Quill's
+shop in Wendle, then asks Gage for people, and the Ninth begins.
 
 ## What is already decided (not reopened here)
 
-- **Halden drops her** publicly, politely, for a great house's daughter, because it makes a better
-  story; the same reason he gave her the deciding mark and proposed (ch 9). Ashgrove is humiliated.
-- **Voss is a creditor, not a suitor (Bennet, 2026-11-23).** Baron Aldric Voss, fifties, Church backing, a
-  mine-lord in the Compact's pocket. After Halden's jilting the moneylender's panic sells Ashgrove's debt to
-  Voss, who calls it in unless Edric hands over the King's Road depot (the Compact's real prize, and the staging
-  post for the Church's child convoys to the Ironhills). Edric refuses. There is **no betrothal to Voss**:
-  Bennet's concern was a third failed marriage plot after Merrow (arc 1) and Halden (this arc). His mines
-  use dragon-touched children from the Church pipeline; the blackmilk test-room is in his mine. The buyer in
-  Merrow's barn (ring, red Ironhills mud, ch 11) was his factor.
-- **The money fix** runs through Quill and Maribel and pays out after she has gone (M1–M7, `outline-arc2.md`):
-  forward grain from the hill farms, Lowrie's Rake (near Voss's mines), and the mana spring under the marsh.
-- **Caught in the act.** The night before the debt falls due, in the test-room, she cuts down Voss and his
-  guards in front of witnesses. The Church controls the story: the children are Church property, so the
-  realm sees a Ninth Grade girl who murdered a baron and his guards. Voss's crimes only come out at the Sun
-  Altar (arc 9).
-- **The disowning** is Edric's only choice and secretly saves her life: the Church demands a daughter,
-  and a man cannot hand over someone who is not his daughter. Edric strikes her name from the rolls in
-  public, cold and final. Isolde begs in private and loses; she folds her napkin into a square.
-  Wren believes it is rejection.
-- **The night.** Maribel climbs into her bed one last time (cold feet), then gets her sword and horse
-  out of an unguarded stable and believes she did it alone. Isolde's black braiding ribbon is tied round
-  the hilt, unsigned. The truth surfaces in arc 10.
-- **The Fenns live.** The Church and Voss's people come asking at the farm; Marta says "Take her." Rook,
-  7, has already packed. Wren says "home was wherever I was" (ch 2's line, now to Rook).
-- **The Ninth** is founded: Wren, Rook, Dagny, Bram and Corin Hessel, with Quill as quartermaster;
-  Tam's pot and ladle go to it. Wren stops passing as a man (the arc 3 look: "Ash, no longer hiding").
-  The Iron Company's mirror: a family the world wrote off.
-- Maribel marries Tomas Reyne by her own choice; it is the one marriage in the arc that works. Wren pays "something with jewels in it" out of
-  drake money (ch 7 thread). Petch comes home with fewer men; Ned Coster comes home and cannot say who
-  pulled him out.
+- **Halden drops her** publicly, politely, for a great house's daughter (ch 30). The Gazette names her. That
+  naming, with Merrow's raving, is what turns the Church's eyes back to her.
+- **Voss is a creditor and the Church's agent, not a suitor.** Baron Aldric Voss, fifties, Church backing, the
+  Compact's man in the Ironhills. He holds Ashgrove's debt and wants the King's Road depot. There is no betrothal.
+  His mine uses dragon-touched children; the test-room is under the assay house. The buyer in Merrow's barn
+  (ring, red mud, ch 11) was his steward, Thole.
+- **Voss's hand (Bennet, 2026-11-25).** Voss has a wasting sickness (his two wives died of the same).
+  Early blackmilk batches slowed it, so he tried them on himself; the left hand is what is left, black to the
+  elbow and rising. He is a dying man who found a treatment that needs children, and he believes in it. A body
+  that carries a real heart might finish the cure. The hand senses draconic mana (the ground under the Rake
+  and the hum against Wren's chest are the same sense turned the other way). He needs Wren; the Church wants control
+  of draconic power. Wren knows neither.
+- **Wren never learns the Church's motive** (Bennet, 2026-11-25). She learns only that Voss's hand "heard" her.
+- **The money fix** runs through Quill and Maribel (ch 33, unchanged) and pays out after she has gone.
+- **Merrow's raving.** Under harder questioning in his Dawn house, the Duke kept naming "the Ashgrove girl."
+  The Church also wants the ledger (its seal is on every page; it is under Quill's floor) and a missing true
+  dragon's heart (ch 27, "gone to ash"). A Ninth Grade novice who keeps turning up is a thin thread; the Gazette
+  and the lull in the war are what let someone pull it.
+- **The Order has a public cover.** The new Luminant's *register order*: every child found and entered at the
+  stone by seven (the curate and the clerk on Rook's lane, ch 35), and every novice re-examined. One policy, two hooks.
+- **The Examination is deniable death by design.** A baron's daughter cannot simply vanish. A fever in Church
+  care is ordinary. The cover story is a routine "Ironhills fever draught" given to every guest; the move to
+  "isolation under the assay house" is the Church-sanctioned way a noble girl dies.
+- **Guest-right is dropped** (Bennet, 2026-11-25: too convenient). Lisle takes her into custody the moment
+  Edric strikes her name.
+- **Rook leaves before the Church comes** (Bennet): Maribel fetches her to a safe house Quill keeps apart from
+  his Wendle shop. Marta tells Maribel "Take her" before she is asked.
+- **Maribel is told about the draconic power, not the rebirth** (Bennet, 2026-11-25): the night before the
+  Examiner arrives, in the nursery, cold feet. She loves her anyway.
+- **The disowning surprises Wren** (Bennet, 2026-11-25). Wren and Edric do not conspire. Edric knows the true
+  story and still strikes her, because a lord answers for his household and there is no other door.
+- **The escape** is the Drover's heart: a pull on drakes, not a command. The dawnmilk only half works on her
+  (it takes her human side and leaves the shard), which she does not expect. A few Lances die. The Church's notes
+  do not link the gathering to her.
+- **Halden's reaction** (Bennet, 2026-11-25, to be set here): publicly merciful, privately afraid. See ch 41, 43.
+- **The Ninth** is founded: Wren, Rook, Hob, Nib, Dagny, Bram, Corin and the eight who walk out, with Quill
+  as quartermaster. Its stated purpose: a free company that is never sent in first to be spent for another
+  man's glory, taking the drake and dragon contracts nobody takes.
+
+## New people and lore (for Bennet to accept or change)
+
+- **Ser Matthias Crewe**, Radiant, captain of the Lances. Formerly Halden's vanguard captain; at Ketter's Ford
+  (ch 18) he commanded the column Halden held back while the Black Wethers died. Halden has had him seconded to
+  the Church's Lances. He survives the escape and becomes Wren's hunter.
+- **Examiner Corvin Lisle**: a legalist magistrate, grey, tired, not unkind. He keeps his word and carries out the Church's.
+- **Physician Rathe**, the Church's physician at Harrow's End.
+- **The wyrmstone** (working name): a rare stone cut from the odd seam under Lowrie's Rake. It rings to draconic
+  mana *in motion*. It is why Voss wants the Rake.
+- **The Ironhills fever draught**: a stimulant that forces mana up. Not blackmilk, and the opposite of dawnmilk.
+  Its cover story is a routine mine-fever prophylactic.
+- **The assay house** under which the test-room and the "infirmary" sit; the manor is the lodging.
+- **Lance ranks**: rank and file Tempered; a few Radiant officers; Lisle is not a fighter.
+- **The surviving child**: Linnet (no. 19). Nib carries her out through the drain. The rest are left to others.
+- **The offscreen rescue of the children.** Nib carries word to Quill. Clement takes his book to Hild at Brindle.
+  Hild, who signed the Order and cannot forgive it, declares a fever ward at Harrow's End under the Sisters' own law
+  (citing the fever Rathe recorded) and runs carts out before the Church seals the mine. The outcome is told in a later arc (a fortnight on); the
+  others had been moved on. Told in a few lines by Quill in ch 43. Hild is *not* in the escape.
+- **Hild signs the Order** (ch 34, "I can only sign what I'm given") and pays for it in arc 9.
 
 ## Through-lines
 
 1. **The sum that never comes right.** Edric, his spectacles and the accounts. In ch 3 he looked at the
-   newborn "the way a man looks at a bill"; in this arc the daughter is added up, found too dear for the
-   column, and subtracted to keep the rest of it.
-2. **Armour into sword.** Isolde's formal armour fails at proper channels (ch 32, 34: the debtors' court), then fails
-   privately at the disowning (ch 39). Maribel's weapon is the court and the ledger; Wren's is the blade.
-3. **Hiding only works while nobody's looking.** Rook's missing Kindling and Maribel's visits to the
-   farm are the threads that lead the Church to the Fenns' door.
-4. **Nobody gives her permission.** Every cover story has cost something (Hild's cover, "Ash"). In this
-   arc the last of them breaks and she no longer needs one.
-5. **What she knows about money is a soldier's** (M1). The fix works because she knows which winter was
-   hungry, not because she is clever with ledgers.
+   newborn "the way a man looks at a bill"; here the daughter is added up and subtracted to keep the rest.
+2. **Armour into sword.** Isolde's formal armour fails at proper channels (ch 32, 34), then at the disowning (ch 41).
+3. **Hiding only works while nobody's looking.** Rook's missing Kindling and Maribel's visits lead the Church to the lane.
+4. **Nobody gives her permission.** The last cover (the novice's grey, Hild's name) breaks and she no longer needs one.
+5. **She wins by control, not by power.** She passes every test she can beat by holding the door shut; what
+   finds her is something she could not have planned for. Her one big use of power is a choice with a price.
 
 ## Ages and dates (proposed)
 
 | When | Wren | Rook | Chapters |
 |---|---|---|---|
-| Spring–early summer, year 3 | 17 | 6 | 30–31 |
-| Summer–autumn, year 3 | 17 | 6–7 | 32–35 (the grain price is high; the hungry winter is coming) |
-| Late autumn, year 3 | 17 | 7 | 36–37 (the night before quarter-day) |
-| The same week | 17 | 7 | 38–42 (the disowning, the night, the Fenns, the Ninth) |
+| Spring-early summer, year 3 | 17 | 6 | 30-31 |
+| Summer-autumn, year 3 | 17 | 6-7 | 32-35 |
+| Late autumn, year 3 | 17 | 7 | 36-38 (the Examination, the quarter-eve) |
+| The same fortnight | 17 | 7 | 39-41 (home, the night, struck) |
+| The week after | 17-18 | 7 | 42-44 (the road, Wendle, the Ninth) |
 
 Wren and Rook stay 11 years apart. Nobody from Cassian's life remembers him.
 
+**Revision 2026-11-25 (review fixes):** Lisle now arrives on day 65, not 63 (Edric predicts five or six days; Maribel waits out the clerk three days; Nib reaches Quill in two days and returns to the old bridge). The gathering is the night of day 66; Wendle is about day 71; Gage's camp about day 75. Voss's hand reaches for Wren first (real self-defence); Clement's letter says so. Crewe is named by Gage in ch 18 and tests Wren by halting at the Greywood. Wren hides the Greywood pull as her own in her ch 44 speech, on purpose. Lisle's inquiry at Ashgrove is about the escape, not kindness.
+
+**Day numbers** (the prose is the authority; days run from Voss's visit): Day 14 Voss; day 17-19 Quill and the marsh;
+days 20-40 lenders and the Order; day 43 the Lane; day 45 she leaves; day 50 she reaches Harrow's End; days 51-54
+the tests; day 55 the quarter-eve (the debt falls due on day 56); day 60 she is home; night of day 64 Maribel returns; day 65 Lisle arrives and strikes; night of day 66 the gathering; days 67-71 she walks to Wendle; days 72-75 to Gage.
+
 ## Chapters
 
-Each entry gives a summary and a scene list (what changes, what it adds). Full timelines and
-who-knows-what tables are written once the scene lists are signed off.
+Each entry gives a summary and a scene list (what changes, what it adds, what is lost if cut). Chapters 30-33 and 35
+are existing prose; "Edits" lists only what changes in them.
 
-### 30. Better Offer
-*(Scene list and timeline drafted 2026-11-23; **prose drafted 2026-11-23** in `prose/chapters/ch-30.md`, for Bennet's review; not signed off. No part script until the prose is approved.)*
+### 30. Better Offer *(prose exists)*
+**Edits:** Hild's slip to Lem gains one extra line: the Luminant's office has been asking after novices' rolls
+(a Church register order is being read). Nothing else.
 
-Early summer, year 3, six weeks after Rook's first breath (ch 29). The army is on the Corran; the Iron
-Company is camped on the river. The Gazette from the capital is read aloud at the fire: the champion of the
-realm, Sir Halden Brask, is betrothed to Lady Seraphine, daughter of the Marquess of Tarrow, and "having
-honourably released the Lady Wren Ashgrove, a Sisters' novice of the Eastmarch, from a youthful
-understanding". The camp as a whole does not connect "Lady Wren" with Ash (they know Ash is a girl, not who); Gage watches
-her and says nothing, and **Bram quietly works it out** (he guessed "a lord's son" at the ford, ch 23) and keeps
-it to himself until ch 42. She still binds, but only outside the company: the rest of the army, Halden's
-vanguard and the hospice cover still see a lad. Two
-days later Lem the carter brings the letters the hospice has kept: Halden's courteous release, copied to
-Father; Isolde's note ("Come home"); Hild's slip. The creditors who held off for a champion's bride have
-already started to write.
+### 31. Come Home *(prose exists)*
+**Edits:** one sideways line from Edric about the Church's hold on novices ("A novice is the Church's before she
+is anyone's"). Otherwise unchanged.
 
-**Why this chapter exists.** It ends arc 2's Halden thread and turns it: what he gave she can't use,
-and what he takes is the family's last cushion. It also sets the Compact (Tarrow) in front of Wren, who
-knows from the old life where a Tarrow marriage leads.
+### 32. The Creditor *(prose exists)*
+**Edits:** (a) as the party rises from the table, Voss's gloved left hand rests for a moment on the back of
+Wren's chair and she feels a faint hum through the wood, "like a plucked wire"; she puts it down to the
+house's own noise. (b) Thole's attention is one flat glance at her; he doesn't know her (ch 11 kept). (c) Voss's
+remark about the Sisters ("a very proper calling") stands and gains one more line: "The Church is rarely
+indifferent to a novice from a house in debt." Everything else unchanged.
 
-| # | Scene | What changes | What it adds | Lost if cut |
-|---|---|---|---|---|
-| 1 | **The Gazette read aloud at the fire.** The herald's copy, the camp's jokes ("the Marquess's girl, that's a long table"). The line about Lady Wren. Ash laughs at the right place | Wren learns it in public, in the wrong skin | Her cover's cost; Halden's rise paid for by other men's deaths | The jilting is just a letter |
-| 2 | Therefore: **Wren, alone with the horses, realises whose table it was.** In the old life Halden married a southern lord's daughter at Solmere the winter the company ate its horses (the carter's "ninety dishes and swans"); she never asked whose barns were full. It was Tarrow's | The jilting becomes a warning | Pays M3 and the old-life Compact (`factions-and-the-war.md`) | The politics stay abstract |
-| 3 | **Gage, at the pipe he doesn't light:** "You've gone very still, lad." He asks nothing; he offers her the first watch. **Bram**, across the fire, looks at her, at the Gazette, at her again, and says nothing; Corin doesn't see | Gage's suspicion and Bram's guess are on the page | The plant for ch 42 | Gage's later choice has no source |
-| 4 | **Lem and the letters,** two days on: Halden's release (courtesy, "a better-story" sentence); Isolde's "Come home. The creditors have begun."; Hild's slip: "Come. I'll sign." | She's recalled; the cover is called in | The ch 9 "better story" paid; Hild's cover under strain | No reason to leave the company |
-| 5 | **Asking leave.** Gage: "Take what you need." Dagny, not asking, hands over a full waterskin. In the dark she binds the linen she never needs inside this camp, for the road to Brindle through the rest of the army (the reason was set in ch 23, Dagny: "You'll keep the linen on out there"; ch 30 only echoes it) | She goes; the reason for the binding is on the page | Dagny's loyalty; why Ash is still a lad to the army (ch 24, 26, 27) | The walk-out has no root; the binding looks unexplained |
+### 33. What I Know *(prose exists)*
+**Edits:** none. The Rake's odd seam ("something that isn't silver") now has a payoff in ch 36.
 
-**Timeline.** Day 1 (evening): the Gazette at the fire. Day 3: Lem arrives. Day 4 (dawn): Wren leaves
-the company; Day 4 (night): Brindle, where she unbinds, changes and is "seen" by Hild. **Who knows
-what:** the whole company has known since Tam's fire (ch 23) that Ash is a girl; Dagny said it first and Gage
-knew from the second week of ch 17. The company does not know Ash is Lady Wren: it hears only the champion's
-engagement and a name. Gage suspects more, and Bram has worked it out and says nothing. The rest of the army
-still sees a lad. Hild knows everything about the cover and nothing about the
-shard. Wren knows what a Tarrow marriage did last time. Nobody in camp knows Ash is Lady Wren.
+### 34. Proper Channels *(rebuild)*
+Days 20-42. The money cannot arrive in time, and every legal door shuts. Then a door opens that Wren did not
+know existed: Brother Clement delivers a Church Order under the Luminant's register law. Novice Wren
+Ashgrove is to present herself at Harrow's End for Examination, under Baron Voss's roof, before the quarter.
+Voss offers terms: if she is found unremarkable he will treat the Examination as sufficient security and defer
+the paper. Clement adds, gently, that the register requires every child to be found, and that the House's charity
+visits are well known. Hild has signed what she was given. Edric tries everything and cannot refuse
+a Church order without attaint. Wren decides to go.
 
-### 31. Come Home
-*(Scene list and timeline drafted 2026-11-23; **prose drafted 2026-11-23** in `prose/chapters/ch-31.md`, for Bennet's review; not signed off. No part script until the prose is approved.)*
-
-Day 5, mid-summer, year 3. The road from Brindle to Ashgrove (a day), the house after the Ashfall, the
-accounts. Petch is home, discharged at midsummer with fourteen of his eighteen, and Ned Coster cannot say
-who pulled him out at the ford. The mortgage on the east farms is held no longer by the Solmere moneylender,
-Master Josiah Pike *(new)*: he has sold the paper on, at a discount, to "a gentleman of the Ironhills",
-Baron Aldric Voss. Edric learned it a week ago. Maribel meets her at the door and does not ask about
-the soldier. The napkin.
-
-**Why this chapter exists.** It shows the cost of the war on the house, makes the debt a person
-(Voss), and gives the family's armour a first crack before the dinner.
+**Why this chapter exists.** It closes every legal road, makes the Church the author of her going, shows
+Wren choosing with her eyes open, and shows Edric losing a fight he fights hard.
 
 | # | Scene | What changes | What it adds | Lost if cut |
 |---|---|---|---|---|
-| 1 | **The drive,** in her novice's habit: the new gate posts, the raw timber, Mags with the cup; the practice yard still empty | Home is smaller | The Ashfall's cost, two years on | No sense of what has been lost |
-| 2 | **Maribel at the door.** "You came." She doesn't ask what the soldier does. A word on Halden: "He didn't deserve you." / "I'm relieved." / "I know. That's the awful part." | The sisters are back in step | The partnership begins; the "Come back" thread | Maribel is a stranger |
-| 3 | **Petch and the fourteen,** at the chapel door: Bess waiting, Ned Coster home and wrong about who pulled him out | She faces the levy's cost | Pays ch 18 and 28; Petch saw Lady Wren at the hospice (the alibi thread) | The Ford has no echo |
-| 4 | **The accounts,** therefore: Edric at the table in his spectacles, the champion's promise gone, the mortgage in a new name. "A gentleman of the Ironhills." He says it sideways | She sees who holds the debt | Voss enters; Edric has no answer | Voss has no cause |
-| 5 | **Isolde's napkin,** folded into a square when Halden's name is spoken at dinner | The armour has a crack | Plant for the disowning | — |
+| 1 | **The lenders**, in a run of short cuts: Maribel and Reyne at three doors, a polite no at each | Every legal road shuts | The Compact's grip on lending | Why she can't pay her way out |
+| 2 | **Hild's reply** by Lem: "I can only sign what I'm given." A line in her own hand, then the Church seal | Hild is bound | Pays ch 24; sets the Order's cost | Hild has no scene |
+| 3 | **Clement at the door with the Order,** therefore: the register law, the Examination, Voss's terms, the lane (the House's charity visits are "well known") | The Church has a lever and a reason | Clement's gentle regret; Rook is now a hostage without being named | The Order comes from nowhere |
+| 4 | **Isolde's last channel,** therefore: the canon, a bishop's letter, the debtors' court; all refused. She folds her napkin | The armour has a second crack | The napkin | She is a bystander |
+| 5 | **Edric and Wren, the library,** therefore: he cannot refuse and says so; she says she can pass as nothing; "I'll deal with it." He says nothing for a long time and takes off his spectacles. "Take Hob." | They part on a hard bargain | Edric complicit in her going; the disowning gains its edge | The disowning is only cruelty |
+| 6 | **Hob and Nib** at the tack room: they are going. Nib, who has been in worse places, asks what she wants them to look for | She has people | The two who will see what she can't | They drop out of the story |
 
-**Timeline.** Day 5: the road from Brindle (one day); arrival at dusk; dinner. Day 6: Petch and Bess at the
-chapel after morning prayers; the accounts with Edric in the afternoon. **Who knows what:** Edric knows
-the paper was sold and to whom; Isolde knows; Maribel knows the debt is doubled. Wren knows the Ironhills
-buyer is who ch 11's lantern showed (ring and red mud) only when she reaches ch 32. Petch has not said
-what he saw at the hospice. Edric does not know why anyone would buy a bad debt at a discount.
+**Timeline.** Days 20-28: lenders and Hild. Day 40: Clement and the Order. Day 41: Isolde's channels. Day 42: the library.
+**Who knows what:** Edric knows the Order is a lever and fears worse. Wren knows only what Voss's name means. Isolde and Maribel
+know the Order and the terms. Nobody knows the mine's secret.
 
-### 32. The Creditor
-*(Scene list and timeline drafted 2026-11-23; **prose drafted 2026-11-23** in `prose/chapters/ch-32.md`, for Bennet's review; not signed off. No part script until the prose is approved.)*
+### 35. The Lane *(prose exists)*
+Day 43. Wren rides to Cobb's Ford as the soldier to say goodbye, leaves a plan with Marta, and Rook reads the promise.
+**Edits:** (a) the line at the gate ("Soon. When I've killed a baron...") becomes "When the Church has stopped looking. When the house is
+safe." The baron is gone. (b) A new beat in the kitchen: Marta and Wren agree a bolt-hole (a shepherd's hut on the
+fell only the Fenns know) if the clerk returns, and a word that means "go" (the heron). (c) The clerk on the lane stays unchanged; so does "Soon."
 
-Day 14, mid-summer. Baron Aldric Voss arrives to look at his security. A courteous man in his fifties,
-glove never removed (what it hides is not said), with a Church notary, **Brother Clement** *(new)*, and a
-steward with a heavy gold ring and red Ironhills mud to the ankle: the buyer's hand and boots from ch 11.
-At dinner Voss is patient. The debt is large but not hopeless if Ashgrove will let him "relieve it of the
-burden" of the King's Road depot and its tolls: the offer Tarrow's steward made in ch 28 of arc 2. Edric
-refuses and gives the army as his reason. The real reason is the Church's sealed convoys, which have
-stopped at the depot for two years while Edric was paid not to look inside the wagons. Voss does not
-argue, names quarter-day, six weeks off, and goes on smiling. Isolde, next morning, tries proper channels
-(the debtors' court, a cousin's guarantee) and is answered kindly and refused. Clement has seen all of their faces.
+### 36. Harrow's End *(rebuild)*
+Days 45-52. The ride under the Church's seal; Harrow's End, a mean little town under a grey hill; the manor; Voss's hospitality;
+Clement; Thole; Physician Rathe; the wards seen at a distance (a line of grey children at dusk, no talking); the first
+interview. The Kindling stone: Ninth again. The wyrmstone, brought out of its case on day 52: it sits dull in her
+palm because she holds the door shut. The fever draught is introduced that evening; the kitchen girls get water-clear
+vials; Nib notices hers is cloudy.
 
-**Why this chapter exists.** It puts Voss on the page, gives the arc its deadline and Edric his reason, and
-makes Clement a witness before he becomes the Church's pen.
-
-| # | Scene | What changes | What it adds | Lost if cut |
-|---|---|---|---|---|
-| 1 | **The arrival and the dinner:** Voss's courtesy, the glove, Clement taking notes, the steward's ring and mud. Wren, in a quiet corner of the table, sees the hand and the boots and says nothing | She knows whom she has been looking for since the barn | Pays ch 11 | Voss is a rich old man |
-| 2 | **The terms across the table.** The depot and the tolls for the paper. Edric: "The army eats from that." Quarter-day named | The ask and the deadline are spoken | Edric stands on something; Tarrow's offer (ch 28) recurs | Edric is only a bill-payer |
-| 3 | **Edric alone, after,** at the window: Wren on the stair hears him tell Petch to find out which wagons came through in the spring. He doesn't say why | The convoys are on the page | Plants the real reason | Edric's refusal looks like pride |
-| 4 | **Isolde's proper channels,** next morning: the debtors' court, a cousin's guarantee, a letter to the Church. She is answered, kindly, with a refusal | Isolde loses the first round | The armour fails, step one | Isolde is a bystander |
-| 5 | **Wren alone,** that night: Clement has seen her face and written something down. There is no law left to try | A door shuts | The witness who will name her in ch 37 | Clement is a surprise |
-
-**Timeline.** Day 14: arrival at noon; dinner at dusk; Wren on the stair after. Day 15: Isolde's morning;
-Voss leaves at noon, after an hour in the depot yard "looking at his security" with the steward. **Who
-knows what:** Voss knows the house is stretched and who owns it. Edric knows the convoys and the bribe;
-Isolde does not. Clement knows the house; Wren is "the younger daughter, with the Sisters". Wren knows the
-steward's ring and mud from the barn; she does not know that Voss's mine buys children. Maribel knows the
-depot is what Voss wants and nothing about the convoys.
-
-### 33. What I Know
-*(Scene list and timeline drafted 2026-11-23; **prose drafted 2026-11-23** in `prose/chapters/ch-33.md`, for Bennet's review; not signed off. No part script until the prose is approved.)*
-
-Day 17. Quill at the Ashgrove kitchen door, at night: eleven coppers the bushel and rising, the hill farms
-holding what she paid for, and for the first time he does not say "mad". Lowrie's Rake: Voss's factor has
-twice offered for it through a third man. Maribel, who has been writing Father's letters to the commissary,
-brings Tomas Reyne, a grain merchant's son with honest money and no title who knows how to move forward
-grain without the Compact noticing. She is told what she needs. Wren takes her to the low marsh at dawn and
-the ground hums against her.
-
-**Why this chapter exists.** It pays the money plants (M2, M4, M6, M7) and makes Maribel a partner, and it
-shows why the fix is too slow: grain pays at first frost, the Rake needs a season, and the spring is a thing
-nobody knows how to use yet.
+**Why this chapter exists.** It puts Wren in Voss's house as a clever, wary guest, not a victim, and gives her
+the first clue she is singled out.
 
 | # | Scene | What changes | What it adds | Lost if cut |
 |---|---|---|---|---|
-| 1 | **Quill at the kitchen door:** the price, the hill farms, the Rake. "I'd not call it mad." Voss's factor has offered twice for the claim | The stake has paid, and someone else wants it | Pays M4, M6, M7; Quill believes her | The fix has no base |
-| 2 | **Maribel, told,** therefore: Wren gives her one true thing (the grain and the claim are hers, through Quill). Maribel: "You're the cleverest person in this whole house" turned: "Then I'll write the letters." She puts herself in | The sisters become partners | Maribel's role; the "Somebody has to be good at something you can say out loud" thread | She is only decoration |
-| 3 | **Tomas Reyne,** at the gate at noon with a ledger: honest money, no title, easy with Maribel, uneasy with the house. He names the Compact's factors as if they were weather | A merchant who can move the grain | Maribel's later choice has a cause | Her wedding comes from nowhere |
-| 4 | **The marsh, at dawn.** Wren walks the low ground; the ground under the grey hums against her, as it did the night she left (ch 15). She tells Maribel it's "wet and no use", and means it, for now | The last asset is found | Pays M2 | The spring never matters |
+| 1 | **The road** under the seal: the Church's escort of four, the red mud, the first spoil. Hob rides her groom; Nib on the cob | She is going where he lives | Texture; Hob and Nib in the field | The place is a surprise |
+| 2 | **Arrival:** the grey town, the manor, Voss at his own door in gloves; Thole's flat glance | She is in the house | The host's courtesy as pressure | He is a stranger |
+| 3 | **Dinner and the first interview,** therefore: Voss, Clement, Rathe; the register law as chat; the Kindling stone (Ninth, again) | She passes the first test | The stone can't see her, and Voss expected it | The tests have no start |
+| 4 | **The wards at dusk,** from the manor's yard: the line of grey children, the numbers on their frocks. Nib: "They don't talk." | She sees them and cannot act | The children are on the page, not her mission | The mine is abstract |
+| 5 | **The wyrmstone,** day 52: a rare stone from the seam under the Rake. She holds the door shut. Dull. Rathe's pen. Voss's eyebrow | A second test passed | The Rake pays off; the contest of control | The Rake is a dead plant |
+| 6 | **The fever draught,** that evening: given to every guest and novice. The kitchen girls' vials are clear. Nib, small and unwatched, saw. "Hers is cloudy" | She knows she is singled out | Her capability; Nib's eye | The next night has no stakes |
 
-**Timeline.** Day 17 (night): Quill. Day 18: Maribel told in the morning; Reyne at noon; dawn of day 19: the
-marsh. **Who knows what:** Quill knows everything about the money and nothing about the shard. Maribel knows
-the grain and the claim are Wren's. Reyne knows only that Quill's buyer is a lady. Edric knows nothing.
-Wren knows the marsh hums and not why.
+**Timeline.** Days 45-50 the road. Day 50 arrival at dusk. Day 51 dinner and the stone. Day 52 the wyrmstone and the draught.
+**Who knows what:** Voss knows she is a novice from a house in debt. Rathe knows the draught's purpose; Clement knows only "an Examination."
+Wren suspects the draught. Hob and Nib know she has been singled out.
 
-### 34. Proper Channels
-*(Scene list and timeline drafted 2026-11-23; **prose drafted 2026-11-23** in `prose/chapters/ch-34.md`, for Bennet's review; not signed off. No part script until the prose is approved.)*
+### 37. The Draught *(rebuild)*
+Days 52-55. The stimulant pushes at her core. She nearly loses it in her room in the dark, Hob sitting up and Nib
+bringing water. She lets the surge run down into the ground (the marsh trick, ch 33), so the stone beside her bed reads
+nothing; she fakes the ordinary reaction, a fever and shakes. Rathe records "mild reaction, no draconic response." Day 54, the
+"laying on of hands" that closes the Examination: Voss's gloved left hand on her forehead, and something answers. The hum
+is the same as the one in ch 32. He smiles. Wren knows something has changed and asks to go home. Voss, courteously, agrees:
+tomorrow, after one more rite. That night Rathe writes "fever, isolation advised."
 
-Weeks three to five of six. The money will not arrive in time. Maribel and Reyne go from lender to lender;
-every one answers the same way, politely, because every one is a friend of the Compact. Wren writes to Hild:
-the Church's notary has no right to hold her family's paper. Hild writes back that she can only sign what she
-is given. Hob and Nib return from the Ironhills with what Voss's mine is: children bought through the
-Church. Voss's two wives both asked questions about it; he comes to the test-room himself every quarter-eve.
-
-**Why this chapter exists.** It closes every legal road, gives Wren her reason, and puts the plan in her head
-alone.
-
-| # | Scene | What changes | What it adds | Lost if cut |
-|---|---|---|---|---|
-| 1 | **The lenders,** in a run of short cuts: Maribel and Reyne at three doors, a polite no at each | Every legal road shuts | The Compact's grip on lending | Why she must act outside the law |
-| 2 | **Hild's reply,** by Lem: "I can only sign." | The Church won't help | The cover's cost; Hild's limit | Hild has no scene |
-| 3 | **Hob and Nib** at the tack room: the mine, the shift, the children, the wives; the quarter-eve inspection | She has a reason and a date | The children; the wives; Voss's habit | The punishment is only revenge |
-| 4 | **The decision,** therefore, alone at the practice yard rack: she takes down the waster, puts it back, takes the real sword. She tells no one | The plan | The cost she accepts | No plan |
-
-**Timeline.** Weeks 3–5 of six. Week 3: lenders. Week 4: Hild's reply. Week 5: Hob and Nib return from the
-Ironhills (ten days' ride there and back). **Who knows what:** Maribel and Reyne know every lender refused.
-Hob and Nib know the mine; Wren knows what they told her. Edric knows only that the lenders failed.
-
-### 35. The Lane
-*(Scene list and timeline drafted 2026-11-23; **prose drafted 2026-11-23** in `prose/chapters/ch-35.md`, for Bennet's review; not signed off. No part script until the prose is approved.)*
-
-Week 5. Wren rides to Cobb's Ford in her novice's habit. Rook is seven now, taller, with the fox and the hare
-and Captain and the knight on the gate bar. Marta has had the curate round again with the register, asking
-after children of seven; she told him she had none. Rook asks when Wren is coming back to stay, and Wren says
-"soon". On the lane she sees a stranger with a clerk's satchel who isn't asking directions.
-
-**Why this chapter exists.** Rook has to be on the page before ch 41, and the danger to the Fenns has to be
-named before it arrives.
+**Why this chapter exists.** It is Wren's competence. She beats every instrument she can beat, and the one that finds
+her is not an instrument.
 
 | # | Scene | What changes | What it adds | Lost if cut |
 |---|---|---|---|---|
-| 1 | **Rook at the gate.** The thorn tree, the empty stone, the carved animals. She holds Wren's hand, not her sleeve | Rook is waiting | The wound: being left | Rook is offstage too long |
-| 2 | **Marta in the kitchen:** "The curate was round again. I said I'd none." She says the lady comes every month "with a basket", and everyone on the lane knows it | The danger is named | Marta's choice later | The Fenns are a surprise |
-| 3 | **The stranger on the lane,** a clerk's satchel, a good coat. He asks the way to a place he's standing in front of | The Church is looking | Plant for ch 41 | The lane is safe |
-| 4 | **"Soon."** Wren promises what she cannot | The promise she breaks | Echoes "Yes." (ch 29) | The cost of the promise |
+| 1 | **The surge,** in her room, night 1. She counts, grounds it, fakes the fever. Hob and Nib see what they can | She beats the draught | Control; her veteran's wit; the marsh hum paid | The test is skipped |
+| 2 | **Rathe's record,** morning: "mild reaction, no draconic response." A cold look from Thole | The cover is built | The fever record that is the cover story (and, later, Hild's key) | The quarantine has no basis |
+| 3 | **Nib's report:** the kitchen girls say "Isolation" means the room under the assay house; two girls who took ill last year "went there"; they did not come back | The method is named | The deniable death on the page | The reader doesn't know what she is walking into |
+| 4 | **The laying on of hands,** day 54: the hum, Voss's smile, "How very remarkable." She says, with a lady's calm, that she is tired and would like to go home | The Examination ends and she is trapped by it | The hand is what finds her; the plant from ch 32 pays | The hand is an accident |
+| 5 | **The decision,** therefore: she tells Hob to have the horses ready at dawn, and Nib to learn the drain. She has no plan to kill anyone | She prepares to leave, not to strike | Active, careful; no premeditation | She is only caught |
 
-**Timeline.** Week 5, one day: the ride (a day each way; she leaves Ashgrove at dawn "for the hospice"). **Who
-knows what:** Marta knows the curate wants children on the register. Rook knows only that she mustn't go to
-the chapel. Wren knows the lane is watched; she does not know by whom.
+**Timeline.** Night of day 52 to day 55 morning. **Who knows what:** Voss knows (from the hand) that she carries a heart.
+Rathe knows the draught failed to move the stone. Thole suspects. Wren knows she was singled out and what "isolation" means.
+She does not know what Voss wants.
 
-### 36. The Mine
-*(Scene list and timeline drafted 2026-11-23; **prose drafted 2026-11-23** in `prose/chapters/ch-36.md`, for Bennet's review; not signed off. No part script until the prose is approved.)*
+### 38. Quarter-Eve *(rebuild)*
+Night of day 55. Thole and two guards come for her with Rathe: she is fevered; she is to go to the infirmary. Hob is
+told to stay in the servants' quarters. She goes quietly until the stair, then does not. The isolation room under the assay house:
+twelve cots, straps, a table with a lamp and a black cup, a girl on cot eleven with her face turned from the dropper (no. 19, the
+"small weary practised shake"). She is carried in on a cot. She fights. Voss comes in his shirtsleeves, with the black hand bare. He
+holds her blade, a boot knife Nib hid under the cot, in his bare left hand ("It does something to the hand"). She drops it,
+draws the second knife, goes in under his arm and puts it in his throat. He goes backward over a cot with his hands in the air.
+The guards come in. Hob and Nib come up the old drain. Hob kills one. Clement, who has been standing with his book, writes it all.
+"Write that there were twelve cots." Nib puts Linnet on his back. Wren goes out by the drain.
 
-Week 6, the last days. Wren, Hob and Nib ride into the Ironhills and look at Voss's mine from the ridge.
-Children come out at the shift change in a single line, grey to the eyes. The red mud. Under the old assay
-house is the test-room: a sealed door, a cart of blackmilk jars, a drainage adit that comes out in the hillside.
-Lowrie's Rake is a day's ride along the ridge. Nib knows the shift; he used to run these roads for Quill.
-
-**Why this chapter exists.** It shows the children and picks the way in. It also puts the Rake and the mine on
-one map.
-
-| # | Scene | What changes | What it adds | Lost if cut |
-|---|---|---|---|---|
-| 1 | **The ride:** ten days of road, the burned country giving way to the hills; Lowrie's Rake pointed out by Nib from a ridge | The two plants meet | Pays M7 | The Rake has no place |
-| 2 | **The ridge, at dusk:** the shift comes out; she counts the children | She sees them | Justifies what comes | The act is unmotivated |
-| 3 | **The assay house:** Nib, who can go anywhere small, finds the adit and the jars | The way in | Plants blackmilk for arc 9 | No route |
-| 4 | **The date:** Voss will be in the test-room on the quarter-eve. Wren chooses it | A date | The quarter-eve | Why then |
-
-**Timeline.** Days 31–41 (leaving Ashgrove at the end of week 5, arriving at the ridge about day 41);
-quarter-day is on day 43. **Who knows what:** Hob and Nib know the plan is to look; Wren has decided more.
-
-### 37. Quarter-Eve
-*(Scene list and timeline drafted 2026-11-23; **prose drafted 2026-11-23** in `prose/chapters/ch-37.md`, for Bennet's review; not signed off. No part script until the prose is approved.)*
-
-The night before the debt falls due. Wren, Hob and Nib come in by the old drainage adit under the assay
-house, in miner's black. Voss is there for his quarterly inspection with Brother Clement and the overseer,
-watching a pale-eyed child fed blackmilk in the test-room. Wren sees the jars, the cots, the locked door. His
-guards close behind her. "A lady may show a blade. She may never cross one." She crosses one. Voss and the
-guards die. The overseer and Clement live and see her face.
-
-**Why this chapter exists.** It is the arc's turn: the first killing in front of witnesses and the reason for
-the disowning.
+**Why this chapter exists.** It is the arc's turn, and it must read as self-defence: not a plan, not a rescue, a woman
+cornered who meets the one thing she could not have planned for. The weight is hers.
 
 | # | Scene | What changes | What it adds | Lost if cut |
 |---|---|---|---|---|
-| 1 | **The adit** in the dark; Nib in front; Hob at the mouth with the horses | She is in his house | The route from ch 36 | — |
-| 2 | **The test-room:** Voss, Clement, the overseer, a child on a cot, the dropper over a cup of black liquid, the glove off (the hand veined black) | His own crime on the page | Caught in the act; the glove explained without a word | The catch is thin |
-| 3 | **The fight,** from her point of view; Isolde's line in her head; the guards; Voss last | Voss and his guards die | The first killing in front of witnesses | The arc's turn |
-| 4 | **Clement, standing,** pen still in hand: "Lady Wren." He has already written it. She lets him live; she opens the cages; Nib takes the children out | She is seen and named | The cost of being seen | The disowning has no cause |
+| 1 | **The summons,** Thole and Rathe at her door, "for the infirmary." She counts exits and knows the answer | She knows what it is | Her competence | She is surprised |
+| 2 | **The carrying,** the stair, the yard, the assay house; she picks the moment | She fights where she can | Place, geometry | No fight |
+| 3 | **The test-room:** twelve cots, the lamp, the black cup, Linnet on eleven. "Nineteen. The numbers are the cots." | His crime on the page; the child | The "practised shake" paid | The catch is thin |
+| 4 | **Voss and the hand,** the blade stopped dead; the knife; he dies | The kill | The weight; Isolde's line in her head ("A lady may never cross a blade") | Self-defence is only a claim |
+| 5 | **Hob and Nib,** up the drain; Hob's one guard; Nib names her Linnet ("a small brown bird") | They are with her | Their reaction on the page | They are absent again |
+| 6 | **Clement, writing,** pen still in hand: "Lady Wren." He has it all. "Write that there were twelve cots." | She is seen and named | The record that outlives the Church's story | The disowning has no cause |
 
-**Timeline.** Day 43 (night), around midnight. **Who knows what:** Clement knows Lady Wren's face from the
-dinner (ch 32). The overseer knows a woman in black killed his master. The children know she opened the doors.
-Hob and Nib know she killed Voss. Nobody at Ashgrove knows yet.
+**Timeline.** Night of day 55, midnight. **Who knows what:** Clement knows her name and what was in the room. Thole escapes to ride for Solmere. Garrow
+(the overseer) saw her face and the dead. Hob and Nib know she killed a baron in a room she was carried to. Nib knows the children's numbers.
 
-### 38. The Church Comes
-*(Scene list and timeline drafted 2026-11-23; **prose drafted 2026-11-23** in `prose/chapters/ch-38.md`, for Bennet's review; not signed off. No part script until the prose is approved.)*
+### 39. Home *(rebuild)*
+Days 55-60. The ride, hard, by night where she can; Hob riding rear, Nib gone ahead to Quill with word of the children and a
+line for Rook. Her first stop is a ditch where she is sick. Hob says nothing and gives her water. Voss's riders follow; she doubles back and loses them,
+and does not go near Cobb's Ford. She arrives at Ashgrove at dusk on day 60 and finds the library lit. Edric has already had the Church's advance
+letter (a rider from Solmere) and has been sitting with it. His first words: "Are you hurt?" Then the audit: who saw, what the notary wrote, who holds the other
+record. She tells him the true story. He tells her the bind: a lord answers for his household; the Church will demand her person. "I thought
+you might," is not said. What he says is "I let you go." He tells her nothing of his own plan. Wren asks Maribel (on the stair) for a favour
+without telling her why: "Go to Cobb's Ford tomorrow as you would any charity day. Marta will know. Take her to Quill's man."
 
-Wren rides home with the freed children in a cart behind Hob (five days) and is back at Ashgrove two days
-ahead of the writ. The Church's inspector arrives with a writ: the Church demands the murderer's person, and
-as a lord answers for his household, the Lord of Ashgrove must surrender his daughter. Edric reads it standing.
-Isolde's door. Every other door is shut: refuse and the house is attainted (the depot goes to the Compact);
-hand her over and she dies on the altar. Wren hears the writ from the stairs. Hild, at the gate with Lem's
-stopper token, says she was told to deliver Wren to the inspector and will not, and that she cannot shield her
-any longer.
-
-**Why this chapter exists.** It states the bind and shows the cost of the cover failing.
-
-| # | Scene | What changes | What it adds | Lost if cut |
-|---|---|---|---|---|
-| 1 | **The ride home** with the cart of children, and Hob's "What do we do with them?" She leaves them at the chapel under Mags's eye | Her people are in the house | Raises the stakes | The children vanish |
-| 2 | **The writ at the door,** read standing; the inspector's courtesy | The bind is stated | The disowning's logic | The disowning looks like cruelty |
-| 3 | **Isolde and Edric,** the closed door; Wren on the stairs hears part: "She is my daughter." / "She is the house." | She half-understands | Isolde begs in private | The mother has no scene |
-| 4 | **Hild and Lem at the gate,** the stopper token "S.H.B.": the cover is over | Hild's cover fails on the page | Pays ch 24; Hild returns in arc 9 | Hild has no scene |
-
-**Timeline.** Days 44–48 (the ride); day 49: arrival at dawn; day 51: the writ. **Who knows what:** Edric
-learns what she did only from the writ. Isolde knows the same. Maribel knows from the stairs. The inspector knows
-her name and nothing else.
-
-### 39. Struck
-*(Scene list and timeline drafted 2026-11-23; **prose drafted 2026-11-23** in `prose/chapters/ch-39.md`, for Bennet's review; not signed off. No part script until the prose is approved.)*
-
-The next morning, the hall. The inspector, Edric, the household. Edric strikes Wren's name from the rolls in his
-own hand and declares her no daughter of his, cold and exact. Wren's eyes flare for the first time at home
-(held back since ch 28). Isolde folds her napkin into a square and says nothing. Maribel is held by Mags. The
-inspector writes. Wren has nothing to say; she believes it, because it fits.
+**Why this chapter exists.** It restores the weight on the killing, puts the true story in Edric's hands, and sets the
+Rook plan in motion without making Wren a conspirator with him.
 
 | # | Scene | What changes | What it adds | Lost if cut |
 |---|---|---|---|---|
-| 1 | **The hall assembles:** every servant, Petch, the freed children at the back | Everyone is in place | The household as witness | The act is private |
-| 2 | **The striking:** the roll, the pen, the sentence; "She is no daughter of mine." The inspector writes | She is cast out | The arc's hinge | The arc |
-| 3 | **The flare:** her eyes go, once; Edric doesn't flinch | Her power shows at home | Pays ch 28 | The flare is wasted |
-| 4 | **Isolde's napkin:** folded into a square; she says nothing | The armour fails | Pays ch 15 | Isolde is mute for nothing |
+| 1 | **The ride,** the ditch, Hob's silence, the rider on the road | She feels it | The weight; Hob's reaction | The killing is free |
+| 2 | **The library,** Edric with the Church letter: "Are you hurt?" The audit of the facts | He learns the true story | His fear and guilt; the Church's lever | The disowning has no cause |
+| 3 | **Edric's bind:** the lord answers for the household; there is no door left. He does not tell her what he will do | The bind is stated | He chooses and does not speak | It is cruelty |
+| 4 | **Maribel on the stair,** a favour without a reason: fetch Rook | The Rook plan | Maribel acts without asking | Rook is left |
+| 5 | **Isolde at the nursery door,** says nothing, looks | Isolde knows | The mother's silence | She has no scene |
 
-**Timeline.** Day 52, morning. **Who knows what:** the household sees it all. Wren believes it. Edric knows
-why; nobody else does.
+**Timeline.** Day 55 night to day 60 dusk (the ride). Night of day 60: the library. Day 61: Maribel leaves at dawn; Nib reaches Quill on day 60 and is back under the old bridge by day 62.
+**Who knows what:** Edric has the Church's version and now the true one. Maribel knows only the task. Isolde knows the Church is coming.
 
-### 40. Cold Feet
-*(Scene list and timeline drafted 2026-11-23; **prose drafted 2026-11-23** in `prose/chapters/ch-40.md`, for Bennet's review; not signed off. No part script until the prose is approved.)*
+### 40. Cold Feet *(rebuild)*
+Night of day 64, the night before the Examiner arrives. Maribel comes back from the Fenns' with Rook safe at Quill's second house
+(handed to his runner at the bridge; Marta said "Take her" before she was asked; Rook was packed; Rook asked if Wren
+was coming and was told "soon"). She climbs into Wren's bed in the nursery with her cold feet. Her confession: "I was afraid of
+what I'd have to do if I knew." This time Wren tells her. Not the rebirth, only what she is: something in her that isn't only human, that she chose
+some of, that the Church wants, that she kept from Maribel so she would not carry it every time Father looked at her.
+A hand held out, the candle bending toward it, her eyes lit for a second. Maribel is frightened and hurt, and loves her anyway.
+Maribel gets the sword from the loft and gives it to Hob in the stable. Isolde's black ribbon is on the hilt; Maribel believes she took it.
 
-That night. Wren packs nothing. Maribel climbs into her bed one last time and puts her cold feet on Wren's
-shins ("You're the cleverest person in this whole house") and says nothing about the sword. Wren sleeps an
-hour. At dawn the stable door is open and the guards are elsewhere. Her sword and her horse are at the yard
-gate, a black ribbon tied round the hilt. She thinks Maribel did it. She rides.
-
-| # | Scene | What changes | What it adds | Lost if cut |
-|---|---|---|---|---|
-| 1 | **The nursery bed,** the last hour | The ritual | Pays ch 3 | The sisters part without a beat |
-| 2 | **The stable,** open; the guards gone | She can go | The unguarded stable (arc 10) | She has no sword |
-| 3 | **The ribbon** round the hilt | An unsigned gift | Arc 10 braid | — |
-| 4 | **The gate** and the road | She is gone | — | — |
-
-**Timeline.** Night of day 52 to dawn of day 53. **Who knows what:** Maribel believes she did it alone. Isolde
-tied the ribbon. Edric sent the guards away. Wren believes Maribel alone.
-
-### 41. Take Her
-*(Scene list and timeline drafted 2026-11-23; **prose drafted 2026-11-23** in `prose/chapters/ch-41.md`, for Bennet's review; not signed off. No part script until the prose is approved.)*
-
-Cobb's Ford, a day's ride east, first light of day 54. The Church's clerk and two of Voss's men are already on
-the lane. Marta at the gate with a poker, Davy in the barn. Wren draws; she does not kill. Marta: "Take her."
-Rook has already packed (the carved animals in a handkerchief). The Fenns live: Marta tells the clerk he'll
-find only a widow and her son. "Home was wherever I was."
+**Why this chapter exists.** It pays "I don't want to know" (ch 5) with the truth, and is the closest the sisters have been.
 
 | # | Scene | What changes | What it adds | Lost if cut |
 |---|---|---|---|---|
-| 1 | **The lane,** the clerk, the men: Wren is too late for secrecy | The danger arrives | Pays ch 35 | — |
-| 2 | **Marta at the gate:** "They came asking. Take her." | The Fenns choose | The choice | The farm has no end |
-| 3 | **Rook, packed, in the doorway** | Rook chooses | The old-life rhyme | — |
-| 4 | **The road,** two on one horse | She is no longer alone | "Home was wherever I was." | — |
+| 1 | **Maribel at the latch,** cold feet, boots on the sheet. "Rook's with Quill. She asked if you were coming. I said soon" | Rook is safe; the promise is paid | Maribel acted | Rook is unaccounted for |
+| 2 | **The confession:** "I was afraid of what I'd have to do if I knew." Wren answers: shows her | The secret is shared | The partnership deepens; Maribel's fear and love | Maribel stays outside |
+| 3 | **Why she didn't tell,** therefore: "If I'd told you, you'd have had to carry it." Maribel: "You're the cleverest person in this whole house." Wren: "No." | The old lines turn | Pays ch 3 | The scene has no echo |
+| 4 | **The sword,** Maribel to the stable; Hob; the ribbon tied round the hilt by someone who knew how | The plan for later | Isolde's ribbon (arc 10 reveal) | The sword is lost |
 
-**Timeline.** Day 54, dawn to midday. **Who knows what:** Marta knows the clerk's errand. The clerk knows a
-pale-eyed girl is on the farm and does not yet know it is Rook. Rook knows she is leaving.
+**Timeline.** Days 61-65 (the waiting), night of day 64 (the confession). **Who knows what:** Maribel knows the draconic side and what the Church wants. Isolde has tied the ribbon.
+Edric knows nothing of this night. Wren does not know what Edric will do.
 
-### 42. The Ninth
-*(Scene list and timeline drafted 2026-11-23; **prose drafted 2026-11-23** in `prose/chapters/ch-42.md`, for Bennet's review; not signed off. No part script until the prose is approved.)*
+### 41. Struck *(rebuild)*
+Day 65, ten in the morning. The Examiner, Corvin Lisle, with twenty Lances (rank and file Tempered; a Radiant captain,
+Ser Matthias Crewe, once Halden's vanguard captain) and a writ. The household is in the hall; the Roll is on its green cloth.
+Lisle reads the writ (Voss "set upon and slain" at his own works, in a Church-sealed Examination, by "Wren, a daughter of the
+House"). A letter from the Champion of the realm is read as an intercession: the Champion, who knew the novice at Brindle, "prays
+the Church to take her alive and treat her with every mercy." Edric answers: "The writ names a person. I have no daughter of that
+name." He strikes her out in ink. Wren says "No" once and is silenced. Maribel cries out and Mags takes her. Isolde folds her napkin.
+In the full gold glare of her own eyes, which come by themselves, Lisle says "That will be in my report." Because of it, Lisle orders dawnmilk on the spot.
+She is taken to the yard by four Lances, held, and dosed. She does not fall. It takes her human side and leaves something
+that burns. They put her in a closed cart with an iron-barred door and the column rides out.
 
-Gage's camp, three days north. She arrives with her hair cropped and no linen, in her mail shirt and no jerkin. The
-twins: Corin, "Lady Wren?"; Bram, "I knew at the Gazette. I said, look at his boots." Dagny puts down her cup.
-Gage, pipe unlit: he knew. He cannot leave the company, and says so; he gives them the best he can spare.
-Dagny, Bram and Corin walk out with her. Tam's pot and ladle. Quill arrives with the cart. The name: the
-Ninth. Rook asleep on a saddle blanket. Season 1 ends.
+**Why this chapter exists.** It is the arc's hinge and its cruelty: Edric does the only legal thing, publicly, and the Church
+does the only sensible thing, at once.
 
 | # | Scene | What changes | What it adds | Lost if cut |
 |---|---|---|---|---|
-| 1 | **The camp,** the twins' joke | The cover is gone | Pays ch 17–18 | — |
-| 2 | **Gage** | He releases them | Pays ch 13 | Gage ends hanging |
-| 3 | **The walk-out:** Dagny, Bram, Corin; Tam's pot and ladle | The company is born | The founders | The Ninth has no founders |
-| 4 | **The name; Rook asleep** | Season 1 ends | The mirror of the Iron Company | — |
+| 1 | **The hall assembles,** the Lances in a double rank, the Roll open, the Champion's letter | Everyone is in place | The household as witness; Halden's performance of mercy | The act is private |
+| 2 | **The strike:** "I have no daughter of that name." The pen, the line, the sentence. "No," says Wren, once; silenced | She is cast out | The arc's hinge | The arc |
+| 3 | **Maribel and Isolde:** the cry, Mags's arm; the napkin, folded flat | The armour fails | Pays ch 15 and 31 | Isolde is mute for nothing |
+| 4 | **The flare:** her eyes burn, by themselves. Edric does not flinch. Lisle: "That will be in my report" | The Church has a reason | The dawnmilk is caused, not imposed | The dawnmilk is arbitrary |
+| 5 | **The yard,** therefore: four Lances, the dose, the taste of lilies, the cart. She does not fall, and is as frightened as she has ever been | She is a prisoner, partly drugged | The surprise; her stress | Escape is trivial |
+| 6 | **Crewe at the cart,** courteous: "The Champion sends his regards." | Halden's hand on the Church | The hunter is introduced | He arrives from nowhere |
 
-**Timeline.** Days 54–57. **Who knows what:** the company now knows Ash is Lady Wren. The Church knows her name
-and not where she is. Edric knows he has sent her away. Maribel knows she did it.
+**Timeline.** Day 65, ten to noon. **Who knows what:** The household sees it all. Lisle knows it is her and what happened in the room (Clement's
+book). Crewe knows her face from Halden's description. Edric knows the true story and has now struck her anyway; nobody else does. Wren believes
+it is rejection. She does not know she is meant to escape.
 
-## The Compact in this arc (Bennet, 2026-11-23; proposed)
+### 42. The Gathering *(rebuild)*
+Days 63-66. The King's Road west, the column of twenty Lances, a closed cart. The dawnmilk is repeated at dawn and dusk. It is
+only half working: it takes her human side (the Draw, the control, mana through what she touches) and leaves the shard and the body. She
+thought it would be total; it is not; but without Cassian's control she has a power she cannot aim. On the second night the column halts at the edge of the
+burned country (the Millbeck bridge stretch): drake country. She decides, knowing that Lances will die, to let the Drover's heart pull.
+Drakes come in the dark: dozens, more, a gathering the size of Scarrow. The horses bolt. The cart goes over. The Lances, Tempered, fight in
+the dark; the Radiant captain makes arcs of light. Six Lances die. She slips the chain with an old soldier's trick, not with power, and
+walks out through the dark while they are fighting for their lives. She is drained and nearly breaks. Behind her, Crewe, alive, wounded,
+looks at the dark where she went.
 
-The league of great houses (`world/factions-and-the-war.md`) gives the arc its politics. Three changes to
-the chapters below:
-- **Ch 30:** the Gazette names Halden's betrothed: Lady Seraphine, daughter of the Marquess of Tarrow, the head of the
-  Compact. Halden's rise now ties the Crown's champion to the Compact. Gage: "That's a bigger table than
-  a house's."
-- **Ch 32:** Voss is the Compact's man in the Ironhills (iron for the household companies). He holds
-  Ashgrove's debt and wants the King's Road depot Edric holds, the offer Tarrow's steward made in ch 28 of arc 2.
-  Edric refuses and does not say why.
-- **Ch 38–39:** with Voss dead, the attainder the Church threatens would forfeit Ashgrove and its debts to
-  the Crown's creditors, and so hand the depot to the Compact. Edric's bind has a second layer: striking Wren's name saves the house
-  *and* keeps the depot out of the Compact's hands. He never says it.
+**Why this chapter exists.** It is her choice, with a price, the first time she kills Church men on purpose. And it uses only what the story has given her:
+the Drover's heart, the dark, the old soldier's skills.
+
+| # | Scene | What changes | What it adds | Lost if cut |
+|---|---|---|---|---|
+| 1 | **The cart,** the iron door, the dose at dawn and dusk, what is left in her | She understands what is gone | The surprise; the stress | The escape has no stakes |
+| 2 | **Cassian's prisoner's knowledge:** where the column halts; the night routine | She plans | Her competence | It is luck |
+| 3 | **The halt at drake country,** dusk; the last dose; the choice. "It would have been the easiest thing in the world to let it go" (ch 27) | She chooses | The cost: Church men will die | It is an accident |
+| 4 | **The gathering:** the dark, the horses, the cart over, the arcs of light. Six die | Chaos | Darkness; the Radiant captain survives | No weight |
+| 5 | **The chain** and the walk, in the dark, drained | She is free | The old trick, not power | Power is a deus ex machina |
+| 6 | **Crewe, watching** the dark | He will hunt her | The recurring hunter | The Church is faceless |
+
+**Timeline.** Days 65-66: the road; night of day 66: the gathering; days 67-71: she walks. **Who knows what:** Lisle's notes
+record a gathering "unheard of outside the Drover" and that dawnmilk "did not hold"; he does not connect it to her. Crewe suspects.
+
+### 43. Wendle *(rebuild)*
+Days 66-69. She walks back toward Wendle, the last place the Church will look, and reaches Quill's shop at night. Hob is there with the sword. The
+ribbon on the hilt is her mother's: "Maribel, you ridiculous..." Nib is there, back from sending word to Maribel ("the grain is in"). Quill, sharp, takes her in, and the
+four of them plan. Rook is at his second house; Wren goes to her at dawn, and Rook says only "You came late." Quill brings the news: a Church notice with
+her description (the mole on her right cheek) and a bounty, the Champion's public mercy and private fear, and the children: Nib's word reached Quill; Clement's book reached Hild
+at Brindle; Hild sent carts to Harrow's End under the Sisters' own fever law; they left nine days before Wren reaches Wendle and nobody yet knows how many children they will reach. Quill's counsel: she must leave the Eastmarch
+by spring; she needs money, a route and people. Wren says "I can't go back to Ash." Hob and Nib decide to come.
+
+**Why this chapter exists.** It restores the family she has made (Rook, Hob, Nib, Quill), shows the children's fate through people, not her,
+and turns her to the road.
+
+| # | Scene | What changes | What it adds | Lost if cut |
+|---|---|---|---|---|
+| 1 | **The shop at night,** Quill, Hob and Nib; the sword; the ribbon | She is back among her own | Pays ch 3, 40; the unsigned gift | Maribel's act has no sight |
+| 2 | **Rook at the safe house,** "You came late" | Rook has her again | Pays "soon" | Rook is absent |
+| 3 | **Quill's news:** the notice, the bounty, Halden's mercy, the children | The world answers | The Church's shadow; the offscreen rescue | The consequence is unseen |
+| 4 | **Quill's counsel:** money, a route, people; the cost of Ash | The plan | Quill as quartermaster | The next chapter has no cause |
+
+**Timeline.** Days 66-69. **Who knows what:** Quill knows everything about the money, the children and the notice. Rook knows Maribel took her and that
+Wren said "soon". Hob and Nib know she killed a baron and, on the road, what she did.
+
+### 44. The Ninth *(rebuild)*
+Days 70-73. Gage's camp, three days north. She arrives openly as Wren, hair cropped, no linen. A Church notice is nailed to a tree near the camp. Gage: "Is this you?"
+The company connects Ash and Lady Wren in one moment. Bram: "I knew at the Gazette. I said, look at his boots." Dagny puts down her cup.
+Wren asks for three things: leave to ask his people, the letters (the hill villages that asked for drake work and were never answered), and that Gage look away.
+Her speech is terms, not rhetoric: no man of ours is sent in first; we take no paper; we take the work nobody takes. The proof: the drakes that broke the Lances on the King's Road;
+the Drover's herd, which was moving from somewhere. And honesty: "The Church will hunt me. If you stay you are not hunted. If you come you are."
+Gage can't leave; the Company has eighty men and no pay. He gives what he can: Tam's pot and ladle, the letters, the tin of tobacco. Dagny, Bram, Corin and eight
+others walk out. The name. Rook asleep on a saddle blanket. Season 1 ends.
+
+| # | Scene | What changes | What it adds | Lost if cut |
+|---|---|---|---|---|
+| 1 | **The camp,** the notice on the tree, "Is this you?" | The cover is gone | Pays ch 17-18 | The Company is a surprise |
+| 2 | **Gage,** pipe unlit: the three asks | He releases them | Pays ch 13, 27 | Gage ends hanging |
+| 3 | **The speech:** terms, the proof, the cost | They choose | Dagny's debt, Bram's eye, Corin's brother | They follow for nothing |
+| 4 | **The walk-out:** Dagny, Bram, Corin, eight; Tam's pot and ladle; Hob and Nib; Rook | The company is born | The mirror of the Iron Company | The Ninth has no founders |
+| 5 | **The name; the first contract** (a hill village's letter); Rook asleep | Season 1 ends | The Church as constant shadow; the coast as the next road | The arc has no horizon |
+
+**Timeline.** Days 70-73. **Who knows what:** the company now knows Ash is Lady Wren. The Church knows her name and not where she is. Edric knows
+he has struck her. Maribel knows what she is and that she is alive. Halden has told the Church he prays for mercy and has sent Crewe after her.
+
+## Halden's reaction (Bennet, 2026-11-25; proposed)
+
+Voss was the Compact's man and Halden is engaged to Tarrow's daughter, so his public line is grief for "a faithful son of the Church"
+and mercy for "an erring girl who tended my wards." The mercy is a performance (his old habit: "a better story"): it makes him look generous, and it
+lets him send his own man, Ser Matthias Crewe, with the Lances to "see her gently handled." Privately he is afraid. She was in his confidence at
+Brindle: he told her the Scarrow plan "the way you tell a glass," and she is the one person outside the company who saw what he did at Ketter's Ford.
+He wants her taken alive and quiet, by someone he trusts.
+
+## The Compact in this arc
+
+- **Ch 32:** Voss is the Compact's man in the Ironhills (iron for the household companies). He wants the King's Road depot Edric holds, the offer
+  Tarrow's steward made in arc 2, ch 28.
+- **Ch 41:** with Voss dead, the attainder the Church threatens would forfeit Ashgrove and its debts to the Crown's creditors and so hand the depot to the Compact.
+  Edric's bind has a second layer: striking Wren's name saves the house *and* keeps the depot out of the Compact's hands. He never says it.
 
 ## Plants this arc pays and lays (draft)
 
-**Pays:** M1–M7; Halden's "better story" (ch 9); the buyer's ring and mud (ch 11); "A lady may show a
-blade" (ch 9); Isolde's napkin (ch 15); Petch and Ned Coster (ch 18, 28); Lem's token (ch 24); Maribel's cold
-feet (ch 3); the sword and the ribbon (ch 3); Tam's pot and ladle (ch 17, 23); "Home was wherever I was"
-(ch 2); the hearts hidden in the dark since ch 6 (the eyes at the disowning).
+**Pays:** M1-M7; Halden's "better story" (ch 9); the buyer's ring and mud (ch 11); "A lady may show a blade" (ch 9); Isolde's napkin (ch 15);
+Lem's token (ch 24); Maribel's cold feet (ch 3); the sword and the ribbon (ch 3); Tam's pot and ladle (ch 17, 23); "Home was wherever I was" (ch 2);
+"I don't want to know" (ch 5); "Packs don't mix" (ch 25); the Drover's heart (ch 26-28); Cassian's prisoner knowledge (ch 2); the marsh hum (ch 33);
+Hild's "I can only sign" (ch 30, 34); the Rake's odd seam (ch 33); the register order (ch 35).
 
-**Lays:** Voss's debt and the depot (arc 9); the ribbon (arc 10); the unguarded stable (arc 10); Voss's crimes and blackmilk (arc 9); Brother
-Clement the inspector *(new)*; Wren as a woman, no longer Ash; Rook's carved animals; the Fenns' second
-life as a widow's farm (epilogue).
+**Lays:** Voss's debt and the depot (arc 9); the ribbon (arc 10); the unguarded road and Edric's hand (arc 10); Voss's crimes, the black trials and blackmilk (arc 9);
+Clement's book (arc 9); Hild's fever ward (arc 9 witness); Ser Matthias Crewe (the hunter); Lisle's notes ("dawnmilk did not hold", a gathering "unheard of") (arc 4, 9);
+Linnet, a scout for the Ninth; the children Hild's carts reach, as witnesses; Halden's performed mercy and private fear (arc 5, 9).
 
 ## Questions for Bennet
 
-Answered 2026-11-23: Edric's reason for refusing the depot (shame over the Church's convoys), the Dawn
-Guard (the Church's force; Halden never holds it), the Compact in the old life (it backed Halden, and
-Tarrow became regent), Gage (stays, sends others) and Hild (her cover fails on the page, ch 38).
+Answered 2026-11-25 (this document): the route (Church-sent), the Examination's tools (the stone, the wyrmstone, the draught, the hand), the cover story and
+the deniable-death method, Voss's cure, Maribel's scene (draconic, not the rebirth), guest-right dropped, immediate custody and dawnmilk, the drake escape, the Ninth's purpose,
+and the Lance captain tied to Halden.
 
 Defaults taken by Claude (Bennet to change):
-1. **Length.** Thirteen chapters (30–42). Add a fourteenth only if the Voss chapters (36–37) need room.
-2. **Witnesses.** The mine's overseer, the guards at the door and Brother Clement, the Church notary, who
-   writes down her name. That is enough for the Church to control the story.
-3. **Reyne and Maribel's wedding.** Offstage, after Wren has gone, with the jewels box arriving through
-   Quill and no narration. Reyne courts her through the arc.
-4. **Rook in ch 35.** Keep the Fenns' lane visit as its own chapter; Rook has to be on the page before
-   ch 41.
+1. **Arc title.** "The Examination" replaces "The Marriage Market" (there is no marriage plot).
+2. **Length.** Fifteen chapters (30-44); old ch 36-42 become ch 36-44.
+3. **Crewe's name** and rank (Ser Matthias Crewe, Radiant).
+4. **The children.** Hild's fever-ward carts leave offscreen; the result (some saved, some moved by the Cross Keys wagon) is told in a later arc.
+5. **Six Lances die** in the gathering.
+6. **Hild signs the Order** and is not in the escape.
+7. **Ch 35's line** "When I've killed a baron" is cut.

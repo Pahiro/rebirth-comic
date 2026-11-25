@@ -148,3 +148,20 @@ the chapter and how he learned it; what he suspects; what he has decided; what c
 ### Ch 8 onward
 
 *(To be filled from review. Not yet written.)*
+
+## Arc 3 ledger (ch 30-44; revised 2026-11-25 after the arc 3 review)
+
+*Written from the prose; the prose wins where this disagrees. Findings and open gaps: `reviews/arc3-edric.md`.*
+
+**Ch 31-32.** Told Voss bought the paper; learns the sum has doubled; says "a novice is the Church's before she is anyone's" (ch-31.md:242); refuses Voss and Tarrow: "It is the Crown's road, in my keeping." (ch-32.md:145).
+Tells Petch to find where the sealed wagons go (ch-32.md:215); "I have not looked... It was convenient. That is not the same." (ch-32.md:225-230); "That's the cold." (ch-32.md:176).
+
+**Ch 34.** The Order; Hild's countersignature; the lane named; a night with Isolde and the canon. Tells Wren the sum, and one more figure: Petch followed the wagons to the hill track north of Cross Keys.
+"I shall not forbid you"; "Take Hob... something small and quick and sharp." "That is what Rusk said." / "That is what you all say." (ch-34.md:183, 201).
+
+**Ch 39.** Reads Clement's letter forty times; first words "Are you hurt?" (ch-39.md:229); audits her story like a steward; "I decided not to know... a kind of economy. It has not been a good one." (ch-39.md:293);
+"I let you go." (ch-39.md:297); "I shall not tell you what I shall do." (ch-39.md:341). **Holding to:** "I have five days, I think. I shall use them." (ch-39.md:325).
+
+**Ch 41.** Strikes her name and writes "for a cause that he does not give" (ch-41.md:135); "You are a stranger" (ch-41.md:139); asks release, the depot, and no inquiry into kindness; Lisle: "It is already set down."
+**Holding to:** the inquiry clause (ch-41.md:241) - Lisle's later questions about the cart (ch-43.md:343) must stay inside it.
+- **Truth for arc 10:** what he knew and when; his reasons (a lord answers for his household; the strike is the only door); the depot kept from the Compact; Isolde's ribbon; Mags's pin; the ladder; Dobb's "best of what we have" (ch 42). Open (see `reviews/arc3-edric.md`): why he does not send Wren away the night she comes home; what he did with the five days; why the wagons were never asked about after Petch's report.

@@ -92,3 +92,8 @@ chapter and how she learned it; what she suspects; what she has decided; what ch
 ### Ch 13 onward
 
 *(To be filled from review. Not yet written.)*
+
+## Arc 3 ledger (ch 30, 44; rebuilt 2026-11-25)
+
+- **Ch 30:** hands Ash a full waterskin without asking ("Put the linen on").
+- **Ch 44:** puts her cup down; "Who did it?" "My father." Spits. Touches Rook's head: "When you've hair worth braiding, I'll do it. That's a promise. Not a soft one." At the dawn assembly, when Wren names the terms, says she had a brother at Ketter's Ford (one of the company's own, not the Wethers) and has sat every night since asking what he died for, and answers "a dispatch": "I'll not do that twice." Also: Wren "pulled a lad out of the water, at the bridge, that I'd have left... I'm coming." Her want, finally: a company that holds, and a captain who does not send her in first.

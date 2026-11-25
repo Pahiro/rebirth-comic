@@ -84,3 +84,12 @@ chapter and how he learned it; what he suspects; what he has decided; what chang
 ### Ch 8 onward
 
 *(To be filled from review. Not yet written.)*
+
+## Arc 3 ledger (ch 34-44; rebuilt 2026-11-25)
+
+- **Ch 34-35:** told by Wren she is going to Harrow's End ("You'll not ask me if I'll come." "Good. I'd not like to have to say it twice."). Rides as her groom with a pitchfork he does not need.
+- **Ch 36-37:** sees the line of grey children and the numbers on their hems from the stable yard; passes Wren a boot knife in a pail of water; plans the window rope and the horses; "I did it once. At the stable door. When the drake was in the yard. I said I would never do it again. I'm not going to."
+- **Ch 38:** comes up the grating after the kill with a kitchen knife; "You're bleeding"; shaking; gets her out down the drain. Does not kill anyone on the page.
+- **Ch 39:** reacts: throws her bloody sleeve into a pond, gives her his coat; "I wasn't there"; thinks about the forty souls on the estate ("it's a long way, my lady, to the end of a lane"); "Then I'm going with you. I'm not asking." Helps lose Thole's riders at the ford.
+- **Ch 40-41:** told to take the sword to Wendle and wait ten days, then take Rook north; stands at the stable door with the pitchfork as the cart passes and mouths "Ten."
+- **Ch 43-44:** gets the sword from Maribel in the stable before light; at Quill's with Nib. "I'm one arm... a good hand at a horse, and a pot, and being there." Becomes Rook's and Linnet's keeper in the Ninth.

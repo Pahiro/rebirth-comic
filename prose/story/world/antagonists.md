@@ -88,7 +88,7 @@ Each antagonist also mirrors something about Wren or her people, so they're more
 |---|---|---|---|---|---|
 | 1 | **Duke Merrow** | Runs the "refugee charity" that sells children and supplies the Church with dragon-touched ones | A man who sells children, against the girl who will rescue one | Selling Wren herself at his yearly private sale in the tithe barn at Sallow Cross, where she has let his steward's men sweep her up as a stray from Wendle market (set up ch 10, sprung ch 11) | Ch 11: her first real cruelty; ch 12: "taken ill". **Master Fane**, his steward, keeps the Refuge and the ledger |
 | 2 | **Mother Hild** | Abbess of the Dawn Sisters' field hospital; sells stolen elixirs and dawnmilk | A small corruption that Wren chooses to use, not punish | Selling dawnmilk at night | Spared, as the price of Wren's cover; the cost lands in ch 27, when the stillroom is short after Scarrow and Sim Duckett dies. She returns as a witness in arc 9, and it costs her the habit, the house and her liberty: a redemption with a price |
-| 3 | **Baron Aldric Voss** | A mine-lord in his fifties with two dead wives; his mines use dragon-touched children; the blackmilk test-room is in his mine | Buys a house's debt the way Merrow bought children | On the eve of quarter-day, in the test-room | Cut down with his guards, in front of witnesses. The cause of the disowning |
+| 3 | **Baron Aldric Voss** | A mine-lord in his fifties with two dead wives; his mines use dragon-touched children; the blackmilk test-room is in his mine | Buys a house's debt the way Merrow bought children | On the eve of quarter-day, in the test-room, trying to dose and drain the Examination's novice (ch 38) | Killed in self-defence with a knife in the throat, in front of Clement, Garrow and Rathe. His wasting sickness (two dead wives) and black hand are his own failed cure; he wants a body with a real dragon heart. The cause of the disowning |
 | 3, 6 | **Cousin Roderic Ashgrove** | Edric's nephew and heir to the entail | The heir who gets everything Wren is denied | **Arc 6:** caught arranging Edric's "accident" to inherit early | She lets him walk into the accident he arranged. **She saves the father who disowned her, and he never knows.** |
 | 4 | **Prior Anselm** (placeholder) | Runs the coastal hatchery where Sarneth's young are butchered | — | Butchering a hatchling when she breaks in | She leaves him in the flooded hatchery for Sarneth to find |
 | 4 | **Ragnhild Salt-Eye** (placeholder) | Thane of the Saltreach raiders; raids the coast because the Church's trade has stripped the sea | A grey enemy: the arc's honourable rival | — | An uneasy alliance against Sarneth, then a truce. Not a villain. |
@@ -137,16 +137,23 @@ doesn't, he never looks at in daylight.
   *Ironhills, labour, 3 silver*. The gold buys plain children for what is never said (Bennet,
   2026-11-23: to men like these, the boys are labour and the girls are sold to men; "the face will
   mend"). The drug work is fed separately, with pale children under the Church's seal: *sent on for the
-  black trials, per W.* ("The pale ones respond best", ch 37). "Ten gold" is the Duke's asking price, pitched high to a new
+  black trials, per W.* ("The pale ones respond best", ch 38). "Ten gold" is the Duke's asking price, pitched high to a new
   buyer (coinage: `wartime-logistics.md`). In ch 41 he is "a man who had been in a pen on a straw floor
   with a duke": his first sale at Sallow Cross was also the last one there.
 - **The old life, Rook's route** (Bennet, 2026-11-23): with nobody in the barn, Rook's line got its
   seal; she went *to Wendle* and on to the black trials in Voss's test room, failed them, and got out
   of the cart taking her away to the girls' fate (`characters/rook.md`). Never on the page and never
-  told; the reader sees it only in the mirror of ch 37 (number nineteen's "small, weary, practised
+  told; the reader sees it only in the mirror of ch 38 (number nineteen's "small, weary, practised
   shake"; she opens her mouth "the way you'd open a door you'd been told to").
 - **Master Fane**, his steward, keeps the Refuge and the ledger, and writes the private-sale lines in his
   own hand.
+
+## Arc 3 hunters (ch 41-44; Claude's calls, flagged for Bennet)
+
+- **Ser Matthias Crewe**, Radiant captain of the Dawn's Lances, once Halden's captain at the white line on the rise at Ketter's Ford (ch 18). Wren's hunter: pleasant, friendly, no curiosity that would cost him. He tests her (offers her the Greywood), finds Mags's bent hairpin, and is not fooled by the dawnmilk. Character file: `characters/crewe.md`.
+- **Examiner Corvin Lisle**, a legalist magistrate of the Court of Debts and Church; keeps to the letter of every deal, his own and the Church's. Reads the writ, takes the outlaw, writes "That will be in my report." Stays at Ashgrove two days to ask about the cart, not about anyone's kindness. Character file: `characters/lisle.md`.
+- **Physician Rathe** and **Garrow** (overseer), Voss's men at Harrow's End; Rathe is left with a quill in his thigh and the sense to say nothing; Garrow is on his knees ("I only hold the shoulders"). **Thole** escapes up the stair and runs the Church's errand to Solmere.
+- **Sister Aubrey**, the Lances' physician who gives the dawnmilk ("It's only milk"), dies under a baggage cart in the Greywood.
 
 ## The Elders as antagonists
 - **Sarneth** (arc 4) and **Morvaine** (arc 7) are true enemies, out of grief and hatred. Both are

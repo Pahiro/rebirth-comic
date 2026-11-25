@@ -112,3 +112,7 @@ chapter and how he learned it; what he suspects; what he has decided; what chang
 ### Ch 13 onward
 
 *(To be filled from review. Not yet written.)*
+
+## Arc 3 ledger (ch 30, 44; rebuilt 2026-11-25)
+
+- **Ch 44:** reads the Church notice on the tree before she arrives; "Is this you?" / "Well. That's that." Sits with her on the wagon-box and says he cannot leave: sixty men and a contract to first snow ("A free company that breaks its word is sixty dead men and a name nobody'll hire"). She asks three things: leave to talk to his people, the unanswered letters from the hill villages, and that he says he didn't see her. He gives the first two, refuses to lie ("I'd not do it well"), tells her his rule (a man goes *before* the fight, never during; "the next is in nine days"), and gives her the tobacco tin: "It'll be a thing to come back to." **Does not suspect** the Greywood gathering (Bennet).

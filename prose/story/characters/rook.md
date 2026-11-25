@@ -83,7 +83,7 @@ ch 1–2, review as your old-life self**, and know only what that Rook knew.
 - **Her history, as she knows it** (Bennet, 2026-11-23, replacing the "sold on" version of
   2026-11-20): a cage at four, in Merrow's barn at Sallow Cross. Nobody came for her in that life, so
   her line got its seal: the Church buyer took her *to Wendle*, and she was *sent on for the black
-  trials, per W.*: the test room in Voss's works at Harrow's End (ch 37), among the first children
+  trials, per W.*: the test room in Voss's works at Harrow's End (ch 38), among the first children
   dosed while they were still "finding the proportion". She had the draconic quality, so the dose
   didn't kill her, and it didn't take either. The dropper, and the man's hand on her jaw, are where
   her rule comes from: she never takes a cup from anybody's hand (ch 2; only Cassian's flask, ch 1).
@@ -173,3 +173,10 @@ Nothing here carries into the new timeline; she remembers none of it.
 ### Ch 11 onward
 
 *(To be filled from review. Not yet written.)*
+
+## Arc 3 ledger (ch 35-44; rebuilt 2026-11-25)
+
+- **Ch 35:** seven; on the gate bar; five carved animals (fox, hare, Captain, knight, heron); "They want to put me in a book... I'm not in a book. I was in a *list*." Asks "Are you coming back?... When?"; Wren says "Soon"; she reads it ("She knew what the words weighed").
+- **Ch 40 (reported):** Marta says "Take her" before Maribel speaks; Rook had packed three days before; asked whether it was soon; Maribel lied kindly; on the fourth morning, at the old bridge, she hands Nib the heron to hold and says "You're late" to him.
+- **Ch 43:** at Quill's second house, with Linnet. "You've got a hole in your sleeve... You're late... It's been twenty-eight days... I'm *a bit* cross... I was in a barn, once. They said *soon*... I didn't cry. I only thought about it." Lends Linnet the heron; "He's standing in water." / "He's on a marsh."
+- **Ch 44:** takes Odo's bowl from his hands without looking up (the old life's habit absent, and Wren notices); gives the Ninth its name ("Then we're all ninth. Nobody'd want to be it, so nobody would take it"); asks "Where's home?" and is told "Wherever you are." / "That isn't a place." / "All right." **Does not** know about the hearts.

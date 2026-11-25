@@ -65,3 +65,11 @@ chapter and how he learned it; what he suspects; what he has decided; what chang
 ### Ch 8 onward
 
 *(To be filled from review. Not yet written.)*
+
+## Arc 3 ledger (ch 34-44; rebuilt 2026-11-25)
+
+- **Ch 34:** at Ashgrove four days with a message for Maribel; asks to go ("Nobody counts a boy... Quill said, *she'll go, and she'll be too proud to ask, so go.*"). Told to leave at once if it goes wrong ("That's why I'm not going to do it").
+- **Ch 36-37:** in the kitchens; sees the kitchen girls' vials are water-clear and Wren's is cloudy with a thread of smoke; finds the old drain behind the assay house (108 strides, a loose stone set in the wall to mark it); steals the cook's peeling knife; sits with Wren the night of the surge with his back turned: "It's gold. It's only gold. It's not bad. I thought it'd be worse... I don't mind a bit." Guesses she sees in the dark.
+- **Ch 38:** goes out the window to warn Hob; comes up the grating; frees no. 19 and names her Linnet ("a small brown one. It's the one that sings when nobody's looking").
+- **Ch 39:** leaves with Linnet at the Forty-Mile Stone (two days to Wendle by the beck road) to take it all to Quill, and to find a place for Rook; told to come back to the old bridge below Cobb's Ford and wait there every dawn; "I'm not sorry he's dead... I keep thinking about the lady from the south. The cook's girl said she had a little dog." "I don't want to be [the bravest]."
+- **Ch 40, 43-44:** reaches Quill on day 2 after parting, goes back to sleep two nights under the old bridge, meets Maribel and Rook there; at Quill's, thirteen days after the Stone, weeps and is furious ("You stank"); joins the Ninth; Quill: he may go "if I came home with a coat".

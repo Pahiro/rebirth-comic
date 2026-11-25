@@ -101,6 +101,12 @@
   - **The Scarrow valley**: a green trough a mile wide and three long, with a beck down the middle. Its western neck is a quarter of a mile wide between two shoulders of hill. This is where the Drover dies (ch 25–27), and the five are buried under a rowan on the north shoulder.
   - **The old barracks at Wendle**: the free companies' winter quarters in year 3 (ch 28–29), when the army winters in the Eastmarch.
   - **A crossroads barn** where the hospice moves for a time (ch 24).
+- **Arc 3 places (ch 34-44, drafted 2026-11-25; Bennet to confirm):**
+  - **Harrow's End**: Baron Voss's company town in the Ironhills, five days' ride from Ashgrove (the King's Road, then a hill track north-east from Cross Keys). A street of grey cottages under a grey hill, a chapel with no spire, a works with an iron chimney and a wheel, the manor, and the **assay house** (round, windowless, slate cone) over the test-room, with a drain that runs a hundred and eight strides to the beck.
+  - **Cross Keys**: an inn that leans on a milestone, where the hill track to the Ironhills leaves the King's Road; the Church's grey wagons come down it. The **Forty-Mile Stone** is where the hill road meets the King's Road, two days from Wendle by the beck road.
+  - **The Millbeck depot**: Edric's King's Road posting-house at the crossroads (ch 32, 42); Dobb the toll-keeper.
+  - **The old charcoal ground in the Greywood**: a round clearing with burners' pits, a stream at its south end, on the King's Road a day and a half short of the Tolland post-house; the place of the gathering (ch 42).
+  - **Wendle**: Quill's pawnbroker's (brass ball over the door) behind the tanners' lane, and his second house, a dyer's at the far end of the town (ch 43). **Pellam's Mill**: a green flat above a river, three days north of Wendle, where the Iron Company halts (ch 44).
 - **Lowrie's Rake:** a dead silver claim in the Ironhills, bought through Quill in arc 2; it strikes in
   arc 3. **Ashgrove's marsh:** the low wet ground Edric can't drain, sell or farm; a mana spring lies
   under it (found by Wren's Radiant sense, arc 2; used in arc 3).

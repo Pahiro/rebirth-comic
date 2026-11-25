@@ -299,6 +299,11 @@ breaks her rule, and Rook steps between them. It's played out in the real world,
 ## Blackmilk: how she can be powerless in arc 9
 
 - Dawnmilk locks human channels. It no longer works on an Ascendant who runs on draconic mana.
+  **As shown in arc 3 (ch 41-43, 2026-11-25):** a dose locks the Draw, the strength, the speed and the heal ("the rooms of the house go dark, one by one") but not what the shard put in the body (the eyes and ears) and not "the door in the cellar" where the shard and the Drover's heart lie. The lock lasts through each dose and wears off about three days after the last one, the rooms relighting "one at a time, with a small bright click". With no control left, what is left is a power she cannot aim.
+- **The Ironhills fever draught** is the opposite of dawnmilk: a stimulant that forces mana *up*, given by a hollow silver quill into the arm (cloudy for the guest, clear for the kitchen). Voss uses it to bring a heart's mana to the surface so that the cup can hold it (ch 36-38).
+- **The wyrmstone** rings to draconic mana *in motion*, not at rest; the chapel stone hears only the Kindling. She beats both by holding the door shut. Grounding a surge into stone (the marsh trick, ch 33; the manor floor, ch 37) hides it, but the hill hums back along the vein and, for a breath, drakes answer in the dark.
+- **Voss's black hand** (ch 38): a failed cure; it grips like an iron glove, stops a blade dead, and pulls draconic mana toward it "as iron leaps to a lodestone". The same sense hears her through a chair back (ch 32) and a laid-on palm (ch 37).
+- **The Drover's pull** (ch 42): a call, not a command. Released from the cart floor it draws drakes of every kind, packs that never mix, in a "single grey tide"; it costs her, she can pull it back, but the drakes it has gathered do not stop once they have found a camp.
 - **Blackmilk** is the Church's answer: dawnmilk brewed with dragon blood, made to lock draconic
   channels. It was developed by testing on dragon-touched children, bought through Merrow's charity
   and worked in Voss's mines.

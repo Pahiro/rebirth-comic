@@ -1,11 +1,15 @@
 {
  "chapter": 36,
- "title": "The Mine",
+ "title": "Harrow's End",
  "voices": [
+  "CLEMENT",
   "HOB",
-  "MARIBEL",
   "NIB",
+  "RATHE",
+  "SERGEANT",
+  "VOSS",
   "WREN_NARRATOR",
+  "WREN_NOVICE",
   "WREN_YOUNG"
  ],
  "lines": [
@@ -13,1154 +17,1829 @@
    "n": 1,
    "voice": "WREN_NARRATOR",
    "role": "title",
-   "text": "Chapter 36. The Mine.",
+   "text": "Chapter 36. Harrow's End.",
    "pause_after": 1.5
   },
   {
    "n": 2,
    "voice": "WREN_NARRATOR",
    "role": "narration",
-   "text": "I told Maribel I was going back to the hospice for a fortnight.",
+   "text": "They sent four men to bring me.",
    "pause_after": 0.5
   },
   {
    "n": 3,
    "voice": "WREN_NARRATOR",
    "role": "narration",
-   "text": "I said it at breakfast, over the porridge, in the plain voice I'd learned for the Sisters, and she looked at me across the table for a good long time with her spoon halfway to her mouth. Reyne, beside her, studied his bowl. My mother had her cup. My father had been in the library since five.",
-   "pause_after": 0.5
+   "text": "They were waiting at the foot of the drive on the morning I left, in plain grey coats without a badge, on four plain grey horses, with a pass under the Luminant's seal in a case at the sergeant's saddle. They did not speak when I came out. They looked at the novice's habit and the lawn cap and the prayer-book in my two hands, and the sergeant, a man of forty with a face like a closed door, touched his hat and said,",
+   "pause_after": 0.25
   },
   {
    "n": 4,
-   "voice": "MARIBEL",
+   "voice": "SERGEANT",
    "role": "dialogue",
-   "text": "\"Hild needs you?\"",
-   "direction": "spoon halfway to her mouth; not believing it",
+   "text": "\"My lady,\"",
+   "direction": "touching his hat; the form, no feeling",
    "pause_after": 0.25
   },
   {
    "n": 5,
    "voice": "WREN_NARRATOR",
    "role": "narration",
-   "text": "said Maribel.",
+   "text": "in the voice of a man who has been told that's the form.",
    "pause_after": 0.5
   },
   {
    "n": 6,
-   "voice": "WREN_YOUNG",
-   "role": "dialogue",
-   "text": "\"There's fever in the lower ward.\"",
-   "direction": "her plain Sisters' voice",
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I looked at the coats. Grey, and plain. I'd heard Petch describe them in a dark hall. Four men in grey, my lord. They pay in advance. In silver.",
+   "stress": [
+    "Four men in grey, my lord. They pay in advance. In silver."
+   ],
    "pause_after": 0.5
   },
   {
    "n": 7,
-   "voice": "MARIBEL",
+   "voice": "WREN_NOVICE",
    "role": "dialogue",
-   "text": "\"Is there.\"",
-   "direction": "flat",
-   "pause_after": 0.5
+   "text": "\"Four,\"",
+   "direction": "mild, noting it",
+   "pause_after": 0.25
   },
   {
    "n": 8,
-   "voice": "WREN_YOUNG",
-   "role": "dialogue",
-   "text": "\"Yes.\"",
-   "direction": "flat",
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I said.",
    "pause_after": 0.5
   },
   {
    "n": 9,
-   "voice": "MARIBEL",
+   "voice": "SERGEANT",
    "role": "dialogue",
-   "text": "\"Then go,\"",
-   "direction": "putting the spoon down; letting her go; practical, tender",
-   "pause_after": 0.25
+   "text": "\"Yes, my lady.\"",
+   "direction": "flat",
+   "pause_after": 0.5
   },
   {
    "n": 10,
-   "voice": "WREN_NARRATOR",
-   "role": "narration",
-   "text": "said my sister. She put the spoon down.",
-   "pause_after": 0.25
+   "voice": "WREN_NOVICE",
+   "role": "dialogue",
+   "text": "\"It's a small escort.\"",
+   "direction": "mild",
+   "pause_after": 0.5
   },
   {
    "n": 11,
-   "voice": "MARIBEL",
+   "voice": "SERGEANT",
    "role": "dialogue",
-   "text": "\"Take the grey. It's a long road, and Lem's mule is a fool.\"",
-   "direction": "putting the spoon down; letting her go; practical, tender",
+   "text": "\"It's all that's needed,\"",
+   "direction": "flat; no smile",
    "pause_after": 0.25
   },
   {
    "n": 12,
    "voice": "WREN_NARRATOR",
    "role": "narration",
-   "text": "She didn't ask when I'd be back. She didn't say come back. She'd said it so many times, at so many gates, that this once she reached across the table and put her cold hand over mine, and left it there until I got up.",
-   "stress": [
-    "come back"
-   ],
+   "text": "said the sergeant. He did not smile.",
    "pause_after": 0.5
   },
   {
    "n": 13,
    "voice": "WREN_NARRATOR",
    "role": "narration",
-   "text": "We went out through the home farm in the dark, the three of us, on the grey and the cob and a borrowed bay: Hob, with his reins looped round his stump and a pitchfork he didn't need strapped to the saddle for a story; Nib on the cob with his bare feet in the stirrups and a sack of Mags's oatcakes between his knees; and me in the cap and jerkin, with the sword.",
+   "text": "My mother stood on the steps. She didn't come down. My father had said what he had to say in the library and was not on the steps at all; he was at the long window of the gallery, I knew, with his hands behind him. Maribel had said hers in the nursery, at six, with her cold feet on my shins, and I had told her a fortnight and she had said I'll count it, and not asked anything else. It was the one thing I had ever been grateful to her for not asking.",
+   "stress": [
+    "a fortnight",
+    "I'll count it"
+   ],
    "pause_after": 0.5
   },
   {
    "n": 14,
    "voice": "WREN_NARRATOR",
    "role": "narration",
-   "text": "It was five days to the hills.",
-   "pause_after": 2.0
+   "text": "I got up on the grey. Hob came after me on the bay, with his reins looped round his stump and a pitchfork he did not need strapped behind the saddle, because a groom with nothing in his hand looks like something else. Nib was behind him on the cob. He had a clean shirt and his hair wetted flat, and the look of a boy who has been told to be nobody.",
+   "pause_after": 0.5
   },
   {
    "n": 15,
    "voice": "WREN_NARRATOR",
    "role": "narration",
-   "text": "I hadn't been east of the pass since the war began, and I hadn't been north of the Corran since the year before. I knew the road as a soldier knows a road: where the water was, where the bridges were, which villages had been burned and which had been spared. The Eastmarch was green. We rode through it in the long shadows at the end of the summer, past the rebuilt farms with their pale new thatch and the black trunks standing out of the hedgerows like the stumps of a drowned wood, and I'd have said it was beautiful if I'd been a different woman.",
-   "pause_after": 0.5
+   "text": "We went out between the stumps of the limes. I didn't look back.",
+   "pause_after": 2.0
   },
   {
    "n": 16,
    "voice": "WREN_NARRATOR",
    "role": "narration",
-   "text": "On the second day the country began to rise. We left the King's Road at a place called Cross Keys, where an inn leaned on a milestone and a dog slept in the road, and took the hill track north-east, and by evening the farmland had thinned to sheep country, with dry-stone walls and a great sky, and the wind smelled of cold stone and heather.",
+   "text": "It was five days.",
    "pause_after": 0.5
   },
   {
    "n": 17,
    "voice": "WREN_NARRATOR",
    "role": "narration",
-   "text": "On the third day we saw the first spoil.",
-   "pause_after": 0.5
+   "text": "I'd done it before in my head, in the old life, with a map. I had never done it in a habit, with a prayer-book, among four men who rode like a funeral. They didn't talk. They watered the horses at the same hour each day and rode on without a word. At night they found the same sort of inn and took two rooms and kept the door of mine in sight. They were not unkind. They said my lady and brought me bread. At Cross Keys, where the inn leans on a milestone, the sergeant stood in the yard all evening with his arms folded, looking at nothing, and Hob said in my ear, as he took my horse,",
+   "stress": [
+    "my lady"
+   ],
+   "pause_after": 0.25
   },
   {
    "n": 18,
-   "voice": "WREN_NARRATOR",
-   "role": "narration",
-   "text": "It was a grey scar on a hillside, a long way off, like a bruise on a boy's arm, where the heather had been stripped away and the rock showed. Then another. Then a line of them, running along the foothills, one beyond another, with a thin brown smoke hanging over the nearest. A cart-road wound out of the valley. The ground by it was stained, not a clean red but a rusty, clayey, brick-dark red, the red of old blood.",
+   "voice": "HOB",
+   "role": "dialogue",
+   "text": "\"They've done this road before.\"",
+   "direction": "low, in her ear",
    "pause_after": 0.5
   },
   {
    "n": 19,
-   "voice": "WREN_NARRATOR",
-   "role": "narration",
-   "text": "I knew it. I'd seen it on a boot in a lantern's last second.",
+   "voice": "WREN_YOUNG",
+   "role": "dialogue",
+   "text": "\"Yes.\"",
+   "direction": "low",
    "pause_after": 0.5
   },
   {
    "n": 20,
-   "voice": "NIB",
+   "voice": "HOB",
    "role": "dialogue",
-   "text": "\"That's Ironhills,\"",
-   "direction": "with an expert's air",
-   "pause_after": 0.25
+   "text": "\"They know where the stable is. They didn't ask.\"",
+   "direction": "low",
+   "pause_after": 0.5
   },
   {
    "n": 21,
-   "voice": "WREN_NARRATOR",
-   "role": "narration",
-   "text": "said Nib, with an expert's air. He had ridden this road twice for Quill, before he was old enough to know to be afraid of it.",
-   "pause_after": 0.25
+   "voice": "WREN_YOUNG",
+   "role": "dialogue",
+   "text": "\"I noticed.\"",
+   "direction": "low",
+   "pause_after": 0.5
   },
   {
    "n": 22,
-   "voice": "NIB",
-   "role": "dialogue",
-   "text": "\"That's the stuff. It gets in everything. Quill says you can tell an Ironhills man in the dark by the smell.\"",
-   "direction": "with an expert's air",
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "On the third day the country began to rise. The King's Road went off to the south and we took a hill track north-east into sheep country, with dry-stone walls and a great sky, and the wind smelled of cold stone and heather. On the fourth day we saw the first spoil.",
    "pause_after": 0.5
   },
   {
    "n": 23,
-   "voice": "HOB",
-   "role": "dialogue",
-   "text": "\"What's the smell?\"",
-   "pause_after": 0.25
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "It was a grey scar on a hillside, a long way off, like a bruise on a boy's arm, where the heather had been stripped and the rock showed. Then another. Then a line of them, running along the foothills, one beyond another, with a thin brown smoke hanging over the nearest. A cart-road wound out of the valley. The ground by it was stained, not a clean red but a rusty, clayey, brick-dark red, the red of old blood.",
+   "pause_after": 0.5
   },
   {
    "n": 24,
    "voice": "WREN_NARRATOR",
    "role": "narration",
-   "text": "said Hob.",
+   "text": "I knew it. I'd seen it on a boot, in the last second of a lantern.",
    "pause_after": 0.5
   },
   {
    "n": 25,
    "voice": "NIB",
    "role": "dialogue",
-   "text": "\"Like a penny in your mouth.\"",
-   "direction": "pleased with it",
-   "pause_after": 0.5
+   "text": "\"That's Ironhills,\"",
+   "direction": "the expert, riding up; cocky",
+   "pause_after": 0.25
   },
   {
    "n": 26,
    "voice": "WREN_NARRATOR",
    "role": "narration",
-   "text": "We rode on.",
-   "pause_after": 2.0
+   "text": "said Nib. He rode up beside Hob with the air of an expert. He had been this way twice for Quill, before he was old enough to know to be afraid of it.",
+   "pause_after": 0.25
   },
   {
    "n": 27,
-   "voice": "WREN_NARRATOR",
-   "role": "narration",
-   "text": "On the fourth evening, from a ridge a day short of Harrow's End, Nib showed me the Rake.",
+   "voice": "NIB",
+   "role": "dialogue",
+   "text": "\"That's the stuff. It gets in everything. Quill says you can tell an Ironhills man in the dark by the smell.\"",
+   "direction": "the expert, riding up; cocky",
    "pause_after": 0.5
   },
   {
    "n": 28,
-   "voice": "WREN_NARRATOR",
-   "role": "narration",
-   "text": "It was nothing. It was a hole in a hillside across the valley, an old adit with a lintel of black timber and a fan of grey spoil spilling down from it into a beck, and a leaning shed, and a heap of rotted props. There wasn't a person there, or a cart, or a track. The bracken had come up over the spoil. A dead sheep lay in the doorway of the shed.",
-   "pause_after": 0.5
+   "voice": "HOB",
+   "role": "dialogue",
+   "text": "\"What's the smell?\"",
+   "direction": "puzzled",
+   "pause_after": 0.25
   },
   {
    "n": 29,
-   "voice": "NIB",
-   "role": "dialogue",
-   "text": "\"Lowrie's Rake,\"",
-   "direction": "pointing it out",
-   "pause_after": 0.25
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "said Hob.",
+   "pause_after": 0.5
   },
   {
    "n": 30,
-   "voice": "WREN_NARRATOR",
-   "role": "narration",
-   "text": "said Nib.",
-   "pause_after": 0.25
+   "voice": "NIB",
+   "role": "dialogue",
+   "text": "\"Like a penny in your mouth.\"",
+   "direction": "grinning",
+   "pause_after": 0.5
   },
   {
    "n": 31,
-   "voice": "NIB",
-   "role": "dialogue",
-   "text": "\"That's what Quill bought. For a mule.\"",
-   "direction": "pointing it out",
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I turned my head, and the sergeant was looking at me. He looked away.",
    "pause_after": 0.5
   },
   {
    "n": 32,
-   "voice": "WREN_YOUNG",
-   "role": "dialogue",
-   "text": "\"It's been dead twenty years.\"",
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "On the evening of the fifth day, from the crest of a long ridge, we saw it.",
    "pause_after": 0.5
   },
   {
    "n": 33,
-   "voice": "NIB",
-   "role": "dialogue",
-   "text": "\"That's what he said. He said, a hole in the ground for the price of an animal that's going to die anyway.\"",
-   "stress": [
-    "a hole in the ground for the price of an animal that's going to die anyway."
-   ],
-   "direction": "swinging his legs; quoting Quill; then quieter, it was cold",
-   "pause_after": 0.25
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "It was a mean little town. A street of grey cottages under a grey hill, a chapel with no spire, an inn with no sign, and at the top of the street, behind a stone wall twice a man's height, the works: a long, low, ugly shed of black stone with a tall iron chimney and a great wheel turning slowly in a cut, and a heap of spoil as big as a church. Beyond the wall stood an old stone house with a slate roof and shuttered windows, the manor. And below the manor, set apart in a yard of its own, was a squat round building with a conical roof and no windows at all, like a stunted tower.",
+   "pause_after": 0.5
   },
   {
    "n": 34,
-   "voice": "WREN_NARRATOR",
-   "role": "narration",
-   "text": "He swung his legs on the cob.",
+   "voice": "NIB",
+   "role": "dialogue",
+   "text": "\"That's the assay house,\"",
+   "direction": "quiet, behind her; not cocky",
    "pause_after": 0.25
   },
   {
    "n": 35,
-   "voice": "NIB",
-   "role": "dialogue",
-   "text": "\"He made me ride all the way out and see. I stood in the door. I put my hand on the wall. It was cold as a grave.\"",
-   "direction": "swinging his legs; quoting Quill; then quieter, it was cold",
-   "pause_after": 0.5
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "said Nib quietly, behind me. He'd said it once already, to himself.",
+   "pause_after": 0.25
   },
   {
    "n": 36,
-   "voice": "WREN_YOUNG",
+   "voice": "NIB",
    "role": "dialogue",
-   "text": "\"Did you feel anything?\"",
-   "direction": "quiet",
+   "text": "\"Joss says that's where they test it.\"",
+   "direction": "quiet, behind her; not cocky",
    "pause_after": 0.5
   },
   {
    "n": 37,
-   "voice": "NIB",
+   "voice": "HOB",
    "role": "dialogue",
-   "text": "\"Like what?\"",
-   "direction": "puzzled",
-   "pause_after": 0.5
+   "text": "\"Test what?\"",
+   "direction": "low",
+   "pause_after": 0.25
   },
   {
    "n": 38,
    "voice": "WREN_NARRATOR",
    "role": "narration",
-   "text": "I didn't know. I sat on the grey with my hands on the pommel and looked across the valley at the black mouth of the Rake with the evening light going gold on the ridge above it, and I did what I'd done on the marsh. I let go of the door.",
+   "text": "said Hob.",
    "pause_after": 0.5
   },
   {
    "n": 39,
-   "voice": "WREN_NARRATOR",
-   "role": "narration",
-   "text": "It was fainter than the marsh. It was a long way off, and it was not the same note. The marsh had been a bell: wide, deep and slow. This was thin and bright and high, a wire drawn tight, a thread of something fine running down through the rock under the hill like a seam in cloth, from the Rake, south, along the ridge, and under the roots of the next valley, where it went out of reach.",
+   "voice": "NIB",
+   "role": "dialogue",
+   "text": "\"The ore.\"",
+   "direction": "not believing it",
    "pause_after": 0.5
   },
   {
    "n": 40,
    "voice": "WREN_NARRATOR",
    "role": "narration",
-   "text": "Silver, I thought. And something that isn't silver.",
-   "stress": [
-    "Silver,",
-    "And something that isn't silver."
-   ],
-   "pause_after": 0.5
+   "text": "He did not say it as if he believed it. Nobody said anything else. We rode down into the street in the last light with the whistle going for the shift, and the men coming out of the gate in knots and in singles, black from the drift to the knees, going down to the inn with the stiff loose walk of men who've been underground since dawn. They looked at the four grey coats. They looked, for a moment, at me. And they looked away, all of them, at the same moment, like a field of corn when the wind comes.",
+   "pause_after": 2.0
   },
   {
    "n": 41,
    "voice": "WREN_NARRATOR",
    "role": "narration",
-   "text": "I didn't know what it was. I only knew that it ran under the Rake, and under the hill beyond, and that somebody at Harrow's End had known it was there since before I was born.",
+   "text": "He was standing at his own front door.",
    "pause_after": 0.5
   },
   {
    "n": 42,
-   "voice": "HOB",
-   "role": "dialogue",
-   "text": "\"There's nobody on it,\"",
-   "direction": "low",
-   "pause_after": 0.25
-  },
-  {
-   "n": 43,
    "voice": "WREN_NARRATOR",
    "role": "narration",
-   "text": "said Hob.",
+   "text": "He had no hat. He had on a long dark coat and the same soft grey gloves, and his grey hair was brushed back from the high forehead, and he stood on the top step of the old stone house with the lamplight behind him and his hands folded in front of him as if he'd been there an hour and had liked it.",
    "pause_after": 0.5
   },
   {
-   "n": 44,
-   "voice": "WREN_YOUNG",
+   "n": 43,
+   "voice": "VOSS",
    "role": "dialogue",
-   "text": "\"No.\"",
+   "text": "\"Lady Wren,\"",
+   "direction": "at his own door; light, dry, perfectly pleasant",
+   "pause_after": 0.25
+  },
+  {
+   "n": 44,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "said Baron Voss.",
    "pause_after": 0.5
   },
   {
    "n": 45,
-   "voice": "HOB",
-   "role": "dialogue",
-   "text": "\"If the baron wants it, and it's his own country, why's it dead?\"",
-   "direction": "puzzled",
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "He came down the steps. He took my hand when I'd got off the grey, with his right, and bowed over it, and his hand was dry and warm and perfectly ordinary. His left hung at his side in its glove. It didn't move.",
    "pause_after": 0.5
   },
   {
    "n": 46,
-   "voice": "WREN_YOUNG",
+   "voice": "VOSS",
    "role": "dialogue",
-   "text": "\"Because it isn't his,\"",
-   "direction": "working it out",
+   "text": "\"You are very good to come. I am afraid it was not a thing you could refuse.\"",
+   "direction": "courteous; gracious about the Church's calendar",
    "pause_after": 0.25
   },
   {
    "n": 47,
    "voice": "WREN_NARRATOR",
    "role": "narration",
-   "text": "I said.",
+   "text": "He smiled. He had grey, polished eyes, a little paler than my father's.",
    "pause_after": 0.25
   },
   {
    "n": 48,
-   "voice": "WREN_YOUNG",
+   "voice": "VOSS",
    "role": "dialogue",
-   "text": "\"It's old Lowrie's. And he's not selling.\"",
-   "direction": "working it out",
+   "text": "\"I assure you that I would rather have received you as an ordinary guest, in an ordinary summer. The Church has its own calendar. I find, as I grow older, that it is better to be gracious about it.\"",
+   "direction": "courteous; gracious about the Church's calendar",
    "pause_after": 0.5
   },
   {
    "n": 49,
-   "voice": "HOB",
+   "voice": "WREN_NOVICE",
    "role": "dialogue",
-   "text": "\"He sold it to Quill.\"",
+   "text": "\"You are kind, my lord.\"",
+   "direction": "demure",
    "pause_after": 0.5
   },
   {
    "n": 50,
-   "voice": "NIB",
+   "voice": "VOSS",
    "role": "dialogue",
-   "text": "\"For a mule,\"",
-   "direction": "knowing",
+   "text": "\"I am a businessman,\"",
+   "direction": "amused, businesslike; a soft genuine laugh",
    "pause_after": 0.25
   },
   {
    "n": 51,
    "voice": "WREN_NARRATOR",
    "role": "narration",
-   "text": "said Nib.",
+   "text": "said Voss.",
    "pause_after": 0.25
   },
   {
    "n": 52,
-   "voice": "NIB",
+   "voice": "VOSS",
    "role": "dialogue",
-   "text": "\"He was ruined.\"",
-   "direction": "knowing",
-   "pause_after": 0.5
+   "text": "\"I am only kind when it pays.\"",
+   "direction": "amused, businesslike; a soft genuine laugh",
+   "pause_after": 0.25
   },
   {
    "n": 53,
-   "voice": "WREN_YOUNG",
-   "role": "dialogue",
-   "text": "\"Aye,\"",
-   "direction": "dry, cold",
-   "pause_after": 0.25
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "And he laughed, his soft, genuine laugh, and I laughed too, a little, as a novice would, and I felt a coldness go down my spine as precisely as a drop of water.",
+   "pause_after": 0.5
   },
   {
    "n": 54,
    "voice": "WREN_NARRATOR",
    "role": "narration",
-   "text": "I said.",
-   "pause_after": 0.25
+   "text": "Behind him, in the doorway, stood Thole.",
+   "pause_after": 0.5
   },
   {
    "n": 55,
-   "voice": "WREN_YOUNG",
-   "role": "dialogue",
-   "text": "\"Quite.\"",
-   "direction": "dry, cold",
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "He didn't speak. He stood with his hands at his sides, a thin man in good boots, and looked at me with one flat glance, the glance of a man who has been told to count the silver. His eyes went over me and the habit and the cap. They moved to Hob, with the pitchfork, and to Nib, on the cob, and back. There was nothing in them at all. And I thought, as I had thought at the table, he never saw my face; and I thought, he is looking at it now.",
+   "stress": [
+    "he never saw my face",
+    "he is looking at it now."
+   ],
    "pause_after": 0.5
   },
   {
    "n": 56,
-   "voice": "WREN_NARRATOR",
-   "role": "narration",
-   "text": "I looked at the hole a moment longer. A man who ruins a prospector so that he'll sell for a mule is one who wants to own the hole but not to be seen digging. And a man who doesn't dig it himself, but sends a surveyor in a good coat to ask, by letter, in a different hand, is a man who needs it very badly and doesn't want to say why.",
-   "pause_after": 0.5
+   "voice": "VOSS",
+   "role": "dialogue",
+   "text": "\"Your groom may go round to the stable,\"",
+   "direction": "arranging things; offering his arm",
+   "pause_after": 0.25
   },
   {
    "n": 57,
    "voice": "WREN_NARRATOR",
    "role": "narration",
-   "text": "In the spring it strikes, I'd told Quill. I hadn't known I'd say it. I knew it now, with the wire in my teeth. It was a thing I hadn't been taught and couldn't have explained, and I was as sure of it as I'd ever been of anything.",
-   "stress": [
-    "In the spring it strikes,"
-   ],
-   "pause_after": 0.5
+   "text": "said Voss.",
+   "pause_after": 0.25
   },
   {
    "n": 58,
-   "voice": "WREN_NARRATOR",
-   "role": "narration",
-   "text": "I turned the grey, and we went down into the dark.",
-   "pause_after": 2.0
+   "voice": "VOSS",
+   "role": "dialogue",
+   "text": "\"And the boy to the kitchens. They will be quite comfortable. We are not rich, but we are fed.\"",
+   "direction": "arranging things; offering his arm",
+   "pause_after": 0.25
   },
   {
    "n": 59,
    "voice": "WREN_NARRATOR",
    "role": "narration",
-   "text": "We lay on the ridge above Harrow's End all of the fifth day, in the heather, in the wind, with the horses picketed in a fold behind us and a bit of bracken pulled over our heads.",
-   "pause_after": 0.5
+   "text": "He offered me his arm.",
+   "pause_after": 0.25
   },
   {
    "n": 60,
-   "voice": "WREN_NARRATOR",
-   "role": "narration",
-   "text": "It was a mean little town. A street of grey cottages under a grey hill, a chapel with no spire, an inn with no sign, and at the top of the street, behind a stone wall twice a man's height, the works. A long, low, ugly shed of black stone with a tall iron chimney and a great wheel turning slowly in a cut, and a heap of spoil as big as a church. A cart-road ran through the wall. On the far side was an old stone house with shuttered windows, the manor, and below the manor, set apart in a yard of its own, a squat round building with a conical slate roof and no windows at all, like a stunted tower.",
-   "pause_after": 0.5
+   "voice": "VOSS",
+   "role": "dialogue",
+   "text": "\"Come in, my dear. You must be tired. There is some supper, and Brother Clement is very much looking forward to it.\"",
+   "direction": "arranging things; offering his arm",
+   "pause_after": 2.0
   },
   {
    "n": 61,
-   "voice": "NIB",
-   "role": "dialogue",
-   "text": "\"That's the assay house,\"",
-   "direction": "on his stomach, chin on his fists; low",
-   "pause_after": 0.25
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "There were four at the table.",
+   "pause_after": 0.5
   },
   {
    "n": 62,
    "voice": "WREN_NARRATOR",
    "role": "narration",
-   "text": "said Nib. He was lying on his stomach with his chin on his fists.",
-   "pause_after": 0.25
+   "text": "I knew Clement. He sat at Voss's left in the black of a notary, thinner than he'd been at Ashgrove, with the ink on his forefinger, and he rose and bowed when I came in and sat down again without looking at me. He picked up his fork and put it down.",
+   "pause_after": 0.5
   },
   {
    "n": 63,
-   "voice": "NIB",
-   "role": "dialogue",
-   "text": "\"That's where it is.\"",
-   "direction": "on his stomach, chin on his fists; low",
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "The fourth I did not know.",
    "pause_after": 0.5
   },
   {
    "n": 64,
-   "voice": "WREN_NARRATOR",
-   "role": "narration",
-   "text": "I looked at it through Hob's spyglass, which he'd taken from the saddle of a man who'd had no more use for it. I saw a door, iron-banded, in the base. I saw a man in grey standing beside it, perfectly still. I saw a second building, lower, built against the back of the first, with a wide wooden shutter closed across it, and a cart standing under an awning with a tarpaulin over its bed.",
-   "pause_after": 0.5
+   "voice": "VOSS",
+   "role": "dialogue",
+   "text": "\"Physician Rathe,\"",
+   "direction": "introducing a guest; dry",
+   "pause_after": 0.25
   },
   {
    "n": 65,
    "voice": "WREN_NARRATOR",
    "role": "narration",
-   "text": "The tarpaulin was a little askew. Under the edge of it I could see the necks of jars.",
-   "pause_after": 0.5
+   "text": "said Voss.",
+   "pause_after": 0.25
   },
   {
    "n": 66,
-   "voice": "WREN_NARRATOR",
-   "role": "narration",
-   "text": "I counted them. Twenty. Thirty. They stood in rows, in straw, glazed black, with the Church's sunburst stamped in the wax of their stoppers.",
+   "voice": "VOSS",
+   "role": "dialogue",
+   "text": "\"Of the Church's service, and of my own household, in the sense that he has eaten at my table for two years and shows no sign of leaving.\"",
+   "direction": "introducing a guest; dry",
    "pause_after": 0.5
   },
   {
    "n": 67,
-   "voice": "WREN_NARRATOR",
-   "role": "narration",
-   "text": "Dawnmilk, I thought. But not the white.",
-   "stress": [
-    "Dawnmilk,",
-    "But not the white."
-   ],
-   "pause_after": 0.5
+   "voice": "RATHE",
+   "role": "dialogue",
+   "text": "\"My lord is too good,\"",
+   "direction": "cheerful, modest",
+   "pause_after": 0.25
   },
   {
    "n": 68,
    "voice": "WREN_NARRATOR",
    "role": "narration",
-   "text": "I only knew what I felt, lying there in the heather with a glass to my eye: something sweet and cold, under the iron and the smoke, drifting up from that low building on the wind. It was a smell like lilies. Lilies, in a mining town, in a ditch. It was a smell I'd known at graves, and once, in a different body, at the bottom of a cup of honeyed wine.",
+   "text": "said Rathe.",
    "pause_after": 0.5
   },
   {
    "n": 69,
    "voice": "WREN_NARRATOR",
    "role": "narration",
-   "text": "I put the glass down and lay there with my face in the heather until it passed.",
-   "pause_after": 2.0
+   "text": "He was a stout, pink, cheerful man of fifty, immaculately clean, with a short white beard and small plump hands, who looked like the sort of person who sells a very good cheese. He had a soft pleasant voice, and he smelled of camphor and of something sharper, like the inside of a stillroom. He bowed to me from his seat with great kindness, and said,",
+   "pause_after": 0.25
   },
   {
    "n": 70,
-   "voice": "WREN_NARRATOR",
-   "role": "narration",
-   "text": "They came out at dusk.",
+   "voice": "RATHE",
+   "role": "dialogue",
+   "text": "\"Lady Wren. I have heard so much of you from Mother Hild. It is a long ride. I hope you've not been too much bruised.\"",
+   "direction": "soft, pleasant, kindly",
    "pause_after": 0.5
   },
   {
    "n": 71,
-   "voice": "WREN_NARRATOR",
-   "role": "narration",
-   "text": "We were waiting for it. The whistle went at six, a long, wavering sound from the shed, and the great wheel in the cut slowed and stopped, and the men began to come out through the gate in the wall, the men's shift, in knots and in singles, black from the drift to the knees, talking low and going down the street to the inn with the stiff loose walk of men who've been underground since dawn.",
+   "voice": "WREN_NOVICE",
+   "role": "dialogue",
+   "text": "\"I've been well looked after, Physician.\"",
+   "direction": "demure",
    "pause_after": 0.5
   },
   {
    "n": 72,
-   "voice": "WREN_NARRATOR",
-   "role": "narration",
-   "text": "Then, a long time after, a little door opened in the side of the wall.",
-   "pause_after": 0.5
+   "voice": "RATHE",
+   "role": "dialogue",
+   "text": "\"I'm sure.\"",
+   "direction": "cheerful, reassuring; tapping his chest",
+   "pause_after": 0.25
   },
   {
    "n": 73,
    "voice": "WREN_NARRATOR",
    "role": "narration",
-   "text": "It was a small door, a man's height, such as a gardener uses. A man came out first with a lantern, a big man in grey with a stick. Behind him, in a line, one behind another, came the children.",
-   "pause_after": 0.5
+   "text": "He took up a spoon.",
+   "pause_after": 0.25
   },
   {
    "n": 74,
-   "voice": "WREN_NARRATOR",
-   "role": "narration",
-   "text": "I stopped breathing.",
-   "pause_after": 0.5
+   "voice": "RATHE",
+   "role": "dialogue",
+   "text": "\"We shall have a very easy time of it, you and I. Nothing in the world to be afraid of. A few questions, a little stone, a draught against the fever of the country. Everyone who comes to Harrow's End takes it, and every novice the Church sends. It is the red dust, you see. It gets into the lungs.\"",
+   "direction": "cheerful, reassuring; tapping his chest",
+   "pause_after": 0.25
   },
   {
    "n": 75,
    "voice": "WREN_NARRATOR",
    "role": "narration",
-   "text": "They weren't weeping. I think I'd have borne it better if they had. They came out in single file, with their eyes on the heels of the child in front, with their hands at their sides, every one the same distance from the next, the way a thing walks that has been taught the exact distance. They were small. The smallest was perhaps five. The tallest was a girl of twelve or thirteen, with her shoulders stooped and a strip of cloth tied round one hand. They were grey: grey frocks, grey faces, grey hair, as if the stone dust had been worked into the skin and the roots of the hair and the whites of the eyes. When the lantern swung, I saw, in the front of the line, a pair of eyes that were very pale and very clear and not brown at all.",
-   "pause_after": 0.5
+   "text": "He tapped his own chest, cheerfully.",
+   "pause_after": 0.25
   },
   {
    "n": 76,
-   "voice": "WREN_NARRATOR",
-   "role": "narration",
-   "text": "I counted. I counted the way Nib had told me, by fives, with my thumb on the stock of the glass. There were forty-three.",
+   "voice": "RATHE",
+   "role": "dialogue",
+   "text": "\"A prevention. Very simple.\"",
+   "direction": "cheerful, reassuring; tapping his chest",
    "pause_after": 0.5
   },
   {
    "n": 77,
-   "voice": "WREN_NARRATOR",
-   "role": "narration",
-   "text": "Nib hadn't said anything. He lay in the heather beside me with his small hard face quite white. He wasn't grinning. When the last child went through the door in the wall and it shut behind her, he let his breath out, in a long soft shudder, and said in an ordinary voice:",
-   "pause_after": 0.5
+   "voice": "VOSS",
+   "role": "dialogue",
+   "text": "\"Very simple,\"",
+   "direction": "smiling at his soup",
+   "pause_after": 0.25
   },
   {
    "n": 78,
-   "voice": "NIB",
-   "role": "dialogue",
-   "text": "\"They didn't talk. Did you see? Not one of them. They don't talk.\"",
-   "stress": [
-    "talk"
-   ],
-   "direction": "a long soft shudder, then an ordinary voice",
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "said Voss, and smiled at his soup.",
    "pause_after": 0.5
   },
   {
    "n": 79,
-   "voice": "WREN_YOUNG",
-   "role": "dialogue",
-   "text": "\"No.\"",
-   "direction": "barely",
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "They talked of ordinary things. Of the roads, and of the harvest, which had been bad in the hills and middling in the vales; of the war, the long slow dread of it on the Corran; of the new Luminant, who was said to be a modest man with a great respect for lists. Clement said almost nothing. Voss said a great deal, easily, in his light dry voice. He asked after my mother. He asked after the house. He spoke of Ashgrove with a gentle regret, as a man speaks of a horse he's had to put down, and he did not once mention the paper.",
    "pause_after": 0.5
   },
   {
    "n": 80,
-   "voice": "NIB",
-   "role": "dialogue",
-   "text": "\"When we were on the street, the ones I was on with, we talked. We never stopped. You can't stop.\"",
-   "direction": "his face pressed into the heather; quiet and old",
-   "pause_after": 0.25
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I ate what was put in front of me. I drank water, and said that I was not used to wine; the Sisters kept a plain table. I said yes, Physician and no, my lord and I am sure you are right. I was a very dull girl. I had been practising it for seventeen years.",
+   "stress": [
+    "yes, Physician",
+    "no, my lord",
+    "I am sure you are right."
+   ],
+   "pause_after": 0.5
   },
   {
    "n": 81,
    "voice": "WREN_NARRATOR",
    "role": "narration",
-   "text": "He pressed his face against the heather.",
+   "text": "When the pudding came, Rathe put down his spoon and said,",
    "pause_after": 0.25
   },
   {
    "n": 82,
-   "voice": "NIB",
+   "voice": "RATHE",
    "role": "dialogue",
-   "text": "\"That's what they do to you. First they take your name, and then your voice.\"",
-   "direction": "his face pressed into the heather; quiet and old",
+   "text": "\"May I ask, my dear, whether you sleep well?\"",
+   "direction": "kind, casual",
    "pause_after": 0.5
   },
   {
    "n": 83,
-   "voice": "WREN_NARRATOR",
-   "role": "narration",
-   "text": "Hob didn't speak. He had his one hand over his mouth.",
+   "voice": "WREN_NOVICE",
+   "role": "dialogue",
+   "text": "\"Very well, Physician.\"",
+   "direction": "demure",
    "pause_after": 0.5
   },
   {
    "n": 84,
-   "voice": "WREN_NARRATOR",
-   "role": "narration",
-   "text": "I lay there a long time with the glass in my fist. The line had gone, and the street was empty, and the first lights were coming on in the cottages, and from the top of the hill the wheel began to turn again.",
+   "voice": "RATHE",
+   "role": "dialogue",
+   "text": "\"No dreams?\"",
    "pause_after": 0.5
   },
   {
    "n": 85,
-   "voice": "WREN_NARRATOR",
-   "role": "narration",
-   "text": "A girl of Ninth Grade, murdering a baron.",
-   "pause_after": 0.5
+   "voice": "WREN_NOVICE",
+   "role": "dialogue",
+   "text": "\"Hymn-tunes, mostly.\"",
+   "direction": "lowering her eyes; dull and sweet",
+   "pause_after": 0.25
   },
   {
    "n": 86,
    "voice": "WREN_NARRATOR",
    "role": "narration",
-   "text": "I'd weighed it a night in the loft. It had been a heavy thing: a house and a sister and a name. I had thought I knew what it weighed.",
-   "pause_after": 0.5
+   "text": "I lowered my eyes.",
+   "pause_after": 0.25
   },
   {
    "n": 87,
-   "voice": "WREN_NARRATOR",
-   "role": "narration",
-   "text": "I hadn't known what was on the other side.",
-   "pause_after": 2.0
+   "voice": "WREN_NOVICE",
+   "role": "dialogue",
+   "text": "\"I'm afraid I'm not very imaginative.\"",
+   "direction": "lowering her eyes; dull and sweet",
+   "pause_after": 0.5
   },
   {
    "n": 88,
-   "voice": "WREN_NARRATOR",
-   "role": "narration",
-   "text": "Nib went in that night.",
+   "voice": "RATHE",
+   "role": "dialogue",
+   "text": "\"Fevers, as a child?\"",
    "pause_after": 0.5
   },
   {
    "n": 89,
-   "voice": "WREN_NARRATOR",
-   "role": "narration",
-   "text": "He went at the black of the moon, with a coil of line and a bit of candle and a shirt to his knees, down the dry beck at the back of the works, where the water had cut a gully through the spoil and the slag. He'd seen it, from the ridge in the evening: a little low arch in the hillside under the assay house, no bigger than a dog-kennel, where the old drain came out. It had been there since the first mine, and nobody had thought to stop it. He had done it for Quill a dozen times, in a dozen towns. He said it was the same everywhere. You only had to be small.",
+   "voice": "WREN_NOVICE",
+   "role": "dialogue",
+   "text": "\"I had the measles at six. Nurse said it was mild.\"",
+   "direction": "demure",
    "pause_after": 0.5
   },
   {
    "n": 90,
-   "voice": "WREN_NARRATOR",
-   "role": "narration",
-   "text": "Hob and I waited in the dark at the bottom of the gully, with the horses a quarter-mile off and our knives out, for most of the night. I didn't move. I counted my breath. Somewhere in the works a bell rang, the third watch.",
+   "voice": "RATHE",
+   "role": "dialogue",
+   "text": "\"You feel the cold, I think. As other people do?\"",
+   "direction": "casual, watching",
    "pause_after": 0.5
   },
   {
    "n": 91,
    "voice": "WREN_NARRATOR",
    "role": "narration",
-   "text": "He came out at the fourth.",
+   "text": "I looked up at him. He had a pleasant plump face, and his small clear eyes were as bright as a bird's.",
    "pause_after": 0.5
   },
   {
    "n": 92,
-   "voice": "WREN_NARRATOR",
-   "role": "narration",
-   "text": "He came on his belly, backwards, out of the little arch, with his face black and his hair full of grit and his teeth very white. He lay on the stones and shook. Hob got him by the collar and dragged him clear.",
-   "pause_after": 0.5
+   "voice": "WREN_NOVICE",
+   "role": "dialogue",
+   "text": "\"I feel it as much as anyone, Physician,\"",
+   "direction": "even, a shade too ready",
+   "pause_after": 0.25
   },
   {
    "n": 93,
-   "voice": "NIB",
-   "role": "dialogue",
-   "text": "\"I'm all right,\"",
-   "direction": "a whisper, shaking",
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I said.",
    "pause_after": 0.25
   },
   {
    "n": 94,
-   "voice": "WREN_NARRATOR",
-   "role": "narration",
-   "text": "he whispered.",
-   "pause_after": 0.25
-  },
-  {
-   "n": 95,
-   "voice": "NIB",
+   "voice": "WREN_NOVICE",
    "role": "dialogue",
-   "text": "\"I'm all right.\"",
-   "stress": [
-    "right."
-   ],
-   "direction": "a whisper, shaking",
+   "text": "\"More, I think, in the north. I'm not used to the hills.\"",
+   "direction": "even, a shade too ready",
    "pause_after": 0.5
   },
   {
-   "n": 96,
-   "voice": "WREN_YOUNG",
+   "n": 95,
+   "voice": "RATHE",
    "role": "dialogue",
-   "text": "\"What's in there?\"",
-   "direction": "urgent, low",
+   "text": "\"Of course,\"",
+   "direction": "smiling",
+   "pause_after": 0.25
+  },
+  {
+   "n": 96,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "said Rathe, and smiled, and wrote nothing at all.",
    "pause_after": 0.5
   },
   {
    "n": 97,
-   "voice": "NIB",
-   "role": "dialogue",
-   "text": "\"It goes up.\"",
-   "direction": "gasping; then steadier, reporting it",
-   "pause_after": 0.25
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "Across the table Clement had gone a little white. Voss lifted his glass to the light. I saw, then, that he had taken off the glove from his right hand to eat and put it on the cloth, and that the left lay in his lap in its grey leather, quite still, the fingers a little curled.",
+   "pause_after": 0.5
   },
   {
    "n": 98,
    "voice": "WREN_NARRATOR",
    "role": "narration",
-   "text": "He was gasping.",
-   "pause_after": 0.25
+   "text": "I put my eyes on the napkin. I did not look at the glove again.",
+   "pause_after": 2.0
   },
   {
    "n": 99,
-   "voice": "NIB",
-   "role": "dialogue",
-   "text": "\"It's a drain. It goes up, thirty yards, and it opens in a wall. It's got a grating. It's old. It's rusted through.\"",
-   "direction": "gasping; then steadier, reporting it",
-   "pause_after": 0.25
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "They tried the old stone first, in the morning, in a small whitewashed room off the hall.",
+   "pause_after": 0.5
   },
   {
    "n": 100,
    "voice": "WREN_NARRATOR",
    "role": "narration",
-   "text": "He caught his breath.",
-   "pause_after": 0.25
+   "text": "It was a chapel stone, a plain grey slab the size of a plate, in a case lined with velvet. I'd put my hand on three of them in my life. Rathe set it in front of me on a table with a clean white cloth, and Clement stood at his elbow with the book, and Voss sat by the window with his legs crossed and his gloved hand on his knee, like a man at a play.",
+   "pause_after": 0.5
   },
   {
    "n": 101,
-   "voice": "NIB",
+   "voice": "RATHE",
    "role": "dialogue",
-   "text": "\"I got my head through. There's a room. There's a big room, with a floor of flags and a drain in the middle and a row of cots along the wall. Cots. Twelve. With straps.\"",
-   "direction": "gasping; then steadier, reporting it",
+   "text": "\"Lay your palm upon it, my dear. Be easy. It will not hurt.\"",
+   "direction": "gentle; laying out the stone",
    "pause_after": 0.5
   },
   {
    "n": 102,
    "voice": "WREN_NARRATOR",
    "role": "narration",
-   "text": "Neither of us said anything.",
+   "text": "I laid my palm on it. It was cold.",
    "pause_after": 0.5
   },
   {
    "n": 103,
-   "voice": "NIB",
-   "role": "dialogue",
-   "text": "\"There's a table with a lamp,\"",
-   "direction": "swallowing; frightened",
-   "pause_after": 0.25
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I did what I'd done in the nursery at six, in a hall at fourteen, on a stage at the Trials. I held the door shut. It had a shape, the door, as a house has a shape in the dark: a heavy low oak thing in the bottom of my chest, under the breastbone, with the thing behind it breathing. I had put my shoulder to it every night for seventeen years. I didn't open it. I didn't even breathe on it. I thought of hymn-tunes and the grain in the Ashgrove barns, and of nothing.",
+   "pause_after": 0.5
   },
   {
    "n": 104,
    "voice": "WREN_NARRATOR",
    "role": "narration",
-   "text": "Nib said.",
-   "pause_after": 0.25
+   "text": "The stone sat under my hand like a plate.",
+   "pause_after": 0.5
   },
   {
    "n": 105,
-   "voice": "NIB",
+   "voice": "RATHE",
    "role": "dialogue",
-   "text": "\"And a cup. A big black cup, and a thing like a dropper in it. And on the back wall there's a door with a bar.\"",
-   "direction": "swallowing; frightened",
+   "text": "\"Nothing,\"",
+   "direction": "mildly, after a minute",
    "pause_after": 0.25
   },
   {
    "n": 106,
    "voice": "WREN_NARRATOR",
    "role": "narration",
-   "text": "He swallowed.",
+   "text": "said Rathe, after a minute, mildly.",
    "pause_after": 0.25
   },
   {
    "n": 107,
-   "voice": "NIB",
+   "voice": "RATHE",
    "role": "dialogue",
-   "text": "\"There's a smell. Like lilies. It's awful. It makes my teeth hurt.\"",
-   "stress": [
-    "awful"
-   ],
-   "direction": "swallowing; frightened",
+   "text": "\"Ninth.\"",
+   "direction": "mildly, after a minute",
    "pause_after": 0.5
   },
   {
    "n": 108,
-   "voice": "WREN_YOUNG",
+   "voice": "CLEMENT",
    "role": "dialogue",
-   "text": "\"And nobody there?\"",
-   "direction": "low",
-   "pause_after": 0.5
+   "text": "\"As it was at the Kindling,\"",
+   "direction": "careful",
+   "pause_after": 0.25
   },
   {
    "n": 109,
-   "voice": "NIB",
-   "role": "dialogue",
-   "text": "\"Nobody. Just a man outside the door, on a stool, asleep.\"",
-   "direction": "wiping his mouth; proud and scared",
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "said Clement. His voice was careful.",
    "pause_after": 0.25
   },
   {
    "n": 110,
-   "voice": "WREN_NARRATOR",
-   "role": "narration",
-   "text": "He wiped his mouth.",
-   "pause_after": 0.25
+   "voice": "CLEMENT",
+   "role": "dialogue",
+   "text": "\"And at the Trials.\"",
+   "direction": "careful",
+   "pause_after": 0.5
   },
   {
    "n": 111,
-   "voice": "NIB",
+   "voice": "RATHE",
    "role": "dialogue",
-   "text": "\"The grating's loose. I put my hand on it. It comes out. If you took the pins out, you could take it out in your hands and nobody'd hear. I put it back.\"",
-   "direction": "wiping his mouth; proud and scared",
+   "text": "\"As it was.\"",
+   "direction": "regretful; patting the case",
    "pause_after": 0.25
   },
   {
    "n": 112,
    "voice": "WREN_NARRATOR",
    "role": "narration",
-   "text": "He looked at me with his black face in the starlight.",
+   "text": "Rathe took the stone away. He put it back in its velvet and laid his plump hand flat on the lid.",
    "pause_after": 0.25
   },
   {
    "n": 113,
-   "voice": "NIB",
+   "voice": "RATHE",
    "role": "dialogue",
-   "text": "\"I did it right.\"",
-   "direction": "wiping his mouth; proud and scared",
-   "pause_after": 0.5
+   "text": "\"It is a blunt tool, my lady. It was made to hear the common sort. It does not hear everything.\"",
+   "direction": "regretful; patting the case",
+   "pause_after": 0.25
   },
   {
    "n": 114,
-   "voice": "WREN_YOUNG",
-   "role": "dialogue",
-   "text": "\"You did it right,\"",
-   "direction": "gently",
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "He sounded quite regretful.",
    "pause_after": 0.25
   },
   {
    "n": 115,
-   "voice": "WREN_NARRATOR",
-   "role": "narration",
-   "text": "I said.",
+   "voice": "RATHE",
+   "role": "dialogue",
+   "text": "\"It is why the Church keeps better ones.\"",
+   "direction": "regretful; patting the case",
    "pause_after": 0.5
   },
   {
    "n": 116,
-   "voice": "NIB",
+   "voice": "WREN_NOVICE",
    "role": "dialogue",
-   "text": "\"I counted the strides. From the beck to the grate, it's two hundred and eleven. I can do it in the dark.\"",
-   "direction": "proud",
+   "text": "\"Yes, Physician.\"",
+   "direction": "demure",
    "pause_after": 0.5
   },
   {
    "n": 117,
-   "voice": "WREN_YOUNG",
-   "role": "dialogue",
-   "text": "\"You'll show me.\"",
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I looked at the window. Voss hadn't moved. He sat with his legs crossed and the light on his long quiet face, and there was no expression on it at all. He seemed to be listening to something that wasn't in the room.",
    "pause_after": 0.5
   },
   {
    "n": 118,
-   "voice": "NIB",
+   "voice": "VOSS",
    "role": "dialogue",
-   "text": "\"I'll show you.\"",
-   "direction": "lying back; small",
+   "text": "\"Interesting,\"",
+   "direction": "to nobody; listening to something not in the room",
    "pause_after": 0.25
   },
   {
    "n": 119,
    "voice": "WREN_NARRATOR",
    "role": "narration",
-   "text": "He lay back on the stones and looked at the sky.",
-   "pause_after": 0.25
+   "text": "said the Baron, to nobody.",
+   "pause_after": 2.0
   },
   {
    "n": 120,
-   "voice": "NIB",
-   "role": "dialogue",
-   "text": "\"Is it tomorrow?\"",
-   "direction": "lying back; small",
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "They showed me the grounds in the afternoon. It was a courtesy. The Baron himself took me, with Nib, on the pretext of a small boy's curiosity, a pace behind us carrying my shawl: along the terrace, through the kitchen yard, past a row of storehouses and a dry well, to the high wall at the back, where the street of cottages came up against the stone. I saw the whole of it. The company store. The chapel with no spire. A neat black door in the side of the wall, no wider than a gardener's.",
    "pause_after": 0.5
   },
   {
    "n": 121,
-   "voice": "HOB",
+   "voice": "VOSS",
    "role": "dialogue",
-   "text": "\"The day after,\"",
-   "direction": "low",
+   "text": "\"The shifts come out at dusk,\"",
+   "direction": "courteous host; the fumes",
    "pause_after": 0.25
   },
   {
    "n": 122,
    "voice": "WREN_NARRATOR",
    "role": "narration",
-   "text": "said Hob.",
-   "pause_after": 0.5
+   "text": "said Voss.",
+   "pause_after": 0.25
   },
   {
    "n": 123,
-   "voice": "WREN_YOUNG",
+   "voice": "VOSS",
    "role": "dialogue",
-   "text": "\"It's tomorrow,\"",
-   "direction": "getting up; the captain's plan, cold and exact",
+   "text": "\"You will hear the whistle. We try to be regular.\"",
+   "direction": "courteous host; the fumes",
    "pause_after": 0.25
   },
   {
    "n": 124,
    "voice": "WREN_NARRATOR",
    "role": "narration",
-   "text": "I said.",
+   "text": "He nodded at the assay house, standing in its own yard beyond the dry well, squat and round and windowless.",
    "pause_after": 0.25
   },
   {
    "n": 125,
-   "voice": "WREN_YOUNG",
+   "voice": "VOSS",
    "role": "dialogue",
-   "text": "\"The day after is the quarter-day. He comes tomorrow night, by the south road, with the priest and the steward. He goes down at midnight. He comes up at dawn.\"",
-   "direction": "getting up; the captain's plan, cold and exact",
-   "pause_after": 0.25
-  },
-  {
-   "n": 126,
-   "voice": "WREN_NARRATOR",
-   "role": "narration",
-   "text": "I got up.",
-   "pause_after": 0.25
-  },
-  {
-   "n": 127,
-   "voice": "WREN_YOUNG",
-   "role": "dialogue",
-   "text": "\"I'll be in the drain at half past eleven.\"",
-   "direction": "getting up; the captain's plan, cold and exact",
+   "text": "\"That is where we test the ore. It is a dull place. I should not go near it, Lady Wren, if I were you. The fumes.\"",
+   "direction": "courteous host; the fumes",
    "pause_after": 0.5
   },
   {
-   "n": 128,
-   "voice": "HOB",
+   "n": 126,
+   "voice": "WREN_NOVICE",
    "role": "dialogue",
-   "text": "\"You'll go in by yourself,\"",
-   "direction": "flat",
+   "text": "\"No, my lord.\"",
+   "direction": "demure",
+   "pause_after": 0.5
+  },
+  {
+   "n": 127,
+   "voice": "VOSS",
+   "role": "dialogue",
+   "text": "\"The fumes are very bad.\"",
+   "direction": "smiling",
+   "pause_after": 0.25
+  },
+  {
+   "n": 128,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "He smiled.",
    "pause_after": 0.25
   },
   {
    "n": 129,
-   "voice": "WREN_NARRATOR",
-   "role": "narration",
-   "text": "said Hob.",
+   "voice": "VOSS",
+   "role": "dialogue",
+   "text": "\"The Church's physician is quite firm about it.\"",
+   "direction": "smiling",
    "pause_after": 0.5
   },
   {
    "n": 130,
-   "voice": "WREN_YOUNG",
-   "role": "dialogue",
-   "text": "\"Yes.\"",
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I looked at the round building, and its slate cone, and a black iron-banded door in its base, and on a stool beside the door, perfectly still, a man in grey with a cudgel across his knees.",
    "pause_after": 0.5
   },
   {
    "n": 131,
-   "voice": "HOB",
-   "role": "dialogue",
-   "text": "\"No.\"",
-   "direction": "a small voice that isn't small at all; standing up to her for the first time",
-   "pause_after": 0.25
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I looked away.",
+   "pause_after": 0.5
   },
   {
    "n": 132,
    "voice": "WREN_NARRATOR",
    "role": "narration",
-   "text": "He had never contradicted me in his life. He stood up on the stones, a tall, thin, freckled man with one arm, in the cold, and said it in a small voice that wasn't small at all.",
-   "pause_after": 0.25
+   "text": "That was how I came to see them. I stood on the terrace with my shawl at the hour of the whistle, and the great wheel in the cut slowed and stopped, and the men's shift came out through the gate in knots and in singles, talking low. Then, a long time after, the little black door in the wall opened.",
+   "pause_after": 0.5
   },
   {
    "n": 133,
-   "voice": "HOB",
-   "role": "dialogue",
-   "text": "\"I'll hold the horses, my lady. And I'll hold the road behind you, and the grating if you want it. But I'll not hold a lady's hand while she goes in a hole by herself. I've done it once. At the stable door. When the drake was in the yard.\"",
-   "direction": "a small voice that isn't small at all; standing up to her for the first time",
-   "pause_after": 0.25
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "A man came out first with a lantern, a big man in grey with a stick. Behind him, in a line, one behind another, came the children.",
+   "pause_after": 0.5
   },
   {
    "n": 134,
    "voice": "WREN_NARRATOR",
    "role": "narration",
-   "text": "He looked at the dark.",
-   "pause_after": 0.25
+   "text": "I stopped breathing.",
+   "pause_after": 0.5
   },
   {
    "n": 135,
-   "voice": "HOB",
-   "role": "dialogue",
-   "text": "\"I said I'd never do it again.\"",
-   "direction": "a small voice that isn't small at all; standing up to her for the first time",
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "They weren't weeping. I think I'd have borne it better if they had. They came out in single file, with their eyes on the heels of the child in front, with their hands at their sides, every one the same distance from the next, the way a thing walks that has been taught the exact distance. They were small. The smallest was perhaps five. The tallest was a girl of twelve or thirteen, with her shoulders stooped and a strip of cloth tied round one hand. They were grey: grey frocks, grey faces, grey hair, as if the stone dust had been worked into the skin and the roots of the hair and the whites of the eyes. When the lantern swung, I saw in the front of the line a pair of eyes that were very pale and very clear and not brown at all.",
    "pause_after": 0.5
   },
   {
    "n": 136,
-   "voice": "WREN_YOUNG",
-   "role": "dialogue",
-   "text": "\"Hob.\"",
-   "direction": "quiet",
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "On the hem of each frock there was a number, in black thread.",
    "pause_after": 0.5
   },
   {
    "n": 137,
-   "voice": "HOB",
+   "voice": "NIB",
    "role": "dialogue",
-   "text": "\"I'm just saying, my lady.\"",
-   "direction": "stubborn, gentle",
-   "pause_after": 0.5
+   "text": "\"They don't talk,\"",
+   "direction": "ordinary voice, white-faced",
+   "pause_after": 0.25
   },
   {
    "n": 138,
-   "voice": "WREN_NARRATOR",
-   "role": "narration",
-   "text": "I looked at him for a long time. Then I put my hand on his good arm and said,",
-   "pause_after": 0.25
-  },
-  {
-   "n": 139,
-   "voice": "WREN_YOUNG",
-   "role": "dialogue",
-   "text": "\"Half past eleven. At the grate. Bring the knife.\"",
-   "direction": "a long look; then giving in, an order",
-   "pause_after": 0.5
-  },
-  {
-   "n": 140,
-   "voice": "HOB",
-   "role": "dialogue",
-   "text": "\"Aye,\"",
-   "direction": "quiet",
-   "pause_after": 0.25
-  },
-  {
-   "n": 141,
-   "voice": "WREN_NARRATOR",
-   "role": "narration",
-   "text": "said Hob.",
-   "pause_after": 0.5
-  },
-  {
-   "n": 142,
-   "voice": "WREN_NARRATOR",
-   "role": "narration",
-   "text": "Nib sat up.",
-   "pause_after": 0.25
-  },
-  {
-   "n": 143,
-   "voice": "NIB",
-   "role": "dialogue",
-   "text": "\"And me.\"",
-   "direction": "sitting up; quick",
-   "pause_after": 0.5
-  },
-  {
-   "n": 144,
-   "voice": "WREN_YOUNG",
-   "role": "dialogue",
-   "text": "\"You show us the way,\"",
-   "direction": "firm, the captain's voice",
-   "pause_after": 0.25
-  },
-  {
-   "n": 145,
-   "voice": "WREN_NARRATOR",
-   "role": "narration",
-   "text": "I said.",
-   "pause_after": 0.25
-  },
-  {
-   "n": 146,
-   "voice": "WREN_YOUNG",
-   "role": "dialogue",
-   "text": "\"And then you go back to the horses, and you hold them for as long as it takes, and when I come out with anything that isn't me, you take it up the gully and go. Do you understand?\"",
-   "direction": "firm, the captain's voice",
-   "pause_after": 0.5
-  },
-  {
-   "n": 147,
-   "voice": "NIB",
-   "role": "dialogue",
-   "text": "\"But...\"",
-   "direction": "protesting",
-   "pause_after": 0.5
-  },
-  {
-   "n": 148,
-   "voice": "WREN_YOUNG",
-   "role": "dialogue",
-   "text": "\"Do you understand?\"",
-   "direction": "hard, cutting him off",
-   "pause_after": 0.5
-  },
-  {
-   "n": 149,
-   "voice": "WREN_NARRATOR",
-   "role": "narration",
-   "text": "He looked at me with his face black and set. He was twelve at most, nobody knew, and he had a gap in his teeth and the biggest heart of anyone I'd ever met.",
-   "pause_after": 0.5
-  },
-  {
-   "n": 150,
-   "voice": "NIB",
-   "role": "dialogue",
-   "text": "\"I understand,\"",
-   "direction": "set-faced; quiet",
-   "pause_after": 0.25
-  },
-  {
-   "n": 151,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "said Nib.",
    "pause_after": 0.5
   },
   {
-   "n": 152,
+   "n": 139,
    "voice": "WREN_NARRATOR",
    "role": "narration",
-   "text": "We went back up the gully in the dark.",
+   "text": "He was standing at my elbow, holding the shawl against his chest, with his small hard face quite white. He hadn't said it loud. He'd said it as an ordinary boy would who had noticed that the soup was cold.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 140,
+   "voice": "NIB",
+   "role": "dialogue",
+   "text": "\"When we were on the street, the ones I was on with, we talked. We never stopped.\"",
+   "direction": "not looking at her; the worst thing he knows",
+   "pause_after": 0.25
+  },
+  {
+   "n": 141,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "He did not look at me.",
+   "pause_after": 0.25
+  },
+  {
+   "n": 142,
+   "voice": "NIB",
+   "role": "dialogue",
+   "text": "\"You can't stop. That's what they do to you. First they take your name, and then your voice.\"",
+   "direction": "not looking at her; the worst thing he knows",
+   "pause_after": 0.5
+  },
+  {
+   "n": 143,
+   "voice": "WREN_YOUNG",
+   "role": "dialogue",
+   "text": "\"Nib.\"",
+   "direction": "low",
+   "pause_after": 0.5
+  },
+  {
+   "n": 144,
+   "voice": "NIB",
+   "role": "dialogue",
+   "text": "\"I'm only saying.\"",
+   "direction": "small",
+   "pause_after": 0.5
+  },
+  {
+   "n": 145,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "Behind us, by the door in the wall, Hob had come up from the stable with a bucket, and had stopped dead in the yard with his one hand on the handle. His long freckled face was quite still. I saw him look at the line, and the numbers, and the lantern, and at me.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 146,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I knew what I had come to do. I had come to pass. I had said so to my father, in so many words, and I had said it to Maribel in the nursery and Hob in the stable and the grey in his stall. A dull girl, with a prayer-book, for a fortnight, and a paper put back a quarter, and a lane that nobody had looked at.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 147,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I am not here for them, I told myself.",
+   "stress": [
+    "I am not here for them,"
+   ],
+   "pause_after": 0.5
+  },
+  {
+   "n": 148,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I put it where I put things. It was a place I knew, at the bottom of my chest, a shut room with a good lock. I put the numbers there, and the pale eyes, and the strip of cloth round a girl's hand. It was a very crowded room. The door of it did not quite close.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 149,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "The line went in at the black door of the cottages, one at a time, and was gone, and the lantern with it. The wheel began to turn again.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 150,
+   "voice": "VOSS",
+   "role": "dialogue",
+   "text": "\"Come, my dear,\"",
+   "direction": "at her shoulder, gently",
+   "pause_after": 0.25
+  },
+  {
+   "n": 151,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "said Voss, at my shoulder, gently.",
+   "pause_after": 0.25
+  },
+  {
+   "n": 152,
+   "voice": "VOSS",
+   "role": "dialogue",
+   "text": "\"You'll catch cold.\"",
+   "direction": "at her shoulder, gently",
+   "pause_after": 2.0
+  },
+  {
+   "n": 153,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "The other stone came out on the third day.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 154,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "It came in a small iron-bound case, carried by Physician Rathe himself, in both hands, as a man carries a cat he is afraid of. He set it down on the table in the whitewashed room and unlocked it with a key from his waistcoat, and he stood a moment with his hand on the lid, and I saw that it was shaking a very little.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 155,
+   "voice": "RATHE",
+   "role": "dialogue",
+   "text": "\"This is not a chapel stone,\"",
+   "direction": "his hand shaking a little on the lid",
+   "pause_after": 0.25
+  },
+  {
+   "n": 156,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "said Rathe.",
+   "pause_after": 0.25
+  },
+  {
+   "n": 157,
+   "voice": "RATHE",
+   "role": "dialogue",
+   "text": "\"I would like you to understand that. It is not a thing the Church shows to the common sort. There are two such in the kingdom, and the Baron holds them both.\"",
+   "direction": "his hand shaking a little on the lid",
+   "pause_after": 0.25
+  },
+  {
+   "n": 158,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "He lifted the lid.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 159,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "It lay on black velvet. It was the size of a hen's egg, a dark, glossy, roughly polished lump of something like glass, black as the inside of a cup, and through it, in a thin bright thread from end to end, ran a vein of a white metal that wasn't silver.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 160,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I knew the colour. I had never seen the thing itself. But I'd felt it. It was the note the marsh had made against the soles of my feet at dawn, wide and deep and slow, and this was that note drawn thin and high and bright, a wire pulled tight. It came up out of the velvet and went through the table-legs and the floor and into the soles of my shoes. I looked at it very steadily, and I held the door.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 161,
+   "voice": "VOSS",
+   "role": "dialogue",
+   "text": "\"It comes from the deep seam under my hill,\"",
+   "direction": "from the window; light; asking after a rogue",
+   "pause_after": 0.25
+  },
+  {
+   "n": 162,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "said Voss, from the window.",
+   "pause_after": 0.25
+  },
+  {
+   "n": 163,
+   "voice": "VOSS",
+   "role": "dialogue",
+   "text": "\"I have been two years finding a use for it. It is very rare. A rogue in Wendle has the only other face of the vein, a claim called Lowrie's Rake, which he bought off an old man for a mule. I should like very much to know who sent him.\"",
+   "direction": "from the window; light; asking after a rogue",
+   "pause_after": 0.25
+  },
+  {
+   "n": 164,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "He turned his gloved hand over on his knee.",
+   "pause_after": 0.25
+  },
+  {
+   "n": 165,
+   "voice": "VOSS",
+   "role": "dialogue",
+   "text": "\"One doesn't like to say rogue of a man one has not met.\"",
+   "direction": "from the window; light; asking after a rogue",
+   "pause_after": 0.5
+  },
+  {
+   "n": 166,
+   "voice": "WREN_NOVICE",
+   "role": "dialogue",
+   "text": "\"No, my lord,\"",
+   "direction": "steady",
+   "pause_after": 0.25
+  },
+  {
+   "n": 167,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I said.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 168,
+   "voice": "RATHE",
+   "role": "dialogue",
+   "text": "\"The stone hears a different thing from the chapel stone, Lady Wren.\"",
+   "direction": "very gentle; a kind offer",
+   "pause_after": 0.25
+  },
+  {
+   "n": 169,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "Rathe was very gentle.",
+   "pause_after": 0.25
+  },
+  {
+   "n": 170,
+   "voice": "RATHE",
+   "role": "dialogue",
+   "text": "\"It does not listen for the Kindling. It is tuned for something else. Something which, I think, you'll agree, a young woman of the Sisters could not possibly have.\"",
+   "direction": "very gentle; a kind offer",
+   "pause_after": 0.25
+  },
+  {
+   "n": 171,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "He smiled, kindly.",
+   "pause_after": 0.25
+  },
+  {
+   "n": 172,
+   "voice": "RATHE",
+   "role": "dialogue",
+   "text": "\"Will you take it in your hand?\"",
+   "direction": "very gentle; a kind offer",
+   "pause_after": 0.5
+  },
+  {
+   "n": 173,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I took it in my hand.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 174,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "It was cold, and heavier than it looked, and it sat in my palm like a living thing. Rathe took out a small silver watch and held it up, and Clement bent over his book, and the room went quiet. I stood with my palm out. I could feel it listening. It was like standing in a dark room with someone breathing in the corner, a held breath, waiting for me to be the first to move.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 175,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "Hymn-tunes, I thought. The measles. The grain in the Ashgrove barns.",
+   "stress": [
+    "Hymn-tunes,",
+    "The measles. The grain in the Ashgrove barns."
+   ],
+   "pause_after": 0.5
+  },
+  {
+   "n": 176,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "It wasn't the same, holding a door against a stone and holding it against a thing that wanted to be opened. The note went up my arm. At the bottom of me something that had been asleep turned over, heavily, as a sleeper does at the sound of a name, and I saw the door shift a hair on its hinge, and I put my whole weight against it as I'd done on a thousand nights, in the dark, with the cold on my face, until my knees shook.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 177,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I thought of Rook, on the gate-bar. I thought of a heron, with its neck wrong.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 178,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "The stone lay in my hand and did nothing. It was black. It was only a stone.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 179,
+   "voice": "RATHE",
+   "role": "dialogue",
+   "text": "\"Three hundred,\"",
+   "direction": "softly; a puzzled frown",
+   "pause_after": 0.25
+  },
+  {
+   "n": 180,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "said Rathe softly, and shut the watch. He didn't say anything else. He stood with the watch in his hand and a small, puzzled frown, like a man who has been sure of a sum and found the figures wrong.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 181,
+   "voice": "VOSS",
+   "role": "dialogue",
+   "text": "\"Dull,\"",
+   "direction": "light; exactly as before",
+   "pause_after": 0.25
+  },
+  {
+   "n": 182,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "said Voss.",
+   "pause_after": 0.25
+  },
+  {
+   "n": 183,
+   "voice": "VOSS",
+   "role": "dialogue",
+   "text": "\"Quite dull.\"",
+   "direction": "light; exactly as before",
+   "pause_after": 0.25
+  },
+  {
+   "n": 184,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "He rose from the window. His voice was exactly as light as before.",
+   "pause_after": 0.25
+  },
+  {
+   "n": 185,
+   "voice": "VOSS",
+   "role": "dialogue",
+   "text": "\"You see how it is, Lady Wren. We shall have to be thorough.\"",
+   "direction": "light; exactly as before",
+   "pause_after": 2.0
+  },
+  {
+   "n": 186,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "Nib found me at dusk, in the passage outside my room, with a ewer of water on his shoulder that nobody had asked him to carry.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 187,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "He didn't say anything till the door was shut. Then he put the ewer down on the washstand and stood with his back against the wood and his face like a boy who has seen a ghost and is trying to look as if he has seen nothing.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 188,
+   "voice": "NIB",
+   "role": "dialogue",
+   "text": "\"There's a tray in the kitchen,\"",
+   "direction": "breathless; reporting",
+   "pause_after": 0.25
+  },
+  {
+   "n": 189,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "he said.",
+   "pause_after": 0.25
+  },
+  {
+   "n": 190,
+   "voice": "NIB",
+   "role": "dialogue",
+   "text": "\"In the stillroom off it. With a bunch of little bottles, all in a row, with stoppers. They're for tonight. The cook's girl said. It's the fever draught. Everyone gets it.\"",
+   "direction": "breathless; reporting",
+   "pause_after": 0.25
+  },
+  {
+   "n": 191,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "He swallowed.",
+   "pause_after": 0.25
+  },
+  {
+   "n": 192,
+   "voice": "NIB",
+   "role": "dialogue",
+   "text": "\"I've been in there all day, and the girls were going in one at a time, with their sleeves rolled, and the physician's man did them with a little silver pipe. In the arm.\"",
+   "direction": "breathless; reporting",
+   "pause_after": 0.5
+  },
+  {
+   "n": 193,
+   "voice": "WREN_YOUNG",
+   "role": "dialogue",
+   "text": "\"A pipe.\"",
+   "direction": "low",
+   "pause_after": 0.5
+  },
+  {
+   "n": 194,
+   "voice": "NIB",
+   "role": "dialogue",
+   "text": "\"A quill. Hollow. It goes in under the skin.\"",
+   "direction": "wiping his nose; frightened and exact",
+   "pause_after": 0.25
+  },
+  {
+   "n": 195,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "He wiped his nose.",
+   "pause_after": 0.25
+  },
+  {
+   "n": 196,
+   "voice": "NIB",
+   "role": "dialogue",
+   "text": "\"They all had the same. I looked. It was clear as water, in the bottle. You could see the lamp through it. And then there was one on its own at the end of the tray, with a bit of red thread on the neck, that wasn't clear at all.\"",
+   "direction": "wiping his nose; frightened and exact",
+   "pause_after": 0.25
+  },
+  {
+   "n": 197,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "He looked at me.",
+   "pause_after": 0.25
+  },
+  {
+   "n": 198,
+   "voice": "NIB",
+   "role": "dialogue",
+   "text": "\"It was cloudy. Like when you drop milk in a glass. It had a sort of a thread of smoke in it.\"",
+   "direction": "wiping his nose; frightened and exact",
+   "pause_after": 0.5
+  },
+  {
+   "n": 199,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I said nothing.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 200,
+   "voice": "NIB",
+   "role": "dialogue",
+   "text": "\"Cook's girl said it was for the guest,\"",
+   "direction": "shaking a little",
+   "pause_after": 0.25
+  },
+  {
+   "n": 201,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "said Nib.",
+   "pause_after": 0.25
+  },
+  {
+   "n": 202,
+   "voice": "NIB",
+   "role": "dialogue",
+   "text": "\"She said the baron had it made up special.\"",
+   "direction": "shaking a little",
+   "pause_after": 0.5
+  },
+  {
+   "n": 203,
+   "voice": "WREN_YOUNG",
+   "role": "dialogue",
+   "text": "\"Special.\"",
+   "direction": "low",
+   "pause_after": 0.5
+  },
+  {
+   "n": 204,
+   "voice": "NIB",
+   "role": "dialogue",
+   "text": "\"For you.\"",
+   "stress": [
+    "you"
+   ],
+   "direction": "shaking",
+   "pause_after": 0.25
+  },
+  {
+   "n": 205,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "He was shaking a little.",
+   "pause_after": 0.25
+  },
+  {
+   "n": 206,
+   "voice": "NIB",
+   "role": "dialogue",
+   "text": "\"I'm not clever. I know I'm not. But the girls got water and you've got that. It isn't the same. I know it isn't the same.\"",
+   "direction": "shaking",
+   "pause_after": 0.5
+  },
+  {
+   "n": 207,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I looked at him. A boy of twelve at most, with a gap in his teeth and the biggest heart of anyone I'd ever met, who had stood in a kitchen all day and watched a tray.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 208,
+   "voice": "WREN_YOUNG",
+   "role": "dialogue",
+   "text": "\"You're very clever,\"",
+   "direction": "quietly",
+   "pause_after": 0.25
+  },
+  {
+   "n": 209,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I said.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 210,
+   "voice": "NIB",
+   "role": "dialogue",
+   "text": "\"Am I?\"",
+   "pause_after": 0.5
+  },
+  {
+   "n": 211,
+   "voice": "WREN_YOUNG",
+   "role": "dialogue",
+   "text": "\"You're the best I've ever had.\"",
+   "pause_after": 0.5
+  },
+  {
+   "n": 212,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "His mouth shook. He put his chin up.",
+   "pause_after": 0.25
+  },
+  {
+   "n": 213,
+   "voice": "NIB",
+   "role": "dialogue",
+   "text": "\"Will you not take it?\"",
+   "direction": "chin up",
+   "pause_after": 0.5
+  },
+  {
+   "n": 214,
+   "voice": "WREN_YOUNG",
+   "role": "dialogue",
+   "text": "\"I'll think.\"",
+   "pause_after": 0.5
+  },
+  {
+   "n": 215,
+   "voice": "NIB",
+   "role": "dialogue",
+   "text": "\"You've got to think? There's a man at the door of your room every night. Hob says. And a man on the stair. If you say you won't, what do they do?\"",
+   "stress": [
+    "think"
+   ],
+   "direction": "fierce",
+   "pause_after": 0.5
+  },
+  {
+   "n": 216,
+   "voice": "WREN_YOUNG",
+   "role": "dialogue",
+   "text": "\"They write it down,\"",
+   "direction": "level, a report",
+   "pause_after": 0.25
+  },
+  {
+   "n": 217,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I said.",
+   "pause_after": 0.25
+  },
+  {
+   "n": 218,
+   "voice": "WREN_YOUNG",
+   "role": "dialogue",
+   "text": "\"And they write it for the Court, that the novice refused a prevention against a fever in a house with a fever in it. And I'm held to have refused the Church.\"",
+   "direction": "level, a report",
+   "pause_after": 0.5
+  },
+  {
+   "n": 219,
+   "voice": "NIB",
+   "role": "dialogue",
+   "text": "\"That's not a reason!\"",
+   "direction": "outraged",
+   "pause_after": 0.5
+  },
+  {
+   "n": 220,
+   "voice": "WREN_YOUNG",
+   "role": "dialogue",
+   "text": "\"It's the whole of it,\"",
+   "direction": "plain",
+   "pause_after": 0.25
+  },
+  {
+   "n": 221,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I said.",
+   "pause_after": 0.25
+  },
+  {
+   "n": 222,
+   "voice": "WREN_YOUNG",
+   "role": "dialogue",
+   "text": "\"That's what a Church order is.\"",
+   "direction": "plain",
+   "pause_after": 0.5
+  },
+  {
+   "n": 223,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "He didn't say anything. He picked up the ewer and set it down again. Then, in a very small voice, he said,",
+   "pause_after": 0.25
+  },
+  {
+   "n": 224,
+   "voice": "NIB",
+   "role": "dialogue",
+   "text": "\"I'm sorry.\"",
+   "direction": "very small",
+   "pause_after": 0.5
+  },
+  {
+   "n": 225,
+   "voice": "WREN_YOUNG",
+   "role": "dialogue",
+   "text": "\"Whatever for?\"",
+   "pause_after": 0.5
+  },
+  {
+   "n": 226,
+   "voice": "NIB",
+   "role": "dialogue",
+   "text": "\"I thought you'd say it was nothing.\"",
+   "pause_after": 0.5
+  },
+  {
+   "n": 227,
+   "voice": "WREN_YOUNG",
+   "role": "dialogue",
+   "text": "\"I'd not lie to you,\"",
+   "direction": "quietly; honest",
+   "pause_after": 0.25
+  },
+  {
+   "n": 228,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I said.",
+   "pause_after": 0.25
+  },
+  {
+   "n": 229,
+   "voice": "WREN_YOUNG",
+   "role": "dialogue",
+   "text": "\"It's something.\"",
+   "direction": "quietly; honest",
+   "pause_after": 0.5
+  },
+  {
+   "n": 230,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "There was a knock at the door.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 231,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "It was the physician's man, a young one, in a clean apron, with a small covered tray in both hands. Behind him, in the passage, stood Rathe, plump and pink and kind, with a lamp, and the smell of camphor and of the stillroom.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 232,
+   "voice": "RATHE",
+   "role": "dialogue",
+   "text": "\"My dear,\"",
+   "direction": "at the door; kind",
+   "pause_after": 0.25
+  },
+  {
+   "n": 233,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "said the Physician.",
+   "pause_after": 0.25
+  },
+  {
+   "n": 234,
+   "voice": "RATHE",
+   "role": "dialogue",
+   "text": "\"It won't take a moment.\"",
+   "direction": "at the door; kind",
+   "pause_after": 0.5
+  },
+  {
+   "n": 235,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I looked at the tray. On it was a hollow silver quill, as long as my finger, and a small stoppered vial with a bit of red thread on its neck. The lamplight lay along the glass. I looked at the cloud inside it, and the one slow pale thread of smoke turning in it, and I thought of a cup of honeyed wine, once, at the end of a long road, in a different body, and the taste of lilies.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 236,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "It isn't that, I thought. It can't be that. That's the other way.",
+   "stress": [
+    "It isn't that,",
+    "It can't be that. That's the other way."
+   ],
+   "pause_after": 0.5
+  },
+  {
+   "n": 237,
+   "voice": "RATHE",
+   "role": "dialogue",
+   "text": "\"Will you roll up your sleeve?\"",
+   "direction": "kind",
+   "pause_after": 0.25
+  },
+  {
+   "n": 238,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "said Rathe.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 239,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I looked at Nib, against the door. I looked at the lamp.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 240,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I rolled up my sleeve.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 241,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "The quill was cold, and then it wasn't.",
    "pause_after": 0.25
   }
  ]

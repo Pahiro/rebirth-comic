@@ -255,45 +255,65 @@ What makes Wren's narration sound like her. Keep these, but don't lean on them.
 |---|---|---|
 | **"I'd never known whose table."** The old-life wedding feast, ninety dishes and swans, the winter the company ate its horses | ch 30 | Tarrow's barns were full (M3); Halden's Compact marriage |
 | **Bram's long look** at Ash and the Gazette; he lifts a hand when she leaves | ch 30 | Ch 42: "I knew at the Gazette" |
-| **Dagny: "Put the linen on."** The binding is for the road, not the company | ch 23, 30 | Dropped at the founding of the Ninth (ch 42) |
+| **Dagny: "Put the linen on."** The binding is for the road, not the company | ch 23, 30 | Dropped at the founding of the Ninth (ch 44) |
 | **"Shy as a nun"**: one of the new men, unnamed, calls it across Tam's fire; the leak that makes Dagny stand | ch 23 | Open: name him, and whether he learns better at Scarrow |
-| **Lem is early**; Hild's "Come. I'll sign." | ch 30, 31 | Lem's stopper token in ch 38 |
+| **Lem is early**; Hild's "Come. I'll sign." | ch 30, 31 | Hild's quarantine carts (ch 43, told by Quill); Lem drives the first |
 | **Ned Coster wants to thank "a lad"** who pulled him out; Petch: "I'll say it again, if anyone asks" | ch 31 | Alibi; the thank-you in a later arc |
-| **Edric afraid**; "A man ought not to say a thing like that. It is a promise" | ch 31 | The disowning (ch 39) |
-| **Voss's left glove** never comes off | ch 32 | The test-room (ch 37) |
-| **Master Thole's ring and red mud** | ch 11, 32 | Merrow's buyer, new to the private sale the spring of ch 11 (the Duke courts him: "These are the ones I told you of"); the gold buys plain children for what is never said; the drug work takes pale ones under the seal (ch 37) |
-| **Rook never takes a cup from anybody's hand** (ch 2, "a small, quick shake of the head"); she drinks from Cassian's flask (ch 1). Minutes later Halden holds the cup out to Cassian with both hands, and he takes it | ch 1, 2, 42 | Mirror in ch 37: number nineteen's "small, weary, practised shake" at the dropper. Contrast in ch 42: this Rook drinks from Odo's bowl without looking up, and Wren notices. Never explained; arc 10, Auren's glimpse |
-| **Old-life Rook's route** (never on the page): the seal, the black trials, the cart she got out of, Lessing. Mirrors: number nineteen at Harrow's End, who opens her mouth "the way you'd open a door you'd been told to" (ch 37); the applewood fox, "Foxes are clever. They always get out." (ch 12); "I fell off a wall" (ch 1–2) | ch 1, 2, 11, 12, 37 | Silent mirror only; Wren never learns it. Rook's own arc (arc 8) could brush it if she finds the ledger line |
+| **Edric afraid**; "A man ought not to say a thing like that. It is a promise" | ch 31 | The disowning (ch 41) |
+| **Voss's left glove** never comes off | ch 32 | The hum through the chair (ch 32); the laying on of hands (ch 37); the black hand (ch 38) |
+| **Master Thole's ring and red mud** | ch 11, 32 | Merrow's buyer, new to the private sale the spring of ch 11 (the Duke courts him: "These are the ones I told you of"); the gold buys plain children for what is never said; the drug work takes pale ones under the seal (ch 38) |
+| **Rook never takes a cup from anybody's hand** (ch 2, "a small, quick shake of the head"); she drinks from Cassian's flask (ch 1). Minutes later Halden holds the cup out to Cassian with both hands, and he takes it | ch 1, 2, 44 | Mirror in ch 38: number nineteen's "small, weary, practised shake" at the dropper. Contrast in ch 44: this Rook drinks from Odo's bowl without looking up, and Wren notices; Linnet asks "Who had it first?". Never explained; arc 10, Auren's glimpse |
+| **Old-life Rook's route** (never on the page): the seal, the black trials, the cart she got out of, Lessing. Mirrors: number nineteen at Harrow's End, who opens her mouth "the way you'd open a door you'd been told to" (ch 38); the applewood fox, "Foxes are clever. They always get out." (ch 12); "I fell off a wall" (ch 1–2) | ch 1, 2, 11, 12, 38 | Silent mirror only; Wren never learns it. Rook's own arc (arc 8) could brush it if she finds the ledger line |
 | **Eleven sealed wagons**, "paid for the stabling, and for not counting" | ch 32 | Edric's real reason; the convoys (arc 9) |
-| **Clement writes in his little book**, watching the gallery window | ch 32 | He names her in ch 37 |
-| **Isolde's napkin** (ch 31) and **Voss's napkin**, both folded in half | ch 31, 32 | The disowning (ch 39) |
+| **Clement writes in his little book**, watching the gallery window | ch 32 | He names her in ch 38, writes to Edric (ch 39) and carries the book to Solmere (arc 9) |
+| **Isolde's napkin** (ch 31) and **Voss's napkin**, both folded in half | ch 31, 32, 34 | The disowning (ch 41) |
 
-## Added with ch 33–42 (2026-11-23, drafts)
+## Added with ch 33–44 (rebuilt 2026-11-25, drafts)
 
 | Thread | Where | Payoff |
 |---|---|---|
-| **"I'd not call it mad."** Quill says it; the Rake "strikes in the spring"; Voss's surveyor twice | ch 33 | Quill sits on the Rake; the strike comes after Wren has gone |
-| **The marsh hums**; "wet and no use. For now." | ch 33 | The mana spring (arc 4 or later) |
-| **Maribel: "Somebody has to be good at something you can say out loud"**; "Then I'll write the letters" | ch 33, 40 | Maribel's court work; the miller's son (Reyne) |
-| **Eleven coppers the bushel**; the Compact's ring of lenders | ch 33, 34 | The frost sale; Compact in arcs 4–9 |
-| **Mistress Hollin: "A lady may show a blade. She may never cross one."** Wren crosses it | ch 34, 37 | The disowning |
-| **Hild's "I can only sign"**; Sister Hild Brannoch (S.H.B.); "too old to be thanked" | ch 34, 38 | Hild returns as a witness (arc 9) |
-| **The heron** carved for Rook; five animals on the gate bar; the nail holes left behind | ch 35, 41 | Rook's carved animals travel with the Ninth |
-| **The clerk who asks for a chapel he stands in front of** | ch 35, 41 | The Church's hunt for Rook |
-| **Voss's black left hand** (the "price of seeing it through"); the dropper and cup; the cots numbered, no names | ch 36–37 | Blackmilk (arc 9); the freed children |
-| **Lilies**: the smell at graves, in the cup at the feast (ch 2) and in the test-room | ch 36–37 | Wren tastes lilies at the Sun Altar (arc 9) |
-| **Forty-three left behind**; "I'll come back" | ch 37 | A later arc must pay it |
-| **Linnet** (no. 19) | ch 37–39 | A runner or scout for the Ninth |
-| **Brother Clement writes it all down** | ch 32, 37 | The Church's record; he may waver |
-| **Edric: "I thought you might"**; the children sent to Quill before the Church comes | ch 38–39 | Arc 10: what he knew |
-| **The Roll, struck through**: "No daughter of his" | ch 39 | The Sun Altar (arc 9): Isolde and Edric claim her |
-| **Wren's eyes flare in the hall**; "Radiant" | ch 39 | The Church's report |
-| **Isolde's napkin in her hands, held to her breast** | ch 39 | Arc 10 braid |
-| **Cold feet; "I'm so tired of being the one who knows"** | ch 40 | Maribel and Wren, arc 10 |
-| **The ribbon on the hilt**; Isolde's hand at the curtain; Wren's salute | ch 40 | Arc 10 braid |
-| **Marta's salute**; "a widow with a hen-house" | ch 41 | Marta at Rook's wedding (epilogue) |
-| **"Are you taking me?" / "Tonight."** answered | ch 41 | Pays ch 11–12 |
-| **"Wherever you are."** | ch 41 | The old-life line (ch 1–2) |
-| **Gage's tobacco tin** given to Wren: "a thing to come back to" | ch 42 | Gage's porch (a later arc) |
-| **Dagny: "When you've hair worth braiding"** | ch 42 | Rook's braids at her wedding (epilogue) |
-| **"We're all ninth."** The Ninth is named | ch 42 | Season 2 |
+| **"I'd not call it mad."** Quill says it; the Rake "strikes in the spring"; Voss's surveyor twice | ch 33 | Quill sits on the Rake; Voss: "a rogue in Wendle... I should like very much to know who sent him" (ch 36); the strike comes after Wren has gone |
+| **The marsh hums**; "wet and no use. For now." | ch 33, 37 | She lets the surge run into the ground the way the marsh took it (ch 37); the mana spring (arc 4 or later) |
+| **Maribel: "Somebody has to be good at something you can say out loud"**; "Then I'll write the letters" | ch 33, 40, 43 | Maribel's court work; her oats-and-weather code, Wednesdays (ch 40, 43); the miller's son (Reyne) |
+| **Eleven coppers the bushel**; the Compact's ring of lenders | ch 33, 34 | The frost sale; Compact in arcs 4-9 |
+| **Mistress Hollin: "A lady may show a blade. She may never cross one."** Wren crosses it | ch 34, 38 | Voss (ch 38); the disowning |
+| **Hild's "I can only sign"**; the countersigned Order; Sister Hild Brannoch (S.H.B.); "too old to be thanked / too old to be examined" | ch 34, 43 | Hild's fever ward under the Sisters' own law (ch 43); examined by the Luminant's man; returns as a witness (arc 9) |
+| **The Church's register order** (every child by seven; every Ninth Grade novice re-examined) | ch 30, 31, 34, 35 | One policy, two hooks: Rook's lane and Wren's Examination |
+| **The heron** carved for Rook; five animals on the gate bar; the nail holes left behind | ch 35, 43 | Linnet holds it: "He's standing in water." Rook's carved animals travel with the Ninth |
+| **The clerk who asks for a chapel he stands in front of** | ch 35, 40 | The Church's hunt for Rook; Marta's "Take her" (reported by Maribel, ch 40) |
+| **The shepherd's hut above Tarn Beck** | ch 35 | Marta's bolt-hole; unused |
+| **Voss's black left hand** (the "price of seeing it through"); his wasting sickness, two wives; the dropper and cup; the cots numbered, no names | ch 32, 37, 38 | Blackmilk (arc 9); Wren hears his motive and never the Church's |
+| **The wyrmstone** (rare stone from the odd seam under the Rake) | ch 33, 36 | Voss holds two; arc 9 |
+| **The Ironhills fever draught** (the quill; cloudy for the guest, clear for the kitchen) | ch 36, 37 | The Church's cover story for deniable death; Hild's quarantine law (ch 43) |
+| **Lilies**: the smell at graves, in the cup at the feast (ch 2), in the test-room, in the dawnmilk | ch 36-38, 41 | Wren tastes lilies at the Sun Altar (arc 9) |
+| **Dawnmilk "did not hold"** (it takes her human side and leaves the shard) | ch 41, 42 | Blackmilk is the Church's answer (arc 9) |
+| **Nib's lamp, "I'm looking at the wall"; "I don't mind a bit"** | ch 37 | Nib knows what she is |
+| **Linnet** (no. 19) named by Nib, "the one that sings when nobody's looking"; "Who had it first?" | ch 38, 39, 43, 44 | A scout for the Ninth |
+| **Forty-odd children left behind; Hild's two carts sent nine days before Wren reaches Wendle; outcome unknown; a grey wagon from Cross Keys may have moved some** | ch 43, 44 | The count comes a fortnight on (Maribel's oats note or a later arc) |
+| **Brother Clement's book and his letter to Edric** | ch 32, 36-39 | The Church's record; he carries it to Solmere (arc 9) |
+| **Edric: "Are you hurt?"; "I let you go."** | ch 39 | Arc 10: what he knew |
+| **The Roll, struck through**: "No daughter of his"; the terms he asked for (depot, farms, any kindness) | ch 41 | The Sun Altar (arc 9): Isolde and Edric claim her |
+| **Wren's eyes flare in the hall**; "Radiant"; Lisle: "That will be in my report" | ch 41 | Crane (arc 6) |
+| **Halden's letter of mercy, read in the hall; Ser Matthias Crewe, his captain, with the scar** | ch 41, 42, 43 | Crewe hunts Wren; Halden's performed mercy and private fear (arc 5, 9) |
+| **Mags's steel hairpin**; "Thirty years, he's a good master"; Crewe finds it in the wood | ch 41, 42 | Crewe knows she was never drugged |
+| **Isolde brushes her hair; the black ribbon in her pocket** (Wren's christening ribbon, black because the baby was not expected to live; kept fifteen years; ch 3, 14) | ch 3, 14, 40 | Arc 10 braid and the telling of the ribbon |
+| **Cold feet; "I'm so tired of being the one who knows"; Maribel is shown the power and loves her anyway** | ch 40 | Maribel and Wren, arc 10 |
+| **The ribbon on the hilt**; Wren first believes Maribel took it, then reads Maribel's note ("Mother has lost a black ribbon off her glass, and says she never had one") and knows Isolde tied it (ch 43). Maribel still does not know; Isolde's hand at the curtain; Wren's salute | ch 40, 41, 43 | Arc 10 braid: Maribel learns it from Isolde |
+| **Petch's fourteen, fists to their breasts** | ch 41 | Petch's loyalty; Ned Coster |
+| **"Ten gold"** (Merrow's price in the barn, ch 11; the Church's notice, ch 43) | ch 11, 43 | The Church's price on her |
+| **Sister Aubrey** ("It's only milk"); died in the Greywood | ch 41, 42, 43 | What Wren carries; Quill: "It only gets to be the shape you are" |
+| **Six Lances dead in the Greywood; a gathering unheard of outside the Drover** | ch 42 | The army's fear of a second herder; Lisle's notes (arc 4, 9) |
+| **Quill's mule; "I'd like to be there when it's called"** | ch 43 | Quill brings the wagon (arc 4) |
+| **Rook: "You're late"; "I thought about it"** | ch 43 | Pays ch 35, 40 |
+| **"Are you taking me?" / "Tonight."** answered | ch 11-12 | Closed by "twenty-eight days" (ch 43) |
+| **"Wherever you are."** | ch 44 | The old-life line (ch 1-2) |
+| **Gage's tobacco tin** given to Wren: "a thing to come back to" | ch 44 | Gage's porch (a later arc) |
+| **Dagny: "When you've hair worth braiding"**; her brother at Ketter's | ch 44 | Rook's braids at her wedding (epilogue) |
+| **Heron Tarn, Kettleby Fell, Low Skerry**: the unanswered hill-village letters | ch 44 | The Ninth's first contracts |
+| **Petch's report on the Church's sealed wagons**: they go up the hill track north of Cross Keys and are not seen to come down (Edric gives it to Wren as "one more figure") | ch 32, 34 | Edric never asks what is in them; arc 9 testimony |
+| **Isolde's last instruction: "The Sixth, to your host. And you will not take wine."** | ch 36, 37 | Wren drinks water and curtsies the Sixth; the armour is the only thing Isolde could give |
+| **Isolde's glance at the second beam** (she knows where the sword is) | ch 40 | She ties the ribbon on it (ch 43); arc 10 |
+| **Crewe's halt at the Greywood clearing; "a young man in a cap, whom nobody has ever seen by day"** | ch 42 | He tests her; "he was not surprised that something came, only at how it left" |
+| **Wren's hidden half-truth at Gage's fire**: she calls the Greywood gathering proof that "something is gathering them" and does not say it was her | ch 42, 44 | Told to the Ninth when it comes out; a cost to Wren's honesty |
+| **Maribel did not tie the ribbon** (she never learns Wren thinks she did) | ch 40, 43 | Arc 10 reveal |
+| **"We're all ninth."** The Ninth is named | ch 44 | Season 2 |

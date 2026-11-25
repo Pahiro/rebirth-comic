@@ -1,39 +1,139 @@
 @narrator WREN_NARRATOR
-q1 MAGS | in the dark at the foot of the ladder; quiet
-q2-3 MAGS | not looking at her; low, careful, reporting
-q4 WREN_YOUNG | barely
-q5-6 MAGS | her voice gone odd and thin; loyal
-q7-8 MAGS | tender, passing on the message
-q9-10 LISLE | formal, level
-q11 EDRIC | steady
-q12 LISLE | formal
-q13-14 EDRIC | level, the voice he reads the names in
-q15 LISLE
-q16 EDRIC | perfectly level; a sentence like a door shutting
-q17 LISLE | thrown, for a moment
-q18-19 EDRIC | perfectly level; the voice he reads the names in
-q20 ISOLDE | low, warning
-q21 EDRIC | level
-q22 ISOLDE | breaking
-q23 EDRIC | cold, quiet
-q24 EDRIC | reading aloud what he has written; slow, formal, final
-q25-27 EDRIC | to the Examiner; level, closing the Roll
-q28-29 MARIBEL | screaming, her voice cracked right across; fighting to get free
-q30-31 EDRIC | not raising his voice
-q32 MARIBEL | shouting
-q33-34 EDRIC | quiet, absolute
-q35 WREN_YOUNG | quiet, not her own voice
-q36-37 WREN_YOUNG | stopping; then a voice that isn't hers
-q38 EDRIC | one word; perfectly polite
-q39-40 SERVANT | a frightened whisper from the gallery
-q41-42 LISLE | very softly
-q43 EDRIC | dry
-q44 LISLE | a different voice; reluctant respect
-q45-46 LISLE | back to business; folding the parchment
-q47 EDRIC | dry
-q48-50 LISLE | tired, not unkind; a bow
-q51 EDRIC | dry, two words
-q52 LISLE | one word, the new address; not unkind
-q53 EDRIC | not looking at her; grey
-q54-55 EDRIC | looking at the book; flat
-q56 WREN_YOUNG | the last time she'll say it; quiet
+@line "I write before the Church does, and I beg you will believe me." CLEMENT | his letter: thin, careful, frightened and honest
+@para "Your daughter Wren has killed the Baron Voss." CLEMENT | his letter: a man writing what he must say
+@para "I have written down everything." CLEMENT | his letter: low, steady, a notary's conscience
+@para "I am very sorry, my lord." CLEMENT | his letter: the close; ashamed
+q1-3 HOB | flat; offering his coat
+q4 WREN_YOUNG | low
+q5 HOB | plain
+q6 HOB | to his boots
+q7 WREN_YOUNG | quiet
+q8-9 HOB | stopping; ashamed
+q10 WREN_YOUNG | quiet
+q11 HOB
+q12 WREN_YOUNG | quiet
+q13 HOB | slowly
+q14 WREN_YOUNG
+q15-17 HOB | counting them off
+q18 WREN_YOUNG
+q19 HOB
+q20 WREN_YOUNG
+q21-22 HOB | each word costing him
+q23 HOB
+q24 WREN_YOUNG
+q25 HOB
+q26 WREN_YOUNG
+q27-28 HOB | plain
+q29 WREN_YOUNG
+q30-31 HOB | drawing breath
+q32-33 NIB | on the cob; businesslike
+q34 WREN_YOUNG | low
+q35 NIB
+q36-37 WREN_YOUNG | slow, giving orders
+q38 NIB
+q39 WREN_YOUNG | stopping
+q40 NIB | quietly
+q41 WREN_YOUNG | gently
+q42 NIB
+q43 WREN_YOUNG
+q44-46 NIB | the grin failing; then very small
+q47 WREN_YOUNG
+q48-49 NIB | wiping his nose; haunted
+q50 WREN_YOUNG | gently
+q51 NIB
+q52 WREN_YOUNG
+q53-54 NIB | shaking; plain and small
+q55 LINNET | careful flat voice
+q56 WREN_YOUNG
+q57 LINNET
+q58 WREN_YOUNG | gently
+q59-60 LINNET | to Nib; setting her chin
+q61 HOB | low
+q62 WREN_YOUNG
+q63 HOB
+q64 WREN_YOUNG
+q65 HOB
+q66-67 WREN_YOUNG | planning
+q68 HOB
+q69 WREN_YOUNG
+q70 HOB
+q71-72 WREN_YOUNG | quiet
+q73-74 WREN_YOUNG | trying to be reasonable
+q75 HOB
+q76-77 WREN_YOUNG | trying to smile
+q78-79 HOB | one slow nod
+q80 PETCH | at the gate, hat in hand
+q81 WREN_YOUNG
+q82-83 PETCH | swallowing
+q84 WREN_YOUNG
+q85-86 PETCH | not able to say whose
+q87 WREN_YOUNG
+q88-90 PETCH | very straight
+q91 WREN_YOUNG
+q92 PETCH
+q93 WREN_YOUNG
+q94 WREN_YOUNG | quiet, from the door
+q95 EDRIC | not moving
+q96 EDRIC | a question
+q97 WREN_YOUNG
+q98-100 EDRIC | taking her wrist; even; asking for water
+q101 ISOLDE | not moving
+q102 EDRIC
+q103-104 ISOLDE | very straight; ordinary
+q105 EDRIC | quiet; his spectacles off
+q106 WREN_YOUNG
+q107 EDRIC
+q108 WREN_YOUNG
+q109-111 EDRIC | letting go of her wrist; looking at the page
+q112 WREN_YOUNG
+q113 EDRIC
+q114-116 EDRIC | as to a steward; the pen not dipped
+q117-118 WREN_YOUNG | reporting
+q119 EDRIC | quiet
+q120 WREN_YOUNG | flat
+q121-124 EDRIC | low, dry, without colour; "an economy"
+q125 WREN_YOUNG
+q126-128 EDRIC | not asking whether she was right; guilty
+q129 WREN_YOUNG
+q130-131 EDRIC | looking at the blood on the cloth
+q132 WREN_YOUNG | the truth
+q133 EDRIC | level; the voice he reads names in
+q134 WREN_YOUNG
+q135-136 EDRIC | level
+q137 WREN_YOUNG
+q138 EDRIC
+q139-140 WREN_YOUNG | plain
+q141-143 EDRIC | not flinching; looking at his hands
+q144 WREN_YOUNG
+q145 EDRIC
+q146-147 WREN_YOUNG | pressing
+q148 EDRIC
+q149 WREN_YOUNG
+q150 EDRIC
+q151-152 WREN_YOUNG | saying more than she meant
+q153-156 EDRIC | gently; then dry; a father's order
+q157 MARIBEL | on the stair; very white
+q158 WREN_YOUNG
+q159-160 MARIBEL | getting to her feet; counting
+q161 WREN_YOUNG
+q162-163 MARIBEL | very fast
+q164 WREN_YOUNG
+q165 MARIBEL | flat; holding on
+q166 MARIBEL | cold hands on her face
+q167 WREN_YOUNG
+q168 MARIBEL
+q169-170 WREN_YOUNG | very low
+q171 MARIBEL
+q172 WREN_YOUNG
+q173 MARIBEL | quite softly, as of the weather
+q174 WREN_YOUNG
+q175 MARIBEL | quickly; the clerk on that lane
+q176 WREN_YOUNG | quiet
+q177-178 MARIBEL | steady; the Examiner's-elbow voice
+q179 WREN_YOUNG
+q180-181 MARIBEL | brisk
+q182-183 ISOLDE | perfectly steady, on the landing
+q184 WREN_YOUNG
+q185-186 ISOLDE | to the wall; afraid of being refused
+q187-188 WREN_YOUNG | her voice breaking
+q189-190 ISOLDE | very upright

@@ -53,3 +53,9 @@ chapter and how he learned it; what he suspects; what he has decided; what chang
 ### Ch 13 onward
 
 *(To be filled from review. Not yet written.)*
+
+## Arc 3 ledger (ch 31-41; rebuilt 2026-11-25)
+
+- **Ch 32:** counts the Church's sealed wagons through the depot for Edric: eleven in spring, nine in summer, four men in grey, silver in advance, "paid for the stabling, and for not counting."
+- **Ch 39:** at the gate with a lantern the night Wren returns; tells her a rider came from the hills with a letter and Edric has had the lamp since noon; "There's fourteen of us would stand at that door. I'd like it said."
+- **Ch 41:** has every man of his fourteen in his own coat with his hat off along the drive; as the prison cart passes he brings his fist to his breast, "the sign a levy man gives at the end of a day's march to the sergeant who has brought them home", and the fourteen do it one after another.

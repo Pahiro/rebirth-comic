@@ -167,3 +167,21 @@ the chapter and how she learned it; what she suspects; what she has decided; wha
 ### Ch 8 onward
 
 *(To be filled from review. Not yet written.)*
+
+## Arc 3 ledger (ch 30-44; revised 2026-11-25 after the arc 3 review)
+
+*Written from the prose; the prose wins where this disagrees. Findings and open gaps: `reviews/arc3-isolde.md`.*
+
+**Ch 31-32.** The napkin folded when Edric says "released" (ch-31.md:140); tries the Indulgence of the Levy and Lord Tallis's surety with Clement at breakfast; "That is a most excellent point" (ch-32.md:269); I am so sorry (ch-32.md:279).
+Sees Voss fold his napkin (ch-32.md:154). Asked "Edric" / "You are shaking." / "That's the cold." (ch-32.md:170-176).
+
+**Ch 34.** Searches the canon through a night; finds the novice's right to be heard by the Court of the Dawn, last used under the first Luminant; "There is nothing... I am so sorry." folds the napkin again (ch-34.md:141-145).
+
+**Ch 36.** On the steps: "The Sixth, to your host. And you will not take wine." (ch-36.md:17).
+
+**Ch 39-40.** On the landing with a basin; "I should like to brush your hair" (ch-39.md:421); hand on her cropped head for a breath. The fourth night, brushes it with the black ribbon in her pocket;
+looks once at the second beam; "It is not the same as being afraid for you." Ties the ribbon on the sword in the loft before Maribel takes it (not on the page; Maribel does not know). In ch 43 Maribel's note says Mother "has lost a black ribbon off her glass, and says she never had one"; Wren reads it and knows.
+**Holding to:** "She learned it from me." (ch-40.md:69).
+**The ribbon (Bennet, 2026-11-25):** Wren's christening ribbon, black because the priest said the baby was not meant to stay (ch-03.md:63-66); kept in a drawer; brought out at ch-14.md:165 and ch-40.md:45; tied on the sword in ch 43. Arc 10 tells it.
+
+**Ch 41.** "Edric... please" (ch-41.md:117-123); told "I will ask you not to speak" (ch-41.md:125); folds the napkin flat against her breast (ch-41.md:257); the curtain lifted at the window (ch-41.md:351).

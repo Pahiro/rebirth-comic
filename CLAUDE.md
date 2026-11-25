@@ -36,7 +36,7 @@ has to explain it.
 |---|---|
 | `plan/concept.md` | The premise, Wren's life stage by stage, the Grades and the Kindling Rite, the open questions. |
 | `plan/ending-and-arcs.md` | The ending, the Seven Elder dragons, the series arcs and **the timeline and ages**. |
-| `plan/outline-arcN.md` | Chapter-by-chapter outline for arc N. Arcs 1 and 2 exist; arc 3 is a draft awaiting sign-off. |
+| `plan/outline-arcN.md` | Chapter-by-chapter outline for arc N. Arcs 1 and 2 exist; arc 3 ("The Examination", rebuilt 2026-11-25) has signed-off scene lists and drafted prose (ch 30-44), revised after a continuity review and the Maribel/Edric/Isolde passes (2026-11-25, `prose/story/characters/reviews/arc3-*.md`), awaiting Bennet's review. |
 | `plan/pacing-review.md` | The comic rules and the **callback ledger** (every plant and its payoff). |
 | `world/power-and-seal.md` | Power stages, the rules of the seal, the fight scale per arc. |
 | `world/mana-visuals.md` | How mana looks on the page (colour, light, direction). Accepted. |
@@ -165,6 +165,7 @@ the chapter's prose. Every prose change after the script exists means renumberin
 - Villain fates not yet set are Claude's call when outlining an arc; flag them for Bennet.
 - Wren's mole is on her right cheek, the viewer's left.
 - The threshold at the end lies outside space and time. Wren never returns.
+- Arc 3 (2026-11-25): Wren does **not** plan to kill Voss; she kills him in self-defence at the Church's Examination. Guest-right was dropped (the Church takes her at once). Maribel is told about the draconic power in ch 40 but **not the rebirth**. Hild is not in the escape. The Drover's pull (not a command) is how she leaves the Lances; six Lances and Sister Aubrey die. Timeline (days from Voss's visit): Voss killed day 55; Wren home day 60; Lisle strikes her name day 65; the gathering night of day 66; Wendle about day 71; Gage's camp about day 75. Voss's black hand reaches for her first. Hild's carts leave for Harrow's End nine days before Wren reaches Wendle; the outcome is unknown. Wren hides, on purpose, that the Greywood pull was hers.
 
 ## Comic pipeline notes
 

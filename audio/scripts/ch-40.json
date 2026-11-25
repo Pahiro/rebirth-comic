@@ -2,6 +2,8 @@
  "chapter": 40,
  "title": "Cold Feet",
  "voices": [
+  "HOB",
+  "ISOLDE",
   "MARIBEL",
   "WREN_NARRATOR",
   "WREN_YOUNG"
@@ -18,643 +20,623 @@
    "n": 2,
    "voice": "WREN_NARRATOR",
    "role": "narration",
-   "text": "I packed nothing.",
+   "text": "Nobody told me what to do, so I did what I was told.",
    "pause_after": 0.5
   },
   {
    "n": 3,
    "voice": "WREN_NARRATOR",
    "role": "narration",
-   "text": "There was nothing to pack. I had come in a novice's grey and a lad's cap, and the grey was in the nursery press with the hospice's name on it, and the cap was in a hole behind a beam. I sat on the end of my bed in the blue gown I'd worn at fourteen and looked at the room I had slept in for seventeen years, and thought: take what you came in. A baby, naked, in a shawl.",
-   "stress": [
-    "take what you came in."
-   ],
+   "text": "It was the hardest thing I had ever done. I got up in the morning, and Mags brought hot water, and I washed my hand, and she looked at the cut and sewed it with a strong thread and a needle that she held in the candle first, without once asking how I'd come by it. I ate what was put in front of me. I walked in the garden. I sat in the morning room with the lamp unlit and my hands folded, as a novice sits who is home on leave, and nobody came in. My father was in the library. The door was shut. The only things that went through it were trays, and Petch, who went in twice a day with his hat in his hand and came out with a look that I would not have liked to put a name to.",
    "pause_after": 0.5
   },
   {
    "n": 4,
    "voice": "WREN_NARRATOR",
    "role": "narration",
-   "text": "The nursery was the same. Two beds under the slope of the roof, the washstand, the chest. The shelf where Maribel's wooden horse had stood before it went to a gate-bar in the hills. The window with the long crack in the sill. I touched things, one by one, with the tips of my fingers, as you would touch the faces of the dead, and felt nothing. It had all gone numb at about noon. I had sat through the afternoon, and watched the Lances' dust go out of the drive, and eaten nothing at supper because nobody called me down.",
-   "pause_after": 0.5
+   "text": "On the third day Hob came to the stable door while I was seeing to the grey. He stood in the doorway with his back to the light and said, without preamble,",
+   "pause_after": 0.25
   },
   {
    "n": 5,
-   "voice": "WREN_NARRATOR",
-   "role": "narration",
-   "text": "The house was silent. I'd never known it so. No door slammed. No footstep on the stair. It was as if someone had put a hand over the whole building and was holding it shut.",
+   "voice": "HOB",
+   "role": "dialogue",
+   "text": "\"Where?\"",
+   "direction": "in the stable door; without preamble; flat",
    "pause_after": 0.5
   },
   {
    "n": 6,
-   "voice": "WREN_NARRATOR",
-   "role": "narration",
-   "text": "At ten the candle went out.",
+   "voice": "HOB",
+   "role": "dialogue",
+   "text": "\"Quill's.\"",
+   "direction": "in the stable door; without preamble; flat",
    "pause_after": 0.5
   },
   {
    "n": 7,
-   "voice": "WREN_NARRATOR",
-   "role": "narration",
-   "text": "I lay on my back in the dark, in my clothes, on the top of the coverlet, and stared at the black beams.",
-   "pause_after": 2.0
+   "voice": "HOB",
+   "role": "dialogue",
+   "text": "\"After.\"",
+   "direction": "in the stable door; without preamble; flat",
+   "pause_after": 0.5
   },
   {
    "n": 8,
-   "voice": "WREN_NARRATOR",
-   "role": "narration",
-   "text": "She came after midnight.",
-   "pause_after": 0.5
+   "voice": "WREN_YOUNG",
+   "role": "dialogue",
+   "text": "\"After they've taken me. You'll not follow the column. You'll not try anything.\"",
+   "direction": "very low, brushing the grey",
+   "pause_after": 0.25
   },
   {
    "n": 9,
    "voice": "WREN_NARRATOR",
    "role": "narration",
-   "text": "I heard the latch. It was very soft: someone with her shoes in her hand, and a held breath. The board by the door creaked, and was still. I didn't turn my head. I knew the weight of that tread. I'd have known it in my sleep, in a crowd, in the next life.",
-   "pause_after": 0.5
+   "text": "I said it very low, with the brush going down the grey's neck.",
+   "pause_after": 0.25
   },
   {
    "n": 10,
-   "voice": "WREN_NARRATOR",
-   "role": "narration",
-   "text": "The coverlet lifted. A body slid in beside me in the dark, small and cold, in a nightgown, with her hair down her back. A pair of icy feet found my shins and settled there, as if they'd been coming for them for what felt like an hour.",
+   "voice": "WREN_YOUNG",
+   "role": "dialogue",
+   "text": "\"There are twenty of them, at least, and they're not what Voss's grey coats were. You'd be killed in an afternoon. You'll take the sword, and go to Wendle by the back road, and wait for me.\"",
+   "direction": "very low, brushing the grey",
    "pause_after": 0.5
   },
   {
    "n": 11,
-   "voice": "MARIBEL",
+   "voice": "HOB",
    "role": "dialogue",
-   "text": "\"You've got your boots on,\"",
-   "direction": "in the dark, her cold feet on Wren's shins; a whisper, trying to be ordinary",
-   "pause_after": 0.25
+   "text": "\"And if you don't come?\"",
+   "direction": "quiet",
+   "pause_after": 0.5
   },
   {
    "n": 12,
-   "voice": "WREN_NARRATOR",
-   "role": "narration",
-   "text": "said Maribel.",
+   "voice": "WREN_YOUNG",
+   "role": "dialogue",
+   "text": "\"I'll come.\"",
    "pause_after": 0.5
   },
   {
    "n": 13,
-   "voice": "WREN_YOUNG",
+   "voice": "HOB",
    "role": "dialogue",
-   "text": "\"Yes.\"",
-   "direction": "a whisper",
+   "text": "\"My lady.\"",
+   "direction": "quiet",
    "pause_after": 0.5
   },
   {
    "n": 14,
-   "voice": "MARIBEL",
+   "voice": "WREN_YOUNG",
    "role": "dialogue",
-   "text": "\"You'll ruin the sheet.\"",
-   "direction": "a whisper, scolding out of habit",
-   "pause_after": 0.5
+   "text": "\"Ten days,\"",
+   "direction": "plain, an order",
+   "pause_after": 0.25
   },
   {
    "n": 15,
-   "voice": "WREN_YOUNG",
-   "role": "dialogue",
-   "text": "\"They're not coming back to count it.\"",
-   "direction": "a whisper, bleak",
-   "pause_after": 0.5
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I said.",
+   "pause_after": 0.25
   },
   {
    "n": 16,
-   "voice": "WREN_NARRATOR",
-   "role": "narration",
-   "text": "She was quiet. She lay there on her side with her cold feet on my legs and her forehead against my shoulder, and I felt her shaking. She wasn't crying. She was shaking in long slow shudders like a horse that has been run too far, and she held on to the sleeve of my gown with both hands.",
+   "voice": "WREN_YOUNG",
+   "role": "dialogue",
+   "text": "\"If I'm not at Quill's in ten days, you take Rook, and go. Anywhere. North. You'll know where.\"",
+   "direction": "plain, an order",
    "pause_after": 0.5
   },
   {
    "n": 17,
-   "voice": "MARIBEL",
+   "voice": "HOB",
    "role": "dialogue",
-   "text": "\"I've been in my room since nine,\"",
-   "direction": "into her arm, shaking; small and plain",
-   "pause_after": 0.25
+   "text": "\"I'll not.\"",
+   "direction": "refusing",
+   "pause_after": 0.5
   },
   {
    "n": 18,
-   "voice": "WREN_NARRATOR",
-   "role": "narration",
-   "text": "she said, into my arm.",
+   "voice": "WREN_YOUNG",
+   "role": "dialogue",
+   "text": "\"You will, Hob.\"",
+   "direction": "putting the brush down; gentle",
    "pause_after": 0.25
   },
   {
    "n": 19,
-   "voice": "MARIBEL",
-   "role": "dialogue",
-   "text": "\"Mags locked it. I got out by the window onto the leads. I've been on the roof.\"",
-   "direction": "into her arm, shaking; small and plain",
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I put the brush down.",
    "pause_after": 0.25
   },
   {
    "n": 20,
-   "voice": "WREN_NARRATOR",
-   "role": "narration",
-   "text": "A pause.",
-   "pause_after": 0.25
+   "voice": "WREN_YOUNG",
+   "role": "dialogue",
+   "text": "\"Because she'll need somebody that isn't me.\"",
+   "direction": "putting the brush down; gentle",
+   "pause_after": 0.5
   },
   {
    "n": 21,
-   "voice": "MARIBEL",
-   "role": "dialogue",
-   "text": "\"It's very cold on the roof.\"",
-   "direction": "into her arm, shaking; small and plain",
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "He looked at me for a long time. He didn't say a word. He stood in the shaft of dusty light with his long freckled face quite still, and then, as if he'd come to the end of a column and found it right, he gave one slow nod. He went out.",
    "pause_after": 0.5
   },
   {
    "n": 22,
-   "voice": "WREN_YOUNG",
-   "role": "dialogue",
-   "text": "\"You'll catch your death.\"",
-   "direction": "a whisper",
-   "pause_after": 0.5
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "It was the nearest he could come to yes.",
+   "stress": [
+    "yes."
+   ],
+   "pause_after": 2.0
   },
   {
    "n": 23,
-   "voice": "MARIBEL",
-   "role": "dialogue",
-   "text": "\"I know.\"",
-   "direction": "hiccuping; the speech she never made; her voice cracking",
-   "pause_after": 0.25
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "She brushed my hair on the fourth night.",
+   "pause_after": 0.5
   },
   {
    "n": 24,
    "voice": "WREN_NARRATOR",
    "role": "narration",
-   "text": "She hiccuped.",
-   "pause_after": 0.25
+   "text": "I hadn't asked her to. I had gone up to the nursery after supper, which I'd eaten on a tray, and sat on the end of the bed with my boots on, and the door had opened without a knock. My mother came in with a candle in one hand and her brush in the other, in her good dark gown, and shut the door behind her with her heel.",
+   "pause_after": 0.5
   },
   {
    "n": 25,
-   "voice": "MARIBEL",
+   "voice": "ISOLDE",
    "role": "dialogue",
-   "text": "\"I was thinking of all the things I'd say. I had a whole speech. I was going to say, Father, you're a coward and a fool. And Mother, you let him. And Wren, you silly, brave, selfish idiot.\"",
-   "stress": [
-    "Father, you're a coward and a fool",
-    "Mother, you let him",
-    "Wren, you silly, brave, selfish idiot"
-   ],
-   "direction": "hiccuping; the speech she never made; her voice cracking",
+   "text": "\"Sit up,\"",
+   "direction": "at the bed, the brush in her hand; dry, even, controlled",
    "pause_after": 0.25
   },
   {
    "n": 26,
    "voice": "WREN_NARRATOR",
    "role": "narration",
-   "text": "Her voice cracked.",
-   "pause_after": 0.25
+   "text": "she said.",
+   "pause_after": 0.5
   },
   {
    "n": 27,
-   "voice": "MARIBEL",
-   "role": "dialogue",
-   "text": "\"I haven't said any of them.\"",
-   "direction": "hiccuping; the speech she never made; her voice cracking",
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I sat up.",
    "pause_after": 0.5
   },
   {
    "n": 28,
-   "voice": "WREN_YOUNG",
-   "role": "dialogue",
-   "text": "\"It's all right.\"",
-   "direction": "gently",
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "She stood behind me. The mattress shifted under her knee. She had never in my life come into the nursery at night, and she did it without a word, as one does a thing in a dream, and began to draw the brush through the short rough hair at the back of my neck, in long slow strokes from the crown. It took no time. There was nothing to brush. It had been hacked off in a barn a year and a half before and it had grown out in ragged tufts, and she drew the bristles through it in the dark, one stroke and then another, as if it had been the long black braid that she'd done every morning for fifteen years.",
    "pause_after": 0.5
   },
   {
    "n": 29,
-   "voice": "MARIBEL",
-   "role": "dialogue",
-   "text": "\"It isn't.\"",
-   "direction": "small",
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I did not say anything. I could not have.",
    "pause_after": 0.5
   },
   {
    "n": 30,
-   "voice": "WREN_YOUNG",
-   "role": "dialogue",
-   "text": "\"No,\"",
-   "direction": "agreeing, quietly",
-   "pause_after": 0.25
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "In the pocket of her gown, as she bent, I saw the end of a ribbon. A hand's length of black silk, plain, about a finger wide, soft with years. She'd had it in her fingers at the glass on the morning I came home from the ash, and put it away. I knew it. I'd have known it blind.",
+   "pause_after": 0.5
   },
   {
    "n": 31,
    "voice": "WREN_NARRATOR",
    "role": "narration",
-   "text": "I said.",
-   "pause_after": 0.25
+   "text": "She saw me see it.",
+   "pause_after": 0.5
   },
   {
    "n": 32,
-   "voice": "WREN_YOUNG",
-   "role": "dialogue",
-   "text": "\"It isn't.\"",
-   "direction": "agreeing, quietly",
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "Neither of us spoke. She took her hand from my hair and tucked the ribbon down into the pocket, smoothly, as a woman puts away a handkerchief, and went on brushing.",
    "pause_after": 0.5
   },
   {
    "n": 33,
-   "voice": "WREN_NARRATOR",
-   "role": "narration",
-   "text": "We lay there. The house ticked and settled around us in the dark. Somewhere a long way off a dog barked once, and was quiet.",
-   "pause_after": 0.5
+   "voice": "ISOLDE",
+   "role": "dialogue",
+   "text": "\"Your father is working,\"",
+   "direction": "at the bed, the brush in her hand; dry, even, controlled",
+   "pause_after": 0.25
   },
   {
    "n": 34,
-   "voice": "MARIBEL",
-   "role": "dialogue",
-   "text": "\"I told them it was me,\"",
-   "direction": "small",
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "she said, to the back of my head.",
    "pause_after": 0.25
   },
   {
    "n": 35,
-   "voice": "WREN_NARRATOR",
-   "role": "narration",
-   "text": "said Maribel.",
+   "voice": "ISOLDE",
+   "role": "dialogue",
+   "text": "\"He has been working since the letter. He does it very thoroughly. I don't know what it is.\"",
+   "direction": "at the bed, the brush in her hand; dry, even, controlled",
    "pause_after": 0.25
   },
   {
    "n": 36,
-   "voice": "MARIBEL",
-   "role": "dialogue",
-   "text": "\"In the hall.\"",
-   "direction": "small",
-   "pause_after": 0.5
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "Her voice was dry and even.",
+   "pause_after": 0.25
   },
   {
    "n": 37,
-   "voice": "WREN_YOUNG",
+   "voice": "ISOLDE",
    "role": "dialogue",
-   "text": "\"I know.\"",
-   "direction": "quiet",
-   "pause_after": 0.5
+   "text": "\"I've known him twenty-two years. I have never once been told what he was working on.\"",
+   "direction": "at the bed, the brush in her hand; dry, even, controlled",
+   "pause_after": 0.25
   },
   {
    "n": 38,
-   "voice": "MARIBEL",
-   "role": "dialogue",
-   "text": "\"It wasn't a lie. Not really.\"",
-   "direction": "her face against her shoulder; a confession, ragged",
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "The brush went down.",
    "pause_after": 0.25
   },
   {
    "n": 39,
-   "voice": "WREN_NARRATOR",
-   "role": "narration",
-   "text": "She turned her face against my shoulder.",
-   "pause_after": 0.25
+   "voice": "ISOLDE",
+   "role": "dialogue",
+   "text": "\"I should like you to know that I have never been afraid of it.\"",
+   "direction": "at the bed, the brush in her hand; dry, even, controlled",
+   "pause_after": 0.5
   },
   {
    "n": 40,
-   "voice": "MARIBEL",
+   "voice": "WREN_YOUNG",
    "role": "dialogue",
-   "text": "\"I let you do it. I let you do all of it. Two years of you out there, and me writing the letters, and I never asked. I knew you were doing something. I knew you were going to something worse every month, and I never asked what, because I didn't want to know.\"",
-   "stress": [
-    "asked"
-   ],
-   "direction": "her face against her shoulder; a confession, ragged",
-   "pause_after": 0.25
+   "text": "\"No.\"",
+   "direction": "very low",
+   "pause_after": 0.5
   },
   {
    "n": 41,
-   "voice": "WREN_NARRATOR",
-   "role": "narration",
-   "text": "She drew a ragged breath.",
+   "voice": "ISOLDE",
+   "role": "dialogue",
+   "text": "\"I've been afraid for you.\"",
+   "direction": "stopping; plain",
    "pause_after": 0.25
   },
   {
    "n": 42,
-   "voice": "MARIBEL",
-   "role": "dialogue",
-   "text": "\"I said it was because I was afraid of what you were. It wasn't. I was afraid of what I'd have to do if I knew.\"",
-   "direction": "her face against her shoulder; a confession, ragged",
-   "pause_after": 0.5
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "She stopped.",
+   "pause_after": 0.25
   },
   {
    "n": 43,
-   "voice": "WREN_YOUNG",
+   "voice": "ISOLDE",
    "role": "dialogue",
-   "text": "\"Mari.\"",
-   "direction": "gently",
+   "text": "\"That is not the same.\"",
+   "direction": "stopping; plain",
    "pause_after": 0.5
   },
   {
    "n": 44,
-   "voice": "MARIBEL",
+   "voice": "WREN_YOUNG",
    "role": "dialogue",
-   "text": "\"I'd have had to stop you.\"",
-   "direction": "very small",
-   "pause_after": 0.25
+   "text": "\"Mother.\"",
+   "direction": "her voice small",
+   "pause_after": 0.5
   },
   {
    "n": 45,
-   "voice": "WREN_NARRATOR",
-   "role": "narration",
-   "text": "She said it very small.",
+   "voice": "ISOLDE",
+   "role": "dialogue",
+   "text": "\"There,\"",
+   "direction": "laying down the brush; to the washstand",
    "pause_after": 0.25
   },
   {
    "n": 46,
-   "voice": "MARIBEL",
-   "role": "dialogue",
-   "text": "\"I'd have had to try. And I couldn't have. And then I'd have known I couldn't.\"",
-   "stress": [
-    "try"
-   ],
-   "direction": "very small",
-   "pause_after": 0.5
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "said my mother.",
+   "pause_after": 0.25
   },
   {
    "n": 47,
-   "voice": "WREN_NARRATOR",
-   "role": "narration",
-   "text": "I put my arm round her. It was a clumsy thing; she was lying on it. I got it free and pulled her in against my chest, in the dark, with her wet face in my neck, and held her. We hadn't done that since we were small.",
-   "pause_after": 0.5
+   "voice": "ISOLDE",
+   "role": "dialogue",
+   "text": "\"It's done.\"",
+   "direction": "laying down the brush; to the washstand",
+   "pause_after": 0.25
   },
   {
    "n": 48,
-   "voice": "WREN_YOUNG",
-   "role": "dialogue",
-   "text": "\"You couldn't have stopped me,\"",
-   "direction": "holding her; quiet, sure",
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "She laid the brush on the washstand. Her eyes went up, once, to the second beam under the slope of the roof, and came down again. She stood with her back very straight, looking at the brush, with the candle in her hand and the light moving on the wall.",
    "pause_after": 0.25
   },
   {
    "n": 49,
-   "voice": "WREN_NARRATOR",
-   "role": "narration",
-   "text": "I said.",
-   "pause_after": 0.25
-  },
-  {
-   "n": 50,
-   "voice": "WREN_YOUNG",
+   "voice": "ISOLDE",
    "role": "dialogue",
-   "text": "\"Nobody could. It wasn't a thing you did wrong.\"",
-   "direction": "holding her; quiet, sure",
+   "text": "\"Go to sleep. I'll leave this.\"",
+   "direction": "laying down the brush; to the washstand",
    "pause_after": 0.5
   },
   {
+   "n": 50,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "She set the candle on the sill. She went to the door and stopped, with her hand on the latch, and said, without turning,",
+   "pause_after": 0.25
+  },
+  {
    "n": 51,
-   "voice": "MARIBEL",
+   "voice": "ISOLDE",
    "role": "dialogue",
-   "text": "\"Don't be kind.\"",
-   "direction": "thick",
+   "text": "\"Maribel isn't back.\"",
+   "direction": "at the door, not turning",
    "pause_after": 0.5
   },
   {
    "n": 52,
    "voice": "WREN_YOUNG",
    "role": "dialogue",
-   "text": "\"I'm not being kind. It's true.\"",
-   "direction": "quiet",
+   "text": "\"I know.\"",
    "pause_after": 0.5
   },
   {
    "n": 53,
-   "voice": "MARIBEL",
+   "voice": "ISOLDE",
    "role": "dialogue",
-   "text": "\"It's worse when it's true.\"",
-   "stress": [
-    "worse"
-   ],
-   "direction": "sitting up, holding her hands hard; taking charge",
+   "text": "\"She said she'd be two days. It's four.\"",
+   "direction": "breathing; afraid",
    "pause_after": 0.25
   },
   {
    "n": 54,
    "voice": "WREN_NARRATOR",
    "role": "narration",
-   "text": "She drew away, and I felt her sit up in the dark, and take my hands in both of hers, her cold ones round my cold ones, and hold them, hard.",
+   "text": "She breathed.",
    "pause_after": 0.25
   },
   {
    "n": 55,
-   "voice": "MARIBEL",
+   "voice": "ISOLDE",
    "role": "dialogue",
-   "text": "\"Wren. Listen. You're to go to Quill. He knows. He's got a ledger for me. I'll write. I shan't use your name, I'll use the grain and the weather. He'll know whose hand.\"",
-   "direction": "sitting up, holding her hands hard; taking charge",
+   "text": "\"I do not like a clerk on that lane. I think she may have waited for it to go.\"",
+   "direction": "breathing; afraid",
    "pause_after": 0.5
   },
   {
    "n": 56,
    "voice": "WREN_YOUNG",
    "role": "dialogue",
-   "text": "\"It won't be safe.\"",
-   "direction": "low",
+   "text": "\"She's careful.\"",
    "pause_after": 0.5
   },
   {
    "n": 57,
-   "voice": "MARIBEL",
+   "voice": "ISOLDE",
    "role": "dialogue",
-   "text": "\"It will be as safe as I can make it.\"",
-   "direction": "firm",
-   "pause_after": 0.5
+   "text": "\"She is a great deal more careful than you.\"",
+   "direction": "a small dry crack in the voice, mended",
+   "pause_after": 0.25
   },
   {
    "n": 58,
-   "voice": "WREN_YOUNG",
-   "role": "dialogue",
-   "text": "\"Mari...\"",
-   "pause_after": 0.5
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "There was a pause, and the dry small thing in her voice cracked, once, and was mended.",
+   "pause_after": 0.25
   },
   {
    "n": 59,
-   "voice": "MARIBEL",
+   "voice": "ISOLDE",
    "role": "dialogue",
-   "text": "\"I've been the good daughter for twenty years,\"",
-   "direction": "quite steady now; her mother's voice; a vow",
-   "pause_after": 0.25
+   "text": "\"She learned it from me.\"",
+   "direction": "a small dry crack in the voice, mended",
+   "pause_after": 0.5
   },
   {
    "n": 60,
    "voice": "WREN_NARRATOR",
    "role": "narration",
-   "text": "said my sister.",
-   "pause_after": 0.25
+   "text": "She went out.",
+   "pause_after": 2.0
   },
   {
    "n": 61,
-   "voice": "MARIBEL",
-   "role": "dialogue",
-   "text": "\"I'm good at it. I know how a household works. I know how to write a letter that says nothing, and to a lender who's afraid of being talked about, and to a priest who'd rather be somewhere else.\"",
-   "direction": "quite steady now; her mother's voice; a vow",
-   "pause_after": 0.25
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "It was gone midnight when I heard the latch.",
+   "pause_after": 0.5
   },
   {
    "n": 62,
    "voice": "WREN_NARRATOR",
    "role": "narration",
-   "text": "Her voice was quite steady now, in the dark, and it frightened me, because it was my mother's voice, the one she used at the Examiner's elbow with the cake.",
-   "pause_after": 0.25
+   "text": "It was very soft. Somebody with her shoes in her hand and a held breath. A board by the door creaked, and was still. I didn't turn my head. I'd been lying on my back on top of the coverlet with my boots on and my eyes open for hours, and I knew that tread. I'd have known it in my sleep, in a crowd, in the next life.",
+   "pause_after": 0.5
   },
   {
    "n": 63,
-   "voice": "MARIBEL",
-   "role": "dialogue",
-   "text": "\"I'm going to get this house out of debt by spring. And I'm going to marry the miller's son, and Father is going to give me away, and be glad. And whatever happens after that, wherever you are, you are going to come home.\"",
-   "direction": "quite steady now; her mother's voice; a vow",
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "The coverlet lifted. A body slid in beside me in the dark, small and cold, in a nightgown, with her hair down her back. A pair of icy feet found my shins and settled there as if they'd been coming for them for hours.",
    "pause_after": 0.5
   },
   {
    "n": 64,
-   "voice": "WREN_YOUNG",
+   "voice": "MARIBEL",
    "role": "dialogue",
-   "text": "\"I can't.\"",
-   "direction": "barely",
-   "pause_after": 0.5
+   "text": "\"You've got your boots on,\"",
+   "direction": "in the dark; the old ritual",
+   "pause_after": 0.25
   },
   {
    "n": 65,
-   "voice": "MARIBEL",
-   "role": "dialogue",
-   "text": "\"I didn't say you could.\"",
-   "direction": "letting go; firm, almost a smile",
-   "pause_after": 0.25
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "said Maribel.",
+   "pause_after": 0.5
   },
   {
    "n": 66,
-   "voice": "WREN_NARRATOR",
-   "role": "narration",
-   "text": "She let go of my hands.",
-   "pause_after": 0.25
+   "voice": "WREN_YOUNG",
+   "role": "dialogue",
+   "text": "\"Yes.\"",
+   "pause_after": 0.5
   },
   {
    "n": 67,
    "voice": "MARIBEL",
    "role": "dialogue",
-   "text": "\"I said you were going to.\"",
-   "direction": "letting go; firm, almost a smile",
+   "text": "\"You'll ruin the sheet.\"",
+   "direction": "wry",
    "pause_after": 0.5
   },
   {
    "n": 68,
-   "voice": "WREN_NARRATOR",
-   "role": "narration",
-   "text": "She lay down. She put her cold feet back on my shins, firmly, as if checking that I was still there.",
+   "voice": "WREN_YOUNG",
+   "role": "dialogue",
+   "text": "\"They'll not be coming back to count it.\"",
+   "direction": "dry",
    "pause_after": 0.5
   },
   {
    "n": 69,
-   "voice": "MARIBEL",
-   "role": "dialogue",
-   "text": "\"You're the cleverest person in this whole house,\"",
-   "direction": "to the dark; the old line, meant",
-   "pause_after": 0.25
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "She said nothing. She lay on her side with her cold feet on my legs and her forehead against my shoulder, and I felt her shake. It was not weeping. It was long slow shudders, like a horse that has been run too far, and she held on to the sleeve of my gown with both hands.",
+   "pause_after": 0.5
   },
   {
    "n": 70,
-   "voice": "WREN_NARRATOR",
-   "role": "narration",
-   "text": "she said, to the dark.",
+   "voice": "MARIBEL",
+   "role": "dialogue",
+   "text": "\"I'm sorry I'm late,\"",
+   "direction": "into Wren's arm; shaking",
    "pause_after": 0.25
   },
   {
    "n": 71,
-   "voice": "MARIBEL",
-   "role": "dialogue",
-   "text": "\"You are.\"",
-   "stress": [
-    "are."
-   ],
-   "direction": "to the dark; the old line, meant",
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "she said, into my arm.",
    "pause_after": 0.5
   },
   {
    "n": 72,
-   "voice": "WREN_NARRATOR",
-   "role": "narration",
-   "text": "I know, I'd said, when I was six. I opened my mouth to say it.",
-   "stress": [
-    "I know,"
-   ],
+   "voice": "WREN_YOUNG",
+   "role": "dialogue",
+   "text": "\"You're not late. You're here.\"",
+   "direction": "quiet",
    "pause_after": 0.5
   },
   {
    "n": 73,
-   "voice": "WREN_YOUNG",
+   "voice": "MARIBEL",
    "role": "dialogue",
-   "text": "\"No,\"",
-   "direction": "quiet",
+   "text": "\"There was a clerk.\"",
+   "direction": "whispering; the story of the clerk; tired and proud",
    "pause_after": 0.25
   },
   {
    "n": 74,
    "voice": "WREN_NARRATOR",
    "role": "narration",
-   "text": "I said.",
-   "pause_after": 0.5
+   "text": "She drew breath.",
+   "pause_after": 0.25
   },
   {
    "n": 75,
    "voice": "MARIBEL",
    "role": "dialogue",
-   "text": "\"What?\"",
-   "direction": "startled",
-   "pause_after": 0.5
+   "text": "\"He was at the chapel on the Dawnday, and the next day at the inn, and the third day at the bridge. He was not doing anything. He was only sitting. I sat in Marta's kitchen for two days with a basket and my hands in my lap and he was at the end of the lane, writing things down, and I thought, I can't. I can't take her. And on the third he left.\"",
+   "direction": "whispering; the story of the clerk; tired and proud",
+   "pause_after": 0.25
   },
   {
    "n": 76,
-   "voice": "WREN_YOUNG",
-   "role": "dialogue",
-   "text": "\"I'm not.\"",
-   "direction": "her voice breaking, not trying to hold it; tired to the bone",
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "She was whispering.",
    "pause_after": 0.25
   },
   {
    "n": 77,
-   "voice": "WREN_NARRATOR",
-   "role": "narration",
-   "text": "I heard my voice break, and I didn't try to hold it.",
-   "pause_after": 0.25
+   "voice": "MARIBEL",
+   "role": "dialogue",
+   "text": "\"I took her out by the hill road on the fourth morning. In my own cloak. I had her in front of me on the groom's saddle with the hood up. She said nothing the whole way. She had the heron.\"",
+   "direction": "whispering; the story of the clerk; tired and proud",
+   "pause_after": 0.5
   },
   {
    "n": 78,
    "voice": "WREN_YOUNG",
    "role": "dialogue",
-   "text": "\"I'm not, Mari. I've never been. I've been wrong about every single thing since the day I was born. I thought I knew how it went. I thought I'd the whole of it in my hand.\"",
-   "direction": "her voice breaking, not trying to hold it; tired to the bone",
-   "pause_after": 0.25
+   "text": "\"Mari.\"",
+   "direction": "quiet",
+   "pause_after": 0.5
   },
   {
    "n": 79,
-   "voice": "WREN_NARRATOR",
-   "role": "narration",
-   "text": "I put my face in her hair.",
+   "voice": "MARIBEL",
+   "role": "dialogue",
+   "text": "\"There was a man at the old bridge. A man in a boy's cap. It was a boy. He was twelve. He'd been sleeping under the bridge for two nights, he said, because Wren had told him to wait there every dawn. He'd got a girl in front of him, a little grey one, with pale eyes, who wouldn't talk.\"",
+   "direction": "her voice shaking; then laughing at Rook's rudeness",
    "pause_after": 0.25
   },
   {
    "n": 80,
-   "voice": "WREN_YOUNG",
-   "role": "dialogue",
-   "text": "\"I'm so tired. I'm so tired of being the one who knows.\"",
-   "direction": "her voice breaking, not trying to hold it; tired to the bone",
-   "pause_after": 0.5
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "Her voice shook.",
+   "pause_after": 0.25
   },
   {
    "n": 81,
-   "voice": "WREN_NARRATOR",
-   "role": "narration",
-   "text": "She didn't say anything. She put her arms round me, and held on, and she let me, in the dark, in the old bed, in the room where we had both been little, for as long as I needed.",
+   "voice": "MARIBEL",
+   "role": "dialogue",
+   "text": "\"I didn't ask. I did not ask who she was. I put Rook down off the saddle and he said, I'm Nib. He said you'd said to say. He held out his hand. And Rook looked at me, and then at him, and put the heron in his hand to hold, as if it were something she had decided to trust, and got up on the cob in front of the grey girl, and said, You're late. To him. He was so offended.\"",
+   "stress": [
+    "I'm Nib.",
+    "You're late.",
+    "him."
+   ],
+   "direction": "her voice shaking; then laughing at Rook's rudeness",
    "pause_after": 0.5
   },
   {
    "n": 82,
    "voice": "WREN_NARRATOR",
    "role": "narration",
-   "text": "It was a long time. When I'd done she gave me a bad handkerchief and a worse joke about my nose, and I laughed, and it hurt, and she laughed too.",
+   "text": "I laughed. It came out of me quite without warning, like a cough, and it hurt.",
    "pause_after": 0.5
   },
   {
    "n": 83,
    "voice": "MARIBEL",
    "role": "dialogue",
-   "text": "\"Sleep,\"",
-   "direction": "gently",
+   "text": "\"Marta said it,\"",
+   "direction": "repeating Marta; gruff, then low",
    "pause_after": 0.25
   },
   {
@@ -668,325 +650,1706 @@
    "n": 85,
    "voice": "MARIBEL",
    "role": "dialogue",
-   "text": "\"An hour. I'll wake you.\"",
-   "direction": "gently",
-   "pause_after": 0.5
+   "text": "\"Before I'd got my cloak off. She was at the gate, with a poker, and she said, Take her. I hadn't said anything. She'd packed her bag three days before.\"",
+   "stress": [
+    "Take her."
+   ],
+   "direction": "repeating Marta; gruff, then low",
+   "pause_after": 0.25
   },
   {
    "n": 86,
-   "voice": "WREN_YOUNG",
-   "role": "dialogue",
-   "text": "\"You won't.\"",
-   "direction": "sleepy, knowing",
-   "pause_after": 0.5
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "She drew breath.",
+   "pause_after": 0.25
   },
   {
    "n": 87,
    "voice": "MARIBEL",
    "role": "dialogue",
-   "text": "\"I will.\"",
-   "direction": "gently",
+   "text": "\"She said, She asked if it was soon.\"",
+   "stress": [
+    "She asked if it was soon."
+   ],
+   "direction": "repeating Marta; gruff, then low",
    "pause_after": 0.5
   },
   {
    "n": 88,
    "voice": "WREN_YOUNG",
    "role": "dialogue",
-   "text": "\"Mari.\"",
-   "direction": "half asleep",
+   "text": "\"What did you say?\"",
+   "direction": "quiet",
    "pause_after": 0.5
   },
   {
    "n": 89,
    "voice": "MARIBEL",
    "role": "dialogue",
-   "text": "\"Sleep, Wren.\"",
-   "direction": "very gently",
-   "pause_after": 0.5
+   "text": "\"That it was soon.\"",
+   "direction": "turning her face; guilty",
+   "pause_after": 0.25
   },
   {
    "n": 90,
    "voice": "WREN_NARRATOR",
    "role": "narration",
-   "text": "I slept.",
-   "pause_after": 2.0
+   "text": "She turned her face against my shoulder.",
+   "pause_after": 0.25
   },
   {
    "n": 91,
-   "voice": "WREN_NARRATOR",
-   "role": "narration",
-   "text": "I woke in the grey.",
+   "voice": "MARIBEL",
+   "role": "dialogue",
+   "text": "\"I lied. I'm sorry. It isn't. It's a day, and then another day, and then you're gone.\"",
+   "direction": "turning her face; guilty",
    "pause_after": 0.5
   },
   {
    "n": 92,
-   "voice": "WREN_NARRATOR",
-   "role": "narration",
-   "text": "The bed was empty beside me, and cold. I'd known it would be. I lay there for a moment with my eyes shut, feeling the place where she'd been, the dent in the pillow and the damp patch on my sleeve, and I said it to myself, in my head, in the voice she used for the commissary: you will come home. It wasn't a promise. It was a thing a person said to a horse.",
-   "stress": [
-    "you will come home."
-   ],
-   "pause_after": 0.5
+   "voice": "WREN_YOUNG",
+   "role": "dialogue",
+   "text": "\"It's soon,\"",
+   "direction": "quiet",
+   "pause_after": 0.25
   },
   {
    "n": 93,
    "voice": "WREN_NARRATOR",
    "role": "narration",
-   "text": "I got up.",
-   "pause_after": 0.5
+   "text": "I said.",
+   "pause_after": 0.25
   },
   {
    "n": 94,
-   "voice": "WREN_NARRATOR",
-   "role": "narration",
-   "text": "I washed my face in the cold water in the basin. I put on my boots. I took nothing. At the door of the nursery I stopped and looked back at the room, at the two beds and the crack in the window, and I said,",
-   "pause_after": 0.25
+   "voice": "WREN_YOUNG",
+   "role": "dialogue",
+   "text": "\"It's the soonest I could.\"",
+   "direction": "quiet",
+   "pause_after": 0.5
   },
   {
    "n": 95,
-   "voice": "WREN_YOUNG",
-   "role": "dialogue",
-   "text": "\"Goodbye,\"",
-   "direction": "aloud, quite quietly, to nobody",
-   "pause_after": 0.25
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "She was quiet. She lay in the dark with her cold feet on my shins, and in the quiet, somewhere in the house, a clock struck one.",
+   "pause_after": 2.0
   },
   {
    "n": 96,
-   "voice": "WREN_NARRATOR",
-   "role": "narration",
-   "text": "aloud, quite quietly, to nobody. Then I went down the back stairs in the dark with my hand on the wall.",
-   "pause_after": 0.5
+   "voice": "MARIBEL",
+   "role": "dialogue",
+   "text": "\"I told them it was me,\"",
+   "direction": "quiet",
+   "pause_after": 0.25
   },
   {
    "n": 97,
    "voice": "WREN_NARRATOR",
    "role": "narration",
-   "text": "The house was silent. I passed the kitchen. The fire was banked, and Mags's cup stood on the table, and nobody was there. I passed the library door. It was shut. There was no light under it. I passed the long window of the screens passage, with the lamp still burning in the hall beyond it, and nobody sitting by it.",
+   "text": "said Maribel.",
    "pause_after": 0.5
   },
   {
    "n": 98,
    "voice": "WREN_NARRATOR",
    "role": "narration",
-   "text": "I came out into the yard by the scullery door, and the air hit me like a wall of water.",
+   "text": "I had been waiting for it, and it still was not what I'd expected.",
    "pause_after": 0.5
   },
   {
    "n": 99,
-   "voice": "WREN_NARRATOR",
-   "role": "narration",
-   "text": "It was cold, with the first frost of the autumn lying silver on the cobbles and a thin mist over the lime trees. The sky was the colour of a pearl. The yard was quite empty. I stopped at the foot of the steps and looked at it, and the hair stirred on the back of my neck.",
-   "pause_after": 0.5
+   "voice": "MARIBEL",
+   "role": "dialogue",
+   "text": "\"In the hall,\"",
+   "direction": "the speech she had ready; cracking at the last line",
+   "pause_after": 0.25
   },
   {
    "n": 100,
    "voice": "WREN_NARRATOR",
    "role": "narration",
-   "text": "There should be someone.",
-   "pause_after": 0.5
+   "text": "she said.",
+   "pause_after": 0.25
   },
   {
    "n": 101,
-   "voice": "WREN_NARRATOR",
-   "role": "narration",
-   "text": "There was always someone. Since the Ashfall there'd been two of Petch's men at the yard gate at night, with a lantern and a spear, to keep off the looters from the burned country. They'd stood there every night for two years. They weren't there. The lantern hung on its hook, and the spears were in the rack, and the gate stood wide.",
-   "pause_after": 0.5
+   "voice": "MARIBEL",
+   "role": "dialogue",
+   "text": "\"When I thought they'd come. I'd got it ready. I was going to say it was my idea. I had a whole speech. Father, you're a coward and a fool. Mother, you let him. And to you.\"",
+   "stress": [
+    "it was my idea.",
+    "Father, you're a coward and a fool.",
+    "Mother, you let him."
+   ],
+   "direction": "the speech she had ready; cracking at the last line",
+   "pause_after": 0.25
   },
   {
    "n": 102,
    "voice": "WREN_NARRATOR",
    "role": "narration",
-   "text": "I walked across the yard slowly, on the frosted stones, and nobody called out.",
-   "pause_after": 0.5
+   "text": "Her voice cracked.",
+   "pause_after": 0.25
   },
   {
    "n": 103,
-   "voice": "WREN_NARRATOR",
-   "role": "narration",
-   "text": "The stable door was open.",
+   "voice": "MARIBEL",
+   "role": "dialogue",
+   "text": "\"Wren, you silly, brave, selfish idiot. And I went down to his door last night with my hand up to knock. I'd put it together, what you meant by being taken, and where you'd go on the road. I stood there until my arm shook, and I didn't knock.\"",
+   "stress": [
+    "Wren, you silly, brave, selfish idiot."
+   ],
+   "direction": "the speech she had ready; cracking at the last line",
    "pause_after": 0.5
   },
   {
    "n": 104,
-   "voice": "WREN_NARRATOR",
-   "role": "narration",
-   "text": "It stood a foot ajar on the dark, and the smell came out of it, hay and horse and old leather, and a sound, the slow patient stamp of a hoof. I went in. It was black. And then it wasn't, because I was seeing as I always saw in the dark, and I stood in the aisle of my father's stable with my hand on the post and looked.",
+   "voice": "WREN_YOUNG",
+   "role": "dialogue",
+   "text": "\"It's all right.\"",
+   "direction": "quiet",
    "pause_after": 0.5
   },
   {
    "n": 105,
-   "voice": "WREN_NARRATOR",
-   "role": "narration",
-   "text": "The grey stood in the end stall, saddled. He had his bridle on and the girth done up and his nose over the half-door, watching me with one calm eye, and the saddle on him was the plain brown one from the harness-room that I'd ridden to Brindle and back. A saddlebag hung from the cantle. It had bread in it, and a wedge of cheese, and a purse that clinked, and a brown riding cloak was rolled and tied behind the cantle.",
-   "pause_after": 0.5
+   "voice": "MARIBEL",
+   "role": "dialogue",
+   "text": "\"It isn't. I'm only saying that I'd got it ready. And now it's the night and I've not said any of it.\"",
+   "direction": "on her back; a small cold hand; steady",
+   "pause_after": 0.25
   },
   {
    "n": 106,
    "voice": "WREN_NARRATOR",
    "role": "narration",
-   "text": "And across the pommel, in its scabbard, lay my sword.",
-   "pause_after": 0.5
+   "text": "She turned over. She lay on her back, with her eyes on the beams, and her small cold hand found mine on the coverlet.",
+   "pause_after": 0.25
   },
   {
    "n": 107,
-   "voice": "WREN_NARRATOR",
-   "role": "narration",
-   "text": "I stood very still.",
+   "voice": "MARIBEL",
+   "role": "dialogue",
+   "text": "\"I'll tell you what's the matter. I've got something worse.\"",
+   "direction": "on her back; a small cold hand; steady",
    "pause_after": 0.5
   },
   {
    "n": 108,
-   "voice": "WREN_NARRATOR",
-   "role": "narration",
-   "text": "She'd done it. She'd gone up the loft in the dark, past Hob, behind the second beam, in her nightgown, with her hair down; and carried it down the ladder in her arms like a child; and found the saddle, and the bridle, and the girth, and done them up. She had never saddled a horse in her life. There was a bit of hay stuck in the buckle where she'd missed the hole.",
+   "voice": "WREN_YOUNG",
+   "role": "dialogue",
+   "text": "\"Tell me.\"",
+   "direction": "low",
    "pause_after": 0.5
   },
   {
    "n": 109,
-   "voice": "WREN_NARRATOR",
-   "role": "narration",
-   "text": "I put my hand on the sword. I felt the hilt, the plain worn grip, the dent where my sister's hammer had landed, and I felt, round the guard, wound three times and tied in a small tight flat knot, a ribbon.",
-   "pause_after": 0.5
+   "voice": "MARIBEL",
+   "role": "dialogue",
+   "text": "\"I knew.\"",
+   "direction": "to the roof; the first night, the bad dream",
+   "pause_after": 0.25
   },
   {
    "n": 110,
    "voice": "WREN_NARRATOR",
    "role": "narration",
-   "text": "It was black. It was silk. It was a plain black braiding ribbon about a finger wide, soft with long use, and it had been tied by someone who knew exactly how a ribbon should be tied. I held the end of it between my finger and thumb.",
-   "pause_after": 0.5
+   "text": "She said it to the roof.",
+   "pause_after": 0.25
   },
   {
    "n": 111,
-   "voice": "WREN_NARRATOR",
-   "role": "narration",
-   "text": "Maribel, I thought. Mari, you ridiculous...",
+   "voice": "MARIBEL",
+   "role": "dialogue",
+   "text": "\"Not what. I didn't know what. But I knew, Wren. I've known since you were eight. Since before. The first night, in this room, with the window open and the cold coming in. You'd had a bad dream and you were four, and I said you had a bad dream and you looked at me. You looked at me, and you said, yes. In a very level voice. It was not a baby's voice.\"",
    "stress": [
-    "Maribel,",
-    "Mari, you ridiculous..."
+    "what.",
+    "you had a bad dream",
+    "yes."
    ],
-   "pause_after": 0.5
+   "direction": "to the roof; the first night, the bad dream",
+   "pause_after": 0.25
   },
   {
    "n": 112,
    "voice": "WREN_NARRATOR",
    "role": "narration",
-   "text": "I knew whose ribbon it was.",
-   "pause_after": 0.5
+   "text": "She swallowed.",
+   "pause_after": 0.25
   },
   {
    "n": 113,
-   "voice": "WREN_NARRATOR",
-   "role": "narration",
-   "text": "I knew, for a second, standing there in the dark with my hand on it, in a way that I didn't know I knew. It was the ribbon that had braided my hair every morning of my childhood. It was the one my mother had held in her hand in the glass, on the day I came back from the ash, and put away in her pocket, and brushed my hair instead. Maribel would have taken it off my mother's dressing-table in the dark, and brought it down to the stable, and said nothing.",
+   "voice": "MARIBEL",
+   "role": "dialogue",
+   "text": "\"I put my hand on you and you were cold as a stone, with the window open behind you and your face wet. And I thought, I do not want to know.\"",
+   "stress": [
+    "I do not want to know."
+   ],
+   "direction": "to the roof; the first night, the bad dream",
    "pause_after": 0.5
   },
   {
    "n": 114,
-   "voice": "WREN_NARRATOR",
-   "role": "narration",
-   "text": "Maribel, I thought. She got Mother's ribbon.",
-   "stress": [
-    "Maribel,",
-    "She got Mother's ribbon."
-   ],
+   "voice": "WREN_YOUNG",
+   "role": "dialogue",
+   "text": "\"Mari.\"",
+   "direction": "low",
    "pause_after": 0.5
   },
   {
    "n": 115,
-   "voice": "WREN_NARRATOR",
-   "role": "narration",
-   "text": "I told myself that. I told it to myself firmly, with great finality, in the dark of the stable, with my face against the grey's warm neck, and I believed it, because it was the only version I could bear. My sister had taken my mother's ribbon, out of her room, as a joke, as a charm, as an apology, and tied it to my sword. It would keep. It would be the only thing I'd have of this house.",
-   "pause_after": 0.5
+   "voice": "MARIBEL",
+   "role": "dialogue",
+   "text": "\"And I didn't.\"",
+   "direction": "the hand tightening; the confession",
+   "pause_after": 0.25
   },
   {
    "n": 116,
    "voice": "WREN_NARRATOR",
    "role": "narration",
-   "text": "She'd done it all herself. It was the first thing in my life that she had ever done without telling me, and she'd done it perfectly.",
-   "pause_after": 0.5
+   "text": "The small hand tightened.",
+   "pause_after": 0.25
   },
   {
    "n": 117,
-   "voice": "WREN_NARRATOR",
-   "role": "narration",
-   "text": "I tied the ribbon again, tighter. I took the grey's reins.",
-   "pause_after": 2.0
+   "voice": "MARIBEL",
+   "role": "dialogue",
+   "text": "\"I decided not to. I decided it every year. Every time you came home with a bruise, with your leg sewn, with your hair off. I said to myself, she is my sister, and I'll not ask. I said it was because I was afraid of what you were.\"",
+   "stress": [
+    "she is my sister, and I'll not ask."
+   ],
+   "direction": "the hand tightening; the confession",
+   "pause_after": 0.25
   },
   {
    "n": 118,
    "voice": "WREN_NARRATOR",
    "role": "narration",
-   "text": "I led him out into the yard.",
-   "pause_after": 0.5
+   "text": "She stopped.",
+   "pause_after": 0.25
   },
   {
    "n": 119,
-   "voice": "WREN_NARRATOR",
-   "role": "narration",
-   "text": "It was getting light. The mist was thinning over the limes, and the frost on the cobbles had begun to turn pink. The house stood up out of it, grey and silent, with its slate roof and its ladder still leaning on the end wall where somebody had never come back to mend the leads. Every window was dark.",
+   "voice": "MARIBEL",
+   "role": "dialogue",
+   "text": "\"It was never that.\"",
+   "direction": "the hand tightening; the confession",
    "pause_after": 0.5
   },
   {
    "n": 120,
-   "voice": "WREN_NARRATOR",
-   "role": "narration",
-   "text": "I mounted. I sat there a moment, on my own horse, in the yard of the house I'd been born in, with a sword on my saddle and a purse in the bag. I was Wren Ashgrove. I had been struck from the Roll. I had nothing at all, and nobody to answer to, and no permission to ask.",
+   "voice": "WREN_YOUNG",
+   "role": "dialogue",
+   "text": "\"What was it?\"",
+   "direction": "low",
    "pause_after": 0.5
   },
   {
    "n": 121,
-   "voice": "WREN_NARRATOR",
-   "role": "narration",
-   "text": "I looked up at the windows.",
-   "pause_after": 0.5
+   "voice": "MARIBEL",
+   "role": "dialogue",
+   "text": "\"I was afraid of what I'd have to do if I knew.\"",
+   "direction": "crying quite quietly",
+   "pause_after": 0.25
   },
   {
    "n": 122,
    "voice": "WREN_NARRATOR",
    "role": "narration",
-   "text": "On the first floor at the end of the passage, in my mother's room, the curtain had moved.",
-   "pause_after": 0.5
+   "text": "She was crying now, quietly, with her face to the ceiling.",
+   "pause_after": 0.25
   },
   {
    "n": 123,
-   "voice": "WREN_NARRATOR",
-   "role": "narration",
-   "text": "It was the smallest thing. A hand's breadth. The edge of the heavy green velvet lifted, just a little, and I saw, in the gap, in the dim grey light, a pale shape. A face. A hand holding the cloth. I couldn't see her features. She stood quite still. She stood at the window the way she'd stood all that night at the nursery window the night I came home with my hair hacked off, in her good green gown, without moving.",
+   "voice": "MARIBEL",
+   "role": "dialogue",
+   "text": "\"I'd have had to stop you. I'd have had to try. And I couldn't have. And then I'd have known that I couldn't.\"",
+   "direction": "crying quite quietly",
    "pause_after": 0.5
   },
   {
    "n": 124,
    "voice": "WREN_NARRATOR",
    "role": "narration",
-   "text": "I lifted my hand.",
+   "text": "I turned on my side. I looked at her, in the dark, with the candle guttering on the sill, and the wet running down her temples into her hair.",
    "pause_after": 0.5
   },
   {
    "n": 125,
-   "voice": "WREN_NARRATOR",
-   "role": "narration",
-   "text": "I didn't wave. It wasn't a wave. I held it up, flat, with the fingers together, the way a soldier salutes over a grave.",
-   "pause_after": 0.5
+   "voice": "WREN_YOUNG",
+   "role": "dialogue",
+   "text": "\"I'll tell you,\"",
+   "direction": "quiet",
+   "pause_after": 0.25
   },
   {
    "n": 126,
    "voice": "WREN_NARRATOR",
    "role": "narration",
-   "text": "The curtain fell.",
+   "text": "I said.",
    "pause_after": 0.5
   },
   {
    "n": 127,
-   "voice": "WREN_NARRATOR",
-   "role": "narration",
-   "text": "I turned the grey, and rode out through the open gate, down the drive between the stumps of the limes, past the new oak posts with the saw-marks on them and out into the road. Nobody stopped me. Nobody called. The frost cracked under the hooves in the silence, and I didn't look back. I knew what I'd see if I did. I'd see the house, and the lime trees, and the lighted window.",
+   "voice": "MARIBEL",
+   "role": "dialogue",
+   "text": "\"No.\"",
+   "direction": "quick",
    "pause_after": 0.5
   },
   {
    "n": 128,
+   "voice": "WREN_YOUNG",
+   "role": "dialogue",
+   "text": "\"Mari.\"",
+   "pause_after": 0.5
+  },
+  {
+   "n": 129,
+   "voice": "MARIBEL",
+   "role": "dialogue",
+   "text": "\"I'm not asking. I've never asked. You're only saying it because you're going.\"",
+   "direction": "quick, frightened",
+   "pause_after": 0.5
+  },
+  {
+   "n": 130,
+   "voice": "WREN_YOUNG",
+   "role": "dialogue",
+   "text": "\"I am saying it because I'm going,\"",
+   "direction": "quiet, holding her hand",
+   "pause_after": 0.25
+  },
+  {
+   "n": 131,
    "voice": "WREN_NARRATOR",
    "role": "narration",
-   "text": "I rode east.",
+   "text": "I said.",
+   "pause_after": 0.25
+  },
+  {
+   "n": 132,
+   "voice": "WREN_YOUNG",
+   "role": "dialogue",
+   "text": "\"That's the reason. It's the only reason I could have had.\"",
+   "direction": "quiet, holding her hand",
+   "pause_after": 0.25
+  },
+  {
+   "n": 133,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I held her hand.",
+   "pause_after": 0.25
+  },
+  {
+   "n": 134,
+   "voice": "WREN_YOUNG",
+   "role": "dialogue",
+   "text": "\"I'd sooner you knew it from me.\"",
+   "direction": "quiet, holding her hand",
+   "pause_after": 0.5
+  },
+  {
+   "n": 135,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "She turned her head.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 136,
+   "voice": "WREN_YOUNG",
+   "role": "dialogue",
+   "text": "\"I've got something in me,\"",
+   "direction": "very quiet",
+   "pause_after": 0.25
+  },
+  {
+   "n": 137,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I said.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 138,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I had thought about how to say it for a hundred miles. I had run every version through my head: the plain one, the kind one, the lie. And none of them were any use, because I'd been a soldier too long to think that words did anything but get in the way.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 139,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "So I let go of her hand, and held mine up between us in the dark, with the fingers spread, and opened the door a hair.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 140,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "It wasn't much. It was less than I'd let go of in a stable at night, with a grey horse watching. A grain of it. It came up from the bottom of my chest like a breath held and let out, and went down my arm, and into my hand, and stopped. And the candle on the sill, ten feet away, which had been guttering in a thread of draught, stood up straight. It stopped leaning. It bent, slowly, with a small soft sound, toward my palm, the way a plant bends to a window.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 141,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "The room got warm. I felt it go over my face: a dry soft heat, like a hearth that has been lit. On the glass, in the corner of the sill, a rime of old frost went to water and ran. And the thing in my eyes, which I could not see and had never been shown, I felt come up behind them as a lamp comes up behind a shade.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 142,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "Maribel stopped breathing.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 143,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "She was lying quite flat in the bed with her eyes open. She looked at my hand. She looked at the candle, and at my face, and I knew what she saw there, because I'd seen it once reflected in the water of a pool: gold, steady, with no pupil in it, in the dark.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 144,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I shut it.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 145,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "The candle sagged. The room was cold. I lay there with my hand open on the coverlet between us, and my heart going like a drum, and my sister's face, in the faint light, white.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 146,
+   "voice": "WREN_YOUNG",
+   "role": "dialogue",
+   "text": "\"There,\"",
+   "direction": "quiet, a held breath",
+   "pause_after": 0.25
+  },
+  {
+   "n": 147,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I said.",
+   "pause_after": 0.25
+  },
+  {
+   "n": 148,
+   "voice": "WREN_YOUNG",
+   "role": "dialogue",
+   "text": "\"That's all of it. Or the part that I can show.\"",
+   "direction": "quiet, a held breath",
+   "pause_after": 0.5
+  },
+  {
+   "n": 149,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "She didn't answer. She lay and looked at me. I saw her lips move.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 150,
+   "voice": "MARIBEL",
+   "role": "dialogue",
+   "text": "\"You're warm,\"",
+   "direction": "a whisper",
+   "pause_after": 0.25
+  },
+  {
+   "n": 151,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "said Maribel.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 152,
+   "voice": "WREN_YOUNG",
+   "role": "dialogue",
+   "text": "\"Yes.\"",
+   "pause_after": 0.5
+  },
+  {
+   "n": 153,
+   "voice": "MARIBEL",
+   "role": "dialogue",
+   "text": "\"You've been warm since you were eight. I thought it was...\"",
+   "direction": "stopping",
+   "pause_after": 0.25
+  },
+  {
+   "n": 154,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "She stopped.",
+   "pause_after": 0.25
+  },
+  {
+   "n": 155,
+   "voice": "MARIBEL",
+   "role": "dialogue",
+   "text": "\"It was never the fever.\"",
+   "direction": "stopping",
+   "pause_after": 0.5
+  },
+  {
+   "n": 156,
+   "voice": "WREN_YOUNG",
+   "role": "dialogue",
+   "text": "\"It was never the fever.\"",
+   "pause_after": 0.5
+  },
+  {
+   "n": 157,
+   "voice": "MARIBEL",
+   "role": "dialogue",
+   "text": "\"What is it?\"",
+   "stress": [
+    "is"
+   ],
+   "direction": "small",
+   "pause_after": 0.5
+  },
+  {
+   "n": 158,
+   "voice": "WREN_YOUNG",
+   "role": "dialogue",
+   "text": "\"It's a thing I was born with.\"",
+   "direction": "even, plain, honest",
+   "pause_after": 0.25
+  },
+  {
+   "n": 159,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I kept my voice even.",
+   "pause_after": 0.25
+  },
+  {
+   "n": 160,
+   "voice": "WREN_YOUNG",
+   "role": "dialogue",
+   "text": "\"I don't know all of it. I know some. It is something that isn't only human, Mari. Something that came into me, before I was born, that I didn't choose. And I've chosen a bit more of it since, which I'd rather not tell you about.\"",
+   "direction": "even, plain, honest",
+   "pause_after": 0.25
+  },
+  {
+   "n": 161,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I breathed.",
+   "pause_after": 0.25
+  },
+  {
+   "n": 162,
+   "voice": "WREN_YOUNG",
+   "role": "dialogue",
+   "text": "\"The Church wants it. I don't know why. I don't know what they want it for. They've been looking for it a long time, I think, and they think I have it. They're right.\"",
+   "direction": "even, plain, honest",
+   "pause_after": 0.5
+  },
+  {
+   "n": 163,
+   "voice": "MARIBEL",
+   "role": "dialogue",
+   "text": "\"The stone,\"",
+   "direction": "stunned",
+   "pause_after": 0.25
+  },
+  {
+   "n": 164,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "said Maribel.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 165,
+   "voice": "WREN_YOUNG",
+   "role": "dialogue",
+   "text": "\"The stone can't hear it.\"",
+   "pause_after": 0.5
+  },
+  {
+   "n": 166,
+   "voice": "MARIBEL",
+   "role": "dialogue",
+   "text": "\"I told you it was stupid.\"",
+   "direction": "a horrible little laugh",
+   "pause_after": 0.25
+  },
+  {
+   "n": 167,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "She laughed. It was a horrible little sound, wet and high.",
+   "pause_after": 0.25
+  },
+  {
+   "n": 168,
+   "voice": "MARIBEL",
+   "role": "dialogue",
+   "text": "\"I said so, at the Kindling. In front of everybody. I said, I don't care what the stupid stone says.\"",
+   "stress": [
+    "I don't care what the stupid stone says."
+   ],
+   "direction": "a horrible little laugh",
+   "pause_after": 0.5
+  },
+  {
+   "n": 169,
+   "voice": "WREN_YOUNG",
+   "role": "dialogue",
+   "text": "\"I remember.\"",
+   "pause_after": 0.5
+  },
+  {
+   "n": 170,
+   "voice": "MARIBEL",
+   "role": "dialogue",
+   "text": "\"I was right.\"",
+   "stress": [
+    "right."
+   ],
+   "direction": "fierce",
+   "pause_after": 0.5
+  },
+  {
+   "n": 171,
+   "voice": "WREN_YOUNG",
+   "role": "dialogue",
+   "text": "\"You were right.\"",
+   "pause_after": 0.5
+  },
+  {
+   "n": 172,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "She turned over. She lay on her side again, facing me, with her cold feet drawn up and her hands between her knees, and for a long time she didn't say anything. I watched her. I'd not have known what to do if she'd screamed, or drawn back, or put her hands over her eyes, as the Lances' men would. She was shaking. She was looking at me as a woman looks at a house she has lived in all her life and found a room in it.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 173,
+   "voice": "MARIBEL",
+   "role": "dialogue",
+   "text": "\"Does it hurt?\"",
+   "direction": "small",
+   "pause_after": 0.25
+  },
+  {
+   "n": 174,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "said my sister.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 175,
+   "voice": "WREN_YOUNG",
+   "role": "dialogue",
+   "text": "\"Sometimes.\"",
+   "pause_after": 0.5
+  },
+  {
+   "n": 176,
+   "voice": "MARIBEL",
+   "role": "dialogue",
+   "text": "\"Did you do it with that?\"",
+   "direction": "swallowing",
+   "pause_after": 0.25
+  },
+  {
+   "n": 177,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "She swallowed.",
+   "pause_after": 0.25
+  },
+  {
+   "n": 178,
+   "voice": "MARIBEL",
+   "role": "dialogue",
+   "text": "\"Voss. Did you...\"",
+   "direction": "swallowing",
+   "pause_after": 0.5
+  },
+  {
+   "n": 179,
+   "voice": "WREN_YOUNG",
+   "role": "dialogue",
+   "text": "\"No. With a knife.\"",
+   "direction": "plain",
+   "pause_after": 0.5
+  },
+  {
+   "n": 180,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I saw her take it. She took it in at the eyes, and let it go through her, and I saw a thing come into her face that I had not expected, which was relief, and a great, appalled, helpless, sisterly horror, all at once.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 181,
+   "voice": "MARIBEL",
+   "role": "dialogue",
+   "text": "\"You stabbed him.\"",
+   "stress": [
+    "stabbed"
+   ],
+   "direction": "aghast",
+   "pause_after": 0.5
+  },
+  {
+   "n": 182,
+   "voice": "WREN_YOUNG",
+   "role": "dialogue",
+   "text": "\"In the throat.\"",
+   "direction": "plain",
+   "pause_after": 0.5
+  },
+  {
+   "n": 183,
+   "voice": "MARIBEL",
+   "role": "dialogue",
+   "text": "\"With what?\"",
+   "stress": [
+    "what?"
+   ],
+   "pause_after": 0.5
+  },
+  {
+   "n": 184,
+   "voice": "WREN_YOUNG",
+   "role": "dialogue",
+   "text": "\"Hob's. In my boot.\"",
+   "pause_after": 0.5
+  },
+  {
+   "n": 185,
+   "voice": "MARIBEL",
+   "role": "dialogue",
+   "text": "\"Oh, Wren.\"",
+   "stress": [
+    "Wren."
+   ],
+   "direction": "hands over her mouth; laugh and sob",
+   "pause_after": 0.25
+  },
+  {
+   "n": 186,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "She put both her hands over her mouth. Something that might have been a laugh came out between her fingers, and turned into a sob, and was swallowed.",
+   "pause_after": 0.25
+  },
+  {
+   "n": 187,
+   "voice": "MARIBEL",
+   "role": "dialogue",
+   "text": "\"Oh, you idiot. You idiot. A man with a knife in your boot. In a Church house. With a notary.\"",
+   "stress": [
+    "idiot",
+    "notary."
+   ],
+   "direction": "hands over her mouth; laugh and sob",
+   "pause_after": 0.5
+  },
+  {
+   "n": 188,
+   "voice": "WREN_YOUNG",
+   "role": "dialogue",
+   "text": "\"I know.\"",
+   "pause_after": 0.5
+  },
+  {
+   "n": 189,
+   "voice": "MARIBEL",
+   "role": "dialogue",
+   "text": "\"Why didn't you tell me?\"",
+   "pause_after": 0.5
+  },
+  {
+   "n": 190,
+   "voice": "WREN_YOUNG",
+   "role": "dialogue",
+   "text": "\"If I'd told you,\"",
+   "direction": "her own voice going; honest",
+   "pause_after": 0.25
+  },
+  {
+   "n": 191,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I said,",
+   "pause_after": 0.25
+  },
+  {
+   "n": 192,
+   "voice": "WREN_YOUNG",
+   "role": "dialogue",
+   "text": "\"you'd have had to carry it.\"",
+   "direction": "her own voice going; honest",
+   "pause_after": 0.5
+  },
+  {
+   "n": 193,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "She looked at me.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 194,
+   "voice": "WREN_YOUNG",
+   "role": "dialogue",
+   "text": "\"Every time Father looked at you. Every time Mother looked at me. Every table, every dinner. You'd have had to look at each of them and know. And hold your face.\"",
+   "direction": "her own voice going; honest",
+   "pause_after": 0.25
+  },
+  {
+   "n": 195,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I felt my own voice go, and let it.",
+   "pause_after": 0.25
+  },
+  {
+   "n": 196,
+   "voice": "WREN_YOUNG",
+   "role": "dialogue",
+   "text": "\"It is a very heavy thing to be a person who knows, Mari. I'd have given a great deal not to be. I didn't want you to.\"",
+   "direction": "her own voice going; honest",
+   "pause_after": 0.5
+  },
+  {
+   "n": 197,
+   "voice": "MARIBEL",
+   "role": "dialogue",
+   "text": "\"I carried it anyway,\"",
+   "direction": "quiet",
+   "pause_after": 0.25
+  },
+  {
+   "n": 198,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "said my sister.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 199,
+   "voice": "WREN_YOUNG",
+   "role": "dialogue",
+   "text": "\"I know.\"",
+   "pause_after": 0.5
+  },
+  {
+   "n": 200,
+   "voice": "MARIBEL",
+   "role": "dialogue",
+   "text": "\"I didn't know what it weighed. I only knew that it was heavy. I've been carrying it since you were four.\"",
+   "direction": "wiping her face",
+   "pause_after": 0.25
+  },
+  {
+   "n": 201,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "She took her hands from her mouth.",
+   "pause_after": 0.25
+  },
+  {
+   "n": 202,
+   "voice": "MARIBEL",
+   "role": "dialogue",
+   "text": "\"I should have been asked.\"",
+   "stress": [
+    "asked"
+   ],
+   "direction": "wiping her face",
+   "pause_after": 0.5
+  },
+  {
+   "n": 203,
+   "voice": "WREN_YOUNG",
+   "role": "dialogue",
+   "text": "\"Yes.\"",
+   "pause_after": 0.5
+  },
+  {
+   "n": 204,
+   "voice": "MARIBEL",
+   "role": "dialogue",
+   "text": "\"You ought to have asked me.\"",
+   "direction": "quietly, quick",
+   "pause_after": 0.25
+  },
+  {
+   "n": 205,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "She wiped her face.",
+   "pause_after": 0.25
+  },
+  {
+   "n": 206,
+   "voice": "MARIBEL",
+   "role": "dialogue",
+   "text": "\"I'd have said no. I'd have said, I'll carry anything but not knowing what it is. I think that's what I'd have said.\"",
+   "stress": [
+    "I'll carry anything but not knowing what it is."
+   ],
+   "direction": "quietly, quick",
+   "pause_after": 0.5
+  },
+  {
+   "n": 207,
+   "voice": "WREN_YOUNG",
+   "role": "dialogue",
+   "text": "\"I'm sorry.\"",
+   "pause_after": 0.5
+  },
+  {
+   "n": 208,
+   "voice": "MARIBEL",
+   "role": "dialogue",
+   "text": "\"Don't be kind.\"",
+   "pause_after": 0.5
+  },
+  {
+   "n": 209,
+   "voice": "WREN_YOUNG",
+   "role": "dialogue",
+   "text": "\"I'm not being kind.\"",
+   "pause_after": 0.5
+  },
+  {
+   "n": 210,
+   "voice": "MARIBEL",
+   "role": "dialogue",
+   "text": "\"It's worse when it's true.\"",
+   "direction": "a ragged breath",
+   "pause_after": 0.25
+  },
+  {
+   "n": 211,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "She drew a ragged breath. She lay with her eyes closed. Then she reached out in the dark, across the sheet, and found my cheek with her cold fingers, and the mole on it, and held it there, as she'd held it when we were small.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 212,
+   "voice": "MARIBEL",
+   "role": "dialogue",
+   "text": "\"I'm frightened of you,\"",
+   "direction": "quietly",
+   "pause_after": 0.25
+  },
+  {
+   "n": 213,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "she said.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 214,
+   "voice": "WREN_YOUNG",
+   "role": "dialogue",
+   "text": "\"I know.\"",
+   "pause_after": 0.5
+  },
+  {
+   "n": 215,
+   "voice": "MARIBEL",
+   "role": "dialogue",
+   "text": "\"And I'm not.\"",
+   "direction": "tired, steady, wry",
+   "pause_after": 0.25
+  },
+  {
+   "n": 216,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "She opened her eyes.",
+   "pause_after": 0.25
+  },
+  {
+   "n": 217,
+   "voice": "MARIBEL",
+   "role": "dialogue",
+   "text": "\"I don't think I can be both. I've been both all week. I'm tired.\"",
+   "direction": "tired, steady, wry",
+   "pause_after": 0.25
+  },
+  {
+   "n": 218,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "Her voice shook.",
+   "pause_after": 0.25
+  },
+  {
+   "n": 219,
+   "voice": "MARIBEL",
+   "role": "dialogue",
+   "text": "\"You are the same. You are still the person who has never once taken the last of the bread. Whatever it is, it's still got to ask me whether I'm cold.\"",
+   "direction": "tired, steady, wry",
+   "pause_after": 0.5
+  },
+  {
+   "n": 220,
+   "voice": "WREN_YOUNG",
+   "role": "dialogue",
+   "text": "\"Are you cold?\"",
+   "direction": "gently",
+   "pause_after": 0.5
+  },
+  {
+   "n": 221,
+   "voice": "MARIBEL",
+   "role": "dialogue",
+   "text": "\"Yes.\"",
+   "pause_after": 0.5
+  },
+  {
+   "n": 222,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I pulled the blanket up. I drew her in against my chest, in the dark, with her wet face in my neck, and her feet on my shins, and held her. It was a clumsy thing; she was lying on my arm. We had not done it since we were small.",
+   "pause_after": 2.0
+  },
+  {
+   "n": 223,
+   "voice": "MARIBEL",
+   "role": "dialogue",
+   "text": "\"I'm going to put this right,\"",
+   "direction": "sniffing; fierce and small; steady",
+   "pause_after": 0.25
+  },
+  {
+   "n": 224,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "said Maribel.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 225,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "It was a good while later. The candle had burned down to a stub. She lay in the crook of my arm with her face against my collar-bone and her hair in my mouth, in a voice quite steady and small.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 226,
+   "voice": "MARIBEL",
+   "role": "dialogue",
+   "text": "\"The house. I've been working it out. I know what Father's doing, a little. I've seen the books.\"",
+   "direction": "sniffing; fierce and small; steady",
+   "pause_after": 0.25
+  },
+  {
+   "n": 227,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "She sniffed.",
+   "pause_after": 0.25
+  },
+  {
+   "n": 228,
+   "voice": "MARIBEL",
+   "role": "dialogue",
+   "text": "\"He's doing a sum. And I think it's going to come out the way I think it will. And I think when it does I'm going to be very angry with him.\"",
+   "direction": "sniffing; fierce and small; steady",
+   "pause_after": 0.25
+  },
+  {
+   "n": 229,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "She breathed.",
+   "pause_after": 0.25
+  },
+  {
+   "n": 230,
+   "voice": "MARIBEL",
+   "role": "dialogue",
+   "text": "\"And I shall be wrong. I've thought of that. I'll be wrong, and I'll know I am, and I'll be furious anyway. And then I'll write to Quill.\"",
+   "direction": "sniffing; fierce and small; steady",
+   "pause_after": 0.5
+  },
+  {
+   "n": 231,
+   "voice": "WREN_YOUNG",
+   "role": "dialogue",
+   "text": "\"Mari.\"",
+   "pause_after": 0.5
+  },
+  {
+   "n": 232,
+   "voice": "MARIBEL",
+   "role": "dialogue",
+   "text": "\"I shan't use your name. I'll use the grain, and the weather. He'll know whose hand.\"",
+   "direction": "pleased with herself",
+   "pause_after": 0.25
+  },
+  {
+   "n": 233,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "She stopped.",
+   "pause_after": 0.25
+  },
+  {
+   "n": 234,
+   "voice": "MARIBEL",
+   "role": "dialogue",
+   "text": "\"I've the letters worked out. I've a code. It's the price of oats in Wendle, and whether it rains. I think it's rather good.\"",
+   "direction": "pleased with herself",
+   "pause_after": 0.5
+  },
+  {
+   "n": 235,
+   "voice": "WREN_YOUNG",
+   "role": "dialogue",
+   "text": "\"It's very good.\"",
+   "pause_after": 0.5
+  },
+  {
+   "n": 236,
+   "voice": "MARIBEL",
+   "role": "dialogue",
+   "text": "\"I know it's good.\"",
+   "direction": "resolved",
+   "pause_after": 0.25
+  },
+  {
+   "n": 237,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "She was silent.",
+   "pause_after": 0.25
+  },
+  {
+   "n": 238,
+   "voice": "MARIBEL",
+   "role": "dialogue",
+   "text": "\"I'm going to get this house out of debt by spring. And I'm going to marry Tomas, who will be quite insufferable about it, and Father will give me away, and be glad. And whatever happens, wherever you are, you are going to come home.\"",
+   "direction": "resolved",
+   "pause_after": 0.5
+  },
+  {
+   "n": 239,
+   "voice": "WREN_YOUNG",
+   "role": "dialogue",
+   "text": "\"I can't.\"",
+   "pause_after": 0.5
+  },
+  {
+   "n": 240,
+   "voice": "MARIBEL",
+   "role": "dialogue",
+   "text": "\"I didn't say you could. I said you were going to.\"",
+   "direction": "drawing back",
+   "pause_after": 0.25
+  },
+  {
+   "n": 241,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "She drew back. I felt her look at me in the dark.",
+   "pause_after": 0.25
+  },
+  {
+   "n": 242,
+   "voice": "MARIBEL",
+   "role": "dialogue",
+   "text": "\"I've been thinking, too, about what I'd like to say to Mother.\"",
+   "direction": "drawing back",
+   "pause_after": 0.5
+  },
+  {
+   "n": 243,
+   "voice": "WREN_YOUNG",
+   "role": "dialogue",
+   "text": "\"What?\"",
+   "pause_after": 0.5
+  },
+  {
+   "n": 244,
+   "voice": "MARIBEL",
+   "role": "dialogue",
+   "text": "\"Why she's not been to see you.\"",
+   "stress": [
+    "Why"
+   ],
+   "direction": "a small hard anger that is mostly fear",
+   "pause_after": 0.25
+  },
+  {
+   "n": 245,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "She said it with a small hard anger that was mostly fear.",
+   "pause_after": 0.25
+  },
+  {
+   "n": 246,
+   "voice": "MARIBEL",
+   "role": "dialogue",
+   "text": "\"She brushed your hair tonight. I saw her go in. She stood at the door for a quarter of an hour first. I've been on that stair half my life.\"",
+   "direction": "a small hard anger that is mostly fear",
+   "pause_after": 0.5
+  },
+  {
+   "n": 247,
+   "voice": "WREN_YOUNG",
+   "role": "dialogue",
+   "text": "\"She brushed it,\"",
+   "direction": "quietly",
+   "pause_after": 0.25
+  },
+  {
+   "n": 248,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I said.",
+   "pause_after": 0.25
+  },
+  {
+   "n": 249,
+   "voice": "WREN_YOUNG",
+   "role": "dialogue",
+   "text": "\"She's never touched it in her life, for me.\"",
+   "direction": "quietly",
+   "pause_after": 0.5
+  },
+  {
+   "n": 250,
+   "voice": "MARIBEL",
+   "role": "dialogue",
+   "text": "\"She has.\"",
+   "direction": "sitting up; jealous for three years, then not",
+   "pause_after": 0.25
+  },
+  {
+   "n": 251,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "Maribel sat up.",
+   "pause_after": 0.25
+  },
+  {
+   "n": 252,
+   "voice": "MARIBEL",
+   "role": "dialogue",
+   "text": "\"She did your braid every morning until it was cut. She did it before the glass. She did it as if she were afraid you would break.\"",
+   "direction": "sitting up; jealous for three years, then not",
+   "pause_after": 0.25
+  },
+  {
+   "n": 253,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "She made a small sound.",
+   "pause_after": 0.25
+  },
+  {
+   "n": 254,
+   "voice": "MARIBEL",
+   "role": "dialogue",
+   "text": "\"I used to watch from my bed. She never did mine. I did my own at nine, and I thought she'd taken it away from me. I was jealous for years.\"",
+   "direction": "sitting up; jealous for three years, then not",
+   "pause_after": 0.25
+  },
+  {
+   "n": 255,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "She looked at the window.",
+   "pause_after": 0.25
+  },
+  {
+   "n": 256,
+   "voice": "MARIBEL",
+   "role": "dialogue",
+   "text": "\"I didn't know she was afraid.\"",
+   "direction": "sitting up; jealous for three years, then not",
+   "pause_after": 0.5
+  },
+  {
+   "n": 257,
+   "voice": "WREN_YOUNG",
+   "role": "dialogue",
+   "text": "\"I didn't, either.\"",
+   "pause_after": 0.5
+  },
+  {
+   "n": 258,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "We sat there. The first grey was coming under the curtain. It lay across the floor in a pale line.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 259,
+   "voice": "MARIBEL",
+   "role": "dialogue",
+   "text": "\"You're the cleverest person in this whole house,\"",
+   "direction": "the old charm",
+   "pause_after": 0.25
+  },
+  {
+   "n": 260,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "said my sister, in the dark. It was an old thing. We'd said it to each other, in the way you say a charm, since we were small. I felt my mouth go to say it back.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 261,
+   "voice": "WREN_YOUNG",
+   "role": "dialogue",
+   "text": "\"No,\"",
+   "pause_after": 0.25
+  },
+  {
+   "n": 262,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I said.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 263,
+   "voice": "MARIBEL",
+   "role": "dialogue",
+   "text": "\"What?\"",
+   "pause_after": 0.5
+  },
+  {
+   "n": 264,
+   "voice": "WREN_YOUNG",
+   "role": "dialogue",
+   "text": "\"I'm not.\"",
+   "direction": "cracked; her hand over her face",
+   "pause_after": 0.25
+  },
+  {
+   "n": 265,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "It came out cracked.",
+   "pause_after": 0.25
+  },
+  {
+   "n": 266,
+   "voice": "WREN_YOUNG",
+   "role": "dialogue",
+   "text": "\"I'm not, Mari. I thought I'd the whole of it in my hand. I thought if I held it, nobody else would have to. And I walked into a trap with my eyes open that a man sat and watched me walk into. And Father saw it before I did, and said so, and I said I'd deal with it.\"",
+   "stress": [
+    "deal"
+   ],
+   "direction": "cracked; her hand over her face",
+   "pause_after": 0.25
+  },
+  {
+   "n": 267,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I put my hand over my face.",
+   "pause_after": 0.25
+  },
+  {
+   "n": 268,
+   "voice": "WREN_YOUNG",
+   "role": "dialogue",
+   "text": "\"I'm so tired of being the one who knows.\"",
+   "direction": "cracked; her hand over her face",
+   "pause_after": 0.5
+  },
+  {
+   "n": 269,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "She didn't say anything. She put her arms round me, and held on, and she let me, in the old bed, in the room where we had both been little, for as long as I needed.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 270,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "It was a long time. When I'd done she gave me a bad handkerchief and a worse joke about my nose, and I laughed, and it hurt, and she laughed too.",
+   "pause_after": 2.0
+  },
+  {
+   "n": 271,
+   "voice": "MARIBEL",
+   "role": "dialogue",
+   "text": "\"Where's your sword?\"",
+   "direction": "at the window, nearly light",
+   "pause_after": 0.25
+  },
+  {
+   "n": 272,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "said Maribel.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 273,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "It was nearly light. She'd got out of the bed and stood on the cold boards in her nightgown, with her hair every way, doing up the ribbon of it at the neck, and looking at the window.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 274,
+   "voice": "WREN_YOUNG",
+   "role": "dialogue",
+   "text": "\"In the loft. Behind the second beam.\"",
+   "pause_after": 0.5
+  },
+  {
+   "n": 275,
+   "voice": "MARIBEL",
+   "role": "dialogue",
+   "text": "\"I'll see that it's with Hob.\"",
+   "pause_after": 0.5
+  },
+  {
+   "n": 276,
+   "voice": "WREN_YOUNG",
+   "role": "dialogue",
+   "text": "\"Mari...\"",
+   "pause_after": 0.5
+  },
+  {
+   "n": 277,
+   "voice": "MARIBEL",
+   "role": "dialogue",
+   "text": "\"I'm not asking.\"",
+   "direction": "quietly; holding out her cold hand",
+   "pause_after": 0.25
+  },
+  {
+   "n": 278,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "She said it quietly. She turned from the window and stood looking at me, in the grey, in the bed. She was twenty years old, and my sister, and a person I had never seen before, and she held out her cold hand.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 279,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I took it.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 280,
+   "voice": "MARIBEL",
+   "role": "dialogue",
+   "text": "\"Sleep,\"",
+   "direction": "quietly; holding out her cold hand",
+   "pause_after": 0.25
+  },
+  {
+   "n": 281,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "said Maribel.",
+   "pause_after": 0.25
+  },
+  {
+   "n": 282,
+   "voice": "MARIBEL",
+   "role": "dialogue",
+   "text": "\"An hour. I'll wake you.\"",
+   "direction": "quietly; holding out her cold hand",
+   "pause_after": 0.5
+  },
+  {
+   "n": 283,
+   "voice": "WREN_YOUNG",
+   "role": "dialogue",
+   "text": "\"You won't.\"",
+   "pause_after": 0.5
+  },
+  {
+   "n": 284,
+   "voice": "MARIBEL",
+   "role": "dialogue",
+   "text": "\"I will.\"",
+   "pause_after": 0.5
+  },
+  {
+   "n": 285,
+   "voice": "WREN_YOUNG",
+   "role": "dialogue",
+   "text": "\"Mari.\"",
+   "pause_after": 0.5
+  },
+  {
+   "n": 286,
+   "voice": "MARIBEL",
+   "role": "dialogue",
+   "text": "\"Sleep, Wren.\"",
+   "stress": [
+    "Sleep,"
+   ],
+   "direction": "at the door",
+   "pause_after": 0.5
+  },
+  {
+   "n": 287,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I lay down. I put my head on the pillow, still warm from her, and shut my eyes. I heard her cross to the door in her stockings, and open it a hand's breadth, and stop.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 288,
+   "voice": "MARIBEL",
+   "role": "dialogue",
+   "text": "\"Wren.\"",
+   "direction": "at the door",
+   "pause_after": 0.5
+  },
+  {
+   "n": 289,
+   "voice": "WREN_YOUNG",
+   "role": "dialogue",
+   "text": "\"Yes.\"",
+   "direction": "half asleep",
+   "pause_after": 0.5
+  },
+  {
+   "n": 290,
+   "voice": "MARIBEL",
+   "role": "dialogue",
+   "text": "\"I'm glad you're warm.\"",
+   "direction": "the last thing",
+   "pause_after": 0.5
+  },
+  {
+   "n": 291,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "The latch clicked.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 292,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I slept.",
+   "pause_after": 2.0
+  },
+  {
+   "n": 293,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I woke in the grey.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 294,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "The bed was empty beside me, and cold. I'd known it would be. I lay for a moment with my eyes shut, feeling the place where she had been: the dent in the pillow, and the damp patch on my sleeve. I said it to myself, in my head, in her voice, the one she used for the commissary: you will come home. It wasn't a promise. It was a thing a person said to a horse.",
+   "stress": [
+    "you will come home."
+   ],
+   "pause_after": 0.5
+  },
+  {
+   "n": 295,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "Somebody had put a blue gown on the chair.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 296,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I looked at it. It was the plain dark blue I'd worn at fourteen, with the narrow collar and the sleeves cut for a girl, and a clean lawn cap folded on top of it, and Mags's iron-grey thumbprint on the hem where she'd turned it up. It lay across the chair-back as if it had been there all night.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 297,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I got up. I washed my face. I put on the gown. It was too short in the arm by two inches, and tight under the shoulder, and I stood in it for a moment, in the nursery, by the window with the long crack in the sill, and looked at the room.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 298,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "It was the same. Two beds under the slope of the roof, the washstand, the chest. The shelf where Maribel's wooden horse had once stood. I touched things, one by one, with the tips of my fingers, as I'd touch the faces of the dead.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 299,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "Take what you came in, I thought.",
+   "stress": [
+    "Take what you came in,"
+   ],
+   "pause_after": 0.5
+  },
+  {
+   "n": 300,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I pinned the cap. I went to the window.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 301,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "In the grey light the limes were dripping. The stumps stood in two lines down the drive, black, with the mist round them. Beyond them the new oak posts of the gate stood up with their saw-marks pale, and beyond the gate was the road, empty, as far as I could see, white, and quiet, and the dawn coming up behind it the colour of a pearl.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 302,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "There was a sound.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 303,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "It was very faint. It came a long way down the road, through the mist, and I'd not have heard it if I'd been another sort of woman. It was the sound of horses, walking. A great many. Twenty, I thought. In pairs. All of a height.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 304,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "And no voice at all.",
    "pause_after": 0.25
   }
  ]
