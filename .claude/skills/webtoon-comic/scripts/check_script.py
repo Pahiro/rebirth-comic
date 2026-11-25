@@ -298,6 +298,10 @@ def staging_lines(bible, panel):
     if panel.get("blur"):
         out.append(f"Motion: directional motion blur on {str(panel['blur']).strip()}; faces, eyes, hands and "
                    f"blades stay razor sharp")
+    if panel.get("splash"):
+        out.append("Splash panel, the peak of the chapter: one figure dominant, one strong light source carving "
+                   "the forms out of deep darkness, rich weather and drifting particles, every surface fully "
+                   "rendered; held strictly to the house style")
     return out
 
 
@@ -638,6 +642,14 @@ def check(comic, part_no):
         if not any(e.startswith(tag + ":") for e in errors):
             prompts.append((pid, panel, state))
 
+    splashes = [p.get("id", "?") for p in script.get("panels") or [] if p.get("splash")]
+    if len(splashes) > 2:
+        warns.append(f"part: {len(splashes)} splash panels ({', '.join(splashes)}); the rule is one or two a "
+                     f"chapter, at its real peak (pacing-review.md, rule 9)")
+    for p in script.get("panels") or []:
+        if p.get("splash") and len(p.get("text") or []) > 1:
+            warns.append(f"{p.get('id', '?')}: a splash panel carries no lettering or one short line "
+                         f"(pacing-review.md, rule 9)")
     n_panels = len(script.get("panels") or [])
     if n_panels and narr_words / n_panels > NARRATION_BUDGET:
         warns.append(f"part: {narr_words} narration words over {n_panels} panels "

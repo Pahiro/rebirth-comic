@@ -44,6 +44,16 @@ scroll. Each major beat should get the following:
    remembers), what can't be drawn (time, offstage sound, a number), and the odd dry line in her voice.
    Most panels carry none; a part averages under 10 narration words a panel (parts 16–18 ran 23–36).
    The rules and the cut list are in the skill's `references/webtoon-lettering.md`.
+9. **Splash panels, rationed (Bennet, 2026-11-24).** One or two a chapter, at its real peak (a kill, a
+   breakthrough, a secret nearly out), marked `splash: true` in the part script when the chapter is
+   planned (not `beat:`, which times a blow). A splash panel has one figure (or one group read as one shape), one strong light source,
+   rich weather and particles, a full or tall frame, and no lettering or one short line. It always
+   follows a quiet panel (rule 3). The drama doesn't have to be power: Dagny with Tam's ladle or Gage on
+   the rock at dawn get the same light and detail with no effects. Ember eyes stay rare
+   (`world/mana-visuals.md`), so a power splash doesn't make them routine. The model is the ch 27 pool
+   (Wren kneeling, hand in her hair, holding the Drover's heart down; Instinct's version). Effect-heavy
+   prompts drift toward a glossy generic look, so check every splash against the refsheets and style
+   reference before approving it.
 
 ## Callback ledger
 

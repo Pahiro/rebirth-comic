@@ -66,6 +66,10 @@ panels:
 # align: left|right (inset)   tilt: -6..6 degrees, slanted edges for action
 # focus: [x, y] crop centre as fractions   aspect: override the generated shape
 #
+# splash: true   the chapter's peak panel (one or two a chapter; any scene, not only fights). Adds a
+#   rich-rendering line to the prompt; pair it with frame: full/tall/bleed, a gap: pause or quiet panel
+#   before it, and no lettering or one short line. The checker warns on >2 a part or >1 text item.
+#   Rule and model panel: prose/story/plan/pacing-review.md, comic rule 9.
 # Action staging (see action-staging.md). All optional; use them on fight and power panels:
 # beat: windup | impact | aftermath   which instant: before the blow, the blow, just after.
 #   Never contact frozen side-on; alternate windup -> impact -> aftermath -> reaction.
