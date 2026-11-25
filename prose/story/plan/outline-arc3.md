@@ -5,6 +5,8 @@ About a year, from the spring Rook breathes (ch 29) to the next winter. Narratio
 past tense: Wren. By now the "I" is Wren's, and the arc is about her losing the last thing she still
 asked permission for: a family to answer to.
 
+**Review plan.** What is left before sign-off, audio and comic: `prose/story/working/arc3-review-plan.md`.
+
 **Status.** Rebuilt 2026-11-25 from a long design discussion with Bennet (the chapter-audit style review
 after the audiobook: Wren's *planned* killing of Voss carried less weight than the disowning; Edric, Hob and
 Nib did not react to it; Wren was too calm; and "saving the children" repeated arc 1). This replaces
