@@ -16,6 +16,9 @@ written ahead of the review, which they saw on opening the file and then ignored
 stop reading at the chapter before; pre-written future rows are a leak. Proposal: keep author-written arc rows under
 a heading `## Author notes (future: agents skip)` or in the arc outline, not in the ledger.
 
+**Where the rest is.** Ch 30-33 are below. Ch 34-37, 38-41 and 42-44 (plus the arc-level findings) were sifted in a second
+pass and are in `_sift-34-37.md`, `_sift-38-41.md` and `_sift-42-44.md` in this folder. Their "Fixed" items are already in the prose.
+
 ## Ch 30: Better Offer
 
 **Fixed**
