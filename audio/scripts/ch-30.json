@@ -464,7 +464,7 @@
    "voice": "GAGE",
    "role": "dialogue",
    "text": "\"Aye.\"",
-   "direction": "a saying he's fond of; mild",
+   "direction": "\"Aye.\"; then a saying he's fond of; mild",
    "pause_after": 0.25
   },
   {
@@ -482,7 +482,7 @@
    "voice": "GAGE",
    "role": "dialogue",
    "text": "\"My father used to say,\"",
-   "direction": "a saying he's fond of; mild",
+   "direction": "\"Aye.\"; then a saying he's fond of; mild",
    "pause_after": 0.25
   },
   {
@@ -497,7 +497,7 @@
    "voice": "GAGE",
    "role": "dialogue",
    "text": "\"that when the lords start marrying each other, the rest of us had better start counting our horses.\"",
-   "direction": "a saying he's fond of; mild",
+   "direction": "\"Aye.\"; then a saying he's fond of; mild",
    "pause_after": 0.5
   },
   {
@@ -509,29 +509,243 @@
   },
   {
    "n": 65,
-   "voice": "GAGE",
-   "role": "dialogue",
-   "text": "\"I'll take your watch,\"",
-   "direction": "not unkind",
-   "pause_after": 0.25
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "He let the quiet go on. It was a gift he had, and I'd never known him count it as one: he could let a silence run as long as you needed it and never once make you feel it was long. The river went by. One of the horses blew out through its nose and shifted its weight.",
+   "pause_after": 0.5
   },
   {
    "n": 66,
+   "voice": "GAGE",
+   "role": "dialogue",
+   "text": "\"You laughed in the right place,\"",
+   "direction": "gentle, looking at the horses",
+   "pause_after": 0.25
+  },
+  {
+   "n": 67,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "he said.",
    "pause_after": 0.25
   },
   {
-   "n": 67,
+   "n": 68,
    "voice": "GAGE",
    "role": "dialogue",
-   "text": "\"Go and sleep.\"",
-   "direction": "not unkind",
+   "text": "\"Back at the fire.\"",
+   "direction": "gentle, looking at the horses",
    "pause_after": 0.5
   },
   {
-   "n": 68,
+   "n": 69,
+   "voice": "WREN_ASH",
+   "role": "dialogue",
+   "text": "\"Did I?\"",
+   "direction": "careful",
+   "pause_after": 0.5
+  },
+  {
+   "n": 70,
+   "voice": "GAGE",
+   "role": "dialogue",
+   "text": "\"I've known men do worse who meant it.\"",
+   "direction": "dry, kind",
+   "pause_after": 0.25
+  },
+  {
+   "n": 71,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "He turned the pipe over.",
+   "pause_after": 0.25
+  },
+  {
+   "n": 72,
+   "voice": "GAGE",
+   "role": "dialogue",
+   "text": "\"It must be wearing, getting it in the right place every time.\"",
+   "direction": "dry, kind",
+   "pause_after": 0.5
+  },
+  {
+   "n": 73,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I looked at the water. I could have said Captain? in the voice of a lad who didn't follow. I'd had two years of practice at that voice, and I found I hadn't the stomach for it, not tonight, not for him.",
+   "stress": [
+    "Captain?"
+   ],
+   "pause_after": 0.5
+  },
+  {
+   "n": 74,
+   "voice": "WREN_ASH",
+   "role": "dialogue",
+   "text": "\"I'm not sorry,\"",
+   "direction": "low, not quite steady; honest; then \"Being let out of something\", hunting for it",
+   "pause_after": 0.25
+  },
+  {
+   "n": 75,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I said. It came out low, and not quite steady.",
+   "pause_after": 0.25
+  },
+  {
+   "n": 76,
+   "voice": "WREN_ASH",
+   "role": "dialogue",
+   "text": "\"I thought I would be. It's more like...\"",
+   "direction": "low, not quite steady; honest; then \"Being let out of something\", hunting for it",
+   "pause_after": 0.25
+  },
+  {
+   "n": 77,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I hunted for it.",
+   "pause_after": 0.25
+  },
+  {
+   "n": 78,
+   "voice": "WREN_ASH",
+   "role": "dialogue",
+   "text": "\"Being let out of something. I'm relieved, Captain. That's all it is. And it feels as though I oughtn't to be.\"",
+   "direction": "low, not quite steady; honest; then \"Being let out of something\", hunting for it",
+   "pause_after": 0.5
+  },
+  {
+   "n": 79,
+   "voice": "GAGE",
+   "role": "dialogue",
+   "text": "\"Aye,\"",
+   "direction": "\"Aye\", as if she'd told him the weather",
+   "pause_after": 0.25
+  },
+  {
+   "n": 80,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "said Gage. He said it as if I'd told him the weather, and that was the kindness of it.",
+   "pause_after": 0.25
+  },
+  {
+   "n": 81,
+   "voice": "GAGE",
+   "role": "dialogue",
+   "text": "\"Well. Relief's no sin. I walked out of a lord's gate once, at the end of a bad contract, with my wages in my coat, and my knees shook all the way to the ford. Nobody'd laid a hand on me. I was only free of it.\"",
+   "direction": "quiet, plain; a memory of his own; then the gentle turn",
+   "pause_after": 0.25
+  },
+  {
+   "n": 82,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "He put the pipe back.",
+   "pause_after": 0.25
+  },
+  {
+   "n": 83,
+   "voice": "GAGE",
+   "role": "dialogue",
+   "text": "\"It doesn't mean you were wrong to want out. It means you'd been carrying it a while.\"",
+   "direction": "quiet, plain; a memory of his own; then the gentle turn",
+   "pause_after": 0.5
+  },
+  {
+   "n": 84,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I didn't trust my voice. I nodded at the river.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 85,
+   "voice": "WREN_ASH",
+   "role": "dialogue",
+   "text": "\"He can keep his table,\"",
+   "direction": "steadier; a little wry",
+   "pause_after": 0.25
+  },
+  {
+   "n": 86,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I said, when I could.",
+   "pause_after": 0.25
+  },
+  {
+   "n": 87,
+   "voice": "WREN_ASH",
+   "role": "dialogue",
+   "text": "\"He can have all of it. The swans.\"",
+   "direction": "steadier; a little wry",
+   "pause_after": 0.5
+  },
+  {
+   "n": 88,
+   "voice": "GAGE",
+   "role": "dialogue",
+   "text": "\"I'd leave the swans,\"",
+   "direction": "dry; the corner of his mouth",
+   "pause_after": 0.25
+  },
+  {
+   "n": 89,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "said Gage.",
+   "pause_after": 0.25
+  },
+  {
+   "n": 90,
+   "voice": "GAGE",
+   "role": "dialogue",
+   "text": "\"They bite.\"",
+   "direction": "dry; the corner of his mouth",
+   "pause_after": 0.25
+  },
+  {
+   "n": 91,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "The corner of his mouth moved in the dark, once, and was still.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 92,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "He looked at the horses.",
+   "pause_after": 0.25
+  },
+  {
+   "n": 93,
+   "voice": "GAGE",
+   "role": "dialogue",
+   "text": "\"Nobody on this bank is counting your laughs, lad,\"",
+   "direction": "kind, easing her off the watch",
+   "pause_after": 0.25
+  },
+  {
+   "n": 94,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "he said.",
+   "pause_after": 0.25
+  },
+  {
+   "n": 95,
+   "voice": "GAGE",
+   "role": "dialogue",
+   "text": "\"I'll take your watch.\"",
+   "direction": "kind, easing her off the watch",
+   "pause_after": 0.5
+  },
+  {
+   "n": 96,
    "voice": "WREN_ASH",
    "role": "dialogue",
    "text": "\"Captain...\"",
@@ -539,100 +753,100 @@
    "pause_after": 0.5
   },
   {
-   "n": 69,
+   "n": 97,
    "voice": "GAGE",
    "role": "dialogue",
-   "text": "\"I'm not asking, lad.\"",
+   "text": "\"Go and sleep.\"",
    "direction": "gently, but an order",
    "pause_after": 0.25
   },
   {
-   "n": 70,
+   "n": 98,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "He said it gently.",
    "pause_after": 0.25
   },
   {
-   "n": 71,
+   "n": 99,
    "voice": "GAGE",
    "role": "dialogue",
-   "text": "\"Go on.\"",
+   "text": "\"I'm not asking, lad. Go on.\"",
    "direction": "gently, but an order",
    "pause_after": 0.5
   },
   {
-   "n": 72,
+   "n": 100,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I went. I walked back up through the lines with the cook-fires burning down and the men in their blankets, and as I came into the light by Tam's pot I saw that somebody was awake.",
    "pause_after": 0.5
   },
   {
-   "n": 73,
+   "n": 101,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "Bram was sitting up on his blanket with his back against a wheel. His brother was asleep beside him with his mouth open. He wasn't doing anything; he was just awake. He looked at me, and then at the Gazette, which Dagny had dropped on the wagon-bed by the fire where anyone could pick it up, and then at me again. A long, level look, as if he were reading a word in a language he'd only half learned and had found it said something he didn't want to know.",
    "pause_after": 0.5
   },
   {
-   "n": 74,
+   "n": 102,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "Then he lay down, and turned his back, and pulled the blanket over his shoulder.",
    "pause_after": 0.5
   },
   {
-   "n": 75,
+   "n": 103,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I stood there. A lad from the Eastmarch, called Ash, with good boots.",
    "pause_after": 0.5
   },
   {
-   "n": 76,
+   "n": 104,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I'd been wearing the same face for two years. I hadn't known that was all it took.",
    "pause_after": 2.0
   },
   {
-   "n": 77,
+   "n": 105,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "Lem came on the third day.",
    "pause_after": 0.5
   },
   {
-   "n": 78,
+   "n": 106,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I knew the cart before I could see him: it was an old hospice cart with a patched tilt and a mule that had opinions, and it came up the river road at the pace the mule chose with a thin man in a Sisters' grey coat on the box, whistling through his teeth. Lem the carter. He brought the dawnmilk and the lint and the news from Brindle to the company's end of the camp every month, and he'd never in his life been early.",
    "pause_after": 0.5
   },
   {
-   "n": 79,
+   "n": 107,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "He was early.",
    "pause_after": 0.5
   },
   {
-   "n": 80,
+   "n": 108,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "And he didn't bring the oats to Tam's fire, or come looking for me with a stopper in his fist. He drove the cart straight up the lines to the captain's tent, which in two years he had never done. I saw it from the water, where I was rubbing down the bay: Lem on the box with his cap in his hand, and Gage coming out with the pipe in his teeth, and the two of them speaking low for about as long as it takes to say one short thing twice.",
    "pause_after": 0.5
   },
   {
-   "n": 81,
+   "n": 109,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "Then Gage came down the lines to me with three letters, carrying them the way you'd carry a full cup, with the writing turned in against his palm.",
    "pause_after": 0.5
   },
   {
-   "n": 82,
+   "n": 110,
    "voice": "GAGE",
    "role": "dialogue",
    "text": "\"Letters, lad,\"",
@@ -640,14 +854,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 83,
+   "n": 111,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "he said, and held them out.",
    "pause_after": 0.25
   },
   {
-   "n": 84,
+   "n": 112,
    "voice": "GAGE",
    "role": "dialogue",
    "text": "\"From the Mother, by way of the carter. She wants you to have them now. Not tonight. Now.\"",
@@ -655,14 +869,14 @@
    "pause_after": 0.5
   },
   {
-   "n": 85,
+   "n": 113,
    "voice": "WREN_ASH",
    "role": "dialogue",
    "text": "\"What are they?\"",
    "pause_after": 0.5
   },
   {
-   "n": 86,
+   "n": 114,
    "voice": "GAGE",
    "role": "dialogue",
    "text": "\"Letters,\"",
@@ -670,14 +884,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 87,
+   "n": 115,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "said Gage.",
    "pause_after": 0.25
   },
   {
-   "n": 88,
+   "n": 116,
    "voice": "GAGE",
    "role": "dialogue",
    "text": "\"The carter had them for a lady.\"",
@@ -685,14 +899,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 89,
+   "n": 117,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "He did not look at them, and he did not look at me, and that was how I knew he had read the top one: the whole front of it, in a clerk's good hand. He looked at the camp behind me for a moment longer than was comfortable, and then at the road.",
    "pause_after": 0.25
   },
   {
-   "n": 90,
+   "n": 118,
    "voice": "GAGE",
    "role": "dialogue",
    "text": "\"I'll be in my tent.\"",
@@ -700,21 +914,21 @@
    "pause_after": 0.5
   },
   {
-   "n": 91,
+   "n": 119,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "Down at the river Lem was watering the mule, with his back to all of us. The mule had not been thirsty.",
    "pause_after": 0.5
   },
   {
-   "n": 92,
+   "n": 120,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I took them behind the wagon, where nobody could see.",
    "pause_after": 0.5
   },
   {
-   "n": 93,
+   "n": 121,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "The first was thick, cream-coloured, with a seal in gold wax that had the champion's sunburst pressed into it a little crooked, as though the clerk had been rushed. To the Lady Wren Ashgrove, in the care of the Reverend Mother Hild, the Sisters of the Dawn at Brindle.",
@@ -724,14 +938,14 @@
    "pause_after": 0.5
   },
   {
-   "n": 94,
+   "n": 122,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I knew the hand. It was a good one. He'd always had good hands.",
    "pause_after": 0.5
   },
   {
-   "n": 95,
+   "n": 123,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "Lady Wren, it began.",
@@ -741,7 +955,7 @@
    "pause_after": 0.5
   },
   {
-   "n": 96,
+   "n": 124,
    "voice": "HALDEN_YOUNG",
    "role": "dialogue",
    "text": "It is with the deepest regard that I write to release you from an understanding which circumstances have made impossible for me to honour. The Gazette will carry it within the month: His Majesty has been pleased to find me a station which, in justice to you, I could not ask you to share. I would not for the world have you learn it by any hand but mine. I have written to your father in the same terms.",
@@ -749,7 +963,7 @@
    "pause_after": 0.5
   },
   {
-   "n": 97,
+   "n": 125,
    "voice": "HALDEN_YOUNG",
    "role": "dialogue",
    "text": "You will understand that a man in my position is no longer wholly his own. The realm asks of me what it asks, and the realm, I find, has its own ideas about how a story should end. I believe you will find, as I have, that these things arrange themselves for the best. It would be a kindness to me if you did not think too hardly of one who held you in sincere respect, and who will always remember with pleasure the courtesy of the novice at Brindle.",
@@ -757,7 +971,7 @@
    "pause_after": 0.5
   },
   {
-   "n": 98,
+   "n": 126,
    "voice": "HALDEN_YOUNG",
    "role": "dialogue",
    "text": "I remain, with every good wish for your future usefulness to the Sisters,",
@@ -765,7 +979,7 @@
    "pause_after": 0.5
   },
   {
-   "n": 99,
+   "n": 127,
    "voice": "HALDEN_YOUNG",
    "role": "dialogue",
    "text": "H. Brask.",
@@ -773,35 +987,35 @@
    "pause_after": 0.5
   },
   {
-   "n": 100,
+   "n": 128,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I read it twice. Then I stood and held it, and the sun was hot on the wagon-sheet, and a fly walked up the page.",
    "pause_after": 0.5
   },
   {
-   "n": 101,
+   "n": 129,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "A better story.",
    "pause_after": 0.5
   },
   {
-   "n": 102,
+   "n": 130,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "He'd used the word. Not those words, but he'd used the thing. He had knelt to me with the cup at the Trials because it made a better story for the court, and asked for my hand because it made a better story for the court, and now it made a better story to give it up, and he had written me a letter in that good hand to say so, and had meant every word of it.",
    "pause_after": 0.5
   },
   {
-   "n": 103,
+   "n": 131,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I'd have been angry. I had been, once. I waited for it, and there was nothing there but a faint, cold, ridiculous relief, like a man who's been told the debt he owed is forgiven and isn't sure yet what it was.",
    "pause_after": 0.5
   },
   {
-   "n": 104,
+   "n": 132,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "It's the best news I've had all year, I thought. And someone is going to pay for it.",
@@ -812,28 +1026,28 @@
    "pause_after": 0.5
   },
   {
-   "n": 105,
+   "n": 133,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "The second letter was my mother's.",
    "pause_after": 0.5
   },
   {
-   "n": 106,
+   "n": 134,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "It wasn't a letter. It was a half-sheet, folded once, with her seal on it and no name on the outside. She hadn't written to me in her own hand in two years. Her hand was the same: small, upright, every stroke finished.",
    "pause_after": 0.5
   },
   {
-   "n": 107,
+   "n": 135,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "Wren,",
    "pause_after": 0.5
   },
   {
-   "n": 108,
+   "n": 136,
    "voice": "ISOLDE",
    "role": "dialogue",
    "text": "Come home. The creditors have begun.",
@@ -841,7 +1055,7 @@
    "pause_after": 0.5
   },
   {
-   "n": 109,
+   "n": 137,
    "voice": "ISOLDE",
    "role": "dialogue",
    "text": "I.",
@@ -849,21 +1063,21 @@
    "pause_after": 0.5
   },
   {
-   "n": 110,
+   "n": 138,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I read that three times. It didn't take long.",
    "pause_after": 0.5
   },
   {
-   "n": 111,
+   "n": 139,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "The third was a scrap of grey paper torn from the margin of a ward book, folded very small, in the cramped hand of a woman who had written a great many things she hadn't wanted to.",
    "pause_after": 0.5
   },
   {
-   "n": 112,
+   "n": 140,
    "voice": "HILD",
    "role": "dialogue",
    "text": "Come. I'll sign. The Luminant's office has begun to ask after every novice's rolls, and they are being read. —H.",
@@ -871,14 +1085,14 @@
    "pause_after": 2.0
   },
   {
-   "n": 113,
+   "n": 141,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I went to Gage. I'd thought about how, and in the end I just went to his tent and stood outside it until he said",
    "pause_after": 0.25
   },
   {
-   "n": 114,
+   "n": 142,
    "voice": "GAGE",
    "role": "dialogue",
    "text": "\"Come in\"",
@@ -886,21 +1100,21 @@
    "pause_after": 0.25
   },
   {
-   "n": 115,
+   "n": 143,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": ".",
    "pause_after": 0.5
   },
   {
-   "n": 116,
+   "n": 144,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "He was sitting on his cot with a ledger on his knee and the pipe in his teeth, and the flap tied back for the air. He'd been reading nothing, I think. The page was blank.",
    "pause_after": 0.5
   },
   {
-   "n": 117,
+   "n": 145,
    "voice": "WREN_ASH",
    "role": "dialogue",
    "text": "\"I need leave, Captain.\"",
@@ -908,7 +1122,7 @@
    "pause_after": 0.5
   },
   {
-   "n": 118,
+   "n": 146,
    "voice": "GAGE",
    "role": "dialogue",
    "text": "\"How long?\"",
@@ -916,7 +1130,7 @@
    "pause_after": 0.5
   },
   {
-   "n": 119,
+   "n": 147,
    "voice": "WREN_ASH",
    "role": "dialogue",
    "text": "\"I don't know.\"",
@@ -924,14 +1138,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 120,
+   "n": 148,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "That was the truth.",
    "pause_after": 0.25
   },
   {
-   "n": 121,
+   "n": 149,
    "voice": "WREN_ASH",
    "role": "dialogue",
    "text": "\"A month. Perhaps more. There's... a family matter. At home.\"",
@@ -939,7 +1153,7 @@
    "pause_after": 0.5
   },
   {
-   "n": 122,
+   "n": 150,
    "voice": "GAGE",
    "role": "dialogue",
    "text": "\"Home,\"",
@@ -947,14 +1161,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 123,
+   "n": 151,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "said Gage.",
    "pause_after": 0.5
   },
   {
-   "n": 124,
+   "n": 152,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I stood there. He had carried three letters across the camp with the writing turned in, and I didn't know how much of the front he had read. He'd known since the second week that I was a girl, and had said nothing for two years. Dagny had told the camp. Bram had looked at me over a Gazette. If I said Brindle he'd know where I was going; and he'd know why; and I thought, perhaps, that he'd known why for some while.",
@@ -964,7 +1178,7 @@
    "pause_after": 0.5
   },
   {
-   "n": 125,
+   "n": 153,
    "voice": "GAGE",
    "role": "dialogue",
    "text": "\"Take what you need,\"",
@@ -972,21 +1186,21 @@
    "pause_after": 0.25
   },
   {
-   "n": 126,
+   "n": 154,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "Gage said.",
    "pause_after": 0.5
   },
   {
-   "n": 127,
+   "n": 155,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "He didn't ask me what. He looked at the page of the ledger with the pipe in his teeth, and turned it, and wrote something on the next page, or pretended to.",
    "pause_after": 0.5
   },
   {
-   "n": 128,
+   "n": 156,
    "voice": "GAGE",
    "role": "dialogue",
    "text": "\"You'll want to be back before we cross the Millbeck,\"",
@@ -994,14 +1208,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 129,
+   "n": 157,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "he said.",
    "pause_after": 0.25
   },
   {
-   "n": 130,
+   "n": 158,
    "voice": "GAGE",
    "role": "dialogue",
    "text": "\"After that I can't hold your place.\"",
@@ -1009,14 +1223,14 @@
    "pause_after": 0.5
   },
   {
-   "n": 131,
+   "n": 159,
    "voice": "WREN_ASH",
    "role": "dialogue",
    "text": "\"I know.\"",
    "pause_after": 0.5
   },
   {
-   "n": 132,
+   "n": 160,
    "voice": "GAGE",
    "role": "dialogue",
    "text": "\"You don't know. But you will.\"",
@@ -1024,14 +1238,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 133,
+   "n": 161,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "He looked up. He had the patient brown eyes of a man who'd been waiting for something for a very long time and was in no hurry now that it was coming.",
    "pause_after": 0.25
   },
   {
-   "n": 134,
+   "n": 162,
    "voice": "GAGE",
    "role": "dialogue",
    "text": "\"Go on, lad.\"",
@@ -1039,21 +1253,21 @@
    "pause_after": 0.5
   },
   {
-   "n": 135,
+   "n": 163,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I went to the horses. I had the bay saddled and my pack on him before the light began to change, and I was fastening the girth when I heard the footsteps, and I didn't have to look to know whose.",
    "pause_after": 0.5
   },
   {
-   "n": 136,
+   "n": 164,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "Dagny stood a yard off with her braids pinned up and a full waterskin in her hand. She didn't say anything. She held it out. I took it.",
    "pause_after": 0.5
   },
   {
-   "n": 137,
+   "n": 165,
    "voice": "DAGNY",
    "role": "dialogue",
    "text": "\"Something about your mother,\"",
@@ -1061,14 +1275,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 138,
+   "n": 166,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "she said.",
    "pause_after": 0.5
   },
   {
-   "n": 139,
+   "n": 167,
    "voice": "WREN_ASH",
    "role": "dialogue",
    "text": "\"My mother wrote to me.\"",
@@ -1076,7 +1290,7 @@
    "pause_after": 0.5
   },
   {
-   "n": 140,
+   "n": 168,
    "voice": "DAGNY",
    "role": "dialogue",
    "text": "\"Aye. I'll bet she did.\"",
@@ -1084,14 +1298,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 141,
+   "n": 169,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "She looked at the bay.",
    "pause_after": 0.25
   },
   {
-   "n": 142,
+   "n": 170,
    "voice": "DAGNY",
    "role": "dialogue",
    "text": "\"He's not shod right on the near fore.\"",
@@ -1099,14 +1313,14 @@
    "pause_after": 0.5
   },
   {
-   "n": 143,
+   "n": 171,
    "voice": "WREN_ASH",
    "role": "dialogue",
    "text": "\"I know.\"",
    "pause_after": 0.5
   },
   {
-   "n": 144,
+   "n": 172,
    "voice": "DAGNY",
    "role": "dialogue",
    "text": "\"Then see to it before you go.\"",
@@ -1114,14 +1328,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 145,
+   "n": 173,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "She turned to go, and stopped, with her back to me.",
    "pause_after": 0.25
   },
   {
-   "n": 146,
+   "n": 174,
    "voice": "DAGNY",
    "role": "dialogue",
    "text": "\"You'll be on the road a day before you get to anyone who isn't ours. Put the linen on.\"",
@@ -1129,28 +1343,28 @@
    "pause_after": 0.5
   },
   {
-   "n": 147,
+   "n": 175,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I'd already bound it. I had done it in the dark an hour before, in the last stall of the picket line, three times round, hard, with my back to the horses. It was the only thing between me and a hundred men in the vanguard lines and the road to Brindle, who had never been told. I had been doing it every morning for two years. It was strange to be reminded to do it by someone who'd seen what it was.",
    "pause_after": 0.5
   },
   {
-   "n": 148,
+   "n": 176,
    "voice": "WREN_ASH",
    "role": "dialogue",
    "text": "\"I know,\"",
    "pause_after": 0.25
   },
   {
-   "n": 149,
+   "n": 177,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I said.",
    "pause_after": 0.5
   },
   {
-   "n": 150,
+   "n": 178,
    "voice": "DAGNY",
    "role": "dialogue",
    "text": "\"Aye.\"",
@@ -1158,14 +1372,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 151,
+   "n": 179,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "She hitched the axe on her shoulder.",
    "pause_after": 0.25
   },
   {
-   "n": 152,
+   "n": 180,
    "voice": "DAGNY",
    "role": "dialogue",
    "text": "\"I know you know.\"",
@@ -1173,28 +1387,28 @@
    "pause_after": 0.5
   },
   {
-   "n": 153,
+   "n": 181,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "She went.",
    "pause_after": 0.5
   },
   {
-   "n": 154,
+   "n": 182,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I rode out at dawn. The company was just waking; somebody was cursing a horse, and Odo was stirring Tam's pot, and I went through the lines at a walk with my cap on and my head down, as I had done a hundred mornings, and nobody said a word. Bram was sitting up on his blanket. He didn't say a word either. He lifted one hand off his knee, once, and put it down again.",
    "pause_after": 0.5
   },
   {
-   "n": 155,
+   "n": 183,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I crossed the river at the ford below the willows. On the far side I stopped, because I couldn't help it, and looked back at the camp: the smoke going up, the tents, the line of horses, the great ruined country behind it with the sun on the burned hills.",
    "pause_after": 0.5
   },
   {
-   "n": 156,
+   "n": 184,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "Come home, my mother had written. Two words.",
@@ -1204,7 +1418,7 @@
    "pause_after": 0.5
   },
   {
-   "n": 157,
+   "n": 185,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I'd said them to myself for two years in a different voice. Maribel's: Come back. Every time. Hild's: Come. I'll sign. Gage's: you know where to find us. It seemed that every person I'd ever loved had a different way of asking me to come, and I had come every time, and I'd never once had the thing I'd been coming back for.",
@@ -1216,14 +1430,14 @@
    "pause_after": 0.5
   },
   {
-   "n": 158,
+   "n": 186,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I turned the bay east.",
    "pause_after": 0.5
   },
   {
-   "n": 159,
+   "n": 187,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "It was two days to Brindle. I didn't hurry. I wanted to be the lad for as long as I could.",
