@@ -75,7 +75,7 @@ it lists what went stale. Then:
 |---|---|
 | Draft / in review | Update digest, `refresh`; re-run only affected review agents; `mark reviewed` again. |
 | Approved, nothing built | Same as above, then Bennet re-approves (`approve N`). Tell him what changed. |
-| Audio scripted / queued | Re-approve first. Then `audio/tools/build.py ch-NN`; it fails if a quote moved or is new, so fix `audio/labels/ch-NN.txt`. `pipeline.py audio N --push` detects the stale hash and re-queues (`--requeue`). If it was already shelved, the old MP3 is superseded: say so to Bennet and remove the old shelf file after the new one lands. |
+| Audio scripted / queued | Re-approve first. Then `audio/tools/build.py ch-NN`; it fails if a quote moved or is new, so fix `audio/labels/ch-NN.txt`. `pipeline.py audio N --push` detects the stale hash and re-queues (`--requeue`) as a **patch**: the dry run prints "X lines unchanged, Y to render". Unchanged lines are reused from Instinct's line store (`results/lines/` on Drive), so a retcon costs only the changed lines. If it was already shelved, the old MP3 is superseded: say so to Bennet and remove the old shelf file after the new one lands. |
 | Comic part exists | Copy the change into `part-NN.yaml` (text changes also flow back into `ch-NN.md`; the two must agree). If a scene is added, moved or cut, panels renumber: re-key `state.yaml`, memory panels, refsheet lists and any already-generated art. Ask Bennet before regenerating art. |
 | Comic art generated | Same, and list which panels are affected before touching anything. |
 
@@ -116,7 +116,10 @@ Per approved chapter, run `pipeline.py audio SPEC` (dry run), then `--push`. It 
    For new voices: `audio/tools/samples.py` sends sample requests, `tools/casting.py` builds the casting page,
    Bennet picks A/B, `samples.py --approve` applies the picks. Do this at the start of the arc, not at the end.
 5. `handoff_queue.py` stages `a-NNNN` requests and uploads to `Comic Handoff/<folder>/audio/`. The tracker records
-   the request and the prose hash.
+   the request and the prose hash. Every line carries a content-hash `id`. A re-queue is compared with the chapter's
+   previous request and unchanged lines are marked `keep`, so Instinct renders only what changed (line store, see
+   `audio/drive-README.md`). Check the dry-run line counts: a small edit that reports many changed lines usually
+   means a voice, direction or quote label moved. Keep retcons line-neutral where possible.
 6. **Trigger Instinct** with Bennet's WhatsApp message: "new audio requests in Comic Handoff / Rebirth Comic / audio".
 7. `audio/tools/shelf.py --watch` moves finished MP3s to AudiobookShelf. Chapters in `queue.json` but not `shelf.json`
    are outstanding.

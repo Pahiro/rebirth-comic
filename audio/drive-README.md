@@ -48,15 +48,20 @@ request counts: skip an older one you haven't made yet, and don't remake one you
   "output": "results/a-0001_ch-20.mp3",
   "tags": {"title": "Chapter 20: Tollard", "album": "Seven Held the World", "artist": "Bennet", "track": 20},
   "voices": {"WREN_NARRATOR": {"who": "...", "voice": "..."}, "...": {}},
+  "line_store": "results/lines/",
+  "patch_of": "a-0061",
   "lines": [
-    {"n": 1, "voice": "WREN_NARRATOR", "role": "title", "text": "Chapter 20. Tollard.", "pause_after": 1.5},
-    {"n": 2, "voice": "VALE_MOTHER", "role": "dialogue", "text": "\"Want something, love?\"",
+    {"n": 1, "id": "eb2d5c2adba0", "voice": "WREN_NARRATOR", "role": "title", "text": "Chapter 20. Tollard.", "pause_after": 1.5,
+     "keep": {"request": "a-0061", "n": 1}},
+    {"n": 2, "id": "74b81320dc96", "voice": "VALE_MOTHER", "role": "dialogue", "text": "\"Want something, love?\"",
      "direction": "coming out with a bucket, friendly", "pause_after": 0.25},
-    {"n": 3, "voice": "VHAROTH", "role": "dialogue", "text": "\"...\"", "stress": ["Yes"],
+    {"n": 3, "id": "1183b06d0f66", "voice": "VHAROTH", "role": "dialogue", "text": "\"...\"", "stress": ["Yes"],
      "effects": ["large cavernous reverb with a long tail"], "pause_after": 0.5}
   ]
 }
 ```
+`id`, `keep`, `line_store` and `patch_of` are described under "Line store" below. `patch_of` and `keep` appear only
+on a re-request of a chapter you have already made.
 
 ## How to read a line
 - **`text` is read exactly as written, every word, in order.** It's the finished prose. Don't
@@ -91,9 +96,34 @@ morning.", "Come back.") only work if they do.
   - BRAM and CORIN are twins. Corin has a faint whistle on his s's.
   - ROOK_CHILD grows into ROOK_TEEN.
 
+## Line store: render each line once, patch the rest
+Chapters are made line by line, so a retcon should cost only the lines it changed. Keep every rendered
+line in a shared store on Drive and build chapters from it.
+- **Store:** `results/lines/<id>.mp3`, one file per line `id`. The `id` is a hash of the line's voice, role,
+  direction, text, stress and effects, so the same id always means the same words, voice and delivery.
+  Identical lines in different chapters share a file. Save each line **before** any chapter-level
+  assembly, with no pause baked in (`pause_after` is added when assembling) and no post effects other than
+  the line's own `effects`.
+- **For every line in a request:**
+  1. If `results/lines/<id>.mp3` exists, reuse it. Don't re-render it.
+  2. Otherwise, if the line has `keep` (`{"request": "a-0061", "n": 17}`) and you still hold the audio you made
+     for that line of that earlier request, copy it into the store as `<id>.mp3` and reuse it.
+  3. Otherwise render it, and save it to the store.
+  A `keep` marker only means "this line is word-for-word unchanged from that request". If you can't find the
+  audio, just render it.
+- **Assemble** the chapter MP3 from the line files in `n` order with each line's `pause_after`. The `lines`
+  array of a request with `patch_of` is the whole chapter, not only the changed lines: the chapter file is
+  always complete.
+- **Report:** write `results/<request_id>_ch-NN.lines.json`, a list of `{"n", "id", "reused": true|false}`,
+  so we can see what was rendered and what was reused.
+- **Never delete or overwrite** a file in `results/lines/`. A changed line has a new id, so it makes a new
+  file. We prune stale ones ourselves.
+- **Don't change a stored line to "improve" it**, and don't re-render a line you already have because the
+  voice map changed. If a voice is reassigned, Bennet will say so and the affected lines get new ids.
+
 ## Results
 - One MP3 per request at the request's `output` path: 44.1 kHz, mono is fine, at least 96 kbps.
-  The whole chapter is one file, in line order.
+  The whole chapter is one file, in line order, built from the line store.
 - Write the `tags` into the MP3's ID3 tags (title, album, artist, track) and use cover.jpg if
   there is one in this folder.
 - If a request fails or is blocked, write `results/<request_id>_ch-NN.failed.txt` with the reason
