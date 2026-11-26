@@ -258,6 +258,7 @@ What makes Wren's narration sound like her. Keep these, but don't lean on them.
 | **Dagny: "Put the linen on."** The binding is for the road, not the company | ch 23, 30 | Dropped at the founding of the Ninth (ch 44) |
 | **"Shy as a nun"**: one of the new men, unnamed, calls it across Tam's fire; the leak that makes Dagny stand | ch 23 | Open: name him, and whether he learns better at Scarrow |
 | **Lem is early**; Hild's "Come. I'll sign." | ch 30, 31 | Hild's quarantine carts (ch 43, told by Quill); Lem drives the first |
+| **Lem takes the letters to Gage, not the lad**: he knows only "the one who gets the stoppers", and these are for a lady, so the captain gets them ("The carter had them for a lady"). Gage named her Ash on the bridge (ch 13), an hour from Ashgrove; he sees the other half on the letter and says nothing. Hild never says "Ash". | ch 13, 30 | Ch 44 leaves it for the reader (Bennet, 2026-11-26) |
 | **Ned Coster wants to thank "a lad"** who pulled him out; Petch: "I'll say it again, if anyone asks" | ch 31 | Alibi; the thank-you in a later arc |
 | **Edric afraid**; "A man ought not to say a thing like that. It is a promise" | ch 31 | The disowning (ch 41) |
 | **Voss's left glove** never comes off | ch 32 | The hum through the chair (ch 32); the laying on of hands (ch 37); the black hand (ch 38) |
