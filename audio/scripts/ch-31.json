@@ -935,23 +935,23 @@
    "n": 121,
    "voice": "PETCH",
    "role": "dialogue",
-   "text": "\"You saw her at the hospice,\"",
-   "direction": "quietly, to the air; flat and true, a statement",
+   "text": "\"She was on the wards all the autumn,\"",
+   "direction": "quietly, to the yard; flat and true, proud",
    "pause_after": 0.25
   },
   {
    "n": 122,
    "voice": "WREN_NARRATOR",
    "role": "narration",
-   "text": "Petch said, quietly, to the air.",
+   "text": "Petch said, quietly, to the yard.",
    "pause_after": 0.25
   },
   {
    "n": 123,
    "voice": "PETCH",
    "role": "dialogue",
-   "text": "\"My lady. In the autumn. I've told the lads so. Lady Wren Ashgrove, on the wards, in the habit.\"",
-   "direction": "quietly, to the air; flat and true, a statement",
+   "text": "\"My lady. In the habit, with the wounded. I've told the lads so. Lady Wren Ashgrove, on her knees in the straw.\"",
+   "direction": "quietly, to the yard; flat and true, proud",
    "pause_after": 0.5
   },
   {
@@ -965,7 +965,7 @@
    "n": 125,
    "voice": "WREN_NARRATOR",
    "role": "narration",
-   "text": "He'd said it to nobody. It was a statement, flat and true, the kind he made about a drive: the wind's in the east. Petch had never in his life said a word he didn't mean to, and he had never in his life asked me a question.",
+   "text": "He hadn't said it to me. It was flat and true, the kind of thing he said about a drive: the wind's in the east. But his chin was up, and Petch had never in his life said a word he didn't mean to, or praised anyone where they could hear it.",
    "stress": [
     "the wind's in the east."
    ],
@@ -975,64 +975,41 @@
    "n": 126,
    "voice": "WREN_YOUNG",
    "role": "dialogue",
-   "text": "\"Yes,\"",
-   "direction": "quiet",
-   "pause_after": 0.25
-  },
-  {
-   "n": 127,
-   "voice": "WREN_NARRATOR",
-   "role": "narration",
-   "text": "I said.",
-   "pause_after": 0.25
-  },
-  {
-   "n": 128,
-   "voice": "WREN_YOUNG",
-   "role": "dialogue",
-   "text": "\"You did.\"",
+   "text": "\"Thank you, Petch.\"",
    "direction": "quiet",
    "pause_after": 0.5
   },
   {
-   "n": 129,
+   "n": 127,
    "voice": "PETCH",
    "role": "dialogue",
    "text": "\"Aye,\"",
-   "direction": "plain; a promise",
+   "direction": "plain; shifting his spear",
    "pause_after": 0.25
   },
   {
-   "n": 130,
+   "n": 128,
    "voice": "WREN_NARRATOR",
    "role": "narration",
-   "text": "said Petch.",
-   "pause_after": 0.25
-  },
-  {
-   "n": 131,
-   "voice": "PETCH",
-   "role": "dialogue",
-   "text": "\"I'll say it again, if anyone asks.\"",
-   "direction": "plain; a promise",
+   "text": "said Petch, and shifted the boar-spear to the other arm.",
    "pause_after": 2.0
   },
   {
-   "n": 132,
+   "n": 129,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "My father had me in the library at two.",
    "pause_after": 0.5
   },
   {
-   "n": 133,
+   "n": 130,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I hadn't been in it since I was eight. It was the room he did the accounts in, and it smelled of ink and cold ashes and old paper, and there was a long table down the middle of it, covered in ledgers. He was at the window with his back to me. He had the spectacles pushed up on his forehead and his hands behind him, and he was looking at the yard and the wet lime trees and the ladder against the end of the roof.",
    "pause_after": 0.5
   },
   {
-   "n": 134,
+   "n": 131,
    "voice": "EDRIC",
    "role": "dialogue",
    "text": "\"You'll have heard,\"",
@@ -1040,14 +1017,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 135,
+   "n": 132,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "he said,",
    "pause_after": 0.25
   },
   {
-   "n": 136,
+   "n": 133,
    "voice": "EDRIC",
    "role": "dialogue",
    "text": "\"that the debts are... difficult.\"",
@@ -1055,14 +1032,14 @@
    "pause_after": 0.5
   },
   {
-   "n": 137,
+   "n": 134,
    "voice": "WREN_YOUNG",
    "role": "dialogue",
    "text": "\"Maribel said.\"",
    "pause_after": 0.5
   },
   {
-   "n": 138,
+   "n": 135,
    "voice": "EDRIC",
    "role": "dialogue",
    "text": "\"Yes. Maribel writes the letters.\"",
@@ -1070,14 +1047,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 139,
+   "n": 136,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "He didn't turn.",
    "pause_after": 0.25
   },
   {
-   "n": 140,
+   "n": 137,
    "voice": "EDRIC",
    "role": "dialogue",
    "text": "\"She is very good at it. I've found, lately, that she is good at a great many things.\"",
@@ -1085,14 +1062,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 141,
+   "n": 138,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "He stopped.",
    "pause_after": 0.25
   },
   {
-   "n": 142,
+   "n": 139,
    "voice": "EDRIC",
    "role": "dialogue",
    "text": "\"Sit down, Wren.\"",
@@ -1100,14 +1077,14 @@
    "pause_after": 0.5
   },
   {
-   "n": 143,
+   "n": 140,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I sat. He didn't. He stood with his hands behind him and spoke to the window.",
    "pause_after": 0.5
   },
   {
-   "n": 144,
+   "n": 141,
    "voice": "EDRIC",
    "role": "dialogue",
    "text": "\"After the Ashfall the east farms were mortgaged. A moneylender at Solmere. A Master Pike. I have dealt with him for some years, and he has been patient, because there was to be a champion in the family and a champion's wife's father is a safe sum.\"",
@@ -1115,14 +1092,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 145,
+   "n": 142,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "He gave a small dry cough.",
    "pause_after": 0.25
   },
   {
-   "n": 146,
+   "n": 143,
    "voice": "EDRIC",
    "role": "dialogue",
    "text": "\"That is no longer the case.\"",
@@ -1130,14 +1107,14 @@
    "pause_after": 0.5
   },
   {
-   "n": 147,
+   "n": 144,
    "voice": "WREN_YOUNG",
    "role": "dialogue",
    "text": "\"No.\"",
    "pause_after": 0.5
   },
   {
-   "n": 148,
+   "n": 145,
    "voice": "EDRIC",
    "role": "dialogue",
    "text": "\"Pike wrote to me last week. He had had, he said, an offer. For the paper. He regretted that in the present circumstances he felt himself obliged to consider it.\"",
@@ -1145,14 +1122,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 149,
+   "n": 146,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "He turned the spectacles over in his hand.",
    "pause_after": 0.25
   },
   {
-   "n": 150,
+   "n": 147,
    "voice": "EDRIC",
    "role": "dialogue",
    "text": "\"He has sold it. At a discount, which is not like him. The debt, I mean. The whole of it. To a gentleman of the Ironhills.\"",
@@ -1160,7 +1137,7 @@
    "pause_after": 0.5
   },
   {
-   "n": 151,
+   "n": 148,
    "voice": "WREN_YOUNG",
    "role": "dialogue",
    "text": "\"Who?\"",
@@ -1168,7 +1145,7 @@
    "pause_after": 0.5
   },
   {
-   "n": 152,
+   "n": 149,
    "voice": "EDRIC",
    "role": "dialogue",
    "text": "\"A baron. Voss. A man of... some property in the hills.\"",
@@ -1176,14 +1153,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 153,
+   "n": 150,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "He said the name as if he had found it on the carpet.",
    "pause_after": 0.25
   },
   {
-   "n": 154,
+   "n": 151,
    "voice": "EDRIC",
    "role": "dialogue",
    "text": "\"I have never met him. I am told he is a Churchman. A good one. He has been, I'm told, very quick with his money. And I am told that a novice is the Church's before she is anyone's. I mention it only so that you will not be surprised.\"",
@@ -1191,14 +1168,14 @@
    "pause_after": 0.5
   },
   {
-   "n": 155,
+   "n": 152,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I said nothing.",
    "pause_after": 0.5
   },
   {
-   "n": 156,
+   "n": 153,
    "voice": "EDRIC",
    "role": "dialogue",
    "text": "\"The sum has doubled, you understand. With the ash, and the levy's horses and harness, and the billeting which the Crown has not paid. It was to come right.\"",
@@ -1206,14 +1183,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 157,
+   "n": 154,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "He stopped.",
    "pause_after": 0.25
   },
   {
-   "n": 158,
+   "n": 155,
    "voice": "EDRIC",
    "role": "dialogue",
    "text": "\"I said it would come right, when you were married.\"",
@@ -1221,7 +1198,7 @@
    "pause_after": 0.5
   },
   {
-   "n": 159,
+   "n": 156,
    "voice": "WREN_YOUNG",
    "role": "dialogue",
    "text": "\"I know, Father.\"",
@@ -1229,7 +1206,7 @@
    "pause_after": 0.5
   },
   {
-   "n": 160,
+   "n": 157,
    "voice": "EDRIC",
    "role": "dialogue",
    "text": "\"I said it to Maribel. I said it to myself.\"",
@@ -1237,14 +1214,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 161,
+   "n": 158,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "He looked at the ledger on the table.",
    "pause_after": 0.25
   },
   {
-   "n": 162,
+   "n": 159,
    "voice": "EDRIC",
    "role": "dialogue",
    "text": "\"A man ought not to say a thing like that. It is a promise. One ought to know, when one says it, whether it is a promise.\"",
@@ -1252,7 +1229,7 @@
    "pause_after": 0.5
   },
   {
-   "n": 163,
+   "n": 160,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I'd never in my life heard him say anything so near to what he felt. I sat with my hands in my lap and the dress itching at my neck and looked at the back of his head, the thin grey hair and the stoop, and I thought: he's frightened.",
@@ -1262,14 +1239,14 @@
    "pause_after": 0.5
   },
   {
-   "n": 164,
+   "n": 161,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "It wasn't a thought I'd ever had.",
    "pause_after": 0.5
   },
   {
-   "n": 165,
+   "n": 162,
    "voice": "WREN_YOUNG",
    "role": "dialogue",
    "text": "\"A baron who buys a bad debt at a discount,\"",
@@ -1277,14 +1254,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 166,
+   "n": 163,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I said slowly,",
    "pause_after": 0.25
   },
   {
-   "n": 167,
+   "n": 164,
    "voice": "WREN_YOUNG",
    "role": "dialogue",
    "text": "\"has a use for it.\"",
@@ -1292,7 +1269,7 @@
    "pause_after": 0.5
   },
   {
-   "n": 168,
+   "n": 165,
    "voice": "EDRIC",
    "role": "dialogue",
    "text": "\"Quite.\"",
@@ -1300,14 +1277,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 169,
+   "n": 166,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "He turned round. His face was the same as always, tired, polite, lined, but his eyes weren't.",
    "pause_after": 0.25
   },
   {
-   "n": 170,
+   "n": 167,
    "voice": "EDRIC",
    "role": "dialogue",
    "text": "\"That is what I have been trying to say. I don't know what use. I don't, Wren. I have been up the nights, and I don't.\"",
@@ -1315,14 +1292,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 171,
+   "n": 168,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "He put the spectacles on.",
    "pause_after": 0.25
   },
   {
-   "n": 172,
+   "n": 169,
    "voice": "EDRIC",
    "role": "dialogue",
    "text": "\"Now. Go and have your tea. And say nothing to your mother.\"",
@@ -1330,14 +1307,14 @@
    "pause_after": 0.5
   },
   {
-   "n": 173,
+   "n": 170,
    "voice": "WREN_YOUNG",
    "role": "dialogue",
    "text": "\"She knows.\"",
    "pause_after": 0.5
   },
   {
-   "n": 174,
+   "n": 171,
    "voice": "EDRIC",
    "role": "dialogue",
    "text": "\"Yes,\"",
@@ -1345,14 +1322,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 175,
+   "n": 172,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "said my father, after a moment.",
    "pause_after": 0.25
   },
   {
-   "n": 176,
+   "n": 173,
    "voice": "EDRIC",
    "role": "dialogue",
    "text": "\"She knows. She always does.\"",
@@ -1360,14 +1337,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 177,
+   "n": 174,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "He sat down at the long table, among the ledgers, with a stiff motion, like a man lowering himself into cold water.",
    "pause_after": 0.25
   },
   {
-   "n": 178,
+   "n": 175,
    "voice": "EDRIC",
    "role": "dialogue",
    "text": "\"I have written to Baron Voss. It seemed the thing to do. He is, I'm told, coming to look at what he has bought.\"",
@@ -1375,14 +1352,14 @@
    "pause_after": 0.5
   },
   {
-   "n": 179,
+   "n": 176,
    "voice": "WREN_YOUNG",
    "role": "dialogue",
    "text": "\"When?\"",
    "pause_after": 0.5
   },
   {
-   "n": 180,
+   "n": 177,
    "voice": "EDRIC",
    "role": "dialogue",
    "text": "\"In a week.\"",
@@ -1390,21 +1367,21 @@
    "pause_after": 0.5
   },
   {
-   "n": 181,
+   "n": 178,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I stood up. I didn't say anything else. I went out and shut the door quietly behind me, and I stood in the cold passage with my hand on the wood, and I heard, through it, nothing at all. No pen. No page. Only a man sitting in a room full of numbers, not moving.",
    "pause_after": 0.5
   },
   {
-   "n": 182,
+   "n": 179,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "In seventeen years I had never once thought of Edric Ashgrove as a man who could be afraid.",
    "pause_after": 0.5
   },
   {
-   "n": 183,
+   "n": 180,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I stood in the passage a long time. Then I went to find my sister.",
