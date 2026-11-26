@@ -853,7 +853,7 @@ panels:
     action: the knight smiles, pleased with the thought
     lighting: early afternoon sun
     text:
-      - {type: speech, speaker: halden, text: "There's a company of sellswords, the Iron Company, Gage's."}
+      - {type: speech, speaker: halden, text: "There's a company of sellswords, the Iron Company, Gage's.", at: [1.002, 0.409], to: [0.453, 0.271]}
       - {type: speech, speaker: halden, text: "Hard men. Just the sort to break a herd."}
   - id: p79
     frame: full
@@ -864,7 +864,7 @@ panels:
     action: the knight smiles down at the girl as if giving her a present; she looks up at him, very still
     lighting: early afternoon sun
     text:
-      - {type: speech, speaker: halden, text: "They're to have the honour of leading it."}
+      - {type: speech, speaker: halden, text: "They're to have the honour of leading it.", at: [0.616, 0.554], to: [0.413, 0.16]}
   - id: p80
     frame: inset
     location: crossroads_hospice
@@ -885,7 +885,7 @@ panels:
     action: the knight laughs and stops himself, one hand half raised, delighted with his secret
     lighting: early afternoon sun
     text:
-      - {type: speech, speaker: halden, text: "They'll be glad of it. Men like that live for a chance like this."}
+      - {type: speech, speaker: halden, text: "They'll be glad of it. Men like that live for a chance like this.", at: [0.298, 0.494], to: [0.574, 0.253]}
       - {type: speech, speaker: halden, text: "And then, when it's done, I'll come for you, and the King has as good as said—"}
       - {type: speech, speaker: halden, text: "But I mustn't say what the King has said. Not yet."}
   - id: p82
@@ -897,7 +897,7 @@ panels:
     action: the girl smiles up at the knight, a perfect, polite, lovely smile; nothing behind it moves
     lighting: early afternoon sun
     text:
-      - {type: speech, speaker: wren, text: "Thank you, Sir Halden. You're very kind to tell me."}
+      - {type: speech, speaker: wren, text: "Thank you, Sir Halden. You're very kind to tell me.", at: [0.271, 0.651], to: [0.398, 0.355]}
   - id: p83
     frame: half
     location: crossroads_hospice
@@ -907,7 +907,7 @@ panels:
     action: the knight smiles warmly at her, earnest
     lighting: early afternoon sun
     text:
-      - {type: speech, speaker: halden, text: "I wanted you to know, so that you'd pray for us."}
+      - {type: speech, speaker: halden, text: "I wanted you to know, so that you'd pray for us.", at: [1.089, 0.625], to: [0.484, 0.291]}
   - id: p84
     frame: inset
     location: crossroads_hospice
@@ -917,7 +917,7 @@ panels:
     action: the girl, still smiling; her eyes are steady and cold
     lighting: sun
     text:
-      - {type: speech, speaker: wren, text: "I'll pray for them."}
+      - {type: speech, speaker: wren, text: "I'll pray for them.", wrap: 0.277, at: [0.872, 0.668], to: [0.452, 0.415]}
   # ── The gate ────────────────────────────────────────────────────────────────
   - id: p85
     frame: wide
@@ -950,18 +950,18 @@ panels:
     action: the big abbess stands beside the girl in the emptying yard as the dust of the riders settles
     lighting: mid-afternoon sun, settling dust
     text:
-      - {type: speech, speaker: mother_hild, text: "Well. He's very handsome."}
-      - {type: speech, speaker: wren, text: "Yes, Mother."}
+      - {type: speech, speaker: mother_hild, text: "Well. He's very handsome.", to: [0.336, 0.127]}
+      - {type: speech, speaker: wren, text: "Yes, Mother.", to: [0.654, 0.205], at: [0.734, 0.119]}
   - id: p88
     frame: full
     location: crossroads_hospice
     characters: [mother_hild]
-    pose: {mother_hild: 'looking sideways at the girl with her clear grey eyes'}
+    pose: {mother_hild: looking sideways at the girl with her clear grey eyes}
     shot: medium close-up
     action: the abbess looks sideways at the girl with her clear pale eyes, kindly and shrewd
     lighting: mid-afternoon sun
     text:
-      - {type: speech, speaker: mother_hild, text: "And he'll be a great man. Everybody says so."}
+      - {type: speech, speaker: mother_hild, text: "And he'll be a great man. Everybody says so.", at: [0.31, 0.502], to: [0.47, 0.279]}
       - {type: speech, speaker: mother_hild, text: "I'd not keep the other one waiting too long, child. Whoever he is."}
       - {type: speech, speaker: mother_hild, text: "That kind of thing doesn't keep, once you're married."}
   - id: p89
