@@ -40,7 +40,9 @@ Report on the chapter under review, quoting the prose exactly with `ch-NN.md:lin
    gave her (or gave you) a source for.
 5. **Other people.** Characters whose choices didn't make sense from where they stand, or who felt
    flat, there only to serve Wren. Who would you like to know more about, and what question about
-   them is nagging you?
+   them is nagging you? **Motive check:** for every scene where someone summons, questions or
+   confides in someone else, ask "why this person, why now, what do they want?" and flag any scene
+   with no reason you can see, or that feels left over from a different plot.
 6. **Rules of the world.** What you think the rules are (power, the Church, ranks, money, hearts) and
    anywhere the chapter seemed to break a rule you'd inferred earlier.
 7. **Pace.** Where you skimmed, and where you wanted more.

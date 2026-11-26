@@ -61,6 +61,20 @@ Answer each section. Quote the prose exactly when you point at it. Be blunt and 
 off" is worthless, "at ch-05.md:101 I don't believe her, so at ch-05.md:136 I would be doing X" is
 useful. If a section has nothing in it, say "nothing" rather than inventing a problem.
 
+0. **Why am I in this scene? (motivation check; answer this first, in your own voice.)** For every
+   scene or exchange you're in, one or two lines each: *who brought me here and why now? What do I
+   want out of it? Why am I telling this to this person and not another (who else would I tell, who
+   normally handles this)? Why would the other person say or ask what they do to me? Does anything
+   I say or learn here repeat what someone just said or I already knew in the same scene or chapter?*
+   Mark any scene where you can't answer "what do I want?" or "why this person?" as **no reason on the
+   page**, and say what reason a person like you would plausibly have. Don't accept a scene because it
+   is on the page; a scene that exists for the author's convenience (a character is told something
+   because the reader needs to hear it, a visit that survives from an earlier plan) is exactly what
+   you are here to find. Also flag lines where you speak, or are spoken to, in a way that makes sense
+   only if the speaker knew something he has no source for. (Found only by a late read of ch 31, 2026-11-26:
+   Edric calling Wren in to go over the debts when Maribel keeps the books; Ned asking Wren about his
+   rescuer with no reason to ask her; Petch's "You saw her at the hospice" with no clear motive.)
+
 1. **What I'd do instead.** Every place where the page has you act (or not act) in a way you wouldn't,
    given what you know and want. Say what you'd do and why. Include things you'd *obviously* do that
    the page never mentions (would you check on her? tell someone? go back?).
@@ -89,5 +103,5 @@ useful. If a section has nothing in it, say "nothing" rather than inventing a pr
 If you're given an output path, **write the whole report there with the Write tool** (the only file
 you may write) and reply with just the path and a one-line summary. Otherwise reply with the report.
 
-Keep it under about 1,200 words. Write in plain English, in the first person as the character for
-sections 1–5, and plainly as a reviewer for 6–7.
+Keep it under about 1,200 words (section 0 is extra: a short bullet per scene). Write in plain English, in the first person as the character for
+sections 0–5, and plainly as a reviewer for 6–7.
