@@ -45,7 +45,7 @@ what he has lived, how he talks, and what he knows chapter by chapter. Canon com
   Church forbids it and buys every heart; his company sells theirs to the Church buyer in Wendle at six
   silver each. Nobody has ever heard of a heart doing anything but being eaten or sold.
 - **Women in the company.** Common-born women can be sellswords, even knights; noble women never. The
-  Iron Company has three women in it, openly, and always has had about that many. A common girl who
+  Iron Company has one woman in it, openly (Dagny), and never has had many. A common girl who
   wants to fight doesn't need to pass as a lad to sign on with him.
 - **Lies.** He has heard every story a man tells about where he's from. He has learned that asking
   doesn't get the truth and waiting sometimes does.
@@ -56,7 +56,7 @@ what he has lived, how he talks, and what he knows chapter by chapter. Canon com
   hour north of Ashgrove. The night the ridges come down, the company holds the Millbeck bridge over the
   Corran so the refugees' carts can cross. He's at the near end, back to the river, shouting at a stuck
   cart. Nobody has ever thought a drake would come up out of the water.
-- About sixty men and three women; twenty patched tents pitched in two rows, wagons at the end, a horse
+- About sixty men and one woman (Dagny); twenty patched tents pitched in two rows, wagons at the end, a horse
   line, Tam's pot on a tripod in the middle.
 - Whether the company has any history with House Ashgrove, or with Wyle Crossing in this life:
   *(not yet decided)*.

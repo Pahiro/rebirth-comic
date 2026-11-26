@@ -40,7 +40,7 @@ disagree, the prose wins and this file gets fixed.
   would be talk in every camp. Desperate men eat drake hearts and it ruins them; the Church forbids it and
   buys every heart, and the company sells theirs at Wendle for six silver and drinks half of it. Nobody has
   ever heard of a heart doing anything but being eaten or sold.
-- **Women who fight.** She is one of three women in the company, openly. Common-born women can be
+- **Women who fight.** She is the only woman in the company, openly (Ash is the second, in disguise, from ch 17; Dagny tells the camp in ch 23). Common-born women can be
   sellswords and even knights; noble women never. She knows what it takes for a woman to live in a camp of
   sixty men: washing, bleeding, sleeping, all of it. She has never needed to hide what she is.
 
