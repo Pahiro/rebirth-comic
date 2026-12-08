@@ -275,7 +275,10 @@ What makes Wren's narration sound like her. Keep these, but don't lean on them.
 | Thread | Where | Payoff |
 |---|---|---|
 | **"I'd not call it mad."** Quill says it; the Rake "strikes in the spring"; Voss's surveyor twice | ch 33 | Quill sits on the Rake; Voss: "a rogue in Wendle... I should like very much to know who sent him" (ch 36); the strike comes after Wren has gone |
-| **The marsh hums**; "wet and no use. For now." | ch 33, 37 | She lets the surge run into the ground the way the marsh took it (ch 37); the mana spring (arc 4 or later) |
+| **Voss named over Lowrie's Rake** (Quill: "Baron Voss's man, from the deep workings up at Harrow's End") | ch 19, 31, 33 | Wren keeps it from Edric (ch 31); Quill's "Voss's people" (ch 33); Harrow's End (ch 34, 36) |
+| **The marsh hums**; "wet and no use. For now." | ch 33, 37, 38 | She lets the surge run into the ground the way the marsh took it (ch 37); grounding starves Voss's hand and wins the fight (ch 38); the mana spring (arc 4 or later) |
+| **Voss's old Solmere sword**; "I was thought rather good, once" | ch 38 | Left in the test-room; whoever clears the room (Thole, the Church) could carry it; a Solmere fencing school that knew him |
+| **The drakes' cry from the Ironhills** when she grounds into the vein | ch 37, 38 | Ironhills drakes that have twice heard her; arc 4+ |
 | **Maribel: "Somebody has to be good at something you can say out loud"**; "Then I'll write the letters" | ch 33, 40, 43 | Maribel's court work; her oats-and-weather code, Wednesdays (ch 40, 43); the miller's son (Reyne) |
 | **Eleven coppers the bushel**; the Compact's ring of lenders | ch 33, 34 | The frost sale; Compact in arcs 4-9 |
 | **Mistress Hollin: "A lady may show a blade. She may never cross one."** Wren crosses it | ch 34, 38 | Voss (ch 38); the disowning |

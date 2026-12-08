@@ -267,8 +267,10 @@ Night of day 55. Thole and two guards come for her with Rathe: she is fevered; s
 told to stay in the servants' quarters. She goes quietly until the stair, then does not. The isolation room under the assay house:
 twelve cots, straps, a table with a lamp and a black cup, a girl on cot eleven with her face turned from the dropper (no. 19, the
 "small weary practised shake"). She is carried in on a cot. She fights. Voss comes in his shirtsleeves, with the black hand bare. He
-holds her blade, a boot knife Nib hid under the cot, in his bare left hand ("It does something to the hand"). She drops it,
-draws the second knife, goes in under his arm and puts it in his throat. He goes backward over a cot with his hands in the air.
+draws an old Solmere sword (Cored; a mana-edged blade) and fights her round the room. **As written (rebuilt 2026-12-08):** his black hand
+feeds on every touch (he grows younger, his wounds close); she takes the guard's short sword and outfences him, but his edge cuts it through;
+he drags her off the stair and drinks through a hand on her throat; she grounds the surge into the hill, his grip slackens, and she puts
+Hob's boot knife in his throat. He goes back over the table with his hands in the air.
 The guards come in. Hob and Nib come up the old drain. Hob kills one. Clement, who has been standing with his book, writes it all.
 "Write that there were twelve cots." Nib puts Linnet on his back. Wren goes out by the drain.
 
