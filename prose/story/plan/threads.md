@@ -280,6 +280,9 @@ What makes Wren's narration sound like her. Keep these, but don't lean on them.
 | **Voss's old Solmere sword**; "I was thought rather good, once" | ch 38 | Left in the test-room; whoever clears the room (Thole, the Church) could carry it; a Solmere fencing school that knew him |
 | **The drakes' cry from the Ironhills** when she grounds into the vein | ch 37, 38 | Ironhills drakes that have twice heard her; arc 4+ |
 | **Maribel: "Somebody has to be good at something you can say out loud"**; "Then I'll write the letters" | ch 33, 40, 43 | Maribel's court work; her oats-and-weather code, Wednesdays (ch 40, 43); the miller's son (Reyne) |
+| **Rook: "Is it soon?"**; Maribel answers yes and calls it a lie ("It isn't soon") | ch 40 | Rook and Wren's reunion (arc 4); someone answering it truly |
+| **Maribel's hall speech**: Rook as her own charity; "you sent her to that man" for Father; never delivered | ch 40, 41 | Maribel at the disowning (ch 41: stops on the edge of speaking); the Church questioning her later |
+| **Maribel guesses Edric's sum** from the two-column sheet: Wren given up on paper, "the right sum, and I'll be furious anyway" | ch 40, 41 | Her anger at Edric after the striking; reconciliation |
 | **Eleven coppers the bushel**; the Compact's ring of lenders | ch 33, 34 | The frost sale; Compact in arcs 4-9 |
 | **Mistress Hollin: "A lady may show a blade. She may never cross one."** Wren crosses it | ch 34, 38 | Voss (ch 38); the disowning |
 | **Hild's "I can only sign"**; the countersigned Order, signed "Hild Brannoch, Mother of Brindle" (ch 34; her letters are signed "—H.", ch 30. Not the ch 24 stopper: "S.H.B." there is Sir Halden Brask, the visitor); "too old to be thanked / too old to be examined" | ch 34, 43 | Hild's fever ward under the Sisters' own law (ch 43); examined by the Luminant's man; returns as a witness (arc 9) |
