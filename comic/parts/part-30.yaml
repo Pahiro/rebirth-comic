@@ -1,0 +1,813 @@
+# Part 30: Better Offer (prose/chapters/ch-30.md). Summer, year 3, on the Corran; Wren is 17.
+# The Gazette at the fire: Halden betrothed to the Lady Seraphine of Tarrow; "the full strength of the Southern March";
+# Gage stops reading; Dagny takes it and reads the release of "the Lady Wren Ashgrove"; the twins' jokes; Ash laughs in
+# the right place, and her hands go cold. Alone at the water: the Marquess (the old-life memory of the carter, "Ninety
+# dishes ... and swans", the company boiling harness leather, drawn as a new memory with no earlier panel). Gage on
+# the bank: "You laughed in the right place"; "I'm relieved"; "I'd leave the swans. They bite."; "Ash ... I always
+# thought it was short for something"; he takes her watch. Bram awake, the long level look. Lem early on the third
+# day, cap in hand; Gage brings the three letters with the writing turned in: Halden's release ("a better story"),
+# Isolde's "Come home. The creditors have begun.", Hild's "Come. I'll sign." Leave: "Take what you need"; "before we
+# cross the Millbeck". Dagny's waterskin ("Put the linen on" / "I know you know"). Dawn: Bram lifts a hand. The ford;
+# she turns east.
+# Looks: Ash in the mended jerkin with a flat brown wool cap (derived, "with my cap on"); the company in summer.
+# Old-life memory (p27, p28, p29): Cassian at about 30, the Iron Company's winter of hunger (new art, never on the page;
+# style_ref false, faded memory wording).
+# New: corran_camp, corran_bank, gage_tent (sheets); ash_bay (sheet); props gazette, halden_release_letter (sheets),
+# isolde_note, hild_scrap, waterskin, gage_ledger.
+# DRAFT 2026-12-10 for Bennet's review.
+part: 30
+part_title: Better Offer
+cover: p75
+panels:
+  # ── The Gazette ─────────────────────────────────────────────────────────────
+  - id: p01
+    frame: wide
+    scene_break: true
+    location: corran_camp
+    characters: [vanguard_outrider]
+    pose: {vanguard_outrider: 'riding into the camp at a tired trot, a satchel across his chest'}
+    shot: wide shot of the river camp
+    action: a sunburned young outrider rides into the sellswords' river camp in the late afternoon with a satchel across his chest, the willows black on the far bank
+    lighting: hot late summer afternoon
+    text:
+      - {type: narration, text: "The Corran. The Gazette came on a Thursday.", at: [0.743, 0.937]}
+  - id: p02
+    frame: full
+    location: corran_camp
+    characters: [vanguard_outrider, gage]
+    pose: {vanguard_outrider: 'leaning down from the saddle handing over a folded sheet', gage: 'reaching up for it'}
+    shot: medium two-shot
+    action: the outrider leans down from his saddle and hands the folded sheet to the captain
+    props: [gazette]
+    lighting: late afternoon
+  - id: p03
+    frame: inset
+    location: corran_camp
+    characters: []
+    style_ref: panels/22-p07.png
+    shot: close-up of a folded sheet of paper
+    action: a large sheet of grey paper folded in four with a small gold sunburst at its head, sweat-stained at one corner
+    props: [gazette]
+    lighting: late afternoon
+    text:
+      - {type: narration, text: "Nobody read it for the news. We read it for the names."}
+  - id: p04
+    frame: wide
+    location: corran_camp
+    characters: [gage, dagny, brother_odo, bram_hessel, corin_hessel, wren]
+    pose: {gage: 'sitting on a log by the fire with the Gazette open, reading aloud', dagny: 'sitting with her axe-haft across her knees, not looking up', brother_odo: 'stirring the big pot with the ladle', bram_hessel: 'sitting cross-legged arguing', corin_hessel: 'holding up a boot', wren: 'sitting by the fire with a cup, cap on'}
+    shot: wide shot round the fire at dusk
+    action: round the fire after supper by the river at dusk, the captain reads aloud from the Gazette; the priest stirs the big black pot; the twins argue about a boot; the axewoman has her axe across her knees; the lad sits with a cup
+    props: [gazette, tam_pot, tam_ladle]
+    lighting: dusk, firelight, the river going by
+  - id: p05
+    frame: inset
+    location: corran_camp
+    characters: [brother_odo]
+    pose: {brother_odo: 'stirring the pot slowly with the long ladle, like a prayer'}
+    shot: close-up
+    action: the priest stirs the big black pot with the long ladle as though it were a prayer
+    props: [tam_pot, tam_ladle]
+    lighting: firelight
+    text:
+      - {type: narration, text: "Odo had the pot since Scarrow. I gave him the ladle."}
+  - id: p06
+    frame: full
+    location: corran_camp
+    characters: [gage]
+    pose: {gage: 'reading from the Gazette, flat and slow'}
+    shot: medium close-up
+    action: the captain reads in his flat contract voice, the scar pink down the side of his face in the firelight
+    props: [gazette]
+    lighting: firelight
+    text:
+      - {type: speech, speaker: gage, text: "His Majesty has been pleased to announce the betrothal of Sir Halden Brask to the Lady Seraphine,", at: [0.676, 0.656], to: [0.338, 0.325]}
+      - {type: speech, speaker: gage, text: "only daughter of Edmund, Marquess of Tarrow, Warden of the Southern March."}
+  - id: p07
+    frame: full
+    location: corran_camp
+    characters: [corin_hessel, bram_hessel]
+    pose: {corin_hessel: raising his eyebrows, bram_hessel: grinning}
+    shot: medium two-shot of the twins
+    action: the twins trade lines across the fire
+    lighting: firelight
+    text:
+      - {type: speech, speaker: corin_hessel, text: "Tarrow.", at: [0.238, 0.545], to: [0.176, 0.104]}
+      - {type: speech, speaker: bram_hessel, text: "That's a long table.", at: [0.727, 0.686], to: [0.735, 0.46], wrap: 0.269}
+      - {type: speech, speaker: corin_hessel, text: "That's a very long table. I hear they've pheasant."}
+  - id: p08
+    frame: inset
+    location: corran_camp
+    characters: [bram_hessel]
+    pose: {bram_hessel: 'grinning, waving a hand'}
+    shot: close-up
+    action: the twin grins
+    lighting: firelight
+    text:
+      - {type: speech, speaker: bram_hessel, text: "I ate half a pheasant once. The other half was in a lady's hair.", at: [0.497, 0.855], to: [0.456, 0.46]}
+  - id: p09
+    frame: inset
+    location: corran_camp
+    characters: [dagny]
+    pose: {dagny: not looking up from her axe}
+    shot: close-up
+    action: the axewoman doesn't look up
+    lighting: firelight
+    text:
+      - {type: speech, speaker: dagny, text: "Sit down. Go on, Captain.", at: [0.333, 0.713], to: [0.432, 0.338]}
+  - id: p10
+    frame: full
+    location: corran_camp
+    characters: [gage]
+    pose: {gage: reading on}
+    shot: medium close-up
+    action: the captain reads on
+    props: [gazette]
+    lighting: firelight
+    text:
+      - {type: speech, speaker: gage, text: "The Marquess to bring to the Crown's service the full strength of the Southern March in the coming campaigns.", at: [0.385, 0.703], to: [0.345, 0.381]}
+  - id: p11
+    frame: wide
+    gap: pause
+    location: corran_camp
+    characters: [gage, dagny, brother_odo, bram_hessel, corin_hessel, wren]
+    pose: {gage: 'holding the Gazette', dagny: 'still', brother_odo: 'stirring', bram_hessel: 'still', corin_hessel: 'still', wren: 'still'}
+    shot: wide shot round the fire
+    action: a short silence comes down on the fire, every face doing the same sum
+    lighting: firelight
+  - id: p12
+    frame: full
+    location: corran_camp
+    characters: [brother_odo]
+    pose: {brother_odo: 'stirring the pot, speaking mildly to it'}
+    shot: medium close-up
+    action: the round priest speaks mildly to the pot
+    props: [tam_pot, tam_ladle]
+    lighting: firelight
+    text:
+      - {type: speech, speaker: brother_odo, text: "The full strength of the Southern March. Well. That's a change.", at: [0.323, 0.563], to: [0.501, 0.241], wrap: 0.333}
+      - {type: speech, speaker: offpanel, text: "They've been 'needed at home' two years."}
+  - id: p13
+    frame: inset
+    location: corran_camp
+    characters: [bram_hessel]
+    pose: {bram_hessel: dry}
+    shot: close-up
+    action: the twin, dry
+    lighting: firelight
+    text:
+      - {type: speech, speaker: bram_hessel, text: "Now they're family.", at: [0.752, 0.68], to: [0.409, 0.222], wrap: 0.254}
+  - id: p14
+    frame: full
+    location: corran_camp
+    characters: [gage]
+    pose: {gage: 'eyes gone on down the page, his mouth shut'}
+    shot: medium close-up
+    action: the captain's eyes have run on down the column ahead of his voice and stopped; his mouth shuts on whatever comes next
+    props: [gazette]
+    lighting: firelight
+  - id: p15
+    frame: full
+    location: corran_camp
+    characters: [dagny, gage]
+    pose: {dagny: 'reaching her hand out across the fire', gage: 'handing her the Gazette without a word'}
+    shot: medium two-shot across the fire
+    action: the axewoman puts out her hand across the fire for the Gazette and the captain gives it to her without a word and looks into his pipe
+    props: [gazette, gage_pipe]
+    lighting: firelight
+  - id: p16
+    frame: full
+    location: corran_camp
+    characters: [dagny]
+    pose: {dagny: 'reading flat from the Gazette, not looking up'}
+    shot: medium close-up
+    action: the axewoman reads it flat, like a tally of arrows
+    props: [gazette]
+    lighting: firelight
+    text:
+      - {type: speech, speaker: dagny, text: "Sir Halden having honourably released the Lady Wren Ashgrove, a novice of the Sisters of the Dawn at Brindle,", at: [0.305, 0.616], to: [0.343, 0.38]}
+      - {type: speech, speaker: dagny, text: "from a youthful understanding between their houses.", at: [0.692, 0.834], to: [0.519, 0.344]}
+  - id: p17
+    frame: inset
+    location: corran_camp
+    characters: [wren]
+    pose: {wren: 'sitting with the cup, face perfectly still'}
+    shot: close-up
+    action: the lad's face doesn't move
+    lighting: firelight
+  - id: p18
+    frame: full
+    location: corran_camp
+    characters: [bram_hessel, corin_hessel]
+    pose: {bram_hessel: scornful, corin_hessel: grinning}
+    shot: medium two-shot
+    action: the twins
+    lighting: firelight
+    text:
+      - {type: speech, speaker: bram_hessel, text: "Youthful. She was a child."}
+      - {type: speech, speaker: corin_hessel, text: "They'll say that was youthful of him.", at: [0.663, 0.441], to: [0.689, 0.276], wrap: 0.31}
+  - id: p19
+    frame: full
+    location: corran_camp
+    characters: [wren]
+    pose: {wren: 'laughing easily with the cup in hand'}
+    shot: medium close-up
+    action: the lad laughs, easily, at the right place
+    lighting: firelight
+    text:
+      - {type: narration, text: "I laughed. At the right place."}
+  - id: p20
+    frame: half
+    location: corran_camp
+    characters: [corin_hessel, bram_hessel]
+    pose: {corin_hessel: 'laughing', bram_hessel: 'laughing'}
+    shot: medium two-shot
+    action: the twins laugh with her round the fire
+    lighting: firelight
+  - id: p21
+    frame: half
+    location: corran_camp
+    characters: [wren]
+    pose: {wren: 'laughing with the cup in her hand, eyes not laughing'}
+    shot: close-up
+    action: a good laugh that comes out easily; her eyes aren't in it
+    lighting: firelight
+    text:
+      - {type: narration, text: "You could do it in your sleep, Cassian.", at: [0.422, 0.919]}
+  - id: p22
+    frame: inset
+    location: corran_camp
+    characters: [wren]
+    pose: {wren: 'only her hands in frame, setting the cup down on the ground, carefully'}
+    shot: close-up of two hands and a cup
+    action: two hands set a tin cup down carefully on the ground
+    lighting: firelight
+    text:
+      - {type: narration, text: "My hands had gone cold to the wrists."}
+  # ── The Marquess ────────────────────────────────────────────────────────────
+  - id: p23
+    frame: full
+    location: corran_camp
+    characters: [brother_odo]
+    pose: {brother_odo: 'banking the fire with a stick'}
+    shot: medium shot
+    action: the talk has moved on to a horse that cast a shoe; the priest banks the fire
+    lighting: low firelight
+  - id: p24
+    frame: wide
+    scene_break: true
+    location: corran_bank
+    characters: [wren, ash_bay]
+    pose: {wren: 'standing alone at the water with one hand on the horse''s neck', ash_bay: 'standing on the line'}
+    shot: wide shot along the river bank
+    action: alone down at the water on the first watch, the lad stands with a hand on the bay's neck, the river going by in the dark
+    lighting: night, starlight on the water, the willows black
+  - id: p25
+    frame: inset
+    location: corran_bank
+    characters: [wren]
+    pose: {wren: 'staring at the water'}
+    shot: close-up
+    action: the lad stares at the dark water
+    lighting: night
+    text:
+      - {type: narration, text: "I had forgotten the Marquess."}
+  - id: p26
+    frame: inset
+    location: corran_bank
+    characters: [wren]
+    pose: {wren: 'only her hand in frame on the horse''s dark neck'}
+    shot: extreme close-up
+    action: a hand on a bay horse's neck in the dark
+    lighting: night
+    text:
+      - {type: narration, text: "Tarrow. I'd never known whose table it was."}
+  - id: p27
+    frame: bleed
+    location: corran_camp
+    style_ref: false
+    characters: []
+    extras: a carter in a muddy coat talking with awed hands on a frozen road, and behind him, gaunt sellswords in rags round a fire in the snow, boiling harness leather in a pot
+    shot: wide shot of a winter road, as a faded memory
+    action: on a frozen road in deep winter, a carter with an awed face spreads his hands describing a feast, while behind him hungry sellswords crouch round a fire in the snow boiling strips of harness leather; the image washed out like a memory
+    lighting: faded, desaturated memory tones with a soft white vignette, cold winter grey
+    text:
+      - {type: narration, text: "The old life. A wedding at Solmere, the King standing for the groom."}
+      - {type: narration, text: "Ninety dishes, Sergeant. And swans."}
+  - id: p28
+    frame: full
+    location: corran_camp
+    style_ref: false
+    characters: []
+    extras: a line of gaunt hungry sellswords in ragged cloaks queuing in the snow with mess tins
+    shot: medium shot down a line of hungry men, as a faded memory
+    action: a long line of hungry soldiers in the snow holding out mess tins; the image washed out like a memory
+    lighting: faded, desaturated memory tones with a soft white vignette
+    text:
+      - {type: narration, text: "We'd been boiling harness leather that week. I never asked whose barns were full."}
+  - id: p29
+    frame: full
+    location: corran_camp
+    style_ref: false
+    characters: []
+    extras: a broad well-fed lord in rich southern furs at the head of a long laden table, faceless in shadow, and behind him full barns
+    shot: medium shot, as a faded memory
+    action: a lord's long table heaped with food and barns full of grain behind it, the lord himself only a shape in shadow; the image washed out like a memory
+    lighting: faded, desaturated memory tones with a soft white vignette, warm candlelight gone grey
+    text:
+      - {type: narration, text: "The Marquess had never lost a bushel or a son. He'd been weather."}
+  - id: p30
+    frame: full
+    location: corran_bank
+    characters: [wren, ash_bay]
+    pose: {wren: 'standing with her forehead almost against the horse''s neck', ash_bay: 'turning to nose her shoulder'}
+    shot: medium shot
+    action: the bay puts his nose into the lad's shoulder; she stands with him a long time
+    lighting: night
+    text:
+      - {type: narration, text: "A soldier sees the end of a road. Not the people who laid it."}
+  # ── Gage ────────────────────────────────────────────────────────────────────
+  - id: p31
+    frame: full
+    location: corran_bank
+    characters: [gage, wren]
+    pose: {gage: 'standing on the top of the bank with the pipe in his teeth, thumbs in his belt', wren: 'standing upright at the water''s edge, seen in profile, her whole body turned to face the bank, chin lifted toward him'}
+    shot: low medium shot up the bank
+    action: the captain stands on the bank above her with the cold pipe in his teeth; she hadn't heard him, and has swung round on her feet to face him
+    props: [gage_pipe]
+    lighting: night, the last grey light behind him
+    text:
+      - {type: speech, speaker: gage, text: "You've gone very still, lass.", to: [0.676, 0.083], at: [0.36, 0.06]}
+      - {type: speech, speaker: wren, text: "I'm on the watch, Captain.", at: [0.575, 0.492], to: [0.254, 0.271]}
+  - id: p32
+    frame: full
+    location: corran_bank
+    characters: [gage, wren]
+    pose: {gage: 'coming down the bank, looking at the horses, not at her', wren: standing by the bay}
+    shot: medium two-shot
+    action: he comes down the bank and looks at the horses and the water, not at her
+    lighting: night
+    text:
+      - {type: speech, speaker: gage, text: "A lot of men go quiet when a Gazette comes. They're doing sums. You were doing something else.", at: [0.348, 0.551], to: [0.48, 0.25]}
+      - {type: speech, speaker: wren, text: "I was thinking about the Marquess.", at: [0.701, 0.758], to: [0.834, 0.261]}
+  - id: p33
+    frame: full
+    location: corran_bank
+    characters: [gage]
+    pose: {gage: taking the unlit pipe out of his mouth and looking at it}
+    shot: medium close-up
+    action: the captain takes out the unlit pipe and looks at its bowl
+    props: [gage_pipe]
+    lighting: night
+    text:
+      - {type: speech, speaker: gage, text: "My father used to say, when the lords start marrying each other, the rest of us had better start counting our horses.", at: [0.296, 0.637], to: [0.343, 0.38]}
+  - id: p34
+    frame: wide
+    gap: pause
+    location: corran_bank
+    characters: [gage, wren, ash_bay]
+    pose: {gage: 'standing beside her, silent', wren: 'silent', ash_bay: 'shifting its weight'}
+    shot: wide shot of two figures on the dark bank
+    action: they stand side by side in silence; the river goes by; a horse blows out through its nose
+    lighting: night
+  - id: p35
+    frame: full
+    location: corran_bank
+    characters: [gage]
+    pose: {gage: 'turning the pipe over in his fingers, not looking at her'}
+    shot: medium close-up
+    action: the captain turns the pipe over
+    props: [gage_pipe]
+    lighting: night
+    text:
+      - {type: speech, speaker: gage, text: "You laughed in the right place. Back at the fire.", at: [0.242, 0.408], to: [0.273, 0.214]}
+      - {type: speech, speaker: offpanel, text: "Did I?", at: [0.808, 0.402]}
+      - {type: speech, speaker: gage, text: "It must be wearing, getting it in the right place every time.", to: [0.414, 0.436], at: [0.418, 0.665]}
+  - id: p36
+    frame: full
+    location: corran_bank
+    characters: [wren]
+    pose: {wren: 'looking at the water, speaking low and unsteady'}
+    shot: close-up
+    action: she looks at the water and doesn't play the lad
+    lighting: night
+    text:
+      - {type: speech, speaker: wren, text: "I'm not sorry. I thought I would be. It's more like being let out of something.", at: [0.309, 0.681], to: [0.593, 0.343]}
+      - {type: speech, speaker: wren, text: "I'm relieved, Captain. And it feels as though I oughtn't to be.", at: [0.695, 0.878], to: [0.577, 0.375]}
+  - id: p37
+    frame: full
+    location: corran_bank
+    characters: [gage]
+    pose: {gage: 'speaking plainly, as if hearing a man''s trade'}
+    shot: medium close-up
+    action: the captain answers as if she'd told him her father's trade
+    lighting: night
+    text:
+      - {type: speech, speaker: gage, text: "Relief's no sin. I walked out of a lord's gate once, at the end of a bad contract.", at: [0.238, 0.675], to: [0.446, 0.34]}
+      - {type: speech, speaker: gage, text: "My knees shook all the way to the ford.", at: [0.728, 0.752], to: [0.524, 0.355]}
+      - {type: speech, speaker: gage, text: "It doesn't mean you were wrong to want out. It means you'd been carrying it a while.", to: [0.478, 0.36], at: [0.383, 0.953]}
+  - id: p38
+    frame: full
+    location: corran_bank
+    characters: [wren, gage]
+    pose: {wren: nodding at the river, gage: the corner of his mouth moving}
+    shot: medium two-shot
+    action: she nods at the river, and finds her voice
+    lighting: night
+    text:
+      - {type: speech, speaker: wren, text: "He can keep his table. He can have all of it. The swans.", at: [0.284, 0.529], to: [0.408, 0.287]}
+      - {type: speech, speaker: gage, text: "I'd leave the swans. They bite.", to: [0.694, 0.211]}
+  - id: p39
+    frame: inset
+    location: corran_bank
+    characters: [gage]
+    pose: {gage: 'the corner of his mouth moving once in the dark'}
+    shot: close-up
+    action: the corner of the captain's mouth moves, once, and is still
+    lighting: night
+  - id: p40
+    frame: full
+    location: corran_bank
+    characters: [gage]
+    pose: {gage: 'looking at the horses, turning a word over'}
+    shot: medium close-up
+    action: the captain looks at the horses
+    lighting: night
+    text:
+      - {type: speech, speaker: gage, text: "Ash. I always thought it was short for something.", at: [0.312, 0.426], to: [0.454, 0.255]}
+  - id: p41
+    frame: inset
+    location: corran_bank
+    characters: [wren]
+    pose: {wren: 'not answering, looking at the river'}
+    shot: close-up
+    action: she doesn't answer
+    lighting: night
+  - id: p42
+    frame: full
+    location: corran_bank
+    characters: [gage, wren]
+    pose: {gage: 'gentle, taking her place at the horse line', wren: hesitating}
+    shot: medium two-shot
+    action: the captain takes her place at the horse line
+    lighting: night
+    text:
+      - {type: speech, speaker: gage, text: "Nobody on this bank is counting your laughs, lass. I'll take your watch.", at: [0.308, 0.424], to: [0.382, 0.241]}
+      - {type: speech, speaker: wren, text: "Captain...", to: [0.707, 0.31]}
+      - {type: speech, speaker: gage, text: "Go and sleep. Go on.", at: [0.495, 0.724], to: [0.416, 0.289], wrap: 0.319}
+  - id: p43
+    frame: wide
+    location: corran_camp
+    characters: [wren]
+    pose: {wren: 'walking back up through the lines'}
+    shot: wide shot through the sleeping camp
+    action: the lad walks back up through the lines, the cook fires burning down and the men asleep in their blankets
+    lighting: night, embers
+  - id: p44
+    frame: full
+    location: corran_camp
+    characters: [bram_hessel, corin_hessel]
+    pose: {bram_hessel: 'sitting up awake on his blanket with his back against a wagon wheel', corin_hessel: 'asleep beside him with his mouth open'}
+    shot: medium shot by the dying fire
+    action: by the dying fire one twin sits up awake against a wagon wheel while his brother sleeps open-mouthed beside him; the Gazette lies on the wagon bed where anyone could pick it up
+    props: [gazette]
+    lighting: night, embers
+  - id: p45
+    frame: inset
+    location: corran_camp
+    characters: [bram_hessel]
+    pose: {bram_hessel: 'giving a long level look'}
+    shot: close-up
+    action: the twin gives the lad a long level look, as if reading a word in a language he'd only half learned
+    lighting: embers
+  - id: p46
+    frame: full
+    location: corran_camp
+    characters: [bram_hessel]
+    facing: {bram_hessel: back}
+    pose: {bram_hessel: 'lying down with his back turned, pulling the blanket over his shoulder'}
+    shot: medium shot
+    action: he lies down, turns his back and pulls the blanket over his shoulder
+    lighting: embers
+    text:
+      - {type: narration, text: "A lad from the Eastmarch, called Ash, with good boots."}
+  # ── The letters ─────────────────────────────────────────────────────────────
+  - id: p47
+    frame: wide
+    scene_break: true
+    location: corran_camp
+    characters: [lem, lem_mule]
+    pose: {lem: 'on the box of an old cart, whistling through his teeth', lem_mule: 'pulling the cart at its own pace'}
+    shot: wide shot up the river road
+    action: on the third day an old hospice cart with a patched tilt comes up the river road behind a mule, a thin old man in a Sisters' grey coat on the box
+    lighting: bright summer morning
+    text:
+      - {type: narration, text: "Lem came on the third day. He'd never in his life been early."}
+  - id: p48
+    frame: full
+    location: corran_camp
+    characters: [lem, gage]
+    pose: {lem: 'on the box with his cap in his hands', gage: 'coming out of his tent with the pipe in his teeth'}
+    shot: medium shot from a distance
+    action: at the captain's tent the old carter sits with his cap in his hands; the captain comes out; they speak low for as long as it takes to say one short thing twice
+    props: [gage_pipe]
+    lighting: summer morning
+  - id: p49
+    frame: full
+    location: corran_bank
+    characters: [gage, wren, ash_bay]
+    pose: {gage: holding out three letters with the writing turned in against his palm, wren: straightening from rubbing down the horse}
+    shot: medium two-shot
+    action: the captain comes down to the water and holds out three letters, the writing turned in against his palm
+    props: [halden_release_letter, isolde_note, hild_scrap]
+    lighting: summer morning
+    text:
+      - {type: speech, speaker: gage, text: "Letters, lass. From the Mother, by way of the carter. She wants you to have them now.", at: [0.302, 0.526], to: [0.343, 0.269]}
+  - id: p50
+    frame: inset
+    location: corran_bank
+    characters: [gage]
+    pose: {gage: 'looking past her at the road, not at the letters'}
+    shot: close-up
+    action: the captain doesn't look at the letters or at her
+    lighting: summer morning
+    text:
+      - {type: speech, speaker: gage, text: "The carter had them for a lady. I'll be in my tent.", at: [0.121, 0.691], to: [0.379, 0.46]}
+  - id: p51
+    frame: inset
+    location: corran_bank
+    characters: [lem, lem_mule]
+    facing: {lem: back}
+    pose: {lem: 'watering the mule with his back to everyone', lem_mule: 'not drinking'}
+    shot: medium shot
+    action: down at the river the carter waters the mule with his back to all of them; the mule isn't thirsty
+    lighting: summer morning
+  - id: p52
+    frame: full
+    location: corran_camp
+    characters: [wren]
+    pose: {wren: 'standing hidden behind the wagon, breaking a gold seal'}
+    shot: medium shot
+    action: behind the wagon where nobody can see, the lad breaks a gold wax seal pressed a little crooked
+    props: [halden_release_letter]
+    lighting: hot sun on the wagon sheet
+  - id: p53
+    frame: inset
+    location: corran_camp
+    characters: [wren]
+    pose: {wren: 'only her hands in frame holding the open letter'}
+    shot: close-up of a handsome slanting hand on cream paper
+    action: close lines in a fine handsome slanting hand
+    props: [halden_release_letter]
+    lighting: hot sun
+    text:
+      - {type: narration, text: "Lady Wren. It is with the deepest regard that I write to release you."}
+  - id: p54
+    frame: full
+    location: corran_camp
+    characters: [wren]
+    pose: {wren: 'reading, very still'}
+    shot: medium close-up
+    action: she reads, very still
+    props: [halden_release_letter]
+    lighting: hot sun
+    text:
+      - {type: narration, text: "The realm, I find, has its own ideas about how a story should end."}
+      - {type: narration, text: "With every good wish for your future usefulness to the Sisters. H. Brask.", at: [0.721, 0.805]}
+  - id: p55
+    frame: inset
+    location: corran_camp
+    characters: [wren]
+    pose: {wren: 'only her hands in frame, a fly walking on the page'}
+    shot: extreme close-up
+    action: a fly walks up the page of the letter in the sun
+    props: [halden_release_letter]
+    lighting: hot sun
+    text:
+      - {type: narration, text: "A better story."}
+  - id: p56
+    frame: full
+    location: corran_camp
+    characters: [wren]
+    pose: {wren: 'looking up from the letter, calm and cold'}
+    shot: close-up
+    action: she waits for the anger and it doesn't come
+    lighting: hot sun
+    text:
+      - {type: narration, text: "He's written to Father in the same terms. Someone is going to pay for it."}
+  - id: p57
+    frame: inset
+    location: corran_camp
+    characters: [wren]
+    pose: {wren: 'only her hands in frame, unfolding a half-sheet with a green seal'}
+    shot: close-up
+    action: a half-sheet of white paper with a small green seal, three short lines in a small upright hand
+    props: [isolde_note]
+    lighting: hot sun
+    text:
+      - {type: narration, text: "Wren. Come home. The creditors have begun. I.", at: [0.224, 0.885]}
+  - id: p58
+    frame: inset
+    location: corran_camp
+    characters: [wren]
+    pose: {wren: 'reading the half-sheet again'}
+    shot: close-up
+    action: she reads it three times
+    props: [isolde_note]
+    lighting: hot sun
+  - id: p59
+    frame: inset
+    location: corran_camp
+    characters: [wren]
+    pose: {wren: 'only her hands in frame, unfolding a tiny scrap of grey paper'}
+    shot: close-up
+    action: a tiny scrap of grey paper torn from a ward book, a few cramped lines
+    props: [hild_scrap]
+    lighting: hot sun
+    text:
+      - {type: narration, text: "Come. I'll sign. The Luminant's office has begun to ask after every novice's rolls. H.", at: [0.257, 0.904]}
+  # ── Leave ───────────────────────────────────────────────────────────────────
+  - id: p60
+    frame: full
+    location: corran_camp
+    characters: [wren]
+    pose: {wren: 'standing outside a tent, waiting'}
+    shot: medium shot
+    action: the lad stands outside the captain's tent until he says come in
+    lighting: afternoon
+    text:
+      - {type: speech, speaker: offpanel, text: "Come in."}
+  - id: p61
+    frame: full
+    scene_break: true
+    location: gage_tent
+    characters: [gage, wren]
+    pose: {gage: 'sitting on his cot with a ledger on his knee and the pipe in his teeth', wren: 'standing just inside the open flap'}
+    shot: medium two-shot
+    action: in his tent the captain sits on his cot with a ledger open on his knee at a blank page; the lad stands inside the open flap
+    props: [gage_ledger, gage_pipe]
+    lighting: daylight through the open flap
+    text:
+      - {type: speech, speaker: wren, text: "I need leave, Captain."}
+      - {type: speech, speaker: gage, text: "How long?"}
+  - id: p62
+    frame: full
+    location: gage_tent
+    characters: [wren]
+    pose: {wren: 'standing straight, choosing words'}
+    shot: medium close-up
+    action: she tells him only what's true
+    lighting: daylight
+    text:
+      - {type: speech, speaker: wren, text: "I don't know. A month. Perhaps more. A family matter. At home.", at: [0.314, 0.474], to: [0.443, 0.236]}
+      - {type: speech, speaker: offpanel, text: "Home."}
+  - id: p63
+    frame: inset
+    location: gage_tent
+    characters: [wren]
+    pose: {wren: 'standing, thinking'}
+    shot: close-up
+    action: she doesn't say Brindle
+    lighting: daylight
+    text:
+      - {type: narration, text: "I thought, perhaps, he'd known for some while.", at: [0.379, 0.927]}
+  - id: p64
+    frame: full
+    location: gage_tent
+    characters: [gage]
+    pose: {gage: 'turning a page of the ledger and writing, or pretending to'}
+    shot: medium close-up
+    action: the captain turns the page and writes something, or pretends to
+    props: [gage_ledger]
+    lighting: daylight
+    text:
+      - {type: speech, speaker: gage, text: "Take what you need.", at: [0.295, 0.473], to: [0.469, 0.274], wrap: 0.262}
+      - {type: speech, speaker: gage, text: "You'll want to be back before we cross the Millbeck. After that I can't hold your place.", at: [0.679, 0.629], to: [0.522, 0.345]}
+  - id: p65
+    frame: full
+    location: gage_tent
+    characters: [gage]
+    pose: {gage: 'looking up, patient brown eyes'}
+    shot: close-up
+    action: he looks up with patient brown eyes
+    lighting: daylight
+    text:
+      - {type: speech, speaker: offpanel, text: "I know."}
+      - {type: speech, speaker: gage, text: "You don't know. But you will. Go on, lass.", at: [0.616, 0.635], to: [0.463, 0.193], wrap: 0.342}
+  - id: p66
+    frame: full
+    location: corran_bank
+    characters: [wren, ash_bay]
+    pose: {wren: 'fastening the girth of the saddled horse, her pack tied on', ash_bay: 'saddled'}
+    shot: medium shot
+    action: in the dark before the light changes she has the bay saddled and her pack on him and is fastening the girth
+    lighting: the dark grey before dawn, one lantern on the picket line
+  - id: p67
+    frame: full
+    location: corran_bank
+    characters: [dagny, wren]
+    pose: {dagny: standing a yard off holding out a full waterskin, wren: taking it}
+    shot: medium two-shot
+    action: the axewoman stands a yard off with her braids pinned up and holds out a full waterskin; the lad takes it
+    props: [waterskin]
+    lighting: the dark grey before dawn, one lantern on the picket line
+    text:
+      - {type: speech, speaker: dagny, text: "Something about your mother.", at: [0.245, 0.427], to: [0.285, 0.159], wrap: 0.218}
+      - {type: speech, speaker: wren, text: "My mother wrote to me.", to: [0.793, 0.249]}
+      - {type: speech, speaker: dagny, text: "Aye. I'll bet she did.", to: [0.269, 0.182], wrap: 0.279}
+  - id: p68
+    frame: full
+    location: corran_bank
+    characters: [dagny]
+    pose: {dagny: looking at the horse's near front hoof}
+    shot: medium close-up
+    action: the axewoman looks at the horse's foot
+    lighting: the dark grey before dawn, one lantern on the picket line
+    text:
+      - {type: speech, speaker: dagny, text: "He's not shod right on the near fore. See to it before you go.", at: [0.317, 0.507], to: [0.341, 0.214]}
+  - id: p69
+    frame: full
+    location: corran_bank
+    characters: [dagny]
+    facing: {dagny: back}
+    pose: {dagny: 'stopped, walking away, her back to the lad'}
+    shot: medium shot
+    action: the axewoman turns to go and stops with her back to her
+    lighting: the dark grey before dawn, one lantern on the picket line
+    text:
+      - {type: speech, speaker: dagny, text: "A day on the road before anyone who isn't ours. Put the linen on.", to: [0.564, 0.181], at: [0.292, 0.084]}
+  - id: p70
+    frame: wide
+    location: corran_bank
+    characters: [wren, ash_bay]
+    pose: {wren: 'at the end of the picket line in the dark, her back to the horses', ash_bay: 'standing'}
+    shot: wide shot of the dark horse line
+    action: in the dark of the last stall of the picket line, the lad stands with her back to the horses, alone
+    lighting: the dark before dawn
+  - id: p71
+    frame: inset
+    location: corran_bank
+    characters: [wren]
+    pose: {wren: standing with the waterskin}
+    shot: close-up
+    action: the lad had bound it an hour before in the dark
+    lighting: the dark grey before dawn, one lantern on the picket line
+    text:
+      - {type: speech, speaker: wren, text: "I know.", to: [0.505, 0.185], at: [0.006, 0.142]}
+      - {type: speech, speaker: offpanel, text: "Aye. I know you know.", at: [0.031, 0.718], wrap: 0.331}
+  - id: p72
+    frame: wide
+    location: corran_camp
+    characters: [wren, ash_bay, brother_odo]
+    pose: {wren: 'riding through the lines at a walk with her cap on and her head down', ash_bay: 'walking', brother_odo: 'stirring the pot by the fire'}
+    shot: wide shot through the waking camp
+    action: at dawn the lad rides through the waking lines at a walk, cap on and head down; the priest is stirring the big pot; nobody says a word
+    props: [tam_pot, tam_ladle]
+    lighting: grey dawn
+  - id: p73
+    frame: inset
+    location: corran_camp
+    characters: [bram_hessel]
+    pose: {bram_hessel: 'sitting up on his blanket, lifting one hand off his knee'}
+    shot: close-up
+    action: the twin sits up on his blanket and lifts one hand off his knee, once, and puts it down
+    lighting: grey dawn
+  - id: p74
+    frame: full
+    location: corran_bank
+    characters: [wren, ash_bay]
+    pose: {wren: 'riding through the ford', ash_bay: 'wading'}
+    shot: medium shot
+    action: the lad rides through the ford below the willows, the water to the horse's knees
+    lighting: dawn
+  - id: p75
+    frame: bleed
+    location: corran_camp
+    characters: [wren, ash_bay]
+    facing: {wren: back}
+    pose: {wren: 'stopped on the far bank, looking back over her shoulder', ash_bay: 'standing'}
+    shot: wide shot from behind the rider across the river
+    action: from the far bank she looks back at the camp, the smoke going up, the tents and the horse line, and the great ruined country behind it with the sun on the burned hills
+    lighting: early morning sun
+    text:
+      - {type: narration, text: "Come home, my mother had written. Two words."}
+  - id: p76
+    frame: inset
+    location: corran_camp
+    characters: [wren]
+    pose: {wren: 'looking back, her face older than the lad''s'}
+    shot: close-up
+    action: her face, looking back
+    lighting: early morning
+    text:
+      - {type: narration, text: "Every person I'd ever loved had a different way of asking me to come.", at: [-0.051, 0.106]}
+  - id: p77
+    frame: wide
+    location: kings_road
+    characters: [wren, ash_bay]
+    pose: {wren: riding away east at a walk, ash_bay: walking}
+    shot: wide shot of a lone rider on a road
+    action: the lone rider turns the bay east along the road through burned country, at a walk
+    lighting: morning
+    text:
+      - {type: narration, text: "I wanted to be the lad for as long as I could.", at: [0.735, 0.995]}

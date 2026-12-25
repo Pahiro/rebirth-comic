@@ -16,6 +16,14 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 SOURCE = ROOT / "prose" / "chapters"
+REWRITE = ROOT / "prose" / "rewrite"
+
+
+def source(chapter):
+    """ch-NN is canon (prose/chapters); rw-NN is the rewrite's draft of new chapter NN (prose/rewrite/ch-NN.md)."""
+    if chapter.startswith("rw-"):
+        return REWRITE / f"ch-{chapter[3:]}.md"
+    return SOURCE / f"{chapter}.md"
 
 
 def paragraphs(text):
@@ -32,7 +40,7 @@ def paragraphs(text):
 
 
 def segment(chapter):
-    text = (SOURCE / f"{chapter}.md").read_text(encoding="utf-8")
+    text = source(chapter).read_text(encoding="utf-8")
     segs = []
     qn = 0
     for pi, para in enumerate(paragraphs(text)):

@@ -27,7 +27,8 @@ text[] item fields:
   at:    [x, y] fractions of the panel: exact centre of an in-panel element (set by dragging it
          in the editor app); it overrides pos and is left out of the automatic stacking.
   size:  text size multiplier (1.2 = 20% bigger); the balloon grows with it.
-  wrap:  line width as a fraction of the panel's lettering width (default 0.40, narration 0.62):
+  wrap:  line width as a fraction of the panel's lettering width (default 0.40, narration 0.62; short
+         balloons are broken over more lines to come out round unless wrap is set):
          smaller makes a taller, narrower balloon, larger a wider, flatter one.
   angle: (sfx only) rotation in degrees.  color: (sfx only) fill colour.
   style: dragon | storm | grove | tide | rot | shade | dawn: a special-voice
@@ -57,10 +58,12 @@ Panel framing (manhwa layout, composed per scene):
 """
 import argparse
 import math
+import threading
 import re
 import shutil
 import subprocess
 import sys
+from collections import OrderedDict
 from pathlib import Path
 
 import yaml
@@ -226,6 +229,35 @@ def balanced_wrap(text, font, max_w):
     return wrap(text, font, hi)
 
 
+ROUND = 1.45        # balloons without a wrap: aim for this width : height
+ROUND_LINES = 4     # only short lines are re-broken to get there; longer ones are tall enough already
+ROUND_ONE = 1.7     # one or two rows that can't break any further (a single long word) get taller until this round
+
+
+def round_wrap(text, font, lines, size_of):
+    """Break a short line over more rows while that brings the balloon closer to round."""
+    off = lambda ls: abs(math.log(size_of(ls)[0] / size_of(ls)[1] / ROUND))   # noqa: E731
+    best = lines
+    widest = max((font.getlength(w) for w in str(text).split()), default=0)
+    while len(lines) < ROUND_LINES:
+        # the widest measure that gives one more row, then evened out
+        lo, hi, more = widest, max(font.getlength(l) for l in lines), None
+        while hi - lo > 2:
+            mid = (lo + hi) / 2
+            got = wrap(text, font, mid)
+            if len(got) > len(lines):
+                lo, more = mid, got
+            else:
+                hi = mid
+        more = more or wrap(text, font, widest)
+        if len(more) <= len(lines) or len(more) > ROUND_LINES:
+            break
+        lines = balanced_wrap(text, font, max(font.getlength(l) for l in more))
+        if off(lines) < off(best):
+            best = lines
+    return best
+
+
 def text_block(lines, font):
     asc, desc = font.getmetrics()
     lh = int((asc + desc) * 1.12)
@@ -255,7 +287,16 @@ class Item:
         font = fonts.get(style, size)
         self.base = strip_w
         max_w = strip_w * float(spec.get("wrap") or (0.62 if self.kind == "narration" else 0.40))
-        self.lines = balanced_wrap(fonts.safe(spec.get("text", ""), style), font, max_w)
+        text = fonts.safe(spec.get("text", ""), style)
+        self.lines = balanced_wrap(text, font, max_w)
+        k = 1.18 if self.kind == "thought" else 1.08 if self.kind == "song" else 1.0
+
+        def radii(lines):      # ellipse that circumscribes the text box, with breathing room
+            w, h, _ = text_block(lines, font)
+            return (w / 2) * 1.30 * k + 16, (h / 2) * 1.40 * k + 14
+        rounder = self.kind not in ("narration", "sfx") and not spec.get("wrap") and self.lines
+        if rounder:
+            self.lines = round_wrap(text, font, self.lines, radii)
         tw, th, self.lh = text_block(self.lines, font)
         self.tw = tw
         if self.kind == "narration":
@@ -266,10 +307,9 @@ class Item:
                 self._sfx = self._sfx.rotate(spec["angle"], expand=True, resample=Image.BICUBIC)
             self.w, self.h = self._sfx.width / SS, self._sfx.height / SS
         else:
-            # ellipse that circumscribes the text box, with breathing room
-            k = 1.18 if self.kind == "thought" else 1.08 if self.kind == "song" else 1.0
-            self.rx = (tw / 2) * 1.30 * k + 16
-            self.ry = (th / 2) * 1.40 * k + 14
+            self.rx, self.ry = radii(self.lines)
+            if rounder and len(self.lines) <= 2:
+                self.ry = max(self.ry, self.rx / ROUND_ONE)
             self.w, self.h = 2 * self.rx, 2 * self.ry
         self.cx = self.cy = 0
 
@@ -1023,6 +1063,48 @@ def find_art(comic, part, panel):
     return next((c for c in candidates if c.exists()), None)
 
 
+class Cache:
+    """A small thread-safe last-used cache. Off (size 0) on the command line; the editor turns it on,
+    so moving a balloon doesn't decode and resize the same art again."""
+
+    def __init__(self):
+        self.size, self.data, self.lock = 0, OrderedDict(), threading.Lock()
+
+    def get(self, key, make):
+        if not self.size:
+            return make()
+        with self.lock:
+            if key in self.data:
+                self.data.move_to_end(key)
+                return self.data[key]
+        value = make()
+        with self.lock:
+            self.data[key] = value
+            while len(self.data) > self.size:
+                self.data.popitem(last=False)
+        return value
+
+
+FRAMED = Cache()      # finished frames: art cropped, resized and bordered
+
+
+def stamp(path):
+    st = Path(path).stat()
+    return str(path), st.st_mtime_ns, st.st_size
+
+
+def framed(art, art_path, w, h, panel, frame):
+    key = (stamp(art_path), int(w), int(h), frame,
+           repr([panel.get(k) for k in ("mirror", "focus", "zoom", "tilt")]))
+
+    def make():
+        img = art
+        if panel.get("mirror"):
+            img = art.transpose(Image.Transpose.FLIP_LEFT_RIGHT)
+        return frame_panel(img, w, h, panel, frame)
+    return FRAMED.get(key, make).copy()
+
+
 def cover(img, w, h, focus, zoom=1.0):
     """Crop to the w:h aspect around focus (fractions), then resize: like CSS object-fit: cover.
     zoom > 1 crops tighter, so the focus can pan on both axes."""
@@ -1261,10 +1343,6 @@ def layout(comic, part, script, fonts, W):
             wf, ratio = FRAMES[f]
             art_path = find_art(comic, part, panel)
             art = Image.open(art_path) if art_path else None
-            if art is not None and panel.get("mirror"):
-                # flip left-right; keep .filename so the keep-clear map is still found (and flipped too)
-                art = art.transpose(Image.Transpose.FLIP_LEFT_RIGHT)
-                art.filename = str(art_path)
             if not art_path:
                 notes.append(f"{panel['id']}: no image found, used placeholder")
             if f == "half":
@@ -1314,7 +1392,7 @@ def layout(comic, part, script, fonts, W):
         rects = {}
         for panel, f, art, x, w, h in boxes:
             yy = top + (row_h - h) / 2
-            img = frame_panel(art, w, h, panel, f) if art else placeholder(w, h, panel["id"])
+            img = framed(art, art.filename, w, h, panel, f) if art else placeholder(w, h, panel["id"])
             if not art and f != "bleed":
                 ImageDraw.Draw(img).rectangle((0, 0, img.width - 1, img.height - 1), outline=INK, width=BORDER)
             img.pid = panel["id"]          # lets the editor find this panel in a context render

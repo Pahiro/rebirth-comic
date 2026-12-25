@@ -49,7 +49,7 @@ class PanelInfo:
             self.wmap = self.wmap.transpose(Image.Transpose.FLIP_LEFT_RIGHT)
             for k in ("faces", "hands", "people"):
                 info[k] = [[1 - b[2], b[1], 1 - b[0], b[3], *b[4:]] for b in info.get(k, [])]
-        self.px = self.wmap.load()
+        self.px, self.msize = self.wmap.load(), self.wmap.size
         # the crop letter.cover() takes of the art, as fractions of the image
         W, H = art_size
         w, h = rect[2] - rect[0], rect[3] - rect[1]
@@ -84,8 +84,9 @@ class PanelInfo:
         x0, y0, cw, ch = self.crop
         u = x0 + (sx - r[0]) / (r[2] - r[0]) * cw
         v = y0 + (sy - r[1]) / (r[3] - r[1]) * ch
-        mx = min(self.wmap.width - 1, max(0, int(u * self.wmap.width)))
-        my = min(self.wmap.height - 1, max(0, int(v * self.wmap.height)))
+        mw, mh = self.msize
+        mx = min(mw - 1, max(0, int(u * mw)))
+        my = min(mh - 1, max(0, int(v * mh)))
         return self.px[mx, my] / 255
 
 
@@ -183,22 +184,28 @@ def place(it, info, others, taken, prev, strip_w, margin, below_limit):
     r = info.rect
     rx, ry = it.w / 2, it.h / 2
     target = getattr(it, "auto_target", None)
-    best = None
+    # Everything but coverage is cheap, so score that first and then test coverage from the most
+    # promising spot down, stopping once the rest can't win (coverage never lowers a cost).
+    spots = []
     min_cy = prev.rect[1] + ry + 0.45 * prev.h if prev is not None else -1e9
     xs = range(int(margin + rx), int(strip_w - margin - rx) + 1, 16)
     y_lo, y_hi = int(r[1] - ry * 0.9), int(min(r[3] + ry * 0.9, below_limit - ry))
+    # only what this balloon or its tail could reach matters, not the whole strip
+    reach = ry + min(rx, ry) + 140
+    taken = [o.rect for o in taken if o.rect[3] > y_lo - reach and o.rect[1] < y_hi + reach]
+    others = [o for o in others if o[3] > y_lo - reach and o[1] < y_hi + reach]
     for cy in range(y_lo, y_hi + 1, 12):
         if cy < min_cy:
             continue
         for cx in xs:
             rect = (cx - rx, cy - ry, cx + rx, cy + ry)
-            if any(not (rect[2] + 8 <= o.rect[0] or o.rect[2] + 8 <= rect[0] or
-                        rect[3] + 8 <= o.rect[1] or o.rect[3] + 8 <= rect[1]) for o in taken):
+            if any(not (rect[2] + 8 <= o[0] or o[2] + 8 <= rect[0] or
+                        rect[3] + 8 <= o[1] or o[3] + 8 <= rect[1]) for o in taken):
                 continue
             # the balloon must touch its own panel: keep its centre within the panel's span
             if not (r[0] - rx * 0.3 <= cx <= r[2] + rx * 0.3 and r[1] - ry * 0.8 <= cy <= r[3] + ry * 0.8):
                 continue
-            cost = COVER_W * coverage(cx, cy, rx, ry, info, others)
+            cost = 0.0
             if target:
                 d = math.hypot(cx - target[0], cy - target[1])
                 cost += TAIL_W * max(0.0, d - min(rx, ry)) / strip_w
@@ -209,16 +216,22 @@ def place(it, info, others, taken, prev, strip_w, margin, below_limit):
                 L = min(d, min(rx, ry) + 120)
                 ux, uy = (target[0] - cx) / (d or 1), (target[1] - cy) / (d or 1)
                 pts = [(cx + ux * L * f, cy + uy * L * f) for f in (0.55, 0.7, 0.85, 1.0)]
-                if any(inside(o.rect, x, y) for o in taken for x, y in pts):
+                if any(inside(o, x, y) for o in taken for x, y in pts):
                     cost += TAIL_CROSS
             cost += ORDER_W * (cy - r[1]) / max(1, r[3] - r[1])
             if it.kind == "narration":     # captions like the top of the panel
                 cost += ORDER_W * 2 * (cy - r[1]) / max(1, r[3] - r[1])
-            if best is None or cost < best[0]:
-                best = (cost, cx, cy)
+            spots.append((cost, len(spots), cx, cy))
+    best = None
+    for cost, n, cx, cy in sorted(spots):
+        if best is not None and cost > best[0]:
+            break
+        full = (cost + COVER_W * coverage(cx, cy, rx, ry, info, others), n, cx, cy)
+        if best is None or full < best:
+            best = full
     if best is None:
         return None
-    it.cx, it.cy = best[1], best[2]
+    it.cx, it.cy = best[2], best[3]
     if target:
         it.target = target
     return best[0]

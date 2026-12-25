@@ -1,0 +1,45 @@
+[
+ {
+  "id": "p06",
+  "after": "p05",
+  "before": "p07",
+  "at": "2026-12-20 22:05:49",
+  "art": [
+   "43-p06.png"
+  ],
+  "lines": [
+   "  - id: p06",
+   "    frame: full",
+   "    location: kings_road",
+   "    characters: [wren]",
+   "    pose: {wren: 'in a brown smock and breeches, kneeling by a milestone with her ankle up on it, driving the edge of a stone into the shackle'}",
+   "    shot: medium shot",
+   "    action: by a milestone she sets the cuff on her ankle against the stone and brings a stone down on its seam",
+   "    lighting: morning"
+  ]
+ },
+ {
+  "id": "p07",
+  "after": "p05",
+  "before": "p08",
+  "at": "2026-12-20 22:05:49",
+  "art": [
+   "43-p07.png"
+  ],
+  "lines": [
+   "  - id: p07",
+   "    frame: inset",
+   "    location: kings_road",
+   "    characters: [wren]",
+   "    pose: {wren: 'only her hand and ankle in frame, fingers on an iron cuff splitting along its seam, the back of the hand to the viewer, smooth and unmarked'}",
+   "    shot: extreme close-up",
+   "    fx: [{power: wren, from: her fingers, to: the iron cuff, flow: strike, shape: a small ember glow at her fingertips where they press the seam of the cuff}]",
+   "    action: under her fingers the iron cuff on her ankle splits open along its seam",
+   "    lighting: morning",
+   "    text:",
+   "      - {type: sfx, text: \"KRAK\"}",
+   "    scene: Early morning beside the King's Road. Wren, alone and on the run, is breaking off the last iron with her returning strength.",
+   "    injury: {wren: a red raw ring round her right ankle bone}"
+  ]
+ }
+]

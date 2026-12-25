@@ -27,6 +27,10 @@ HOST = "root@192.168.1.199"
 SHELF = "/media/shared/usb/downloads/audiobooks/Bennet/Seven Held the World"
 LEDGER = AUDIO / "shelf.json"
 LOCAL = AUDIO / "results"
+# (list in queue.json, file stem, library folder, ledger). The rewrite has its own folder, beside the old edition.
+seen_other = set()
+EDITIONS = [("requests", "ch", SHELF, LEDGER),
+            ("rewrite", "rw", SHELF + " (rewrite)", AUDIO / "shelf-rewrite.json")]
 
 
 def remote():
@@ -45,8 +49,14 @@ def say(msg):
     print(msg, flush=True)
 
 
-def once(seen_failed):
-    queue = json.loads((AUDIO / "queue.json").read_text())["requests"]
+def once(seen_failed, only=None):
+    return all([deliver(seen_failed, *e) for e in EDITIONS if not only or e[1] == only])
+
+
+def deliver(seen_failed, key, stem, SHELF, LEDGER):
+    queue = json.loads((AUDIO / "queue.json").read_text()).get(key, [])
+    if not queue:
+        return True
     newest = {}
     for r in queue:
         newest[r["chapter"]] = r          # later entries win
@@ -61,8 +71,8 @@ def once(seen_failed):
         rid = req["request_id"]
         if ledger.get(str(ch)) == rid:
             continue
-        name = f"{rid}_ch-{ch:02d}.mp3"
-        fail = f"{rid}_ch-{ch:02d}.failed.txt"
+        name = f"{rid}_{stem}-{ch:02d}.mp3"
+        fail = f"{rid}_{stem}-{ch:02d}.failed.txt"
         if fail in present:
             if fail not in seen_failed:
                 seen_failed.add(fail)
@@ -70,6 +80,11 @@ def once(seen_failed):
                 say(f"FAILED {rid} ch {ch}: {txt[:300]}")
             continue
         if name not in present:
+            # Instinct sometimes uploads only a split or lower-bitrate copy. Say so once instead of waiting in silence.
+            other = sorted(f for f in present if f.startswith(f"{rid}_{stem}-{ch:02d}") and ".mp3" in f)
+            if other and rid not in seen_other:
+                seen_other.add(rid)
+                say(f"waiting for {name}; so far only {', '.join(other)}")
             pending.append(ch)
             continue
         LOCAL.mkdir(exist_ok=True)
@@ -80,10 +95,12 @@ def once(seen_failed):
             continue
         dest = f"{SHELF}/{ch:02d} - {req['title']}.mp3"
         tmp = f"{SHELF}/.incoming-{name}"
-        r = run("scp", "-q", "-o", "BatchMode=yes", str(LOCAL / name), f"{HOST}:{tmp}", timeout=600)
+        r = run("ssh", "-o", "BatchMode=yes", HOST, f"mkdir -p {shlex.quote(SHELF)}", timeout=60)
+        if not r.returncode:
+            r = run("scp", "-q", "-o", "BatchMode=yes", str(LOCAL / name), f"{HOST}:{tmp}", timeout=600)
         if not r.returncode:
             r = run("ssh", "-o", "BatchMode=yes", HOST,
-                    f"chmod 666 {shlex.quote(tmp)} && mv -f {shlex.quote(tmp)} {shlex.quote(dest)}", timeout=60)
+                    f"mkdir -p {shlex.quote(SHELF)} && chmod 666 {shlex.quote(tmp)} && mv -f {shlex.quote(tmp)} {shlex.quote(dest)}", timeout=60)
         if r.returncode:
             say(f"copy of {name} to the shelf failed, will retry: {r.stderr.strip()[-200:]}")
             pending.append(ch)
@@ -91,7 +108,7 @@ def once(seen_failed):
         ledger[str(ch)] = rid
         LEDGER.write_text(json.dumps(dict(sorted(ledger.items(), key=lambda kv: int(kv[0]))), indent=1) + "\n")
         say(f"shelved ch {ch} {req['title']} ({rid})")
-    waiting = [c for c in pending if f"{newest[c]['request_id']}_ch-{c:02d}.failed.txt" not in seen_failed]
+    waiting = [c for c in pending if f"{newest[c]['request_id']}_{stem}-{c:02d}.failed.txt" not in seen_failed]
     return not waiting
 
 
@@ -99,10 +116,11 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--watch", action="store_true")
     ap.add_argument("--every", type=int, default=120)
+    ap.add_argument("--only", choices=["ch", "rw"], help="one edition: ch = the old one, rw = the rewrite")
     a = ap.parse_args()
     failed = set()
     while True:
-        done = once(failed)
+        done = once(failed, a.only)
         if done:
             say("all queued chapters are on the shelf" + (f" (failed: {len(failed)})" if failed else ""))
             return

@@ -1,5 +1,8 @@
 # Master Fane
 
+> **Edition 3 (2026-12-22):** he is left alive in the pen, having heard Lady Wren named, and runs because of it. Plan: `plan/rewrite-framework.md`, scene list in `plan/outline-arc1.md`. Chapter
+> numbers below are the old ones.
+
 Duke Merrow's steward. He wrote the letter that brought the Ashgroves to court (ch 8), and is on the
 page in person from ch 10. This file is his inner life: what he has lived, how he talks, and what he
 knows chapter by chapter. Canon comes from the prose (`prose/chapters/`); when this file and the prose

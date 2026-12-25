@@ -9,7 +9,7 @@ bible (`plan/concept.md`, `world/power-and-seal.md`, the outlines); the arc 3 le
 
 ## Who she is (as of the end of ch 44)
 
-- **Age:** 18 (the Church's notice, ch 43: "of the age of eighteen years, tall for her age, slender, black hair cut short, pale
+- **Age:** 17 (the Church's notice, ch 43: "of the age of seventeen years, tall for her age, slender, black hair cut short, pale
   skin, a mole upon the right cheek"). Eleven years older than Rook. Born into the day of Cassian's erasure; in this world Cassian
   Vale never existed.
 - **Looks:** black hair, cropped to a hand's breadth since a barn at Sallow Cross (ch 11) and cut short again in arc 3; pale skin;
@@ -17,7 +17,7 @@ bible (`plan/concept.md`, `world/power-and-seal.md`, the outlines); the arc 3 le
   pupil-less eyes when the power shows (ch 40, 41). No scars from the hearts: "the one who chose the dragons' power carries
   no mark at all" (`world/power-and-seal.md`).
 - **Rank and name:** born Lady Wren Ashgrove, Ninth Grade by the Kindling stone, a novice of the Sisters of the Dawn at Brindle
-  (her cover, arc 2). **Struck from the Roll of the House of Ashgrove by her father on day 63 of the arc 3 calendar (ch 41);
+  (her cover, arc 2). **Struck from the Roll of the House of Ashgrove by her father on day 65 of the arc 3 calendar (ch 41);
   outlawed by the Church; ten gold, alive.** Leader of the Ninth.
 - **Two lives.** *Cassian Vale:* a smith's son from Ember Cross, channels found at 14, Ascendant at 32 ("a stage that existed only in
   old songs"), killed the elder dragon Vharoth, poisoned with honeyed wine at the King's feast in Solmere by Halden, his shield-brother,
@@ -46,6 +46,7 @@ Stage is human cultivation; dominion is what an Elder's heart gives (`world/powe
 | 8 (ch 5) | Tempered | The first drake heart: dark-sight, hearing, no cold, strength past her size, fast healing |
 | 14 (ch 9) | Tempered, shows as high Cored | Wins the Trials on skill alone; the stone has "nothing to hear" |
 | 15 (ch 13) | **Radiant** | Breaks through at the Ashfall, too early and by force; channels bleed for weeks |
+| 18–19 (new 54) | **Sovereign** | Sarneth's heart: the eighth breath, and the sea. Breath counts are in `power-and-seal.md` |
 | arc 2 (ch 26-28) | Radiant | **The Drover's heart**, her first true dragon's: "a cask, and a sun". No dominion, a large surge and a drive to *gather* |
 
 - **Mana through what she touches** (the edge into a blade, a candle smothered through its holder). Reaches across the air only since the
@@ -95,7 +96,10 @@ and at Rook's stair in Wendle.
 - **Rook:** her heart. Eleven years younger; the only person she has told "home". Does not know about the hearts (arc 6).
 - **Maribel:** sister and partner; knows the power since ch 40 (not the rebirth). Writes her in grain-and-weather code through Quill.
 - **Edric:** struck her name (ch 41); said "I let you go" and "Are you hurt?" (ch 39). She cannot tell how much is strategy and how much is love;
-  that ambiguity is the point until arc 10.
+  that ambiguity is the point until arc 10. *(Decided 2026-12-20.)* The anger of the hall is mostly gone by ch 44: after
+  Quill's report (ch 43) the soldier in her reads the strike as the only move, one she has made herself. What she can't
+  settle is the "Yes" and that he gave her no sign. Ch 77: Maribel gives her proof of the love ("wrong about her for
+  seventeen years"), not the strategy. Ch 133: the laid place, his tears, "Are you hurt?"
 - **Isolde:** brushed her hair and tied the ribbon; says little; "I've been afraid *for* you."
 - **Hob and Nib:** her people; Hob is Rook's and Linnet's keeper, Nib is Quill's runner who sat in the dark and "didn't mind a bit".
 - **Quill:** quartermaster-to-be; "It only gets to be the shape you are."
@@ -103,6 +107,11 @@ and at Rook's stair in Wendle.
 - **Hild:** countersigned the Order; saved thirty-one children by the Sisters' law. Not to be thanked.
 - **Enemies:** Halden (the Champion; performed mercy, private fear), Ser Matthias Crewe (the hunter, scar on the jaw), Examiner Lisle (the legalist),
   Crane (arc 6), the Church.
+
+**Rook (decided 2026-12-21).** This Rook is not the old life's, and to Wren she matters as much, if not more. Cassian
+couldn't reach his Rook at the altar; losing this one by her own order (arc 4, the order ashore) is the worst thing she
+can imagine. Ch 56: she finds her alive on the reef, holds on and can't let go. Ch 57: she can't let her out of arm's
+reach, and turns that fear into the promise Rook needs: she'll be told where, never told to stay.
 
 ## Who knows what about her, at the end of ch 44
 
@@ -131,7 +140,7 @@ and at Rook's stair in Wendle.
 - **Ch 40:** waits two days; Isolde's brush; Maribel is shown the power and loves her anyway; "I'm so tired of being the one who knows."
 - **Ch 41:** the Roll; "No" once; the flare; the dawnmilk; the cart; Petch's salute; Hob mouths "Ten"; Isolde's curtain.
 - **Ch 42:** Cassian's escort lore; the pin; the choice ("Some of them will die, and it will be me"); the gathering; Aubrey's voice and not turning her head.
-- **Ch 43:** the milk wears off; she breaks the cuff and refuses to be Ash; the ribbon on the hilt (she tells herself Maribel tied it, then Maribel's note shows it was Isolde and she says nothing); Quill's verdict; Rook: "I thought about it."
+- **Ch 43:** the milk wears off; she refuses to be Ash; the ribbon on the hilt (she tells herself Maribel tied it, then Maribel's note shows it was Isolde and she says nothing); Quill's verdict; Rook: "I thought about it."
 - **Ch 44:** Gage: "Is this you?"; the three asks; terms; the Ninth; "Wherever you are."
 
 ## Lines she holds to (echo-check these)
@@ -145,6 +154,8 @@ and at Rook's stair in Wendle.
 
 ## Open questions (for Bennet)
 
-1. Eye colour is never fixed on the page; only the gold is shown.
+1. Eye colour: settled. Sage green, first said on the page in ch 57, sea-clear at the edges after Sarneth's heart.
 2. Does Cassian's "prisoner" lore (ch 42) need a second source (he rode escort for the Church once)?
 3. Does she ever tell Rook about Linnet's route (old-life Rook's black trials)? Never explained on the page.
+4. **Wick** (proposal, 2026-12-21): her silence to him over Rook stays in ch 54-58 (Bennet's choice; Rook does the forgiving). Does she speak
+   to him about it in a later arc? He is Quill's runner, so the chance is her next time in Wendle.

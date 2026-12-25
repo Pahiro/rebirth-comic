@@ -7,10 +7,11 @@ the finished prose is in `prose/chapters/`, and the comic pipeline is the `webto
 decided is a proposal for him to sign off.
 
 **Workflow:** `docs/framework.md` is the order of work for a new chapter, a prose change, or the end of an arc
-(plan → draft → housekeeping → review → prose sign-off → **audio** → separate comic go → **comic**). Run
+(plan → draft → housekeeping → review → **audio** → prose sign-off → separate comic go → **comic**). Run
 `python prose/story/tools/pipeline.py status` and `changed` per that doc before starting anything.
-Audio is requested straight after prose sign-off; the comic only after Bennet's own go. Never push audio or comic
-requests without his say-so for that batch.
+Audio is requested as soon as a chapter is reviewed, so Bennet can review it by ear before approving (2026-12-17: his
+go to push stands for reviewed chapters). The comic only after Bennet's own go. Never push audio for unreviewed prose, and never push comic requests
+without his say-so for that batch.
 
 ## Project map
 
@@ -26,23 +27,28 @@ requests without his say-so for that batch.
 | `comic/panels/NN-pMM.png` | Generated panel art (part NN, panel MM). |
 | `comic/out/`, `comic/site/` | Lettered output and the reader site. |
 | `comic/handoff.json`, `handoff-inbox/` | The Instinct image-generation hand-off (via `handoff.py`). |
-| `prose/archive/` | Earlier and alternative editions of the prose (`source-v1-2026-11-19/`, `source-instinct/`). Not canon. The Instinct edition was adopted as canon 2026-11-20 (its chapters are now `prose/chapters/`); keep its `README-source-instinct.md` (decisions for Bennet), `PROTOCOL-source-instinct.md` (the tightened review protocol) and `reviews/ch-NN.md` (every edit and why) as the record. Edit `prose/chapters/`, not the archive copies. |
+| `prose/rewrite/` | Drafts of the edition 3 rewrite, under **new** chapter numbers (1-57). Not canon until an arc is approved and swapped into `prose/chapters/`. |
+| `prose/archive/` | `edition-2-2026-12-22/` is the full 58-chapter edition (prose, bible, audio and comic scripts) saved before the rewrite. Also earlier and alternative editions of the prose (`source-v1-2026-11-19/`, `source-instinct/`). Not canon. The Instinct edition was adopted as canon 2026-11-20 (its chapters are now `prose/chapters/`); keep its `README-source-instinct.md` (decisions for Bennet), `PROTOCOL-source-instinct.md` (the tightened review protocol) and `reviews/ch-NN.md` (every edit and why) as the record. Edit `prose/chapters/`, not the archive copies. |
 | `docs/comic-handoff.md` | The Drive hand-off folder protocol for image requests. |
 | `prose/story/samples/` (if present) | Older pipeline samples. Not canon. |
-| `audio/` | The full-cast audiobook. `cast.yaml` (voices), `labels/ch-NN.txt` (who reads each quote), `scripts/ch-NN.json` (built by `tools/build.py`; prose verbatim), `tools/handoff_queue.py`, `tools/samples.py` (sends chapters to Instinct via `Comic Handoff/<folder>/audio/`), `queue.json` (what's been sent), `tools/casting.py` (builds the casting page from `casting/template.html` and `casting/voices.json`, published as the "Seven Held the World Casting" artifact; Bennet's A/B picks are in its database and get applied with `samples.py --approve`). `tools/shelf.py --watch` moves finished chapters from Drive to the AudiobookShelf library (Proxmox host `root@192.168.1.199`, `/media/shared/usb/downloads/audiobooks/Bennet/Seven Held the World/`, `NN - Title.mp3`); `shelf.json` records which request each shelf file came from. After editing a chapter's prose, rebuild its script: a new quote changes the numbering, and the build fails until the labels are fixed. Re-queues are patches: lines carry a content-hash `id`, unchanged ones are marked `keep`, and Instinct reuses them from its line store on Drive (`results/lines/`), rendering only the changed lines (see `audio/drive-README.md`). |
+| `audio/` | The full-cast audiobook. `cast.yaml` (voices), `labels/ch-NN.txt` (who reads each quote), `scripts/ch-NN.json` (built by `tools/build.py`; prose verbatim), `labels/rw-NN.txt` and `scripts/rw-NN.json` (the edition 3 rewrite, new numbers), `tools/carry_labels.py` (copies labels from the old chapter), `tools/handoff_queue.py` (`--rewrite --reuse auto` for the rewrite), `tools/samples.py` (sends chapters to Instinct via `Comic Handoff/<folder>/audio/`), `queue.json` (what's been sent), `tools/casting.py` (builds the casting page from `casting/template.html` and `casting/voices.json`, published as the "Seven Held the World Casting" artifact; Bennet's A/B picks are in its database and get applied with `samples.py --approve`). `tools/shelf.py --watch` moves finished chapters from Drive to the AudiobookShelf library (Proxmox host `root@192.168.1.199`, `/media/shared/usb/downloads/audiobooks/Bennet/Seven Held the World/`, `NN - Title.mp3`); `shelf.json` records which request each shelf file came from. The rewrite goes to "Seven Held the World (rewrite)" (`shelf-rewrite.json`), delivered by the systemd user service `rebirth-shelf` (`shelf.py --watch --only rw`, every 5 minutes; log: `journalctl --user -u rebirth-shelf`). Don't run a second copy for `rw` while it is active. `audio/reviews/*.md` are listening scripts of arc reviews and plans for Bennet, rendered to MP3 locally by `tools/review_tts.sh` (soundstage's Qwen3-TTS on the GPU, not Instinct). After editing a chapter's prose, rebuild its script: a new quote changes the numbering, and the build fails until the labels are fixed. Re-queues are patches: lines carry a content-hash `id`, unchanged ones are marked `keep`, and Instinct reuses them from its line store on Drive (`results/lines/`), rendering only the changed lines (see `audio/drive-README.md`). |
 
 `*.yaml.bak` files are backups. Never read lore from them.
 
 ## The story bible (`prose/story/`)
 
-Read **all** of these before writing or outlining a chapter. Lore lives here so that the prose never
-has to explain it.
+Lore lives here so that the prose never has to explain it. Read **all** of these when **outlining an arc**.
+For a single chapter, the reading set in "Before writing" below is enough.
 
 | File | What it settles |
 |---|---|
+| `plan/rewrite-framework.md` | **Read first (from 2026-12-22).** Which chapters of arcs 1-4 are rewritten, revised or left alone (57 chapters), old-to-new numbers, what keeps a reader reading, the cliffhanger rules, the rules for Wren, drakes and power, order of work. Wins over the series map and old outlines for these arcs. |
+| `plan/edition3-as-written.md` | What the edition 3 drafts in `prose/rewrite/` change, chapter by chapter, with inventions Bennet hasn't approved marked (P). |
+| `plan/series-map.md` | Read second. Arcs 4–10 built from the characters: each arc's engine (one chain of causes), what everyone wants, the two-sentence solution and its cost, chapter one-liners. Also the tests every arc and chapter must pass (§2) and why arc 3's plot went wrong (§1). Proposal from 2026-12-17, awaiting Bennet's sign-off. |
+| `characters/voices.md` | The voice sheet: how each speaker talks, what they never say, the rules for every conversation, and which in-world words each person would really use. Keep it open while writing dialogue. |
 | `plan/concept.md` | The premise, Wren's life stage by stage, the Grades and the Kindling Rite, the open questions. |
 | `plan/ending-and-arcs.md` | The ending, the Seven Elder dragons, the series arcs and **the timeline and ages**. |
-| `plan/outline-arcN.md` | Chapter-by-chapter outline for arc N. Arcs 1 and 2 exist; arc 3 ("The Examination", rebuilt 2026-11-25) has signed-off scene lists and drafted prose (ch 30-44), revised after a continuity review and the Maribel/Edric/Isolde passes (2026-11-25, `prose/story/characters/reviews/arc3-*.md`), awaiting Bennet's review. |
+| `plan/outline-arcN.md` | Chapter-by-chapter outline for arc N. Arcs 1 and 2 exist; arc 3 ("The Examination", rebuilt 2026-11-25) has signed-off scene lists and drafted prose (ch 30-44), revised after a continuity review and the Maribel/Edric/Isolde passes (2026-11-25, `prose/story/characters/reviews/arc3-*.md`), awaiting Bennet's review. Arc 4 ("The Drowned Queen", ch 45–58): shape signed off 2026-12-17; `outline-arc4.md` v0.1 has wants, scene lists and timeline, awaiting sign-off. |
 | `plan/pacing-review.md` | The comic rules and the **callback ledger** (every plant and its payoff). |
 | `world/power-and-seal.md` | Power stages, the rules of the seal, the fight scale per arc. |
 | `world/mana-visuals.md` | How mana looks on the page (colour, light, direction). Accepted. |
@@ -57,7 +63,7 @@ has to explain it.
 | `world/bestiary.md` | Drakes and their kinds: each land's drakes take after its Elder (Cinderlands: ash-drake, slag-back, cinder-kite), which ones spit tar (only true dragons and Elders breathe fire), body plans for the comic, sketches for later arcs. Cinderlands kinds canon (ch 25–26); other lands are sketches. |
 | `working/review-checklist.md` | The expanded chapter review checklist (a superset of "Review the draft" below); use it before any part script. |
 | `working/chapter-audit.md` | The ch 1–29 audit (2026-11-13): findings, callback-density verdicts, exposition flags for the comic. Working notes, not lore. |
-| `characters/` | One file per character: history, voice, and a **knowledge ledger by chapter** (what they know, how, what they suspect). Each has a review agent in `.claude/agents/` (Sonnet) that reads a chapter *as* that character, following `characters/_protocol.md`. Sifted findings go in `characters/reviews/`. Run the characters on the page over every new chapter, with `first-reader` and `repeat-checker`, before Bennet sees it. |
+| `characters/` | One file per character: history, voice, and a **knowledge ledger by chapter** (what they know, how, what they suspect). Each has a review agent in `.claude/agents/` (Sonnet) that reads a chapter *as* that character, following `characters/_protocol.md`. Sifted findings go in `characters/reviews/`. **When to run them (Bennet, 2026-12-17, to save usage):** not per chapter. Run them once per arc, in batch, at the arc's end (framework §3), plus `first-reader` on an arc's climax chapters if wanted. `story-judge` (Opus 5.6; is it a good story?) runs on a scene list before sign-off when a chapter is new or risky, and once per arc. While drafting, the character files and `voices.md` do their job. |
 | `working/revision-arc1-2.md` | The arc 1–2 revision (from 2026-11-19): method, Bennet's decisions, findings, status by batch. |
 | `working/digests/ch-NN.md` | One ~400-word neutral digest per chapter (who's present, what happens, who learns what, held-to lines, end state), written from the prose only. Review agents read these for earlier chapters instead of the full text. Regenerate a chapter's digest whenever its prose changes; `tools/build_presence.py` warns about stale ones (line count in the header no longer matches). |
 | `working/presence.md` | Generated index of which chapters each character is named in. Agents check it first and skip chapters they're not in. Rebuild with `python3 prose/story/tools/build_presence.py` after prose changes. |
@@ -80,8 +86,14 @@ which one is the third).
 
 ## Before writing a new chapter's prose (`prose/chapters/ch-NN.md`)
 
-1. Read the whole story bible above and the outline for the current arc (`prose/story/plan/outline-arcN.md`).
-   If the arc has no chapter-by-chapter outline yet, write one first and get Bennet's sign-off.
+1. Read the **reading set**: `plan/rewrite-framework.md`, `plan/series-map.md` (the arc's section and §2), `characters/voices.md`, the
+   outline for the current arc (`prose/story/plan/outline-arcN.md`), the file of every character on the page,
+   and the previous chapter. Then grep the rest of the bible for each rule, place or custom the chapter
+   touches. If the arc has no chapter-by-chapter outline yet, read the whole bible, write the outline from the
+   arc's section of the series map, and get Bennet's sign-off.
+1b. **Wants before scenes.** Under the chapter's entry, one line per person on the page: what they want in this
+   chapter, and what they'd do about it if Wren weren't there. The scenes follow from those wants. If a scene
+   needs someone to act against theirs, change the scene.
 2. Reread the previous chapter's prose, and any earlier chapter the outline calls back to, so
    echoed lines are quoted exactly.
 3. From the callback ledger in `pacing-review.md`, list every plant and payoff that falls in this
@@ -113,6 +125,14 @@ Get Bennet's sign-off on 8 and 9 before writing the chapter.
 
 Run this over the finished prose, fix what it finds, then show Bennet:
 
+- **Logic before detail** (`series-map.md` §2): each problem is solved by someone's in-character choice, not by
+  a rule or a procedure; the chapter rests on at most the arc's one mechanism; nobody acts against their want.
+- **Dialogue:** the rules at the top of `characters/voices.md`. No procedure spoken aloud, no one telling the
+  listener what they know, no speech over ~60 words unless it's a reading or a story, world words only from
+  people who'd use them.
+- **Fixing a hole:** when a check below finds a "how?" or "why?", fix it by simplifying the plot, then by an
+  object or act, then by leaving it unsaid. A line of explanation is the last resort, and never a speech
+  (arc 3 got heavier with every explanatory fix).
 - **Repeats:** does any scene, beat or line do the same job as another, in this chapter or an earlier one?
 - **Sources:** does everything Wren knows, expects or plans for come from the page?
 - **Cost to others:** when Wren acts, who else is affected (family, servants, Rusk, the people she
@@ -188,6 +208,14 @@ planned, not padded: every fight location gets a `map` in bible.yaml, every acti
 `positions` and `camera`, and each fight gets a beat sheet (who moves where, in order) so frames follow
 on from each other (`references/action-staging.md`). Plan this when the chapter's scene list is made,
 so the prose carries enough distinct moves.
+
+### Say what is going on (`scene:`)
+Every panel is drawn alone, so each scene's first panel gets a `scene:` line: who is doing what to whom, where everyone
+in the room is, what glows and why (Bennet, 2026-12-20, after 38/p66). It carries to later panels in the same place; write a
+new one when the situation turns. `action` says what is seen in this frame, as plain facts, with no similes copied from the prose.
+`check_script.py` lists panels with no scene in force and actions with similes.
+In a mapped place, `present:` gives everyone else in the room a spot and a pose (Bennet, 2026-12-20: Clement and Thole vanished
+during the Voss fight). Wider shots then include whoever the camera would see. Update it whenever someone moves, falls or leaves.
 
 ### Flashback / memory panels
 A panel that shows something the reader has already seen is **the earlier panel itself, faded**, not

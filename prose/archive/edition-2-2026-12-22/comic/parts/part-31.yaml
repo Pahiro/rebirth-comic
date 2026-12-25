@@ -1,0 +1,828 @@
+# Part 31: Come Home (prose/chapters/ch-31.md). Summer, year 3; Wren is 17.
+# Brindle at dusk: she washes at the trough behind the barn and becomes a novice; Hild signs the leave ("Your face is a
+# shut door"; "I've lied to the Church for you for two years"; Ward Three). "Wren Ashgrove, aged seventeen." Ashgrove
+# at dusk from Lem's cart: the new raw-oak gateposts, the lime trees cut to the black and greening, the ladder on the
+# leads, the waster on the rack. Mags ("You're grey as a pot"); Hob takes the long lint sack with Brenna's sword to the
+# loft ("Behind the second beam"). Maribel at the stairs ("He didn't deserve you." "I'm relieved." "It's mutton").
+# Supper for four at the long table, short smoky candles, Edric's ledger; "Many a house has been better pleased to be
+# released than to be bound"; Isolde folds her napkin in half and in half again: she has lost. Morning, the chapel
+# yard: Petch and fourteen of twenty; Ned asks after the lad who pulled him out ("If I hear, I'll say"); Bess takes his
+# arm; Petch: "Lady Wren Ashgrove, on her knees in the straw." The library at two: Pike has sold the debt at a discount
+# to Baron Voss of the Ironhills; "I said it would come right"; "A baron who buys a bad debt at a discount has a use for
+# it"; he's coming in a week. The passage: no pen, no page; he's afraid.
+# FLAG for Bennet: Ned Coster. Ch 15 gives him "a wife who sang" and part 18 drew him as about 35, bearded; ch 31 calls
+# him "a big, plain, fair-haired farm lad, twenty" and has Bess take his arm. The script keeps the drawn Ned and doesn't
+# repeat his age; the prose needs one of the two fixed.
+# Looks: Wren in the habit and coif at Brindle and on the cart; at home from p52 a plain day dress Maribel laid out
+# (derived), cropped hair bare. Maribel (about 21) in a plain dark gown, hair pinned up, ink on her forefinger; Isolde
+# in a dark gown, hair braided close; Edric with spectacles; Petch thinner; the levy in their own coats.
+# Ledger: manor_gate and manor_front in summer with the new raw-oak gateposts; the lime trees; the ladder.
+# Memory panels made locally with memory_panel.py (not sent to Instinct): p49 from 18-p68, p63 from 19-p68.
+# New: manor_library, chapel_yard (sheets); props hall_supper_31 (sheet), lint_sack.
+# DRAFT 2026-12-10 for Bennet's review.
+part: 31
+part_title: Come Home
+cover: p12
+panels:
+  # ── Brindle ─────────────────────────────────────────────────────────────────
+  - id: p01
+    frame: wide
+    scene_break: true
+    location: crossroads_hospice
+    characters: [wren, ash_bay]
+    pose: {wren: 'leading the bay into the hospice stable in the last of the light, cap on', ash_bay: 'walking'}
+    shot: wide shot of the hospice yard at dusk
+    action: in the last of the light the lad leads the bay into the hospice stable across an empty yard
+    lighting: dusk, the last light
+  - id: p02
+    frame: full
+    location: crossroads_hospice
+    characters: [wren]
+    pose: {wren: 'bent over a stone trough behind the barn, splashing water on her face, cap off'}
+    shot: medium shot
+    action: behind the hospice barn she washes fast in the cold stone trough in the dusk, her cap off and her cropped dark hair wet
+    lighting: dusk
+  - id: p03
+    frame: inset
+    location: crossroads_hospice
+    characters: [wren]
+    pose: {wren: 'only her hands in frame, pulling a grey wool habit on over her head'}
+    shot: close-up
+    action: grey wool comes down over a lad's shirt, as fast as she can, before anyone in Brindle sees a lad ride in
+    lighting: dusk
+  - id: p04
+    frame: full
+    location: hild_tent
+    characters: [mother_hild, wren]
+    pose: {mother_hild: 'sitting upright behind her camp desk, hands folded, wire spectacles pushed up on her forehead', wren: standing in front of the desk in the habit and coif}
+    shot: medium two-shot
+    action: in the abbess's tent at dusk the old abbess sits square behind her desk with a stamped half-sheet already lying on it; the novice stands before her
+    props: [hild_scrap]
+    lighting: one lamp turned low
+    text:
+      - {type: speech, speaker: mother_hild, text: "Your face is a shut door.", at: [0.653, 0.57], to: [0.651, 0.289]}
+      - {type: speech, speaker: wren, text: "Yes, Mother.", to: [0.297, 0.161]}
+  - id: p05
+    frame: full
+    location: hild_tent
+    characters: [mother_hild]
+    pose: {mother_hild: pushing a half-sheet across the desk}
+    shot: medium close-up
+    action: the abbess pushes the stamped leave across the desk
+    lighting: lamplight
+    text:
+      - {type: speech, speaker: mother_hild, text: "Somebody's hand is behind it. Sir Halden's letter reached you.", at: [0.283, 0.418], to: [0.513, 0.212]}
+      - {type: speech, speaker: offpanel, text: "It did."}
+  - id: p06
+    frame: full
+    location: hild_tent
+    characters: [mother_hild]
+    pose: {mother_hild: putting the wire spectacles on and looking through them}
+    shot: medium close-up
+    action: she puts the spectacles on and looks at the novice through them
+    lighting: lamplight
+    text:
+      - {type: speech, speaker: mother_hild, text: "Then be a novice for a while. A very respectable one. Being sorry for yourself in a quiet way.", at: [0.27, 0.615], to: [0.456, 0.312]}
+      - {type: speech, speaker: mother_hild, text: "A girl put aside by a champion is allowed her grey face. I'll say you've gone home to your mother.", at: [0.686, 0.867], to: [0.514, 0.343]}
+  - id: p07
+    frame: full
+    location: hild_tent
+    characters: [mother_hild, wren]
+    pose: {mother_hild: looking at the lamp, wren: standing}
+    shot: medium two-shot
+    action: the abbess looks at the lamp
+    lighting: lamplight
+    text:
+      - {type: speech, speaker: wren, text: "Thank you."}
+      - {type: speech, speaker: mother_hild, text: "Don't. I've lied to the Church for you for two years, child. I'm too old to be thanked for it.", at: [0.388, 0.609], to: [0.525, 0.37]}
+  - id: p08
+    frame: full
+    location: hild_tent
+    characters: [mother_hild]
+    pose: {mother_hild: 'waving her out, already looking at papers'}
+    shot: medium close-up
+    action: the abbess sends her out
+    lighting: lamplight
+    text:
+      - {type: speech, speaker: mother_hild, text: "There's a girl in Ward Three with a cough who'll be glad to see you. Then be somebody's good daughter for a week.", at: [0.319, 0.596], to: [0.541, 0.24]}
+  - id: p09
+    frame: inset
+    location: crossroads_ward
+    characters: []
+    style_ref: panels/22-p07.png
+    shot: close shot of a doorway with a board beside it
+    action: a closed ward door with a small slate board hung beside it chalked with one word, as if nobody passes without the abbess's leave
+    lighting: lamplight
+    text:
+      - {type: narration, text: "Ward Three was the fever ward. Nobody went through that door without her leave."}
+  - id: p10
+    frame: inset
+    location: hild_tent
+    characters: [wren]
+    pose: {wren: 'standing in the lamplight, about to speak and not speaking'}
+    shot: close-up
+    action: the novice has the whole of it on her tongue, and doesn't say it
+    lighting: lamplight
+    text:
+      - {type: narration, text: "Hild had never asked me anything. I'd come to rely on it.", at: [0.389, 0.923]}
+  - id: p11
+    frame: wide
+    location: crossroads_hospice
+    characters: [wren]
+    pose: {wren: standing alone in the dark yard in her habit}
+    shot: wide shot
+    action: the novice stands alone in the dark hospice yard in her habit
+    lighting: night, a few lit tent walls
+    text:
+      - {type: narration, text: "Wren Ashgrove, aged seventeen. Like a lesson I'd been set.", at: [0.329, 0.917]}
+  # ── Home ────────────────────────────────────────────────────────────────────
+  - id: p12
+    frame: bleed
+    scene_break: true
+    location: manor_gate
+    characters: [lem, wren, lem_mule]
+    pose: {lem: 'driving the cart in through the gate', wren: 'sitting in the back of the cart on a sack with her hands in her lap', lem_mule: 'pulling the cart'}
+    shot: wide shot looking down to the gateway
+    action: at dusk an old hospice cart comes in between two new gateposts of pale raw oak with saw marks on them, the gate standing open on new iron hinges, its long grey shadow across the gravel; the novice sits in the back on a sack
+    props: [farm_cart, lint_sack]
+    lighting: summer dusk, long shadows
+  - id: p13
+    frame: inset
+    location: manor_gate
+    characters: []
+    style_ref: panels/24-p01.png
+    shot: close-up of a new gatepost
+    action: a pale new oak gatepost with the saw marks still on it, a bright new iron hinge
+    lighting: summer dusk
+    text:
+      - {type: narration, text: "It hadn't been charged for. Nobody had said why."}
+  - id: p14
+    frame: wide
+    location: manor_front
+    characters: []
+    style_ref: panels/24-p01.png
+    shot: wide shot up the drive to the house
+    action: the drive up to the grey house between lime trees cut back to black stumps putting out a thin green fuzz; a ladder against one end of the roof where somebody is mending the leads
+    lighting: summer dusk
+    text:
+      - {type: narration, text: "Home. It was smaller."}
+  - id: p15
+    frame: inset
+    location: practice_yard
+    characters: []
+    style_ref: panels/22-p07.png
+    shot: medium shot of a rack in a weedy yard
+    action: in the practice yard grass grows between the cobbles; a single wooden waster hangs on the rack in the dusk like a coat nobody came back for
+    props: [rusk_waster]
+    lighting: summer dusk
+  - id: p16
+    frame: full
+    location: manor_front
+    characters: [old_mags]
+    pose: {old_mags: 'setting a cup down on the kitchen step and hurrying across the gravel'}
+    shot: medium shot
+    action: old Mags in her black puts her cup down on the kitchen step and comes across the gravel faster than she's moved in ten years
+    lighting: summer dusk
+  - id: p17
+    frame: full
+    location: manor_front
+    characters: [old_mags, wren]
+    pose: {old_mags: holding the novice's face in both hands, wren: standing still}
+    shot: medium two-shot
+    action: the old cook takes the novice's face in both hands
+    lighting: summer dusk
+    text:
+      - {type: speech, speaker: old_mags, text: "Lady Wren. You're thin.", wrap: 0.348}
+      - {type: speech, speaker: wren, text: "I'm well, Mags.", to: [0.618, 0.195], wrap: 0.232, at: [0.562, 0.116]}
+  - id: p18
+    style_ref: panels/22-p07.png
+    frame: full
+    location: manor_front
+    characters: [old_mags]
+    pose: {old_mags: 'standing back, her face working'}
+    shot: medium close-up
+    action: the cook stands back, her face working
+    lighting: summer dusk
+    text:
+      - {type: speech, speaker: old_mags, text: "You are not. You're grey as a pot. Your mother's been up since the letters. She hasn't sat down.", to: [0.411, 0.313], at: [0.302, 0.064]}
+  - id: p19
+    frame: full
+    location: manor_front
+    characters: [groom, lem]
+    pose: {groom: 'swinging a long lumpy sack up onto his good shoulder from the cart tail', lem: 'on the box'}
+    shot: medium shot
+    action: the one-armed groom takes the longest sack off the cart's tail without being asked and swings it up on his good shoulder; it's heavier than lint
+    props: [farm_cart, lint_sack]
+    lighting: summer dusk
+  - id: p20
+    frame: full
+    location: manor_front
+    characters: [groom, wren]
+    pose: {groom: 'with the sack on his shoulder, speaking very low', wren: answering quietly}
+    shot: close two-shot
+    action: the groom speaks very low beside her
+    props: [lint_sack]
+    lighting: summer dusk
+    text:
+      - {type: speech, speaker: groom, text: "Loft, my lady?", wrap: 0.208, to: [0.334, 0.187], at: [0.233, 0.065]}
+      - {type: speech, speaker: wren, text: "Behind the second beam.", to: [0.704, 0.208], at: [0.767, 0.124]}
+      - {type: speech, speaker: groom, text: "Aye.", at: [0.088, 0.367], to: [0.351, 0.305]}
+  - id: p21
+    frame: full
+    location: manor_front
+    characters: [groom]
+    facing: {groom: back}
+    pose: {groom: 'walking away across the yard with the sack on his shoulder, whistling'}
+    shot: medium shot from behind
+    action: he goes off across the yard toward the stables with the sack on his shoulder, whistling, nothing on his mind but oats
+    props: [lint_sack]
+    lighting: summer dusk
+  # ── Maribel ─────────────────────────────────────────────────────────────────
+  - id: p22
+    frame: full
+    location: ashgrove_stables
+    characters: [groom]
+    pose: {groom: 'up in the hay loft, pushing a long sack in behind a roof beam with his one hand'}
+    shot: medium shot in the dim loft
+    action: up in the hay loft the groom pushes the long sack in behind the second roof beam, out of sight behind the hay
+    props: [lint_sack]
+    lighting: dim, dusk light through the loft door
+  - id: p23
+    frame: full
+    location: manor_stairs
+    characters: [maribel]
+    pose: {maribel: 'stopped on the last step with one hand on the newel post'}
+    shot: medium shot
+    action: the elder sister has stopped on the last step with one hand on the newel post, a grown woman now in a plain dark gown with her hair pinned up
+    lighting: evening, a lamp in the hall
+  - id: p24
+    frame: inset
+    location: manor_stairs
+    characters: [maribel]
+    pose: {maribel: 'only her hand in frame on the newel post, an ink stain on the forefinger'}
+    shot: extreme close-up
+    action: a hand on the newel post with an ink stain on the forefinger
+    lighting: evening
+  - id: p25
+    frame: full
+    location: manor_stairs
+    characters: [maribel, wren]
+    pose: {maribel: 'coming down the last step, staring', wren: standing at the foot of the stairs in the habit}
+    shot: medium two-shot
+    action: the sister comes down the step looking at her as though she'd spoken a language she hadn't known she had
+    lighting: evening
+    text:
+      - {type: speech, speaker: maribel, text: "You came."}
+      - {type: speech, speaker: wren, text: "Mother said to.", wrap: 0.235, at: [0.685, 0.512], to: [0.459, 0.192]}
+      - {type: speech, speaker: maribel, text: "Did she? She didn't tell me.", to: [0.34, 0.275]}
+  - id: p26
+    frame: full
+    location: manor_stairs
+    characters: [maribel, wren]
+    pose: {maribel: 'holding her sister hard, chin on her shoulder, breathing out', wren: held}
+    shot: close two-shot
+    action: the elder sister holds her hard with her chin on her shoulder and breathes out
+    lighting: evening
+    text:
+      - {type: speech, speaker: maribel, text: "I'm glad. I'm so glad. Mother's been... Well. You'll see.", at: [0.324, 0.748], to: [0.333, 0.214]}
+  - id: p27
+    frame: full
+    location: manor_stairs
+    characters: [maribel, wren]
+    pose: {maribel: holding her at arm's length, wren: looking back at her}
+    shot: medium two-shot
+    action: she holds her off at arm's length
+    lighting: evening
+    text:
+      - {type: speech, speaker: maribel, text: "He didn't deserve you.", wrap: 0.301}
+      - {type: speech, speaker: wren, text: "I'm relieved.", at: [0.771, 0.071], to: [0.79, 0.21], wrap: 0.18}
+  - id: p28
+    frame: full
+    location: manor_stairs
+    characters: [maribel]
+    pose: {maribel: 'laughing unsteadily, the heel of one hand pressed under her eye, the fingers loose and together beside her temple'}
+    shot: medium close-up
+    action: the elder sister laughs, short and unsteady, and wipes her eyes with the heel of her hand
+    lighting: evening
+    text:
+      - {type: speech, speaker: maribel, text: "I know you are. That's the awful part. Jilted by the champion of the realm, in the Gazette, and you're relieved,", at: [0.298, 0.643], to: [0.541, 0.397]}
+      - {type: speech, speaker: maribel, text: "and you're the only person in this house who is."}
+  - id: p29
+    frame: full
+    location: manor_stairs
+    characters: [maribel, wren]
+    pose: {maribel: pulling her sister by the hand toward the stairs, wren: following}
+    shot: medium two-shot
+    action: she takes her sister's hand and pulls her toward the stairs
+    lighting: evening
+    text:
+      - {type: speech, speaker: maribel, text: "I'll lay a dress out for you. Father's in a mood. Mother's in a worse one. It's mutton.", at: [0.331, 0.507], to: [0.32, 0.325]}
+  # ── Mutton ──────────────────────────────────────────────────────────────────
+  - id: p30
+    frame: inset
+    location: nursery
+    characters: [maribel]
+    pose: {maribel: 'laying a plain dress out on the bed, smoothing it'}
+    shot: medium close-up
+    action: the elder sister lays a plain dress out on the bed in the old nursery and smooths it flat
+    props: [sisters_bed]
+    lighting: evening
+  - id: p31
+    frame: wide
+    scene_break: true
+    location: great_hall
+    characters: [lord_edric, lady_isolde, maribel, wren]
+    pose: {lord_edric: 'sitting at the head with a napkin at his throat, spectacles on, a ledger beside his plate', lady_isolde: 'sitting very straight at the foot, napkin in her lap', maribel: 'sitting on the wall side', wren: 'sitting opposite her in the habit'}
+    camera: {at: [8.5, 1.5], look_at: [2.6, 9.5], lens: wide, height: eye}
+    positions: {lord_edric: [2.6, 13.8], lady_isolde: [2.6, 4.2], maribel: [1.4, 9.5], wren: [3.8, 9.5]}
+    shot: wide shot down the hall
+    action: the four of them at the end of a long table that once seated twelve, under a portrait of a grim ancestor with a sword; two short new candles with smoky flames; the lord at the head with a ledger by his plate
+    props: [hall_supper_31]
+    lighting: smoky candlelight, summer evening light fading in the windows
+    text:
+      - {type: narration, text: "It was mutton. The good candles were gone."}
+  - id: p32
+    frame: full
+    location: great_hall
+    characters: [lord_edric]
+    pose: {lord_edric: 'taking his spectacles off to look, then putting them back on'}
+    camera: {at: [2.6, 11.5], look_at: [2.6, 13.8], lens: normal, height: eye}
+    positions: {lord_edric: [2.6, 13.8]}
+    shot: medium close-up
+    action: the lord takes his spectacles off and looks at his younger daughter with his tired polite look, like a man checking a column, then puts them on again
+    props: [hall_supper_31, edric_spectacles]
+    lighting: smoky candlelight
+    text:
+      - {type: speech, speaker: lord_edric, text: "Wren. Good. That's good.", to: [0.315, 0.125], at: [0.204, 0.055]}
+      - {type: speech, speaker: offpanel, text: "Father.", at: [0.821, 0.6]}
+  - id: p33
+    frame: full
+    location: great_hall
+    characters: [lord_edric]
+    pose: {lord_edric: 'turning a page of the ledger, talking to it'}
+    camera: {at: [3.6, 11.5], look_at: [2.6, 13.8], lens: normal, height: eye}
+    positions: {lord_edric: [2.6, 13.8]}
+    shot: medium close-up
+    action: the lord turns a page of the ledger as he talks
+    props: [hall_supper_31]
+    lighting: smoky candlelight
+    text:
+      - {type: speech, speaker: lord_edric, text: "Sir Halden has written. Very handsomely. It is a thing which was always... possible, when a man rises.", at: [0.277, 0.538], to: [0.393, 0.331]}
+  - id: p34
+    frame: full
+    location: great_hall
+    characters: [lady_isolde]
+    pose: {lady_isolde: 'sitting straight, fork untouched, listening with perfect polite attention'}
+    camera: {at: [2.6, 7], look_at: [2.6, 4.2], lens: normal, height: eye}
+    positions: {lady_isolde: [2.6, 4.2]}
+    shot: medium close-up
+    action: at the foot of the table the lady sits straight with her fork untouched and looks at her husband with perfect, polite, listening attention
+    props: [hall_supper_31]
+    lighting: smoky candlelight
+  - id: p35
+    frame: full
+    location: great_hall
+    characters: [lord_edric]
+    pose: {lord_edric: clearing his throat}
+    camera: {at: [2.6, 11.5], look_at: [2.6, 13.8], lens: normal, height: eye}
+    positions: {lord_edric: [2.6, 13.8]}
+    shot: medium close-up
+    action: the lord clears his throat
+    props: [hall_supper_31]
+    lighting: smoky candlelight
+    text:
+      - {type: speech, speaker: lord_edric, text: "We are not to take it as a slight. Many a house has been better pleased to be released than to be bound.", at: [0.297, 0.674], to: [0.5, 0.31]}
+  - id: p36
+    frame: full
+    location: great_hall
+    characters: [lady_isolde]
+    pose: {lady_isolde: 'speaking quietly in her drawing-room voice, taking the napkin out of her lap'}
+    camera: {at: [2.6, 7], look_at: [2.6, 4.2], lens: normal, height: eye}
+    positions: {lady_isolde: [2.6, 4.2]}
+    shot: medium close-up
+    action: the lady answers quietly and takes her napkin out of her lap
+    props: [hall_supper_31]
+    lighting: smoky candlelight
+    text:
+      - {type: speech, speaker: lady_isolde, text: "Yes. I'm sure.", wrap: 0.2, to: [0.34, 0.152], at: [0.206, 0.091]}
+  - id: p37
+    frame: inset
+    location: great_hall
+    characters: [lady_isolde]
+    pose: {lady_isolde: 'only her hands in frame folding a white napkin in half'}
+    shot: extreme close-up of two hands and a napkin
+    action: two slim hands fold a white napkin in half
+    lighting: smoky candlelight
+  - id: p38
+    frame: inset
+    location: great_hall
+    characters: [lady_isolde]
+    pose: {lady_isolde: 'only her hands in frame folding it in half again, running the crease down under her thumb'}
+    shot: extreme close-up
+    action: and in half again, edge to edge, the crease run down under her thumb
+    lighting: smoky candlelight
+  - id: p39
+    frame: full
+    gap: pause
+    location: great_hall
+    characters: [lady_isolde]
+    pose: {lady_isolde: 'only her hand in frame smoothing the folded square flat beside her plate, knuckles white'}
+    shot: close-up from above
+    action: she lays the folded square beside her plate and smooths it flat; her knuckles are white
+    props: [hall_supper_31]
+    lighting: smoky candlelight
+    text:
+      - {type: narration, text: "I'd seen her do it once before. It was what she did when she'd lost."}
+  - id: p40
+    frame: wide
+    location: great_hall
+    characters: [lord_edric, lady_isolde, maribel, wren]
+    pose: {lord_edric: 'talking on, gesturing with his fork', lady_isolde: 'silent, hands in her lap', maribel: 'looking at her plate', wren: 'looking at her mother''s hands'}
+    camera: {at: [9.5, 9], look_at: [2.6, 9], lens: wide, height: eye}
+    positions: {lord_edric: [2.6, 13.8], lady_isolde: [2.6, 4.2], maribel: [1.4, 9.5], wren: [3.8, 9.5]}
+    shot: wide shot across the table
+    action: the lord goes on talking about the Crown's paper; the elder sister looks at her plate; the younger looks at her mother; the lady doesn't say another word
+    props: [hall_supper_31]
+    lighting: smoky candlelight
+  # ── The chapel yard ─────────────────────────────────────────────────────────
+  - id: p41
+    frame: full
+    scene_break: true
+    location: nursery
+    characters: [maribel, wren]
+    pose: {maribel: 'asleep, her feet against her sister''s shins', wren: 'lying awake looking at the ceiling'}
+    shot: high shot over the bed
+    action: in the grey morning light the younger sister wakes in the old nursery bed with her sister's feet on her shins, the same ceiling
+    props: [sisters_bed]
+    lighting: grey early morning
+  - id: p42
+    frame: wide
+    location: chapel_yard
+    characters: [wren]
+    pose: {wren: 'walking along the green lane toward the chapel in a plain day dress, no purpose'}
+    shot: wide shot along a lane
+    action: she walks down through the wet lane toward the chapel with no purpose except to move; the chapel doors stand open
+    lighting: summer morning, wet grass
+  - id: p43
+    frame: wide
+    scene_break: true
+    location: chapel_yard
+    characters: [petch, levy_men, ned_coster]
+    extras: women in church shawls waiting at the yard gate
+    pose: {petch: 'standing at the front of the men with his boar-spear under his arm', levy_men: 'standing about in their own coats, spears stacked against the wall', ned_coster: 'standing apart at the back with his spear still in his hand'}
+    shot: wide shot of the chapel yard
+    action: in the morning in the wet chapel yard, the levy stands about in their own coats with their spears stacked against the wall, as if they don't know what to do with their hands; women in shawls wait at the gate
+    props: [hunting_spear]
+    lighting: summer morning, wet grass
+    text:
+      - {type: narration, text: "Fourteen men. I counted."}
+  - id: p44
+    frame: full
+    location: chapel_yard
+    characters: [petch, wren]
+    pose: {petch: 'thinner, looking at her without surprise, the boar-spear under his arm', wren: stopping in front of him in a plain day dress}
+    shot: medium two-shot
+    action: the thin gamekeeper looks at her without surprise
+    props: [hunting_spear]
+    lighting: summer morning
+    text:
+      - {type: speech, speaker: petch, text: "My lady."}
+      - {type: speech, speaker: wren, text: "Petch. I heard you were discharged.", at: [0.394, 0.665], to: [0.616, 0.312], wrap: 0.283}
+  - id: p45
+    frame: full
+    location: chapel_yard
+    characters: [petch]
+    pose: {petch: 'speaking flatly, looking at the men'}
+    shot: medium close-up
+    action: the gamekeeper looks at his men
+    lighting: summer morning
+    text:
+      - {type: speech, speaker: petch, text: "The Crown's finished with us. For the year. Fourteen of twenty, my lady. I'd have liked to bring them all.", at: [0.318, 0.563], to: [0.338, 0.325]}
+      - {type: speech, speaker: petch, text: "Two at Scarrow, and two of the fever.", at: [0.715, 0.786], to: [0.541, 0.358]}
+  - id: p46
+    frame: full
+    location: chapel_yard
+    characters: [bess]
+    extras: women in church shawls standing at a little distance by the gate
+    pose: {bess: 'standing at the end of the women with her hands in her apron, back very straight, looking at one man'}
+    shot: medium shot
+    action: at the end of the waiting women the laundry girl stands very straight with her hands in her apron, looking at the one man in the yard who isn't looking at her
+    lighting: summer morning
+  - id: p47
+    frame: full
+    location: chapel_yard
+    characters: [ned_coster, wren]
+    pose: {ned_coster: 'going red, turning his spear over in his hands', wren: 'facing him'}
+    shot: medium two-shot
+    action: the farmer at the back sees her and goes red, turning the spear over in his hands
+    lighting: summer morning
+    text:
+      - {type: speech, speaker: ned_coster, text: "Lady Wren."}
+      - {type: speech, speaker: wren, text: "Ned. You're home."}
+  - id: p48
+    frame: full
+    location: chapel_yard
+    characters: [ned_coster]
+    pose: {ned_coster: 'looking at his boots, struggling to say it'}
+    shot: medium close-up
+    action: he looks at his boots
+    lighting: summer morning
+    text:
+      - {type: speech, speaker: ned_coster, text: "At the ford I was under a drake, and I couldn't breathe.", at: [0.268, 0.474], to: [0.309, 0.214]}
+      - {type: speech, speaker: ned_coster, text: "There was a hand on my collar, and then I was on the bank.", at: [0.719, 0.655], to: [0.548, 0.418]}
+  - id: p49
+    frame: inset
+    location: ketter_ford
+    style_ref: false
+    shot: close-up of a hand dragging a man up out of a river by his coat collar, as a faded memory
+    action: a small hand grips a drowning man's coat collar and hauls him up out of churning brown water; the image washed out like a memory
+    lighting: faded, desaturated memory tones with a soft white vignette
+  - id: p50
+    frame: full
+    location: chapel_yard
+    characters: [ned_coster]
+    pose: {ned_coster: 'earnest, turning the spear over'}
+    shot: medium close-up
+    action: the farmer, earnest
+    lighting: summer morning
+    text:
+      - {type: speech, speaker: ned_coster, text: "I thought it was a lad from the company. I looked for him after.", at: [0.315, 0.499], to: [0.439, 0.305]}
+      - {type: speech, speaker: ned_coster, text: "Did a lad like that come through, my lady? I'd like to thank him.", at: [0.737, 0.709], to: [0.546, 0.311]}
+  - id: p51
+    frame: inset
+    location: chapel_yard
+    characters: [wren]
+    pose: {wren: looking up at the sky over the chapel roof}
+    shot: close-up
+    action: she looks at the sky over the chapel roof, blue and ordinary
+    lighting: summer morning
+    text:
+      - {type: speech, speaker: wren, text: "If I hear, I'll say.", at: [-0.051, 0.7], to: [0.389, 0.222], wrap: 0.235}
+      - {type: speech, speaker: offpanel, text: "I'd be glad, my lady.", wrap: 0.283, at: [0.578, 0.955]}
+  - id: p52
+    frame: full
+    location: chapel_yard
+    characters: [bess, ned_coster]
+    pose: {bess: 'sliding her hand through his arm and holding on', ned_coster: 'looking down at her'}
+    shot: medium two-shot
+    action: the laundry girl comes up behind him, slides her hand through his arm and holds on; he looks down at her as if he's just been told he's home
+    lighting: summer morning
+  - id: p53
+    frame: full
+    location: chapel_yard
+    characters: [petch]
+    pose: {petch: 'speaking quietly to the yard, chin up'}
+    shot: medium close-up
+    action: the gamekeeper speaks quietly, to the yard, not to her, with his chin up
+    lighting: summer morning
+    text:
+      - {type: speech, speaker: petch, text: "She was on the wards all the autumn. In the habit, with the wounded. I've told the lads so.", at: [0.307, 0.602], to: [0.341, 0.325]}
+      - {type: speech, speaker: petch, text: "Lady Wren Ashgrove, on her knees in the straw.", at: [0.735, 0.824], to: [0.6, 0.385]}
+  - id: p54
+    frame: full
+    location: chapel_yard
+    characters: [wren, petch]
+    pose: {wren: looking at him, petch: shifting the boar-spear to his other arm}
+    shot: medium two-shot
+    action: he shifts the boar-spear to his other arm
+    props: [hunting_spear]
+    lighting: summer morning
+    text:
+      - {type: speech, speaker: wren, text: "Thank you, Petch.", wrap: 0.227}
+      - {type: speech, speaker: petch, text: "Aye."}
+  # ── The library ─────────────────────────────────────────────────────────────
+  - id: p55
+    frame: wide
+    location: chapel_yard
+    characters: [petch, levy_men, bess, ned_coster]
+    extras: women in shawls coming into the yard to their men
+    pose: {petch: 'standing with his spear', levy_men: 'picking up their spears from the wall, wives coming to them', bess: 'holding Ned''s arm', ned_coster: 'with Bess on his arm'}
+    shot: wide shot
+    action: the women come in from the gate to their men; the levy take their spears off the wall; the laundry girl holds on to her farmer's arm
+    lighting: summer morning
+  - id: p56
+    frame: full
+    scene_break: true
+    location: manor_library
+    characters: [lord_edric]
+    facing: {lord_edric: back}
+    pose: {lord_edric: 'standing at the window with his back to the room, hands behind him, spectacles pushed up on his forehead'}
+    shot: medium shot from the door
+    action: at two o'clock the lord stands at the library window with his back to the room and his hands behind him; the long table is covered in ledgers
+    props: [accounts_book]
+    lighting: grey afternoon light from the window
+    text:
+      - {type: speech, speaker: lord_edric, text: "You'll have heard that the debts are... difficult.", to: [0.789, 0.219], at: [0.652, 0.44]}
+      - {type: speech, speaker: offpanel, text: "Maribel said."}
+  - id: p57
+    frame: full
+    location: manor_library
+    characters: [lord_edric]
+    facing: {lord_edric: back}
+    pose: {lord_edric: 'speaking to the window, not turning'}
+    shot: medium shot
+    action: he speaks to the window
+    lighting: grey afternoon
+    text:
+      - {type: speech, speaker: lord_edric, text: "Maribel writes the letters. I've found, lately, she is good at a great many things. It is not the figures I want you for.", at: [0.314, 0.59], to: [0.663, 0.241]}
+      - {type: speech, speaker: lord_edric, text: "Sit down, Wren.", wrap: 0.235}
+  - id: p58
+    frame: full
+    location: manor_library
+    characters: [wren]
+    pose: {wren: 'sitting at the long table in a plain day dress, hands in her lap'}
+    shot: medium shot
+    action: she sits at the long table among the ledgers with her hands in her lap
+    props: [accounts_book]
+    lighting: grey afternoon
+  - id: p59
+    frame: full
+    location: manor_library
+    characters: [lord_edric]
+    pose: {lord_edric: 'half turned at the window, turning the spectacles over in his hand'}
+    shot: medium close-up
+    action: he turns the spectacles over in his hand
+    props: [edric_spectacles]
+    lighting: grey afternoon
+    text:
+      - {type: speech, speaker: lord_edric, text: "The east farms were mortgaged. A Master Pike, at Solmere. Patient, because there was to be a champion in the family.", at: [0.344, 0.7], to: [0.343, 0.38]}
+      - {type: speech, speaker: lord_edric, text: "That is no longer the case.", at: [0.725, 0.902], to: [0.534, 0.455]}
+  - id: p60
+    frame: full
+    location: manor_library
+    characters: [lord_edric]
+    pose: {lord_edric: still at the window}
+    shot: medium close-up
+    action: the lord, at the window
+    props: [edric_spectacles]
+    lighting: grey afternoon
+    text:
+      - {type: speech, speaker: lord_edric, text: "Pike has sold the paper. At a discount, which is not like him. The whole of it. To a gentleman of the Ironhills.", at: [0.29, 0.582], to: [0.484, 0.356]}
+      - {type: speech, speaker: offpanel, text: "Who?"}
+  - id: p61
+    frame: full
+    location: manor_library
+    characters: [lord_edric]
+    pose: {lord_edric: 'saying the name as if he''d found it on the carpet'}
+    shot: close-up
+    action: he says the name as if he'd found it on the carpet
+    lighting: grey afternoon
+    text:
+      - {type: speech, speaker: lord_edric, text: "A baron. Voss. I am told he is a Churchman, and a good one, and very quick with his money."}
+      - {type: speech, speaker: lord_edric, text: "Has the name been said at Brindle? By anyone?"}
+  - id: p62
+    frame: inset
+    location: manor_library
+    characters: [wren]
+    pose: {wren: 'answering steadily'}
+    shot: close-up
+    action: she answers steadily
+    lighting: grey afternoon
+    text:
+      - {type: speech, speaker: wren, text: "No, Father. Never."}
+  - id: p63
+    frame: inset
+    location: quill_shop
+    style_ref: false
+    shot: medium shot across a pawnbroker's counter, as a faded memory
+    action: a cluttered pawnbroker's counter in lamplight, a dead claim paper and coins on it; the image washed out like a memory
+    lighting: faded, desaturated memory tones with a soft white vignette
+    text:
+      - {type: narration, text: "True of Brindle. I'd heard it once, across Quill's counter."}
+  - id: p64
+    frame: full
+    location: manor_library
+    characters: [lord_edric]
+    pose: {lord_edric: 'turning the spectacles over, not looking at her'}
+    shot: medium close-up
+    action: he turns the spectacles over again
+    props: [edric_spectacles]
+    lighting: grey afternoon
+    text:
+      - {type: speech, speaker: lord_edric, text: "I am told a novice is the Church's before she is anyone's. I mention it only so that you will not be surprised."}
+  - id: p65
+    frame: full
+    location: manor_library
+    characters: [lord_edric]
+    pose: {lord_edric: 'looking at the ledgers on the table'}
+    shot: medium shot
+    action: the lord looks down at the ledgers on the table
+    props: [accounts_book]
+    lighting: grey afternoon
+    text:
+      - {type: speech, speaker: lord_edric, text: "The sum has doubled. The ash, the levy's horses, the billeting the Crown has not paid. It was to come right."}
+      - {type: speech, speaker: lord_edric, text: "I said it would come right, when you were married."}
+  - id: p66
+    frame: full
+    location: manor_library
+    characters: [lord_edric]
+    facing: {lord_edric: back}
+    pose: {lord_edric: 'stooped at the window, thin grey hair'}
+    shot: medium shot from behind
+    action: the back of his head, the thin grey hair, the stoop
+    lighting: grey afternoon
+    text:
+      - {type: speech, speaker: lord_edric, text: "A man ought not to say a thing like that. One ought to know, when one says it, whether it is a promise."}
+  - id: p67
+    frame: inset
+    location: manor_library
+    characters: [wren]
+    pose: {wren: 'sitting very still, looking at the back of her father''s head'}
+    shot: close-up
+    action: she looks at the back of his head
+    lighting: grey afternoon
+    text:
+      - {type: narration, text: "He's frightened. It wasn't a thought I'd ever had."}
+  - id: p68
+    frame: full
+    location: manor_library
+    characters: [wren]
+    pose: {wren: 'speaking slowly'}
+    shot: medium close-up
+    action: she speaks slowly
+    lighting: grey afternoon
+    text:
+      - {type: speech, speaker: wren, text: "A baron who buys a bad debt at a discount has a use for it."}
+  - id: p69
+    frame: full
+    location: manor_library
+    characters: [lord_edric]
+    pose: {lord_edric: 'turned round to face her, his face tired and polite but his eyes not'}
+    shot: close-up
+    action: he turns round; his face is the same as always, but his eyes aren't
+    lighting: grey afternoon
+    text:
+      - {type: speech, speaker: lord_edric, text: "Quite. That is what I have been trying to say. I don't know what use. I have been up the nights, and I don't."}
+  - id: p70
+    frame: full
+    location: manor_library
+    characters: [lord_edric]
+    pose: {lord_edric: 'putting the spectacles on'}
+    shot: medium close-up
+    action: he puts the spectacles on
+    props: [edric_spectacles]
+    lighting: grey afternoon
+    text:
+      - {type: speech, speaker: lord_edric, text: "Now. Go and have your tea. And say nothing to your mother."}
+      - {type: speech, speaker: offpanel, text: "She knows."}
+  - id: p71
+    frame: full
+    location: manor_library
+    characters: [lord_edric]
+    pose: {lord_edric: 'lowering himself stiffly into a chair at the long table among the ledgers'}
+    shot: medium shot
+    action: he sits down at the long table among the ledgers stiffly, like a man lowering himself into cold water
+    props: [accounts_book]
+    lighting: grey afternoon
+    text:
+      - {type: speech, speaker: lord_edric, text: "Yes. She knows. She always does."}
+  - id: p72
+    frame: full
+    location: manor_library
+    characters: [lord_edric]
+    pose: {lord_edric: 'sitting at the table, hands flat on a ledger'}
+    shot: medium close-up
+    action: he sits with his hands on a ledger
+    lighting: grey afternoon
+    text:
+      - {type: speech, speaker: lord_edric, text: "I have written to Baron Voss. He is, I'm told, coming to look at what he has bought."}
+      - {type: speech, speaker: offpanel, text: "When?"}
+      - {type: speech, speaker: lord_edric, text: "In a week."}
+  - id: p73
+    frame: full
+    location: manor_library
+    characters: [wren]
+    facing: {wren: back}
+    pose: {wren: 'going out and shutting the door quietly'}
+    shot: medium shot
+    action: she gets up and goes out and shuts the door quietly behind her
+    lighting: grey afternoon
+  - id: p74
+    frame: inset
+    location: manor_library
+    characters: [lord_edric]
+    pose: {lord_edric: 'sitting alone at the long table among the ledgers, not moving, hands flat'}
+    shot: medium shot through the closing gap of the door
+    action: through the last gap of the closing door, the lord sits alone among the ledgers, not moving
+    props: [accounts_book]
+    lighting: grey afternoon
+  - id: p75
+    frame: tall
+    location: manor_stairs
+    characters: [wren]
+    pose: {wren: 'standing in a cold stone passage with one hand flat on a closed door, listening'}
+    shot: medium shot down a dim passage
+    action: in the cold passage outside she stands with her hand flat on the closed door, listening; through it, nothing at all
+    lighting: dim passage, grey light from far off
+    text:
+      - {type: narration, text: "No pen. No page. A man in a room full of numbers, not moving."}
+  - id: p76
+    frame: inset
+    location: manor_stairs
+    characters: [wren]
+    pose: {wren: 'only her hand in frame, flat on the dark wood of the door'}
+    shot: extreme close-up
+    action: her hand flat on the dark wood of the door
+    lighting: dim passage
+    text:
+      - {type: narration, text: "In seventeen years I had never thought of Edric Ashgrove as a man who could be afraid."}

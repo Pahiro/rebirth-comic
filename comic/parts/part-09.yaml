@@ -1611,13 +1611,13 @@ panels:
     frame: half
     location: river_bedroom
     characters: [maribel, wren]
-    pose: {maribel: 'lying on her side facing her sister', wren: 'lying on her back, looking up at the ceiling'}
+    pose: {maribel: lying on her side facing her sister, wren: 'lying on her back, looking up at the ceiling'}
     blocking: the elder sister lies on the left facing her; the girl lies on the right looking up
     shot: medium close shot over the pillows
     action: the sisters lie close in the dark; the girl looks steadily up at the ceiling
     lighting: very dark, faint blue light
     text:
-      - {type: speech, speaker: maribel, text: "You're going to do something about it. Aren't you."}
+      - {type: speech, speaker: maribel, text: "You're going to do something about it. Aren't you?"}
       - {type: speech, speaker: wren, text: "Yes."}
   - id: p124
     frame: wide

@@ -1,0 +1,1689 @@
+{
+ "chapter": 21,
+ "title": "Tollard",
+ "voices": [
+  "AGNET",
+  "BRAM",
+  "BRENNA",
+  "HILD",
+  "SIM_DUCKETT",
+  "TAM",
+  "VALE_MOTHER",
+  "VALE_SMITH",
+  "WREN_ASH",
+  "WREN_NARRATOR",
+  "WREN_NOVICE"
+ ],
+ "lines": [
+  {
+   "n": 1,
+   "voice": "WREN_NARRATOR",
+   "role": "title",
+   "text": "Chapter 21. Tollard.",
+   "pause_after": 1.5
+  },
+  {
+   "n": 2,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "A woman came out of the door with a bucket and threw the water into the yard. She was grey-haired and small and round, in an apron, and she saw me standing there and stopped.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 3,
+   "voice": "VALE_MOTHER",
+   "role": "dialogue",
+   "text": "\"Want something, love?\"",
+   "direction": "coming out with a bucket, friendly",
+   "pause_after": 0.25
+  },
+  {
+   "n": 4,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "she said.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 5,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "She'd called me that once before, in a lane at Ember Cross.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 6,
+   "voice": "WREN_ASH",
+   "role": "dialogue",
+   "text": "\"A sword,\"",
+   "direction": "as Ash, rough; a catch in it",
+   "pause_after": 0.25
+  },
+  {
+   "n": 7,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I said.",
+   "pause_after": 0.25
+  },
+  {
+   "n": 8,
+   "voice": "WREN_ASH",
+   "role": "dialogue",
+   "text": "\"The Iron Company sent me.\"",
+   "direction": "as Ash, rough; a catch in it",
+   "pause_after": 0.5
+  },
+  {
+   "n": 9,
+   "voice": "VALE_MOTHER",
+   "role": "dialogue",
+   "text": "\"Oh, them.\"",
+   "direction": "the lopsided smile; calling inside",
+   "pause_after": 0.25
+  },
+  {
+   "n": 10,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "She smiled. She'd always smiled with one side of her mouth more than the other.",
+   "pause_after": 0.25
+  },
+  {
+   "n": 11,
+   "voice": "VALE_MOTHER",
+   "role": "dialogue",
+   "text": "\"Come in out of the road, then. Bren! Customer!\"",
+   "direction": "the lopsided smile; calling inside",
+   "pause_after": 2.0
+  },
+  {
+   "n": 12,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "It was dark inside, and hot, and it smelled the way it always had: coal and iron and the sour smell of the quench tub, and leather from the bellows. The forge was at the back with the fire glowing white in the middle of it.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 13,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "My father was on a stool by the wall with a pot of something in his hands and a blanket round his shoulders, coughing. He was past fifty, and grey all over now, and broad still, but the breadth had gone soft. He looked at me from under his eyebrows and said nothing, and coughed.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 14,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "At the anvil, with the hammer, was my sister.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 15,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "She was nineteen. She was taller than our mother and not as tall as our father, and she had his jaw and his shoulders, and her brown hair tied up in a kerchief, and her sleeves rolled to the elbow. Her forearms were freckled and burned in a dozen places, small white scars, the way a smith's are. She was drawing out a pike-head on the horn of the anvil, two light strokes and a heavy one. She didn't stop when her mother called. She finished the heat, and looked at it, and put it back in the fire, and then she looked round.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 16,
+   "voice": "BRENNA",
+   "role": "dialogue",
+   "text": "\"Well?\"",
+   "direction": "19, at the anvil, brisk",
+   "pause_after": 0.25
+  },
+  {
+   "n": 17,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "she said.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 18,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "The last time I'd seen her she'd been nine, chasing chickens round the yard at Ember Cross with a stick.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 19,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I'd told myself I was ready for this. I'd told myself the same at Fallow Mill.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 20,
+   "voice": "WREN_ASH",
+   "role": "dialogue",
+   "text": "\"A sword,\"",
+   "direction": "steadying himself",
+   "pause_after": 0.25
+  },
+  {
+   "n": 21,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I said.",
+   "pause_after": 0.25
+  },
+  {
+   "n": 22,
+   "voice": "WREN_ASH",
+   "role": "dialogue",
+   "text": "\"Gage sent me.\"",
+   "direction": "steadying himself",
+   "pause_after": 2.0
+  },
+  {
+   "n": 23,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "She came and looked at me, wiping her hands. She looked at my hands, and my arms, and the way I stood, the way my father looked at a horse he was going to shoe.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 24,
+   "voice": "BRENNA",
+   "role": "dialogue",
+   "text": "\"What sort?\"",
+   "pause_after": 0.25
+  },
+  {
+   "n": 25,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "she said.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 26,
+   "voice": "WREN_ASH",
+   "role": "dialogue",
+   "text": "\"A longsword. Plain.\"",
+   "pause_after": 0.5
+  },
+  {
+   "n": 27,
+   "voice": "BRENNA",
+   "role": "dialogue",
+   "text": "\"There's a hundred sorts of plain.\"",
+   "direction": "dry",
+   "pause_after": 0.5
+  },
+  {
+   "n": 28,
+   "voice": "WREN_ASH",
+   "role": "dialogue",
+   "text": "\"Long enough to reach past a drake's jaw from outside it,\"",
+   "direction": "specifying, sure of every word; slipping into a smith's way of talking",
+   "pause_after": 0.25
+  },
+  {
+   "n": 29,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I said.",
+   "pause_after": 0.25
+  },
+  {
+   "n": 30,
+   "voice": "WREN_ASH",
+   "role": "dialogue",
+   "text": "\"Hand and a half on the grip. A plain cross, straight, no more than a span. No fuller. The point a little blunter than a knight's, for going through scales, not mail. The balance three fingers in front of the cross.\"",
+   "direction": "specifying, sure of every word; slipping into a smith's way of talking",
+   "pause_after": 0.25
+  },
+  {
+   "n": 31,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I thought.",
+   "pause_after": 0.25
+  },
+  {
+   "n": 32,
+   "voice": "WREN_ASH",
+   "role": "dialogue",
+   "text": "\"A little give in it. Not stiff. It's going to hit things harder than it is.\"",
+   "direction": "specifying, sure of every word; slipping into a smith's way of talking",
+   "pause_after": 0.5
+  },
+  {
+   "n": 33,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "From the stool by the wall, my father stopped coughing.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 34,
+   "voice": "VALE_SMITH",
+   "role": "dialogue",
+   "text": "\"Three fingers,\"",
+   "direction": "sitting up, struck",
+   "pause_after": 0.25
+  },
+  {
+   "n": 35,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "he said.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 36,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I looked round. He was looking at me from under his eyebrows.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 37,
+   "voice": "VALE_SMITH",
+   "role": "dialogue",
+   "text": "\"That's how I say it,\"",
+   "direction": "puzzled, wary",
+   "pause_after": 0.25
+  },
+  {
+   "n": 38,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "he said.",
+   "pause_after": 0.25
+  },
+  {
+   "n": 39,
+   "voice": "VALE_SMITH",
+   "role": "dialogue",
+   "text": "\"Three fingers in front of the cross. Nobody says that but me. Where'd you get that?\"",
+   "direction": "puzzled, wary",
+   "pause_after": 0.5
+  },
+  {
+   "n": 40,
+   "voice": "WREN_ASH",
+   "role": "dialogue",
+   "text": "\"Somebody I knew used to say it,\"",
+   "direction": "careful",
+   "pause_after": 0.25
+  },
+  {
+   "n": 41,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I said.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 42,
+   "voice": "VALE_SMITH",
+   "role": "dialogue",
+   "text": "\"Hm,\"",
+   "direction": "unconvinced, drinking",
+   "pause_after": 0.25
+  },
+  {
+   "n": 43,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "said my father, and drank from his pot.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 44,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "Brenna was looking at me too. She had her head on one side.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 45,
+   "voice": "BRENNA",
+   "role": "dialogue",
+   "text": "\"You talk like him,\"",
+   "direction": "amused, a short laugh through the nose; then business",
+   "pause_after": 0.25
+  },
+  {
+   "n": 46,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "she said.",
+   "pause_after": 0.25
+  },
+  {
+   "n": 47,
+   "voice": "BRENNA",
+   "role": "dialogue",
+   "text": "\"Like Da. When he's telling a lord what he wants before the lord knows he wants it.\"",
+   "direction": "amused, a short laugh through the nose; then business",
+   "pause_after": 0.25
+  },
+  {
+   "n": 48,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "She laughed. It was a short laugh, through the nose, and I knew it.",
+   "pause_after": 0.25
+  },
+  {
+   "n": 49,
+   "voice": "BRENNA",
+   "role": "dialogue",
+   "text": "\"All right. A plain longsword. It'll be a month. I've the company's pikes first. A silver down and the rest when it's done.\"",
+   "direction": "amused, a short laugh through the nose; then business",
+   "pause_after": 0.5
+  },
+  {
+   "n": 50,
+   "voice": "VALE_MOTHER",
+   "role": "dialogue",
+   "text": "\"She'll do it,\"",
+   "direction": "from the door",
+   "pause_after": 0.25
+  },
+  {
+   "n": 51,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "said my mother, from the door.",
+   "pause_after": 0.25
+  },
+  {
+   "n": 52,
+   "voice": "VALE_MOTHER",
+   "role": "dialogue",
+   "text": "\"She does all the swords now. His hands aren't what they were.\"",
+   "direction": "from the door",
+   "pause_after": 0.5
+  },
+  {
+   "n": 53,
+   "voice": "VALE_SMITH",
+   "role": "dialogue",
+   "text": "\"My hands are fine,\"",
+   "direction": "gruff",
+   "pause_after": 0.25
+  },
+  {
+   "n": 54,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "said my father.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 55,
+   "voice": "VALE_MOTHER",
+   "role": "dialogue",
+   "text": "\"His chest isn't, then,\"",
+   "direction": "tart",
+   "pause_after": 0.25
+  },
+  {
+   "n": 56,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "said my mother.",
+   "pause_after": 2.0
+  },
+  {
+   "n": 57,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "My mother walked me to the door. She did that with every customer. I'd forgotten.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 58,
+   "voice": "VALE_MOTHER",
+   "role": "dialogue",
+   "text": "\"She's a good girl,\"",
+   "direction": "fond, sighing",
+   "pause_after": 0.25
+  },
+  {
+   "n": 59,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "she said, looking back at Brenna at the anvil.",
+   "pause_after": 0.25
+  },
+  {
+   "n": 60,
+   "voice": "VALE_MOTHER",
+   "role": "dialogue",
+   "text": "\"Works like a lad. Better than a lad. Ever since we came down here she's had the forge to herself near enough, with his chest.\"",
+   "direction": "fond, sighing",
+   "pause_after": 0.25
+  },
+  {
+   "n": 61,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "She sighed.",
+   "pause_after": 0.25
+  },
+  {
+   "n": 62,
+   "voice": "VALE_MOTHER",
+   "role": "dialogue",
+   "text": "\"Nineteen. All the girls she grew up with are married, back home. She's no time for lads. Never has.\"",
+   "direction": "fond, sighing",
+   "pause_after": 0.5
+  },
+  {
+   "n": 63,
+   "voice": "BRENNA",
+   "role": "dialogue",
+   "text": "\"Who'd have the forge, then?\"",
+   "direction": "from the anvil, not looking round",
+   "pause_after": 0.25
+  },
+  {
+   "n": 64,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "said Brenna, from the anvil, not looking round.",
+   "pause_after": 0.25
+  },
+  {
+   "n": 65,
+   "voice": "BRENNA",
+   "role": "dialogue",
+   "text": "\"If I married some lad.\"",
+   "direction": "from the anvil, not looking round",
+   "pause_after": 0.5
+  },
+  {
+   "n": 66,
+   "voice": "VALE_MOTHER",
+   "role": "dialogue",
+   "text": "\"She's got ears like a hawk,\"",
+   "direction": "amused",
+   "pause_after": 0.25
+  },
+  {
+   "n": 67,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "said my mother.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 68,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I went out into the road. The carts were still going over the bridge. The toll-keeper was still shouting.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 69,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "She would have married a miller, two valleys over from Ember Cross, the first time. She'd have had four boys with him, and named the eldest for her brother.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 70,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "There was no brother. There was no miller, either; she'd never go to the fair two valleys over, because she was a hundred miles south, at a forge, doing a son's work because there was no son to do it. I'd got her out of the fire. I'd got all three of them out. And the boys, and the eldest with my name, weren't going to be anywhere at all.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 71,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "Nobody knew that but me.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 72,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I stood in the road for a while. Then I walked back to the barns.",
+   "pause_after": 2.0
+  },
+  {
+   "n": 73,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I went back the next day, and the day after.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 74,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "There was always a reason. Gage wanted a buckle mended. The twins had broken something, which they always had. Then there was no reason, and I went anyway, and stood in the doorway out of the cold, and Brenna looked at me over the anvil and jerked her head at the bellows.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 75,
+   "voice": "BRENNA",
+   "role": "dialogue",
+   "text": "\"If you're going to stand there,\"",
+   "direction": "brisk",
+   "pause_after": 0.25
+  },
+  {
+   "n": 76,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "she said,",
+   "pause_after": 0.25
+  },
+  {
+   "n": 77,
+   "voice": "BRENNA",
+   "role": "dialogue",
+   "text": "\"you can make yourself useful.\"",
+   "direction": "brisk",
+   "pause_after": 0.5
+  },
+  {
+   "n": 78,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "So I worked the bellows.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 79,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "My hands knew how. That was the trouble. I'd worked those bellows from when I was six until I was nineteen, and then I'd worked them every winter when I came home, until there was no home to come to. My arms knew the long slow stroke that keeps a fire white, and when to ease it, and I had to make them clumsy. I made the fire too hot, once, on purpose, and Brenna swore at me.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 80,
+   "voice": "VALE_SMITH",
+   "role": "dialogue",
+   "text": "\"You've worked a forge,\"",
+   "direction": "from his stool, watching",
+   "pause_after": 0.25
+  },
+  {
+   "n": 81,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "said my father, from his stool, on the fourth day. He'd been watching.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 82,
+   "voice": "WREN_ASH",
+   "role": "dialogue",
+   "text": "\"My father's,\"",
+   "pause_after": 0.25
+  },
+  {
+   "n": 83,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I said.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 84,
+   "voice": "VALE_SMITH",
+   "role": "dialogue",
+   "text": "\"Where?\"",
+   "pause_after": 0.5
+  },
+  {
+   "n": 85,
+   "voice": "WREN_ASH",
+   "role": "dialogue",
+   "text": "\"A long way off,\"",
+   "direction": "short",
+   "pause_after": 0.25
+  },
+  {
+   "n": 86,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I said.",
+   "pause_after": 0.25
+  },
+  {
+   "n": 87,
+   "voice": "WREN_ASH",
+   "role": "dialogue",
+   "text": "\"It burned.\"",
+   "direction": "short",
+   "pause_after": 0.5
+  },
+  {
+   "n": 88,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "He looked at me a while longer. Then he nodded, slowly, and coughed, and went back to watching the iron.",
+   "pause_after": 2.0
+  },
+  {
+   "n": 89,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "The hospice had the chapel hall at the other end of the town, and Mother Hild had her own arithmetic for it.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 90,
+   "voice": "HILD",
+   "role": "dialogue",
+   "text": "\"There are no outlying stations in a town, child,\"",
+   "direction": "soft, signing the roll without looking up",
+   "pause_after": 0.25
+  },
+  {
+   "n": 91,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "she said, the first morning, signing my roll without looking up.",
+   "pause_after": 0.25
+  },
+  {
+   "n": 92,
+   "voice": "HILD",
+   "role": "dialogue",
+   "text": "\"There's the bridge and there's the chapel. People can count to two.\"",
+   "direction": "soft, signing the roll without looking up",
+   "pause_after": 0.5
+  },
+  {
+   "n": 93,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "So I was hers from Matins to noon. Prayers in the cold chapel with the other novices, my coif tied under my chin. Then the round of the hall: the vanguard's sick in two rows of cots under the long windows, coughs and fevers and frostbite and a knight's groom with his leg in splints, and Sister Agnet's list, and the slops. At the noon bell I took the slop bucket out to the woodshed behind the chapel, and Ash came out of the other side of it.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 94,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "The afternoons were the forge. The nights were the barn. The Sisters thought I was at prayer, and when I wasn't at prayer, Mother Hild said I was. Gage never asked where the lad went in the mornings. Gage never asked anything.",
+   "pause_after": 2.0
+  },
+  {
+   "n": 95,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "In the second week they carried Sim Duckett into the hall.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 96,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "The winter fever had gone through the barns, the way it did every year in the second week of quarters, and Sim had it worst. Gage sent him over the bridge in a cart because the company had nobody to sit up with him. Brother Odo came to see him twice, and got as far as the chapel porch; Mother Hild's hall was Mother Hild's. Sister Agnet put him in the end cot under the window and gave him to me.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 97,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "He was a big slow man with a broken nose, whose spare I'd taken off the company's rack in the autumn, and who'd asked for it back every day since. I'd sat across the fire from him all autumn. I sat by his cot for three days in my habit, with my coif pulled down to my eyebrows, and sponged his face, and held the cup for him.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 98,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "On the second night he opened his eyes and looked at me.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 99,
+   "voice": "SIM_DUCKETT",
+   "role": "dialogue",
+   "text": "\"You've a look of a lad we've got,\"",
+   "direction": "feverish, peering up",
+   "pause_after": 0.25
+  },
+  {
+   "n": 100,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "he said.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 101,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I wrung out the cloth.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 102,
+   "voice": "SIM_DUCKETT",
+   "role": "dialogue",
+   "text": "\"Ash,\"",
+   "direction": "rambling in the fever",
+   "pause_after": 0.25
+  },
+  {
+   "n": 103,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "he said.",
+   "pause_after": 0.25
+  },
+  {
+   "n": 104,
+   "voice": "SIM_DUCKETT",
+   "role": "dialogue",
+   "text": "\"Little lad. Got my sword.\"",
+   "direction": "rambling in the fever",
+   "pause_after": 0.25
+  },
+  {
+   "n": 105,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "He frowned up at me, as if I were a long way off.",
+   "pause_after": 0.25
+  },
+  {
+   "n": 106,
+   "voice": "SIM_DUCKETT",
+   "role": "dialogue",
+   "text": "\"He's a liar, that lad. Says he'll give it back.\"",
+   "direction": "rambling in the fever",
+   "pause_after": 0.5
+  },
+  {
+   "n": 107,
+   "voice": "WREN_NOVICE",
+   "role": "dialogue",
+   "text": "\"He will,\"",
+   "direction": "the novice's voice",
+   "pause_after": 0.25
+  },
+  {
+   "n": 108,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I said.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 109,
+   "voice": "SIM_DUCKETT",
+   "role": "dialogue",
+   "text": "\"Hm,\"",
+   "direction": "drifting off",
+   "pause_after": 0.25
+  },
+  {
+   "n": 110,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "said Sim, and went to sleep.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 111,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "Sister Agnet was at the next cot with the groom. She didn't look up.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 112,
+   "voice": "AGNET",
+   "role": "dialogue",
+   "text": "\"They all see somebody, in the fever,\"",
+   "direction": "dry",
+   "pause_after": 0.25
+  },
+  {
+   "n": 113,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "she said.",
+   "pause_after": 0.25
+  },
+  {
+   "n": 114,
+   "voice": "AGNET",
+   "role": "dialogue",
+   "text": "\"Last week he thought I was his mother.\"",
+   "direction": "dry",
+   "pause_after": 0.5
+  },
+  {
+   "n": 115,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "The fever broke on the fourth day. They carted him back over the bridge in the morning, and that afternoon I came into the barn with an armful of kindling, and Sim was sitting up in the straw with a blanket round him, eating Tam's broth. He looked at me for a long moment, with the spoon halfway to his mouth.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 116,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "Then he shook his head, the way you shake water out of your ear, and went back to the broth.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 117,
+   "voice": "SIM_DUCKETT",
+   "role": "dialogue",
+   "text": "\"You've still got my sword,\"",
+   "direction": "clear-headed now, suspicious",
+   "pause_after": 0.25
+  },
+  {
+   "n": 118,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "he said.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 119,
+   "voice": "WREN_NOVICE",
+   "role": "dialogue",
+   "text": "\"Next week,\"",
+   "direction": "the novice's voice, forgetting herself",
+   "pause_after": 0.25
+  },
+  {
+   "n": 120,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I said.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 121,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "It had been a fever, and a dark hall, and a coif. The next man might come in with a broken leg and all his wits. I lay in the straw that night and thought about the end cot under the window, and how near a quarter of an hour is.",
+   "pause_after": 2.0
+  },
+  {
+   "n": 122,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "She made the sword in the third and fourth weeks.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 123,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I watched all of it. The bar of steel, good Ironhills steel, drawn out under the hammer heat by heat until it was the length I'd said and a little more. The point. The tang. She worked fast and she didn't talk, and she struck the way our father struck, two light and a heavy, and her arms were wet in the light of the forge.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 124,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I watched her harden it. She brought the whole blade up to cherry red in the fire, slowly, end to end, turning it, with the bellows going and me on them, and her face lit orange and her eyes narrowed to slits. Then she lifted it out with the tongs and went in one step to the quench and put it in edge first, all of it at once.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 125,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "The tub screamed. Steam went up to the roof.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 126,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "She stood with her eyes shut and listened to it. If a blade's going to crack in the quench you hear it. I held my breath. So did she.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 127,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "It didn't.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 128,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "She drew it out, black and grey, and looked down the length of it at the door, and then she looked at me, and I saw her grin for the first time since I'd come. It was our father's grin. I'd had it too, once.",
+   "pause_after": 2.0
+  },
+  {
+   "n": 129,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "At night I lay in the straw in the lord's long barn with the company snoring round me, and made a mark for every day on the beam over my head with the point of my knife. By midwinter there were six lines of seven. The carters said there was three feet of snow in the Eastmarch. I thought about a gate, with three wooden animals on it.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 130,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I had the nights, so I worked on the eighth.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 131,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "It isn't like the others. The others you push in. For the eighth you let go of all seven, at once, and you don't take another. You lie there with nothing in you, like a house with the doors open, and you wait; and if you've done it properly the world breathes in for you. Cassian had got it on his back in a ditch, in the tenth winter of the war, when he hadn't slept for four days and was too tired to hold on to anything. He was never sure what he'd done.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 132,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I wanted it by the spring. Corwin Holm had eight, and so did the man who commanded the Dawn's Lances, and I couldn't get to anybody on my second list without walking past one or the other.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 133,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "So on the longest, coldest night I could find, I lay down in the straw and let go. Seven went, and six. It was lovely. It was like taking off boots. Five went, and four, and I lay there getting lighter, and I thought: it's going to be easy.",
+   "stress": [
+    "it's going to be easy."
+   ],
+   "pause_after": 0.5
+  },
+  {
+   "n": 134,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "There were eleven horses at the other end of that barn. They'd been sleeping next to me since the harvest.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 135,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I'd never wondered why they put up with me. I had eaten my way through half the Greywood. All of that was still in there, every heart of it, and I'd been sitting on the lid for so long that I'd forgotten there was anything to smell. I let go of the third breath, and the lid came off.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 136,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "A horse doesn't think. It woke up in the dark, and there was a drake in the barn.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 137,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I had it all back inside a heartbeat, all seven, in the wrong order, with my nose streaming. It made no difference by then. They'd gone through the partition. They were screaming, and men were shouting, and somebody had got a lantern lit and was being knocked down with it. It took Gage and Dagny and the twins until nearly dawn to get them quiet. They got ten.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 138,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "The eleventh was Tam's. She was a fat old skewbald called Duchess, who'd pulled his kettles for nine years, and stole bread. She had tried to go over the rail. She'd got both forelegs through it.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 139,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "Tam wouldn't let anyone else do it. He sat in the straw with her head on his knees, and told her that she was a wicked old besom, and what he'd got for her in his pocket. Then he held his hand up, behind him, without looking round, and Gage put the knife in it.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 140,
+   "voice": "BRAM",
+   "role": "dialogue",
+   "text": "\"Rats,\"",
+   "direction": "not very loudly, afterwards",
+   "pause_after": 0.25
+  },
+  {
+   "n": 141,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "said Bram, afterwards, not very loudly.",
+   "pause_after": 0.25
+  },
+  {
+   "n": 142,
+   "voice": "BRAM",
+   "role": "dialogue",
+   "text": "\"It'll have been a rat.\"",
+   "direction": "not very loudly, afterwards",
+   "pause_after": 0.5
+  },
+  {
+   "n": 143,
+   "voice": "TAM",
+   "role": "dialogue",
+   "text": "\"Aye,\"",
+   "direction": "wiping his hands, holding it in",
+   "pause_after": 0.25
+  },
+  {
+   "n": 144,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "said Tam. He was wiping his hands.",
+   "pause_after": 0.25
+  },
+  {
+   "n": 145,
+   "voice": "TAM",
+   "role": "dialogue",
+   "text": "\"She never liked a rat.\"",
+   "direction": "wiping his hands, holding it in",
+   "pause_after": 0.5
+  },
+  {
+   "n": 146,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "We ate her. It was the middle of the winter, and there were sixty of us. He made a good job of it. He did it with barley, and he took his own bowl outside.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 147,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I'd been so pleased with how easily they went.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 148,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I didn't try it again that winter. I put a silver in his boot, every week, until I had paid for a horse, and he never said a word about it. In the spring I found all of them on my blanket, in a row. There wasn't any note.",
+   "pause_after": 2.0
+  },
+  {
+   "n": 149,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "In the sixth week Mother Hild called me into the stores.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 150,
+   "voice": "HILD",
+   "role": "dialogue",
+   "text": "\"You've an admirer,\"",
+   "direction": "dry",
+   "pause_after": 0.25
+  },
+  {
+   "n": 151,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "she said.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 152,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "It was on the table. It was a bolt of linen, forty yards, bleached, so fine that it ran through your fingers. The Sisters hadn't seen cloth like that since before the Ashfall. Agnet was standing over it with her hands behind her, as if it might be hot.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 153,
+   "voice": "HILD",
+   "role": "dialogue",
+   "text": "\"A friend of the Church,\"",
+   "direction": "turning over cloth, looking for the flaw",
+   "pause_after": 0.25
+  },
+  {
+   "n": 154,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "said Mother Hild.",
+   "pause_after": 0.25
+  },
+  {
+   "n": 155,
+   "voice": "HILD",
+   "role": "dialogue",
+   "text": "\"A baron, the man said. He wouldn't leave a name. It's for the wards, with his compliments.\"",
+   "direction": "turning over cloth, looking for the flaw",
+   "pause_after": 0.25
+  },
+  {
+   "n": 156,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "She was turning back a corner, looking for the flaw.",
+   "pause_after": 0.25
+  },
+  {
+   "n": 157,
+   "voice": "HILD",
+   "role": "dialogue",
+   "text": "\"He'd a kind word for all of us. And he asked after you.\"",
+   "direction": "turning over cloth, looking for the flaw",
+   "pause_after": 0.5
+  },
+  {
+   "n": 158,
+   "voice": "WREN_NOVICE",
+   "role": "dialogue",
+   "text": "\"After me?\"",
+   "direction": "caught",
+   "pause_after": 0.5
+  },
+  {
+   "n": 159,
+   "voice": "HILD",
+   "role": "dialogue",
+   "text": "\"Novice Ashgrove. By name. Was she strong? Did she take cold? Had she ever been hurt, that I knew of, and did she mend well?\"",
+   "stress": [
+    "hurt"
+   ],
+   "direction": "reciting, sharp-eyed",
+   "pause_after": 0.25
+  },
+  {
+   "n": 160,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "She let the corner drop.",
+   "pause_after": 0.25
+  },
+  {
+   "n": 161,
+   "voice": "HILD",
+   "role": "dialogue",
+   "text": "\"You told me ink. He'd no ink on him. He was only a carter. He'd a good pair of boots, I noticed, for a carter.\"",
+   "direction": "reciting, sharp-eyed",
+   "pause_after": 0.5
+  },
+  {
+   "n": 162,
+   "voice": "WREN_NOVICE",
+   "role": "dialogue",
+   "text": "\"What did you say?\"",
+   "pause_after": 0.5
+  },
+  {
+   "n": 163,
+   "voice": "HILD",
+   "role": "dialogue",
+   "text": "\"I said that you'd had a cough at harvest and gone through three handkerchiefs. I said you were a poor thing.\"",
+   "direction": "low, plain, a warning",
+   "pause_after": 0.25
+  },
+  {
+   "n": 164,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "Her clear grey eyes came up.",
+   "pause_after": 0.25
+  },
+  {
+   "n": 165,
+   "voice": "HILD",
+   "role": "dialogue",
+   "text": "\"I don't ask, child. But I've been given a great deal of linen in my time, and I never knew a man want to be told whether it had healed.\"",
+   "stress": [
+    "healed"
+   ],
+   "direction": "low, plain, a warning",
+   "pause_after": 0.5
+  },
+  {
+   "n": 166,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I went out to the yard. The cart had gone. It had stood by the mounting block for the best part of an hour, and the snow hadn't come to Tollard, and the wheels had left two lines behind them in the frost, as clear as if somebody had ruled them. They were red.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 167,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I sat up for three nights after that with my back to the barn door. Nobody came. I found I'd have liked it better if they had.",
+   "pause_after": 2.0
+  },
+  {
+   "n": 168,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "The night before midwinter I sat up by the barn lantern after the others were asleep, with a sheet of paper I'd bought from the toll-house clerk and a pen I'd borrowed from Brother Odo.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 169,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "She'd written to me every winter of the war, the first time. Eleven letters. They came in the first snow, every year, wherever the company was: news of the mill, and her boys, and our mother's hip, and a line at the end asking me to write. I'd always meant to. I'd always been on a march, or a siege, or a burial, and when I finally sat down to it the spring had come, and the letter was out of date before I'd finished it, and I never sent it.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 170,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I sat and looked at the paper for a long time.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 171,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I couldn't sign it. I couldn't say who I was, or how I knew her. I couldn't say anything a stranger couldn't say.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 172,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "In the end I wrote very little.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 173,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "For Brenna Vale, at the forge by the bridge.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 174,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I hope the forge is warm this winter, and that your father's chest is easier. I hope you find a little time for something that isn't iron. Someone wishes you well, and always will.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 175,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I folded it and sealed it with a drop of candle wax and no seal at all.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 176,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "In the morning, before light, I gave the toll-keeper's boy a copper to put it under the smithy door, and stood at the end of the bridge in the dark and watched him do it.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 177,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "It was midwinter morning. It wasn't late.",
+   "pause_after": 2.0
+  },
+  {
+   "n": 178,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "The sword was finished in the new year.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 179,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "She'd made the grip herself, wrapped in black leather over cord, and the cross was plain iron, straight, a span wide, as I'd asked. No fuller. The blade was grey and a little dull, the way a working blade is, not polished for a lord. Near the cross on one side there was a small mark struck into the steel: a hammer.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 180,
+   "voice": "BRENNA",
+   "role": "dialogue",
+   "text": "\"That's ours,\"",
+   "direction": "proud",
+   "pause_after": 0.25
+  },
+  {
+   "n": 181,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "she said.",
+   "pause_after": 0.25
+  },
+  {
+   "n": 182,
+   "voice": "BRENNA",
+   "role": "dialogue",
+   "text": "\"Da used to put it on everything. He lets me put it on mine now.\"",
+   "direction": "proud",
+   "pause_after": 0.5
+  },
+  {
+   "n": 183,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I took it from her.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 184,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "It was right. It was exactly right. Three fingers in front of the cross, and a little give in it when I flexed it against the floor, and long enough. I went out into the yard with it, where there was room, and swung it once, and twice, slowly, the long cuts. It went where I sent it and stopped where I stopped it.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 185,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "When I came back in she was leaning against the anvil with her arms folded.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 186,
+   "voice": "BRENNA",
+   "role": "dialogue",
+   "text": "\"Well?\"",
+   "pause_after": 0.25
+  },
+  {
+   "n": 187,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "she said.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 188,
+   "voice": "WREN_ASH",
+   "role": "dialogue",
+   "text": "\"It's good,\"",
+   "direction": "moved, trying not to show it",
+   "pause_after": 0.25
+  },
+  {
+   "n": 189,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I said.",
+   "pause_after": 0.25
+  },
+  {
+   "n": 190,
+   "voice": "WREN_ASH",
+   "role": "dialogue",
+   "text": "\"It's very good.\"",
+   "direction": "moved, trying not to show it",
+   "pause_after": 0.5
+  },
+  {
+   "n": 191,
+   "voice": "BRENNA",
+   "role": "dialogue",
+   "text": "\"I know it is.\"",
+   "direction": "pleased, brisk",
+   "pause_after": 0.25
+  },
+  {
+   "n": 192,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "But she looked pleased.",
+   "pause_after": 0.25
+  },
+  {
+   "n": 193,
+   "voice": "BRENNA",
+   "role": "dialogue",
+   "text": "\"You'll want a name for it. Soldiers always want a name.\"",
+   "direction": "pleased, brisk",
+   "pause_after": 0.5
+  },
+  {
+   "n": 194,
+   "voice": "WREN_ASH",
+   "role": "dialogue",
+   "text": "\"No.\"",
+   "pause_after": 0.5
+  },
+  {
+   "n": 195,
+   "voice": "BRENNA",
+   "role": "dialogue",
+   "text": "\"Suit yourself.\"",
+   "pause_after": 0.5
+  },
+  {
+   "n": 196,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "Over the bellows, pinned to the beam with a horseshoe nail where she'd see it every time she worked the fire, was a folded sheet of paper with a drop of candle wax on it.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 197,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "She saw me look.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 198,
+   "voice": "BRENNA",
+   "role": "dialogue",
+   "text": "\"Came under the door,\"",
+   "direction": "snorting, pretending not to care",
+   "pause_after": 0.25
+  },
+  {
+   "n": 199,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "she said.",
+   "pause_after": 0.25
+  },
+  {
+   "n": 200,
+   "voice": "BRENNA",
+   "role": "dialogue",
+   "text": "\"Midwinter morning. On the day, mind.\"",
+   "direction": "snorting, pretending not to care",
+   "pause_after": 0.25
+  },
+  {
+   "n": 201,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "She snorted.",
+   "pause_after": 0.25
+  },
+  {
+   "n": 202,
+   "voice": "BRENNA",
+   "role": "dialogue",
+   "text": "\"Somebody's sweet on me and too shy to say. Or mad. Mam thinks it's the toll-keeper's boy.\"",
+   "direction": "snorting, pretending not to care",
+   "pause_after": 0.25
+  },
+  {
+   "n": 203,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "She looked at it, pinned there, for a moment longer than she needed to.",
+   "pause_after": 0.25
+  },
+  {
+   "n": 204,
+   "voice": "BRENNA",
+   "role": "dialogue",
+   "text": "\"Nobody's ever written to me before.\"",
+   "direction": "quieter, for a moment",
+   "pause_after": 0.5
+  },
+  {
+   "n": 205,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I didn't say anything. I paid her what was owed, and she counted it, and gave me back a copper for luck the way our father always had.",
+   "pause_after": 2.0
+  },
+  {
+   "n": 206,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I walked back over the snowless road to the barns with the sword on my hip.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 207,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "The others were in the yard when I came in. Dagny took it off me and looked down the blade and whistled. The twins argued about whether it was better than a crossbow.",
+   "pause_after": 0.25
+  },
+  {
+   "n": 208,
+   "voice": "BRAM",
+   "role": "dialogue",
+   "text": "\"What's a lad want with a sword costs more than a horse?\"",
+   "direction": "needling",
+   "pause_after": 0.25
+  },
+  {
+   "n": 209,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "one of them said.",
+   "pause_after": 0.25
+  },
+  {
+   "n": 210,
+   "voice": "WREN_ASH",
+   "role": "dialogue",
+   "text": "\"To fight with,\"",
+   "pause_after": 0.25
+  },
+  {
+   "n": 211,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I said. They thought that over and found it wanting. Tam said it was a very nice sword and could I cut onions with it. Gage looked at it, and at me, and nodded, and went back inside.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 212,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I gave Sim Duckett his spare back that night. He looked down the blade as if he'd expected it to be bent.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 213,
+   "voice": "WREN_ASH",
+   "role": "dialogue",
+   "text": "\"Told you,\"",
+   "pause_after": 0.25
+  },
+  {
+   "n": 214,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I said.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 215,
+   "voice": "SIM_DUCKETT",
+   "role": "dialogue",
+   "text": "\"You did,\"",
+   "direction": "a beat too long",
+   "pause_after": 0.25
+  },
+  {
+   "n": 216,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "said Sim, and looked at me a moment longer than he needed to, and put it under his blanket.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 217,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "That night I lay in the straw and put another mark on the beam.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 218,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "Nine lines, and four marks over. The carters said the snow was still three feet deep above Brindle.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 219,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I lay in the dark with the sword beside me, and my sister's mark on it, and counted the marks again from the start, though I knew how many there were.",
+   "pause_after": 2.0
+  },
+  {
+   "n": 220,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "The linen was a long strip, a hand wide and four yards long, torn from the end of a bolt in the hospice stores at Tollard. Mother Hild had seen me take it. She'd thought it was for bandages, or she'd decided to. There was only the one bolt left by then.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 221,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I did it before light on the morning we marched, in the last stall of the lord's long barn, with the horses breathing on either side of me and the company asleep.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 222,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "Shirt off. The cold on my skin. One end held under my arm, and then round, and round again, pulled hard each time, flat, the way you'd strap a cracked rib. Three times round. Tuck the end. Shirt on. Jerkin on. Buckle.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 223,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "It hurt. It was meant to.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 224,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I'd turned sixteen in the straw at Tollard, in the last week of the winter, and nobody had known, and that was how I'd wanted it. But my body had known. It had spent the whole winter in a warm barn eating Tam's stew, and somewhere between the first snow and the thaw it had stopped being a girl's and started being something else. Not much. A little more here, a little more there. Enough that Hew's jerkin, which had hidden everything in the autumn, didn't any more.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 225,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I stood in the stall and breathed, as far as the linen would let me, which wasn't far. It was beautiful cloth. It lay against my ribs as smooth as a hand.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 226,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "Did she mend well?",
+   "pause_after": 0.5
+  },
+  {
+   "n": 227,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I went out to saddle the grey.",
+   "pause_after": 0.25
+  }
+ ]
+}

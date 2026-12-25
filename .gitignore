@@ -46,3 +46,5 @@ prose/story/working/repeats/
 audio/casting/index.html
 # Voice samples and chapter audio pulled from Drive
 audio/results/
+# Review read-alouds rendered locally (audio/tools/review_tts.sh); the .md scripts are tracked
+audio/reviews/*.mp3

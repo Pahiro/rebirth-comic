@@ -143,3 +143,5 @@ chapter and how he learned it; what he suspects; what he has decided; what chang
 ### Ch 8 onward
 
 *(To be filled from review. Not yet written.)*
+
+**The knight who ate hearts (ch 6; decided 2026-12-20).** Still alive in arc 6, very old, in the last cell of the Church house at Solmere. He remembers Rusk. Wren meets him once (ch 84). His name is still to be set.

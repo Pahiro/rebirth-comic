@@ -1,0 +1,929 @@
+# Part 32: The Creditor (prose/chapters/ch-32.md). A week after the library; late summer, year 3.
+# Voss arrives at noon with seven riders (from the gallery curtain): not a bull-necked mine-lord but a magistrate,
+# grey gloves on both hands. Dinner: Clement at Isolde's right with the Kindling-stone eye; Thole near the foot, the
+# gold ring (11/p35 faded) and the clay at the welts (11/p36 faded); "Say nothing." Voss takes off the right glove at
+# the soup; the left never moves. "Wren." "You are quiet, Lady Wren. Is that the Sisters, or yourself?" Clement's lips
+# moving. After the pudding: the frank offer (tear up the paper for the depot, the tolls and the posting-house);
+# Edric will put it to the commissary and sleep on it; Voss folds his napkin in half; six weeks to quarter-day; "I have
+# never in my life taken a thing that was not offered." His gloved hand on her chair-back: a hum like a plucked wire.
+# "You are shaking." "That's the cold." Night: Edric and Petch in the hall: eleven sealed Church wagons in the spring,
+# nine in the summer, four men in grey paying silver; "I was paid"; "It was convenient. That is not the same." The
+# morning room: Isolde's canon (the Indulgence of the Levy) put to Clement before his tea, and Lord Tallis's surety
+# (fourth rank); "I think you have done everything a lady could"; the letter face down. Noon: they leave; Edric speaks
+# to the baron's boots ("The commissary"); Clement looks up at the gallery curtain and writes in a little book. Six
+# weeks. A light under Maribel's door.
+# FLAG for Bennet: Thole. Part 11 drew the hooded buyer "tall and heavy-set"; ch 32 calls him "the thin man in good
+# boots". The new sheet makes him tall and lean with the buyer's greying beard and the ring on the left hand.
+# Memory panels made locally with memory_panel.py (not sent to Instinct): p13 from 11-p35, p16 from 11-p36, p59 from 07-p73.
+# Looks: Wren in the grey linen day dress; Maribel in slate blue; Isolde in charcoal; Edric in his best black coat
+# (derived "in his best coat ... in black"). Voss, Thole, Clement: new sheets.
+# New: characters voss, thole, clement (sheets); voss_horse, clement_cob, voss_riders (no sheets); props
+# hall_dinner_32 (sheet), clement_notebook, canon_book, grey_gloves.
+# DRAFT 2026-12-10 for Bennet's review.
+part: 32
+part_title: The Creditor
+cover: p06
+panels:
+  # ── Arrival ─────────────────────────────────────────────────────────────────
+  - id: p01
+    frame: full
+    scene_break: true
+    location: long_gallery
+    characters: [wren]
+    pose: {wren: 'standing at the end window half behind a heavy curtain, looking down'}
+    shot: medium shot from inside the gallery
+    action: at the end of the upstairs gallery she stands half behind the curtain at the window, looking down, where she has watched every guest since she was old enough to be hidden
+    lighting: grey noon light through the window
+    text:
+      - {type: narration, text: "He came on a Tuesday, at noon, with seven riders."}
+  - id: p02
+    frame: bleed
+    location: manor_front
+    characters: [voss, clement, thole, voss_riders, voss_horse, clement_cob]
+    pose: {voss: 'riding a tall black horse in the middle of the party', clement: 'riding a grey cob', thole: 'riding a bay', voss_riders: 'two outriders in front and two grooms with baggage behind', voss_horse: 'walking', clement_cob: 'walking'}
+    shot: high wide shot down from an upper window
+    action: from above, seven riders come up the drive at a walk between the dripping stumps of the lime trees, two outriders in buff and steel caps in front, a tall man on a black horse, a priest on a cob, a thin man on a bay, two grooms with the baggage; they don't hurry
+    lighting: grey day, no rain, everything dripping
+  - id: p03
+    frame: full
+    location: manor_drive
+    characters: [lord_edric]
+    pose: {lord_edric: 'seen from behind and above, standing on the cobbles in his best black coat, hands clasped behind him, his head tipped back to look up at the rider'}
+    shot: high shot looking steeply down from an upper window
+    action: from above, the lord, a small stooped figure in his best coat with his hands behind him, stands on the wet cobbles and looks up at the man on the black horse
+    lighting: grey noon
+    blocking: the camera looks steeply down from an upper window; the lord is near the bottom of the frame with his back to us, the rider on the tall black horse faces him further up the frame, the empty drive runs away behind the rider
+    extras: a tall man in a black cloak on a tall black horse, small, facing the lord
+  - id: p04
+    frame: full
+    location: manor_front
+    characters: [voss, voss_horse]
+    pose: {voss: 'swinging down from the black horse, handing the reins aside', voss_horse: 'standing'}
+    shot: medium shot
+    action: the tall man swings down and hands the reins to a groom
+    lighting: grey noon
+    text:
+      - {type: narration, text: "He was not what I had expected."}
+  - id: p05
+    style_ref: panels/06-p77.png
+    frame: inset
+    location: manor_front
+    characters: []
+    extras: a thick red-faced bull-necked baron in furs laughing with a tankard
+    shot: close shot, as a faded memory
+    action: a thick, red, bull-necked mine-lord laughing over a tankard; the image washed out like a memory
+    lighting: faded, desaturated memory tones with a soft white vignette
+    text:
+      - {type: narration, text: "I'd made a picture. A mine-lord, a bull's neck and a laugh.", at: [0.105, 0.961]}
+  - id: p06
+    frame: tall
+    location: manor_front
+    characters: [voss]
+    pose: {voss: 'standing, taking off his hat with a small courteous bow, smiling'}
+    shot: low medium shot
+    action: a tall spare man of fifty in a dark, plain, beautifully cut riding coat takes off his hat with a small courteous bow and smiles; grey hair brushed back from a high forehead, a long quiet clever face, grey gloves on both hands
+    lighting: grey noon
+  - id: p07
+    frame: inset
+    location: manor_front
+    characters: [voss, lord_edric]
+    pose: {voss: 'only his gloved right hand in frame, held out', lord_edric: 'only his bare hand in frame, taking it'}
+    shot: extreme close-up of two hands
+    action: a soft grey leather glove shakes a bare tired hand; the glove stays on
+    lighting: grey noon
+  - id: p08
+    frame: full
+    location: manor_front
+    characters: [voss, lord_edric]
+    pose: {voss: 'pleasant, holding his hat', lord_edric: 'looking up at him, politely handled'}
+    shot: medium two-shot
+    action: the baron speaks; the lord's face is that of a man who has never been so politely handled in his life
+    lighting: grey noon
+    text:
+      - {type: speech, speaker: voss, text: "Lord Ashgrove. It is very good of you to receive me."}
+  # ── Dinner ──────────────────────────────────────────────────────────────────
+  - id: p09
+    frame: wide
+    scene_break: true
+    location: great_hall
+    characters: [lord_edric, lady_isolde, maribel, wren, voss, thole, clement]
+    pose: {lord_edric: 'at the head of the table', lady_isolde: 'at the foot', maribel: 'seated', wren: 'seated, eyes down', voss: 'seated at the lord''s right', thole: 'seated near the foot', clement: 'seated at the lady''s right'}
+    camera: {at: [9.5, 2], look_at: [2.6, 9], lens: wide, height: high}
+    positions: {lord_edric: [2.6, 13.8], lady_isolde: [2.6, 4.2], voss: [1.4, 12.5], wren: [1.4, 6.5], maribel: [3.8, 11.5], thole: [3.8, 8.5], clement: [3.8, 5.6]}
+    shot: high wide shot of the table
+    action: seven at the end of the long table by candlelight; the young priest at the lady's right hand, the baron at the lord's right, the steward near the foot
+    props: [hall_dinner_32]
+    lighting: candlelight, grey daylight in the windows
+  - id: p10
+    frame: full
+    location: great_hall
+    characters: [clement]
+    pose: {clement: 'seated, looking round the room with mild bright attentive eyes'}
+    camera: {at: [1.0, 5.6], look_at: [3.8, 5.6], lens: normal, height: eye}
+    positions: {clement: [3.8, 5.6]}
+    shot: medium close-up across the table
+    action: the young priest in a notary's black, a small gold sunburst on his collar, looks round at the room, the table, the candles, with a mild bright eye that misses nothing
+    props: [hall_dinner_32]
+    lighting: candlelight
+    text:
+      - {type: narration, text: "Brother Clement, of the Court of Debts. I knew that kind of eye. I'd seen it at the Kindling stone."}
+  - id: p11
+    frame: full
+    location: great_hall
+    characters: [thole]
+    pose: {thole: 'seated, one big bony hand flat on the cloth by his plate'}
+    camera: {at: [1.0, 8.5], look_at: [3.8, 8.5], lens: normal, height: eye}
+    positions: {thole: [3.8, 8.5]}
+    shot: medium shot across the table
+    action: the thin steward in good boots sits with one big bony hand on the cloth beside his plate
+    props: [hall_dinner_32]
+    lighting: candlelight
+    text:
+      - {type: narration, text: "Master Thole, the baron's steward."}
+  - id: p12
+    frame: inset
+    location: great_hall
+    characters: [thole]
+    pose: {thole: 'only his left hand in frame on the tablecloth, a heavy gold ring on the third finger'}
+    shot: extreme close-up of a hand on a tablecloth
+    action: a big bony hand with a farmer's knuckles on a white cloth, a heavy plain gold ring with a flat worn seal-face on the third finger
+    lighting: candlelight
+  - id: p13
+    frame: inset
+    gap: pause
+    location: tithe_barn
+    style_ref: false
+    shot: extreme close-up of a hand holding a cloak shut, as a faded memory
+    action: a big hand grips a charcoal-grey cloak shut, a heavy plain gold ring on the third finger; the image washed out like a memory
+    lighting: faded, desaturated memory tones with a soft white vignette
+    text:
+      - {type: narration, text: "In the last second of Fane's lantern, I had seen one hand."}
+  - id: p14
+    frame: full
+    location: great_hall
+    characters: [wren]
+    pose: {wren: 'seated, looking at the hand with polite, interested, empty eyes'}
+    camera: {at: [3.8, 6.5], look_at: [1.4, 6.5], lens: normal, height: eye}
+    positions: {wren: [1.4, 6.5]}
+    shot: medium close-up
+    action: she doesn't look away; she looks at the ring with the same polite empty eyes she's used on every dinner guest since she was eight
+    props: [hall_dinner_32]
+    lighting: candlelight
+  - id: p15
+    frame: inset
+    location: great_hall
+    characters: [thole]
+    pose: {thole: 'only his boots in frame under the table, crossed at the ankle'}
+    shot: low close-up under the table edge
+    action: under the edge of the cloth a pair of very good clean black boots crossed at the ankle, a faint rust-red line of clay along the stitching where the sole meets the upper
+    lighting: dim under the table
+  - id: p16
+    frame: inset
+    location: tithe_barn
+    style_ref: false
+    shot: close-up of muddy boots in straw, as a faded memory
+    action: tall black boots in straw, caked to the ankle in dark brick-red mud; the image washed out like a memory
+    lighting: faded, desaturated memory tones with a soft white vignette
+    text:
+      - {type: narration, text: "Not the same boots. The same clay. Wherever he lived, he walked in it."}
+  - id: p17
+    frame: inset
+    location: great_hall
+    characters: [wren]
+    pose: {wren: 'only her hand in frame, putting a fork down and picking it up again'}
+    shot: close-up
+    action: her hand puts down her fork and picks it up again
+    props: [hall_dinner_32]
+    lighting: candlelight
+    text:
+      - {type: narration, text: "Say nothing."}
+  - id: p18
+    frame: full
+    location: great_hall
+    characters: [voss, lady_isolde]
+    pose: {voss: 'speaking pleasantly down the table, his spoon in his bare right hand', lady_isolde: answering politely}
+    camera: {at: [6.5, 1], look_at: [2, 9], lens: wide, height: eye}
+    positions: {voss: [1.4, 12.5], lady_isolde: [2.6, 4.2]}
+    shot: medium shot down the table
+    action: over the soup the baron speaks pleasantly down the table to the lady
+    props: [hall_dinner_32]
+    lighting: candlelight
+    text:
+      - {type: speech, speaker: voss, text: "You have a remarkable house, Lady Ashgrove. Quite one of the oldest I have seen.", to: [0.619, 0.203], at: [0.662, 0.076]}
+      - {type: speech, speaker: lady_isolde, text: "You are very kind.", at: [0.349, 0.488], to: [0.257, 0.308], wrap: 0.228}
+  - id: p19
+    frame: full
+    location: great_hall
+    characters: [voss]
+    pose: {voss: 'smiling, lifting a spoon in his bare right hand, the left hand gloved in his lap'}
+    camera: {at: [3.8, 12.5], look_at: [1.4, 12.5], lens: normal, height: eye}
+    positions: {voss: [1.4, 12.5]}
+    shot: medium close-up
+    action: the baron smiles and lifts his spoon; the right glove is off, the hand long, pale and well kept; the left hand stays in its grey glove
+    props: [hall_dinner_32]
+    lighting: candlelight
+    text:
+      - {type: speech, speaker: voss, text: "I am not kind, in the ordinary way. I am interested. I like old things that have been looked after.", at: [0.41, 0.604], to: [0.51, 0.318]}
+  - id: p20
+    frame: inset
+    location: great_hall
+    characters: [voss]
+    pose: {voss: 'only his gloved left hand in frame lying still in his lap, fingers slightly curled'}
+    shot: close-up below the table edge
+    action: a left hand in a soft grey glove lies still in a dark lap, the fingers slightly curled
+    lighting: dim
+    text:
+      - {type: narration, text: "He never once touched the table with the left."}
+  # ── Wren ────────────────────────────────────────────────────────────────────
+  - id: p21
+    frame: full
+    location: great_hall
+    characters: [voss]
+    pose: {voss: 'turning to look down the table over his glass'}
+    camera: {at: [3.0, 10.0], look_at: [1.4, 12.5], lens: normal, height: eye}
+    positions: {voss: [1.4, 12.5]}
+    shot: medium close-up
+    action: over the second course the baron turns to the family's other daughter; the whole table stops for the length of a breath
+    props: [hall_dinner_32]
+    lighting: candlelight
+    text:
+      - {type: speech, speaker: voss, text: "Wren."}
+  - id: p22
+    frame: inset
+    location: great_hall
+    characters: [wren]
+    pose: {wren: 'looking up, polite'}
+    shot: close-up
+    action: she looks up, polite
+    lighting: candlelight
+    text:
+      - {type: speech, speaker: wren, text: "My lord."}
+  - id: p23
+    frame: full
+    location: great_hall
+    characters: [voss]
+    pose: {voss: looking at her over his glass}
+    camera: {at: [2.2, 8.5], look_at: [1.4, 12.5], lens: normal, height: eye}
+    positions: {voss: [1.4, 12.5]}
+    shot: medium close-up
+    action: he looks at her over his glass with pale polished grey eyes
+    props: [hall_dinner_32]
+    lighting: candlelight
+    text:
+      - {type: speech, speaker: voss, text: "I am told you are with the Sisters at Brindle.", to: [0.556, 0.236], at: [0.731, 0.046], wrap: 0.317}
+      - {type: speech, speaker: offpanel, text: "I am a novice, my lord. On leave.", at: [0.673, 0.536]}
+  - id: p24
+    frame: full
+    location: great_hall
+    characters: [voss]
+    pose: {voss: 'pleasant, holding his glass'}
+    camera: {at: [2.2, 8.5], look_at: [1.4, 12.5], lens: normal, height: eye}
+    positions: {voss: [1.4, 12.5]}
+    shot: medium close-up
+    action: the baron, pleasant
+    props: [hall_dinner_32]
+    lighting: candlelight
+    text:
+      - {type: speech, speaker: voss, text: "I have been a friend to the Church all my life,", at: [0.681, 0.424], to: [0.45, 0.255], wrap: 0.35}
+      - {type: speech, speaker: voss, text: "and I find the Church is rarely indifferent to a novice from a house that owes.", to: [0.447, 0.294], at: [0.299, 0.591]}
+      - {type: speech, speaker: voss, text: "Your Mother Hild is well, I trust?", at: [0.739, 0.755], to: [0.477, 0.31]}
+  - id: p25
+    frame: inset
+    location: great_hall
+    characters: [voss]
+    pose: {voss: only his bare right hand in frame turning a glass a quarter-turn on the cloth}
+    shot: extreme close-up
+    action: a long pale hand turns a glass a quarter-turn on the cloth
+    lighting: candlelight
+    text:
+      - {type: speech, speaker: offpanel, text: "She is well."}
+      - {type: speech, speaker: voss, text: "You are quiet, Lady Wren. Is that the Sisters, or yourself?", at: [1.053, 0.835], to: [0.514, 0.654]}
+  - id: p26
+    frame: inset
+    location: great_hall
+    characters: [wren]
+    pose: {wren: answering evenly}
+    shot: close-up
+    action: she answers evenly
+    lighting: candlelight
+    text:
+      - {type: speech, speaker: wren, text: "Both, my lord.", wrap: 0.193, at: [-0.12, 0.594], to: [0.338, 0.37]}
+  - id: p27
+    frame: full
+    location: great_hall
+    characters: [voss]
+    pose: {voss: laughing softly and turning back to the head of the table}
+    camera: {at: [3, 10], look_at: [1.4, 12.5], lens: normal, height: eye}
+    positions: {voss: [1.4, 12.5]}
+    shot: medium close-up
+    action: he laughs, soft and genuine, and turns back to the lord
+    props: [hall_dinner_32]
+    lighting: candlelight
+    text:
+      - {type: speech, speaker: voss, text: "Charming. You are fortunate in your daughters.", at: [0.662, 0.554], to: [0.543, 0.299]}
+  - id: p28
+    frame: full
+    location: great_hall
+    characters: [clement]
+    pose: {clement: 'cutting a slice of mutton with great care, his lips moving very slightly'}
+    camera: {at: [1.0, 5.6], look_at: [3.8, 5.6], lens: normal, height: eye}
+    positions: {clement: [3.8, 5.6]}
+    shot: medium close-up across the table
+    action: across from her the young priest looks down, cuts a slice of mutton with great care, and as he eats his lips move very slightly, as if committing something to memory
+    props: [hall_dinner_32]
+    lighting: candlelight
+  # ── The offer ───────────────────────────────────────────────────────────────
+  - id: p29
+    frame: full
+    scene_break: true
+    location: great_hall
+    characters: [voss]
+    pose: {voss: 'putting down his napkin and folding his hands on the cloth, one gloved, one bare'}
+    camera: {at: [3.8, 12], look_at: [1.4, 12.5], lens: normal, height: eye}
+    positions: {voss: [1.4, 12.5]}
+    shot: medium shot
+    action: after the pudding the baron puts down his napkin and folds his hands on the cloth, the glove and the bare hand
+    props: [hall_dinner_32]
+    lighting: candlelight
+    text:
+      - {type: speech, speaker: voss, text: "Lord Ashgrove. I should like, if you will permit me, to be quite frank.", at: [0.626, 0.5], to: [0.543, 0.267]}
+      - {type: speech, speaker: offpanel, text: "I should be grateful.", wrap: 0.324}
+  - id: p30
+    frame: full
+    location: great_hall
+    characters: [voss]
+    pose: {voss: 'speaking reasonably, hands folded'}
+    camera: {at: [3.8, 12], look_at: [1.4, 12.5], lens: normal, height: eye}
+    positions: {voss: [1.4, 12.5]}
+    shot: medium close-up
+    action: the baron speaks as a man says that the weather is fine
+    props: [hall_dinner_32]
+    lighting: candlelight
+    text:
+      - {type: speech, speaker: voss, text: "It was not a large purchase. Pike had been shopping it round the Solmere lenders for a month.", at: [0.655, 0.583], to: [0.467, 0.312]}
+      - {type: speech, speaker: voss, text: "I looked at it, and I thought: Ashgrove. I have a respect for the house."}
+  - id: p31
+    frame: full
+    location: great_hall
+    characters: [voss]
+    pose: {voss: smiling}
+    camera: {at: [3.8, 12], look_at: [1.4, 12.5], lens: normal, height: eye}
+    positions: {voss: [1.4, 12.5]}
+    shot: medium close-up
+    action: the baron smiles
+    props: [hall_dinner_32]
+    lighting: candlelight
+    text:
+      - {type: speech, speaker: voss, text: "I am a businessman. I should like to be a good one. I have no wish to see a house of your standing broken.", at: [0.666, 0.66], to: [0.319, 0.38]}
+      - {type: speech, speaker: voss, text: "A farm which has been ploughed is never the same field twice. I should not like to plough Ashgrove."}
+  - id: p32
+    frame: inset
+    location: great_hall
+    characters: [lady_isolde]
+    pose: {lady_isolde: 'sitting perfectly still at the foot of the table'}
+    shot: close-up
+    action: the lady hasn't moved
+    lighting: candlelight
+  - id: p33
+    frame: full
+    location: great_hall
+    characters: [voss]
+    pose: {voss: opening his hands}
+    camera: {at: [3.8, 12], look_at: [1.4, 12.5], lens: normal, height: eye}
+    positions: {voss: [1.4, 12.5]}
+    shot: medium close-up
+    action: the baron opens his hands
+    props: [hall_dinner_32]
+    lighting: candlelight
+    text:
+      - {type: speech, speaker: voss, text: "There is a way by which the whole matter may be set at rest.", at: [0.631, 0.505], to: [0.499, 0.211]}
+      - {type: speech, speaker: voss, text: "In one stroke. I should tear up the paper at this table."}
+  - id: p34
+    frame: inset
+    location: great_hall
+    characters: [lord_edric]
+    pose: {lord_edric: 'taking off his spectacles'}
+    shot: close-up
+    action: the lord takes off his spectacles
+    props: [edric_spectacles]
+    lighting: candlelight
+  - id: p35
+    frame: full
+    location: great_hall
+    characters: [voss]
+    pose: {voss: counting points lightly on the fingers of his bare hand}
+    camera: {at: [3.8, 12], look_at: [1.4, 12.5], lens: normal, height: eye}
+    positions: {voss: [1.4, 12.5]}
+    shot: medium close-up
+    action: the baron lays it out on the fingers of his bare hand
+    props: [hall_dinner_32]
+    lighting: candlelight
+    text:
+      - {type: speech, speaker: voss, text: "The King's Road passes through your land. The depot at the crossroads, the tolls on the bridge, the posting-house.", at: [0.698, 0.503], to: [0.47, 0.307]}
+      - {type: speech, speaker: voss, text: "The army eats from them but doesn't pay. I would take them off your shoulders. I have capital."}
+  - id: p36
+    frame: inset
+    location: great_hall
+    characters: [maribel]
+    pose: {maribel: 'gone white, sitting very still'}
+    shot: close-up
+    action: across the table the elder sister has gone white
+    lighting: candlelight
+  - id: p37
+    frame: full
+    location: great_hall
+    characters: [lord_edric]
+    pose: {lord_edric: 'hands flat on the cloth, speaking carefully'}
+    camera: {at: [2.6, 11], look_at: [2.6, 13.8], lens: normal, height: eye}
+    positions: {lord_edric: [2.6, 13.8]}
+    shot: medium close-up
+    action: the lord's hands have gone flat on the cloth
+    props: [hall_dinner_32]
+    lighting: candlelight
+    text:
+      - {type: speech, speaker: lord_edric, text: "It is a handsome offer. I should wish to put it to the commissary, who has the use of that depot.", at: [0.639, 0.495], to: [0.53, 0.251]}
+      - {type: speech, speaker: lord_edric, text: "And to sleep on it. I am a slow man, Lord Voss."}
+  - id: p38
+    frame: wide
+    gap: pause
+    location: great_hall
+    characters: [lord_edric, lady_isolde, maribel, wren, voss, thole, clement]
+    pose: {lord_edric: 'hands flat', lady_isolde: 'still', maribel: 'white', wren: 'still', voss: 'smiling', thole: 'still, ringed hand on the cloth', clement: 'looking up from the cloth'}
+    camera: {at: [9.5, 9], look_at: [2.6, 9], lens: wide, height: eye}
+    positions: {lord_edric: [2.6, 13.8], lady_isolde: [2.6, 4.2], voss: [1.4, 12.5], wren: [1.4, 6.5], maribel: [3.8, 11.5], thole: [3.8, 8.5], clement: [3.8, 5.6]}
+    shot: wide shot across the table
+    action: silence round the table; a candle gutters; the priest looks up; the steward's ringed hand is still on the cloth
+    props: [hall_dinner_32]
+    lighting: candlelight, one candle guttering
+  - id: p39
+    frame: inset
+    location: great_hall
+    characters: [voss]
+    pose: {voss: 'only his hands in frame, folding a white napkin in half neatly on the cloth'}
+    shot: extreme close-up
+    action: a bare hand and a gloved one fold a white napkin in half, neatly, and lay it by the plate
+    lighting: candlelight
+    text:
+      - {type: speech, speaker: voss, text: "Of course."}
+  - id: p40
+    frame: inset
+    location: great_hall
+    characters: [lady_isolde]
+    pose: {lady_isolde: 'her eyes going to the napkin and away'}
+    shot: close-up
+    action: the lady's eyes go to the folded napkin, and away
+    lighting: candlelight
+  - id: p41
+    frame: full
+    location: great_hall
+    characters: [voss]
+    pose: {voss: 'rising from his chair and bowing, perfectly good-humoured'}
+    camera: {at: [3.8, 12], look_at: [1.4, 12.5], lens: normal, height: eye}
+    positions: {voss: [1.4, 12.5]}
+    shot: medium shot
+    action: the baron rises and bows with perfect good humour
+    props: [hall_dinner_32]
+    lighting: candlelight
+    text:
+      - {type: speech, speaker: voss, text: "Sleep by all means. The paper falls due at the turn of the quarter.", at: [0.722, 0.388], to: [0.536, 0.201]}
+      - {type: speech, speaker: voss, text: "Six weeks. I shall be sorry to see it come to that.", to: [0.459, 0.215], at: [0.26, 0.579]}
+      - {type: speech, speaker: voss, text: "I have never in my life taken a thing that was not offered.", at: [0.615, 0.742], to: [0.501, 0.475]}
+  - id: p42
+    frame: full
+    location: great_hall
+    characters: [voss, wren]
+    pose: {voss: 'walking past behind her chair toward the doors, his gloved left hand resting on the carved back of her chair', wren: 'seated, very still'}
+    camera: {at: [3.4, 4.5], look_at: [1.4, 6.5], lens: normal, height: eye}
+    positions: {voss: [0.8, 6.8], wren: [1.4, 6.5]}
+    shot: medium two-shot
+    action: on his way out he passes behind her chair, and his gloved left hand comes down for a breath on its carved back, as a man steadies himself on a pew
+    props: [hall_dinner_32]
+    lighting: candlelight
+    text:
+      - {type: speech, speaker: voss, text: "Madam. Young ladies. A most excellent mutton.", at: [0.293, 0.393], to: [0.25, 0.22]}
+  - id: p43
+    frame: inset
+    location: great_hall
+    characters: [wren]
+    pose: {wren: 'eyes widening very slightly, sitting rigid'}
+    shot: extreme close-up of her eyes
+    react: [a faint tremor in the candle flame beside her]
+    action: her eyes widen very slightly; through the oak, faint and high, something sings like a plucked wire
+    lighting: candlelight
+    text:
+      - {type: sfx, text: "nnnnng", at: [-0.041, 0.201]}
+  - id: p44
+    frame: inset
+    location: great_hall
+    characters: [wren]
+    pose: {wren: 'sitting still, her face closed again'}
+    shot: close-up
+    action: then it is gone
+    lighting: candlelight
+    text:
+      - {type: narration, text: "The house had been humming at me all summer. I put it down to that.", at: [0.731, 0.983]}
+  - id: p45
+    frame: full
+    location: great_hall
+    characters: [lord_edric, lady_isolde]
+    pose: {lord_edric: sitting alone at the head of the table looking at nothing, lady_isolde: 'at the foot, looking at him'}
+    camera: {at: [5.5, 3], look_at: [2.6, 9], lens: wide, height: eye}
+    positions: {lord_edric: [2.6, 13.8], lady_isolde: [2.6, 4.2]}
+    shot: wide shot down the table
+    action: the guests gone to their rooms, the lord sits at the head of the table looking at nothing
+    props: [hall_dinner_32]
+    lighting: candlelight
+    text:
+      - {type: speech, speaker: lady_isolde, text: "Edric."}
+      - {type: speech, speaker: lord_edric, text: "I am quite well, Isolde.", to: [0.552, 0.279]}
+  - id: p46
+    frame: inset
+    location: great_hall
+    characters: [lord_edric]
+    pose: {lord_edric: 'only his hands in frame on the cloth, trembling'}
+    shot: close-up of two hands
+    action: his hands tremble on the cloth
+    lighting: candlelight
+    text:
+      - {type: speech, speaker: offpanel, text: "You are shaking.", at: [-0.108, 0.427], wrap: 0.223}
+      - {type: speech, speaker: lord_edric, text: "Yes. That's the cold.", to: [0.427, 0.246], wrap: 0.297, at: [0.677, 0.926]}
+  # ── Night ───────────────────────────────────────────────────────────────────
+  - id: p47
+    frame: full
+    scene_break: true
+    location: nursery
+    characters: [wren]
+    pose: {wren: 'lying awake in the dark, the other bed empty'}
+    shot: high shot
+    action: in the old nursery she lies awake in the dark beside the empty bed, listening to the house settle
+    props: [sisters_bed]
+    lighting: dark, faint moonlight
+  - id: p48
+    frame: full
+    location: manor_stairs
+    characters: [wren]
+    pose: {wren: 'standing at the top of the stairs in a dressing gown, barefoot, still, looking down'}
+    shot: high shot from the stair head
+    action: barefoot in her gown she stops at the top of the stairs; below in the hall a lamp burns on the table and two figures stand by the door
+    lighting: night, one lamp below
+  - id: p49
+    frame: full
+    location: great_hall
+    characters: [lord_edric, petch]
+    pose: {lord_edric: standing by the doors in his best coat with his hands behind him, petch: 'standing with his cap in his hand, his spear leaning by the door'}
+    camera: {at: [7.5, 5.5], look_at: [5, 1.5], lens: normal, height: high}
+    positions: {lord_edric: [4.2, 1.6], petch: [5.8, 1.6]}
+    shot: high medium shot from the stair end
+    action: by the hall doors the lord in his best coat speaks low to the gamekeeper, a lamp on a stand beside them
+    props: [hunting_spear]
+    lighting: one lamp in the dark hall
+    text:
+      - {type: speech, speaker: lord_edric, text: "The wagons that came through the depot. The sealed ones. How many?", to: [0.367, 0.257], at: [0.264, 0.144]}
+      - {type: speech, speaker: petch, text: "Eleven, my lord. In the spring.", to: [0.618, 0.285], at: [0.699, 0.177]}
+  - id: p50
+    frame: full
+    location: great_hall
+    characters: [petch]
+    pose: {petch: 'speaking low, turning his cap in his hands'}
+    shot: medium close-up
+    action: the gamekeeper turns his cap in his hands
+    lighting: lamplight
+    text:
+      - {type: speech, speaker: petch, text: "Nine so far this summer. A night at the yard, and gone before light. The Church's seal on the tilts.", at: [0.359, 0.628], to: [0.467, 0.312]}
+      - {type: speech, speaker: petch, text: "Four men in grey. They pay in advance. In silver. I never saw a one of them open a tilt.", at: [0.683, 0.861], to: [0.554, 0.366]}
+  - id: p51
+    frame: inset
+    location: kings_road
+    style_ref: false
+    characters: []
+    extras: four men in grey coats riding beside a covered wagon with grey canvas sealed with a gold sunburst seal
+    shot: medium shot of a covered wagon on a dark road, as a faded memory
+    action: a covered wagon with a grey canvas tilt and a sunburst seal on its cords rolls through a depot yard before light, four grey-coated riders beside it; the image washed out like a memory
+    lighting: faded, desaturated memory tones with a soft white vignette, dark before dawn
+  - id: p52
+    frame: full
+    location: great_hall
+    characters: [petch, lord_edric]
+    pose: {petch: 'clearing his throat', lord_edric: 'looking at the lamp'}
+    shot: medium two-shot
+    action: the gamekeeper clears his throat; the lord looks at the lamp
+    lighting: lamplight
+    text:
+      - {type: speech, speaker: petch, text: "You were paid for the stabling, my lord. And for not counting."}
+  - id: p53
+    frame: inset
+    gap: pause
+    location: great_hall
+    characters: [lord_edric]
+    pose: {lord_edric: looking at the lamp}
+    shot: close-up
+    action: the silence goes on a good while
+    lighting: lamplight
+    text:
+      - {type: speech, speaker: lord_edric, text: "I was paid. Yes.", wrap: 0.22, at: [-0.164, 0.196], to: [0.26, 0.341]}
+  - id: p54
+    frame: full
+    location: great_hall
+    characters: [lord_edric]
+    pose: {lord_edric: speaking quietly to the lamp}
+    shot: medium close-up
+    action: the lord speaks to the lamp
+    lighting: lamplight
+    text:
+      - {type: speech, speaker: lord_edric, text: "Find out where they go. After. East of the cross. Quietly. I don't want to be told why you wish to know.", at: [0.321, 0.561], to: [0.404, 0.381]}
+      - {type: speech, speaker: lord_edric, text: "It is very probably nothing. Hospital stores. The Church has been generous with the army.", at: [0.735, 0.847], to: [0.472, 0.403]}
+  - id: p55
+    frame: full
+    location: great_hall
+    characters: [lord_edric]
+    pose: {lord_edric: taking off his spectacles and holding them}
+    shot: close-up
+    action: he takes off his spectacles and holds them
+    props: [edric_spectacles]
+    lighting: lamplight
+    text:
+      - {type: speech, speaker: lord_edric, text: "For two years I have taken the silver and not looked.", at: [0.318, 0.556], to: [0.499, 0.416]}
+      - {type: speech, speaker: lord_edric, text: "I should like to have it said, tonight, that it was a stupid thing to do.", at: [0.655, 0.756], to: [0.551, 0.445]}
+  - id: p56
+    frame: full
+    location: great_hall
+    characters: [petch, lord_edric]
+    pose: {petch: earnest, lord_edric: putting the spectacles back on}
+    shot: medium two-shot
+    action: the lord puts his spectacles back on
+    props: [edric_spectacles]
+    lighting: lamplight
+    text:
+      - {type: speech, speaker: petch, text: "It was not stupid, my lord.", at: [0.638, 0.433], to: [0.707, 0.289]}
+      - {type: speech, speaker: lord_edric, text: "It was convenient. That is not the same.", to: [0.313, 0.243], wrap: 0.314}
+  - id: p57
+    frame: full
+    location: great_hall
+    characters: [lord_edric]
+    pose: {lord_edric: 'standing alone, reaching out to turn the lamp down'}
+    shot: medium shot
+    action: the gamekeeper gone out by the kitchen, the lord stands alone and reaches out and turns the lamp down
+    lighting: the lamp turning down
+  - id: p58
+    frame: full
+    location: great_hall
+    characters: [lord_edric]
+    pose: {lord_edric: 'a dark shape standing alone in the dark hall'}
+    shot: wide shot from the stair head
+    action: he stands in the dark
+    lighting: dark, a faint window
+    text:
+      - {type: narration, text: "Eleven wagons. A Church seal on the tilts. Silver in advance."}
+  - id: p59
+    frame: inset
+    location: quill_shop
+    style_ref: false
+    characters: []
+    extras: a pawnbroker's hand turning a pen in his fingers over a counter
+    shot: close-up of a pen turning in fingers over a counter, as a faded memory
+    action: a pen turning in thin fingers over a cluttered counter in lamplight; the image washed out like a memory
+    lighting: faded, desaturated memory tones with a soft white vignette
+    text:
+      - {type: narration, text: "Quill had told me of a grey wagon once. I had never asked what it did on the way.", at: [0.46, 1.009]}
+  # ── The canon ───────────────────────────────────────────────────────────────
+  - id: p60
+    frame: full
+    scene_break: true
+    location: morning_room
+    characters: [lady_isolde]
+    pose: {lady_isolde: 'sitting very straight at the escritoire, a lamp still lit, a heavy old book open, her mouth thin'}
+    shot: medium shot
+    action: at eight in the morning the lady sits very straight at the escritoire with the lamp still lit beside her, four letters on the blotter and a fifth half written, a heavy old book open
+    props: [canon_book, goose_pen]
+    lighting: grey morning, a lamp still burning
+    text:
+      - {type: speech, speaker: lady_isolde, text: "I have asked Brother Clement to breakfast."}
+  - id: p61
+    frame: full
+    location: morning_room
+    characters: [lady_isolde, wren]
+    pose: {lady_isolde: 'laying a page down, her finger on the book', wren: standing just inside the door}
+    shot: medium two-shot
+    action: the lady lays a page down with her finger on the book
+    props: [canon_book]
+    lighting: grey morning
+    text:
+      - {type: speech, speaker: lady_isolde, text: "There is a canon. The Indulgence of the Levy."}
+      - {type: speech, speaker: lady_isolde, text: "A house with men under arms in the Crown's service may not be pressed for debt in the season of the field.", at: [0.63, 0.737], to: [0.37, 0.382]}
+  - id: p62
+    frame: full
+    location: morning_room
+    characters: [lady_isolde]
+    pose: {lady_isolde: 'sitting straight, a dull high red on her cheekbones, a stiff dreadful energy'}
+    shot: medium close-up
+    action: she sits as straight as ever, but there's a dull high red on her cheekbones, a stiff dreadful energy, like a woman running at a wall
+    lighting: grey morning
+    text:
+      - {type: speech, speaker: lady_isolde, text: "I have been looking for it since two in the morning.", at: [0.33, 0.53], to: [0.452, 0.305]}
+      - {type: speech, speaker: lady_isolde, text: "I want to put it to the Church's own notary, in the Church's own words, before he has a cup of tea.", at: [0.688, 0.768], to: [0.49, 0.352]}
+  - id: p63
+    frame: full
+    location: morning_room
+    characters: [clement, lady_isolde]
+    pose: {clement: 'standing with a cup of tea, listening', lady_isolde: 'seated at the escritoire with her finger under a line of the book'}
+    shot: medium two-shot
+    action: at nine the young priest takes his tea standing and listens; the lady puts it to him to the end with her finger under the line
+    props: [canon_book]
+    lighting: grey morning
+  - id: p64
+    frame: full
+    location: morning_room
+    characters: [clement]
+    pose: {clement: putting the cup down and smiling with gentle regret}
+    shot: medium close-up
+    action: the priest puts down the cup and smiles with a gentle regret
+    lighting: grey morning
+    text:
+      - {type: speech, speaker: clement, text: "Lady Ashgrove, that is a most excellent point.", at: [0.24, 0.449], to: [0.46, 0.221]}
+      - {type: speech, speaker: offpanel, text: "Thank you."}
+  - id: p65
+    frame: full
+    location: morning_room
+    characters: [clement]
+    pose: {clement: 'explaining patiently, as he has done many times'}
+    shot: medium close-up
+    action: he says it as if he has said it to a great many people in a great many rooms
+    lighting: grey morning
+    text:
+      - {type: speech, speaker: clement, text: "It is, however, the Indulgence as regards debts owing to the Crown. It was never extended to private paper.", at: [0.322, 0.608], to: [0.336, 0.38]}
+      - {type: speech, speaker: clement, text: "It was tested at Marren, in the year before last. I am so sorry.", at: [0.738, 0.856], to: [0.583, 0.353]}
+  - id: p66
+    frame: full
+    location: morning_room
+    characters: [lady_isolde]
+    pose: {lady_isolde: 'level, trying again'}
+    shot: medium close-up
+    action: the lady tries again, level
+    lighting: grey morning
+    text:
+      - {type: speech, speaker: lady_isolde, text: "There is also the guarantee of a kinsman. Lord Tallis. He will stand surety for the principal.", at: [0.285, 0.572], to: [0.429, 0.319]}
+  - id: p67
+    frame: full
+    location: morning_room
+    characters: [clement]
+    pose: {clement: bowing slightly}
+    shot: medium close-up
+    action: the priest bows
+    lighting: grey morning
+    text:
+      - {type: speech, speaker: clement, text: "The Court accepts a surety from a house of the first rank. Lord Tallis's rank, I believe, is the fourth.", at: [0.308, 0.48], to: [0.542, 0.311]}
+      - {type: speech, speaker: offpanel, text: "I see."}
+  - id: p68
+    frame: full
+    location: morning_room
+    characters: [clement]
+    pose: {clement: 'taking up his hat, kind'}
+    shot: medium shot
+    action: he takes up his hat
+    lighting: grey morning
+    text:
+      - {type: speech, speaker: clement, text: "I will carry the letter to the Court myself. I think you have done everything a lady could.", at: [0.328, 0.564], to: [0.433, 0.265]}
+  - id: p69
+    frame: inset
+    location: morning_room
+    characters: [lady_isolde]
+    pose: {lady_isolde: 'only her hand in frame laying a half-written letter face down on the blotter'}
+    shot: close-up
+    action: the door shut, a slim hand lays the half-written letter face down on the blotter
+    lighting: grey morning
+  - id: p70
+    frame: full
+    location: morning_room
+    characters: [lady_isolde, wren]
+    pose: {lady_isolde: 'sitting very upright, hands folded, looking at the back of the letter', wren: standing near the door}
+    shot: medium two-shot
+    action: the lady sits looking at the back of the letter; nobody comes in
+    lighting: grey morning
+    text:
+      - {type: speech, speaker: wren, text: "Mother.", to: [0.782, 0.13], at: [0.673, 0.093]}
+      - {type: speech, speaker: lady_isolde, text: "I am quite well. Go and see to your sister, Wren. She'll be at the window.", at: [0.402, 0.629], to: [0.352, 0.328]}
+  - id: p71
+    frame: full
+    location: morning_room
+    characters: [wren]
+    pose: {wren: 'stopped at the door, one hand half raised, not touching'}
+    shot: medium shot
+    action: she stops at the door with her hand half raised toward her mother's shoulder, and doesn't
+    lighting: grey morning
+    text:
+      - {type: narration, text: "I wanted to say: I'll fix it. We were not a house that touched."}
+      - {type: speech, speaker: wren, text: "I'll see to her.", at: [0.281, 0.312], to: [0.265, 0.194], wrap: 0.229}
+  - id: p72
+    frame: wide
+    location: morning_room
+    characters: [lady_isolde]
+    pose: {lady_isolde: 'alone, very upright at the desk, hands folded'}
+    shot: wide shot from the door
+    action: the lady sits alone very upright in the grey light with the book open and her hands folded, listening to a house that's no longer hers
+    props: [canon_book]
+    lighting: grey morning
+  # ── Noon ────────────────────────────────────────────────────────────────────
+  - id: p73
+    frame: wide
+    scene_break: true
+    location: manor_front
+    characters: [voss, thole]
+    pose: {voss: 'walking through a yard in his gloves looking at sheds', thole: 'beside him'}
+    shot: wide shot
+    action: the baron spends the morning in the depot yard in his gloves looking at the sheds and the loading dock, the steward beside him
+    lighting: grey day
+  - id: p74
+    frame: full
+    location: manor_front
+    characters: [lord_edric, voss]
+    pose: {lord_edric: 'a few paces aside with the baron, hands behind him, speaking low to the baron''s boots', voss: 'listening, smiling'}
+    shot: medium two-shot
+    action: at noon at the foot of the steps the lord takes the baron a few paces aside and speaks low, to his boots rather than his face
+    lighting: grey noon
+  - id: p75
+    frame: full
+    location: manor_front
+    characters: [voss]
+    pose: {voss: 'smiling, pulling on his right glove'}
+    shot: medium close-up
+    action: the baron answers, his voice carrying
+    props: [grey_gloves]
+    lighting: grey noon
+    text:
+      - {type: speech, speaker: voss, text: "The commissary. Yes. I had thought you might say the Crown. A man should be careful of what he has been lent. Well.", at: [0.281, 0.608], to: [0.447, 0.371]}
+  - id: p76
+    frame: wide
+    location: manor_front
+    characters: [voss, thole, clement, voss_riders, voss_horse, clement_cob]
+    pose: {voss: 'mounted, raising his hat to the house', thole: 'mounted', clement: 'standing at his cob''s head, the reins in his hand', voss_riders: 'mounted', voss_horse: 'standing', clement_cob: 'standing'}
+    shot: wide shot
+    action: they mount at the foot of the steps and the baron raises his hat to the house; the priest is the last, standing at his cob's head
+    lighting: grey noon
+  - id: p77
+    frame: full
+    location: manor_front
+    characters: [clement]
+    pose: {clement: 'standing by the cob''s head, looking up at an upper window'}
+    shot: low medium shot
+    action: the priest stands by the cob's head and looks up, not at the lord on the step, but at the long curtained window of the gallery
+    lighting: grey noon
+  - id: p78
+    frame: full
+    location: long_gallery
+    characters: [wren]
+    pose: {wren: 'standing behind the curtain, one hand on the cloth'}
+    shot: medium shot from inside
+    action: behind the curtain she stands with her hand on the cloth
+    lighting: grey noon through the window
+    text:
+      - {type: narration, text: "He couldn't have seen me. I'd been behind it for years."}
+  - id: p79
+    frame: full
+    location: manor_front
+    characters: [clement]
+    pose: {clement: 'smiling a small grave courteous smile, writing in a little book with a stub of pencil'}
+    shot: medium close-up
+    action: the priest smiles a small grave courteous smile, takes a little book from his sleeve and a stub of pencil, and writes something down
+    props: [clement_notebook]
+    lighting: grey noon
+  - id: p80
+    frame: bleed
+    location: manor_drive
+    characters: [voss, thole, clement, voss_riders]
+    pose: {voss: riding away, thole: riding away, clement: riding away, voss_riders: riding away}
+    shot: high wide shot from an upper window
+    action: from above, seven riders go away down the drive between the stumps of the limes, their backs to us, the grey light on their shoulders, out between the gateposts toward the open country
+    lighting: grey noon
+    blocking: the camera is high up, looking away down the drive; all seven riders are seen from behind, near the gateposts in the middle of the frame, riding away from us and getting smaller; beyond them only the drive, bare fields and grey hills
+  - id: p81
+    frame: inset
+    location: long_gallery
+    characters: [wren]
+    pose: {wren: 'her hand at her mouth'}
+    shot: close-up
+    action: she puts her hand to her mouth and finds it cold
+    lighting: grey light
+    text:
+      - {type: narration, text: "Six weeks."}
+  - id: p82
+    frame: full
+    location: long_gallery
+    characters: [wren]
+    pose: {wren: 'standing at the window, her eyes lowered, thinking hard, her arms down out of frame'}
+    shot: close-up, head and shoulders
+    action: she stands at the window with the grey light on one side of her face, adding up sums in her head; no hands in the picture
+    lighting: grey light
+    text:
+      - {type: narration, text: "The grain wouldn't sell till the frost. Lowrie's Rake wouldn't strike for a season."}
+      - {type: narration, text: "It wasn't going to be enough."}
+  - id: p83
+    frame: full
+    location: long_gallery
+    characters: [wren]
+    facing: {wren: back}
+    pose: {wren: 'walking away down the dark gallery'}
+    shot: wide shot down the gallery
+    action: at night she walks down the dark gallery; at the far end a thin line of light shows under a door
+    lighting: night, one line of light under a far door
+    text:
+      - {type: narration, text: "There was still a light under Maribel's door."}

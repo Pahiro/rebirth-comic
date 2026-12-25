@@ -1,0 +1,1011 @@
+# Part 22: Who's That (source/ch-22.md). Year 2, high summer: a year since Ashgrove burned.
+# Maribel's letter (Father's drawer of Crown paper, Mother's farm children, Mags's cup on Dawnday, "It will be a year
+# on Thursday"); the stocking and the blank applewood. Millbeck a year on (buttercups, weathered scorch, the twins
+# fishing); the bridge at night: Gage ("Since you came up out of the smoke... Like you knew"), the hand on the shoulder;
+# the carving made without deciding: a finger-long old knight in the salute, all his fingers. Cobb's Ford: Rook on the
+# gate, the knight set in the row, "Who's that?"; no name, the tears at last (threads: paid ch 22, silent tears at the
+# gate, Rook takes her sleeve), Marta shuts the door, the sleeve all day; "He can stay." Hild at the stillroom door:
+# the coif straightened, "There'll be another one, child" (thread for arc 9). The letter home: "Tell Mags thank you
+# for the cup."
+# Looks: Wren as novice (habit), Ash in the half-helm, Ash bareheaded; Rook at five in summer (new: plaits, blue smock).
+# New props: applewood_knight, rusk_cup (sheets); wren_stocking, crown_paper. New place: morning_room (no sheet).
+# Ledger: millbeck_bridge in summer (barricade and smoke gone from the map), ford_hill_road with no smoke, fenn_farm in
+# summer, the novice tent's sides rolled up at noon.
+# DRAFT 2026-11-19 for Bennet's review.
+part: 22
+part_title: Who's That
+cover: p62
+cover_focus: 0.17
+panels:
+  # ── The letter ──────────────────────────────────────────────────────────────────
+  - id: p01
+    frame: bleed
+    scene_break: true
+    location: hospice
+    extras: novices and Sisters in grey moving slowly between the tents in the heat; a cart standing in the yard
+    shot: high wide shot over the hospice lines at noon
+    action: the hospice lines in the white noon heat of high summer, the brown tents in rows with their sides rolled up, the old barn with its painted sun wheel, heat shimmer over the trodden yard
+    lighting: harsh white noon sun, short black shadows
+    text:
+      - {type: narration, text: "Maribel's letter came on a Wednesday, in the heat."}
+  - id: p02
+    frame: inset
+    location: novice_tent
+    shot: extreme close-up of a letter in two hands
+    action: two slim hands in grey wool sleeves hold a folded letter of cream paper with a broken yellow wax seal; one corner of the paper is wet and wrinkled
+    extras: a pair of slim hands in grey wool sleeves
+    props: [maribel_letter]
+    lighting: hot noon light
+  - id: p03
+    frame: wide
+    location: novice_tent
+    characters: [wren]
+    pose: {wren: 'sitting on the edge of her cot, reading the letter held in both hands'}
+    blocking: the novice sits on the near cot on the left; the other cots empty; the tent sides rolled up behind her onto the bright hospice lines
+    shot: medium-wide shot along the cots
+    action: in the hot tent with its sides rolled up the novice sits on her cot reading the letter; flies turn in the bright air
+    props: [maribel_letter]
+    lighting: hot white noon light through the open sides
+  - id: p04
+    frame: full
+    location: edric_study
+    characters: [lord_edric]
+    pose: {lord_edric: 'sitting at the desk at night, adding up slips of paper, a pen in his hand'}
+    shot: medium shot across the desk
+    action: late at night the gaunt lord sits at his desk with a deep drawer pulled open beside him, crammed with Crown pay-warrants; he adds them up in a ledger by a single candle
+    props: [crown_paper]
+    lighting: a single candle, deep shadows, night
+    text:
+      - {type: narration, text: "The Crown still pays in paper. Father has a drawer of it now."}
+      - {type: narration, text: "He adds it up at night, as if it might come to something different."}
+  - id: p05
+    frame: inset
+    location: edric_study
+    shot: close-up looking down into an open drawer
+    action: a deep desk drawer crammed full of small slips of stiff cream paper with red wax seals, some tied in bundles with string, a gaunt hand resting on them
+    extras: a gaunt man's hand
+    props: [crown_paper]
+    lighting: candlelight
+  - id: p06
+    frame: wide
+    location: morning_room
+    characters: [lady_isolde]
+    extras: three small farm children in patched clothes sitting at the round table with slates, one chewing a slate pencil
+    pose: {lady_isolde: 'standing behind the children at the table, leaning to guide a small hand on a slate'}
+    blocking: the children sit round the table in front of the window; the lady stands behind them on the right
+    shot: medium-wide shot of the table
+    action: in the plain bright morning room the lady leans over three farm children at their letters on slates round the table
+    lighting: soft morning light from the tall window
+    style_ref: panels/18-p40.png
+    text:
+      - {type: narration, text: "Mother takes the farm wives' children for their letters. She says it's charity."}
+      - {type: narration, text: "I think it's so the house isn't so quiet."}
+  - id: p07
+    frame: full
+    location: manor_kitchen
+    characters: [old_mags]
+    pose: {old_mags: 'setting a pewter tankard down at the end of the long table, filling it from a jug'}
+    shot: medium shot down the long kitchen table
+    action: in the big kitchen the old laundress sets a dented pewter tankard at the empty end of the long scrubbed table and fills it from a brown jug
+    props: [rusk_cup]
+    lighting: evening, the hearth glowing
+    text:
+      - {type: narration, text: "Mags set out his cup again on Dawnday. Where he used to sit after a drake."}
+  - id: p08
+    frame: inset
+    location: manor_kitchen
+    shot: close-up of the end of the table
+    action: the full pewter tankard alone at the end of the long scrubbed table in front of an empty bench
+    props: [rusk_cup]
+    lighting: evening, firelight on the pewter
+    text:
+      - {type: narration, text: "Nobody drinks it. At night she pours it away."}
+  - id: p09
+    frame: wide
+    location: manor_kitchen
+    characters: [lord_edric]
+    pose: {lord_edric: 'standing still in the kitchen doorway, looking at the cup at the end of the table'}
+    blocking: the lord stands in the low back doorway on the right, half in shadow; the full tankard sits at the end of the empty table on the left
+    shot: wide shot across the empty kitchen
+    action: the gaunt lord stands in the kitchen doorway looking at the full tankard on the empty table; nobody else in the kitchen
+    props: [rusk_cup]
+    lighting: night, the hearth burned low
+    text:
+      - {type: narration, text: "Father came down and saw it, and stood there, and went up again.", at: [0.644, 0.074]}
+    mirror: true
+  - id: p10
+    frame: inset
+    location: novice_tent
+    shot: extreme close-up of the foot of the letter
+    action: the bottom of a close-written cream page, the last lines and a single initial, held in a slim hand
+    extras: a slim hand in a grey wool sleeve
+    props: [maribel_letter]
+    lighting: hot noon light
+    text:
+      - {type: narration, text: "It will be a year on Thursday."}
+      - {type: narration, text: "I know you won't write anything true. Write something anyway. M."}
+  - id: p11
+    frame: full
+    location: novice_tent
+    characters: [wren]
+    pose: {wren: 'sitting very still on the cot, the letter lying on her knee, staring at nothing'}
+    shot: medium close shot
+    action: the novice sits on her cot with the letter on her knee and stares at nothing, flies in the light
+    props: [maribel_letter]
+    lighting: hot noon light, the open tent sides bright behind her
+    text:
+      - {type: narration, text: "A year on Thursday. I hadn't counted it. I'd gone round it, the way you go round a hole in a road."}
+  - id: p12
+    frame: inset
+    location: novice_tent
+    shot: close-up of a box under a cot, lid open
+    action: 'a small plain wooden box under the head of a cot with its lid open: a tied bundle of folded letters, and beside it a long dark-grey wool stocking rolled round something small'
+    props: [wren_stocking]
+    lighting: dim under the cot
+  - id: p13
+    frame: inset
+    location: novice_tent
+    shot: extreme close-up of hands
+    action: two slim hands unroll a dark wool stocking and hold a small rough block of pale applewood, shallow knife cuts all over it, no shape in it
+    extras: a pair of slim hands in grey wool sleeves
+    props: [applewood_block, wren_stocking]
+    lighting: hot noon light
+    text:
+      - {type: narration, text: "It wasn't a piece of wood any more, really. It was something I carried."}
+  - id: p14
+    frame: full
+    location: novice_tent
+    characters: [wren]
+    pose: {wren: 'standing by the cot, pushing a rolled stocking inside the front of her habit'}
+    shot: medium shot
+    action: the novice stands and pushes the rolled stocking inside the front of her grey habit, her face closed
+    props: [wren_stocking]
+    lighting: hot noon light
+    text:
+      - {type: narration, text: "I went to find Mother Hild about the outlying stations."}
+  # ── Millbeck, a year on ─────────────────────────────────────────────────────────
+  - id: p15
+    frame: bleed
+    scene_break: true
+    location: millbeck_bridge
+    extras: a sellsword company's brown tents pitched in a buttercup meadow below the slope, smoke from a cook fire, a few men
+    camera: {at: [22, 8], look_at: [30, 34], lens: wide, height: high}
+    shot: high wide shot down the bank onto the bridge
+    action: the old three-arched bridge over the slow brown river in a green summer evening, the verges green, the meadow below the slope yellow with buttercups and full of the company's tents
+    lighting: red evening sun low behind the camera, long shadows
+    text:
+      - {type: narration, text: "The company was at Millbeck, holding the bridge road. The way it had held it a year ago."}
+  - id: p16
+    frame: wide
+    location: millbeck_bridge
+    characters: [bram_hessel, corin_hessel]
+    pose: {bram_hessel: 'sitting on the parapet with a fishing line down into the river, pointing at his brother', corin_hessel: 'sitting on the parapet beside him with a line, arguing back'}
+    blocking: the two twins sit side by side on the parapet over the middle arch, fishing lines hanging down into the river
+    camera: {at: [37, 30], look_at: [32.5, 34], lens: normal, height: low}
+    positions: {bram_hessel: [32.5, 33.5], corin_hessel: [32.5, 35]}
+    shot: low shot from the water up at the middle arch
+    action: the identical twins sit on the parapet over the second arch with fishing lines in the brown water, arguing
+    lighting: warm evening sun
+    text:
+      - {type: narration, text: "The twins were arguing about who'd caught the last fish. Neither of them had.", at: [0.703, 0.761]}
+    focus: [0.5, 0]
+  - id: p17
+    frame: wide
+    location: millbeck_bridge
+    characters: [wren, rusk_horse]
+    pose: {wren: riding the grey at a walk down the road toward the bridge, rusk_horse: walking}
+    camera: {at: [28, 15], look_at: [22, 3], lens: normal, height: eye}
+    positions: {wren: [23, 6], rusk_horse: [23, 6]}
+    shot: medium-wide shot up the road from the bridgehead
+    action: the helmeted lad rides the grey down the sloping road toward the camera, a black figure against a red sinking sun
+    lighting: the sun going down red behind the rider, backlight, long shadow
+    text:
+      - {type: narration, text: "I came down to it in the evening in my cap and breeches, with the ash long gone from the road.", at: [0.325, 0.792]}
+    focus: [0.5, 0]
+  - id: p18
+    frame: inset
+    location: millbeck_bridge
+    shot: extreme close-up of parapet stones
+    action: old grey parapet stones with faint weathered scorch marks, yellow lichen and a tuft of green grass in a joint
+    lighting: warm evening light
+    text:
+      - {type: narration, text: "You'd never have known."}
+  - id: p19
+    frame: wide
+    location: millbeck_bridge
+    extras: a few brown tents at the edge of the meadow
+    shot: medium-wide shot across the meadow
+    action: a summer meadow below the bank thick with yellow buttercups and long grass, no carts, no wagons, a few tents at its edge
+    lighting: warm low evening light
+    style_ref: panels/21-p57.png
+    text:
+      - {type: narration, text: "The meadow where the carts had waited was full of buttercups.", at: [0.705, 0.228], wrap: 0.459}
+  - id: p20
+    frame: wide
+    location: millbeck_bridge
+    camera: {at: [37, 22], look_at: [30, 25], lens: normal, height: low}
+    shot: low shot at the water under the near arch
+    action: the slow brown river sliding under the old stone near arch, smooth, the evening light on the water
+    lighting: warm evening light going grey
+    text:
+      - {type: narration, text: "Only the bridge was the same. As if nothing had ever come up out of it.", at: [0.632, 0.998]}
+    focus: [0.5, 1]
+  # ── The bridge at night ─────────────────────────────────────────────────────────
+  - id: p21
+    frame: full
+    scene_break: true
+    location: millbeck_parapet
+    characters: [wren]
+    pose: {wren: 'sitting on top of the parapet, sideways along it, back against the end pillar, legs stretched along the parapet top, unrolling a dark stocking in her hands'}
+    blocking: 'the lad sits ON TOP of the east parapet''s flat coping at its south end, sideways along it: back against the north face of the squat stone end pillar, legs stretched out along the top of the parapet pointing north, away from the pillar, knees a little up; the river is beyond the parapet on the lad''s right, the cobbled roadway on the lad''s left; the legs never hang over either side; beyond the parapet only the river and the far meadows in the dusk; the background is only the river, the far bank and the sky, never any arches: the camera stands on the roadway itself'
+    camera: {at: [28.8, 23.5], look_at: [32.5, 21.0], lens: normal, height: eye}
+    positions: {wren: [32.5, 21.0]}
+    shot: medium shot across the roadway
+    action: at dusk the bareheaded lad sits on the parapet above the near arch with his back to the end pillar and his feet up, unrolling the dark stocking
+    props: [wren_stocking]
+    lighting: dusk, the last red in the sky, blue shadows
+  - id: p22
+    frame: inset
+    location: millbeck_parapet
+    shot: close shot looking down over the lad's shoulder into the lap
+    action: the lad's two slim hands turn over a small rough block of pale applewood on the knee, the short knife in the right hand
+    props: [applewood_block, belt_knife]
+    lighting: dusk
+    characters: [wren]
+    pose: {wren: 'sitting on top of the parapet, sideways along it, back against the end pillar, legs stretched along the parapet top, looking down at the wood in her hands'}
+    blocking: 'exactly two hands, both the lad''s: the left hand holds the small rough block of applewood, the right hand holds the short knife; slim, realistic hands with proper knuckles and nails; below them the lad''s knees and the mossy grey coping stones of the parapet, the dark water far below; the background is only the river, the far bank and the sky, never any arches: the camera stands on the roadway itself'
+    style_ref: panels/22-p54.png
+  - id: p23
+    frame: bleed
+    location: millbeck_bridge
+    camera: {at: [31, 22], look_at: [58, 30], lens: wide, height: eye}
+    shot: wide shot east along the river at night
+    action: the dark river runs away east under the stars; low dark ridges on the horizon with no smoke on them; stars coming out one by one
+    lighting: night, clear sky full of stars, no moon
+    text:
+      - {type: narration, text: "The ridges were dark. No smoke on them now."}
+      - {type: narration, text: "I put the knife to the wood."}
+  - id: p24
+    frame: inset
+    location: millbeck_parapet
+    shot: extreme close-up of the lad's hands carving
+    action: a short knife blade biting into pale applewood, a thin pale curl lifting
+    props: [applewood_block, belt_knife]
+    lighting: starlight
+    characters: [wren]
+    pose: {wren: 'sitting on top of the parapet, sideways along it, back against the end pillar, legs stretched along the parapet top, carving, only her hands and knees in frame'}
+    blocking: 'exactly two hands in the picture, both the lad''s, no third hand: the left hand holds the block of applewood, the right hand pushes the short knife blade into it; realistic, finely drawn hands with knuckles, tendons and short nails, not simplified; dark beyond'
+    style_ref: panels/22-p54.png
+  - id: p25
+    frame: wide
+    location: millbeck_parapet
+    characters: [gage, wren]
+    pose: {gage: 'walking slowly toward the camera up the middle of the roadway, a cold pipe in his teeth', wren: 'sitting on top of the parapet, sideways along it, back against the end pillar, legs stretched along the parapet top, carving, legs toward the camera'}
+    camera: {at: [30, 30], look_at: [30, 17], lens: normal, height: eye}
+    positions: {gage: [30, 17.5], wren: [32.5, 21.0]}
+    shot: medium-wide shot south along the roadway
+    action: near midnight the thick-set captain walks slowly out onto the bridge from the bridgehead, pipe in his teeth; the lad sits carving on the parapet on the left
+    lighting: night, starlight on the cobbles, the faint glow of a fire on the bank
+    text:
+      - {type: narration, text: "Gage came out onto the bridge about midnight.", at: [0.725, 0.868]}
+    blocking: 'looking south down the cobbled roadway, about 4 m wide, wide enough for a cart: the lad sits on top of the east parapet on the LEFT near the south end, back against the end pillar beyond him, legs along the parapet top toward the camera; the captain walks up the middle of the roadway from the bridgehead toward the camera; beyond them the bridgehead, the dark bank and, on the right, the tents with a dim fire glow; the background is only the river, the far bank and the sky, never any arches: the camera stands on the roadway itself'
+  - id: p27
+    frame: full
+    location: millbeck_parapet
+    characters: [gage]
+    pose: {gage: 'leaning on the parapet, looking down at the river, cold pipe in his teeth'}
+    shot: medium close shot of the captain
+    action: the old captain's broad weathered face in profile, looking down at the dark water
+    lighting: night, starlight, cold blue
+    text:
+      - {type: speech, speaker: gage, text: "A year."}
+      - {type: speech, speaker: gage, text: "Near enough. Since you came up out of the smoke."}
+    camera: {at: [30.2, 23.0], look_at: [31.7, 22.6], lens: normal, height: eye}
+    positions: {gage: [31.7, 22.6]}
+    blocking: 'the captain stands on the roadway leaning on the parapet, seen from the roadway; behind him only the dark river and the flat far bank under the stars; the background is only the river, the far bank and the sky, never any arches: the camera stands on the roadway itself'
+  - id: p28
+    frame: inset
+    location: millbeck_parapet
+    characters: [wren]
+    pose: {wren: 'sitting on top of the parapet, sideways along it, back against the end pillar, legs stretched along the parapet top, carving, eyes down on the wood'}
+    shot: close-up of the lad's face, eyes down
+    action: the lad's face lowered over the carving, eyes down, giving nothing
+    lighting: starlight
+    text:
+      - {type: speech, speaker: wren, text: "Yes.", to: [0.635, 0.325]}
+    camera: {at: [30.4, 21.8], look_at: [32.5, 21], lens: normal, height: eye}
+    positions: {wren: [32.5, 21]}
+    blocking: 'close on the lad sitting on the parapet; behind the lad only the stone end pillar and the dark river; the background is only the river, the far bank and the sky, never any arches: the camera stands on the roadway itself'
+  - id: p29
+    frame: full
+    location: millbeck_parapet
+    characters: [gage]
+    pose: {gage: 'holding the cold pipe out in one hand, looking at its bowl'}
+    shot: medium shot
+    action: the captain takes the cold pipe out of his teeth and looks at the bowl
+    props: [gage_pipe]
+    lighting: starlight
+    text:
+      - {type: speech, speaker: gage, text: "I've thought about it. That night. I had my back to the river.", at: [0.679, 0.073], to: [0.383, 0.256]}
+      - {type: speech, speaker: gage, text: "I always had my back to the river. Never once thought anything'd come out of it.", at: [0.714, 0.479], to: [0.483, 0.252]}
+    camera: {at: [30.2, 23], look_at: [31.7, 22.6], lens: normal, height: eye}
+    positions: {gage: [31.7, 22.6]}
+    blocking: 'the captain stands on the roadway leaning on the parapet, seen from the roadway; behind him only the dark river and the flat far bank under the stars; the background is only the river, the far bank and the sky, never any arches: the camera stands on the roadway itself'
+  - id: p30
+    frame: inset
+    location: millbeck_bridge
+    camera: {at: [36, 23], look_at: [30, 25], lens: normal, height: high}
+    shot: looking down at black water under the arch
+    action: black water swirling under the near arch, a faint ring spreading on it, nothing there
+    lighting: night, starlight on the water
+  - id: p31
+    frame: full
+    location: millbeck_parapet
+    characters: [gage]
+    pose: {gage: 'putting the pipe back in his teeth, looking sideways at the lad'}
+    shot: medium close shot
+    action: the captain puts the pipe back in his teeth and looks sidelong at the lad
+    props: [gage_pipe]
+    lighting: starlight
+    text:
+      - {type: speech, speaker: gage, text: "You were on the parapet before I'd turned round."}
+      - {type: speech, speaker: gage, text: "Like you knew."}
+    camera: {at: [30.0, 23.6], look_at: [31.7, 22.6], lens: normal, height: eye}
+    positions: {gage: [31.7, 22.6]}
+    blocking: 'the captain leans on the parapet, turning his head toward the lad (out of frame on his right); behind him only the dark river and the far bank under the stars; the background is only the river, the far bank and the sky, never any arches: the camera stands on the roadway itself'
+  - id: p32
+    frame: inset
+    location: millbeck_parapet
+    characters: [wren]
+    pose: {wren: 'sitting on top of the parapet, sideways along it, back against the end pillar, legs stretched along the parapet top, still, the knife stopped against the wood'}
+    shot: close-up of the lad's face
+    action: the lad says nothing, the knife stopped, eyes on the water
+    lighting: starlight
+    camera: {at: [30.4, 21.8], look_at: [32.5, 21.0], lens: normal, height: eye}
+    positions: {wren: [32.5, 21.0]}
+    blocking: 'close on the lad sitting on the parapet; behind the lad only the stone end pillar and the dark river; the background is only the river, the far bank and the sky, never any arches: the camera stands on the roadway itself'
+  - id: p33
+    frame: bleed
+    location: millbeck_bridge
+    characters: [gage, wren]
+    pose: {gage: 'standing on the roadway, leaning on the parapet with his elbows, still, small', wren: 'sitting on top of the parapet, sideways along it, back against the end pillar, legs stretched along the parapet top, still, small'}
+    camera: {at: [44, 30], look_at: [32, 22], lens: wide, height: low}
+    positions: {gage: [31.7, 22.6], wren: [32.5, 21.0]}
+    shot: wide low shot from the river toward the end of the bridge
+    action: two small dark figures at the end of the old bridge, one leaning on the parapet, one sitting against the pillar, under a huge sky of stars, the river black below
+    lighting: night, a sky full of stars
+    text:
+      - {type: narration, text: "He didn't ask. He stood the way you'd stand by a grave you didn't want to talk about."}
+    blocking: 'seen from the river: at the near (left) end of the bridge the squat end pillar on the end of the parapet; the lad sits ON TOP of the parapet with back against the pillar and legs stretched along the parapet top to the right; the captain stands on the roadway just to the right of the lad, behind the parapet, leaning on it with his elbows, his upper body above it; both small under the stars'
+  - id: p34
+    frame: inset
+    location: millbeck_parapet
+    characters: [gage, wren]
+    pose: {gage: one heavy hand resting on the lad's shoulder, wren: 'sitting on top of the parapet, sideways along it, back against the end pillar, legs stretched along the parapet top, not moving'}
+    shot: close-up of a hand on a shoulder
+    action: a big square scarred hand rests once, heavily, on the shoulder of a brown leather jerkin
+    lighting: starlight
+    camera: {at: [30.3, 21.8], look_at: [32.1, 21.8], lens: normal, height: eye}
+    positions: {gage: [31.7, 22.6], wren: [32.5, 21]}
+    blocking: 'close on the lad''s shoulder and the captain''s hand; behind them only the dark water and the night sky, never any arches: the camera stands on the roadway itself'
+    mirror: true
+  - id: p35
+    frame: wide
+    location: millbeck_parapet
+    characters: [gage, wren]
+    pose: {gage: 'walking away down the middle of the roadway toward the bridgehead, his back to the camera', wren: 'sitting on top of the parapet, sideways along it, back against the end pillar, legs stretched along the parapet top, in the foreground on the left, watching him go'}
+    facing: {gage: back}
+    camera: {at: [31, 25], look_at: [30, 13], lens: normal, height: eye}
+    positions: {gage: [30, 18], wren: [32.5, 21.0]}
+    shot: medium-wide shot along the roadway
+    action: the captain walks away down the bridge toward the tents on the bank; the lad sits on the parapet in the foreground watching him go
+    lighting: night, starlight, a faint fire glow on the bank
+    text:
+      - {type: narration, text: "I listened to his boots all the way."}
+    blocking: 'looking south down the cobbled roadway, about 4 m wide, wide enough for a cart: in the foreground on the LEFT the lad sits on top of the east parapet facing the camera, back against the end pillar; the captain walks away down the middle of the roadway toward the bridgehead; on the bank beyond, on the right, the tents and a low fire glow; the background is only the river, the far bank and the sky, never any arches: the camera stands on the roadway itself'
+  # ── The carving ─────────────────────────────────────────────────────────────────
+  - id: p36
+    frame: full
+    scene_break: true
+    location: millbeck_parapet
+    characters: [wren]
+    pose: {wren: 'sitting on top of the parapet, sideways along it, back against the end pillar, legs stretched along the parapet top, carving without looking, eyes on the river'}
+    camera: {at: [28.8, 22.6], look_at: [32.5, 21.0], lens: normal, height: eye}
+    positions: {wren: [32.5, 21.0]}
+    shot: medium shot
+    action: the lad sits on the parapet carving with his hands while his eyes watch the river; pale curls of wood on his knee
+    props: [applewood_block, belt_knife]
+    lighting: night, starlight
+    text:
+      - {type: narration, text: "I don't remember deciding anything."}
+      - {type: narration, text: "My hands worked, and I let them."}
+    blocking: 'the lad sits ON TOP of the east parapet''s flat coping at its south end, sideways along it: back against the north face of the squat stone end pillar, legs stretched out along the top of the parapet pointing north, away from the pillar, knees a little up; the river is beyond the parapet on the lad''s right, the cobbled roadway on the lad''s left; the legs never hang over either side; beyond the parapet only the dark river and the far bank; the background is only the river, the far bank and the sky, never any arches: the camera stands on the roadway itself'
+  - id: p37
+    frame: inset
+    location: millbeck_parapet
+    shot: close-up past the edge of the parapet
+    action: thin pale curls of wood falling off the edge of a stone parapet down into the dark
+    lighting: starlight
+    blocking: 'looking straight down over the outer edge of the parapet''s coping stones: pale curls of wood falling down the stone face to the black water far below; only stone, falling curls and water; the background is only the river, the far bank and the sky, never any arches: the camera stands on the roadway itself'
+  - id: p38
+    frame: bleed
+    location: millbeck_parapet
+    camera: {at: [30, 28], look_at: [24, 0], lens: wide, height: eye}
+    shot: wide shot south over the bank and the hills at night
+    action: the dark summer hills to the south under the stars beyond the end of the bridge, quiet, nothing rising from them; the lad small on the parapet looking at them
+    lighting: night, stars, no moon
+    text:
+      - {type: narration, text: "Past the hills, where a year ago a long smear of smoke had gone straight up from Ashgrove."}
+    blocking: 'from out on the roadway looking south: both parapets in the foreground, the river showing over them on both sides; ahead the roadway runs off the bridge onto the cobbled bridgehead and the road climbs the dark bank; the lad is a small figure on the LEFT sitting on top of the east parapet against the end pillar; the company''s tents in the meadow on the RIGHT beyond the bank, the cook fire burned low; the dark hills beyond, nothing rising from them; never any arches: the camera stands on the roadway itself'
+    characters: [wren]
+    positions: {wren: [32.5, 21.0]}
+    pose: {wren: 'sitting on top of the parapet, back against the end pillar, small, turned to look south over the hills'}
+  - id: p39
+    frame: inset
+    location: millbeck_parapet
+    shot: extreme close-up of hands
+    action: the lad's two slim hands gone still around the finished little carved knight, the knife resting on the knee, the sky paler
+    props: [applewood_knight, belt_knife]
+    lighting: the first grey before dawn
+    text:
+      - {type: narration, text: "Somewhere in the small hours my hands slowed down."}
+    characters: [wren]
+    pose: {wren: 'sitting on top of the parapet, sideways along it, back against the end pillar, legs stretched along the parapet top, her hands gone still in her lap'}
+    blocking: exactly two hands, both the lad's, cupped loosely round the finished little applewood knight (as on his sheet) in the lap, half hidden; the little knight is about 9 cm tall, as long as a grown finger; the knife resting on the knee
+    style_ref: panels/22-p54.png
+  - id: p40
+    frame: inset
+    location: millbeck_parapet
+    characters: [wren]
+    pose: {wren: 'sitting on top of the parapet, sideways along it, back against the end pillar, legs stretched along the parapet top, looking down into her hands, the little knight in them'}
+    shot: close-up of the lad's face looking down
+    action: the lad looks down into his own hands
+    lighting: the first grey light
+    text:
+      - {type: narration, text: "I looked."}
+    props: [applewood_knight]
+    blocking: at the bottom of the frame, in the lad's hands, the little applewood knight (as on his sheet); the little knight is about 9 cm tall, as long as a grown finger; behind the lad the end pillar and the grey dawn sky
+    mirror: true
+  - id: p41
+    frame: tall
+    location: millbeck_parapet
+    shot: extreme close-up of an open palm
+    action: lying in an open slim palm, a tiny carved knight of pale applewood as long as a finger, standing with his feet apart, his sword held upright before his face
+    props: [applewood_knight]
+    lighting: grey dawn light
+    text:
+      - {type: narration, text: "It was a man, about as long as my finger. A knight."}
+      - {type: narration, text: "An old man, though I couldn't have told you how I knew that from a thing so small."}
+    characters: [wren]
+    pose: {wren: 'holding her right hand open, palm up, the carving lying in it; only her hand and forearm in frame'}
+    blocking: 'the little knight lies along the lad''s open palm: the little knight is about 9 cm tall, as long as a grown finger, reaching from the heel of the hand to the base of the fingers and filling the palm; the same size as when he is held up and set on the gate later; the brown leather cuff of the jerkin at the wrist; below, out of focus, the coping stones and the water'
+    style_ref: panels/22-p54.png
+  - id: p42
+    frame: inset
+    location: millbeck_parapet
+    shot: extreme close-up of the carving's face and sword
+    action: 'the tiny wooden knight''s face behind the sword: the hilt at his lips and the blade rising straight past his face to his brow'
+    props: [applewood_knight]
+    lighting: grey dawn light
+    blocking: 'the little knight is about 9 cm tall, as long as a grown finger; behind it, out of focus, only the lad''s dark-brown breeches and the grey coping stones of the parapet; the background is only the river, the far bank and the sky, never any arches: the camera stands on the roadway itself'
+  - id: p43
+    frame: inset
+    location: millbeck_parapet
+    shot: extreme close-up of the carved hands on the grip
+    action: the tiny carved hands wrapped round the grip of the wooden sword, ten separate fingers
+    props: [applewood_knight]
+    lighting: grey dawn light
+    text:
+      - {type: narration, text: "I'd given him all his fingers. I don't know why I did that."}
+    blocking: 'the little knight is about 9 cm tall, as long as a grown finger; behind it, out of focus, only the lad''s dark-brown breeches and the grey coping stones of the parapet; the background is only the river, the far bank and the sky, never any arches: the camera stands on the roadway itself'
+  - id: p44
+    frame: bleed
+    location: millbeck_bridge
+    characters: [wren]
+    pose: {wren: 'sitting on top of the parapet, sideways along it, back against the end pillar, legs stretched along the parapet top, small, the carving in her hand'}
+    extras: a man raking up the ashes of the cook fire in the meadow, small and far off
+    camera: {at: [44, 28], look_at: [31, 21], lens: wide, height: eye}
+    positions: {wren: [32.5, 21.0]}
+    shot: wide shot from over the water toward the end of the bridge
+    action: 'dawn over the river: the lad a small still figure on the parapet at the end of the bridge, the sky going pale gold behind the eastern hills, mist on the water'
+    lighting: dawn, pale gold sky, mist on the river
+    text:
+      - {type: narration, text: "I sat there with the little knight in my hand until the sun came up."}
+    blocking: 'seen from over the water: at the near (left) end of the bridge the squat end pillar on the end of the parapet; the lad sits ON TOP of the parapet beside it, NOT on the pillar, back against the pillar, legs stretched along the parapet top to the right'
+  # ── Cobb's Ford ─────────────────────────────────────────────────────────────────
+  - id: p45
+    frame: inset
+    location: millbeck_parapet
+    shot: close-up of hands
+    action: slim hands slide the tiny wooden knight into a rolled dark wool stocking
+    extras: a pair of slim hands
+    props: [applewood_knight, wren_stocking]
+    lighting: early sun
+    blocking: 'the little knight is about 9 cm tall, as long as a grown finger; behind it, out of focus, only the lad''s dark-brown breeches and the grey coping stones of the parapet; the background is only the river, the far bank and the sky, never any arches: the camera stands on the roadway itself'
+  - id: p46
+    frame: bleed
+    scene_break: true
+    location: ford_hill_road
+    characters: [wren, rusk_horse]
+    pose: {wren: 'riding the grey at a walk along the track, looking out over the valley', rusk_horse: walking}
+    blocking: the rider is small on the track on the left; the whole valley opens below on the right
+    shot: high wide shot along the hillside track
+    action: the bareheaded lad rides the grey along the dusty track high above the summer valley; the fields below are cut and stooked with people at work; the far ridges dark and clear
+    lighting: hot bright summer morning, hazy distance
+    text:
+      - {type: narration, text: "They were dark. I'd been afraid they'd be smoking. They weren't."}
+  - id: p47
+    frame: inset
+    location: ford_hill_road
+    shot: close-up of a hedge
+    action: pink dog roses in a thick dusty summer hedge, a bee on one
+    lighting: hot morning sun
+  - id: p48
+    frame: wide
+    location: fenn_farm
+    characters: [wren, rusk_horse]
+    pose: {wren: walking up the lane leading the grey by the reins, rusk_horse: 'walking, led'}
+    blocking: at the bottom of the lane the crooked thorn tree in full leaf on the right with the flat stone in its shade; the lad leads the grey up the dusty lane away from the camera
+    facing: {wren: back}
+    shot: medium-wide shot up the lane
+    action: the lad leads the grey up the dusty lane past the thorn tree in full summer leaf, the flat stone in its shade
+    lighting: hot late-morning sun
+    text:
+      - {type: narration, text: "The thorn tree was in full leaf again. The stone under it was in the shade."}
+  # ── Who's that ──────────────────────────────────────────────────────────────────
+  - id: p49
+    frame: bleed
+    location: fenn_farm
+    characters: [rook]
+    pose: {rook: 'sitting on the top bar of the gate, watching down the lane, very small'}
+    shot: long shot up the lane to the gate at the top
+    action: at the top of the dusty lane the small girl sits on the gate behind the carved fox, the hare and the red-saddled horse, all facing down the lane
+    props: [applewood_fox, applewood_hare, captain_painted]
+    lighting: hot summer sun
+    text:
+      - {type: narration, text: "She was on the gate. She'd seen me from the thorn tree."}
+  - id: p50
+    frame: full
+    location: fenn_farm
+    characters: [rook]
+    pose: {rook: 'sitting on the gate, hands on the bar, watching steadily'}
+    blocking: the small girl sits on the top bar of the farm gate in the sun, her boots hooked on the lower bar; the fox, the hare and the wooden horse in a row on the bar beside her
+    shot: medium shot of the girl on the gate
+    action: the small girl on the gate, brown from the summer, her black hair in two short plaits tied with red wool, watching with pale eyes
+    props: [applewood_fox, applewood_hare, captain_painted]
+    lighting: hot summer sun
+    text:
+      - {type: narration, text: "She was five, and brown from the summer, and her hair was in two short plaits now."}
+  - id: p51
+    frame: wide
+    location: fenn_farm
+    characters: [wren, rook]
+    pose: {wren: 'standing at the gate, taking a rolled stocking out of the front of the jerkin', rook: 'sitting on the gate, watching'}
+    blocking: the lad stands at the gate on the left; the girl sits on the top bar on the right with the three carvings beside her
+    shot: medium two-shot at the gate
+    action: the bareheaded lad stops at the gate and takes the rolled stocking out of the front of his jerkin; the girl watches from the bar
+    props: [wren_stocking, applewood_fox, applewood_hare, captain_painted]
+    lighting: hot summer sun
+  - id: p52
+    frame: inset
+    location: fenn_farm
+    shot: close-up of a hand held up
+    action: a slim hand holds the tiny carved knight up into the sunlight
+    extras: a slim hand
+    props: [applewood_knight]
+    lighting: bright sun
+  - id: p53
+    frame: full
+    location: fenn_farm
+    characters: [rook, wren]
+    pose: {rook: 'sitting on the top bar of the gate looking at the carving held up in front of her, hands still on the bar, not taking it', wren: 'standing in the lane outside the gate, holding the carving up toward the girl in her right hand, seen from behind over her left shoulder'}
+    shot: medium close shot
+    action: the girl looks at the carving for a long time without reaching for it
+    lighting: hot summer sun
+    facing: {wren: back}
+    blocking: 'over the lad''s shoulder: in the foreground the lad''s slim right hand in the loose brown leather cuff of the too-big jerkin holds the little knight up; it is a slight sixteen-year-old girl''s hand, small and slim, never a man''s; the little knight is about 9 cm tall, as long as a grown finger; beyond it the small girl sits on the top bar of the gate; one single wooden five-bar gate between two stone gateposts (as on its sheet), the drystone wall running away on both sides'
+    props: [applewood_knight, fenn_gate]
+  - id: p54
+    frame: inset
+    location: fenn_farm
+    characters: [rook]
+    pose: {rook: 'holding the tiny knight in both hands, turning it over'}
+    shot: close-up of small hands
+    action: two small tanned hands hold the tiny wooden knight and turn him over
+    props: [applewood_knight]
+    lighting: sun
+  - id: p55
+    frame: inset
+    location: fenn_farm
+    characters: [rook]
+    pose: {rook: looking down at the carving in her hands}
+    shot: extreme close-up of pale eyes looking down
+    action: the girl's pale ice-grey eyes looking down, very still
+    lighting: sun
+  - id: p56
+    frame: full
+    location: fenn_farm
+    characters: [rook]
+    pose: {rook: 'leaning along the top bar, setting the tiny knight down in the row'}
+    blocking: the small girl sits on the top bar of the farm gate in the sun, her boots hooked on the lower bar
+    shot: medium shot
+    action: the girl leans along the top bar and sets the tiny knight down carefully beside the fox, the hare and the horse, facing down the lane with the others
+    props: [applewood_knight, applewood_fox, applewood_hare, captain_painted]
+    lighting: sun
+  - id: p57
+    frame: wide
+    location: fenn_farm
+    shot: low close shot along the top bar of the gate
+    action: the carved fox, the carved hare, the wooden horse with the red saddle and the little carved knight standing in a row along the top bar, all facing down the lane; behind them, slightly out of focus, the small girl sits back on the bar to look at them
+    props: [applewood_knight, applewood_fox, applewood_hare, captain_painted, fenn_gate]
+    lighting: sun
+    characters: [rook]
+    pose: {rook: 'sitting back on the top bar of the gate behind the carvings, looking at them, slightly out of focus'}
+    blocking: 'the little knight is about 9 cm tall, as long as a grown finger, about the height of the carved fox; the girl is Rook as on her sheet: two short black plaits tied with red wool, pale grey eyes, faded blue smock'
+  - id: p58
+    frame: inset
+    location: fenn_farm
+    characters: [rook]
+    pose: {rook: looking up from the carvings at the lad}
+    shot: close-up of the girl's face
+    action: the girl looks up, plain, asking
+    lighting: sun
+    text:
+      - {type: speech, speaker: rook, text: "Who's that?"}
+  - id: p59
+    frame: full
+    location: fenn_farm
+    characters: [wren]
+    pose: {wren: 'standing at the gate with her hands on the top bar, mouth open, no sound'}
+    shot: medium close shot
+    action: the lad stands at the gate with both hands on the top bar and his mouth open, and nothing comes
+    lighting: hot sun
+    gap: pause
+    extras: the small boots and the blue hem of a girl sitting on the top bar above
+    blocking: the lad stands in the lane OUTSIDE the gate, facing it, both hands on the top bar of the gate beside the small girl's boots (only her boots and smock hem at the top edge of the frame); the four carvings stand in a row on the same top bar a little to the right of the hands; the yard and the farmhouse beyond the gate; one single wooden five-bar gate between two stone gateposts (as on its sheet), the drystone wall running away on both sides
+    props: [applewood_knight, applewood_fox, applewood_hare, captain_painted, fenn_gate]
+  - id: p60
+    frame: inset
+    location: fenn_farm
+    shot: close-up of the top bar
+    action: two slim hands gripping the top bar of a wooden gate beside a pair of small scuffed boots
+    extras: a pair of slim hands; a small girl's scuffed boots
+    lighting: sun
+    text:
+      - {type: narration, text: "I knew who it was. It was only a name. There was something in the way, in my throat, like a hand.", at: [0.348, 0.798]}
+  - id: p61
+    frame: inset
+    location: fenn_farm
+    shot: close-up of the carving on the bar
+    action: the tiny wooden knight on the gate bar, his sword at his lips, facing down the lane
+    props: [applewood_knight]
+    lighting: sun
+  - id: p62
+    frame: tall
+    location: fenn_farm
+    characters: [wren, rook]
+    pose: {wren: 'standing at the gate crying without a sound, hands on the bar, tears running down her face', rook: sitting on the gate looking at the lad's face}
+    blocking: 'seen from the side, along the line of the wall, with one single wooden five-bar gate between two stone gateposts (as on its sheet), the drystone wall running away on both sides: the girl sits on its top bar on the right, facing left down the lane, her boots hanging on the lane side; the lad stands in the lane on the left, outside the gate, facing it and her, both hands on the same top bar beside her boots; the four carvings stand in a row on the same top bar beside the girl'
+    shot: medium shot
+    action: the lad stands at the gate in the sun and cries, silently, tears running down his face and off his chin onto the jerkin; the girl watches
+    props: [applewood_knight, applewood_fox, applewood_hare, captain_painted, fenn_gate]
+    lighting: bright summer sun
+    text:
+      - {type: narration, text: "And it came. Not the name. The other thing."}
+  - id: p63
+    frame: inset
+    location: fenn_farm
+    shot: extreme close-up
+    action: tears dropping off a chin onto the brown leather of a jerkin
+    lighting: sun
+  - id: p64
+    frame: full
+    location: fenn_farm
+    characters: [rook]
+    pose: {rook: 'climbing down off the gate backwards, one boot on the lower bar'}
+    shot: medium shot
+    action: the girl climbs down off the gate, slowly, one boot and then the other
+    lighting: sun
+  - id: p66
+    frame: inset
+    location: fenn_farm
+    shot: close-up
+    action: a small tanned hand takes hold of the loose brown leather sleeve of a jerkin and holds it
+    extras: a small girl's hand; a brown leather jerkin sleeve
+    lighting: sun
+  - id: p67
+    frame: wide
+    location: fenn_farm
+    characters: [marta_fenn, wren, rook]
+    pose: {marta_fenn: 'standing in the farmhouse doorway with a bowl on her hip, very still, looking across the yard', wren: 'standing in the lane outside the gate, small in the distance, face down', rook: 'standing beside the lad in the lane, small in the distance, holding the lad''s sleeve'}
+    blocking: 'the farm wife stands in the farmhouse door on the right; across the yard on the left the closed gate, and beyond it in the lane the lad and the small girl, small but recognisable as themselves: the lad bareheaded in the loose brown jerkin, the girl in the faded blue smock with two short plaits; one single wooden five-bar gate between two stone gateposts (as on its sheet), the drystone wall running away on both sides'
+    shot: wide shot across the yard
+    action: the farm wife comes to the farmhouse door with a bowl on her hip, sees the two at the gate, and stands very still
+    lighting: sun
+    props: [fenn_gate]
+  - id: p68
+    frame: inset
+    location: fenn_farm
+    shot: close-up of a door
+    action: a plank farmhouse door shut, its iron latch down
+    lighting: sun
+    text:
+      - {type: narration, text: "Then she went back inside and shut the door."}
+  - id: p69
+    frame: wide
+    location: fenn_farm
+    characters: [wren, rook]
+    pose: {wren: 'standing at the gate, face down', rook: standing beside her holding her sleeve}
+    extras: a brown hen coming round the corner of the barn
+    shot: wide shot of the yard
+    action: a hen comes round the corner of the barn and looks at the two at the gate and goes away; the sun has moved off the gate onto the yard
+    lighting: afternoon sun moving
+    text:
+      - {type: narration, text: "I don't know how long we stood there.", at: [0.754, 0.092]}
+    blocking: the two stand side by side in the dusty lane OUTSIDE the gate, the girl holding the lad's sleeve; behind them one single wooden five-bar gate between two stone gateposts (as on its sheet), the drystone wall running away on both sides, closed; the yard, the hen-house and the barn beyond it
+    props: [fenn_gate]
+  - id: p70
+    frame: full
+    location: fenn_farm
+    characters: [wren, rook]
+    pose: {wren: wiping her face with her free cuff, rook: 'holding her sleeve, looking up'}
+    shot: medium shot
+    action: the lad wipes his face with the back of his free hand and his cuff and breathes; the girl still holds his sleeve
+    lighting: sun
+    text:
+      - {type: speech, speaker: wren, text: "I'm all right."}
+  - id: p71
+    frame: inset
+    location: fenn_farm
+    shot: close-up
+    action: the small hand still holding the leather sleeve, not letting go
+    extras: a small girl's hand; a brown leather jerkin sleeve
+    lighting: sun
+    text:
+      - {type: narration, text: "She didn't let go."}
+  # ── All day ─────────────────────────────────────────────────────────────────────
+  - id: p72
+    frame: wide
+    scene_break: true
+    location: fenn_farm
+    characters: [rook, wren]
+    pose: {rook: 'pointing at the hens with one hand, the other holding the lad''s sleeve', wren: 'standing, being shown'}
+    extras: brown hens pecking in the dry yard by the slatted hen-house
+    shot: medium-wide shot in the yard
+    action: the girl shows the lad the hens with one hand, holding his sleeve with the other
+    lighting: midday sun
+    text:
+      - {type: narration, text: "She kept it all day."}
+    focus: [0.5, 0]
+  - id: p73
+    frame: full
+    location: fenn_farm
+    characters: [rook, wren]
+    pose: {rook: 'sitting pressed against the lad''s left arm, her right hand holding the lad''s left sleeve, her left hand holding a crust of bread to her mouth', wren: 'sitting on the bench, her right hand holding a piece of bread on her knee, her left arm resting by her side with the girl holding its sleeve'}
+    blocking: 'the two sit on the plain bench against the farmhouse wall by the door, facing the camera, the girl on the right pressed against the lad''s arm; each of them has exactly two hands and two arms: no extra hand'
+    shot: medium shot of the bench
+    action: at noon the two sit on the bench by the farmhouse door eating bread, the girl so close her shoulder is against his arm
+    lighting: noon sun, the shade of the eaves
+  - id: p74
+    frame: wide
+    location: fenn_farm
+    characters: [davy_fenn, wren, rook]
+    pose: {davy_fenn: 'stopped in the yard with a hay fork on his shoulder, red in the face, turning away', wren: sitting on the bench, rook: 'sitting against the lad, holding the sleeve'}
+    blocking: the gangly boy stops in the yard on the left, red-faced, turning away; the two on the bench by the door on the right
+    shot: medium-wide shot
+    action: the gangly farm boy comes back from the fields, looks at them and at the lad's face, goes red and goes away again
+    lighting: early afternoon sun
+  - id: p75
+    frame: full
+    location: fenn_farm
+    characters: [wren, rook, rusk_horse]
+    pose: {wren: brushing the grey's neck with one hand, rook: standing at the grey's head holding the lad's sleeve, rusk_horse: 'standing tied, head low'}
+    blocking: the grey stands tied by the barn; the lad brushes its neck; the girl stands at its head on the left, holding his sleeve
+    shot: medium shot
+    action: the lad sees to the grey with one hand while the girl stands at its head holding his sleeve
+    lighting: afternoon sun
+    text:
+      - {type: narration, text: "She didn't ask me anything. Not once, all day."}
+  # ── Leaving ─────────────────────────────────────────────────────────────────────
+  - id: p76
+    frame: wide
+    scene_break: true
+    location: fenn_farm
+    characters: [rook, wren, rusk_horse]
+    pose: {rook: sitting on the gate behind the four carvings, wren: standing in the lane holding the grey's reins, rusk_horse: standing saddled}
+    blocking: the girl sits on the top bar of the gate behind the four carvings; the lad stands in the lane below with the saddled grey
+    shot: medium-wide shot at the gate
+    action: in the afternoon the girl sits on the gate again behind the fox, the hare, the horse and the knight; the lad stands below with the grey, ready to go
+    props: [applewood_knight, applewood_fox, applewood_hare, captain_painted]
+    lighting: warm afternoon sun
+  - id: p77
+    frame: inset
+    location: fenn_farm
+    shot: close-up
+    action: a small finger touches the head of the tiny wooden knight on the gate bar, once
+    props: [applewood_knight]
+    lighting: afternoon sun
+    characters: [rook]
+    pose: {rook: 'sitting on the gate, reaching out one finger to touch the little knight''s head'}
+    blocking: 'close shot beside the gate: the girl''s small, sun-tanned child''s hand and bare forearm, coming out of a short faded-blue sleeve, one finger on the knight''s head; the lower half of her face and one short plait with red wool at the top edge of the frame; the little knight is about 9 cm tall, as long as a grown finger'
+  - id: p78
+    frame: full
+    location: fenn_farm
+    characters: [rook]
+    pose: {rook: 'sitting on the gate, hands back on the bar, looking down at the lad'}
+    shot: medium close shot
+    action: the girl puts her hands back on the bar and looks down at the lad
+    lighting: afternoon sun
+    text:
+      - {type: speech, speaker: rook, text: "Are you coming back?", wrap: 0.262}
+      - {type: speech, speaker: offpanel, text: "Yes."}
+  - id: p79
+    frame: full
+    location: fenn_farm
+    characters: [rook]
+    pose: {rook: 'sitting on the gate, looking at the tiny knight'}
+    shot: medium close shot
+    action: the girl nods and looks at the knight
+    props: [applewood_knight]
+    lighting: afternoon sun
+    text:
+      - {type: speech, speaker: rook, text: "He can stay. On the gate. With them."}
+  - id: p80
+    frame: inset
+    location: fenn_farm
+    characters: [wren]
+    pose: {wren: 'looking up at the gate, eyes red'}
+    shot: close-up of the lad's face
+    action: the lad's face, eyes red, looking up at the gate
+    lighting: afternoon sun
+    text:
+      - {type: speech, speaker: wren, text: "Yes. He can stay."}
+  - id: p81
+    frame: bleed
+    location: fenn_farm
+    characters: [rook]
+    pose: {rook: 'sitting on the gate behind the four carvings, watching down the lane, very small'}
+    shot: long shot up the lane to the gate at the top
+    action: at the top of the dusty lane, very small, the girl sits on the gate behind four carvings in a row, all facing down the lane
+    props: [applewood_knight, applewood_fox, applewood_hare, captain_painted]
+    lighting: warm afternoon sun
+  # ── Hild ────────────────────────────────────────────────────────────────────────
+  - id: p82
+    frame: wide
+    scene_break: true
+    location: hospice
+    characters: [wren]
+    pose: {wren: 'walking between the dark tents, head down'}
+    extras: a lamp glowing at a store-room door at the side of the barn
+    shot: medium-wide shot along the dark tent lines
+    action: after dark the novice in her grey habit and white coif walks between the dark tents toward a single lamp at a door by the barn
+    lighting: warm summer night, one lamp the only light
+    text:
+      - {type: narration, text: "I came into the hospice lines after dark, in my habit again."}
+  - id: p83
+    frame: full
+    location: hospice
+    characters: [mother_hild, wren]
+    pose: {mother_hild: 'standing at the store-room door with a lantern raised, her other hand on the keys at her belt, stopping', wren: 'standing in the lamplight, face washed and not washed enough'}
+    blocking: the big abbess stands at the store-room door on the right with the lantern raised; the novice stops in front of her on the left
+    shot: medium two-shot
+    action: the big abbess at the store-room door raises her lantern and sees the novice's face in its light, and stops
+    props: [hospice_lamp, hild_keys]
+    lighting: the lantern's warm light on both faces, night all round
+  - id: p84
+    frame: inset
+    location: hospice
+    characters: [mother_hild]
+    pose: {mother_hild: looking at the novice's face}
+    shot: close-up of the abbess's face
+    action: the abbess's heavy face softening in the lamplight
+    lighting: warm lantern light
+    text:
+      - {type: speech, speaker: mother_hild, text: "Ah."}
+  - id: p85
+    frame: full
+    location: hospice
+    characters: [mother_hild, wren]
+    pose: {mother_hild: straightening the novice's coif with both hands, wren: 'standing still, letting her'}
+    blocking: the lantern stands on a barrel by the door; the abbess reaches with both hands to the novice's coif
+    extras: a barrel by the door with the lantern standing on it
+    shot: medium shot
+    action: the abbess sets the lantern on the barrel and puts the novice's coif straight with both hands, the way you'd straighten a child's before church
+    props: [hospice_lamp]
+    lighting: lantern light from below
+  - id: p86
+    frame: full
+    location: hospice
+    characters: [mother_hild]
+    pose: {mother_hild: 'speaking kindly, her hands still at the novice''s coif'}
+    shot: medium close shot
+    action: the abbess speaks kindly, close
+    lighting: lantern light
+    text:
+      - {type: speech, speaker: mother_hild, text: "There'll be another one, child. There always is.", at: [0.736, 0.08], to: [0.364, 0.233]}
+      - {type: speech, speaker: mother_hild, text: "And you've Sir Halden.", wrap: 0.292, at: [0.296, 0.482], to: [0.364, 0.233]}
+  - id: p87
+    frame: inset
+    location: hospice
+    shot: close-up
+    action: a big hand pats a cheek framed by a white linen coif, once
+    extras: a big woman's hand; a young face in a white coif
+    lighting: lantern light
+  - id: p88
+    frame: full
+    location: hospice
+    characters: [mother_hild]
+    pose: {mother_hild: picking up the lantern}
+    shot: medium shot
+    action: the abbess picks the lantern up off the barrel
+    props: [hospice_lamp, hild_keys]
+    lighting: lantern light
+    text:
+      - {type: speech, speaker: mother_hild, text: "Go to bed. I'll write you down for the night ward."}
+      - {type: speech, speaker: mother_hild, text: "Sister Agnet won't say anything."}
+  - id: p89
+    frame: inset
+    location: hospice
+    characters: [wren]
+    pose: {wren: 'standing in the lamplight, face still'}
+    shot: close-up of the novice's face
+    action: the novice's face in the coif, red-eyed, still
+    lighting: lantern light
+    text:
+      - {type: narration, text: "She'd decided he'd left me. I didn't tell her otherwise."}
+  - id: p90
+    frame: wide
+    location: hospice
+    characters: [mother_hild, wren]
+    pose: {mother_hild: 'walking back to the store-room door with the lantern, her back turned', wren: standing alone in the dark}
+    facing: {mother_hild: back}
+    shot: medium-wide shot
+    action: the abbess goes back to her keys at the door with the lantern; the novice stands alone in the dark between the tents
+    props: [hospice_lamp]
+    lighting: the lantern moving away, dark
+    text:
+      - {type: narration, text: "It was the kindest thing anybody had done for me in a year who didn't know why.", at: [0.69, 0.768]}
+      - {type: narration, text: "And it was a lie, and she'd made it herself."}
+  # ── The letter home ─────────────────────────────────────────────────────────────
+  - id: p91
+    frame: full
+    scene_break: true
+    location: novice_tent
+    characters: [wren]
+    pose: {wren: sitting on her cot writing on a board on her knee}
+    extras: other novices asleep on the cots under grey blankets
+    shot: medium shot down the tent
+    action: late at night the novice sits on her cot writing by the tin lamp on the centre pole while the other girls sleep
+    props: [letter_sheet]
+    lighting: the tin lamp's small yellow light, the rest dark
+  - id: p92
+    frame: inset
+    location: novice_tent
+    shot: close-up of the page
+    action: a slim hand writing small lines on a sheet of grey-white paper on a board
+    extras: a slim hand
+    props: [letter_sheet]
+    lighting: lamplight
+    text:
+      - {type: narration, text: "A boy on the wards teaching the Sisters a card game. Sister Agnet laughing, once, out loud. The weather."}
+  - id: p93
+    frame: inset
+    location: novice_tent
+    shot: extreme close-up of a pen stopped on paper
+    action: a pen nib stopped at the end of a last short line near the foot of the page
+    extras: a slim hand
+    props: [letter_sheet]
+    lighting: lamplight
+    text:
+      - {type: narration, text: "At the end I wrote: Tell Mags thank you for the cup."}
+  - id: p94
+    frame: full
+    location: novice_tent
+    characters: [wren]
+    pose: {wren: sitting looking at the letter on her knee for a long time}
+    shot: medium close shot
+    action: the novice looks at the letter on her knee a long time in the small lamplight, and does not cross anything out
+    props: [letter_sheet]
+    lighting: lamplight, dark all round
+    text:
+      - {type: narration, text: "I looked at that for a long time. Then I didn't cross it out."}

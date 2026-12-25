@@ -1,5 +1,18 @@
 # Arc 2 outline: The Iron Company (v1.0, 15 chapters, signed off by Bennet 2026-11-12)
 
+> **Partly superseded.** `rewrite-framework.md` (2026-12-22) lists which chapters of this arc are rewritten or revised. Chapters it
+> doesn't name stay as they are, and the "Edition 2" entries below (old numbers) still describe them.
+
+## Edition 3: Arc 2 (new 16-30)
+
+What changes is in `rewrite-framework.md`; that file is the only place the list is kept. Scene lists are added
+here, one chapter at a time, for Bennet's sign-off.
+<!--SCENES-->
+
+---
+
+# Edition 2 (old numbers, kept for reference)
+
 Chapters 15–29 of Season 1 (one chapter longer than the arc table first planned). Wren is 15 at the start and 17 at the end; Rook goes from 4 to 6.
 About two years, from the summer after the Ashfall to Rook's sixth spring. Narration stays first
 person, past tense: Wren. Since Rusk's death the "I" is more Wren than Cassian, and it shows in the

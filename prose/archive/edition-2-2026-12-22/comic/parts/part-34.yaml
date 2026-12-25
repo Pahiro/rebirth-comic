@@ -1,0 +1,803 @@
+# Part 34: Proper Channels (prose/chapters/ch-34.md). The three weeks after the baron's visit; late summer into early
+# autumn, year 3.
+# Maribel's letter to twenty-four lenders, with the depot pledged as a lie of kindness; Reyne nine days in the house.
+# The polite answers (a poultice recipe; the Court of Debts); "It's the same man ... They only have to be busy."
+# Day 22: Lem with Hild's answer ("for the one who gets the stoppers"; her burying face); in the stable: "I can do
+# nothing ... I am too old to be examined. Do whatever you are going to do, and tell me nothing"; the grey eats it.
+# Day 25: Clement alone in the rain; "He has asked for you by name." The Order of the Luminant under the new Register:
+# Novice Wren Ashgrove to present her person at Harrow's End under the roof of Baron Voss; Hild's signature under the
+# seal. Voss's terms: unremarkable, the paper deferred a quarter. "And if she is found remarkable?" "I do not know."
+# If she doesn't go: the House refuses the Church, and the Register wants every child; Cobb's Ford is remarked on.
+# Maribel's small sound; in the rain on the glass, the gate and the carved animals. "Edric. I should like the lamp."
+# Isolde's night with the law books ("a house answers for its own, and not for the stranger at its gate"); Maribel's
+# icy hand; "There is nothing." Noon: Edric's sum (if she doesn't go; if she goes; Petch followed the wagons to the hill
+# track north of Cross Keys, and they don't come down). "I can pass, Father." "That is what Rusk said." "Take Hob ...
+# and find yourself something small and quick and sharp." "I'll come back." "That is what you all say." Dusk, the tack
+# room: Hob ("You'll not ask me if I'll come"); Nib ("Nobody counts a boy"; Quill's message; "That's why I'm not going to
+# do it"). Night, the loft: the sword in its sacking, Brenna's hammer-mark; she puts it back. A name beside a number.
+# FLAG for Bennet: Nib's tooth. The comic grew his gap in (part 19); ch 34 still has him "gap-toothed", "He grinned, with
+# the gap." The script draws no gap; one of the two wants changing.
+# Looks: Wren in the grey linen day dress; Maribel in slate blue; Isolde in charcoal (her hair coming down by night);
+# Edric in his good black coat at noon; Clement soaked; Nib at about 14 (derived).
+# Memory panel made locally with memory_panel.py (not sent to Instinct): p32 from 29-p25.
+# New: tack_room (sheet); props luminant_order (sheet), sword_in_sacking.
+# DRAFT 2026-12-10 for Bennet's review.
+part: 34
+part_title: Proper Channels
+cover: p33
+panels:
+  # ── The letters ─────────────────────────────────────────────────────────────
+  - id: p01
+    frame: full
+    scene_break: true
+    location: morning_room
+    characters: [maribel, tomas_reyne, wren]
+    pose: {maribel: 'writing at the escritoire with a stack of paper at her elbow', tomas_reyne: 'reading over her shoulder', wren: 'reading over her other shoulder'}
+    shot: medium shot
+    action: at the escritoire the elder sister writes the same letter in nineteen voices, the young miller's columns open on the blotter, her sister and the young man reading over either shoulder
+    props: [letter_sheet, goose_pen]
+    lighting: morning light from the tall window
+    text:
+      - {type: narration, text: "Eleven lenders in Solmere, nine in Wendle, four in Tollard. Maribel wrote to all of them."}
+  - id: p02
+    frame: inset
+    location: morning_room
+    characters: [maribel]
+    pose: {maribel: 'only her hand in frame writing a firm round line'}
+    shot: extreme close-up of a pen on paper
+    action: a firm round ladylike hand writing a line near the end of a letter
+    props: [letter_sheet, goose_pen]
+    lighting: morning light
+    text:
+      - {type: narration, text: "...and the grant of the King's Road depot at the Millbeck cross. A lie of kindness. The depot wasn't hers to pledge."}
+  - id: p03
+    frame: full
+    location: morning_room
+    characters: [tomas_reyne, maribel]
+    pose: {tomas_reyne: 'leaning over, earnest', maribel: not looking up from the letter}
+    shot: medium two-shot
+    action: the young man reads it over her shoulder
+    props: [letter_sheet]
+    lighting: morning light
+    text:
+      - {type: speech, speaker: tomas_reyne, text: "They'll take it.", at: [0.12, 0.053], to: [0.317, 0.145]}
+      - {type: speech, speaker: maribel, text: "They'll take it, if anyone in Aurelan is honest.", at: [0.232, 0.512], to: [0.585, 0.436]}
+  - id: p04
+    frame: inset
+    location: morning_room
+    characters: []
+    style_ref: panels/22-p07.png
+    shot: close-up of a pile of opened letters on a blotter
+    action: a growing pile of opened letters on a blotter, cream paper and grey paper and one in green ink, every seal broken
+    props: [letters_bundle]
+    lighting: daylight
+    text:
+      - {type: narration, text: "They weren't. The answers were all polite."}
+  - id: p05
+    frame: full
+    location: morning_room
+    characters: [tomas_reyne]
+    pose: {tomas_reyne: 'holding a letter, white about the mouth, pointing at its seal'}
+    shot: medium close-up
+    action: on the nineteenth day the young man holds the nineteenth letter, white about the mouth, his finger on the seal
+    props: [letters_bundle]
+    lighting: daylight
+    text:
+      - {type: speech, speaker: tomas_reyne, text: "It's the same man. Every one of them. They all bank with Hale's, or with Peller's, or with the Southern March Trust.", at: [0.668, 0.618], to: [0.497, 0.316]}
+      - {type: speech, speaker: tomas_reyne, text: "They don't have to say no. They only have to be busy.", at: [0.215, 0.851], to: [0.415, 0.351]}
+  - id: p06
+    frame: full
+    location: morning_room
+    characters: [maribel, tomas_reyne]
+    pose: {maribel: putting down her pen, tomas_reyne: looking at her}
+    shot: medium two-shot
+    action: the elder sister puts down her pen
+    lighting: daylight
+    text:
+      - {type: speech, speaker: maribel, text: "You said it wouldn't be visible till the frost.", at: [0.201, 0.573], to: [0.282, 0.275]}
+      - {type: speech, speaker: tomas_reyne, text: "It's visible to us. Nobody else is looking, Lady Maribel.", at: [0.588, 0.66], to: [0.77, 0.306]}
+  - id: p07
+    frame: inset
+    location: morning_room
+    characters: [maribel]
+    pose: {maribel: 'a small tired laugh, taking the pen up again'}
+    shot: close-up
+    action: she gives a small tired laugh and takes the pen up again
+    props: [goose_pen]
+    lighting: daylight
+    text:
+      - {type: speech, speaker: maribel, text: "I'll write the twentieth.", at: [0.2, 0.15], to: [0.416, 0.304]}
+  # ── Hild ────────────────────────────────────────────────────────────────────
+  - id: p08
+    frame: full
+    scene_break: true
+    location: manor_front
+    characters: [lem, wren, lem_mule]
+    pose: {lem: 'standing in the yard with the mule''s reins looped over his arm, not handing anything over', wren: facing him, lem_mule: standing}
+    shot: medium two-shot
+    action: on the twenty-second day the old carter stands in the yard with the mule's reins over his arm and looks at her over the head of a hen
+    lighting: grey day
+    text:
+      - {type: speech, speaker: lem, text: "The Mother says it's for the one who gets the stoppers.", at: [0.269, 0.651], to: [0.28, 0.269]}
+      - {type: speech, speaker: wren, text: "There's nobody here who gets stoppers.", at: [0.669, 0.738], to: [0.761, 0.47]}
+  - id: p09
+    frame: full
+    location: manor_front
+    characters: [lem]
+    pose: {lem: holding out a tiny folded grey paper}
+    shot: medium close-up
+    action: the carter holds out a tiny folded paper of grey ward-book paper with a thumbprint of ink in the corner
+    props: [hild_scrap]
+    lighting: grey day
+    text:
+      - {type: speech, speaker: lem, text: "There's nobody here at all. I'm just the carter. She says she's sorry.", at: [0.673, 0.578], to: [0.565, 0.34]}
+      - {type: speech, speaker: lem, text: "She says it with a long face. It's the face she wears when she's burying someone.", at: [0.245, 0.8], to: [0.403, 0.473]}
+  - id: p10
+    frame: full
+    location: ashgrove_stables
+    characters: [wren, groom]
+    pose: {wren: 'standing behind the second stall reading a tiny folded letter', groom: 'standing in the stable doorway with a pitchfork upright, looking at nothing'}
+    shot: medium shot
+    action: behind the second stall she reads; the groom stands a pitchfork in the doorway and looks at nothing
+    props: [hild_scrap]
+    lighting: dim stable light
+  - id: p11
+    frame: inset
+    location: ashgrove_stables
+    characters: [wren]
+    pose: {wren: 'only her hands in frame holding the small grey letter'}
+    shot: close-up of a cramped square hand on grey paper
+    action: a small square hand on grey paper
+    props: [hild_scrap]
+    lighting: dim stable light
+    text:
+      - {type: narration, text: "I can do nothing. My power is the power of the ink. I cannot say a baron is a liar."}
+  - id: p12
+    frame: full
+    location: ashgrove_stables
+    characters: [wren]
+    pose: {wren: 'reading the letter a second time, very still'}
+    shot: medium close-up
+    action: she reads it twice
+    props: [hild_scrap]
+    lighting: dim stable light
+    text:
+      - {type: narration, text: "I am too old to be examined. Do whatever you are going to do, and tell me nothing. H."}
+  - id: p13
+    frame: full
+    location: ashgrove_stables
+    characters: [wren, rusk_horse]
+    pose: {wren: 'dropping the paper into a manger', rusk_horse: 'lowering its head to eat from the manger'}
+    shot: medium shot
+    action: she puts the letter in the manger and watches the old grey horse eat it
+    props: [hild_scrap]
+    lighting: dim stable light
+  # ── The Order ───────────────────────────────────────────────────────────────
+  - id: p14
+    frame: full
+    scene_break: true
+    location: long_gallery
+    characters: [wren]
+    pose: {wren: 'at the gallery window behind the curtain, looking down'}
+    shot: medium shot from inside
+    action: on the twenty-fifth day, in the rain, she watches from the gallery window
+    lighting: grey rainy light
+  - id: p15
+    frame: wide
+    location: manor_front
+    characters: [clement, clement_cob]
+    pose: {clement: 'riding alone up the drive in the rain, hat pulled down, a leather case strapped across the saddle', clement_cob: 'picking its way'}
+    shot: high wide shot from an upper window
+    action: from above, one man on a cob with a leather case across the saddle picks his way up the drive in the rain between the stumps of the limes; no escort
+    lighting: rain, grey
+    text:
+      - {type: narration, text: "He had no escort. A man sure of his welcome."}
+  - id: p16
+    frame: full
+    location: long_gallery
+    characters: [petch, wren]
+    pose: {petch: at the foot of the gallery stairs with his hat in his hand, wren: turning from the window}
+    shot: medium two-shot
+    action: the gamekeeper stands at the stair head with his hat in his hand, in the voice of a man announcing a death
+    lighting: grey rainy light
+    text:
+      - {type: speech, speaker: petch, text: "Brother Clement, for my lord. He says it's the Luminant's business and he'll not wait.", at: [0.581, 0.021], to: [0.404, 0.2]}
+      - {type: speech, speaker: wren, text: "Fetch my mother and my sister. And Master Reyne to the kitchen. He's to stay in it.", at: [0.332, 0.578], to: [0.659, 0.315]}
+  - id: p17
+    frame: full
+    location: manor_stairs
+    characters: [lord_edric, wren]
+    pose: {lord_edric: 'at the open library door, speaking low', wren: in the passage in her stockings}
+    shot: medium two-shot in the passage
+    action: she is in the passage in her stockings when the library door opens
+    lighting: dim passage
+    text:
+      - {type: speech, speaker: lord_edric, text: "Wren. He has asked for you by name. You had better come in.", at: [0.309, -0.002], to: [0.529, 0.147]}
+  - id: p18
+    frame: full
+    location: manor_library
+    characters: [clement]
+    pose: {clement: 'standing by the fire holding his hat in both hands, water running off his coat onto the carpet'}
+    shot: medium shot
+    action: the young priest stands by the library fire with his hat in his two hands and rainwater running off his coat onto the good carpet, as unhappy as a man can look and still stand
+    lighting: firelight and grey rainy window
+  - id: p19
+    frame: full
+    location: manor_library
+    characters: [clement, lord_edric, lady_isolde, maribel, wren]
+    pose: {clement: bowing to each in turn, lord_edric: standing by the long table, lady_isolde: sitting in a chair, maribel: standing by her mother, wren: 'standing by the window, hands folded'}
+    shot: wide shot of the library
+    action: he bows to each of them in turn, looking at the younger daughter last and longest
+    lighting: firelight and grey rainy window
+    text:
+      - {type: speech, speaker: clement, text: "Lord Ashgrove. Lady Ashgrove. Lady Maribel. Lady Wren.", at: [0.614, 0.065], to: [0.582, 0.307]}
+  - id: p20
+    frame: full
+    location: manor_library
+    characters: [clement]
+    pose: {clement: opening a flat black leather case}
+    shot: medium close-up
+    action: he opens the case; the gold seal shows before the writing, the wheel of the dawn as big as a coin
+    props: [luminant_order]
+    lighting: firelight
+    text:
+      - {type: speech, speaker: clement, text: "I am instructed to read you a paper. I would sooner it had been another man.", at: [0.289, 0.401], to: [0.513, 0.266]}
+      - {type: speech, speaker: offpanel, text: "Read it.", at: [0.811, 0.669]}
+  - id: p21
+    frame: full
+    location: manor_library
+    characters: [clement]
+    pose: {clement: reading from the parchment in a dry good-natured voice}
+    shot: medium close-up
+    action: he reads in the dry good-natured voice of a man who has read many such things to many such rooms
+    props: [luminant_order]
+    lighting: firelight
+    text:
+      - {type: speech, speaker: clement, text: "The Order of the Luminant under the new Register.", at: [0.258, 0.531], to: [0.426, 0.265]}
+      - {type: speech, speaker: clement, text: "Every novice recorded at the Ninth Grade to be examined afresh by a physician of the Church.", at: [0.709, 0.642], to: [0.547, 0.353]}
+  - id: p22
+    frame: inset
+    location: manor_library
+    characters: [clement]
+    pose: {clement: 'only his hands in frame holding the parchment'}
+    shot: extreme close-up of parchment
+    action: dense formal writing on parchment
+    props: [luminant_order]
+    lighting: firelight
+    text:
+      - {type: narration, text: "Novice Wren Ashgrove ... shall present her person at Harrow's End, under the roof of the Baron Voss."}
+  - id: p23
+    frame: inset
+    location: manor_library
+    characters: [clement]
+    pose: {clement: 'only his hand in frame, his thumb beside a small square signature under the gold seal'}
+    shot: extreme close-up
+    action: under the gold seal, a second signature, small and square, in ink not quite dry when it was written
+    props: [luminant_order]
+    lighting: firelight
+    text:
+      - {type: narration, text: "Hild Brannoch, Mother of Brindle. She had signed what she was given."}
+  - id: p24
+    frame: full
+    location: manor_library
+    characters: [lady_isolde, clement]
+    pose: {lady_isolde: sitting very still in her chair, clement: answering}
+    shot: medium two-shot
+    action: the lady speaks without moving
+    lighting: firelight
+    text:
+      - {type: speech, speaker: lady_isolde, text: "Harrow's End. That is the Baron's own house."}
+      - {type: speech, speaker: clement, text: "There is no other place within three days where the instruments are kept.", at: [0.447, 0.645], to: [0.632, 0.354]}
+  - id: p25
+    frame: full
+    location: manor_library
+    characters: [clement]
+    pose: {clement: 'turning the page, saying it plainly'}
+    shot: medium close-up
+    action: he turns the page
+    props: [luminant_order]
+    lighting: firelight
+    text:
+      - {type: speech, speaker: clement, text: "If the Examination should find the novice unremarkable, as he hopes it will, the Baron will defer the paper by one quarter.", at: [0.671, 0.608], to: [0.451, 0.325]}
+  - id: p26
+    frame: full
+    location: manor_library
+    characters: [lord_edric, clement]
+    pose: {lord_edric: 'standing, pressing', clement: looking down at the case}
+    shot: medium two-shot
+    action: the lord presses him; the priest looks at the case
+    lighting: firelight
+    text:
+      - {type: speech, speaker: lord_edric, text: "And if she is found remarkable?", at: [0.247, 0.447], to: [0.239, 0.214]}
+      - {type: speech, speaker: clement, text: "The Order does not say.", at: [0.575, 0.52], to: [0.693, 0.312]}
+      - {type: speech, speaker: lord_edric, text: "I'm asking you, Brother.", at: [0.462, 0.731], to: [0.339, 0.249]}
+  - id: p27
+    frame: inset
+    gap: pause
+    location: manor_library
+    characters: [clement]
+    pose: {clement: 'looking at the case, honest'}
+    shot: close-up
+    action: he answers honestly, which is the worst of it
+    lighting: firelight
+    text:
+      - {type: speech, speaker: clement, text: "I do not know.", at: [0.175, 0.116], to: [0.355, 0.282]}
+  - id: p28
+    frame: full
+    location: manor_library
+    characters: [clement]
+    pose: {clement: speaking gently}
+    shot: medium close-up
+    action: he says it gently
+    lighting: firelight
+    text:
+      - {type: speech, speaker: offpanel, text: "And if she does not go?"}
+      - {type: speech, speaker: clement, text: "A novice who refuses is held to have left the Sisters. A house that shelters her is held to have refused the Church.", at: [0.635, 0.698], to: [0.519, 0.46]}
+  - id: p29
+    frame: full
+    location: manor_library
+    characters: [clement]
+    pose: {clement: 'clearing his throat, eyes lowered'}
+    shot: medium close-up
+    action: he clears his throat and doesn't look at the elder sister
+    lighting: firelight
+    text:
+      - {type: speech, speaker: clement, text: "The Register requires every child to be found. Every child.", at: [0.248, 0.086], to: [0.523, 0.216]}
+      - {type: speech, speaker: clement, text: "The Church would be very sorry to learn that any had been kept from it by a family's charity.", at: [0.279, 0.541], to: [0.555, 0.306]}
+      - {type: speech, speaker: clement, text: "The House of Ashgrove's visits to Cobb's Ford are, I am told, a good deal remarked on in that lane.", at: [0.696, 0.838], to: [0.552, 0.295]}
+  - id: p30
+    frame: inset
+    location: manor_library
+    characters: [maribel]
+    pose: {maribel: 'a hand to her mouth, a small sound'}
+    shot: close-up
+    action: the elder sister makes a small sound that isn't a word
+    lighting: firelight
+  - id: p31
+    frame: full
+    location: manor_library
+    characters: [wren]
+    pose: {wren: 'standing at the window with her hands folded, looking at the rain on the glass, not turning her head'}
+    shot: medium shot from behind her shoulder
+    action: she stands at the window with her hands folded and looks at the rain on the glass
+    lighting: grey rain on the window
+  - id: p32
+    frame: inset
+    location: fenn_farm
+    style_ref: false
+    characters: []
+    shot: close-up of a farm gate with small carved animals in a row, as a faded memory
+    action: a farm gate with a row of small carved animals on its top bar, and a small child with her chin on her knees behind them; the image washed out like a memory, as if seen in rain on dark glass
+    props: [fenn_gate, applewood_fox, applewood_hare, captain, applewood_knight]
+    lighting: faded, desaturated memory tones with a soft white vignette, streaked like rain on glass
+    text:
+      - {type: narration, text: "A child who had never been written down anywhere."}
+  - id: p33
+    frame: full
+    location: manor_library
+    characters: [clement, lord_edric]
+    pose: {clement: picking up his hat, lord_edric: standing very straight}
+    shot: medium two-shot
+    action: the priest picks up his hat
+    lighting: firelight
+    text:
+      - {type: speech, speaker: lord_edric, text: "You will have it in the morning.", at: [0.234, 0.365], to: [0.233, 0.214]}
+      - {type: speech, speaker: clement, text: "The Order is dated, and the day is the one on the page. I am sorry. Truly. I will lodge at the inn at Wendle.", at: [0.656, 0.49], to: [0.618, 0.302]}
+  - id: p34
+    frame: full
+    location: manor_library
+    characters: [lady_isolde]
+    pose: {lady_isolde: sitting perfectly still in her chair}
+    shot: medium close-up
+    action: the door, the cob's hooves going away in the rain; the fire pops; the lady hasn't moved from her chair
+    lighting: firelight
+    text:
+      - {type: speech, speaker: lady_isolde, text: "A fortnight before the quarter.", at: [0.206, 0.404], to: [0.423, 0.27]}
+      - {type: speech, speaker: lady_isolde, text: "Edric. I should like the lamp.", at: [0.535, 0.475], to: [0.5, 0.324]}
+  # ── The night ───────────────────────────────────────────────────────────────
+  - id: p35
+    frame: wide
+    scene_break: true
+    location: manor_library
+    characters: [lady_isolde, lord_edric, maribel, wren]
+    pose: {lady_isolde: 'at the long table with the lamp pulled close and a stack of old law books, writing', lord_edric: 'sitting across from her with his hands flat on the table', maribel: 'on the window seat with her knees under her chin', wren: 'in a leather armchair'}
+    shot: wide shot of the library at night
+    action: all night the lady sits at the long table with the lamp pulled close and a stack of old law books at her elbow, her hair coming down at the back; the lord sits across from her with his hands flat; the elder sister on the window seat with her knees under her chin
+    props: [canon_book, goose_pen]
+    lighting: one lamp, deep night
+  - id: p36
+    frame: full
+    location: manor_library
+    characters: [lady_isolde]
+    pose: {lady_isolde: 'reading aloud from an old book, then stopping'}
+    shot: medium close-up
+    action: the lady reads a line aloud once and does not read it again
+    props: [canon_book]
+    lighting: lamplight
+    text:
+      - {type: speech, speaker: lady_isolde, text: "'A house answers for its own, and not for the stranger at its gate.'", at: [0.288, 0.458], to: [0.384, 0.32]}
+      - {type: speech, speaker: offpanel, text: "Go on, Isolde."}
+  - id: p37
+    frame: inset
+    location: manor_library
+    characters: [lady_isolde]
+    pose: {lady_isolde: 'only her hands in frame feeding a sheet of writing into the fire'}
+    shot: close-up
+    action: a petition to the Luminant's secretary, written four times; three go into the fire
+    lighting: firelight
+  - id: p38
+    frame: full
+    location: manor_library
+    characters: [lord_edric, lady_isolde]
+    pose: {lord_edric: 'hands flat on the table, saying her name', lady_isolde: turning another page without looking up}
+    shot: medium two-shot across the table
+    action: every so often the lord says her name, and she turns another page
+    props: [canon_book]
+    lighting: lamplight
+    text:
+      - {type: speech, speaker: lord_edric, text: "Isolde."}
+      - {type: speech, speaker: lady_isolde, text: "I know.", at: [0.707, 0.117], to: [0.748, 0.265]}
+  - id: p39
+    frame: full
+    location: manor_library
+    characters: [maribel, wren]
+    pose: {maribel: 'sitting on the arm of her sister''s chair in her stockings, her hand over her sister''s hand on the leather', wren: 'in the armchair'}
+    shot: medium two-shot
+    action: at two in the morning the elder sister comes across in her stockings, sits on the arm of her sister's chair and puts her icy hand over hers on the leather
+    lighting: lamplight from across the room
+  - id: p40
+    frame: inset
+    location: manor_library
+    characters: [maribel, wren]
+    pose: {maribel: 'asleep against her sister''s shoulder', wren: 'awake, looking across the room'}
+    shot: close two-shot
+    action: before dawn the elder sister falls asleep against her shoulder
+    lighting: lamplight
+    text:
+      - {type: narration, text: "She is armoured to the throat."}
+  - id: p41
+    frame: full
+    location: manor_library
+    characters: [lady_isolde]
+    pose: {lady_isolde: 'laying the last page down, sitting very straight, hands in her lap, no colour at all'}
+    shot: medium close-up
+    action: in the grey morning the lady lays the last page down and sits very straight with no colour at all
+    props: [canon_book]
+    lighting: grey dawn, the lamp guttering
+    text:
+      - {type: speech, speaker: lady_isolde, text: "There is nothing.", at: [0.136, 0.053], to: [0.278, 0.148]}
+  - id: p42
+    frame: inset
+    location: manor_library
+    characters: [lord_edric]
+    pose: {lord_edric: 'only his hand in frame laying his spectacles down on the table'}
+    shot: close-up
+    action: at the end of the table the lord takes off his spectacles and lays them down
+    props: [edric_spectacles]
+    lighting: grey dawn
+  - id: p43
+    frame: full
+    location: manor_library
+    characters: [lady_isolde]
+    pose: {lady_isolde: 'looking at the spectacles, not up'}
+    shot: medium close-up
+    action: she looks at the spectacles, not up
+    lighting: grey dawn
+    text:
+      - {type: speech, speaker: lady_isolde, text: "I have looked everywhere. Every door has been locked since before I was born. I am so sorry.", at: [0.359, 0.702], to: [0.417, 0.34]}
+  # ── The sum ─────────────────────────────────────────────────────────────────
+  - id: p44
+    frame: full
+    scene_break: true
+    location: manor_library
+    characters: [lord_edric]
+    pose: {lord_edric: 'sitting alone at the long table among the ledgers, shaved, in his good black coat, hands folded on a ledger, spectacles pushed up'}
+    shot: medium shot
+    action: at noon the lord sits alone at the long table among the ledgers, shaved, in his good black coat as if for a visit, looking as though he has had less sleep than she has
+    props: [accounts_book]
+    lighting: grey noon light
+    text:
+      - {type: speech, speaker: lord_edric, text: "Sit down, Wren.", at: [0.208, 0.118], to: [0.425, 0.272]}
+  - id: p45
+    frame: full
+    location: manor_library
+    characters: [lord_edric]
+    pose: {lord_edric: 'drawing a breath, not looking at her'}
+    shot: medium close-up
+    action: he draws a breath and doesn't look at her
+    lighting: grey noon
+    text:
+      - {type: speech, speaker: lord_edric, text: "If you do not go, the Church holds that we have refused it.", at: [0.274, 0.572], to: [0.557, 0.371]}
+      - {type: speech, speaker: lord_edric, text: "The Court holds the depot and the farms. The Compact has the road.", at: [0.717, 0.736], to: [0.608, 0.38]}
+      - {type: speech, speaker: lord_edric, text: "And someone is sent to the lane at Cobb's Ford, with a register, and a clerk, and a writ.", at: [0.248, 0.963], to: [0.559, 0.4]}
+  - id: p46
+    frame: full
+    location: manor_library
+    characters: [lord_edric]
+    pose: {lord_edric: flat}
+    shot: close-up
+    action: he says it flatly
+    lighting: grey noon
+    text:
+      - {type: speech, speaker: offpanel, text: "Father..."}
+      - {type: speech, speaker: lord_edric, text: "I do not wish to know what is on it. It is in the way you looked when I said the word lane.", at: [0.322, 0.704], to: [0.453, 0.382]}
+  - id: p47
+    frame: full
+    location: manor_library
+    characters: [lord_edric]
+    pose: {lord_edric: turning his spectacles over}
+    shot: medium close-up
+    action: he turns his spectacles over
+    props: [edric_spectacles]
+    lighting: grey noon
+    text:
+      - {type: speech, speaker: lord_edric, text: "If you go, it is a fortnight. A physician with some instruments.", at: [0.668, 0.489], to: [0.421, 0.355]}
+      - {type: speech, speaker: lord_edric, text: "Brother Clement says he does not know, and I think he is a very honest man.", at: [0.284, 0.682], to: [0.401, 0.383]}
+      - {type: speech, speaker: lord_edric, text: "And I think that no honest man would be sent to read me that paper.", at: [0.692, 0.873], to: [0.423, 0.376]}
+  - id: p48
+    frame: full
+    location: manor_library
+    characters: [lord_edric]
+    pose: {lord_edric: looking at the table}
+    shot: medium close-up
+    action: he gives her one more figure
+    lighting: grey noon
+    text:
+      - {type: speech, speaker: lord_edric, text: "Petch followed the Church's wagons from my depot, as far as the hill track north of Cross Keys. They go up it.", at: [0.294, 0.505], to: [0.56, 0.312]}
+      - {type: speech, speaker: lord_edric, text: "They are not seen to come down again. I have never asked what is in anything.", at: [0.685, 0.75], to: [0.597, 0.339]}
+  - id: p49
+    frame: full
+    location: manor_library
+    characters: [lord_edric]
+    pose: {lord_edric: hands tightening on the ledger}
+    shot: close-up
+    action: his hands tighten
+    lighting: grey noon
+    text:
+      - {type: speech, speaker: lord_edric, text: "I cannot refuse it. It is the only kind of order I can't answer with a sum.", at: [0.269, 0.487], to: [0.538, 0.248]}
+      - {type: speech, speaker: lord_edric, text: "I am sorry, Wren. I should have said it years ago, about a number of things. I will not be a coward about this one.", at: [0.623, 0.775], to: [0.557, 0.303]}
+  - id: p50
+    frame: inset
+    location: manor_library
+    characters: [wren]
+    pose: {wren: 'looking at her father, deciding'}
+    shot: close-up
+    action: she looks at his stoop, the thin grey hair, the ink on his forefinger, and knows what she will say, and that it will be a lie
+    lighting: grey noon
+  - id: p51
+    frame: full
+    location: manor_library
+    characters: [wren]
+    pose: {wren: 'sitting straight, speaking steadily'}
+    shot: medium close-up
+    action: she speaks steadily
+    lighting: grey noon
+    text:
+      - {type: speech, speaker: wren, text: "I can pass, Father. I've been a Ninth Grade girl for seventeen years, and I'm very good at it.", at: [0.307, 0.576], to: [0.442, 0.354]}
+      - {type: speech, speaker: wren, text: "The stone has said nothing three times.", at: [0.736, 0.659], to: [0.573, 0.387]}
+  - id: p52
+    frame: full
+    location: manor_library
+    characters: [wren]
+    pose: {wren: 'speaking steadily, hands in her lap'}
+    shot: medium close-up
+    action: she goes on
+    lighting: grey noon
+    text:
+      - {type: speech, speaker: wren, text: "I'll be quiet and ordinary and a little dull.", at: [0.318, 0.535], to: [0.419, 0.274]}
+      - {type: speech, speaker: wren, text: "I'll come home in a fortnight with the paper put back a quarter, and nobody will have looked at the lane.", at: [0.721, 0.777], to: [0.508, 0.324]}
+      - {type: speech, speaker: offpanel, text: "You are very sure."}
+      - {type: speech, speaker: wren, text: "I'll deal with it.", at: [0.38, 0.977], to: [0.48, 0.638]}
+  - id: p53
+    frame: full
+    location: manor_library
+    characters: [lord_edric]
+    pose: {lord_edric: one short dry laugh through his nose}
+    shot: close-up
+    action: he laughs, one short dry breath through his nose, with no pleasure in it
+    lighting: grey noon
+    text:
+      - {type: speech, speaker: lord_edric, text: "That is what Rusk said. Near enough. At the gate, in the dark, with the bell going.", at: [0.326, 0.712], to: [0.514, 0.402]}
+  - id: p54
+    frame: full
+    location: manor_library
+    characters: [lord_edric]
+    pose: {lord_edric: looking at the fire}
+    shot: medium close-up
+    action: he looks at the fire
+    lighting: grey noon, firelight
+    text:
+      - {type: speech, speaker: lord_edric, text: "I told him he need not. He said that he would see to it. And so he did.", at: [0.262, 0.548], to: [0.493, 0.281]}
+      - {type: speech, speaker: lord_edric, text: "I have never been able to decide whether I was grateful.", at: [0.694, 0.637], to: [0.536, 0.366]}
+  - id: p55
+    frame: full
+    location: manor_library
+    characters: [lord_edric]
+    pose: {lord_edric: 'putting the spectacles on, very tired'}
+    shot: close-up
+    action: he puts the spectacles on; his eyes behind them are very tired and very old
+    props: [edric_spectacles]
+    lighting: grey noon
+    text:
+      - {type: speech, speaker: lord_edric, text: "I shall not forbid you. I should like to. It would be a comfort to forbid you something.", at: [0.306, 0.757], to: [0.433, 0.533]}
+  - id: p56
+    frame: full
+    location: manor_library
+    characters: [lord_edric]
+    pose: {lord_edric: drawing a breath}
+    shot: medium close-up
+    action: he draws a breath
+    lighting: grey noon
+    text:
+      - {type: speech, speaker: lord_edric, text: "Take Hob. A groom is a thing a novice may bring.", at: [0.265, 0.496], to: [0.465, 0.369]}
+      - {type: speech, speaker: lord_edric, text: "And find yourself something small and quick and sharp, who is nothing to look at.", at: [0.69, 0.703], to: [0.54, 0.43]}
+      - {type: speech, speaker: offpanel, text: "Yes.", at: [0.204, 0.87]}
+  - id: p57
+    frame: full
+    location: manor_library
+    characters: [wren, lord_edric]
+    pose: {wren: 'stopped at the door, looking back', lord_edric: 'taking up his pen, not looking up'}
+    shot: medium two-shot
+    action: she stops at the door; he has taken up his pen
+    lighting: grey noon
+    text:
+      - {type: speech, speaker: wren, text: "I'll come back.", at: [0.239, 0.482], to: [0.198, 0.162]}
+      - {type: speech, speaker: lord_edric, text: "That is what you all say.", at: [0.504, 0.554], to: [0.804, 0.38]}
+  # ── The tack room ───────────────────────────────────────────────────────────
+  - id: p58
+    frame: full
+    scene_break: true
+    location: tack_room
+    characters: [groom, nib, wren]
+    pose: {groom: 'sitting on the saddle trestle, his one hand on his knee', nib: 'sitting on the floor with his back against the manger, knees drawn up', wren: 'standing'}
+    shot: medium three-shot
+    action: at dusk in the tack room with the door shut, the groom sits on the saddle trestle with his one hand on his knee and the boy sits on the floor against the manger, listening
+    lighting: one lantern at dusk
+  - id: p59
+    frame: full
+    location: tack_room
+    characters: [groom]
+    pose: {groom: his long freckled face quite still}
+    shot: medium close-up
+    action: the groom hears it to the end, his long freckled face still
+    lighting: lantern
+    text:
+      - {type: speech, speaker: groom, text: "Harrow's End. The Church's own physician. In the baron's own house.", at: [0.294, 0.48], to: [0.468, 0.285]}
+      - {type: speech, speaker: offpanel, text: "Yes."}
+  - id: p60
+    frame: full
+    location: tack_room
+    characters: [groom]
+    pose: {groom: nodding slowly}
+    shot: close-up
+    action: he nods slowly
+    lighting: lantern
+    text:
+      - {type: speech, speaker: groom, text: "My lady. You'll not ask me if I'll come.", at: [0.261, 0.547], to: [0.389, 0.349]}
+      - {type: speech, speaker: offpanel, text: "No."}
+      - {type: speech, speaker: groom, text: "Good. I'd not like to have to say it twice.", at: [0.711, 0.671], to: [0.579, 0.457]}
+  - id: p61
+    frame: full
+    location: tack_room
+    characters: [nib]
+    pose: {nib: 'sitting against the manger, working out what it will cost'}
+    shot: medium close-up
+    action: the boy has been listening to every word with the look of a boy working out what it's going to cost
+    lighting: lantern
+    text:
+      - {type: speech, speaker: nib, text: "It's a good plan to bring a boy. Nobody counts a boy. I can be on a stair when you can't.", at: [0.28, 0.634], to: [0.414, 0.387]}
+      - {type: speech, speaker: nib, text: "I've been in the Ironhills. I know how the red gets in the seams.", at: [0.613, 0.86], to: [0.527, 0.435]}
+  - id: p62
+    frame: full
+    location: tack_room
+    characters: [nib]
+    pose: {nib: 'picking at his foot, looking up'}
+    shot: medium close-up
+    action: he picks at his foot
+    lighting: lantern
+    text:
+      - {type: speech, speaker: nib, text: "And Quill said, she'll go, and she'll be too proud to ask, so go. So I'm asking.", at: [0.305, 0.554], to: [0.5, 0.367]}
+  - id: p63
+    frame: inset
+    location: tack_room
+    characters: [nib]
+    pose: {nib: 'straw in his hair, a streak of black on his nose'}
+    shot: close-up
+    action: straw in his hair and the streak of black on his nose he's never been able to wash off
+    lighting: lantern
+    text:
+      - {type: narration, text: "He is fourteen."}
+  - id: p64
+    frame: full
+    location: tack_room
+    characters: [wren, nib]
+    pose: {wren: 'crouching to the boy''s level, stern', nib: grinning}
+    shot: medium two-shot
+    action: she crouches to his level
+    lighting: lantern
+    text:
+      - {type: speech, speaker: wren, text: "If it goes wrong, you're to go at once. You're not to wait for me. Take the first road out and go to Quill.", at: [0.301, 0.101], to: [0.579, 0.251]}
+      - {type: speech, speaker: nib, text: "Aye.", at: [0.467, 0.657], to: [0.278, 0.48]}
+  - id: p65
+    frame: full
+    location: tack_room
+    characters: [nib]
+    pose: {nib: grinning}
+    shot: close-up
+    action: the boy grins
+    lighting: lantern
+    text:
+      - {type: speech, speaker: offpanel, text: "I mean it."}
+      - {type: speech, speaker: nib, text: "I know you mean it. That's why I'm not going to do it.", at: [0.622, 0.637], to: [0.456, 0.326]}
+  # ── The loft ────────────────────────────────────────────────────────────────
+  - id: p66
+    frame: full
+    scene_break: true
+    location: ashgrove_stables
+    characters: [wren]
+    pose: {wren: 'up in the dark hay loft reaching behind a roof beam'}
+    shot: medium shot
+    action: in the dark hay loft she reaches in behind the second beam
+    lighting: night, faint moonlight through the loft door
+  - id: p67
+    frame: full
+    location: ashgrove_stables
+    characters: [wren]
+    pose: {wren: 'sitting in the hay with a wrapped sword across her knees'}
+    shot: medium shot
+    action: she sits in the dark hay with the sword across her knees, still in its sacking
+    props: [sword_in_sacking]
+    lighting: faint moonlight
+  - id: p68
+    frame: inset
+    location: ashgrove_stables
+    characters: [wren]
+    pose: {wren: 'only her thumb in frame on a plain crossguard'}
+    shot: extreme close-up
+    action: under her thumb on the crossguard, a small flat mark where a smith's hammer struck
+    props: [sword_in_sacking]
+    lighting: faint moonlight
+    text:
+      - {type: narration, text: "Brenna's hammer."}
+  - id: p69
+    frame: full
+    location: ashgrove_stables
+    characters: [wren]
+    pose: {wren: pushing the wrapped sword back in behind the beam}
+    shot: medium shot
+    action: a novice goes with a prayer-book and a clean cap; she puts the sword back behind the beam with a soft thump among the hay
+    props: [sword_in_sacking]
+    lighting: faint moonlight
+    text:
+      - {type: sfx, text: "thump", at: [0.656, 0.212]}
+  - id: p70
+    frame: full
+    gap: pause
+    location: ashgrove_stables
+    characters: [wren]
+    pose: {wren: 'sitting in the hay with her arms round her knees'}
+    shot: medium shot
+    action: she sits on in the dark with her arms round her knees
+    lighting: faint moonlight
+    text:
+      - {type: narration, text: "A man I'd never met had looked down a table and seen a girl who looked at things."}
+  - id: p71
+    frame: inset
+    location: manor_library
+    characters: []
+    style_ref: panels/22-p07.png
+    shot: extreme close-up of a pen writing in a ruled register
+    action: a pen writes a name beside a number in a ruled register
+    lighting: lamplight
+    text:
+      - {type: narration, text: "Somebody in Solmere had put a name beside a number. They hadn't needed a reason."}
+  - id: p72
+    frame: wide
+    location: ashgrove_stables
+    characters: [wren]
+    pose: {wren: 'small, alone in the dark loft'}
+    shot: wide shot of the dark loft
+    action: she sits alone in the dark loft
+    lighting: night
+    text:
+      - {type: narration, text: "I told nobody."}

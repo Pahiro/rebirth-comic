@@ -1,0 +1,1579 @@
+# Part 13: Ashfall (source/ch-13.md). The last ordinary day: the carved hare at Cobb's Ford ("It's a rabbit."
+# / "Hares are fast. Nothing catches them."), Rusk on the stone, "Well. It's a start."; he sings on the way
+# home, and she lets him; eleven days. The bell tower: the ridges come down eleven days early and the fire
+# comes west, toward Ashgrove; something huge crosses the stars; she rings the bell. The farms come up in
+# the dark; Edric on the steps in his shirt, his father's sword; the cellar door barred. The drake through
+# the hall windows; Rusk and Wren draw it off ("Wren. Come back.") and kill it in the forecourt, side by
+# side; Isolde's look and Rusk's nod; the bar goes across. The rider's news; "Go down to your mother. Go
+# on. I'll hold the gate." / "I will." The only lie; the salute half returned with a poker; she counts it
+# and goes. Tack room, the bay, the road north against the carts in falling ash; the forced breakthrough in
+# the saddle: the light comes out of her hands. The Millbeck bridge in the last hour of dark; Dagny's
+# braids (she looks away); Gage with his back to the river; the old drake out of the Corran and the red
+# arc; "What do they call you, lad?" / "Ash, by the look of him."; dawn, the drakes go east; "If you ever
+# want work, lad, you know where to find us."; she rides south toward the smoke over Ashgrove.
+# Wren 15, cropped hair: hunting clothes and cap (from 12/p78) at the Fenns and on the road north (ash and
+# blood from p64); the slate-blue day gown and cap (12/p50) in the night at home. Rook as in part 12.
+# Edric in his shirt with his father's sword. Isolde in the moss-green gown (base). Dagny's living look,
+# about 24, braids (new). Gage new. The old drake new.
+# No memory panels: the old-life bridge is narration only, never drawn.
+# Cross-cut (wordless, no narration; Bennet 2026-11-12): Rusk's last stand at the Ashgrove gate, intercut
+# with the ride and the bridge (p64-p65 on the road; p76-p77, p81, p84, p86 at the bridge). It stops on the windup
+# in the breach, so ch 14's splash stays the reveal.
+# Mirrors: p54 the salute answers Rusk's first salute in the practice yard (part 4); p75 Gage's back to the
+# river is the old-life moment she narrates, now with her beside him.
+part: 13
+part_title: Ashfall
+cover: p69
+panels:
+
+  # ---- Cobb's Ford, the last ordinary day ----
+  - id: p01
+    frame: full
+    scene_break: true
+    location: fenn_farm
+    characters: [rook, wren]
+    props: [applewood_fox]
+    facing: {wren: back}
+    pose: {rook: 'sitting on the top bar of the yard gate with her bare feet hanging, very still, watching the lane', wren: walking up the lane away from the camera}
+    blocking: the camera low at the bottom of the lane; Wren small in the middle distance walking up the lane with her back to us; at the top of the lane Rook sits on the yard gate with the carved fox on the bar beside her
+    shot: wide shot up the lane from the bottom
+    action: high summer at the hill farm; a small figure in a cap walks up the green lane toward the gate where a tiny pale-eyed girl sits on the top bar waiting, a little wooden fox on the bar beside her
+    lighting: bright hazy summer morning
+    text:
+      - {type: narration, text: "I'd carved her a hare this time.", at: [0.734, 0.217], wrap: 0.356}
+  - id: p02
+    frame: inset
+    location: fenn_farm
+    characters: [wren]
+    props: [applewood_hare]
+    pose: {wren: 'holding up a small carved wooden hare in one hand, only her hand and wrist in frame'}
+    shot: close-up insert of the hare held up in a girl's hand, the gate bar soft behind it
+    action: a small carved applewood hare, crouched to run, its long ears laid back, held up in a girl's hand
+    lighting: summer sun
+    text:
+      - {type: narration, text: "It was better than the fox. My hands were remembering more."}
+  - id: p03
+    frame: full
+    location: fenn_farm
+    characters: [rook, wren]
+    props: [applewood_hare, applewood_fox]
+    pose: {rook: 'sitting on the gate bar, turning the carved hare over in both hands, looking at its ears', wren: standing at the foot of the gate looking up at her}
+    blocking: Rook on the gate on the left, above; Wren standing below the gate on the right, looking up; the carved fox on the bar beside Rook
+    shot: medium shot from the side, a little below
+    action: the little girl on the gate turns the hare over, studying the ears, then looks down at the cropped-haired girl in the cap
+    lighting: summer sun
+    text:
+      - {type: speech, speaker: rook, text: "It's a rabbit.", at: [0.672, 0.025], to: [0.31, 0.173]}
+      - {type: speech, speaker: wren, text: "It's a hare."}
+      - {type: speech, speaker: rook, text: "Why?"}
+  - id: p04
+    frame: half
+    location: fenn_farm
+    characters: [wren]
+    pose: {wren: 'looking up, her face straight but kind'}
+    shot: medium close-up from above, as if from the top of the gate
+    action: the girl in the cap answers seriously, looking up
+    lighting: summer sun under the cap brim
+    text:
+      - {type: speech, speaker: wren, text: "Hares are fast. Nothing catches them."}
+  - id: p05
+    frame: half
+    location: fenn_farm
+    characters: [rook]
+    props: [applewood_hare, applewood_fox]
+    pose: {rook: 'setting the carved hare down on the gate bar beside the fox, both facing down the lane'}
+    shot: close shot of the gate bar and Rook's small hands
+    action: the little girl sets the hare on the top bar beside the fox, side by side, both facing down the lane
+    lighting: summer sun
+  - id: p06
+    frame: wide
+    location: fenn_farm
+    characters: [wren, rook]
+    pose: {wren: walking across the yard, rook: 'walking one step behind her, close enough to touch, barefoot'}
+    extras: brown hens scattering in the yard
+    blocking: Wren on the right walking left; Rook a single step behind her on the right
+    shot: wide side-on shot across the yard
+    action: the girl in the cap crosses the farmyard with the tiny barefoot girl a single step behind her
+    lighting: midday sun
+    text:
+      - {type: narration, text: "She walked a step behind me all morning, close enough to touch.", wrap: 0.406, pos: bottom}
+  - id: p07
+    frame: full
+    location: fenn_farm
+    characters: [rook]
+    props: [applewood_hare, applewood_fox]
+    pose: {rook: 'sitting on the top bar of the gate between the carved fox and the carved hare, bare feet hanging, looking down the lane'}
+    shot: medium shot of the gate from the lane, a little below
+    action: the little girl sits on the gate between the two small carvings, watching someone go
+    lighting: early-afternoon sun
+    text:
+      - {type: speech, speaker: rook, text: "Are you coming back?", at: [0.492, 0.069], to: [0.479, 0.31]}
+      - {type: speech, speaker: offpanel, text: "Yes."}
+  - id: p08
+    frame: full
+    location: fenn_farm
+    characters: [rusk, rusk_horse, bay_mare]
+    pose: {rusk: 'getting up off the flat stone under the thorn tree, slowly, one knee and then the other, a hand on his knee'}
+    blocking: the thorn tree and its stone in the middle; Rusk rising from the stone; the grey and the bay tied to the thorn tree on the right
+    shot: medium-wide shot at the bottom of the lane
+    action: the big old knight gets up off the flat stone under the thorn tree, slowly, one knee and then the other; two horses wait tied to the tree
+    lighting: afternoon sun, the thorn tree's shade
+    text:
+      - {type: speech, speaker: rusk, text: "Same as last time?", at: [0.306, 0.136], to: [0.397, 0.412]}
+      - {type: speech, speaker: offpanel, text: "She called it a rabbit.", at: [0.7, 0.59]}
+  - id: p09
+    frame: inset
+    location: fenn_farm
+    characters: [rusk, rusk_horse]
+    pose: {rusk: 'swinging up into the saddle of the grey, a dry little smile in his beard'}
+    shot: medium close-up
+    action: the old knight climbs up onto his grey horse with a dry little smile
+    lighting: afternoon sun
+    text:
+      - {type: speech, speaker: rusk, text: "Well. It's a start.", at: [0.43, 0.564], to: [0.481, 0.198]}
+
+  # ---- The ride home: he sings ----
+  - id: p10
+    frame: wide
+    scene_break: true
+    location: ford_hill_road
+    characters: [rusk, rusk_horse, wren, bay_mare]
+    pose: {rusk: 'riding the grey, his head back, singing loudly with his mouth wide open', wren: 'riding the bay beside him, looking ahead'}
+    blocking: Rusk on the grey on the left, Wren on the bay on the right, riding side by side along the hillside track toward the camera
+    shot: wide shot along the track, the valley falling away on one side
+    action: the old knight rides along the hillside track bellowing a song, head back; the girl in the cap rides beside him
+    lighting: hot gold afternoon, heat haze
+    text:
+      - {type: narration, text: "He sang on the way home. He hadn't, not once, since the east road.", at: [0.651, -0.005]}
+      - {type: song, speaker: rusk, text: "OHHH the BOLD LANCER of OSTMEEERE...", at: [0.745, 0.769], to: [0.214, 0.363]}
+    focus: [0.5, 0]
+  - id: p11
+    frame: inset
+    location: ford_hill_road
+    characters: [wren]
+    pose: {wren: 'riding, looking straight ahead, the corner of her mouth almost smiling'}
+    shot: close-up in profile under the cap brim
+    action: the girl lets him sing; the corner of her mouth almost smiles
+    lighting: gold afternoon
+    text:
+      - {type: narration, text: "I let him. I didn't even tell him the words were wrong."}
+  - id: p12
+    frame: bleed
+    location: ford_hill_road
+    shot: extreme wide landscape down over the valley to the far eastern horizon
+    action: the whole summer valley open in the haze below, a river winding through it, the roofs of a small town far off to the east, and beyond it the long line of black ridges with tall still columns of smoke standing up off them
+    lighting: hazy gold afternoon, the ridges dark
+    style_ref: panels/12-p77.png
+    text:
+      - {type: narration, text: "Eleven days."}
+  - id: p13
+    frame: full
+    location: ford_hill_road
+    characters: [wren, bay_mare]
+    pose: {wren: 'sitting the bay, turned in the saddle, looking far off east at the ridges'}
+    shot: medium shot from behind her shoulder toward the distant ridges
+    facing: {wren: back}
+    action: the girl sits her horse looking east across the valley at the smoking ridges
+    lighting: gold afternoon
+    text:
+      - {type: narration, text: "I'd known the date for fifteen years. Not from a calendar. I'd been there, the first time."}
+      - {type: narration, text: "The fire had come down the valley to Ember Cross and past it, and it had never once come up into these hills.", at: [0.674, 0.636]}
+      - {type: narration, text: "I'd known all summer that Gage was an hour away. I hadn't gone. I'd been saving it for the night.", at: [0.658, 0.775]}
+
+  # ---- The bell tower ----
+  - id: p14
+    frame: full
+    scene_break: true
+    location: belfry
+    characters: [wren]
+    props: [manor_bell]
+    pose: {wren: 'sitting behind the big bell with her knees drawn up, looking out east over the parapet'}
+    shot: medium shot from inside the belfry, the bell's dark curve and its hanging rope on one side
+    action: at night the girl sits in the open belfry behind the bell, looking out at the dark countryside
+    lighting: starlight, a faint dull glow very low on the eastern horizon
+    text:
+      - {type: narration, text: "I was in the bell tower when the ridges came down."}
+  - id: p15
+    frame: bleed
+    gap: pause
+    location: belfry
+    props: [manor_bell]
+    shot: extreme wide view east from the belfry over the dark countryside to the horizon, the edge of the plain bell hanging at one side of the frame
+    action: the whole long line of the distant ridges lights at once from end to end, and a red-orange glow rises under the smoke and turns it the colour of the inside of a forge
+    lighting: night, the horizon blazing orange
+    style_ref: panels/12-p77.png
+    text:
+      - {type: narration, text: "Eleven days early."}
+  - id: p16
+    frame: inset
+    location: belfry
+    characters: [wren]
+    props: [manor_bell]
+    pose: {wren: 'very still, staring, her face lit orange from one side'}
+    shot: tight close-up of her face, legs and body out of frame
+    action: the girl's face lit orange by the far glow, eyes wide and fixed
+    lighting: orange light from the side, dark around
+  - id: p17
+    frame: tall
+    location: belfry
+    props: [manor_bell]
+    shot: high wide view down from the tower over the near fields and the river valley, the edge of the plain bell hanging at one side of the frame
+    action: the fire is spreading west along the near side of the river, field by field, toward the tower, the way fire runs along a hedge; dark fields between, burning lines of hedges
+    lighting: night, lines of orange fire across the dark land
+    style_ref: panels/12-p77.png
+    text:
+      - {type: narration, text: "Not to Ember Cross. West, along the near side of the river, field by field."}
+      - {type: narration, text: "And the near side of the river was us."}
+  - id: p18
+    location: belfry
+    shot: looking straight up past the edge of the belfry roof into the night sky
+    action: very high up, a vast winged black shape crosses the stars, blotting them out in a long moving shadow, too far up to see more than its outline
+    lighting: starlight, orange glow at the bottom edge of the sky
+    style_ref: false
+    frame: tall
+    focus: [0.65, 0.5]
+  - id: p19
+    frame: full
+    location: belfry
+    characters: [wren]
+    props: [manor_bell]
+    pose: {wren: 'standing under the bell, hauling down on the bell rope with both hands, her whole weight on it'}
+    shot: medium shot, the bell hanging above her with its rope coming straight down out of its mouth into her hands
+    action: the girl stands under the bell and hauls on the rope tied to its clapper with her whole weight; the clapper swings and strikes the rim while the bell itself hangs still on its beam
+    lighting: orange glow and starlight
+    text:
+      - {type: sfx, text: "DONNNG", at: [0.763, 0.253]}
+
+  # ---- The farms come in ----
+  - id: p20
+    frame: bleed
+    scene_break: true
+    location: manor_gate
+    characters:
+    - farm_folk
+    extras: carts and barrows piled with bedding, children asleep on top of the bedding, dogs, a cow on a rope, an old woman on a donkey holding a clock in her arms,
+      lanterns swinging under the carts
+    positions:
+      farm_folk:
+      - 22
+      - 24
+    camera:
+      at: steps_top
+      look_at: gates
+      lens: wide
+      height: high
+    shot: wide high shot down the forecourt toward the open gates
+    action: the farm families stream in through the open gates in the dark with carts, barrows, animals and lanterns, filling the forecourt
+    lighting: night, lanterns, the sky behind the gates glowing orange low down
+    text:
+    - type: narration
+      text: The farms came up in the dark.
+  - id: p21
+    frame: full
+    location: manor_front
+    characters: [lord_edric, steward]
+    pose: {lord_edric: 'standing on the top of the front steps in his shirt sleeves, one hand raised, giving orders in a level voice', steward: 'one step below him with a lamp, listening'}
+    extras: farm folk crowding the forecourt below the steps
+    blocking: Edric at the top of the steps; the steward one step below him with the lamp
+    positions: {lord_edric: [22, 45.5], steward: [23.2, 44.6]}
+    camera: {at: [22, 36], look_at: front_steps, lens: normal, height: low}
+    shot: medium-wide shot up the steps from the forecourt
+    action: the baron stands on his front steps in his shirt and gives orders, flat and even, one at a time
+    lighting: night, the steward's lamp, orange sky
+    text:
+      - {type: narration, text: "My father gave orders the way he did the accounts, in a flat, even voice, one line at a time."}
+      - {type: speech, speaker: lord_edric, text: "The women and children to the cellars. Everybody else to the gate.", to: [0.483, 0.32], at: [0.303, 0.221]}
+  - id: p22
+    frame: wide
+    location: manor_gate
+    characters: [rusk, groom, petch, farm_folk]
+    pose: {rusk: 'standing by the gate with his drawn sword, looking out', groom: holding a pitchfork, petch: holding his boar-spear}
+    extras: a few farm men with pitchforks and flails, one with a rusty halberd
+    blocking: the defenders spread along the inside of the gates; Rusk in the middle with his sword, the groom with a pitchfork and the gamekeeper with the boar-spear either side of him
+    positions: {rusk: [22, 13.6], groom: [18, 13.6], petch: [26, 13.6], farm_folk: [20.5, 14.6]}
+    camera: {at: [22, 22], look_at: gates, lens: wide, height: eye}
+    shot: wide shot along the inside of the gates
+    action: the whole of Ashgrove's fighting strength along the gates - one old knight with a sword, a groom, a gamekeeper with a boar-spear and a few farmers with pitchforks and a rusty halberd
+    lighting: night, lanterns, the orange sky beyond the gates
+    text:
+      - {type: narration, text: "Ashgrove couldn't keep a guard; it couldn't keep a second carriage horse.", at: [0.707, -0.062]}
+  - id: p23
+    frame: inset
+    location: manor_front
+    characters: [lord_edric]
+    props: [edric_sword]
+    pose: {lord_edric: 'buckling an old sword-belt on over his shirt, a little wrong, his face set'}
+    shot: medium close-up, the sword at his hip
+    action: the baron buckles his father's old sword on over his shirt
+    lighting: lamplight
+    text:
+      - {type: narration, text: "And my father, with his father's sword, which I'd only ever seen over the fireplace.", at: [-0.027, 0.024]}
+  - id: p24
+    frame: full
+    location: manor_front
+    characters: [lord_edric, steward]
+    props: [edric_sword]
+    pose: {lord_edric: turning to the steward, steward: bowing his head}
+    positions: {lord_edric: [21.3, 42], steward: [22.7, 42]}
+    camera: {at: [22, 36], look_at: [22, 42], lens: normal, height: eye}
+    shot: medium two-shot at the foot of the steps
+    action: the baron gives the steward the last order
+    lighting: lamplight
+    text:
+      - {type: speech, speaker: lord_edric, text: "Bar the cellar door from inside. Don't open it to anyone you don't know.", at: [0.69, 0.038], to: [0.422, 0.226]}
+      - {type: speech, speaker: steward, text: "Yes, my lord.", at: [0.441, 0.532], to: [0.68, 0.321]}
+      - {type: speech, speaker: lord_edric, text: "Master Rusk will bring my family down.", to: [0.309, 0.646], at: [0.34, 0.749]}
+  - id: p25
+    frame: wide
+    scene_break: true
+    location: great_hall
+    characters: [rusk, lady_isolde, maribel, wren, kitchen_girl]
+    props: [house_lantern]
+    pose: {rusk: walking in front carrying a lamp, lady_isolde: 'walking upright, holding Maribel by the hand'}
+    extras: two more kitchen girls
+    blocking: the little group walks up the hall toward its far end, Rusk in front with the lamp, Isolde and Maribel behind him, Wren and the kitchen girls at the back; the tall windows along the wall behind them
+    positions: {rusk: [5, 15.5], lady_isolde: [4.6, 13.8], maribel: [5.4, 13.6], wren: [4.8, 11.5], kitchen_girl: [5.6, 11]}
+    camera: {at: fire_side, look_at: [9, 13], lens: wide, height: eye}
+    shot: wide side-on shot down the length of the hall
+    action: the old knight leads the women of the house down the dark hall by lamplight toward the kitchen passage, the tall windows behind them glowing faintly orange
+    lighting: one lamp, orange glow at the windows
+    text:
+      - {type: narration, text: "We didn't get there.", at: [0.662, -0.002]}
+    gap: pause
+  - id: p26
+    frame: bleed
+    tilt: -5
+    location: great_hall
+    characters:
+    - ash_drake
+    beat: impact
+    foreground: a spray of glass shards and broken lead flying straight at the lens
+    react:
+    - the tall window frames bursting inward in splinters
+    - glass shards spinning through the air
+    - the lamp flame flattening
+    blur: the flying glass, streaking toward the camera
+    positions:
+      ash_drake:
+      - 9
+      - 16.5
+    camera:
+      at:
+      - 4
+      - 13
+      look_at: windows
+      lens: wide
+      height: low
+    shot: wide shot of the window wall from the middle of the hall
+    action: at the moment of impact the tall windows explode inward all at once, glass, lead and frames, as a grey drake crashes through them into the hall, its body
+      one long diagonal from tail to snout
+    lighting: orange glow pouring in through the broken windows behind it, the drake a dark shape against it
+    text:
+    - type: sfx
+      text: KRSSSHHH
+  - id: p27
+    frame: full
+    location: great_hall
+    characters: [ash_drake, rusk, lady_isolde, maribel, wren]
+    pose: {ash_drake: 'standing up among the broken glass, head low and swinging, mouth glowing at the back'}
+    foreground: the drake's huge scaled shoulder and glowing open jaw filling the right side of the frame
+    blocking: the drake in the foreground, between the group and the far end of the hall; the group small beyond it, frozen; the drake's head alone as big as Maribel
+    positions: {ash_drake: [7, 17.5], rusk: [5, 15], lady_isolde: [4.5, 13.5], maribel: [4.8, 13], wren: [5.2, 12.3]}
+    camera: {at: [8, 20], look_at: [5, 13], lens: normal, height: low}
+    shot: low shot from behind the drake's shoulder toward the group
+    action: the drake stands up among the broken glass between the women and the far end of the hall, heat shimmering off it, its mouth glowing like a banked fire; the people beyond it look small
+    lighting: the drake's mouth glow and the lamp, orange glow from the broken windows
+    text:
+      - {type: narration, text: "It was between us and the kitchen passage, and the cellar steps beyond it."}
+    ratio: 1.2
+    focus: [0.5, 0]
+  - id: p28
+    frame: inset
+    location: great_hall
+    characters: [lady_isolde, maribel]
+    pose: {lady_isolde: 'putting Maribel behind her with one arm and standing quite still, her chin up', maribel: 'behind her mother, white-faced'}
+    shot: medium close-up
+    action: the lady puts her elder daughter behind her and stands absolutely still
+    lighting: lamp and orange glow
+  - id: p30
+    frame: half
+    location: great_hall
+    characters: [rusk]
+    props: [rusk_sword]
+    pose: {rusk: 'drawing his sword, looking sideways at someone without a word'}
+    shot: medium close-up
+    action: the old knight draws his sword and looks sideways at the girl, saying nothing
+    lighting: lamp from below
+    focus: [1.5, 0]
+    zoom: 1.1
+  - id: p31
+    frame: inset
+    location: great_hall
+    characters: [wren]
+    props: [hall_poker]
+    pose: {wren: 'pulling a long iron poker out of the hall fire, its tip glowing'}
+    shot: medium close-up at the fireplace
+    action: the cropped-haired girl in the grey-blue gown pulls the poker out of the fire
+    lighting: firelight
+  - id: p32
+    frame: full
+    location: great_hall
+    characters: [wren, ash_drake]
+    props: [hall_poker]
+    beat: windup
+    pose: {wren: 'coiled low, both hands gripping the poker together near its ring handle like a sword, fists closed round the shaft one above the other, the straight iron shaft drawn back over her right shoulder toward the camera so the red-hot hooked tip comes right up close to the lens; her body one long diagonal from back foot to the poker tip, her skirt swinging back', ash_drake: its head turning toward her}
+    foreground: the red-hot hooked tip of the straight iron poker, large and close to the lens in one corner, in sharp focus, still perfectly straight
+    blocking: Wren in the foreground with her back half to us, the straight poker drawn back over her right shoulder toward us so its glowing tip is nearest the camera; the drake beyond her, its head turning toward her
+    positions: {wren: [2.2, 13], ash_drake: [5, 17]}
+    camera: {at: [1.5, 11], look_at: [5, 17], lens: normal, height: low}
+    shot: low shot from behind her shoulder
+    action: the instant before the strike, the girl draws the hot poker back to the limit as the drake's head swings toward her
+    lighting: the poker's red tip and the drake's glowing mouth, dark around
+  - id: p33
+    frame: wide
+    tilt: 4
+    location: great_hall
+    characters:
+    - rusk
+    - wren
+    - ash_drake
+    props:
+    - rusk_sword
+    - hall_poker
+    beat: impact
+    blocking: the drake in the middle; Wren on its fireplace side cracking the poker across its snout; Rusk on its window side lunging at its eye
+    react:
+    - sparks bursting off the poker across the drake's snout
+    - the drake's head snapping sideways
+    - broken glass skittering across the floor
+    blur: the poker's arc, a smear of red along it
+    positions:
+      ash_drake:
+      - 4.5
+      - 16
+      wren:
+      - 2.3
+      - 15
+      rusk:
+      - 6.8
+      - 16.8
+    camera:
+      at:
+      - 5
+      - 8
+      look_at:
+      - 4.5
+      - 16
+      lens: normal
+      height: high
+    shot: wide action shot from slightly above
+    action: at the moment of impact the girl cracks the hot poker across the drake's snout while the old knight lunges at its eye from the other side; its head snaps
+      sideways toward her
+    lighting: lamp and firelight, the sparks lighting both faces
+  - id: p34
+    frame: full
+    location: great_hall
+    characters:
+    - wren
+    - ash_drake
+    - rusk
+    props:
+    - hall_poker
+    - rusk_sword
+    beat: aftermath
+    pose:
+      wren: backing away fast down the hall holding the poker out at arm's length
+      ash_drake: lunging after her, scattering chairs
+      rusk: running behind the drake with his sword
+    react:
+    - a chair spinning away from the drake's shoulder
+    - the long table shoved askew
+    blocking: Wren nearest the camera backing toward it; the drake coming after her alongside the long table; Rusk behind it
+    positions:
+      wren:
+      - 4.2
+      - 5
+      ash_drake:
+      - 3.8
+      - 9.5
+      rusk:
+      - 5
+      - 13.5
+    camera:
+      at: doors_in
+      look_at:
+      - 4
+      - 12
+      lens: normal
+      height: high
+    shot: high shot looking down the length of the hall
+    action: a split second later the girl is backing away down the hall past the long table with the poker out, the drake surging after her and knocking chairs flying,
+      the old knight running behind it
+    lighting: lamplight dwindling behind them
+  - id: p35
+    frame: wide
+    tilt: 5
+    location: great_hall
+    characters: [ash_drake, rusk]
+    props: [rusk_sword]
+    beat: impact
+    pose: {ash_drake: 'twisting after someone out of frame, its long tail sweeping low across the table', rusk: 'ducking low under the swinging tail, still running, sword in hand'}
+    react: [chairs spinning away across the flagstones, candlesticks and cups flying off the table, the heavy table skidding against the wall]
+    blur: the sweeping tail
+    positions: {ash_drake: [3.8, 8], rusk: [5, 11.5]}
+    camera: {at: window_side, look_at: [2.6, 9], lens: wide, height: eye}
+    shot: wide action shot across the hall
+    action: a split second later the drake's long tail sweeps across the long table as it twists after the girl, chairs and candlesticks flying, and the old knight ducks under it and keeps running
+    lighting: the lamp left on the floor behind, firelight
+    ratio: 1
+    focus: [0, 0.5]
+  - id: p36
+    frame: full
+    location: great_hall
+    characters: [maribel, lady_isolde, kitchen_girl]
+    pose: {maribel: 'at the passage doorway reaching back, shouting', lady_isolde: 'behind her, steering the kitchen girls through the doorway'}
+    blocking: Maribel in the passage doorway reaching back into the hall; Isolde behind her ushering the girls out through the door
+    positions: {maribel: [0.9, 21.5], lady_isolde: [1.3, 20.7], kitchen_girl: [0.6, 22.2]}
+    camera: {at: [4, 17], look_at: passage_door, lens: normal, height: eye}
+    shot: medium shot of the passage doorway across the hall
+    action: the elder sister turns in the doorway and shouts after her sister while their mother hurries the kitchen girls through
+    lighting: lamp left on the floor
+    text:
+      - {type: shout, speaker: maribel, text: "Wren. You better Come back.", at: [0.722, 0.035], to: [0.641, 0.178]}
+  - id: p37
+    frame: bleed
+    tilt: -4
+    scene_break: true
+    location: manor_front
+    characters:
+    - ash_drake
+    - wren
+    props:
+    - hall_poker
+    pose:
+      ash_drake: bursting out of the front doorway, the door frame splintering round it
+      wren: leaping backwards down the steps toward the camera
+    beat: impact
+    foreground: Wren's back and the poker close to the lens as she leaps down the steps toward us
+    react:
+    - the oak door frame splintering outward in big pieces
+    - horses rearing
+    - a cart lamp swinging
+    positions:
+      wren:
+      - 22
+      - 41.5
+      ash_drake:
+      - 22
+      - 45.6
+    camera:
+      at:
+      - 22
+      - 37.5
+      look_at: front_door
+      lens: wide
+      height: low
+    shot: worm's-eye view from the forecourt cobbles up the steps
+    action: the drake bursts out of the front door after the girl, taking the frame with it, towering over the steps; she leaps back down toward us
+    lighting: lanterns and orange sky behind the house
+  - id: p38
+    frame: wide
+    location: manor_front
+    characters:
+    - ash_drake
+    - wren
+    - farm_folk
+    props:
+    - hall_poker
+    - farm_cart
+    extras: farm horses rearing in their traces among the carts, a loose brown cow bolting across the cobbles
+    react:
+    - horses rearing and plunging in their traces
+    - a cart lamp swinging wildly
+    - people scattering away from the steps
+    positions:
+      ash_drake:
+      - 22
+      - 42.2
+      wren:
+      - 22
+      - 39.6
+      farm_folk:
+      - 27
+      - 30
+    camera:
+      at:
+      - 31
+      - 24
+      look_at:
+      - 22
+      - 38
+      lens: wide
+      height: high
+    shot: high wide shot across the crowded forecourt
+    action: 'the drake comes down the steps into the lamplight and the crowded forecourt goes mad: farm horses rear in their traces, a cow gets loose and bolts across
+      the cobbles, people scatter away from the steps; the girl with the poker small in front of it'
+    lighting: cart lanterns, orange sky behind the house
+  - id: p39
+    frame: inset
+    location: manor_front
+    characters: [ash_drake]
+    pose: {ash_drake: 'its mouth opening, the glow at the back of the throat brightening'}
+    shot: tight close-up of the drake's opening mouth, nothing else
+    action: the drake's jaws open and the glow in its throat brightens
+    lighting: red-orange from inside its mouth
+  - id: p40
+    frame: full
+    location: manor_front
+    characters: [wren, ash_drake]
+    props: [hall_poker]
+    beat: impact
+    pose: {wren: 'braced low in a lunge, ramming the straight poker into the drake''s open mouth with both hands on the shaft near the ring handle', ash_drake: 'low to the ground on all four bowed legs like a huge lizard, its head thrust forward at the height of her chest, jaws biting down on the poker'}
+    foreground: the drake's glowing open mouth biting down on the iron
+    react: [sparks bursting from the drake's mouth, its claws scraping the cobbles]
+    positions: {wren: [21.5, 38.6], ash_drake: [22.6, 40.6]}
+    camera: {at: [17, 38], look_at: [22, 39.5], lens: normal, height: low}
+    shot: low action shot from the side, close
+    action: the girl rams the poker into the drake's open mouth and it bites down on the iron
+    lighting: the drake's mouth glowing
+  - id: p41
+    frame: inset
+    location: manor_front
+    characters: [rusk]
+    props: [rusk_sword]
+    beat: windup
+    pose: {rusk: 'coiled low on the drake''s blind side, his sword drawn back to the limit in both hands, eyes on one spot behind its shoulder'}
+    shot: medium close-up
+    action: the instant before, the old knight coils on the drake's blind side, sword drawn back, looking at one spot
+    lighting: lantern light on his face
+  - id: p42
+    frame: full
+    location: manor_front
+    characters:
+    - rusk
+    - ash_drake
+    props:
+    - rusk_sword
+    beat: impact
+    pose:
+      rusk: driving his sword in behind the drake's shoulder and leaning his whole weight on it, his coat-tails and grey hair swinging forward
+      ash_drake: rearing, its whole body arching away from the blade
+    react:
+    - the drake's scales splitting round the blade
+    - the cobbles cracking under its claws
+    - sparks of hot blood spattering
+    blocking: Rusk on the drake's blind side, the sword going in behind the shoulder
+    positions:
+      rusk:
+      - 24.8
+      - 39.8
+      ash_drake:
+      - 22.8
+      - 40.6
+    camera:
+      at:
+      - 28
+      - 37
+      look_at:
+      - 23.5
+      - 40.5
+      lens: normal
+      height: low
+    shot: low shot from the drake's flank, Rusk above
+    action: at the moment of impact the old knight drives his sword in behind the drake's shoulder up to the guard and leans on it as it rears
+    lighting: lanterns, orange sky
+  - id: p43
+    frame: wide
+    location: manor_front
+    characters: [ash_drake, rusk, wren]
+    props: [rusk_sword, hall_poker]
+    beat: aftermath
+    pose: {ash_drake: 'thrashing, rolled half onto its side on the cobbles with its pale belly toward us, the sword buried behind its shoulder and an iron poker jammed in its jaws; exactly four legs, each joined to the body where a lizard''s are: the two forelegs at the shoulders just behind the head, the two hind legs at the hips just in front of the tail, all four clawing wildly at the air and the cobbles; its long tail lashing', rusk: 'hanging on to the buried sword hilt with both hands, braced, his coat flying', wren: 'braced low, both hands on the poker jammed in its jaws'}
+    react: [the lashing tail cracking the corner off the stone mounting block, cobbles breaking under its claws, 'a dropped lantern rolling, flame streaming']
+    positions: {ash_drake: [22.6, 40.3], rusk: [24.6, 39.6], wren: [21.4, 38.6]}
+    camera: {at: [16, 34], look_at: [22.5, 40], lens: wide, height: eye}
+    shot: wide shot from across the forecourt
+    action: the drake thrashes on the cobbles at the foot of the steps for a long time, its tail lashing, while the old knight hangs on to the buried sword and the girl holds the poker jammed in its jaws
+    lighting: lanterns, orange sky
+  - id: p44
+    frame: wide
+    gap: pause
+    location: manor_front
+    characters: [rusk, wren, ash_drake]
+    props: [rusk_sword, hall_poker]
+    pose: {rusk: 'standing bent over with his hands on his knees, breathing hard, his sword in one hand', wren: 'standing beside him breathing hard, the poker hanging from her hand', ash_drake: 'lying dead on the cobbles, motionless'}
+    blocking: the dead drake lying across the cobbles behind them at the foot of the steps; Rusk bent over, Wren beside him
+    positions: {ash_drake: [23, 40.5], rusk: [24.6, 37], wren: [22.6, 37]}
+    camera: {at: [23.5, 33], look_at: [23.5, 40.5], lens: normal, height: eye}
+    shot: wide shot
+    beat: aftermath
+    action: the drake lies dead on the cobbles; the old knight stands bent with his hands on his knees and the girl stands beside him, both breathing hard
+    lighting: lanterns, orange sky
+    text:
+      - {type: narration, text: "It was the first time in eight years we'd ever fought anything side by side. It had been very easy.", at: [0.537, 0.013]}
+    focus: [0.5, 0]
+    ratio: 0.6
+    tilt: 0
+  - id: p47
+    frame: wide
+    scene_break: true
+    location: manor_gate
+    characters:
+    - farm_folk
+    - groom
+    - petch
+    props:
+    - farm_cart
+    extras: farm men with pitchforks standing along the carts
+    blocking: the gates shut at the far end with two carts dragged across behind them; men lined along the carts, looking out
+    positions:
+      groom:
+      - 20
+      - 13.8
+      petch:
+      - 24
+      - 13.8
+      farm_folk:
+      - 22
+      - 14
+    camera:
+      at: steps_top
+      look_at: gates
+      lens: wide
+      height: high
+    shot: wide shot down the forecourt to the gates
+    action: the gates are shut with two farm carts dragged across behind them and the men standing along the carts with pitchforks, looking out at fields burning orange
+      beyond the wall
+    lighting: night, the sky beyond the wall orange
+  - id: p48
+    frame: full
+    location: manor_gate
+    characters: [north_rider]
+    extras: the shut gates in the foreground, men's heads along the carts
+    blocking: the rider outside the gates, beyond the gateposts, his horse wheeling
+    positions: {north_rider: [22, 8]}
+    camera: {at: behind_gates, look_at: drive, lens: normal, height: eye}
+    shot: medium-wide shot through the gap above the gates
+    action: a rider pulls up outside the gates on a horse white with sweat, a small child in front of him, and shouts over the gates
+    lighting: night, orange glow
+    text:
+      - {type: shout, speaker: north_rider, text: "Don't go north! There's drakes on the Millbeck road!", at: [0.699, 0.006], to: [0.482, 0.213]}
+      - {type: shout, speaker: north_rider, text: "There's sellswords holding the bridge so the carts can get over, but they won't hold it long!", at: [0.654, 0.923], to: [0.469, 0.248]}
+    ratio: 0.8
+    focus: [0.5, 0]
+  - id: p49
+    location: manor_gate
+    characters: [wren]
+    pose: {wren: 'very still, staring at the gate'}
+    shot: tight close-up of her face, body out of frame
+    action: the girl goes very still
+    lighting: orange light on one side
+    text:
+      - {type: narration, text: "I knew which sellswords. I knew which bridge. I'd held it, the first time.", at: [0.268, 0.833]}
+      - {type: narration, text: "Just before first light the big one had come up out of the river and taken him off it, and I'd been too far away.", at: [0.7, 1]}
+  - id: p50
+    frame: inset
+    location: manor_gate
+    characters: [lord_edric, farm_folk]
+    props: [edric_sword, farm_cart]
+    pose: {lord_edric: at the gate turning and shouting back up the forecourt}
+    positions: {lord_edric: [22, 15.6], farm_folk: [22, 13.8]}
+    camera: {at: [22, 20], look_at: [22, 13], lens: normal, height: eye}
+    shot: medium shot
+    action: the baron at the gate shouts for the old knight
+    lighting: orange glow
+    text:
+      - {type: shout, speaker: lord_edric, text: "Master Rusk!", at: [0.733, 0.652], to: [0.505, 0.196]}
+    focus: [0.5, 0]
+    extras: farm men with pitchforks lined along the two carts behind him
+    blocking: Edric in front, a few strides inside the gate, turned back toward us shouting; behind him the two farm carts dragged across inside the shut gates and the farm men with pitchforks lined along them, looking out; the orange sky beyond the wall
+  - id: p51
+    frame: inset
+    location: manor_gate
+    characters: [rusk]
+    props: [rusk_sword]
+    pose: {rusk: 'looking down the forecourt at the gate, weighing it'}
+    shot: medium close-up
+    action: the old knight looks at the gate, the carts and the farmers, and the baron with his sword buckled on wrong
+    lighting: orange glow
+    focus: [0.5, 0]
+  - id: p52
+    frame: full
+    location: manor_gate
+    characters: [rusk, wren]
+    props: [rusk_sword, hall_poker]
+    pose: {rusk: 'turning to her, quiet and plain', wren: 'looking up at him, the poker in her hand'}
+    positions: {rusk: [24.6, 37.5], wren: [23.3, 36.6]}
+    camera: {at: [30, 33], look_at: [24, 37], lens: normal, height: eye}
+    shot: medium two-shot
+    action: the old knight turns to the girl and tells her plainly
+    lighting: orange glow and lantern
+    text:
+      - {type: speech, speaker: rusk, text: "Go down to your mother. Go on. I'll hold the gate.", to: [0.516, 0.126], at: [0.257, 0.01]}
+  - id: p53
+    frame: inset
+    location: manor_gate
+    characters: [wren]
+    pose: {wren: 'looking straight at him, her face giving nothing away'}
+    shot: close-up
+    action: the girl answers, her face perfectly still
+    lighting: orange glow
+    text:
+      - {type: speech, speaker: wren, text: "I will."}
+      - {type: narration, text: "That was the only lie I ever told him.", at: [1.093, 0.513]}
+  - id: p54
+    frame: tall
+    gap: pause
+    location: manor_front
+    characters:
+    - rusk
+    - ash_drake
+    props:
+    - rusk_sword
+    pose:
+      rusk: standing upright, the hilt of his sword raised to his lips and the flat of the blade touched to his brow in the old knight's salute
+      ash_drake: lying dead behind him, motionless
+    blocking: Rusk in the middle of the forecourt facing the camera; the dead drake on the cobbles behind him; the orange sky of the fire in the east above the stable
+      roofs
+    positions:
+      rusk:
+      - 20.5
+      - 36
+      ash_drake:
+      - 24
+      - 38.6
+    camera:
+      at:
+      - 14
+      - 36
+      look_at:
+      - 26
+      - 37.5
+      lens: normal
+      height: low
+    shot: low full-figure shot
+    action: in the middle of the forecourt, with the dead drake behind him and the fire in the east, the old knight gives the old salute, hilt to his lips, blade to
+      his brow
+    lighting: orange sky behind him, lantern light on his face
+    text:
+      - {type: narration, text: "He didn't look at me to see if it was true. He knew it wasn't."}
+  - id: p55
+    frame: inset
+    location: manor_front
+    characters: [wren]
+    props: [hall_poker]
+    pose: {wren: 'lifting the iron poker toward her lips, stopping halfway'}
+    shot: medium close-up
+    action: the girl lifts the poker as far as her lips and stops, not finishing the salute
+    lighting: orange glow
+    text:
+      - {type: narration, text: "I got it as far as my lips. I didn't finish it. I'd always meant to, one day, properly.", at: [-0.109, -0.001]}
+  - id: p56
+    frame: full
+    location: manor_gate
+    characters: [rusk, farm_folk]
+    props: [rusk_sword, farm_cart]
+    facing: {rusk: back}
+    pose: {rusk: 'walking away down the forecourt toward the gate, his sword in his hand'}
+    positions: {rusk: [22.5, 30], farm_folk: [22, 13.8]}
+    camera: {at: [23, 36], look_at: gates, lens: normal, height: eye}
+    shot: medium-wide shot from behind
+    action: the old knight walks away down the forecourt to the gate with his sword
+    lighting: orange sky ahead of him
+    extras: farm men with pitchforks lined along the two carts at the bottom of the forecourt
+    blocking: the old knight in the foreground walking away from us; ahead of him at the bottom of the forecourt the two farm carts dragged across inside the shut gates and the farm men with pitchforks lined along them, looking out; the orange sky beyond the wall
+  - id: p57
+    frame: full
+    location: manor_gate
+    characters: [wren]
+    pose: {wren: 'standing in the forecourt watching him go, the poker hanging at her side'}
+    positions: {wren: [23, 35]}
+    camera: {at: [22, 22], look_at: [23, 36], lens: normal, height: eye}
+    shot: medium shot
+    action: the girl stands and watches him go, counting
+    lighting: orange glow
+    text:
+      - {type: narration, text: "He was Cored, and old, and he was going to stand behind a farm cart all night,", at: [0.289, 0.029]}
+      - {type: narration, text: "with nobody beside him who could do anything at all."}
+      - {type: narration, text: "I counted it, and I looked at the number, and I went anyway.", at: [0.691, 0.569]}
+  - id: p58
+    frame: inset
+    location: manor_gate
+    characters: [rusk, farm_folk]
+    pose: {rusk: 'at the carts, glancing back over his shoulder up the forecourt'}
+    positions: {rusk: [22, 15], farm_folk: [20.5, 13.8]}
+    camera: {at: [23, 36], look_at: gates, lens: tele, height: eye}
+    shot: medium shot from up the forecourt
+    action: at the gate the old knight looks round once, back up the forecourt
+    lighting: orange glow
+    focus: [0.5, 0]
+    ratio: 1.6
+    zoom: 1.35
+    props: [farm_cart]
+    extras: farm men with pitchforks along the carts beside him
+    blocking: the old knight standing at the carts dragged across inside the shut gates, the farm men with pitchforks along the carts beside him, the gates and the orange sky behind
+  - id: p59
+    frame: inset
+    location: manor_front
+    characters: [wren]
+    facing: {wren: back}
+    pose: {wren: going in at the broken front door}
+    positions: {wren: [22, 44.2]}
+    camera: {at: [22, 38], look_at: front_door, lens: normal, height: eye}
+    shot: medium shot from behind
+    action: the girl goes in at the splintered front door
+    lighting: lamplight inside
+    text:
+      - {type: narration, text: "I went in. I went straight through the house and out the other side.", at: [0.402, 1.036]}
+    zoom: 1.6
+    ratio: 1.6
+    focus: [0.5, 0.4]
+  - id: p60
+    frame: full
+    scene_break: true
+    location: tack_room
+    characters: [wren]
+    props: [arming_sword]
+    pose: {wren: pushing a rolled-up grey-blue dress down into a saddlebag}
+    shot: medium shot in the dark tack room
+    action: in the dark tack room the girl, now in breeches and cap, rolls her dress tight and stuffs it into a saddlebag; her short sword lies by her in its sacking
+    lighting: orange glow through the small dusty window
+    text:
+      - {type: narration, text: "The cap and breeches were in the tack room, behind the saddles, where they'd been since I was nine.", at: [0.344, -0.012]}
+  - id: p61
+    frame: wide
+    location: ashgrove_stables
+    characters: [wren, bay_mare]
+    pose: {wren: 'riding the bay out of the stables at a gallop, low in the saddle'}
+    shot: wide shot
+    action: the girl in the cap gallops the bay mare out of the stable yard the back way
+    lighting: orange sky
+    text:
+      - {type: narration, text: "Nobody saw me go. Everybody was looking east.", at: [0.686, 0.97]}
+  - id: p62
+    frame: bleed
+    scene_break: true
+    location: country_road
+    characters: [wren, bay_mare]
+    pose: {wren: galloping up the grass verge}
+    extras: carts with lamps swinging under them, people on foot with bundles, a man pushing a barrow with an old woman in it, all coming the other way toward the camera
+    blocking: the stream of carts and people fills the road coming toward the camera; Wren gallops the other way up the verge on the right
+    shot: wide shot along the road at night
+    action: a stream of carts and people with bundles come south along the road out of the orange glow, faces lit on one side; the girl in the cap gallops north past them up the verge
+    lighting: night, orange glow ahead, lamps
+    text:
+      - {type: narration, text: "It's an hour to Millbeck at a walk. I didn't walk.", at: [0.254, 0.009]}
+  - id: p63
+    frame: inset
+    location: country_road
+    characters: [bay_mare]
+    shot: close insert on the mare's mane and a girl's sleeve on the reins
+    action: grey ash settling softly on the mare's black mane and on a dark sleeve, not melting
+    lighting: orange glow
+    text:
+      - {type: narration, text: "The ash had started. It came down very soft, like the first snow, and didn't melt.", at: [1.017, 0.918]}
+  - id: p64
+    frame: wide
+    location: manor_gate
+    characters: [rusk, ash_drake, farm_folk]
+    props: [rusk_sword, farm_cart]
+    beat: impact
+    pose: {rusk: up on a farm cart driving his sword down into a drake's head as it claws over the cart, ash_drake: clawing up over the cart}
+    react: [the cart's planks splintering under its claws, a pitchfork snapping, sparks off the sword]
+    blocking: the barricade of carts across the gateway; a drake clawing up over it from outside; Rusk up on a cart above it striking down; farmers with pitchforks either side
+    positions: {rusk: [22, 13.6], ash_drake: [22.6, 12.4], farm_folk: [19, 14.6]}
+    camera: {at: [16, 15.5], look_at: [24, 13.2], lens: wide, height: low}
+    shot: low wide shot along the barricade
+    action: back at Ashgrove, in the night, a drake claws up over the carts in the gateway and the old knight, up on a cart, drives his sword down into its head while the farmers stab with pitchforks
+    lighting: night, orange sky, lanterns
+    focus: [0.5, 0]
+  - id: p65
+    frame: inset
+    location: manor_gate
+    characters:
+    - rusk
+    - farm_folk
+    props:
+    - rusk_sword
+    - farm_cart
+    beat: aftermath
+    pose:
+      rusk: leaning on the cart, breathing hard, sword hanging, waving the farmers back to their places
+    extras: farmers dragging a cart back into the gap
+    positions:
+      rusk:
+      - 22
+      - 14.2
+    camera:
+      at:
+      - 20
+      - 18
+      look_at:
+      - 22
+      - 13.6
+      lens: normal
+      height: eye
+    shot: medium shot
+    action: the old knight leans on the cart, breathing hard, while the farmers drag the barricade back into place
+    lighting: night, lanterns
+  - id: p66
+    frame: full
+    location: country_road
+    characters: [wren, bay_mare]
+    pose: {wren: 'riding hard, her face set and thinking'}
+    shot: medium shot riding alongside
+    action: the girl rides hard through falling ash, her face set, counting
+    lighting: orange glow, ash
+    text:
+      - {type: narration, text: "I was Tempered. I was fifteen, and small for it. I could kill it. I couldn't kill it fast enough.", wrap: 0.76, at: [0.317, 0.021]}
+  - id: p67
+    frame: full
+    location: country_road
+    characters: [wren, bay_mare]
+    beat: windup
+    pose: {wren: 'hunched low over the saddle, teeth clenched, forcing something inside her, blood at her mouth; her eyes burning ember-orange; ember lines glowing under the skin of her neck, up her jaw and across her cheek to her temple'}
+    fx: [{power: wren, from: her chest, to: 'her arms and hands, and up her neck onto her face', flow: gather, shape: 'ragged ember lines tearing open under the skin along her arms and up her neck, jaw and cheek: a white-hot core, orange-red flame around it, black smoke curling off the edges; small flames licking off her forearms and the edges of her face, sparks streaming back off her'}]
+    react: [the falling ash blown away from her in a ring, the mare's mane streaming back]
+    blur: the dark hedges, streaking past
+    shot: medium close-up riding alongside, her face sharp
+    action: riding flat out, the girl forces the next stage; ember light tears along her arms and blood comes to her mouth; the ash round her blows away in a ring
+    lighting: lit from below by the ember light along her arms and face, her eyes glowing, everything else dark
+    text:
+      - {type: narration, text: "So I did the thing I'd promised myself I'd never do again, in either life. I pushed.", at: [0.647, 0.025], wrap: 0.53}
+  - id: p68
+    frame: inset
+    location: country_road
+    characters: [wren]
+    fx: [{power: wren, from: her hands, to: the air, flow: strike, shape: 'ragged red-orange flames licking up off her fingers and knuckles, white-hot at the fingertips, a white-hot core, orange-red flame around it, black smoke curling off the edges; ember lines glowing under the skin of her hands and wrists'}]
+    shot: close-up of her hands on the reins, nothing else
+    action: a low red flicker of light comes off the edges of her fingers, and the ash that lands on them goes up in sparks
+    lighting: ember light from her hands
+    text:
+      - {type: narration, text: "Not under the skin, the way it had been since I was eight. Out."}
+    react: [the ash that lands on her hands flashing into sparks, heat shimmer above her knuckles]
+  - id: p69
+    frame: wide
+    location: country_road
+    characters: [wren, bay_mare]
+    pose: {wren: 'turning her head to spit blood, still riding hard'}
+    shot: wide side-on shot
+    action: the girl spits blood into the dark and rides on through the falling ash
+    lighting: her own ember glow lights her and the mare; orange glow on the horizon, ash falling
+    focus: [0.5, 0]
+    ratio: 0.8
+    text:
+      - {type: sfx, text: "Ptuh", at: [0.727, 0.101], size: 0.87}
+    fx: [{power: wren, from: her whole body, to: the air around her, flow: hold, shape: 'a ragged ember aura flickering at the edges of her body and arms like heat off a forge: a white-hot core, orange-red flame around it, black smoke curling off the edges; ember lines bright along her arms; a long trail of sparks and red light streaming out behind her'}]
+    react: [the falling ash flaring into sparks as it nears her, her red glow lighting the mare's neck and flank]
+
+  # ---- The Millbeck bridge ----
+  - id: p70
+    frame: bleed
+    scene_break: true
+    location: millbeck_bridge
+    characters:
+    - iron_company
+    props:
+    - farm_cart
+    extras: a line of carts crossing the bridge one at a time, a barricade of two overturned wagons at the near end with sellswords behind it, the shapes of drakes
+      moving in the smoke beyond, a wagon burning
+    positions:
+      iron_company:
+      - 34
+      - 17.5
+    camera:
+      at: bank_top
+      look_at: bridge
+      lens: wide
+      height: high
+    shot: wide high shot down the bank onto the bridge
+    action: in the last hour of dark, carts cross the old three-arched bridge one at a time while a ring of sellswords behind two overturned wagons at the near end
+      hold off drakes in the smoke
+    lighting: night, a burning wagon, orange sky, falling ash
+    text:
+    - type: narration
+      text: The Millbeck bridge is old stone, three arches over the Corran, wide enough for one cart at a time.
+  - id: p71
+    frame: wide
+    location: millbeck_bridge
+    characters:
+    - ash_drake
+    - iron_company
+    beat: windup
+    pose:
+      ash_drake: coming out of the smoke low and fast at the overturned wagons
+    foreground: the backs, raised spears and cocked crossbows of sellswords behind the wagons, close to the lens
+    positions:
+      ash_drake:
+      - 45
+      - 15
+      iron_company:
+      - 34
+      - 16.6
+    camera:
+      at: inside_barricade
+      look_at:
+      - 46
+      - 15
+      lens: normal
+      height: eye
+    shot: over-the-shoulder shot from behind the barricade
+    action: a grey drake comes out of the smoke along the bank, low and fast, straight at the overturned wagons, and the sellswords behind them brace
+    lighting: the burning wagon, smoke, falling ash
+  - id: p72
+    frame: wide
+    tilt: -5
+    location: millbeck_bridge
+    characters: [ash_drake, iron_company]
+    beat: impact
+    react: [wagon planks splintering, crossbow bolts sparking off its scales, sparks bursting up from the burning wagon]
+    blur: the spear thrusts
+    positions: {ash_drake: [40, 16.6], iron_company: [36, 18.6]}
+    camera: {at: [46, 21], look_at: [37, 17], lens: wide, height: low}
+    shot: low wide shot from out in the smoke, looking back at the barricade
+    action: at the moment of impact the drake slams into the wagons and the sellswords meet it over the top with spears, axes and crossbow bolts and drive it back into the smoke
+    lighting: the burning wagon, smoke, falling ash
+    focus: [0.5, 0]
+  - id: p73
+    frame: inset
+    location: millbeck_bridge
+    characters: [dagny]
+    props: [dagny_axe]
+    facing: {dagny: back}
+    pose: {dagny: 'swinging her axe at something in the smoke, her two long red braids flying'}
+    positions:
+      dagny: [36, 17.2]
+    camera: {at: inside_barricade, look_at: smoke_east, lens: normal, height: eye}
+    shot: medium shot from behind, half lost in smoke
+    action: in the light of the burning wagon a very tall woman with an axe, two copper-red braids swinging down her back
+    lighting: firelight, smoke
+    text:
+      - {type: narration, text: "I looked away. I had to."}
+  - id: p74
+    frame: tall
+    location: millbeck_bridge
+    characters:
+    - wren
+    props:
+    - arming_sword
+    pose:
+      wren: coming down the steep bank at a run, half sliding, her sword in its sacking in one hand
+    positions:
+      wren:
+      - 24
+      - 10.5
+    camera:
+      at:
+      - 25
+      - 15
+      look_at:
+      - 23
+      - 8
+      lens: normal
+      height: low
+    shot: low shot up the bank
+    action: the girl in the cap comes down the steep grassy bank at a run in the dark, half sliding, past the line of carts waiting on the road; nobody looks round
+    lighting: night, the burning wagon below, falling ash
+  - id: p75
+    frame: full
+    location: millbeck_bridge
+    characters: [gage, wren]
+    props: [gage_pipe]
+    pose: {gage: 'at the river-side end of the barricade with his back to the river, shouting at a stuck cart, a cold pipe clamped in his teeth', wren: 'crouched on the low parapet just behind him, unseen'}
+    blocking: Gage with his back to the low east parapet and the river beyond it; Wren crouched on the parapet just behind him; the stuck cart beside them on the roadway
+    positions: {gage: [32, 22.4], wren: [32.6, 23.4]}
+    camera: {at: west_parapet, look_at: [33, 22.5], lens: normal, height: eye}
+    shot: medium-wide shot along the near end of the bridge
+    action: a grizzled sellsword captain stands with his back to the river shouting at a cart with a stuck wheel; a small figure in a cap crouches on the parapet behind him
+    lighting: firelight, smoke, ash
+    text:
+      - {type: narration, text: "He had his back to the river. He'd had his back to the river the first time too.", at: [0.279, 0.027]}
+  - id: p76
+    frame: wide
+    location: manor_gate
+    characters:
+    - rusk
+    - lord_edric
+    - farm_folk
+    props:
+    - rusk_sword
+    - edric_sword
+    - farm_cart
+    pose:
+      rusk: standing in the gap between the carts in his long green coat, sword point down, watching the drive
+      lord_edric: beside him, filthy, his father's sword in his hand
+    extras: exhausted farmers slumped along the carts
+    blocking: Rusk in the middle of the gap between the carts; Edric beside him; the dark drive beyond the gates
+    positions:
+      rusk:
+      - 22
+      - 13.4
+      lord_edric:
+      - 20.8
+      - 13.8
+      farm_folk:
+      - 18
+      - 14.4
+    camera:
+      at:
+      - 22
+      - 19
+      look_at: gates
+      lens: wide
+      height: eye
+    shot: wide shot from behind the barricade
+    action: in the last hour of dark at Ashgrove the old knight stands in the gap in his long green coat, the baron beside him, the farmers slumped exhausted along
+      the carts
+    lighting: grey-black night, the orange glow dying
+  - id: p77
+    frame: inset
+    location: manor_gate
+    characters: [rusk]
+    props: [rusk_sword, champion_sunburst]
+    pose: {rusk: 'his three-fingered hand tightening on the sword grip'}
+    shot: tight close-up of his hand on the grip and the gold sunburst on his coat
+    action: the old knight's three-fingered hand tightens on his sword; the little gold sunburst glints on his coat
+    lighting: faint glow
+  - id: p78
+    frame: inset
+    location: millbeck_bridge
+    shot: close-up of the dark water under the near arch
+    action: under the near arch the dark river bulges upward in a slow smooth hump
+    lighting: firelight on black water
+  - id: p79
+    frame: wide
+    location: millbeck_bridge
+    characters: [wren]
+    props: [arming_sword]
+    pose: {wren: 'eyes fixed on the water and burning ember-orange, her hand tightening on the sword grip'}
+    shot: tight close-up of her eyes under the cap brim
+    action: the girl's eyes on the water, already moving
+    lighting: firelight, and the ember glow of her eyes lighting the underside of the cap brim
+    fx: [{power: wren, from: the air and the falling ash around her, to: her eyes and her sword hand, flow: gather, shape: 'sparks and ash drawn inward toward her face; her eyes lit ember from inside, a white-hot core, orange-red flame around it, black smoke curling off the edges; ember lines glowing under the skin up her neck to her cheek; heat shimmer round her'}]
+  - id: p80
+    frame: tall
+    gap: pause
+    location: millbeck_bridge
+    characters:
+    - old_drake
+    - gage
+    beat: windup
+    pose:
+      old_drake: rearing up out of the river under the near arch, water streaming off it, jaws open over the parapet
+      gage: small at the top of the frame with his back to it, not yet turning
+    foreground: sheets of river water streaming off the drake's scales close to the lens
+    react:
+    - the river bursting upward in sheets
+    - spray hanging in the air
+    blocking: the drake rears from the bottom of the frame up past the parapet; Gage tiny at the top with his back to the river; its head alone as big as a cart
+    positions:
+      old_drake:
+      - 33.6
+      - 24.4
+      gage:
+      - 32
+      - 22.4
+    camera:
+      at: water_east
+      look_at:
+      - 32.5
+      - 24
+      lens: normal
+      height: low
+    shot: worm's-eye from the water's edge up past the near arch
+    action: the river under the near arch erupts and an enormous old drake rises out of it, streaming, jaws already open over the man with his back to the parapet
+    lighting: firelight on the water, its throat glowing
+    text:
+    - type: sfx
+      text: WHOOSH
+  - id: p81
+    frame: wide
+    location: manor_gate
+    characters: [old_drake]
+    beat: windup
+    pose: {old_drake: 'charging up the gravel drive out of the smoke, head low, gravel spraying'}
+    react: [gravel and ash spraying up behind it, the hedges either side flattening]
+    positions: {old_drake: [22, 5]}
+    camera: {at: [22, 14], look_at: [22, 2], lens: normal, height: high}
+    shot: high shot over the gates down the drive
+    action: out of the smoke an enormous old drake comes charging up the drive straight at the gates, head low
+    lighting: grey-black, its throat glowing
+    focus: [0.5, 0]
+    ratio: 0.9
+  - id: p82
+    frame: bleed
+    tilt: -6
+    location: millbeck_bridge
+    characters:
+    - wren
+    - old_drake
+    props:
+    - arming_sword
+    beat: impact
+    pose:
+      wren: leaping from the parapet at full stretch in a downward swing, her body one long diagonal from trailing foot to blade, her coat streaming back
+      old_drake: its head coming over the parapet
+    fx:
+    - power: wren
+      from: her hands
+      to: the blade and on past its tip
+      flow: strike
+      shape: 'a long jagged arc of light thrown on past the end of the blade like a spark off a wheel: a white-hot core, ember-orange flame round it, sparks streaming
+        off along the arc'
+    foreground: the arc of light sweeping across the lens
+    react:
+    - the drake's neck severed in a burst of sparks and ash
+    - spray from the river hanging in the air
+    blur: the burning wagon and the smoke behind, streaking along the swing
+    positions:
+      wren:
+      - 32.2
+      - 23
+      old_drake:
+      - 33.8
+      - 24
+    camera:
+      at:
+      - 26
+      - 20
+      look_at:
+      - 33
+      - 23.5
+      lens: wide
+      height: eye
+    shot: wide action shot, the girl small against the drake
+    action: at the moment of impact the girl swings and a long red arc of light goes on past the end of her short sword and through the drake's neck as it comes over
+      the parapet
+    lighting: the arc is the only light, lighting her from below and the drake's throat
+  - id: p83
+    frame: wide
+    tilt: 4
+    location: millbeck_bridge
+    characters: [gage, old_drake]
+    beat: aftermath
+    pose: {gage: 'knocked flat on his back on the cobbles, his steel cap flying off', old_drake: 'its headless body still down in the river beside the bridge, only its huge shoulder and one foreleg slamming over the east parapet; the rest of it below in the water, already sliding back'}
+    react: [the steel cap spinning away, embers sparking along the cut, stones knocked out of the parapet]
+    positions: {gage: [31.5, 21.6], old_drake: [33.2, 23.2]}
+    camera: {at: west_parapet, look_at: [32.5, 22.5], lens: wide, height: eye}
+    shot: wide shot across the roadway
+    action: a split second after, the severed head goes spinning away over the roadway as the headless body's shoulder crashes over the parapet from the river and knocks the captain flat on his back on the cobbles
+    lighting: firelight, sparks
+    mirror: true
+    ratio: 0.7
+    blocking: 'across the roadway, the captain thrown flat on his back on the cobbles by the parapet; the drake is NOT on the bridge: it is in the river beside it, only its shoulder and one foreleg crashing over the parapet stones, the rest of its body down in the water'
+  - id: p84
+    frame: bleed
+    tilt: 6
+    location: manor_gate
+    characters:
+    - old_drake
+    - farm_folk
+    props:
+    - farm_cart
+    beat: impact
+    react:
+    - the left gatepost cracking through and leaning
+    - the plank gates bursting into pieces
+    - the carts thrown over
+    - farmers flung aside
+    foreground: splinters of the gates flying at the lens
+    positions:
+      old_drake:
+      - 22
+      - 12.4
+      farm_folk:
+      - 22
+      - 14.6
+    camera:
+      at:
+      - 22
+      - 24
+      look_at: gates
+      lens: wide
+      height: eye
+    shot: wide shot from inside the forecourt
+    action: at the moment of impact the drake hits the gates; the post cracks, the gates burst apart, the carts go over and the men are thrown aside
+    lighting: grey-black, sparks
+    text:
+    - type: sfx
+      text: KRAKK
+  - id: p85
+    frame: wide
+    location: millbeck_bridge
+    characters:
+    - old_drake
+    beat: aftermath
+    pose:
+      old_drake: its headless body toppling back into the river
+    react:
+    - a great wall of water thrown up
+    - sparks still drifting in the air
+    - the arc's afterglow fading
+    positions:
+      old_drake:
+      - 35
+      - 25
+    camera:
+      at: on_bridge
+      look_at:
+      - 35
+      - 25
+      lens: normal
+      height: high
+    shot: wide high shot from the bridge
+    action: a split second after, the drake's huge body topples back into the river and a wall of water goes up; sparks still drift in the air
+    lighting: firelight and a fading red afterglow
+  - id: p86
+    frame: full
+    location: manor_gate
+    characters: [rusk, old_drake]
+    props: [rusk_sword, champion_sunburst]
+    beat: windup
+    pose: {rusk: 'alone in the broken gateway, stepping forward into the drake''s path with his sword drawn back, his coat swinging', old_drake: 'filling the gateway, rearing over him, forefoot raised, claws out'}
+    blocking: Rusk small in the foreground facing away from us into the breach; the drake towering in the gateway, its head alone as big as he is
+    facing: {rusk: back}
+    positions: {rusk: [22, 14], old_drake: [22, 11.6]}
+    camera: {at: [22, 17.5], look_at: gates, lens: normal, height: low}
+    shot: low shot from behind him
+    action: the instant before, the old knight steps alone into the broken gateway as the huge drake rears over him, and draws his sword back
+    lighting: the first grey of dawn behind the drake
+    ratio: 0.8
+    focus: [0.5, 0]
+  - id: p87
+    frame: inset
+    location: millbeck_bridge
+    characters: [wren]
+    props: [arming_sword]
+    pose: {wren: 'her hands shaking on the sword hilt, blood on her lips'}
+    shot: close-up of her hands and the plain blade, the light gone out of it
+    action: the girl's hands shake on her sword; the light has gone out of the blade
+    lighting: firelight
+  - id: p88
+    frame: full
+    location: millbeck_bridge
+    characters: [gage, wren]
+    props: [gage_pipe]
+    pose: {gage: 'lying on his back on the cobbles, steel cap off, grey hair full of ash, taking the cold pipe out of his mouth and looking at it, then up', wren: 'standing over him, black with ash from head to foot'}
+    blocking: 'Gage on his back on the bridge roadway in the foreground on the left; Wren standing above him on the right, a cropped-haired lad in a cap; the only bridge in the picture is the one they are on: behind them its low stone parapet and the dark river beyond, smoke and burning fields; no other bridge anywhere'
+    positions: {gage: [31.2, 22.2], wren: [31.9, 23.3]}
+    camera: {at: [30.6, 21.2], look_at: [31.8, 23.4], lens: normal, height: low}
+    shot: low shot from beside his head looking up at her
+    action: the captain lies on his back on the bridge, alive, takes his cold pipe out of his mouth and looks up at the ash-black lad in a cap
+    lighting: firelight, smoke
+    text:
+      - {type: speech, speaker: gage, text: "Well. What do they call you, lad?", at: [0.275, 0.125], to: [0.242, 0.437]}
+  - id: p89
+    frame: inset
+    location: millbeck_bridge
+    characters: [wren]
+    pose: {wren: 'looking down, unable to speak, her eyes bright'}
+    shot: close-up of her ash-black face under the cap
+    action: the lad doesn't answer
+    lighting: firelight
+    text:
+      - {type: narration, text: "I hadn't heard his voice in twenty-seven years."}
+  - id: p90
+    frame: full
+    location: millbeck_bridge
+    characters: [gage]
+    extras: a sellsword's legs and boots standing behind him
+    pose: {gage: 'still on his back, eyebrows up, looking past her'}
+    positions: {gage: [31.2, 22.2]}
+    camera: {at: [30.4, 25.5], look_at: [31.2, 22.2], lens: normal, height: eye}
+    shot: medium shot
+    action: somebody behind the captain laughs, hoarse with smoke, and answers for the lad
+    lighting: firelight
+    text:
+      - {type: speech, speaker: offpanel, text: "Ash, by the look of him."}
+    blocking: Gage lying on his back on the cobbled roadway, the low stone parapet beside him, a sellsword's legs and boots standing behind him; beyond them the end of the roadway, the grassy bank and the burning wagon; no second span of arches anywhere in the picture
+  - id: p91
+    frame: wide
+    scene_break: true
+    location: millbeck_bridge
+    characters:
+    - iron_company
+    extras: the last cart rolling over the bridge; far off on a ridge road, long low shapes of drakes going away east
+    positions:
+      iron_company:
+      - 30
+      - 19
+    camera:
+      at: bank_top
+      look_at: bridge
+      lens: wide
+      height: eye
+    shot: wide shot from the bank
+    action: the last cart rolls over the bridge as the sky goes grey behind the smoke; far off, the drakes go away east along the ridge road
+    lighting: first grey light, smoke
+    text:
+    - type: narration
+      text: The bridge held.
+  - id: p92
+    frame: full
+    location: millbeck_bridge
+    characters: [wren, iron_company]
+    props: [arming_sword]
+    pose: {wren: 'sitting on the parapet with her sword across her knees, looking at the river, not at them'}
+    extras: sellswords sitting down on the bridge where they stand, out of focus behind her
+    blocking: 'on the bridge: Wren sitting sideways on the low east parapet in the foreground on the right, her sword across her knees, looking out at the river; behind her, softer, the sellswords sitting down on the cobbled roadway of the bridge back toward the south bank; the roadway is clear, no carts or wagons on it'
+    positions: {wren: [32.6, 27], iron_company: [30, 23]}
+    camera: {at: [29.5, 31], look_at: [31.5, 24], lens: normal, height: eye}
+    shot: medium shot along the bridge roadway
+    action: the lad sits on the parapet with a sword across the knees and doesn't look at the sellswords sitting down all over the bridge
+    lighting: grey dawn
+    text:
+      - {type: narration, text: "I knew every voice on that bridge. Every one of them alive. Every one of them twelve years from the Throat."}
+      - {type: narration, text: "None of them knew me."}
+    focus: [0.5, 0]
+    ratio: 0.9
+  - id: p93
+    frame: full
+    location: millbeck_bridge
+    characters: [gage, wren]
+    props: [gage_pipe]
+    pose: {gage: 'standing beside her looking at the river, his arm strapped up, the cold pipe in his teeth', wren: sitting on the parapet}
+    positions: {gage: [31.8, 26.4], wren: [32.6, 27]}
+    camera: {at: [29.5, 29.5], look_at: [32.5, 26.5], lens: normal, height: eye}
+    shot: medium two-shot from the roadway, three-quarters from behind
+    action: the captain comes and stands beside the lad with his arm strapped up and looks at the river for a while, not asking anything
+    lighting: grey dawn
+    text:
+      - {type: narration, text: "He didn't ask me anything. He never did, the first time either. He waited for you to tell him.", at: [0.332, 0.804]}
+    blocking: 'on the bridge roadway: Wren sitting sideways on the low east parapet; Gage standing on the cobbles beside her, his good hand resting on the parapet, both looking out over the river; beyond the parapet the wide dark river and the grey dawn; seen from the roadway, a little behind them'
+  - id: p94
+    frame: full
+    location: millbeck_bridge
+    characters: [gage]
+    props: [gage_pipe]
+    pose: {gage: looking at her sideways round the pipe}
+    shot: medium close-up
+    action: the captain looks sideways at the lad
+    lighting: grey dawn
+    text:
+      - {type: speech, speaker: gage, text: "We're going south with the carts. There's a lord down south wants his road kept open.", at: [0.718, 0.469], to: [0.387, 0.262]}
+      - {type: speech, speaker: gage, text: "If you ever want work, lad, you know where to find us."}
+  - id: p95
+    frame: inset
+    location: millbeck_bridge
+    characters: [wren]
+    pose: {wren: 'nodding once, not trusting her voice'}
+    shot: close-up
+    action: the lad nods once
+    lighting: grey dawn
+  - id: p96
+    frame: bleed
+    gap: pause
+    location: millbeck_bridge
+    characters: [wren, bay_mare]
+    facing: {wren: back}
+    pose: {wren: 'on the bay at the top of the bank, turning the horse away south'}
+    blocking: Wren small at the top of the bank with her back to the camera; over the hills to the south a long smear of smoke going straight up
+    positions: {wren: [24, 8.6], bay_mare: [24, 8.6]}
+    camera: {at: on_bridge, look_at: [24, 8], lens: normal, height: eye}
+    shot: wide shot from the bridge up the bank and over the hills
+    action: the lad on the bay mare at the top of the bank turns south; over the hills, where home is, a long smear of smoke goes straight up into the still grey morning
+    lighting: still grey morning
+    text:
+      - {type: narration, text: "I rode."}
+    ratio: 0.5
+    focus: [0.5, 0]

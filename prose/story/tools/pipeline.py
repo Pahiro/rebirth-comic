@@ -9,7 +9,7 @@ SPEC is a chapter, a range or an arc: 30  |  30-44  |  arc3  |  all   (several a
   changed                 chapters whose prose differs from what was reviewed/approved/queued, and the follow-ups
   review-plan SPEC        which review agents to run for these chapters (from presence), as batch prompts
   mark SPEC reviewed      record that the review round is finished (fixes applied) for the current prose
-  approve SPEC            Bennet signed off the prose (unlocks audio)
+  approve SPEC            Bennet signed off the prose (after listening to its audio)
   approve SPEC --comic    Bennet gave the go for the comic (needs the prose approved first)
   approve SPEC --baseline grandfather chapters already produced before this tracker existed
   audio SPEC [--push]     gated: build scripts, stage the audio requests, upload with --push (dry run otherwise)
@@ -243,8 +243,9 @@ def cmd_audio(st, chs, push):
     new, redo, blocked = [], [], []
     for n in chs:
         r, h = rec(st, n), digest_hash(n)
-        if r.get("approved") != h:
-            blocked.append((n, "prose not approved on its current text"))
+        # Audio is Bennet's way of reviewing a chapter (2026-12-17): it unlocks on review, before approval.
+        if h not in (r.get("approved"), r.get("reviewed")):
+            blocked.append((n, "prose not reviewed on its current text (`mark N reviewed` first)"))
             continue
         if script_state(n) == "no labels":
             blocked.append((n, "no audio/labels file: write it (who reads each quote), then build"))

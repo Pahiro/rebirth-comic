@@ -1,0 +1,923 @@
+# Part 42: The Gathering (prose/chapters/ch-42.md). The King's Road, days 65-67: the Millbeck depot, the Greywood road,
+# the charcoal clearing.
+# In the cart: a ford, and the journey from the other side (Cassian riding beside a cart like this one, eleven days, the
+# war's ninth year; drawn as new art, never on the page). The old voice: twice a day, dawn and dusk; the ring of eight;
+# the third night. What she has: her body, her eyes in the dark, her ears; the strength, speed, heal and Draw gone; at
+# the bottom, the one door the milk never touched. The Millbeck cross at dusk: her father's depot; Dobb by the pump ("the
+# best of what we have"; a stone room with a good door); Crewe: "The prisoner will stay in the cart." The ring of eight.
+# Aubrey at dawn: "What is your name, Sister?" "To children?" "That isn't for me to say." The second day along the
+# Greywood: her wood; Crewe chooses the old charcoal ground ("drake country"; the ostler's lad in a cap): he's offering
+# her the wood. The clearing: fires in a ring, the picket line, the cart in the middle with the eight. The fourth dose.
+# Mags's hairpin from under the cap; the bent hook; Varn's thief ("a little, and a little, and a little more"); the
+# shackle opens. Twenty men, young, with mothers: "Some of them will die, and it'll be me that did it ... Not Aubrey. I
+# can't promise that." Down the well past the locked rooms to the low warm door. It opens: a note, long and low, the
+# Drover's "come", out through the roots for miles; the woods turn their heads. Rain, then nails on slate; the picket
+# line goes; out of the trees the drakes, kinds that never mix, in one grey tide, through the fires. The Lances form
+# their line. The second wave over the first; the one-eyed leader throws a man across the clearing; Crewe's light, long
+# as a barn, again and again. The leader hits the cart from the side; it goes over; the floor ring tears out; she
+# climbs out of the broken door into chaos (a man with his arm off sitting against a tree). She crawls; the drakes go
+# round her like a stream round a stone; she pulls the note back like a rope with a whale on it; they don't stop. The
+# Sister screams at the baggage cart, three times; she doesn't turn her head. The scream stops. She runs into the
+# Greywood along her old ride, the chain dragging, the horn and the light behind her; sick at a black pool; the owls.
+# Dawn from the north ridge: fifty dead drakes; six men in white, the last young with a pale moustache, one arm under
+# him; the cart on its side, the wheel still turning; Crewe bloodied, upright, walking round it; the hairpin held up;
+# the lock; the long look at the wood and the ridge. "How." A horn calling in the living. She goes.
+# FLAGs for Bennet: (1) ch 42 makes the Greywood ash-drakes "the size of big dogs", but ch 5 and the bestiary make an
+# ash-drake the size of a plough horse; the script draws them at canon size (ash_drake sheet). (2) "wyverns, with their
+# thin dirty wings half open, hopping" in the Greywood: drawn as cinder-kites (the bestiary's small wyvern). (3) the
+# mire-serpent is Morvaine's kind in the bestiary (the fens), not the Greywood's; drawn as written, with a new sheet.
+# (4) Mags pinned the hairpin in ch 41; the comic's 41/p08 shows her straightening the cap, which fits.
+# Mana: the note is drawn as a faint warm ripple going out through the ground and the roots from her palm (p38-p40),
+# no glow on her; Crewe's Radiant strokes are Church white-gold (mana-visuals.md), long as a barn.
+# Memory panels made locally with memory_panel.py (not sent to Instinct): p23 from 41-p08 (Mags straightening the cap),
+# p29 from 38-p17 (the round room), p30 from 41-p29 (the pen through the name). p02 (Cassian beside the cart, the war's
+# ninth year) was never on the page: new art, Cassian kept in extras (men-drift note), style_ref off.
+# New: locations cart_inside, millbeck_depot, charcoal_clearing (map), clearing_ridge (same map), greywood_pool;
+# characters dobb, mire_serpent, leader_drake (sheets for the creatures); prop hairpin (sheet).
+# DRAFT 2026-12-10 for Bennet's review.
+part: 42
+part_title: The Gathering
+cover: p51
+panels:
+  # ── The other side ──────────────────────────────────────────────────────────
+  - id: p01
+    frame: full
+    scene_break: true
+    location: cart_inside
+    characters: [wren]
+    pose: {wren: 'lying on the plank bench in the dark, cheek against the wood, her cuffed hands by her face, backs of both hands to the viewer, smooth and unmarked, ankles chained, eyes open'}
+    shot: close shot in the dark
+    action: she lies on the bench in the dark with her cheek against the wood and her ankles in iron; water comes up against the axles with a long soft sound
+    props: [church_chains]
+    lighting: dark, a thin strip of light from the slit
+    text:
+      - {type: narration, text: "I knew this journey from the other side."}
+      - {type: sfx, text: "shhhhh"}
+    scene: Inside the closed black prison cart on the King's Road. Wren, drugged with dawnmilk but secretly awake, is chained to a ring in the floor and shackled at the wrists. She lies still and lets them think she is unconscious. The cart is fording a stream.
+    injury: {wren: ''}
+  - id: p02
+    frame: wide
+    location: kings_road
+    style_ref: false
+    characters: []
+    extras: a big grim mercenary captain on a horse riding beside a black barred cart through ash country, sellswords round it
+    shot: wide shot of a mercenary riding beside a black prison cart, as a faded memory
+    action: in grey ash country a big sellsword captain rides beside a black cart with a bar across its door, never looking inside; the image washed out like a memory
+    lighting: faded, desaturated memory tones with a soft white vignette
+    text:
+      - {type: narration, text: "Eleven days, in the war's ninth year. He counted every halt, every dose, every watch. He never once looked inside.", at: [0.704, 1.08]}
+  - id: p03
+    frame: full
+    location: cart_inside
+    characters: [wren]
+    pose: {wren: 'lying with her face turned into the wood, eyes shut, her cuffed hand closed beside her, back of the hand to the viewer, smooth and unmarked'}
+    shot: close-up
+    action: she turns her face into the wood on purpose and shuts her eyes hard
+    lighting: dark
+    text:
+      - {type: narration, text: "Twice a day. Dawn and dusk. The ring at night, eight. There's always a night they're tired. The third."}
+    injury: {wren: ''}
+  - id: p04
+    frame: inset
+    location: cart_inside
+    characters: [wren]
+    pose: {wren: 'only her hand in frame flat on the plank bench, fingers flexing'}
+    shot: extreme close-up
+    action: she moves her fingers on the bench; in the black of the box she can see every board and every nail
+    lighting: near darkness
+    text:
+      - {type: narration, text: "The eyes and ears the shard gave. The milk couldn't reach them. The rest was gone."}
+  - id: p05
+    frame: full
+    location: cart_inside
+    characters: [wren]
+    pose: {wren: 'lying still, eyes open in the dark, the back of her cuffed hand to the viewer, smooth and unmarked'}
+    shot: close-up
+    action: she lies still in the dark
+    lighting: near darkness
+    text:
+      - {type: narration, text: "I'd been very strong. I was strong enough now to carry a bucket."}
+      - {type: narration, text: "It's the only door that I have. And I don't know where it goes."}
+    injury: {wren: ''}
+  # ── Millbeck ────────────────────────────────────────────────────────────────
+  - id: p06
+    frame: wide
+    scene_break: true
+    location: millbeck_depot
+    characters: [lances, lance_greys, dobb]
+    pose: {lances: 'riding into the yard in white', lance_greys: 'walking on the cobbles', dobb: 'standing still by the pump with a lantern, not looking at the cart'}
+    shot: wide shot of the depot yard at dusk
+    action: at dusk the column rides into the cobbled yard of the depot at the crossroads, the sheds, the loading dock, the bridge beyond; a toll-keeper in Ashgrove brown stands by the pump with a lantern and doesn't look at the cart
+    props: [prison_cart]
+    lighting: dusk, the counting-house window lit
+    text:
+      - {type: narration, text: "My father's own depot."}
+  - id: p07
+    frame: full
+    location: millbeck_depot
+    characters: [dobb]
+    pose: {dobb: 'by the pump with a lantern, flat-voiced'}
+    shot: medium shot
+    action: the toll-keeper speaks to the sergeant in a flat voice
+    lighting: lantern
+    text:
+      - {type: speech, speaker: dobb, text: "My lord's instructions were that the Church be given the best of what we have.", at: [0.613, 0.561], to: [0.452, 0.26]}
+      - {type: speech, speaker: dobb, text: "There's a stone room off the counting-house with a good door. For the prisoner. It's dry.", at: [0.291, 0.799], to: [0.396, 0.277]}
+  - id: p08
+    frame: full
+    location: millbeck_depot
+    characters: [crewe]
+    pose: {crewe: 'riding up behind on his grey, pleasant'}
+    shot: medium shot
+    action: the captain rides up behind, pleasantly
+    lighting: lantern and dusk
+    text:
+      - {type: speech, speaker: crewe, text: "It is not needed. The prisoner will stay in the cart. I shall have it drawn into the middle of the yard.", at: [0.318, 0.577], to: [0.428, 0.301]}
+      - {type: speech, speaker: offpanel, text: "As you please, Captain."}
+  - id: p09
+    frame: wide
+    location: millbeck_depot
+    characters: [lances, lance_greys]
+    pose: {lances: 'eight knights sitting their horses in a ring round the black cart, lances grounded', lance_greys: 'standing'}
+    shot: high wide shot of the yard at night
+    action: they put the ring round the cart at once, eight, a man at every corner and two on each side, sitting their grey horses in the dark without a word, lances grounded
+    props: [prison_cart]
+    lighting: night, one lantern at the pump
+  - id: p10
+    frame: inset
+    location: cart_inside
+    characters: [wren]
+    pose: {wren: 'lying very still in the dark, listening, backs of both hands to the viewer, smooth and unmarked'}
+    shot: close-up
+    action: she lies awake and listens, careful not to move
+    lighting: dark
+    text:
+      - {type: narration, text: "The best of what we have."}
+    scene: Inside the closed black prison cart on the King's Road. Wren, drugged with dawnmilk but secretly awake, is chained to a ring in the floor and shackled at the wrists. Outside, the guards change every hour without a word. She listens and does not move.
+    injury: {wren: ''}
+  # ── Aubrey ──────────────────────────────────────────────────────────────────
+  - id: p11
+    frame: full
+    scene_break: true
+    location: cart_inside
+    characters: [sister_aubrey, lances]
+    pose: {sister_aubrey: 'standing in the open door of the cart holding out a horn cup, sleeves rolled', lances: 'a knight either side of her with a hand on his hilt'}
+    shot: medium shot from inside the cart
+    action: at dawn the bar comes off; a square of grey light falls in, and in it the woman in grey with her sleeves rolled, holding out the horn cup, a knight on either side with a hand on his hilt
+    props: [horn_cup]
+    lighting: grey dawn through the open door
+  - id: p12
+    frame: full
+    location: cart_inside
+    characters: [sister_aubrey]
+    pose: {sister_aubrey: 'lingering in the doorway with the empty cup, looking at the girl''s face'}
+    shot: medium close-up
+    action: she doesn't go at once; she stands in the door with the cup and the dawn behind her, looking at the girl's face a moment too long
+    props: [horn_cup]
+    lighting: grey dawn
+    text:
+      - {type: speech, speaker: sister_aubrey, text: "There. It's done.", at: [0.221, 0.413], to: [0.414, 0.197]}
+      - {type: speech, speaker: offpanel, text: "What is your name, Sister?"}
+  - id: p13
+    frame: full
+    location: cart_inside
+    characters: [sister_aubrey]
+    pose: {sister_aubrey: 'starting, swallowing'}
+    shot: close-up
+    action: she jumps
+    lighting: grey dawn
+    text:
+      - {type: speech, speaker: sister_aubrey, text: "Aubrey.", at: [0.121, 0.039], to: [0.718, 0.127]}
+      - {type: speech, speaker: offpanel, text: "I'm Wren.", at: [0.361, 0.331]}
+      - {type: speech, speaker: sister_aubrey, text: "I know. I'm sorry. It's only milk.", at: [0.603, 0.407], to: [0.69, 0.209]}
+  - id: p14
+    frame: full
+    location: cart_inside
+    characters: [wren]
+    pose: {wren: 'lying back, holding the cup, looking at it, the back of the hand to the viewer, smooth and unmarked'}
+    shot: close-up
+    action: she looks at the cup
+    lighting: grey dawn
+    text:
+      - {type: speech, speaker: wren, text: "Have you given it to many?", at: [0.146, 0.07], to: [0.335, 0.26]}
+      - {type: speech, speaker: offpanel, text: "A great many.", at: [0.762, 0.124]}
+      - {type: speech, speaker: wren, text: "To children?", at: [0.324, 0.573], to: [0.465, 0.328]}
+    injury: {wren: ''}
+  - id: p15
+    frame: full
+    location: cart_inside
+    characters: [sister_aubrey]
+    pose: {sister_aubrey: 'glancing at the knights, something like shame in her broad plain face'}
+    shot: close-up
+    action: she looks at the knights, at the road, at the girl; something happens in her broad plain face that might be shame
+    lighting: grey dawn
+    text:
+      - {type: speech, speaker: sister_aubrey, text: "That isn't for me to say.", at: [0.145, 0.07], to: [0.295, 0.206]}
+  # ── The Greywood road ───────────────────────────────────────────────────────
+  - id: p16
+    frame: bleed
+    scene_break: true
+    location: greywood_road
+    characters: [lances, lance_greys]
+    pose: {lances: the column of white riding round a black cart, lance_greys: walking}
+    shot: high wide shot along a road beside a dark wood
+    action: the column of white riders with the black cart in its middle goes along the road beside the long dark edge of the wood; nothing ahead but empty hills
+    props: [prison_cart]
+    lighting: autumn day
+    text:
+      - {type: narration, text: "The drakes in it were my drakes."}
+    scene: 'The second day on the road, deep in the country, days from any town. Crewe''s column of Lances escorts the black prison cart along the edge of the Greywood. '
+  - id: p17
+    frame: full
+    location: greywood_road
+    characters: [crewe]
+    pose: {crewe: turning easily in the saddle}
+    shot: medium shot
+    action: the captain turns in the saddle and speaks easily to the man behind him; the dark wood stands beside the road
+    lighting: noon
+    text:
+      - {type: speech, speaker: crewe, text: "The old charcoal ground. It's the only clear space this side of Thornby. Half a mile in. Good water."}
+      - {type: speech, speaker: offpanel, text: "It is drake country, Captain."}
+    scene: The second day on the road, deep in the country, days from any town. Crewe's column of Lances escorts the black prison cart along the edge of the Greywood. Crewe tells his sergeant where they will camp.
+  - id: p18
+    frame: full
+    location: greywood_road
+    characters: [crewe]
+    pose: {crewe: 'pleasant, eyes on the wood'}
+    shot: close-up
+    action: he looks at the wood
+    lighting: noon
+    text:
+      - {type: speech, speaker: crewe, text: "We are twenty Lances, Sergeant. The ostler at Millbeck says there is a young man in a cap whom nobody has ever seen by day."}
+      - {type: speech, speaker: crewe, text: "It's very quiet. We halt at the pits."}
+    scene: The second day on the road, deep in the country, days from any town. Crewe's column of Lances escorts the black prison cart along the edge of the Greywood. He has just chosen to camp in drake country, and he looks at the wood as if he were curious what will happen.
+  - id: p19
+    frame: full
+    location: cart_inside
+    characters: [wren]
+    pose: {wren: 'face on the bench, smiling in the dark, then the smile going, the back of her cuffed hand to the viewer, smooth and unmarked'}
+    shot: close-up
+    action: she smiles in the dark, and the smile goes
+    lighting: dark
+    text:
+      - {type: narration, text: "He's offering me the wood. He wants to see if I take it. I had nothing else to take."}
+    injury: {wren: ''}
+  # ── The clearing ────────────────────────────────────────────────────────────
+  - id: p20
+    frame: bleed
+    scene_break: true
+    location: charcoal_clearing
+    characters: [lances, lance_greys]
+    pose: {lances: 'making camp, lighting fires, eight sitting their horses round the cart', lance_greys: 'on the picket line'}
+    camera: {at: [70, 160], look_at: [70, 60], lens: wide, height: high}
+    positions: {lances: [70, 72], lance_greys: [96, 70]}
+    shot: high wide shot over the clearing at dusk
+    action: a round clearing with the black charcoal pits in a ring at its edge and the Greywood close round it, black and dripping; fires lit in a ring, the horses on a picket line, the black cart drawn into the middle with the eight round it
+    props: [prison_cart]
+    lighting: dusk, fires lit
+  - id: p21
+    frame: full
+    location: cart_inside
+    characters: [wren]
+    pose: {wren: 'sitting on the bench with eyes half shut, both empty hands lying in her lap, backs of both hands to the viewer, smooth and unmarked, an empty horn cup rolling on the floor'}
+    shot: medium close-up
+    action: she has drunk the fourth dose at dusk; she sits in the dark while the empty cup rolls on the floor
+    props: [horn_cup]
+    lighting: dark
+    text:
+      - {type: narration, text: "It was only the second night. They were tired enough. It would have to do."}
+    injury: {wren: ''}
+  - id: p22
+    frame: inset
+    location: cart_inside
+    characters: [wren]
+    pose: {wren: only her hand in frame drawing a long steel pin out of her hair at the back of her neck}
+    shot: extreme close-up
+    action: from her hair at the back under the lawn cap she eases out a plain steel pin six inches long with a flat head
+    props: [hairpin]
+    lighting: near darkness
+    text:
+      - {type: narration, text: "Mags had pushed it home when she straightened my cap. I hadn't asked why.", at: [-0.088, 0.843]}
+  - id: p23
+    frame: inset
+    location: nursery
+    style_ref: false
+    characters: []
+    shot: close-up of an old woman's hands straightening a white cap, as a faded memory
+    action: an old servant's hands straightening a white lawn cap on a girl's cropped hair; the image washed out like a memory
+    lighting: faded, desaturated memory tones with a soft white vignette
+  - id: p24
+    frame: full
+    location: cart_inside
+    characters: [wren]
+    pose: {wren: 'kneeling on the cart floor between the iron ring and the bench, working the bent pin into the lock of the shackle on her left ankle, backs of both hands to the viewer, smooth and unmarked'}
+    shot: close shot
+    action: she kneels in the dark between the ring and the bench and slides the bent point into the heavy square lock of the shackle on her left ankle
+    props: [hairpin, church_chains]
+    lighting: near darkness
+    text:
+      - {type: narration, text: "A little, and a little, and a little more."}
+    scene: Inside the closed black prison cart on the King's Road. Wren, drugged with dawnmilk but secretly awake, is chained to a ring in the floor and shackled at the wrists. The column has halted for the night in a forest clearing; the Lances stand in a ring outside round their fires. She is picking the lock of her shackles with a bent pin, in silence.
+    injury: {wren: ''}
+  - id: p25
+    frame: inset
+    location: cart_inside
+    characters: [wren]
+    pose: {wren: 'only her two hands and forearms in frame, one wrist already bare, closing one hand round an opened iron shackle so it won''t fall, backs of both hands to the viewer, smooth and unmarked'}
+    shot: extreme close-up
+    action: an iron shackle has come open; she holds it tight in her hand so that it makes no sound
+    props: [church_chains]
+    lighting: near darkness
+    text:
+      - {type: sfx, text: "tk"}
+    injury: {wren: ''}
+    scene: Night, inside the black prison cart in the clearing. Wren is picking the locks of her irons with Mags's hairpin, one after another, without a sound.
+  - id: p26
+    frame: full
+    location: cart_inside
+    characters: [wren]
+    pose: {wren: 'sitting on the floor of the cart with her back against the bench, wrists and ankles bare, setting the last open shackle down on the boards beside three others, very still, listening, backs of both hands to the viewer, smooth and unmarked'}
+    shot: medium shot
+    action: four open iron shackles and their chain lie in a row on the boards with a bent steel pin beside them; she sets the last one down and listens
+    lighting: near darkness, firelight through the slit
+    scene: 'Night, inside the black prison cart in the clearing. Wren has picked all four locks with Mags''s hairpin: the irons lie open on the boards beside her, and nothing is on her wrists or ankles. The Lances stand in a ring outside round their fires. She listens: nobody has heard.'
+    injury: {wren: ''}
+    props: [church_chains, hairpin]
+  # ── Some of them ────────────────────────────────────────────────────────────
+  - id: p27
+    frame: full
+    scene_break: true
+    location: cart_inside
+    characters: [wren]
+    pose: {wren: 'sitting against the bench, face hard, bare wrists resting on her knees, backs of both hands to the viewer, smooth and unmarked'}
+    shot: close-up
+    action: she sits free in the dark and does not move
+    lighting: firelight through the slit
+    text:
+      - {type: narration, text: "Twenty men. The best the Church had. They were young. They'd have mothers."}
+    injury: {wren: ''}
+    scene: 'Night, inside the black prison cart in the clearing. Wren has picked all four locks with Mags''s hairpin: the irons lie open on the boards beside her, and nothing is on her wrists or ankles. The Lances stand in a ring outside round their fires. She could call the drakes to break the column. She is thinking about the men it would kill.'
+  - id: p28
+    frame: full
+    location: cart_inside
+    characters: [wren]
+    pose: {wren: 'eyes shut, forcing herself to think it through, her bare hands clasped under her chin, backs of both hands to the viewer, smooth and unmarked'}
+    shot: extreme close-up
+    action: eyes shut, she makes herself face what she is about to do
+    lighting: firelight through the slit
+    text:
+      - {type: narration, text: "Some of them will die, and it'll be me that did it. Not a drake. Not the Church. Me."}
+    injury: {wren: ''}
+  - id: p29
+    frame: inset
+    location: assay_cellar
+    style_ref: false
+    characters: []
+    shot: wide shot of a round vaulted cellar with a lamp-lit table, as a faded memory
+    action: the round cellar with its iron cots and the lamp on the table, a glass dropper on velvet; the image washed out like a memory
+    lighting: faded, desaturated memory tones with a soft white vignette
+  - id: p30
+    frame: inset
+    location: great_hall
+    style_ref: false
+    characters: []
+    shot: extreme close-up of a pen drawing a line through a name, as a faded memory
+    action: a pen drawing a line through a name in an old red book; the image washed out like a memory
+    lighting: faded, desaturated memory tones with a soft white vignette
+  - id: p31
+    frame: full
+    location: cart_inside
+    characters: [wren]
+    pose: {wren: 'kneeling, putting her left hand flat on the floor of the cart, palm down, wrist bare, the back of the hand to the viewer, smooth and unmarked'}
+    shot: medium close-up
+    action: she puts her hand flat on the floor of the cart
+    lighting: firelight through the slit
+    text:
+      - {type: narration, text: "Some of them. Not Aubrey. I can't promise that."}
+    scene: 'Night, inside the black prison cart in the clearing. Wren has picked all four locks with Mags''s hairpin: the irons lie open on the boards beside her, and nothing is on her wrists or ankles. The Lances stand in a ring outside round their fires. She has decided to call the drakes, knowing it will kill people.'
+    injury: {wren: ''}
+  - id: p32
+    frame: tall
+    location: void
+    style_ref: false
+    characters: [wren]
+    shot: tall split image, a face above and a dream below
+    action: her face with closed eyes fills the top of the picture and dissolves downward into black; in that blackness, where her chest would be, a ghostly stair goes down and down past faint, half-transparent locked doors floating in nothing, to one small low old door at the very bottom with warm light round its edges; plainly a vision, with no walls, no planks and no cart
+    lighting: black, her face faintly lit from below by the warm line round the lowest door
+    injury: {wren: ''}
+    scene: This is inside Wren's mind, not a real place. With her eyes shut she goes down into herself, past the powers the drug has locked, to the one door it did not find.
+    pose: {wren: 'only her face at the top of the picture, large, seen from the front, head bowed, eyes shut; below the chin she fades into blackness'}
+  - id: p33
+    frame: full
+    gap: pause
+    location: cart_inside
+    characters: [wren]
+    pose: {wren: 'kneeling with her palm flat on the floor, wrist bare, the back of the hand to the viewer, smooth and unmarked, eyes shut, face still'}
+    shot: close-up
+    action: hand flat on the floor, she pushes against something inside herself and it opens
+    lighting: near darkness
+    text:
+      - {type: narration, text: "Come. Come, come, come."}
+    scene: 'Night, inside the black prison cart in the clearing. Wren has picked all four locks with Mags''s hairpin: the irons lie open on the boards beside her, and nothing is on her wrists or ankles. The Lances stand in a ring outside round their fires. She is calling the drakes: a low note goes out of her, through her hand, into the ground.'
+    injury: {wren: ''}
+  - id: p34
+    frame: bleed
+    location: charcoal_clearing
+    characters: []
+    style_ref: false
+    camera: {at: [70, 150], look_at: [70, 60], lens: wide, height: overhead}
+    shot: overhead view of a dark wood at night
+    fx: [{power: wren, from: the cart, to: the wood, flow: strike, shape: "a faint warm ripple spreading out through the ground from the small black cart, through the roots of the oaks, ring after ring, for miles into the dark"}]
+    action: from the small black cart in the firelit clearing a long low note goes out through the ground and the roots of the oaks, into the pools and the pits and the old black stumps, a mile, two, five, into the hills
+    props: [prison_cart]
+    lighting: night, firelight in the clearing, the faint warm ripple in the ground
+  - id: p35
+    frame: wide
+    location: greywood
+    characters: [ash_drake]
+    pose: {ash_drake: 'several drakes deep in the dark wood lifting their heads at once, low on all four legs'}
+    shot: wide shot deep in a dark wood
+    action: deep in the Greywood in the dark, long grey heads lift from the leaf-mould, one after another, all turning the same way
+    lighting: night, deep wood
+    text:
+      - {type: narration, text: "And I felt the woods turn their heads.", at: [0.23, 0.997]}
+  # ── Like rain ───────────────────────────────────────────────────────────────
+  - id: p36
+    frame: full
+    scene_break: true
+    location: charcoal_clearing
+    characters: [lances]
+    pose: {lances: 'two knights at a fire looking up toward the trees'}
+    camera: {at: [60, 60], look_at: [50, 90], lens: normal, height: eye}
+    positions: {lances: [57, 72]}
+    shot: medium shot at a fire
+    action: at the nearest fire two knights look up toward the trees; from the dark at the edge of the clearing a patter and a rustle, many small feet on dry leaves
+    lighting: firelight
+    text:
+      - {type: speech, speaker: lances, text: "What's that?"}
+      - {type: speech, speaker: offpanel, text: "Hush."}
+      - {type: sfx, text: "tktktktktk"}
+  - id: p37
+    frame: full
+    location: charcoal_clearing
+    characters: [lances]
+    pose: {lances: 'a knight on his feet, sword half drawn, shouting'}
+    camera: {at: [80, 66], look_at: [96, 70], lens: normal, height: eye}
+    positions: {lances: [86, 68]}
+    shot: medium shot
+    action: the sound grows to a dry hard rasping like a thousand nails on slate, and under it something heavy, and thin high cries answered from every side
+    lighting: firelight
+    text:
+      - {type: speech, speaker: lances, text: "Captain! Captain, the horses...", at: [0.171, 0.07], to: [0.416, 0.166]}
+  - id: p38
+    frame: wide
+    location: charcoal_clearing
+    characters: [lance_greys]
+    pose: {lance_greys: 'four or five grey horses side by side, each tied by its halter to one long rope stretched between wooden posts, rearing and pulling back against the rope, eyes rolling white'}
+    camera: {at: [76, 70], look_at: [96, 70], lens: wide, height: low}
+    positions: {lance_greys: [96, 70]}
+    shot: low medium shot
+    beat: impact
+    action: four or five tethered grey horses rear and scream in the firelight; the picket rope they are tied to is pulled tight and one post is tearing out of the ground; none of them is loose
+    lighting: firelight
+    react: [picket stakes flying out of the ground, sparks kicked up from a fire]
+    text:
+      - {type: sfx, text: "HRREEEE"}
+    scene: Night in the clearing. The Lances' horses have smelled the drakes coming and are mad with fear, but they are tied to the picket line and cannot get away yet.
+  - id: p39
+    frame: bleed
+    location: charcoal_clearing
+    characters: [ash_drake, cinder_kite, mire_serpent, slag_back]
+    pose: {ash_drake: 'a flood of grey drakes running low on all four legs out of the trees', cinder_kite: 'small wyverns hopping with thin dirty wings half open, two legs each', mire_serpent: 'a long pale legless serpent sliding over the grass', slag_back: 'a black plated slag-back lumbering low on four legs'}
+    camera: {at: [70, 74], look_at: [70, 120], lens: wide, height: low}
+    positions: {ash_drake: [70, 112], cinder_kite: [56, 108], mire_serpent: [84, 104], slag_back: [62, 116]}
+    shot: low wide shot through the barred slit toward the trees
+    action: out of the black ring of trees into the firelight comes a single grey tide of kinds that never mix, ash-drakes running low, small wyverns hopping with wings half open, a long pale mire-serpent sliding between them, a black slag-back with its plates dragging; all heads down, all coming straight at the camera
+    lighting: firelight on scales, the wood black behind
+  - id: p40
+    frame: inset
+    location: cart_inside
+    characters: [wren]
+    pose: {wren: 'her face a hand''s breadth behind the iron bars, seen from outside and straight on, natural proportions, both eyes visible between the bars, watching'}
+    shot: close-up through a barred slit, seen from outside
+    action: between the iron bars of a narrow slit a girl's face looks out, her eyes wide, firelight on her
+    lighting: firelight through bars
+    text:
+      - {type: narration, text: "They did not look at me. They came straight, and went through the fires like water through a gap.", at: [0.529, 1.122]}
+    injury: {wren: ''}
+    scene: 'Night, inside the black prison cart in the clearing. Wren has picked all four locks with Mags''s hairpin: the irons lie open on the boards beside her, and nothing is on her wrists or ankles. The Lances stand in a ring outside round their fires. The drakes are pouring into the camp outside and she watches through the slit.'
+  # ── The line ────────────────────────────────────────────────────────────────
+  - id: p41
+    frame: wide
+    scene_break: true
+    location: charcoal_clearing
+    characters: [lances, ash_drake]
+    pose: {lances: 'knights in white surcoats forming a line shoulder to shoulder, swords drawn, helms half on', ash_drake: 'the first wave of drakes breaking on the line, low on all four legs'}
+    camera: {at: [70, 58], look_at: [70, 92], lens: wide, height: eye}
+    positions: {lances: [70, 84], ash_drake: [70, 92]}
+    shot: wide shot of a line of knights against a wave of drakes
+    beat: impact
+    action: men who were sitting at a fire a minute ago draw in shoulder to shoulder with the fires behind them; the first wave breaks on them in a hiss and a stink of ash
+    lighting: firelight behind the line
+    react: [ash and sparks thrown up, a drake's head snapping back from a sword]
+    text:
+      - {type: narration, text: "I'd seen it done on a bridge. I'd never seen it done better."}
+  - id: p42
+    frame: tall
+    location: charcoal_clearing
+    characters: [leader_drake]
+    pose: {leader_drake: 'walking out of the dark of the wood, unhurried, low on all four legs, head down like a shovel'}
+    camera: {at: [74, 80], look_at: [104, 96], lens: normal, height: low}
+    positions: {leader_drake: [106, 98]}
+    shot: low shot
+    action: a great scarred grey thing twice the size of the others, one eye gone and a head like a shovel, comes out of the dark at a walk and doesn't hurry
+    lighting: firelight at its edge, the wood black
+  - id: p43
+    frame: wide
+    location: charcoal_clearing
+    characters: [leader_drake, lances]
+    pose: {leader_drake: 'charging into the side of the line, a knight in its jaws, flinging him', lances: 'a knight flung bodily through the air across the clearing'}
+    camera: {at: [70, 60], look_at: [86, 86], lens: wide, height: eye}
+    positions: {leader_drake: [88, 86], lances: [80, 84]}
+    shot: wide shot
+    beat: impact
+    action: it runs at the line from the side where it is thin, takes a man off his feet in its jaws and throws him bodily across the clearing, and goes on
+    lighting: firelight
+    react: [the knight flying through the air, the line buckling]
+    text:
+      - {type: speech, speaker: offpanel, text: "Radiant! Captain, the flank..."}
+  - id: p44
+    frame: bleed
+    gap: pause
+    location: charcoal_clearing
+    characters: [crewe, ash_drake]
+    pose: {crewe: 'at the middle of the line swinging his sword up and across', ash_drake: 'a dozen drakes in the path of the stroke'}
+    camera: {at: [70, 62], look_at: [70, 92], lens: wide, height: low}
+    positions: {crewe: [70, 82], ash_drake: [70, 96]}
+    shot: low wide shot
+    beat: impact
+    fx: [{power: church, from: his blade, to: the drakes, flow: strike, shape: "a flat clean blade of white-gold light long as a barn thrown off the sword, like a streak of lightning laid on its side, with a faint sunburst flare at its root"}]
+    action: from the white figure at the middle of the line an arm swings up and across, and a flat clean blade of light long as a barn goes through the dark and through a dozen drakes as a scythe goes through barley; the clearing goes white
+    lighting: the whole clearing lit white-gold for an instant, long shadows on the grass
+    react: [drakes cut through and falling, the grass flattened in a long line]
+    text:
+      - {type: sfx, text: "SHRRRAAAK"}
+  - id: p45
+    frame: full
+    location: charcoal_clearing
+    characters: [crewe]
+    pose: {crewe: 'cutting again, scarred pleasant face calm in the glare'}
+    shot: medium close-up
+    action: he does it again and again in the roar and the smoke, his scarred pleasant face calm in the glare, cutting the flood in half as a man cuts a loaf
+    lighting: white-gold glare and firelight
+    text:
+      - {type: narration, text: "For a minute I thought I'd made a mistake. He'll hold it."}
+  # ── Over ────────────────────────────────────────────────────────────────────
+  - id: p46
+    frame: wide
+    scene_break: true
+    location: charcoal_clearing
+    characters: [leader_drake]
+    pose: {leader_drake: 'running out of the dark at the side of the black cart, shoulder down like a battering ram, low on four legs'}
+    camera: {at: [54, 60], look_at: [72, 72], lens: wide, height: low}
+    positions: {leader_drake: [78, 74]}
+    shot: low wide shot
+    beat: windup
+    action: the old drake has gone round the end of the line in the dark; it comes at the cart from the side at a run, its shoulder down
+    props: [prison_cart]
+    lighting: firelight
+  - id: p47
+    frame: full
+    location: cart_inside
+    characters: [wren]
+    pose: {wren: 'thrown off her feet against the roof of the tilting cart, seen from the side, both arms up to catch herself, wrists bare, hands flat on the roof boards, backs of both hands to the viewer, smooth and unmarked, five fingers on each, boots off the floor'}
+    shot: close shot inside a tilting box
+    beat: impact
+    action: the whole box tilts and she is flung up against the roof boards, catching herself with both hands; straw and the loose irons fly through the air
+    lighting: firelight whirling through the slit
+    react: [the bench tearing loose, straw flying]
+    text:
+      - {type: sfx, text: "KRRUNCH"}
+    injury: {wren: ''}
+    scene: The old drake has just rammed the prison cart. It is tipping over with Wren loose inside it.
+  - id: p48
+    frame: wide
+    location: charcoal_clearing
+    characters: []
+    style_ref: panels/22-p07.png
+    camera: {at: [58, 62], look_at: [70, 70], lens: normal, height: eye}
+    shot: medium wide shot of a cart going over
+    action: the black cart hangs on two wheels, creaking, and goes over on its side with a scream of iron and wood
+    props: [prison_cart]
+    lighting: firelight
+    text:
+      - {type: sfx, text: "KRASSH"}
+  - id: p49
+    frame: full
+    location: cart_overturned
+    characters: [wren]
+    pose: {wren: 'getting up on one knee on the side wall that is now the floor, one hand on the planks, the back of it to the viewer, smooth and unmarked, wrists and ankles bare, looking up at the smashed door'}
+    shot: low medium shot inside an overturned box
+    action: inside the cart lying on its side she gets to her feet among straw, splinters and loose irons and looks toward the smashed door, with fire beyond it
+    lighting: firelight through the broken door
+    scene: Night in the charcoal clearing. Drakes have broken into the camp and knocked the prison cart over; it lies on its side. Wren, free of her irons, with bare wrists and ankles, is getting away while nobody looks at her. It has only just gone over; she is still inside.
+    injury: {wren: a raw red graze round her right ankle}
+  - id: p50
+    frame: full
+    location: charcoal_clearing
+    characters: [wren]
+    pose: {wren: 'head and shoulders out through the smashed door at the end of the cart that lies on its side, wrists bare, looking round'}
+    camera: {at: [66, 66], look_at: [70, 70], lens: normal, height: eye}
+    positions: {wren: [70, 70]}
+    shot: medium shot
+    action: the black cart lies on its side, wheels in the air; she puts her head out through its smashed door
+    props: [prison_cart_wreck]
+    lighting: firelight
+    injury: {wren: ''}
+    scene: 'Night in the charcoal clearing. Drakes have broken into the camp and knocked the prison cart over; it lies on its side. Wren, free of her irons, with bare wrists and ankles, is getting away while nobody looks at her. '
+  - id: p51
+    frame: bleed
+    location: charcoal_clearing
+    characters: [lances, ash_drake]
+    pose: {lances: 'knights in surcoats grey and red fighting in knots back to back, one running, one with a drake on his back', ash_drake: 'drakes everywhere among them, low on four legs'}
+    camera: {at: [70, 68], look_at: [70, 100], lens: wide, height: high}
+    positions: {lances: [72, 92], ash_drake: [66, 96]}
+    shot: high wide shot over the wrecked camp
+    action: chaos; the fires gone over; in the light of a burning wagon the knights' white is grey and red, scattered in knots back to back with the whole Greywood round them
+    lighting: a burning wagon, scattered fires, smoke
+    props: [prison_cart_wreck]
+    scene: Night in the charcoal clearing. Drakes have broken into the camp and the line of Lances has come apart. The prison cart has been knocked over and lies on its side in the middle.
+  - id: p52
+    frame: inset
+    location: charcoal_clearing
+    characters: [lances]
+    pose: {lances: 'a knight sitting against a tree with his arm gone, quite quiet'}
+    camera: {at: [60, 120], look_at: [58, 126], lens: normal, height: eye}
+    positions: {lances: [58, 125]}
+    shot: medium shot
+    action: a man with his arm off sits against a tree, quite quiet
+    lighting: firelight
+    text:
+      - {type: narration, text: "Six. Eight. I had no right to count."}
+  # ── The stone in the stream ─────────────────────────────────────────────────
+  - id: p53
+    frame: full
+    scene_break: true
+    location: charcoal_clearing
+    characters: [wren]
+    pose: {wren: 'crawling on hands and knees along the ground past the roof of the overturned cart, wrists and ankles bare, hands flat on the ground, backs up, smooth and unmarked, the blue gown torn'}
+    camera: {at: [64, 64], look_at: [70, 70], lens: normal, height: low}
+    positions: {wren: [69, 69]}
+    shot: low medium shot
+    action: she crawls away in the shadow of the cart lying on its side, behind a pile of baggage; behind her men and drakes fight and nobody looks at her
+    lighting: firelight
+    scene: 'Night in the charcoal clearing. Drakes have broken into the camp and knocked the prison cart over; it lies on its side. Wren, free of her irons, with bare wrists and ankles, is getting away while nobody looks at her. '
+    injury: {wren: a raw red graze round her right ankle}
+    props: [prison_cart_wreck]
+  - id: p54
+    frame: wide
+    location: charcoal_clearing
+    characters: [wren, ash_drake]
+    pose: {wren: 'lying flat on her belly on the ground, face down, wrists and ankles bare, hands flat, backs up', ash_drake: 'many drakes running past on both sides of her, low on all four legs, not touching her'}
+    camera: {at: [64, 58], look_at: [68, 70], lens: wide, height: low}
+    positions: {wren: [68, 68], ash_drake: [66, 66]}
+    shot: low wide shot along the ground
+    action: she lies face down on the ground; on both sides of her grey drakes run past toward the camp, leaving a clear space round her
+    lighting: firelight and smoke
+    injury: {wren: ''}
+    scene: Night in the charcoal clearing. Drakes have broken into the camp and knocked the prison cart over; it lies on its side. Wren, free of her irons, with bare wrists and ankles, is getting away while nobody looks at her. The drakes are coming to her call, but they run round her and do not touch her.
+  - id: p55
+    frame: full
+    location: charcoal_clearing
+    characters: [wren]
+    pose: {wren: 'face down in the leaf-mould, straining, wrists bare, both fists clenched in the dead leaves in front of her, backs of both hands to the viewer, smooth and unmarked, nothing else in her hands'}
+    shot: close-up
+    action: lying flat, she strains with her whole body to pull something back that cannot be seen; there is no rope and nothing in her hands
+    lighting: firelight
+    text:
+      - {type: narration, text: "They didn't stop. They had come, and found a camp. There was meat."}
+    scene: Night in the charcoal clearing. Drakes have broken into the camp and knocked the prison cart over; it lies on its side. Wren, free of her irons, with bare wrists and ankles, is getting away while nobody looks at her. She lies flat in the leaf-mould and fights to stop the call she sent out, so that no more drakes come.
+    injury: {wren: ''}
+  - id: p56
+    frame: wide
+    location: charcoal_clearing
+    characters: []
+    style_ref: panels/22-p07.png
+    camera: {at: [70, 76], look_at: [70, 100], lens: normal, height: low}
+    shot: low shot across the ground at a baggage cart
+    action: forty paces off, at the baggage wagon in the smoke, the shapes of drakes round it, white jars spilled on the ground
+    props: [dawnmilk_jar]
+    lighting: firelight, smoke
+    text:
+      - {type: speech, speaker: offpanel, text: "Oh, Dawn, oh please, oh..."}
+  - id: p57
+    frame: full
+    gap: pause
+    location: charcoal_clearing
+    characters: [wren]
+    pose: {wren: 'lying on her belly in the dirt, wrist bare, her fist closed on dead leaves, the back of the hand to the viewer, dirty but with no wound, face in the leaf-mould, very still'}
+    shot: close-up
+    action: she lies in the dirt, her hand full of dead leaves, and doesn't turn her head
+    lighting: firelight
+    text:
+      - {type: narration, text: "I'd like to say I crawled the forty paces. I wasn't. I lay there."}
+      - {type: narration, text: "I said that I couldn't promise."}
+    injury: {wren: ''}
+    scene: Night in the charcoal clearing. Drakes have broken into the camp and knocked the prison cart over; it lies on its side. Wren, free of her irons, with bare wrists and ankles, is getting away while nobody looks at her. Behind her, forty paces off, the drakes have reached Sister Aubrey, who is screaming. Wren cannot help her and does not look.
+  - id: p58
+    frame: inset
+    location: charcoal_clearing
+    characters: [wren]
+    pose: {wren: 'eyes squeezed shut in the dirt, wrist bare, the back of her hand to the viewer, dirty but with no wound'}
+    shot: extreme close-up
+    action: close by, somebody's scream has stopped; she squeezes her eyes shut
+    lighting: firelight
+    injury: {wren: ''}
+  # ── The ride ────────────────────────────────────────────────────────────────
+  - id: p59
+    frame: tall
+    scene_break: true
+    location: greywood
+    characters: [wren]
+    pose: {wren: 'running through the black trees, blue gown torn to the knee, wrists and ankles bare, backs of both hands to the viewer, smooth and unmarked'}
+    shot: low shot from ahead
+    action: she runs through the black wood toward the viewer, the gown torn to the knee, the orange glare small behind her
+    lighting: night, a distant orange glare through the trunks behind her
+    injury: {wren: a raw red graze round her right ankle}
+    scene: Night in the Greywood. Wren has escaped and runs. The burning camp is behind her.
+  - id: p60
+    frame: wide
+    location: greywood
+    characters: []
+    style_ref: panels/22-p07.png
+    shot: wide shot of a dark wood with light flashing far behind
+    action: behind her through the trunks the long tearing sheet of the captain's light going again and again across the sky
+    lighting: white-gold flashes far off through black trees
+    text:
+      - {type: narration, text: "I heard men calling one another's names."}
+  - id: p61
+    frame: full
+    location: greywood_pool
+    characters: [wren]
+    pose: {wren: 'kneeling in nettles by a black pool with her forehead on a rotten log, shaking, being sick, wrists and ankles bare, backs of both hands to the viewer, smooth and unmarked'}
+    shot: medium shot
+    action: at a black pool on a bank she kneels in the nettles with her forehead on a rotten log and is sick for a long time, shaking
+    lighting: deep night
+    injury: {wren: ''}
+    scene: 'Deep in the Greywood, later that night. Wren has run until she cannot any more, and is sick: the drug, the calling, and the woman she left to die.'
+  - id: p62
+    frame: inset
+    location: greywood_pool
+    characters: []
+    style_ref: panels/22-p07.png
+    shot: close shot of an owl on a dark branch
+    action: an owl on a dark branch
+    lighting: deep night
+    text:
+      - {type: narration, text: "I knew it was done when I could hear the owls.", at: [0.051, 0.956]}
+  # ── How ─────────────────────────────────────────────────────────────────────
+  - id: p63
+    frame: full
+    scene_break: true
+    location: clearing_ridge
+    characters: [wren]
+    pose: {wren: 'lying on her belly in bracken on a ridge, looking down, wrists and ankles bare'}
+    camera: {at: [70, 176], look_at: [70, 160], lens: normal, height: low}
+    positions: {wren: [70, 168]}
+    shot: low shot through bracken
+    action: at dawn she lies on her belly in the bracken on the ridge above the clearing and looks down
+    lighting: grey dawn, still
+    injury: {wren: ''}
+    scene: 'Dawn after the fight. The fires are out, the dead lie in the clearing, the prison cart lies wrecked on its side. Wren, free, with bare wrists and ankles, hides in the bracken on the ridge and watches Crewe below. '
+  - id: p64
+    frame: bleed
+    location: charcoal_clearing
+    characters: [ash_drake, mire_serpent, slag_back]
+    pose: {ash_drake: 'dead drakes lying in heaps, necks twisted, dead, no glow', mire_serpent: 'dead, cut in half, no glow', slag_back: 'dead on its side, no glow'}
+    camera: {at: [70, 168], look_at: [70, 75], lens: wide, height: high}
+    positions: {ash_drake: [66, 82], mire_serpent: [80, 78], slag_back: [56, 76]}
+    shot: high wide shot down into the clearing
+    action: very quiet; the fires out, long grey threads of smoke going straight up in the still air; the clearing grey and torn and trodden; dead drakes in heaps with their necks twisted and wings spread like dirty sails, a slag-back on its side, a mire-serpent cut in half
+    lighting: grey dawn, the dead dull and grey, no glow
+    text:
+      - {type: narration, text: "I counted fifty. I stopped."}
+    props: [prison_cart_wreck]
+    scene: Dawn after the fight. The fires are out, the dead lie in the clearing, and the prison cart lies wrecked on its side in the middle of it. Nobody is moving.
+  - id: p65
+    frame: full
+    location: charcoal_clearing
+    characters: []
+    extras: a dead young knight in a dirty white surcoat lying on his side on trampled grass, no helm, fair hair, a pale thin moustache, one arm folded under him
+    style_ref: panels/22-p07.png
+    camera: {at: [64, 88], look_at: [68, 84], lens: tele, height: high}
+    shot: telephoto down at a body on the grass
+    action: men lie among them in surcoats that aren't white; six; the last quite young, no helm, fair hair and a little pale moustache, one arm folded under him as a child lies in sleep
+    lighting: grey dawn
+    text:
+      - {type: narration, text: "Six. And the Sister."}
+  - id: p66
+    frame: full
+    location: charcoal_clearing
+    characters: [crewe]
+    pose: {crewe: 'standing beside the overturned cart, bareheaded, blood down the left side of his face, a dark rag round his thigh, sword grounded, upright'}
+    camera: {at: [60, 76], look_at: [70, 70], lens: normal, height: eye}
+    positions: {crewe: [68, 70]}
+    shot: medium shot
+    action: the overturned cart lies on its side, one wheel still turning slowly in the dawn wind; beside it a tall man in white, bareheaded, blood down the left side of his face and a dark rag round his thigh, stands with his sword grounded, as a man stands who doesn't intend to be seen sitting down
+    props: [prison_cart]
+    lighting: grey dawn
+  - id: p67
+    frame: full
+    location: charcoal_clearing
+    characters: [crewe]
+    pose: {crewe: 'bending down stiffly with a hand on his thigh, looking into the smashed door at the end of the cart, which lies on its side'}
+    camera: {at: [64, 74], look_at: [70, 70], lens: normal, height: eye}
+    positions: {crewe: [69, 70]}
+    shot: medium shot
+    action: the black cart lies on its side, wheels in the air; he bends slowly and looks in through its smashed door
+    props: [prison_cart_wreck]
+    lighting: grey dawn
+    scene: Dawn after the fight. The fires are out, the dead lie in the clearing, the prison cart lies wrecked on its side. Crewe is looking for how his prisoner got out.
+  - id: p68
+    frame: full
+    location: charcoal_clearing
+    characters: [crewe]
+    pose: {crewe: 'holding up a small bent steel pin between finger and thumb in the grey light'}
+    shot: close-up
+    action: he picks up something small and bright and holds it up in the grey light between a finger and thumb
+    props: [hairpin]
+    lighting: grey dawn
+  - id: p69
+    frame: inset
+    location: clearing_ridge
+    characters: [wren]
+    pose: {wren: 'in the bracken, her bare right hand going to her hair, wrist bare, the back of the hand to the viewer, smooth and unmarked'}
+    camera: {at: [70, 172], look_at: [70, 168], lens: tele, height: low}
+    positions: {wren: [70, 168]}
+    shot: close-up
+    action: her hand goes to her hair
+    lighting: grey dawn
+    injury: {wren: ''}
+    scene: Dawn after the fight. The fires are out, the dead lie in the clearing, the prison cart lies wrecked on its side. Wren, free, with bare wrists and ankles, hides in the bracken on the ridge and watches Crewe below. He has found the hairpin, and she remembers where she left it.
+  - id: p70
+    frame: full
+    location: charcoal_clearing
+    characters: [crewe]
+    pose: {crewe: 'standing at the smashed end of the cart that lies on its side, open shackles at his feet, looking from them up toward the wood and the ridge'}
+    camera: {at: [70, 60], look_at: [70, 74], lens: normal, height: eye}
+    positions: {crewe: [70, 70]}
+    shot: medium shot
+    action: four open shackles and a chain lie on the broken boards, their locks undone; he looks up from them at the long black wall of the wood
+    lighting: grey dawn
+    scene: Dawn after the fight. The fires are out, the dead lie in the clearing, the prison cart lies wrecked on its side. Crewe has found the irons, unlocked and not broken, and works out which way she went.
+    props: [prison_cart_wreck, church_chains]
+  - id: p71
+    frame: full
+    location: clearing_ridge
+    characters: [wren]
+    pose: {wren: 'lying utterly still in the bracken, face in the dirt, her bare hand beside her face, wrist bare, the back of the hand smooth and unmarked'}
+    camera: {at: [70, 176], look_at: [70, 168], lens: normal, height: low}
+    positions: {wren: [70, 168]}
+    shot: close shot in bracken
+    action: she lies very still, a thing in the bracken a hundred paces off
+    lighting: grey dawn
+    text:
+      - {type: narration, text: "He didn't see me. I'm certain of it."}
+    injury: {wren: ''}
+    scene: 'Dawn after the fight. The fires are out, the dead lie in the clearing, the prison cart lies wrecked on its side. Wren, free, with bare wrists and ankles, hides in the bracken on the ridge and watches Crewe below. '
+  - id: p72
+    frame: full
+    location: charcoal_clearing
+    characters: [crewe]
+    pose: {crewe: 'saying a word softly to nobody, the pin in his fingers'}
+    shot: extreme close-up
+    action: he says something to nobody, quite softly; she sees his lips move
+    props: [hairpin]
+    lighting: grey dawn
+    text:
+      - {type: narration, text: "How?"}
+  - id: p73
+    frame: inset
+    location: charcoal_clearing
+    characters: [crewe]
+    pose: {crewe: 'tucking the pin into his belt, turning away'}
+    shot: close-up
+    action: he puts the pin in his belt and turns away
+    props: [hairpin]
+    lighting: grey dawn
+    text:
+      - {type: narration, text: "He'd looked at the locks. He had been surprised at how it left.", at: [-0.012, 0.961]}
+  - id: p74
+    frame: wide
+    location: greywood
+    characters: [wren]
+    facing: {wren: back}
+    pose: {wren: 'walking away into the misty wood, seen from behind, arms at her sides, wrists and ankles bare'}
+    shot: wide shot from behind into a misty wood
+    action: somewhere in the wood a horn blows one long flat slow note, calling in the living; she goes
+    lighting: grey dawn mist
+    text:
+      - {type: sfx, text: "HOOOOOOO", at: [0.689, 0.79]}
+      - {type: narration, text: "I went."}
+    injury: {wren: ''}
+    scene: Dawn after the fight. The fires are out, the dead lie in the clearing, the prison cart lies wrecked on its side. Wren turns her back on it and goes, alone and free.

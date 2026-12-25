@@ -32,6 +32,12 @@ panels:
     location: rooftop           # key from bible.locations, which fixes interior/exterior
     characters: [mara]          # bible keys. Everyone visible and nobody else.
     extras: null                # e.g. "a crowd of distant silhouettes"
+    scene: Mara has been on watch alone all night; nobody else is on the roof yet   # what is going on, in plain facts.
+                                # Carries to later panels at this location until a new scene:, `scene: none` or scene_break
+    present: {tunde: {at: [2, 3], pose: asleep under a tarpaulin}}   # everyone else here (needs a map). Carries until moved or null
+    unseen: [tunde]             # optional: leave someone present out of this panel
+    injury: {mara: ""}          # optional: what shows of a wound in THIS frame, in place of the ledger's text ("" = none of it shows)
+    state_at: p12               # optional, for panels added later: use the ledger as of that panel, not of this one's number
     shot: wide establishing shot, high angle
     action: Mara crouches at the roof edge, binoculars raised toward the ruined skyline
     lighting: flat grey overcast daylight

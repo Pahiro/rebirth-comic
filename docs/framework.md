@@ -3,11 +3,13 @@
 What to do when you write a chapter, change approved prose, or finish an arc. The order is fixed:
 
 ```
-Plan → Draft → Housekeeping → Review → Bennet signs off the prose → AUDIO → Bennet's comic go → COMIC
+Plan → Draft → Housekeeping → Review → AUDIO (Bennet listens) → Bennet signs off the prose → Bennet's comic go → COMIC
 ```
 
-Audio is requested the moment the prose is approved. The comic waits for a second, separate go from Bennet.
-Nothing is built from prose that isn't approved on its **current text**.
+Bennet reviews chapters by listening (2026-12-17): audio is requested as soon as a chapter is reviewed, and he
+approves the prose after hearing it. Any change he asks for is a patch re-queue (only changed lines re-render).
+The comic waits for a separate go from Bennet, and nothing for the comic is built from prose that isn't approved
+on its **current text**.
 
 The tracker is `python prose/story/tools/pipeline.py` (use `python` on Windows). It hashes each chapter at each
 stage, so any later edit shows up as `OLD`. State: `prose/story/working/pipeline.json` (never hand-edit).
@@ -29,11 +31,19 @@ stage, so any later edit shows up as `OLD`. State: `prose/story/working/pipeline
 
 ---
 
+**The rewrite (from 2026-12-22).** Parts of Season 1 and arc 4 are being rewritten (57 chapters): `prose/story/plan/rewrite-framework.md`. Drafts go
+in `prose/rewrite/` under new numbers. `pipeline.py` only knows `prose/chapters/`
+and its old numbers. Audio for a rewritten chapter: `audio/labels/rw-NN.txt`, `build.py rw-NN`, then `handoff_queue.py NN --rewrite [--reuse OLD] --push`.
+It gets its own request list and shelf folder, so it never replaces an old chapter. Digests go in `prose/rewrite/digests/`.
+
 ## 1. A new chapter
 
-**A. Plan** (CLAUDE.md "Before writing a new chapter"): read the bible and arc outline, previous chapter, callback
-ledger; write the scene list and the timeline / who-knows-what into the arc outline. **Gate: Bennet signs off the
-scene list.** No prose before that.
+**A. Plan** (CLAUDE.md "Before writing a new chapter"): read the reading set (`plan/series-map.md`,
+`characters/voices.md`, the arc outline, the files of the characters on the page, the previous chapter; grep the
+rest of the bible for the rules the chapter touches) and the callback ledger; write the **wants** (one line per
+person on the page), then the scene list and the timeline / who-knows-what into the arc outline. **Gate: Bennet
+signs off the scene list.** No prose before that. For a pilot, a new chapter or a risky one, run `story-judge` on the scene
+list first and show Bennet its verdict with it.
 
 **B. Draft** `prose/chapters/ch-NN.md`.
 
@@ -44,7 +54,10 @@ scene list.** No prose before that.
 4. Audio labels can wait until approval, but if the chapter introduces a **new speaking character**, add them to
    `audio/cast.yaml` now so voice samples can start early (see §4).
 
-**D. Review** (cheap by design, see `characters/_protocol.md`):
+**D. Review.** Per chapter (from 2026-12-17, to save usage): Claude runs CLAUDE.md "Review the draft" and
+`working/review-checklist.md` itself, with no agents, then `pipeline.py mark N reviewed`. The agent round below
+runs **once per arc, at the arc's end** (§3), in batch; per chapter only if Bennet asks, or `first-reader` on a
+climax chapter. Steps for an agent round (cheap by design, see `characters/_protocol.md`):
 1. `pipeline.py review-plan N` lists the agents to run. Absent characters are skipped, not run. Then
    `python prose/story/tools/chapter.py prepare N` (`prepare` = the review prep): it writes the mechanical repeat
    candidates (`working/repeats/ch-NN.md`) and, for each present character, a **witness slice**
@@ -62,7 +75,8 @@ scene list.** No prose before that.
 **E. Prose sign-off.** Show Bennet the chapter with: plants and payoffs, what the prose invented, anything he may
 want to override, and the open findings. When he approves: `pipeline.py approve N`.
 
-**F. Audio, immediately after E**, see §4.
+**F. Audio, straight after D** (before E, so Bennet can listen), see §4. Bennet's go to push stands for
+reviewed chapters (2026-12-17).
 
 **G. Comic, after a separate go from Bennet**, see §5.
 
@@ -89,7 +103,7 @@ plan is what's wrong, fix the plan.
 
 `pipeline.py arc-end N` prints the status and checklist. In order:
 
-1. **Range reviews:** `first-reader` over the whole arc, then `repeat-checker` over the arc, then present characters
+1. **Range reviews:** `story-judge` over the arc first (is it good? fix the story before the details), then `first-reader` over the whole arc, then `repeat-checker` over the arc, then present characters
    in batch (`chapter.py arc N` prints each character's chapter list and the batch prompt; run `chapter.py prepare N`
    for each chapter first so the slices exist; `chapter.py ledgers 30-44` lists missing ledger rows). Sift findings
    into `reviews/arcN-*.md`.
@@ -98,18 +112,23 @@ plan is what's wrong, fix the plan.
 3. **Continuity pass:** timeline and ages, who-knows-what, villain fates, callback ledger resolved or carried forward.
 4. **Threads and repeats register** updated for the whole arc.
 5. **Plan matches prose:** `outline-arcN.md` and `ending-and-arcs.md` as written; new lore indexed in CLAUDE.md.
-6. **Arc summary for Bennet:** plants, payoffs, inventions, decisions he may override, open findings.
+6. **Arc summary for Bennet, by ear:** plants, payoffs, inventions, decisions he may override, open findings.
+   Write it as a listening script in `audio/reviews/` (plain paragraphs, no tables or paths, numbers in words) and
+   render it locally: `audio/tools/review_tts.sh audio/reviews/FILE.md` (soundstage Qwen3-TTS on this machine;
+   the MP3 lands beside the script). The same goes for a new arc's plan in `plan/series-map.md` before its sign-off.
 7. **New characters:** each speaking or recurring one gets a character file, an agent in `.claude/agents/`, a
    `CAST` entry in `build_presence.py`, and a voice in `audio/cast.yaml`.
 8. **Sign-off:** `pipeline.py mark arcN reviewed`, Bennet approves, `pipeline.py approve arcN`.
 9. **Audio for the whole arc** (§4), then, on Bennet's go, the comic (§5).
-10. **Next arc:** write `outline-arc(N+1).md` with scene lists; get sign-off before any prose.
+10. **Next arc:** check the arc's section of `plan/series-map.md` against what this arc actually wrote (update the
+    map if the prose moved anything), then write `outline-arc(N+1).md` from it with wants and scene lists; get
+    sign-off before any prose.
 
-## 4. Audio (first step after approval)
+## 4. Audio (pushed on review, before approval)
 
 Per approved chapter, run `pipeline.py audio SPEC` (dry run), then `--push`. It does this and refuses otherwise:
 
-1. Prose approved on its current text.
+1. Prose reviewed (or approved) on its current text.
 2. `audio/labels/ch-NN.txt` exists. **You write it** (who reads each quote); `build.py` fails if a quote is unlabelled.
 3. `build.py ch-NN` builds `audio/scripts/ch-NN.json`.
 4. **Every voice in the script is approved in `audio/cast.yaml`.** A chapter with an unapproved voice must not be produced.
@@ -148,7 +167,8 @@ Nothing is uploaded without `--push`. Don't push without Bennet's go for that ba
 | New lore | Bible file + CLAUDE.md table row |
 | Lore or plan contradicts a chapter | Fix the plan (or ask Bennet if the chapter looks wrong) |
 | Arc finished | §3, then audio, then comic |
-| Bennet approves prose | `approve`, then audio immediately |
+| Chapter reviewed | audio `--push` for Bennet to listen to |
+| Bennet approves prose (after listening) | `approve` |
 | Bennet gives comic go | `approve --comic`, then comic steps |
 
 ---

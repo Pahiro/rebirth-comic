@@ -1,5 +1,8 @@
 # Duke Merrow
 
+> **Edition 3 (2026-12-22):** he is sold to his own buyer in new ch 12, and is kept, used and questioned until arc 3. Plan: `plan/rewrite-framework.md`, scene list in `plan/outline-arc1.md`. Chapter
+> numbers below are the old ones.
+
 A great lord, famous for his charity, betrothed to Maribel Ashgrove (ch 8). This file is his inner life:
 what he has lived, how he talks, and what he knows chapter by chapter. Canon comes from the prose
 (`prose/chapters/`); when this file and the prose disagree, the prose wins and this file gets fixed.

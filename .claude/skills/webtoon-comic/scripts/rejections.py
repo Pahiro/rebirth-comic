@@ -16,10 +16,14 @@ rejected file to refsheets/rejected/, check_script.py --write, handoff.py COMIC 
 import argparse
 import json
 import re
+import sys
 import time
 from pathlib import Path
 
 import yaml
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from check_script import scenes_in_force  # noqa: E402
 
 
 def load_json(p, default):
@@ -55,6 +59,7 @@ def main():
         st = load_json(comic / "parts" / f"part-{n:02d}.status.json", {})
         script = yaml.safe_load((comic / "parts" / f"part-{n:02d}.yaml").read_text(encoding="utf-8"))
         panels = {p["id"]: p for p in script.get("panels") or []}
+        scenes = scenes_in_force(script.get("panels"))
         for pid, s in st.items():
             if s.get("state") != "rejected":
                 continue
@@ -64,11 +69,11 @@ def main():
                 continue            # already re-requested
             if art and art.stat().st_mtime > ts(s.get("at")) + 1:
                 continue            # newer art came back: it's up for review again
-            p = panels.get(pid, {})
+            p = {**panels.get(pid, {}), "scene": scenes.get(pid) or "(none set)"}
             out["panels"].append({
                 "part": n, "id": pid, "reason": s.get("note", ""), "at": s.get("at"),
                 "image": str(art.relative_to(comic)) if art else None, "last_request": rid,
-                "panel": {k: p[k] for k in ("frame", "location", "characters", "pose", "facing", "blocking", "extras",
+                "panel": {k: p[k] for k in ("scene", "frame", "location", "characters", "pose", "facing", "blocking", "extras",
                                             "camera", "positions", "shot", "action", "lighting", "props", "style_ref")
                           if k in p}})
 

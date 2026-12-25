@@ -75,3 +75,5 @@ chapter and how he learned it; what he suspects; what he has decided; what chang
 ### Ch 13 onward
 
 *(To be filled from review. Not yet written. He is named on the page from ch 16.)*
+
+**Arc 6 (decided 2026-12-20).** Asked about Ash by the Luminant, he won't lie and won't give her up, so the Church locks him in (ch 78; it no longer dismisses him). The Ninth breaks him out (ch 84). He won't leave without Clement, the man through the wall. He joins the Ninth.

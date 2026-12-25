@@ -1,5 +1,8 @@
 # Ending, the Seven Elders and series arcs (DRAFT v0.4)
 
+> **2026-12-22:** the ending, the Elders and the ages here still stand. What changes in arcs 1–4 is in `plan/rewrite-framework.md`
+> (57 chapters). Chapter numbers in this file are the old ones.
+
 A proposal to argue with. The target is about 150 chapters in three seasons, with a planned ending. It builds on
 `concept.md` and `outline-arc1.md`. Names marked (placeholder) are new.
 
@@ -212,6 +215,10 @@ again" beat were added. At 150, every Elder gets room and the human story doesn'
 between boss fights. The series is planned in **three seasons**, each ending on a strong turn, so
 there are natural places to pause production.
 
+**Arcs 4–10 in detail** (engines, wants, solutions, chapter one-liners) are in `series-map.md` (proposal,
+2026-12-17). Where the two differ, its §7 lists the changes awaiting Bennet's sign-off; this file stays the
+record of decided lore.
+
 **Production reality check.** Parts 1–3 averaged about 67 panels a chapter (52, 64, 85). At that
 rate, 150 chapters is roughly 10,000 panels. That is the real reason a local pipeline with our own
 LoRA matters. Later chapters could be leaner, at 40–60 panels like most webtoons.
@@ -221,7 +228,7 @@ LoRA matters. Later chapters could be leaner, at 40–60 panels like most webtoo
 | **1** | 1. Ninth Grade | 1–14 | 0–15 | Rebirth, the bargain, the first drake, the trials, Merrow's charity and **finding Rook (4)**, Rusk's death. | Vharoth wakes |
 | | 2. The Iron Company | 15–29 | 15–17 | Mercenary in disguise in the war's first campaigns. Gage and the brothers who don't know her. Rook (4–6) is hidden with a foster family; Wren visits as "the soldier", with a carved animal each time. Brenna forges her sword. Her first true dragon. **Old Tam dies, ten years early, because she saved Gage.** Ends on **Rook's first breath** (6): kept from the Kindling Rite, where the Church takes pale-eyed children, she's taught the Ninefold Draw by Wren on the hill the morning the village children go down to the stone. No Kindling on any register is one of the threads that lead to the Fenns' door in arc 3. | — |
 | | 3. The Examination | 30–44 | 17–18 | Ashgrove's debts; Baron Voss, creditor and the Church's agent. The Church, its eye back on her after the Gazette and Merrow's raving, orders her to an Examination under Voss's roof. She passes every test she can beat; Voss's hand finds her; she kills him in self-defence. Her father strikes her name from the Roll in front of the Church (the only legal door), the Church takes her and forces dawnmilk, and she escapes twenty Lances by letting the Drover's pull loose in the Greywood. Maribel fetches Rook before the Church comes. She **founds her own company, the Ninth.** The Fenns live. *Season 1 ends.* | — |
-| **2** | 4. The Drowned Queen | 43–58 | 18–19 | The Saltreach sea war and the Church hatchery. **Rook is lost at sea** (see below). Sarneth dies in Wren's grief. | **Sarneth** (battle) |
+| **2** | 4. The Drowned Queen | 45–58 | 18–19 | The Saltreach sea war and the Church hatchery. **Rook is lost at sea** (see below). Sarneth dies in Wren's grief. | **Sarneth** (battle) |
 | | 5. The Living Mountain | 59–74 | 19–21 | The tribal war. Halden's village order; **Joren is branded** and drifts into the Ninth. Rook (8–10) takes up the spear. | **Ostrakar** (willing) |
 | | 6. The Ghost of Solmere | 75–88 | 21–22 | Capital intrigue and honeypots. Hesk in the undercity. **Midpoint reveal:** the earlier regressors and what the Elders are. *Season 2 ends* on Rook seeing Wren's shadow move wrong, discovering the hearts Wren has hidden from her, and stepping back from her for the first time. | **Hesk** (willing) |
 | **3** | 7. The Rot-Mother | 89–104 | 22–24 | Morvaine's plague and the Ardent Empire invasion. She nearly breaks her rule; Rook (11–13) stops her. Joren in the sick-houses. | **Morvaine** (battle) |

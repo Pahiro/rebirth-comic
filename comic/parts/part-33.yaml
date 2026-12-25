@@ -1,0 +1,712 @@
+# Part 33: What I Know (prose/chapters/ch-33.md). Three nights after the baron's visit; late summer, year 3.
+# Midnight, the kitchen: Quill on a borrowed pony in the rain ("You've a damp kitchen"; Nib in the stable with two
+# buckets of oats). "Eleven coppers the bushel"; the hill farms holding; "I'd not call it mad ... I'd as soon you never
+# told me what." "I won't." The Rake: a well-coated surveyor from the Ironhills asking after it twice; "The Rake strikes
+# in the spring." "Then we shall sit on it like hens." Too late for the quarter: "It's always the frost." Earlier that
+# morning in the upstairs passage, Maribel with eleven lenders and nine polite answers; Wren tells her the true thing:
+# Quill, the grain, the claim, the hole in the ground, since fifteen; "You're the cleverest person in this whole
+# house"; "I'll write the letters." Noon next day: Tomas Reyne on a grey mare; the two handfuls of wheat; the Compact
+# ("not in a trade. He's in a government"); his quick look at Maribel; no magic in it; "Would you like some tea?" He
+# goes red. Dawn: the marsh, barefoot on the causeway; she lets go of the door; the deep hum of a spring; "you're ours";
+# Maribel, skirts kilted, "It's wet and no use"; she comes out barefoot to take her hand.
+# Looks: Wren in the grey linen day dress (barefoot at the marsh, boots round her neck); Maribel in slate blue (at the
+# marsh, skirts kilted to the knee, hair coming down, shoes in hand). Quill soaked through.
+# New: tomas_reyne (sheet), quill_pony, reyne_mare (no sheets); ashgrove_marsh (sheet); props grain_samples,
+# letters_bundle, grain_sacks.
+# DRAFT 2026-12-10 for Bennet's review.
+part: 33
+part_title: What I Know
+cover: p51
+panels:
+  # ── Midnight ────────────────────────────────────────────────────────────────
+  - id: p01
+    frame: wide
+    scene_break: true
+    location: manor_front
+    characters: [quill, quill_pony]
+    pose: {quill: 'riding a short-legged pony up a dark back lane in the rain, collar up, hat dripping', quill_pony: 'picking its way, ears back'}
+    shot: wide shot of a dark lane in rain
+    action: at midnight in the rain a thin man on a short bad-tempered pony picks his way up the back lane behind the dairy toward one candle in a scullery window
+    lighting: night, rain, one candle in a window
+    text:
+      - {type: narration, text: "Quill came to the kitchen door at midnight, on a borrowed pony, in the rain.", at: [0.704, 0.912]}
+  - id: p02
+    frame: full
+    location: manor_kitchen
+    characters: [wren]
+    pose: {wren: 'sitting in the dark by the hearth with her feet on the fender and a cup in her hand, waiting'}
+    shot: medium shot
+    action: in the dark kitchen she sits up with her feet on the fender and a cold cup of small beer, waiting
+    lighting: dark, one candle in the scullery window, embers
+  - id: p03
+    frame: full
+    location: manor_kitchen
+    characters: [quill]
+    pose: {quill: 'standing on the flags dripping, collar up, looking round like a man valuing a house'}
+    shot: medium shot
+    action: the latch lifts and the thin pawnbroker comes in out of the wet, soaked, and stands on the flags looking round at the long kitchen like a man who has come to value a house
+    lighting: one candle
+    text:
+      - {type: speech, speaker: quill, text: "Little miss.", to: [0.319, 0.112], at: [0.243, 0.067]}
+      - {type: speech, speaker: offpanel, text: "Quill.", at: [0.702, 0.361]}
+  - id: p04
+    frame: full
+    location: manor_kitchen
+    characters: [quill]
+    pose: {quill: taking off his hat and shaking the rain off it}
+    shot: medium close-up
+    action: he shakes the rain off his hat
+    lighting: candlelight
+    text:
+      - {type: speech, speaker: quill, text: "You've a damp kitchen. Nib's in the stable with Hob, eating all the oats. I told him one bucket. He took two.", at: [0.308, 0.537], to: [0.402, 0.323]}
+      - {type: speech, speaker: offpanel, text: "I'll count them.", at: [0.686, 0.727], wrap: 0.216}
+  - id: p05
+    frame: inset
+    location: ashgrove_stables
+    characters: [nib, groom]
+    pose: {nib: 'sitting on an upturned bucket eating oats out of a second bucket with his hand', groom: 'leaning on a stall door watching him'}
+    shot: medium shot
+    action: in the lantern-lit stable the street boy sits on one bucket eating out of another while the one-armed groom leans on a stall door watching him
+    lighting: one lantern, rain outside
+  - id: p06
+    frame: full
+    location: manor_kitchen
+    characters: [quill, wren]
+    pose: {quill: 'sitting across the table from her, head on one side, studying her face', wren: sitting}
+    shot: medium two-shot across the table
+    action: he sits down across the table from her in the candlelight, soaked, and studies her face with his head on one side
+    lighting: one candle between them
+    text:
+      - {type: speech, speaker: quill, text: "You've had news.", wrap: 0.244, to: [0.291, 0.385], at: [0.228, 0.231]}
+      - {type: speech, speaker: wren, text: "Voss.", to: [0.727, 0.367], at: [0.684, 0.267]}
+  - id: p07
+    frame: inset
+    location: manor_kitchen
+    characters: [quill]
+    pose: {quill: taking the pen from behind his ear and turning it in his fingers}
+    shot: close-up
+    action: he takes the pen from behind his ear and begins to turn it in his long fingers
+    lighting: candlelight
+    text:
+      - {type: speech, speaker: quill, text: "Quite. I'll say mine first, and we shall see which of us is the more cheerful.", at: [1.038, 0.915], to: [0.505, 0.498]}
+  - id: p08
+    frame: full
+    gap: pause
+    location: manor_kitchen
+    characters: [quill]
+    pose: {quill: not smiling}
+    shot: close-up
+    action: the pawnbroker, unsmiling
+    lighting: candlelight
+    text:
+      - {type: speech, speaker: quill, text: "Eleven coppers the bushel.", at: [0.273, 0.499], to: [0.541, 0.306]}
+  - id: p09
+    frame: full
+    location: manor_kitchen
+    characters: [quill]
+    pose: {quill: setting the pen down flat}
+    shot: medium close-up
+    action: he sets the pen down
+    lighting: candlelight
+    text:
+      - {type: speech, speaker: quill, text: "Four coppers in the autumn. Six at the thaw.", to: [0.572, 0.198], at: [0.366, 0.113]}
+      - {type: speech, speaker: quill, text: "It's the factors, holding it back in the southern barns and letting it out a sack at a time.", to: [0.614, 0.276], at: [0.359, 0.461]}
+      - {type: speech, speaker: quill, text: "The hill farms are holding what you paid for. I told them to wait for the frost, and they've waited.", to: [0.622, 0.262]}
+  - id: p10
+    frame: full
+    location: manor_kitchen
+    characters: [quill]
+    pose: {quill: looking at his long hands on the table}
+    shot: medium close-up
+    action: he looks at his long hands
+    lighting: candlelight
+    text:
+      - {type: speech, speaker: offpanel, text: "They'll sell at the frost?"}
+      - {type: speech, speaker: quill, text: "At fourteen, if I'm any judge. Fifteen if the winter's hard.", at: [0.675, 0.518], to: [0.523, 0.303]}
+  - id: p11
+    frame: full
+    location: manor_kitchen
+    characters: [quill]
+    pose: {quill: raising his eyes to her}
+    shot: close-up
+    action: he raises his eyes
+    lighting: candlelight
+    text:
+      - {type: speech, speaker: quill, text: "Twenty years in my trade, and I have never had a thing go the way you said it would. Not once.", at: [0.692, 0.731], to: [0.495, 0.416]}
+      - {type: speech, speaker: quill, text: "You said the war was coming, and it came. You said Merrow's ledger, and it was. I used to say you were mad.", to: [0.46, 0.458]}
+  - id: p12
+    frame: full
+    location: manor_kitchen
+    characters: [quill]
+    pose: {quill: clearing his throat slightly}
+    shot: close-up
+    action: he clears his throat very slightly, as at something he'd rather not have said
+    lighting: candlelight
+    text:
+      - {type: speech, speaker: quill, text: "I'd not call it mad. I'd call it something I don't have a word for. And I'd as soon you never told me what.", at: [0.315, 0.607], to: [0.589, 0.381]}
+  - id: p13
+    frame: inset
+    location: manor_kitchen
+    characters: [wren]
+    pose: {wren: looking at him across the candle}
+    shot: close-up
+    action: she thinks of all the answers, all true, none an answer
+    lighting: candlelight
+    text:
+      - {type: speech, speaker: wren, text: "I won't.", at: [0.127, 0.116], to: [0.515, 0.49]}
+      - {type: speech, speaker: offpanel, text: "Good. Now. The Rake.", at: [-0.035, 0.776], wrap: 0.294}
+    style_ref: panels/33-p12.png
+  - id: p14
+    frame: full
+    location: manor_kitchen
+    characters: [quill]
+    pose: {quill: tapping the pen on the table}
+    shot: medium close-up
+    action: he taps the pen on the table
+    lighting: candlelight
+    text:
+      - {type: speech, speaker: quill, text: "Somebody wants it. A respectable gentleman came into the shop, well coated, from the Ironhills.", at: [0.635, 0.688], to: [0.611, 0.3]}
+      - {type: speech, speaker: quill, text: "He asked whether I knew a man who'd sold a claim called Lowrie's Rake for the price of a mule. Then again, by letter.", to: [0.553, 0.317], at: [0.31, 0.954]}
+  - id: p15
+    frame: inset
+    location: quill_shop
+    characters: [quill]
+    extras: 'the customer, a surveyor from the mining hills: a stout, broad-backed man of about fifty with short sandy hair and a sunburnt bald crown, clean-shaven, in a spotless pale-grey wool overcoat with a fur collar and good polished tan boots, a round grey hat under his arm; nothing behind his ear'
+    style_ref: panels/22-p07.png
+    shot: medium shot across a cluttered counter
+    action: a stout, sandy-haired customer in a clean pale-grey coat leans one elbow casually on the cluttered counter, his face turned away from us, while the thin dark-haired pawnbroker watches him from behind it; only one of the two is the pawnbroker, and nobody else is in the shop
+    lighting: daylight in a dim shop
+    pose: {quill: 'on the right, behind the counter, facing us, watching the customer with a shut, careful face, the quill pen behind his ear'}
+    blocking: 'two men who look nothing alike: the customer on the near side of the counter on the left, his back half to us; the pawnbroker behind the counter on the right'
+  - id: p16
+    frame: full
+    location: manor_kitchen
+    characters: [quill, wren]
+    pose: {quill: leaning forward, wren: listening}
+    shot: medium two-shot
+    action: he leans in over the candle
+    lighting: candlelight
+    text:
+      - {type: speech, speaker: wren, text: "Voss.", at: [0.829, 0.195], to: [0.786, 0.402]}
+      - {type: speech, speaker: quill, text: "Voss's people. A man sent to buy something and told not to look as though he wants it. Not twice.", at: [0.617, 0.65], to: [0.489, 0.308]}
+      - {type: speech, speaker: quill, text: "He has seen something there that we haven't.", to: [0.312, 0.446]}
+  - id: p17
+    frame: full
+    location: manor_kitchen
+    characters: [wren]
+    pose: {wren: putting her hands flat on the table}
+    shot: medium close-up
+    action: it comes out before she has decided to say it; she puts her hands flat on the table
+    lighting: candlelight
+    text:
+      - {type: speech, speaker: wren, text: "The Rake strikes in the spring.", to: [0.485, 0.273], at: [0.297, 0.463]}
+  - id: p18
+    frame: inset
+    location: manor_kitchen
+    characters: [quill]
+    pose: {quill: 'very still, soft'}
+    shot: close-up
+    action: the pawnbroker goes still
+    lighting: candlelight
+    text:
+      - {type: speech, speaker: quill, text: "Does it?", to: [0.366, 0.199], at: [0.015, 0.153]}
+  - id: p19
+    frame: full
+    location: manor_kitchen
+    characters: [wren]
+    pose: {wren: not looking at him}
+    shot: medium close-up
+    action: she doesn't look at him
+    lighting: candlelight
+    text:
+      - {type: speech, speaker: wren, text: "I think it does. I don't know the day.", at: [0.693, 0.459], to: [0.359, 0.313]}
+      - {type: speech, speaker: wren, text: "But a man drilling the Ironhills knows there's a vein under it, and he's afraid someone else will find it first.", at: [0.392, 0.713], to: [0.356, 0.363]}
+  - id: p20
+    frame: full
+    location: manor_kitchen
+    characters: [quill]
+    pose: {quill: 'sitting back, the rain on the window behind him'}
+    shot: medium shot
+    action: he sits a while with the rain going down the window behind him
+    lighting: candlelight, rain on the dark window
+    text:
+      - {type: speech, speaker: quill, text: "Then we shall not sell it. Not for the price of a mule or the price of a manor.", to: [0.471, 0.262]}
+      - {type: speech, speaker: quill, text: "We shall sit on it like hens.", to: [0.448, 0.422], at: [0.359, 0.604]}
+      - {type: speech, speaker: offpanel, text: "Yes.", at: [0.771, 0.786]}
+  - id: p21
+    frame: full
+    location: manor_kitchen
+    characters: [quill]
+    pose: {quill: rubbing his face with both hands}
+    shot: medium close-up
+    action: he rubs his face with both hands
+    lighting: candlelight
+    text:
+      - {type: speech, speaker: quill, text: "That's the rest of my news. It is all, I'm afraid, a little late for the quarter.", at: [0.339, 0.702], to: [0.513, 0.271]}
+  - id: p22
+    frame: full
+    location: manor_kitchen
+    characters: [quill]
+    pose: {quill: looking at the door}
+    shot: medium close-up
+    action: he looks at the door
+    lighting: candlelight
+    text:
+      - {type: speech, speaker: quill, text: "It's always the frost. If the grain were ready at midsummer I'd pay your father's paper out of my own box. Where's the sister?", at: [0.334, 0.675], to: [0.6, 0.373]}
+  # ── The passage ─────────────────────────────────────────────────────────────
+  - id: p23
+    frame: inset
+    location: manor_kitchen
+    characters: [wren]
+    pose: {wren: 'looking toward the dark door to the house'}
+    shot: close-up
+    action: she looks at the dark door to the house
+    lighting: candlelight
+  - id: p24
+    frame: full
+    scene_break: true
+    location: long_gallery
+    characters: [maribel]
+    pose: {maribel: 'standing in the passage holding an armful of letters against her chest like a child'}
+    shot: medium shot
+    action: that morning at eight in the long upstairs passage, rain on the gallery windows, the elder sister has stopped with her arms full of letters held against her chest the way you'd hold a child, her face the colour of paper
+    props: [letters_bundle]
+    lighting: grey rainy morning light
+    text:
+      - {type: narration, text: "I'd told her that morning."}
+  - id: p25
+    frame: full
+    location: long_gallery
+    characters: [maribel]
+    pose: {maribel: 'speaking quietly, holding the letters'}
+    shot: medium close-up
+    action: the elder sister speaks quietly
+    props: [letters_bundle]
+    lighting: grey morning
+    text:
+      - {type: speech, speaker: maribel, text: "I have written eleven lenders in six days. I have had nine answers. They are all the same answer. They are all polite.", at: [0.455, 0.615], to: [0.481, 0.35]}
+  - id: p26
+    frame: full
+    location: long_gallery
+    characters: [maribel]
+    pose: {maribel: looking down at the letters}
+    shot: close-up
+    action: she looks down at the letters
+    props: [letters_bundle]
+    lighting: grey morning
+    text:
+      - {type: speech, speaker: maribel, text: "I've been doing sums on the back of the grocer's bill for a week. It doesn't come out, Wren. Not with any figures I have.", at: [0.314, 0.596], to: [0.434, 0.369]}
+  - id: p27
+    frame: full
+    location: long_gallery
+    characters: [wren, maribel]
+    pose: {wren: 'facing her sister squarely, speaking plainly', maribel: holding the letters}
+    shot: medium two-shot
+    action: the younger sister says it to her face, in a plain voice
+    props: [letters_bundle]
+    lighting: grey morning
+    text:
+      - {type: speech, speaker: wren, text: "I know a thing that might.", at: [0.153, 0.07], to: [0.275, 0.183]}
+  - id: p28
+    frame: full
+    location: long_gallery
+    characters: [wren]
+    pose: {wren: 'speaking plainly, steady'}
+    shot: medium close-up
+    action: the first true thing she's said to her sister in two years that isn't about a bandage
+    lighting: grey morning
+    text:
+      - {type: speech, speaker: wren, text: "There is a man in Wendle called Quill. A farm on a hill, a bargain for grain, and a silver claim in the Ironhills.", at: [0.29, 0.689], to: [0.442, 0.369]}
+      - {type: speech, speaker: wren, text: "They're mine.", at: [0.663, 0.729], to: [0.501, 0.426]}
+  - id: p29
+    frame: inset
+    gap: pause
+    location: long_gallery
+    characters: [maribel]
+    pose: {maribel: 'staring, silent'}
+    shot: close-up
+    action: the elder sister says nothing for a long time
+    lighting: grey morning
+    text:
+      - {type: speech, speaker: maribel, text: "Yours?", at: [0.141, 0.087], to: [0.323, 0.236]}
+  - id: p30
+    frame: full
+    location: long_gallery
+    characters: [wren]
+    pose: {wren: struggling to say it}
+    shot: medium close-up
+    action: she doesn't know how to say it
+    lighting: grey morning
+    text:
+      - {type: speech, speaker: wren, text: "Through him. I've known for two years there would be a winter when the grain wasn't there.", at: [0.306, 0.753], to: [0.423, 0.378]}
+      - {type: speech, speaker: wren, text: "I put my wages in a hole in the ground.", at: [0.747, 0.765], to: [0.464, 0.365]}
+      - {type: speech, speaker: wren, text: "It's not going to be enough in six weeks.", at: [0.552, 0.978], to: [0.457, 0.358]}
+  - id: p31
+    frame: full
+    location: long_gallery
+    characters: [maribel, wren]
+    pose: {maribel: staring at her sister, wren: facing her}
+    shot: medium two-shot
+    action: the two sisters face each other in the passage
+    props: [letters_bundle]
+    lighting: grey morning
+    text:
+      - {type: speech, speaker: maribel, text: "You've been saving money?", at: [0.201, 0.321], to: [0.321, 0.162]}
+      - {type: speech, speaker: wren, text: "Yes.", at: [0.48, 0.313], to: [0.621, 0.236]}
+      - {type: speech, speaker: maribel, text: "For us?", at: [0.413, 0.544], to: [0.332, 0.164], wrap: 0.121}
+      - {type: speech, speaker: wren, text: "Yes.", at: [0.592, 0.628], to: [0.654, 0.231]}
+  - id: p32
+    frame: inset
+    location: long_gallery
+    characters: [maribel]
+    pose: {maribel: incredulous}
+    shot: close-up
+    action: the elder sister, incredulous
+    lighting: grey morning
+    text:
+      - {type: speech, speaker: maribel, text: "Since when?", at: [0.131, 0.116], to: [0.493, 0.461]}
+      - {type: speech, speaker: offpanel, text: "Since I was fifteen.", at: [0.93, 0.776]}
+  - id: p33
+    frame: full
+    location: long_gallery
+    characters: [maribel]
+    pose: {maribel: 'putting the letters down very carefully on a window seat and straightening them'}
+    shot: medium shot
+    action: she puts her letters down on the window seat very carefully, one on top of the other, and straightens them
+    props: [letters_bundle]
+    lighting: grey morning, rain on the window
+  - id: p34
+    frame: full
+    location: long_gallery
+    characters: [maribel]
+    pose: {maribel: 'turning round, crying silently, tears on her face'}
+    shot: close-up
+    action: she turns round; she's crying without a sound, as if apologising for it
+    lighting: grey morning
+    text:
+      - {type: speech, speaker: maribel, text: "You're the cleverest person in this whole house.", at: [0.203, 0.086], to: [0.493, 0.263]}
+  - id: p35
+    frame: inset
+    location: long_gallery
+    characters: [wren]
+    pose: {wren: 'laughing despite herself, her eyes nearly shut and creased at the corners, her chin down, looking away to one side'}
+    shot: close-up
+    action: a small helpless laugh escapes the younger sister, soft and warm and a little tearful, the lips only just parted, no wide grin and no teeth on show
+    lighting: grey morning
+  - id: p36
+    frame: full
+    location: long_gallery
+    characters: [maribel, wren]
+    pose: {maribel: 'wiping her face, chin up', wren: smiling}
+    shot: medium two-shot
+    action: the elder sister wipes her face and lifts her chin
+    lighting: grey morning
+    text:
+      - {type: speech, speaker: maribel, text: "Then I'll write the letters. Whatever it is. I'm good at it.", at: [0.204, 0.085], to: [0.457, 0.215]}
+      - {type: speech, speaker: maribel, text: "Somebody in this family has to be good at something you can say out loud.", at: [0.374, 0.555], to: [0.623, 0.359]}
+  # ── Reyne ───────────────────────────────────────────────────────────────────
+  - id: p37
+    frame: wide
+    scene_break: true
+    location: manor_front
+    characters: [tomas_reyne, reyne_mare]
+    pose: {tomas_reyne: 'riding up the back lane on a tall grey mare, a sack tied behind the saddle', reyne_mare: 'walking calmly'}
+    shot: wide shot
+    action: at noon the next day a thin young man rides up the back lane on a tall, sensible grey mare, a ledger in the saddle-bag and a sack of samples on the crupper
+    lighting: noon, clearing after rain
+  - id: p38
+    frame: full
+    location: manor_kitchen
+    characters: [tomas_reyne]
+    pose: {tomas_reyne: 'standing awkwardly in the kitchen, looking at grain sacks on the floor before anyone''s face'}
+    shot: medium shot
+    action: in the kitchen the young man's dark eyes go to the sacks of grain on the floor before they go to anyone's face; his big ink-stained hands don't know what to do with themselves
+    props: [grain_sacks]
+    lighting: noon light from the kitchen window
+  - id: p39
+    frame: full
+    location: manor_kitchen
+    characters: [tomas_reyne, maribel, wren]
+    pose: {tomas_reyne: giving a short bow, maribel: standing straight with her hands folded, wren: standing beside her}
+    shot: medium three-shot
+    action: he gives a short bow to the two sisters
+    lighting: noon light
+    text:
+      - {type: speech, speaker: tomas_reyne, text: "Lady Maribel. Lady Wren.", at: [0.163, 0.07], to: [0.301, 0.172]}
+      - {type: speech, speaker: wren, text: "Master Reyne.", at: [0.423, 0.121], to: [0.548, 0.18]}
+  - id: p40
+    frame: full
+    location: manor_kitchen
+    characters: [tomas_reyne]
+    pose: {tomas_reyne: 'pouring a handful of wheat into one palm and another into the other, holding them out to the light'}
+    shot: medium close-up
+    action: he unties the sack on the table and pours a handful of wheat into each palm and holds them out to the light side by side
+    props: [grain_samples]
+    lighting: noon light
+    text:
+      - {type: speech, speaker: tomas_reyne, text: "This is Compact grain. This is the farm wheat from the hills, which your friend Quill's been keeping back.", at: [0.289, 0.449], to: [0.462, 0.28]}
+  - id: p41
+    frame: inset
+    location: manor_kitchen
+    characters: [tomas_reyne]
+    pose: {tomas_reyne: 'sitting at the kitchen table, leaning forward, both forearms resting on the table top, his two big ink-stained hands held out open, side by side, a heap of wheat in each palm'}
+    shot: medium shot across the table, his head, shoulders, arms and hands all in frame
+    action: the big man holds out two palms of golden wheat, side by side, the same, and looks over them; his arms run whole from shoulder to hand
+    props: [grain_samples]
+    lighting: noon light
+    text:
+      - {type: speech, speaker: tomas_reyne, text: "They're the same. The Compact's has been in a damp barn three years. Mine's dry. Nobody's looked.", at: [1.117, 0.978], to: [0.55, 0.355]}
+  - id: p42
+    frame: full
+    location: manor_kitchen
+    characters: [maribel, tomas_reyne]
+    pose: {maribel: asking, tomas_reyne: closing his fist on the wheat}
+    shot: medium two-shot
+    action: he closes his fist
+    props: [grain_samples]
+    lighting: noon light
+    text:
+      - {type: speech, speaker: maribel, text: "What's the Compact?"}
+      - {type: speech, speaker: tomas_reyne, text: "The southern houses. Tarrow, Hale, the Pellers, a dozen others. They dine together. They don't sign anything.", at: [0.363, 0.831], to: [0.499, 0.459]}
+  - id: p43
+    frame: full
+    location: manor_kitchen
+    characters: [tomas_reyne]
+    pose: {tomas_reyne: 'opening his hand, grave'}
+    shot: medium close-up
+    action: he opens his hand
+    lighting: noon light
+    text:
+      - {type: speech, speaker: tomas_reyne, text: "The same man in the same good boots at every barn in the south. When he's buying, the price drops. When he's selling, it rises.", at: [0.69, 0.55], to: [0.634, 0.292]}
+      - {type: speech, speaker: tomas_reyne, text: "A gentleman who can tell the Corn Exchange what grain is worth is not in a trade. He's in a government.", at: [0.259, 0.849], to: [0.501, 0.414]}
+  - id: p44
+    frame: full
+    location: manor_kitchen
+    characters: [tomas_reyne]
+    pose: {tomas_reyne: with a small dry honest smile}
+    shot: medium close-up
+    action: a small, dry, honest smile
+    lighting: noon light
+    text:
+      - {type: speech, speaker: offpanel, text: "And you?"}
+      - {type: speech, speaker: tomas_reyne, text: "A miller's son. Reyne and Sons, at Wendle. It is not a great house. It's a good one.", at: [0.673, 0.694], to: [0.488, 0.392]}
+  - id: p45
+    frame: inset
+    location: manor_kitchen
+    characters: [tomas_reyne]
+    pose: {tomas_reyne: glancing quickly sideways}
+    shot: close-up
+    action: he glances at the elder sister; it's quick, and it's nothing at all
+    lighting: noon light
+    text:
+      - {type: narration, text: "A year of letters about wheat, in a plain neat hand. Never once anything but wheat.", at: [0.077, 0.926]}
+  - id: p46
+    frame: full
+    location: manor_kitchen
+    characters: [tomas_reyne]
+    pose: {tomas_reyne: 'speaking plainly, looking at the table'}
+    shot: medium close-up
+    action: he looks at the table and warns them plainly
+    lighting: noon light
+    text:
+      - {type: speech, speaker: tomas_reyne, text: "I can move forward grain without the Compact noticing.", at: [0.719, 0.442], to: [0.535, 0.247]}
+      - {type: speech, speaker: tomas_reyne, text: "But there is no magic in it. A sack of wheat can only be sold when it's wanted.", at: [0.279, 0.632], to: [0.521, 0.28]}
+      - {type: speech, speaker: tomas_reyne, text: "If Lord Ashgrove's paper falls due in six weeks, I can't help you by then. I'm sorry.", at: [0.635, 0.909], to: [0.562, 0.277]}
+  - id: p47
+    frame: full
+    location: manor_kitchen
+    characters: [maribel]
+    pose: {maribel: 'hands folded in front of her, perfectly steady'}
+    shot: medium close-up
+    action: the elder sister, hands folded, perfectly steady, in the voice she uses for the commissary
+    lighting: noon light
+    text:
+      - {type: speech, speaker: maribel, text: "Master Reyne. Would you like some tea?", at: [0.193, 0.086], to: [0.418, 0.21]}
+  - id: p48
+    frame: full
+    location: manor_kitchen
+    characters: [tomas_reyne]
+    pose: {tomas_reyne: going red to the ears}
+    shot: close-up
+    action: he goes red to the ears
+    lighting: noon light
+    text:
+      - {type: speech, speaker: tomas_reyne, text: "I should like that very much.", at: [0.159, 0.07], to: [0.289, 0.226]}
+  # ── The marsh ───────────────────────────────────────────────────────────────
+  - id: p49
+    frame: full
+    location: manor_kitchen
+    characters: [maribel, tomas_reyne, wren]
+    pose: {maribel: 'pouring tea at the kitchen table, very composed', tomas_reyne: 'sitting stiffly holding a cup in both big hands', wren: 'leaning against the dresser watching them'}
+    shot: medium shot
+    action: the elder sister pours tea at the kitchen table, very composed; the young man holds his cup in both big hands as if it might break; the younger sister leans on the dresser and watches them
+    props: [grain_sacks]
+    lighting: noon light
+  - id: p50
+    frame: inset
+    location: manor_kitchen
+    characters: [wren]
+    pose: {wren: 'leaning on the dresser, the corner of her mouth moving'}
+    shot: close-up
+    action: the corner of the younger sister's mouth moves
+    lighting: noon light
+  - id: p51
+    frame: bleed
+    scene_break: true
+    location: ashgrove_marsh
+    characters: [wren]
+    pose: {wren: 'small, walking out along the causeway barefoot with her boots tied round her neck'}
+    shot: high wide shot over the marsh
+    action: at dawn a small figure walks out along an old causeway of tussocks into a long low marsh of black water and reed, mist lying on it like milk, a heron on one leg, a rotting punt at the edge
+    lighting: grey dawn, mist
+  - id: p52
+    frame: inset
+    location: ashgrove_marsh
+    characters: [wren]
+    pose: {wren: 'only her bare feet in frame sinking in black mud'}
+    shot: extreme close-up of bare feet in cold black mud
+    action: bare feet in cold black mud between sedge tussocks
+    lighting: grey dawn
+    text:
+      - {type: narration, text: "I hadn't been down there since the night I left for the war."}
+  - id: p53
+    frame: full
+    location: ashgrove_marsh
+    characters: [wren]
+    pose: {wren: 'walking out along the tussocks barefoot, boots round her neck, holding her skirt up'}
+    shot: medium shot
+    action: she walks out along the old causeway on the sedge tussocks, holding her skirt clear, the mud sucking at her heels
+    lighting: grey dawn, mist
+  - id: p54
+    frame: full
+    location: ashgrove_marsh
+    characters: [wren]
+    pose: {wren: 'standing ankle-deep in the open water, eyes shut, arms loose, still'}
+    shot: medium shot
+    action: in the middle, where the reeds open into a little round of open water with a dead willow at the edge, she stands ankle-deep with her eyes shut, and stops
+    lighting: grey dawn, mist round her knees
+    text:
+      - {type: narration, text: "I let go of the door."}
+  - id: p55
+    frame: full
+    location: ashgrove_marsh
+    characters: [wren]
+    pose: {wren: 'standing still, eyes shut, face calm'}
+    shot: medium close-up
+    fx: [{power: wren, from: the ground under her, to: her feet and hands, flow: gather, shape: "a faint warm amber haze rising slowly from the water round her ankles up into her, like a tide coming up a beach"}]
+    action: something comes up slowly through her feet, warm, the way the sea comes up a beach
+    lighting: grey dawn, a faint warm glow at the water round her ankles
+  - id: p56
+    frame: tall
+    location: ashgrove_marsh
+    characters: [wren]
+    pose: {wren: 'standing tiny at the top of the frame, ankle-deep, eyes shut'}
+    shot: cutaway down through the water and black mud and clay under her feet
+    react: [faint rings trembling outward on the surface of the water round her ankles]
+    action: below her, down through the black water, the mud and the black roots and the clay and the gravel, deep under everything, a broad faint warm glow like a buried bell
+    lighting: dark earth, a deep faint warm glow far below
+    text:
+      - {type: narration, text: "It hummed. Deep. Like a bell heard through a wall.", at: [0.288, 0.292]}
+  - id: p57
+    frame: inset
+    location: ashgrove_marsh
+    characters: [wren]
+    pose: {wren: 'eyes shut, teeth set, feeling it in her jaw'}
+    shot: extreme close-up
+    action: she feels it in her teeth
+    lighting: grey dawn
+  - id: p58
+    frame: inset
+    location: snow_road
+    style_ref: false
+    characters: []
+    extras: a small rider on an old grey horse riding past a dark marsh at night
+    shot: wide shot of a lone rider passing a marsh at night, as a faded memory
+    action: a small rider on an old grey horse passes a dark marsh at night; the image washed out like a memory
+    lighting: faded, desaturated memory tones with a soft white vignette, night
+    text:
+      - {type: narration, text: "The night I left, the ground had hummed. I'd thought: nothing."}
+  - id: p59
+    frame: full
+    location: ashgrove_marsh
+    characters: [wren]
+    pose: {wren: 'standing in the water, eyes shut, unafraid'}
+    shot: medium shot
+    action: she stands in the marsh with the mist round her knees and her eyes shut
+    lighting: grey dawn, mist
+    text:
+      - {type: narration, text: "A spring. Mana in the earth. The thing my father had been trying to drain for thirty years."}
+  - id: p60
+    frame: full
+    location: ashgrove_marsh
+    characters: [wren]
+    pose: {wren: 'face calm, almost smiling'}
+    shot: close-up
+    action: for the first time since the library she isn't afraid
+    lighting: grey dawn
+    text:
+      - {type: narration, text: "Not yet. I don't know how to use you. But you're ours."}
+  - id: p61
+    frame: full
+    location: ashgrove_marsh
+    characters: [maribel]
+    pose: {maribel: 'standing on the causeway with her skirts kilted up to the knee, her hair coming down, holding her shoes in one hand'}
+    shot: medium shot along the causeway
+    action: the elder sister stands on the causeway with her skirts kilted to the knee and her hair coming down, her shoes in her hand
+    lighting: grey dawn
+    text:
+      - {type: speech, speaker: maribel, text: "Wren?"}
+  - id: p62
+    frame: full
+    location: ashgrove_marsh
+    characters: [maribel, wren]
+    pose: {maribel: 'on the causeway, rueful', wren: 'in the water, opening her eyes'}
+    shot: medium two-shot across the water
+    action: the younger sister opens her eyes
+    lighting: grey dawn
+    text:
+      - {type: speech, speaker: maribel, text: "You'll catch your death.", at: [0.166, 0.07], to: [0.684, 0.064]}
+      - {type: speech, speaker: wren, text: "It's a marsh.", at: [0.52, 0.225], to: [0.361, 0.241]}
+      - {type: speech, speaker: maribel, text: "I can see that. It's wet and no use. Can you do it somewhere with a floor?", at: [0.582, 0.587], to: [0.768, 0.113]}
+  - id: p63
+    frame: inset
+    location: ashgrove_marsh
+    characters: [wren]
+    pose: {wren: small smile}
+    shot: close-up
+    action: the younger sister, with a small smile
+    lighting: grey dawn
+    text:
+      - {type: speech, speaker: wren, text: "It's wet and no use. For now.", at: [1.072, 0.644], to: [0.44, 0.416]}
+  - id: p64
+    frame: full
+    location: ashgrove_marsh
+    characters: [maribel]
+    pose: {maribel: 'head on one side, looking at her a long moment'}
+    shot: medium close-up
+    action: the elder sister looks at her a long moment with her head on one side
+    lighting: grey dawn
+  - id: p65
+    frame: inset
+    location: ashgrove_marsh
+    characters: [maribel]
+    pose: {maribel: 'only her hand in frame setting her shoes on a dry tussock'}
+    shot: close-up
+    action: she puts her shoes on a dry tussock
+    lighting: grey dawn
+  - id: p66
+    frame: wide
+    location: ashgrove_marsh
+    characters: [maribel, wren]
+    pose: {maribel: 'wading barefoot out across the water toward her sister', wren: 'standing in the open water waiting'}
+    shot: wide shot across the open water
+    action: the elder sister comes out across the water barefoot toward her sister, mist round them both
+    lighting: grey dawn, the mist turning faintly gold
+  - id: p67
+    frame: full
+    location: ashgrove_marsh
+    characters: [maribel, wren]
+    pose: {maribel: 'standing at her sister''s side, seen from behind, close enough that their shoulders touch', wren: 'standing at her side, seen from behind'}
+    shot: medium shot from behind
+    action: the two sisters stand side by side ankle-deep in the black water by the dead willow, hand in hand, looking out into the mist; their joined hands hang between them, half hidden in the folds of their skirts
+    lighting: dawn light coming through the mist

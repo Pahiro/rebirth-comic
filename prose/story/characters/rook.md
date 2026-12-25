@@ -180,3 +180,11 @@ Nothing here carries into the new timeline; she remembers none of it.
 - **Ch 40 (reported):** Marta says "Take her" before Maribel speaks; Rook had packed three days before; asked whether it was soon; Maribel lied kindly; on the fourth morning, at the old bridge, she hands Nib the heron to hold and says "You're late" to him.
 - **Ch 43:** at Quill's second house, with Linnet. "You've got a hole in your sleeve... You're late... It's been twenty-eight days... I'm *a bit* cross... I was in a barn, once. They said *soon*... I didn't cry. I only thought about it." Lends Linnet the heron; "He's standing in water." / "He's on a marsh."
 - **Ch 44:** takes Odo's bowl from his hands without looking up (the old life's habit absent, and Wren notices); gives the Ninth its name ("Then we're all ninth. Nobody'd want to be it, so nobody would take it"); asks "Where's home?" and is told "Wherever you are." / "That isn't a place." / "All right." **Does not** know about the hearts.
+
+## Arc 4 plan (decided 2026-12-21; not yet prose)
+- **Ch 45:** watches Linnet go to Quill's; asks "Are you sending me too?" Wren: "No." No reason asked or given.
+- **Ch 51–53:** ordered ashore; turns her face to the wall; stows away with Wick's help; swims as Dagny taught her.
+- **Ch 56:** found alive on the reef, the young round her. Wren holds her and can't let go. Her one line (proposal):
+  "I swam. Like Dagny showed me."
+- **Ch 57:** bears being kept in arm's reach for a while, then doesn't. "You left me. I came anyway." From then on she's
+  told where, never told to stay.

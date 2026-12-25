@@ -1,0 +1,919 @@
+# Part 36: Harrow's End (prose/chapters/ch-36.md). Early autumn, year 3; five days' ride, then three days at Harrow's End.
+# Four men in grey at the foot of the drive ("It's a small escort." "It's all that's needed."); Isolde on the steps ("The
+# Eighth, to your host. And you will not take wine"); Edric at the gallery window; Hob on the bay with a pitchfork he
+# doesn't need; Nib on the cob, told to be nobody. Five days; Cross Keys ("They've done this road before"); the hill track
+# and the first spoil, the red of old blood; Nib on the copper smell; the sergeant watching. Harrow's End from the ridge:
+# the works, the manor, the windowless assay house; the miners look away like a field of corn. Voss at his own front
+# door ("I am only kind when it pays"); Thole's flat glance (he is looking at her face now). Supper for four: Clement
+# thinner; Physician Rathe, camphor and stillroom, "a draught against the fever of the country"; the questions (dreams,
+# fevers, the cold); she's a dull girl; he writes nothing. Day 2: the chapel stone, the door held shut, "Nothing.
+# Ninth."; "It does not hear everything"; Voss: "Interesting." The grounds: the dry well, the black door in the wall, the
+# assay house ("The fumes"); at the whistle, the line of grey children with numbers on their hems, a pair of pale eyes
+# at the front; Nib: "First they take your name, and then your voice"; Hob with his bucket; the crowded room whose door
+# doesn't quite close. Day 3: the wyrmstone in its iron case, the vein of white metal, the note of the marsh drawn thin;
+# Voss on Lowrie's Rake and the rogue in Wendle; three hundred seconds, the door shifting a hair, Rook on the gate, the
+# heron; "Dull. Quite dull. We shall have to be thorough." Dusk: Nib and the tray (the girls clear as water, one cloudy
+# vial with a red thread, "made up special"); "You're the best I've ever had"; refusing is refusing the Church. Rathe at
+# the door with the silver quill. The lilies (02-p65 faded). She rolls up her sleeve.
+# FLAG for Bennet: Nib's gap again ("a gap in his teeth", ch 36), as in part 34. Also Hob: ch 36 loops the reins "round his
+# stump", but the comic draws his right arm whole and useless in a sling (ch 5). The script gives him the reins in his good hand.
+# Memory panels made locally with memory_panel.py (not sent to Instinct): p04 from 32-p49, p67 from 35-p17, p83 from
+# 02-p17. p08 (Maribel at dawn, never on the page) is generated.
+# Looks: Wren in the novice habit and coif with a prayer-book; Hob on the Ashgrove bay mare, Nib on the cob; the grey
+# escort (new sheets for the sergeant). Voss as at Ashgrove; Thole; Clement; Rathe (new).
+# New: characters rathe, grey_sergeant, linnet (sheets); greycoats, grey_horses, rathe_man, test_children, miners (no
+# sheets); locations ironhills_track, harrows_end, harrow_manor_front, harrow_dining, assay_whiteroom, harrow_terrace,
+# harrow_guestroom (sheets); props wyrmstone, fever_vial (sheets), chapel_stone_case, prayer_book, silver_watch,
+# pitchfork.
+# DRAFT 2026-12-10 for Bennet's review.
+part: 36
+part_title: Harrow's End
+cover: p20
+panels:
+  # ── Four men ────────────────────────────────────────────────────────────────
+  - id: p01
+    frame: wide
+    scene_break: true
+    location: manor_gate
+    characters: [grey_sergeant, greycoats, grey_horses]
+    pose: {grey_sergeant: 'mounted at the front, a flat document case at his saddle', greycoats: 'three men mounted behind him, silent', grey_horses: standing}
+    shot: wide shot from the house steps down to the gateway
+    action: at the foot of the drive four men in plain grey coats without a badge wait on four plain grey horses by the new oak gateposts
+    lighting: early autumn morning, grey and still
+    text:
+      - {type: narration, text: "They sent four men to bring me.", at: [0.318, 0.942]}
+  - id: p02
+    frame: full
+    location: manor_front
+    characters: [wren]
+    pose: {wren: 'coming down the steps in the novice''s habit and coif, a prayer-book in both hands'}
+    shot: medium shot
+    action: the novice comes down the steps in her habit and white cap with a prayer-book in her two hands
+    props: [prayer_book]
+    lighting: grey morning
+  - id: p03
+    frame: full
+    location: manor_front
+    characters: [grey_sergeant, wren]
+    pose: {grey_sergeant: 'touching his hat, face like a closed door', wren: 'looking at the grey coats'}
+    shot: medium two-shot
+    action: the sergeant, a man of forty with a face like a closed door, touches his hat in the voice of a man told that's the form
+    lighting: grey morning
+    text:
+      - {type: speech, speaker: grey_sergeant, text: "My lady."}
+  - id: p04
+    frame: inset
+    location: great_hall
+    style_ref: false
+    characters: []
+    shot: medium shot of two men by a lamp in a dark hall, as a faded memory
+    action: two men talking low by a lamp in a dark hall; the image washed out like a memory
+    lighting: faded, desaturated memory tones with a soft white vignette
+    text:
+      - {type: narration, text: "Four men in grey, my lord. They pay in advance."}
+  - id: p05
+    frame: full
+    location: manor_front
+    characters: [wren, grey_sergeant]
+    pose: {wren: looking at him evenly, grey_sergeant: not smiling}
+    shot: medium two-shot
+    action: the novice looks at him evenly; he doesn't smile
+    lighting: grey morning
+    text:
+      - {type: speech, speaker: wren, text: "Four. It's a small escort."}
+      - {type: speech, speaker: grey_sergeant, text: "It's all that's needed.", at: [0.416, 0.117], to: [0.582, 0.175]}
+  - id: p06
+    frame: full
+    location: manor_front
+    characters: [lady_isolde, wren]
+    pose: {lady_isolde: 'standing on the top step, hands folded, not coming down', wren: passing below her}
+    shot: medium two-shot
+    action: the lady stands on the steps and doesn't come down; as her daughter passes she speaks in her drawing-room voice
+    lighting: grey morning
+    text:
+      - {type: speech, speaker: lady_isolde, text: "The Eighth, to your host. And you will not take wine.", at: [0.199, 0.086], to: [0.737, 0.086]}
+      - {type: speech, speaker: wren, text: "No, Mother.", at: [0.626, 0.424], to: [0.381, 0.304]}
+  - id: p07
+    frame: inset
+    location: long_gallery
+    characters: [lord_edric]
+    facing: {lord_edric: back}
+    pose: {lord_edric: 'standing at the gallery window with his hands behind him'}
+    shot: medium shot from behind
+    action: upstairs the lord stands at the long window of the gallery with his hands behind him
+    lighting: grey morning
+  - id: p08
+    frame: inset
+    location: nursery
+    style_ref: false
+    characters: [maribel, wren]
+    pose: {maribel: sitting on the bed in her nightdress holding her sister's hands, wren: 'in the novice''s habit, sitting facing her'}
+    shot: close two-shot by a bed at dawn, as a faded memory
+    action: at six in the morning the elder sister sits on the bed holding her sister's hands; the image washed out like a memory
+    lighting: faded, desaturated memory tones with a soft white vignette
+    text:
+      - {type: narration, text: "A fortnight, I'd told her. She'd said: I'll count it.", at: [0.16, 0.905]}
+  - id: p09
+    frame: wide
+    location: manor_front
+    characters: [wren, groom, nib, rusk_horse, bay_mare, hob_cob, grey_sergeant, greycoats]
+    pose: {wren: riding the old grey, groom: 'on the bay mare behind her, the reins in his one good hand, a pitchfork strapped behind the saddle', nib: 'on the cob, clean shirt, hair wetted flat', rusk_horse: walking, bay_mare: walking, hob_cob: walking, grey_sergeant: riding ahead, greycoats: riding round them}
+    shot: wide shot down the drive
+    action: they ride out between the stumps of the limes, the four grey coats round them, the groom with a pitchfork he doesn't need strapped behind his saddle, the boy told to be nobody
+    props: [pitchfork]
+    lighting: grey morning
+    text:
+      - {type: narration, text: "I didn't look back.", at: [0.225, 0.957]}
+  # ── The road ────────────────────────────────────────────────────────────────
+  - id: p10
+    frame: full
+    scene_break: true
+    location: kings_road
+    characters: [grey_sergeant, greycoats, wren, rusk_horse]
+    pose: {grey_sergeant: 'riding ahead, silent', greycoats: 'riding like a funeral', wren: 'riding among them', rusk_horse: 'walking'}
+    shot: medium wide shot
+    action: they ride in silence like a funeral; the grey men water the horses at the same hour each day
+    lighting: autumn day
+    text:
+      - {type: narration, text: "It was five days."}
+  - id: p11
+    frame: full
+    location: kings_road
+    characters: [grey_sergeant]
+    pose: {grey_sergeant: 'standing in an inn yard with his arms folded, looking at nothing'}
+    extras: an inn leaning on a milestone
+    shot: medium shot
+    action: at Cross Keys, where the inn leans on a milestone, the sergeant stands in the yard all evening with his arms folded
+    lighting: evening
+  - id: p12
+    frame: full
+    location: kings_road
+    characters: [groom, wren, rusk_horse]
+    pose: {groom: 'taking the grey''s bridle, speaking low in her ear', wren: dismounted, rusk_horse: standing}
+    shot: close two-shot
+    action: the groom takes her horse and speaks low in her ear
+    lighting: evening, inn yard lantern
+    text:
+      - {type: speech, speaker: groom, text: "They've done this road before. They know where the stable is. They didn't ask.", at: [0.34, 0.558], to: [0.35, 0.27]}
+      - {type: speech, speaker: wren, text: "I noticed."}
+  - id: p13
+    frame: bleed
+    location: ironhills_track
+    characters: [grey_sergeant, greycoats, wren, groom, nib, rusk_horse, bay_mare, hob_cob]
+    pose: {grey_sergeant: 'riding', greycoats: 'riding', wren: 'riding', groom: 'riding', nib: 'riding', rusk_horse: 'walking', bay_mare: 'walking', hob_cob: 'walking'}
+    shot: high wide shot over hill country
+    action: on the fourth day, small riders on a stony track through sheep country under a great sky; along the foothills grey scars of spoil one beyond another, a thin brown smoke over the nearest, the cart-road below stained a rusty brick-dark red
+    lighting: autumn afternoon, a great sky
+  - id: p14
+    frame: inset
+    location: ironhills_track
+    characters: []
+    style_ref: panels/22-p07.png
+    shot: close-up of rutted red mud
+    action: cart ruts in mud a rusty, clayey, brick-dark red, the red of old blood
+    lighting: autumn afternoon
+    text:
+      - {type: narration, text: "I'd seen it on a boot, in the last second of a lantern."}
+  - id: p15
+    frame: full
+    location: ironhills_track
+    characters: [nib, groom]
+    pose: {nib: riding up beside the groom with the air of an expert, groom: listening}
+    shot: medium two-shot
+    action: the boy rides up beside the groom with the air of an expert
+    lighting: autumn afternoon
+    text:
+      - {type: speech, speaker: nib, text: "That's Ironhills. It gets in everything. Quill says you can tell an Ironhills man in the dark by the smell.", at: [0.285, 0.657], to: [0.528, 0.494]}
+      - {type: speech, speaker: groom, text: "What's the smell?", at: [0.551, 0.405], to: [0.399, 0.248]}
+      - {type: speech, speaker: nib, text: "Like a copper in your mouth.", at: [0.777, 0.724], to: [0.716, 0.412]}
+  - id: p16
+    frame: inset
+    location: ironhills_track
+    characters: [grey_sergeant]
+    pose: {grey_sergeant: 'looking back at the novice, then away'}
+    shot: close-up
+    action: the sergeant is looking at her; he looks away
+    lighting: autumn afternoon
+  - id: p17
+    frame: bleed
+    location: harrows_end
+    characters: []
+    style_ref: panels/22-p07.png
+    shot: high wide shot from a ridge down on a mining town
+    action: from the crest of a long ridge at evening, a mean little town under a grey hill, the black works behind its high wall with a tall iron chimney and a great wheel turning slowly in a cut, a spoil heap as big as a church, the old manor beyond, and below it in its own yard a squat round windowless tower with a conical roof
+    lighting: evening, grey
+  - id: p18
+    frame: full
+    location: ironhills_track
+    characters: [nib]
+    pose: {nib: 'speaking quietly behind her, not believing it'}
+    shot: medium close-up
+    action: the boy speaks quietly behind her
+    lighting: evening
+    text:
+      - {type: speech, speaker: nib, text: "That's the assay house. Joss says that's where they test it.", at: [0.291, 0.616], to: [0.532, 0.411]}
+      - {type: speech, speaker: offpanel, text: "Test what?"}
+      - {type: speech, speaker: nib, text: "The ore.", at: [0.81, 0.718], to: [0.673, 0.542]}
+  - id: p19
+    frame: wide
+    location: harrows_end
+    characters: [miners, greycoats, wren]
+    pose: {miners: 'coming out of the works gate in knots, black to the knees, all turning their faces away at the same moment', greycoats: riding up the street, wren: riding among the grey coats}
+    shot: wide shot up the street
+    action: they ride up the street in the last light with the whistle going; the shift comes out black from the drift to the knees, looks at the grey coats, at her, and looks away all at once like a field of corn when the wind comes
+    lighting: last light
+    text:
+      - {type: sfx, text: "WHEEEE", at: [0.25, 0.152]}
+  # ── The door ────────────────────────────────────────────────────────────────
+  - id: p20
+    frame: tall
+    scene_break: true
+    location: harrow_manor_front
+    characters: [voss]
+    pose: {voss: 'standing hatless on the top step with his hands folded in front of him, lamplight behind him, the left hand gloved'}
+    shot: low shot up the steps
+    action: the baron stands at his own front door, hatless, in a long dark coat and the same soft grey gloves, his hands folded in front of him, the lamplight behind him, as if he'd been there an hour and liked it
+    lighting: dusk, warm lamplight from the doorway behind him
+    text:
+      - {type: speech, speaker: voss, text: "Lady Wren.", at: [0.104, 0.041], to: [0.407, 0.21]}
+  - id: p21
+    frame: full
+    location: harrow_manor_front
+    characters: [voss, wren]
+    pose: {voss: 'bowing over her hand, holding it with his bare right hand, the gloved left hanging still', wren: just off the grey}
+    shot: medium two-shot
+    action: he comes down and takes her hand with his right and bows over it; his left hangs at his side in its glove and doesn't move
+    lighting: dusk, lamplight
+    text:
+      - {type: speech, speaker: voss, text: "You are very good to come. I am afraid you could not refuse.", at: [0.298, 0.554], to: [0.572, 0.27]}
+  - id: p22
+    frame: full
+    location: harrow_manor_front
+    characters: [voss]
+    pose: {voss: 'smiling, pale polished grey eyes'}
+    shot: medium close-up
+    action: he smiles
+    lighting: lamplight
+    text:
+      - {type: speech, speaker: voss, text: "The Church has its own calendar. I find, as I grow older, that it is better to be gracious about it.", at: [0.282, 0.618], to: [0.47, 0.342]}
+      - {type: speech, speaker: offpanel, text: "You are kind, my lord."}
+  - id: p23
+    frame: full
+    location: harrow_manor_front
+    characters: [voss]
+    pose: {voss: laughing lightly}
+    shot: close-up
+    action: he laughs
+    lighting: lamplight
+    text:
+      - {type: speech, speaker: voss, text: "I am a businessman. I am only kind when it pays.", at: [0.28, 0.555], to: [0.422, 0.296]}
+  - id: p24
+    frame: inset
+    location: harrow_manor_front
+    characters: [wren]
+    pose: {wren: 'laughing a little, as a novice would, eyes cold'}
+    shot: close-up
+    action: she laughs a little, as a novice would; a coldness goes down her spine as precisely as a drop of water
+    lighting: lamplight
+  - id: p25
+    frame: full
+    location: harrow_manor_front
+    characters: [thole]
+    pose: {thole: 'standing in the doorway, hands at his sides, one flat glance'}
+    shot: medium shot of one man from the waist up
+    action: the steward stands alone in the lamplit doorway with his hands at his sides and looks at someone just past the camera with one flat glance; nobody else in the picture
+    lighting: lamplight from behind
+    text:
+      - {type: narration, text: "He never saw my face. He is looking at it now.", at: [0.253, 0.292]}
+  - id: p26
+    frame: full
+    location: harrow_manor_front
+    characters: [voss, wren]
+    pose: {voss: offering his arm, wren: taking it}
+    shot: medium two-shot
+    action: the baron offers her his arm
+    lighting: lamplight
+    text:
+      - {type: speech, speaker: voss, text: "Your groom may go round to the stable. And the boy to the kitchens. We are not rich, but we are fed.", at: [0.575, 0.7], to: [0.411, 0.155]}
+      - {type: speech, speaker: voss, text: "Come in, my dear. Brother Clement is very much looking forward to supper.", at: [0.265, 0.919], to: [0.392, 0.167]}
+  # ── Supper ──────────────────────────────────────────────────────────────────
+  - id: p27
+    frame: wide
+    scene_break: true
+    location: harrow_dining
+    characters: [voss, clement, rathe, wren]
+    pose: {voss: 'at the head of the square table', clement: 'at his left, thinner, not looking at her', rathe: 'opposite, beaming', wren: 'seated, eyes down'}
+    shot: wide shot of the dining room
+    action: four at the square table by candlelight in a dark panelled room; the young priest at the baron's left, thinner than at Ashgrove; a stout pink man opposite
+    lighting: candlelight and firelight
+  - id: p28
+    frame: full
+    location: harrow_dining
+    characters: [rathe]
+    pose: {rathe: bowing from his seat with great kindness}
+    shot: medium close-up
+    action: a stout, pink, cheerful man of fifty with a short white beard and small plump hands, immaculately clean, bows from his seat
+    lighting: candlelight
+    text:
+      - {type: speech, speaker: offpanel, text: "Physician Rathe. Of the Church's service, and of my own household.", at: [0.727, 0.089]}
+      - {type: speech, speaker: rathe, text: "Lady Wren. I have heard so much of you. I hope you've not been too much bruised.", at: [0.72, 0.679], to: [0.495, 0.338]}
+  - id: p29
+    frame: full
+    location: harrow_dining
+    characters: [rathe]
+    pose: {rathe: tapping his own chest cheerfully with a spoon in hand}
+    shot: medium close-up
+    action: he taps his own chest cheerfully
+    lighting: candlelight
+    text:
+      - {type: speech, speaker: rathe, text: "A few questions, a little stone, a draught against the fever of the country. Every novice the Church sends takes it.", at: [0.639, 0.585], to: [0.507, 0.314]}
+      - {type: speech, speaker: rathe, text: "It is the red dust, you see. It gets into the lungs. A prevention. Very simple."}
+  - id: p30
+    frame: inset
+    location: harrow_dining
+    characters: [voss]
+    pose: {voss: smiling at his soup}
+    shot: close-up
+    action: the baron smiles at his soup
+    lighting: candlelight
+    text:
+      - {type: speech, speaker: voss, text: "Very simple.", at: [0.145, 0.116], to: [0.358, 0.276]}
+  - id: p31
+    frame: full
+    location: harrow_dining
+    characters: [wren]
+    pose: {wren: 'eating with eyes down, a glass of water by her plate'}
+    shot: medium shot
+    action: she eats what's put in front of her and drinks water; a very dull girl
+    lighting: candlelight
+    text:
+      - {type: narration, text: "Yes, Physician. No, my lord. I had been practising it for seventeen years."}
+  - id: p32
+    frame: full
+    location: harrow_dining
+    characters: [rathe]
+    pose: {rathe: 'putting down his spoon, leaning in kindly'}
+    shot: medium close-up
+    action: over the pudding the physician puts down his spoon
+    lighting: candlelight
+    text:
+      - {type: speech, speaker: rathe, text: "May I ask, my dear, whether you sleep well? No dreams?", at: [0.258, 0.505], to: [0.485, 0.262]}
+      - {type: speech, speaker: offpanel, text: "Hymn-tunes, mostly. I'm afraid I'm not very imaginative."}
+  - id: p33
+    frame: full
+    location: harrow_dining
+    characters: [rathe]
+    pose: {rathe: 'bright-eyed, pleasant'}
+    shot: medium close-up
+    action: he asks pleasantly
+    lighting: candlelight
+    text:
+      - {type: speech, speaker: rathe, text: "Fevers, as a child?", at: [0.125, 0.07], to: [0.269, 0.198]}
+      - {type: speech, speaker: offpanel, text: "The measles at six. Nurse said it was mild.", at: [0.334, 0.524]}
+      - {type: speech, speaker: rathe, text: "You feel the cold, I think. As other people do?", at: [0.686, 0.615], to: [0.539, 0.335]}
+  - id: p34
+    frame: inset
+    location: harrow_dining
+    characters: [rathe]
+    pose: {rathe: 'small clear eyes bright as a bird''s'}
+    shot: extreme close-up of his eyes
+    action: his small clear eyes, bright as a bird's
+    lighting: candlelight
+  - id: p35
+    frame: full
+    location: harrow_dining
+    characters: [wren]
+    pose: {wren: 'looking up at him, mild'}
+    shot: close-up
+    action: she looks up at him
+    lighting: candlelight
+    text:
+      - {type: speech, speaker: wren, text: "As much as anyone, Physician. More, I think, in the north. I'm not used to the hills.", at: [0.334, 0.689], to: [0.461, 0.382]}
+      - {type: speech, speaker: offpanel, text: "Of course."}
+  - id: p36
+    frame: full
+    location: harrow_dining
+    characters: [clement, voss]
+    pose: {clement: 'gone a little white', voss: 'lifting his glass to the light'}
+    shot: medium two-shot
+    action: the physician writes nothing at all; across the table the priest has gone a little white; the baron lifts his glass to the light
+    lighting: candlelight
+  # ── The chapel stone ────────────────────────────────────────────────────────
+  - id: p37
+    frame: full
+    scene_break: true
+    location: assay_whiteroom
+    characters: [rathe, clement, voss, wren]
+    pose: {rathe: setting a grey stone slab in a velvet case on the table, clement: standing at his elbow with a book, voss: sitting by the window with his legs crossed, wren: standing at the table}
+    shot: medium wide shot
+    action: in the morning in a small whitewashed room the physician sets a plain grey stone slab in its velvet case on a clean white cloth; the priest stands with the book; the baron sits by the window with his legs crossed
+    props: [chapel_stone_case]
+    lighting: clear morning light from the window
+    text:
+      - {type: speech, speaker: rathe, text: "Lay your palm upon it, my dear. Be easy. It will not hurt.", at: [0.224, 0.086], to: [0.341, 0.225]}
+  - id: p38
+    frame: inset
+    location: assay_whiteroom
+    characters: [wren]
+    pose: {wren: 'only her hand in frame laid flat on a cold grey stone'}
+    shot: extreme close-up
+    action: a small hand laid flat on a cold grey stone
+    props: [chapel_stone_case]
+    lighting: morning light
+  - id: p39
+    frame: full
+    location: assay_whiteroom
+    characters: [wren]
+    pose: {wren: 'standing very still, eyes lowered, face blank'}
+    shot: close-up
+    action: she holds the door shut, a heavy low oak thing at the bottom of her chest; she doesn't even breathe on it
+    lighting: morning light
+    text:
+      - {type: narration, text: "Hymn-tunes. The grain in the Ashgrove barns. Nothing."}
+  - id: p40
+    frame: full
+    location: assay_whiteroom
+    characters: [rathe, clement]
+    pose: {rathe: speaking mildly, clement: writing carefully in the book}
+    shot: medium two-shot
+    action: after a minute the physician speaks mildly; the priest writes
+    props: [chapel_stone_case]
+    lighting: morning light
+    text:
+      - {type: speech, speaker: rathe, text: "Nothing. Ninth."}
+      - {type: speech, speaker: clement, text: "As it was at the Kindling. And at the Trials.", at: [0.634, 0.882], to: [0.734, 0.341]}
+  - id: p41
+    frame: full
+    location: assay_whiteroom
+    characters: [rathe]
+    pose: {rathe: 'laying his plump hand flat on the closed velvet case, regretful'}
+    shot: medium close-up
+    action: he puts the stone back in its velvet and lays his plump hand flat on the lid
+    props: [chapel_stone_case]
+    lighting: morning light
+    text:
+      - {type: speech, speaker: rathe, text: "It is a blunt tool, my lady. It was made to hear the common sort.", at: [0.286, 0.439], to: [0.384, 0.274]}
+      - {type: speech, speaker: rathe, text: "It does not hear everything. It is why the Church keeps better ones.", at: [0.72, 0.645], to: [0.512, 0.29]}
+  - id: p42
+    frame: full
+    location: assay_whiteroom
+    characters: [voss]
+    pose: {voss: 'sitting by the window, legs crossed, listening to something not in the room'}
+    shot: medium shot
+    action: the baron hasn't moved; there's no expression on his long quiet face; he seems to be listening to something not in the room
+    lighting: morning light on his face
+    text:
+      - {type: speech, speaker: voss, text: "Interesting.", at: [0.18, 0.06], to: [0.68, 0.239]}
+  # ── The children ────────────────────────────────────────────────────────────
+  - id: p43
+    frame: wide
+    scene_break: true
+    location: harrow_terrace
+    characters: [voss, wren, nib]
+    pose: {voss: 'walking along the terrace, showing her the grounds', wren: 'walking beside him', nib: 'a pace behind carrying her shawl'}
+    shot: wide shot of the grounds
+    action: in the afternoon the baron shows her the grounds, the boy a pace behind carrying her shawl; the storehouses, the dry well, the high back wall with a narrow black door in it
+    lighting: autumn afternoon
+  - id: p44
+    frame: full
+    location: harrow_terrace
+    characters: [voss]
+    pose: {voss: nodding toward the round building}
+    shot: medium close-up
+    action: he nods at the squat round windowless building beyond the dry well
+    lighting: autumn afternoon
+    text:
+      - {type: speech, speaker: voss, text: "That is where we test the ore. I should not go near it, Lady Wren, if I were you. The fumes.", at: [0.319, 0.558], to: [0.328, 0.325]}
+      - {type: speech, speaker: offpanel, text: "No, my lord."}
+  - id: p45
+    frame: full
+    location: harrow_terrace
+    characters: []
+    extras: a man in grey sitting perfectly still on a stool beside the door with a cudgel across his knees
+    style_ref: panels/22-p07.png
+    shot: telephoto of the base of a round tower
+    action: a black iron-banded door in the base of the round stone tower, and on a stool beside it, perfectly still, a man in grey with a cudgel across his knees
+    lighting: autumn afternoon
+    text:
+      - {type: speech, speaker: offpanel, text: "The fumes are very bad. The Church's physician is firm about it."}
+  - id: p46
+    frame: full
+    location: harrow_terrace
+    characters: [wren]
+    pose: {wren: 'standing on the terrace with a shawl round her shoulders at dusk'}
+    shot: medium shot
+    action: at the hour of the whistle she stands on the terrace with her shawl; the great wheel slows and stops; the men's shift comes out
+    lighting: dusk
+  - id: p47
+    frame: full
+    gap: pause
+    location: harrow_terrace
+    characters: []
+    extras: a big man in grey with a stick and a lantern stepping out of a narrow black door in a high wall
+    style_ref: panels/22-p07.png
+    shot: medium shot of a narrow black door opening
+    action: a long time after, the little black door in the wall opens; a big man in grey with a lantern and a stick comes out
+    lighting: dusk, one lantern
+  - id: p48
+    frame: bleed
+    location: harrow_terrace
+    characters: [test_children, linnet]
+    pose: {test_children: 'walking out in single file, eyes on the heels in front, hands at their sides, every one the same distance apart', linnet: 'at the front of the line, small, eyes down'}
+    shot: wide shot along the wall
+    action: behind him, in a line, one behind another, come the children, eyes on the heels of the child in front, hands at their sides, every one the same distance from the next, grey frocks, grey faces, grey hair; the smallest perhaps five, the tallest a stooped girl of twelve with a strip of cloth round one hand
+    lighting: dusk, the lantern swinging
+  - id: p49
+    frame: inset
+    location: harrow_terrace
+    characters: [linnet]
+    pose: {linnet: 'walking, the lantern light catching her face for a moment'}
+    shot: close-up
+    action: when the lantern swings, at the front of the line, a pair of eyes very pale and very clear
+    lighting: lantern
+  - id: p50
+    frame: inset
+    location: harrow_terrace
+    characters: [linnet]
+    pose: {linnet: 'only the hem of her grey frock and her bare feet in frame, walking'}
+    shot: extreme close-up of a hem
+    action: on the hem of a grey frock, a number in black thread
+    lighting: lantern
+  - id: p51
+    frame: full
+    location: harrow_terrace
+    characters: [nib]
+    pose: {nib: 'holding the shawl against his chest, small hard face white, not looking at her'}
+    shot: medium close-up
+    action: the boy holds the shawl against his chest, his face white
+    lighting: dusk
+    text:
+      - {type: speech, speaker: nib, text: "They don't talk.", at: [0.159, 0.057], to: [0.307, 0.166]}
+  - id: p52
+    frame: full
+    location: harrow_terrace
+    characters: [nib]
+    pose: {nib: 'speaking low, eyes on the line'}
+    shot: close-up
+    action: the boy, low
+    lighting: dusk
+    text:
+      - {type: speech, speaker: nib, text: "On the street, the ones I was on with, we talked. We never stopped. You can't stop.", at: [0.246, 0.102], to: [0.456, 0.274]}
+      - {type: speech, speaker: nib, text: "That's what they do to you. First they take your name, and then your voice.", at: [0.647, 0.729], to: [0.507, 0.468]}
+  - id: p53
+    frame: full
+    location: harrow_terrace
+    characters: [groom]
+    pose: {groom: 'standing quite still in the middle of the yard with a bucket in his one good hand, his long face still'}
+    shot: medium shot
+    action: the groom was crossing the yard with a bucket and has halted in mid-stride; he stares off to one side at something out of the picture, his face gone still; he is alone in an empty yard, nothing and nobody on the ground
+    lighting: dusk
+  - id: p54
+    frame: full
+    location: harrow_terrace
+    characters: [wren]
+    pose: {wren: 'standing very still, face shut'}
+    shot: close-up
+    action: her face shuts
+    lighting: dusk
+    text:
+      - {type: narration, text: "I am not here for them."}
+  - id: p55
+    frame: inset
+    location: harrow_terrace
+    characters: [wren]
+    pose: {wren: only her hand in frame clenched in the shawl at her chest}
+    shot: extreme close-up
+    action: her hand clenched in the shawl at her chest
+    lighting: dusk
+    text:
+      - {type: narration, text: "A shut room with a good lock. It was very crowded. The door did not quite close.", at: [0.631, 0.957]}
+  - id: p56
+    frame: full
+    location: harrow_terrace
+    characters: [voss, wren]
+    pose: {voss: 'at her shoulder, gentle', wren: still}
+    shot: medium two-shot
+    action: the line goes in at the black door of the cottages one at a time and is gone; the wheel begins to turn again; the baron is at her shoulder
+    lighting: dusk
+    text:
+      - {type: speech, speaker: voss, text: "Come, my dear. You'll catch cold.", at: [0.179, 0.07], to: [0.298, 0.162]}
+  # ── The other stone ─────────────────────────────────────────────────────────
+  - id: p57
+    frame: full
+    scene_break: true
+    location: assay_whiteroom
+    characters: [rathe]
+    pose: {rathe: 'carrying a small iron-bound case in both hands carefully, like a cat he is afraid of'}
+    shot: medium shot
+    action: on the third day the physician carries a small iron-bound case in both hands, as a man carries a cat he's afraid of
+    props: [wyrmstone]
+    lighting: morning light
+  - id: p58
+    frame: inset
+    location: assay_whiteroom
+    characters: [rathe]
+    pose: {rathe: 'only his plump hand in frame on the lid, trembling very slightly'}
+    shot: close-up
+    action: his plump hand on the lid shakes a very little
+    props: [wyrmstone]
+    lighting: morning light
+    text:
+      - {type: speech, speaker: rathe, text: "This is not a chapel stone. There are two such in the kingdom, and the Baron holds them both.", at: [-0.057, 0.908], to: [0.599, 0.422]}
+  - id: p59
+    frame: full
+    location: assay_whiteroom
+    characters: []
+    style_ref: panels/22-p07.png
+    shot: close-up looking down into an open iron case
+    action: on black velvet a dark glossy stone the size of a hen's egg, black as the inside of a cup, a thin bright vein of white metal running through it end to end
+    props: [wyrmstone]
+    lighting: morning light, a faint gleam on the vein
+  - id: p60
+    frame: inset
+    location: assay_whiteroom
+    characters: [wren]
+    pose: {wren: 'looking at the stone very steadily'}
+    shot: extreme close-up of her eyes
+    react: [a fine tremor in the cloth on the table]
+    action: she looks at it very steadily; it hears drakes; it hears what she's eaten
+    lighting: morning light
+    text:
+      - {type: narration, text: "The marsh's note, drawn thin and high and bright. A wire pulled tight."}
+  - id: p61
+    frame: full
+    location: assay_whiteroom
+    characters: [voss]
+    pose: {voss: 'sitting by the window, smiling'}
+    shot: medium close-up
+    action: the baron speaks from the window
+    lighting: morning light
+    text:
+      - {type: speech, speaker: voss, text: "It comes from the deep seam under my hill."}
+      - {type: speech, speaker: voss, text: "A rogue in Wendle has the only other face of the vein, a claim called Lowrie's Rake."}
+      - {type: speech, speaker: voss, text: "I should like very much to know who sent him. One doesn't like to say rogue of a man one has not met."}
+  - id: p62
+    frame: inset
+    location: assay_whiteroom
+    characters: [wren]
+    pose: {wren: 'eyes lowered, dull'}
+    shot: close-up
+    action: she lowers her eyes
+    lighting: morning light
+    text:
+      - {type: speech, speaker: wren, text: "No, my lord.", at: [0.137, 0.116], to: [0.267, 0.326]}
+  - id: p63
+    frame: full
+    location: assay_whiteroom
+    characters: [rathe]
+    pose: {rathe: 'very gentle, holding the open case out'}
+    shot: medium close-up
+    action: the physician holds out the open case, very gently
+    props: [wyrmstone]
+    lighting: morning light
+    text:
+      - {type: speech, speaker: rathe, text: "It is tuned for something a young woman of the Sisters could not possibly have. Will you take it in your hand?", at: [0.657, 0.407], to: [0.539, 0.244]}
+  - id: p64
+    frame: full
+    location: assay_whiteroom
+    characters: [wren, rathe, clement]
+    pose: {wren: 'standing with the black stone in her open palm', rathe: 'holding up a silver watch, counting under his breath', clement: 'bent over his book'}
+    shot: medium three-shot
+    action: she takes it; it's cold and heavier than it looks and sits in her palm like a living thing; the physician holds up a silver watch and counts; the priest bends over his book
+    props: [wyrmstone, silver_watch]
+    lighting: morning light
+  - id: p65
+    frame: inset
+    location: assay_whiteroom
+    characters: [wren]
+    pose: {wren: 'only her hand in frame holding the black stone, fingers tense'}
+    shot: extreme close-up
+    action: the black stone in her palm; she can feel it listening, like someone breathing in the corner of a dark room
+    props: [wyrmstone]
+    lighting: morning light
+  - id: p66
+    frame: full
+    location: assay_whiteroom
+    characters: [wren]
+    pose: {wren: 'standing rigid, knees trembling, both hands closed round the small black stone held at her breastbone, face blank with effort'}
+    shot: medium close-up
+    action: the note goes up her arm; she holds the egg-sized black stone tight in both hands against her chest and puts all her weight against something nobody else can see; the iron-bound case is not in the picture
+    props: [wyrmstone]
+    lighting: morning light
+  - id: p67
+    frame: inset
+    location: fenn_farm
+    style_ref: false
+    characters: []
+    shot: close shot of a small carved heron at the end of a row on a gate bar, as a faded memory
+    action: a small carved heron at the end of a row of wooden figures on a gate bar; the image washed out like a memory
+    props: [applewood_heron, fenn_gate]
+    lighting: faded, desaturated memory tones with a soft white vignette
+    text:
+      - {type: narration, text: "Rook on the gate-bar. A heron, with its neck wrong."}
+  - id: p68
+    frame: full
+    location: assay_whiteroom
+    characters: [rathe]
+    pose: {rathe: 'shutting the watch, a small puzzled frown'}
+    shot: medium close-up
+    action: the stone lies black in her hand and does nothing; the physician shuts the watch with a small puzzled frown, like a man who has found the figures wrong
+    props: [silver_watch]
+    lighting: morning light
+    text:
+      - {type: speech, speaker: rathe, text: "Three hundred seconds.", at: [0.149, 0.069], to: [0.405, 0.123]}
+  - id: p69
+    frame: full
+    location: assay_whiteroom
+    characters: [voss]
+    pose: {voss: 'rising from the window seat, voice light'}
+    shot: medium shot
+    action: the baron rises from the window
+    lighting: morning light
+    text:
+      - {type: speech, speaker: voss, text: "Dull. Quite dull. You see how it is, Lady Wren. We shall have to be thorough.", at: [0.299, 0.514], to: [0.516, 0.252]}
+  # ── The tray ────────────────────────────────────────────────────────────────
+  - id: p70
+    frame: full
+    scene_break: true
+    location: harrow_guestroom
+    characters: [nib]
+    pose: {nib: 'standing with his back against the shut door, a ewer set down on the washstand, face like a boy who has seen a ghost'}
+    shot: medium shot
+    action: at dusk the boy shuts the door of her room, puts down a ewer nobody asked him to carry and stands with his back against the wood
+    lighting: dusk, one candle
+  - id: p71
+    frame: full
+    location: harrow_guestroom
+    characters: [nib]
+    pose: {nib: 'swallowing, speaking fast and low'}
+    shot: medium close-up
+    action: he speaks fast and low
+    lighting: candle
+    text:
+      - {type: speech, speaker: nib, text: "There's a tray in the stillroom. Little bottles, all in a row. It's the fever draught. Everyone gets it.", at: [0.298, 0.102], to: [0.506, 0.295]}
+      - {type: speech, speaker: nib, text: "The girls went in one at a time with their sleeves rolled, and the physician's man did them with a little silver pipe.", at: [0.344, 0.762], to: [0.486, 0.525]}
+      - {type: speech, speaker: nib, text: "In the arm.", at: [0.71, 0.808], to: [0.642, 0.56]}
+  - id: p72
+    frame: inset
+    location: harrow_guestroom
+    characters: []
+    style_ref: panels/22-p07.png
+    shot: close-up of a tray of small stoppered bottles in a row
+    action: a row of small stoppered glass bottles on a tray, clear as water, lamplight through them, and at the end of the row one on its own with a red thread on its neck, cloudy
+    props: [fever_vial]
+    lighting: lamplight
+  - id: p73
+    frame: full
+    location: harrow_guestroom
+    characters: [nib]
+    pose: {nib: 'wiping his nose, looking at her'}
+    shot: medium close-up
+    action: he wipes his nose
+    lighting: candle
+    text:
+      - {type: speech, speaker: nib, text: "Clear as water. And one on its own at the end with a bit of red thread, that wasn't clear at all.", at: [0.264, 0.101], to: [0.404, 0.262]}
+      - {type: speech, speaker: nib, text: "Cloudy. Like milk in a glass. A thread of smoke in it.", at: [0.731, 0.712], to: [0.592, 0.386]}
+  - id: p74
+    frame: full
+    location: harrow_guestroom
+    characters: [nib]
+    pose: {nib: shaking a little}
+    shot: close-up
+    action: he's shaking a little
+    lighting: candle
+    text:
+      - {type: speech, speaker: nib, text: "Cook's girl said it was for the guest. The baron had it made up special. For you.", at: [0.284, 0.516], to: [0.505, 0.339]}
+      - {type: speech, speaker: nib, text: "I'm not clever. But the girls got water and you've got that. It isn't the same.", at: [0.637, 0.758], to: [0.544, 0.417]}
+  - id: p75
+    frame: full
+    location: harrow_guestroom
+    characters: [wren, nib]
+    pose: {wren: looking at the boy, nib: 'mouth shaking, chin up'}
+    shot: medium two-shot
+    action: she looks at the boy who stood in a kitchen all day and watched a tray
+    lighting: candle
+    text:
+      - {type: speech, speaker: wren, text: "You're very clever. You're the best I've ever had.", at: [0.317, 0.503], to: [0.253, 0.27]}
+      - {type: speech, speaker: nib, text: "Will you not take it?", at: [0.633, 0.576], to: [0.66, 0.347]}
+  - id: p76
+    frame: full
+    location: harrow_guestroom
+    characters: [nib]
+    pose: {nib: urgent}
+    shot: medium close-up
+    action: the boy, urgent
+    lighting: candle
+    text:
+      - {type: speech, speaker: offpanel, text: "I'll think."}
+      - {type: speech, speaker: nib, text: "There's a man at the door of your room every night. Hob says. If you say you won't, what do they do?", at: [0.393, 0.663], to: [0.519, 0.392]}
+  - id: p77
+    frame: full
+    location: harrow_guestroom
+    characters: [wren]
+    pose: {wren: level}
+    shot: medium close-up
+    action: she answers him plainly
+    lighting: candle
+    text:
+      - {type: speech, speaker: wren, text: "They write it for the Court, that the novice refused a prevention against a fever in a house with a fever in it.", at: [0.348, 0.591], to: [0.476, 0.369]}
+      - {type: speech, speaker: wren, text: "I'm held to have refused the Church.", at: [0.75, 0.671], to: [0.639, 0.465]}
+  - id: p78
+    frame: full
+    location: harrow_guestroom
+    characters: [nib]
+    pose: {nib: picking up the ewer and setting it down again}
+    shot: medium shot
+    action: he picks up the ewer and sets it down again
+    lighting: candle
+    text:
+      - {type: speech, speaker: nib, text: "That's not a reason!", at: [0.195, 0.393], to: [0.41, 0.154]}
+      - {type: speech, speaker: offpanel, text: "It's the whole of it. That's what a Church order is."}
+  - id: p79
+    frame: inset
+    location: harrow_guestroom
+    characters: [nib]
+    pose: {nib: very small voice}
+    shot: close-up
+    action: in a very small voice
+    lighting: candle
+    text:
+      - {type: speech, speaker: nib, text: "I'm sorry. I thought you'd say it was nothing.", at: [-0.093, 0.215], to: [0.471, 0.42]}
+      - {type: speech, speaker: offpanel, text: "I'd not lie to you. It's something.", at: [0.13, 0.875]}
+  - id: p80
+    frame: inset
+    location: harrow_guestroom
+    characters: []
+    style_ref: panels/22-p07.png
+    shot: close-up of a plain oak door
+    action: a knock at the plain oak door
+    lighting: candle
+    text:
+      - {type: sfx, text: "knock knock"}
+  - id: p81
+    frame: full
+    location: harrow_guestroom
+    characters: [rathe_man, rathe]
+    pose: {rathe_man: in the doorway with a small covered tray in both hands, rathe: 'behind him in the passage holding a lamp, plump and kind'}
+    shot: medium shot of the doorway
+    action: in the doorway the physician's young man holds a small covered tray; behind him in the passage the physician, plump and pink and kind, with a lamp
+    props: [fever_vial]
+    lighting: lamplight from the passage
+    text:
+      - {type: speech, speaker: rathe, text: "My dear. It won't take a moment.", at: [0.164, 0.069], to: [0.29, 0.167]}
+  - id: p82
+    frame: inset
+    location: harrow_guestroom
+    characters: []
+    style_ref: panels/22-p07.png
+    shot: extreme close-up of a small tray
+    action: on the tray a hollow silver quill as long as a finger and a small stoppered vial with a red thread on its neck, the cloud inside it and one slow pale thread of smoke turning, lamplight along the glass
+    props: [fever_vial]
+    lighting: lamplight
+  - id: p83
+    frame: inset
+    location: hall_of_dawn
+    style_ref: false
+    shot: close-up of a golden cup, as a faded memory
+    action: a golden cup of honeyed wine held out at the end of a long road; the image washed out like a memory
+    lighting: faded, desaturated memory tones with a soft white vignette
+    text:
+      - {type: narration, text: "Honeyed wine, once, in a different body. The taste of lilies."}
+  - id: p84
+    frame: full
+    location: harrow_guestroom
+    characters: [wren]
+    pose: {wren: 'looking at the vial, very still'}
+    shot: close-up
+    action: she looks at the cloud in the vial
+    lighting: lamplight
+    text:
+      - {type: narration, text: "It isn't that. It can't be that. That's the other way."}
+  - id: p85
+    frame: full
+    location: harrow_guestroom
+    characters: [rathe, wren, nib]
+    pose: {rathe: 'in the doorway, kind', wren: standing, nib: 'against the wall by the door, white'}
+    shot: medium three-shot
+    action: she looks at the boy by the door, and at the lamp
+    lighting: lamplight
+    text:
+      - {type: speech, speaker: rathe, text: "Will you roll up your sleeve?", at: [0.295, 0.467], to: [0.587, 0.184]}
+  - id: p86
+    frame: full
+    gap: pause
+    location: harrow_guestroom
+    characters: [wren]
+    pose: {wren: 'rolling up the grey sleeve of her habit over a pale forearm'}
+    shot: close-up of an arm
+    action: she rolls up her sleeve over a pale forearm
+    lighting: lamplight
+  - id: p87
+    frame: inset
+    location: harrow_guestroom
+    characters: [wren]
+    pose: {wren: 'her face turned aside toward the lamp, jaw set, eyes steady'}
+    shot: close-up of her face
+    action: she turns her face to the lamp and keeps it there, calm and very still, the lamplight in her eyes
+    lighting: lamplight
+    text:
+      - {type: narration, text: "The quill was cold, and then it wasn't."}

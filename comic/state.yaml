@@ -3861,3 +3861,1307 @@ events:
       wren.hair: very dark brown hair, almost black, cropped short and ragged at the nape, a little evened out, the blunt fringe; no cap
       gage.holding: ''
     note: Helm off to sleep, as 23/p13.
+  # ── Part 25 / chapter 25: The Forlorn Hope ──────────────────────────────────
+  - at: 25/p01
+    set:
+      time: noon
+      weather: the first cold day of autumn, clear and cold, a thin pale sky, the grass still green
+    note: '"We came over the ridge above Scarrow at noon, on the first cold day of the autumn" (prose).'
+  - at: 25/p22
+    set:
+      time: dusk
+      wren.outfit:
+        base: 'dressed as a young sellsword lad, bareheaded (the half-helm is off): a man''s sleeved jerkin of brown leather worn soft and dark at the seams, laced at the front, too big for her across the
+          shoulders and hanging loose to mid-thigh, the stitching gone at the left cuff; under it a plain undyed linen shirt; dark-brown wool breeches; a plain black leather belt with a short knife in a sheath
+          on the right hip and a leather sword frog on the left hip; good black leather knee boots, too fine for a sellsword'
+        back: the plain back of the loose brown leather jerkin, too wide across her shoulders
+      wren.hair: very dark brown hair, almost black, cropped short and ragged at the nape, a little evened out, the blunt fringe; no cap
+    note: 'Bareheaded in camp at dusk (24/p97 look); Odo''s hand "on my hair, where the helm usually was" (prose).'
+  - at: 25/p23
+    set:
+      gage.holding: orders_paper
+    note: The order, "sealed" (prose); the seal broken at p24.
+  - at: 25/p36
+    set:
+      gage.holding: ''
+    note: '"Then he put it inside his coat" (prose).'
+  - at: 25/p48
+    set:
+      time: night
+      weather: a cold clear autumn night, no moon, stars
+  - at: 25/p64
+    set:
+      dagny.hair: "thick copper-red hair in two tight braids wound up and pinned flat against her head, close to the scalp, so nothing can get hold of them"
+    note: '"doing them up again, tight, very tight, close to her head, the way she always did before a fight" (prose). Stays up through the fight (part 26).'
+  - at: 25/p86
+    set:
+      time: dawn
+      weather: a still cold grey dawn, a white bank of mist lying waist-high along the neck of the valley
+      wren.outfit:
+        base: 'dressed as a young sellsword lad: an old pot-shaped steel half-helm with a single nose-guard and a hammered-out dent in the crown, worn low over her brows so its brim shades her eyes; a man''s
+          sleeved jerkin of brown leather worn soft and dark at the seams, laced at the front, too big for her across the shoulders and hanging loose to mid-thigh, the stitching gone at the left cuff; under
+          it a plain undyed linen shirt; dark-brown wool breeches; a plain black leather belt with a short knife in a sheath on the right hip and a leather sword frog on the left hip; good black leather knee
+          boots, too fine for a sellsword'
+        back: the plain back of the loose brown leather jerkin, too wide across her shoulders; the back of the steel half-helm
+      wren.hair: very dark brown hair, almost black, cropped short, hidden under the steel half-helm; only a few short dark strands show at the nape
+      wren.holding: brenna_sword
+      gage.holding: company_spear
+      dagny.holding: dagny_axe
+      bram_hessel.holding: hessel_crossbow
+      corin_hessel.holding: hessel_crossbow
+      old_tam.carrying: spear_bundle
+    note: '"There was mist in the neck at dawn" (prose); the 24/p91 helmed look. "Old Tam stood with a bundle of spare spears under one arm and his ladle stuck through his belt" (prose).'
+  # ── Part 26 / chapter 26: The Drover ────────────────────────────────────────
+  - at: 26/p01
+    set:
+      time: early morning
+      weather: a cold still morning, the mist tearing apart in the charge
+  - at: 26/p06
+    set:
+      scarrow_neck.aftermath: in front of the north end of the line a writhing heap of dead and dying grey drakes piled chest-high and higher against the spears, broken spear shafts sticking out of it
+    note: '"drakes on top of drakes on top of the spears, a heap of them" (prose). Stays for the rest of the scene.'
+  - at: 26/p25
+    set:
+      weather: morning, the mist burned off, smoke drifting over the neck
+  - at: 26/p33
+    set:
+      scarrow_neck.fire: the south shoulder of the hill burning from top to bottom, the burned willows below it alight, a black wall of smoke rolling north along the neck
+      weather: thick black smoke rolling along the neck from the burning south shoulder
+    note: '"The shoulder of the hill was alight from top to bottom in a breath ... The smoke came off it in a black wall" (prose).'
+  - at: 26/p36
+    set:
+      dagny.dirt: her face black with soot, and blood that isn't hers in one braid
+    note: Prose.
+  - at: 26/p44
+    set:
+      scarrow_shoulder.fire: the gorse burning in patches round her, black smoke over the whole slope
+  - at: 26/p52
+    set:
+      wren.outfit:
+        base: 'dressed as a young sellsword lad, bareheaded (the half-helm knocked off): a man''s sleeved jerkin of brown leather worn soft and dark at the seams, laced at the front, too big for her across
+          the shoulders and hanging loose to mid-thigh, the stitching gone at the left cuff; under it a plain undyed linen shirt; dark-brown wool breeches; a plain black leather belt with a short knife in
+          a sheath on the right hip and a leather sword frog on the left hip; good black leather knee boots, too fine for a sellsword; splashed all over with black drake blood and soot'
+        back: the plain back of the loose brown leather jerkin, too wide across her shoulders, smeared with soot
+      wren.hair: very dark brown hair, almost black, cropped short and ragged at the nape, a little evened out, the blunt fringe; no cap; full of soot
+    note: The tail hits her; the helm lost in the gorse ("I found my helm in the gorse", prose).
+  - at: 26/p53
+    set:
+      wren.injury: blood running from the corner of her mouth down her chin
+    note: '"my mouth full of blood" (prose); the broken ribs aren''t visible.'
+  - at: 26/p61
+    set:
+      wren.outfit:
+        base: 'dressed as a young sellsword lad, bareheaded: a man''s sleeved jerkin of brown leather worn soft and dark at the seams, laced at the front, too big for her across the shoulders and hanging loose
+          to mid-thigh, its left sleeve burned away from the elbow down, hanging in charred rags above the elbow, the linen shirt sleeve under it burned away too; dark-brown wool breeches; a plain black
+          leather belt with a short knife in a sheath on the right hip and a leather sword frog on the left hip; good black leather knee boots; splashed with black drake blood and soot'
+        back: the plain back of the loose brown leather jerkin, smeared with soot, the left sleeve burned off below the elbow
+      wren.injury: blood running from the corner of her mouth down her chin; her bare left forearm burned raw and red from the elbow to the wrist
+    note: '"It went over my left arm from the elbow to the wrist, and Hew''s jerkin was gone on that side, and the shirt under it, and the skin under that" (prose). Never drawn in close detail.'
+  - at: 26/p68
+    set:
+      wren.injury: blood running from the corner of her mouth down her chin; her bare left forearm burned raw and red from the elbow to the wrist; her right thigh pierced through, the breeches torn and dark with blood
+    note: '"One of the quills went through my thigh" (prose).'
+  # 26/p74: the dead Drover lies on the slope from here on. Never put it in the place's look (the sheet drew a
+  # generic dragon); list `drover` in the panel's characters so its own sheet is attached.
+  - at: 26/p81
+    set:
+      wren.holding: brenna_sword_black
+    note: The blade went black in the kill (shown at p94, "black from the hilt to the point", prose); "my black sword" (ch 27).
+  - at: 26/p85
+    set:
+      wren.injury: blood dried on her chin; her left forearm bare and whole, the new skin pale and unmarked; the right leg of her breeches torn and dark with dried blood over whole skin
+    note: '"my ribs knit ... the hole in my thigh closed, and my arm ... I felt the skin come back on it" (prose).'
+  - at: 26/p95
+    set:
+      wren.outfit:
+        base: 'dressed as a young sellsword lad: an old pot-shaped steel half-helm with a single nose-guard and a hammered-out dent in the crown, worn low over her brows so its brim shades her eyes; a man''s
+          sleeved jerkin of brown leather worn soft and dark at the seams, buckled and laced very tight, too big for her across the shoulders and hanging loose to mid-thigh, its left sleeve burned away from the
+          elbow down and hanging in charred rags, the linen shirt sleeve under it burned away too, her bare left forearm pale and whole; dark-brown wool breeches; a plain black leather belt with a short knife
+          in a sheath on the right hip and a leather sword frog on the left hip; good black leather knee boots; splashed with black drake blood and soot'
+        back: the plain back of the loose brown leather jerkin, smeared with soot, the left sleeve burned off below the elbow; the back of the steel half-helm
+      wren.hair: very dark brown hair, almost black, cropped short, hidden under the steel half-helm; only a few short dark strands show at the nape
+    note: '"I did up what was left of my jerkin. I buckled it tight ... I found my helm in the gorse and put it on" (prose).'
+  # ── Part 27 / chapter 27: The Pot and the Ladle ─────────────────────────────
+  - at: 27/p01
+    set:
+      time: late morning
+      weather: grey smoky daylight after the battle, smoke drifting from the burning south end of the neck
+      gage.outfit:
+        base: bareheaded (his steel cap lost), a long sleeveless buff leather coat to the knee over a dull steel breastplate and a faded brown quilted gambeson, steel vambraces, a broad brown leather belt with
+          a plain sword on the left hip, dark-brown wool trousers, heavy scuffed black boots; a short black pipe, never lit
+        back: plain back of the long buff leather coat, no emblem
+      gage.injury: black with smoke from head to foot; a long raw red burn down the left side of his face from the temple to the jaw
+      gage.holding: ''
+      old_tam.carrying: ''
+      scarrow_neck.aftermath: the neck full of dead grey drakes in heaps chest-high, dead men lying among them, broken spears everywhere; a gap trodden through the heaps at the north end
+    note: '"black with smoke from head to foot, and his steel cap was gone, and he had a long burn down one side of his face" (prose); left side derived.'
+  - at: 27/p13
+    set:
+      halden.outfit:
+        base: polished, spotless silver-white full plate armour with gold trim along every edge, a white surcoat over it, a white leather sword belt, a longsword at the left hip in a white scabbard with a
+          gold-capped hilt; bareheaded, no helmet
+        front: a gold embroidered sunburst on the chest of the white surcoat
+        back: plain white back of the surcoat, no emblem
+    note: Bareheaded for the cheer (derived; 24/p42 look).
+  - at: 27/p25
+    set:
+      dagny.holding: tam_ladle
+    note: '"Dagny knelt down, and took the ladle out of his belt, and held it" (prose).'
+  - at: 27/p27
+    set:
+      time: dusk
+      scarrow_neck.camp: the Iron Company's small camp pitched in the neck by the corner, a cook fire, a few blankets, the company's covered wagon drawn up beside it; at the corner a shape on the ground under a grey blanket with a lantern at its head
+      dagny.holding: ''
+      wren.holding: ''
+    note: '"At dusk the company made camp in the neck, by the corner, because Gage wouldn''t leave Tam on his own" (prose).'
+  - at: 27/p29
+    set:
+      time: after midnight
+      weather: the first cold night of autumn, clear, stars
+      wren.outfit:
+        base: 'dressed as a young sellsword lad, bareheaded: a man''s sleeved jerkin of brown leather worn soft and dark at the seams, buckled and laced very tight, too big for her across the shoulders and hanging
+          loose to mid-thigh, its left sleeve burned away from the elbow down and hanging in charred rags, the linen shirt sleeve under it burned away too, her bare left forearm pale and whole; dark-brown wool
+          breeches; a plain black leather belt with a short knife in a sheath on the right hip; good black leather knee boots; stained with soot and black drake blood'
+        back: the plain back of the loose brown leather jerkin, smeared with soot, the left sleeve burned off below the elbow
+      wren.hair: very dark brown hair, almost black, cropped short and ragged at the nape, a little evened out, the blunt fringe; no cap
+    note: Helm off to sleep.
+  - at: 27/p36
+    set:
+      wren.dirt: soaked through, her clothes dark with water and clinging, her hair plastered flat to her head
+    note: '"Wet to the chest. My hair flat" (prose).'
+  - at: 27/p48
+    set:
+      time: grey half-light before dawn
+  - at: 27/p52
+    set:
+      time: dawn
+      weather: a cold grey dawn
+  - at: 27/p60
+    set:
+      time: noon
+      weather: a bright cold autumn noon
+      wren.dirt: ''
+  - at: 27/p65
+    set:
+      time: afternoon
+      wren.holding: brenna_sword_black
+  - at: 27/p66
+    set:
+      gage.holding: tam_pot
+  - at: 27/p68
+    set:
+      gage.holding: ''
+      wren.holding: ''
+  - at: 27/p71
+    set:
+      time: late afternoon
+      wren.holding: tam_pot
+  - at: 27/p72
+    set:
+      time: night
+      wren.holding: tam_ladle
+  - at: 27/p75
+    set:
+      time: morning
+      weather: a cool clear autumn morning
+      wren.holding: ''
+      wren.injury: ''
+      wren.outfit:
+        base: 'the habit of a Dawn Sisters'' novice: an ankle-length loose gown of undyed mid-grey wool with long plain sleeves and a high round neck, a plain grey wool cord tied at the waist; a close white
+          linen coif covering all her hair and her ears and coming down over her shoulders, tied under the chin with white strings, so only her face shows; black wool stockings and plain black leather shoes;
+          no veil, no jewellery'
+        back: plain back of the grey novice's habit, the white linen coif hanging over the back of her shoulders
+      wren.hair: very dark brown hair, almost black, cropped short, hidden completely under the white linen coif; only the edge of the dark fringe shows at her forehead
+      herald.holding: herald_scroll
+      sim_duckett.outfit:
+        base: a plain undyed linen shirt cut away, his arms and chest wrapped in white linen bandages soaked through and wet, a grey blanket to the waist
+        back: plain linen bandages
+      sim_duckett.injury: his face red and blistered down one side, the eyebrows burned off
+    note: '"On the fifth day I went back to the hospice" (prose); the 24/p37 habit and coif.'
+  - at: 27/p79
+    set:
+      wren.holding: girth_bill
+  - at: 27/p83
+    set:
+      wren.holding: ''
+  - at: 27/p86
+    set:
+      time: evening
+  - at: 27/p93
+    set:
+      time: night
+  - at: 27/p95
+    set:
+      time: a little before dawn
+  # ── Part 28 / chapter 28: Leave ─────────────────────────────────────────────
+  - at: 28/p01
+    set:
+      time: midday
+      weather: a grey autumn day, cool and still
+  - at: 28/p04
+    set:
+      time: evening
+    note: p04-p07 illustrate Maribel's letter (Ashgrove in the autumn).
+  - at: 28/p06
+    set:
+      time: day
+  - at: 28/p09
+    set:
+      time: night
+  - at: 28/p12
+    set:
+      time: late afternoon
+  - at: 28/p13
+    set:
+      time: midwinter, late morning
+      weather: deep snow after three days of snowfall, a flat white sky, still cold air
+      wren.outfit:
+        base: 'the habit of a Dawn Sisters'' novice: an ankle-length loose gown of undyed mid-grey wool with long plain sleeves and a high round neck, a plain grey wool cord tied at the waist; a close white
+          linen coif covering all her hair and her ears and coming down over her shoulders, tied under the chin with white strings, so only her face shows; over it a heavy plain dark-grey wool cloak to the
+          ankles, fastened at the throat with a plain horn toggle, the hood down; black wool stockings and plain black leather shoes'
+        back: the heavy dark-grey wool cloak hanging to her ankles, the white coif over its collar
+      groom.outfit:
+        base: a heavy brown wool driving coat buttoned to the throat over his sling, a long grey wool muffler wound round his neck, buff breeches, old brown riding boots
+        back: plain back of the heavy brown coat, the ends of the grey muffler
+    note: '"in my habit and my cloak" (prose); Hob''s winter coat derived.'
+  - at: 28/p17
+    set:
+      time: midwinter afternoon
+      manor_front.aftermath: deep midwinter snow over the forecourt, the steps and the hedges; smoke going up from every chimney; the gateposts mended with a raw timber beam and plank gates, white with snow
+      lady_isolde.outfit:
+        base: a long plain gown of soft dove-grey wool with long fitted sleeves and a high round neck, a narrow dark belt, a small silver locket on a fine chain; a thick knitted shawl of undyed cream wool round
+          her shoulders, crossed over her breast; plain dark leather shoes
+        back: plain back of the grey gown under the cream shawl
+    note: '"in her grey wool and her shawl" (prose).'
+  - at: 28/p22
+    set:
+      maribel.outfit:
+        base: a long winter house gown of dark plum-coloured wool to the floor, long fitted sleeves, a high neck with a narrow cream linen collar, a plain dark belt; a small cream knitted shawl over her shoulders;
+          plain dark leather shoes
+        back: plain back of the plum gown, the small cream shawl
+      maribel.hair: thick, wavy dark chestnut-brown hair pinned up neatly at the back of her head, a few loose strands at the temples
+      great_hall.windows: the tall windows along the side wall, boarded after the Ashfall, now glazed with new small square panes of glass in patched frames, not the old long panes
+    note: Maribel at home in winter (derived); the hall's "new glass in them now, small panes" (prose).
+  - at: 28/p32
+    set:
+      old_mags.outfit: a plain black wool mourning dress with the sleeves pushed up, a damp white apron over it
+    note: '"Old Mags was at the long table, folding linen, in her black" (prose), still in mourning for Rusk.'
+  - at: 28/p37
+    set:
+      time: evening
+  - at: 28/p44
+    set:
+      time: night
+      wren.outfit:
+        base: a plain long-sleeved white linen nightdress to the ankles with a high gathered neck, bare feet
+        back: plain back of the white nightdress
+      wren.hair: very dark brown hair, almost black, cropped short and ragged at the nape, a little evened out, the blunt fringe; no cap
+      maribel.outfit:
+        base: a plain long-sleeved cream flannel nightdress to the ankles, bare feet
+        back: plain back of the cream nightdress
+      maribel.hair: thick, wavy dark chestnut-brown hair loose for the night in one long plait over her shoulder
+      lady_isolde.outfit:
+        base: a plain long-sleeved white linen nightdress to the ankles
+        back: plain back of the white nightdress
+    note: Wren's cropped hair shows at night without the coif.
+  - at: 28/p45
+    set:
+      time: midnight
+  - at: 28/p50
+    set:
+      time: grey dawn
+  - at: 28/p51
+    set:
+      time: winter afternoon, the second day
+      wren.outfit:
+        base: 'the habit of a Dawn Sisters'' novice: an ankle-length loose gown of undyed mid-grey wool with long plain sleeves and a high round neck, a plain grey wool cord tied at the waist; a close white
+          linen coif covering all her hair and her ears and coming down over her shoulders, tied under the chin with white strings, so only her face shows; black wool stockings and plain black leather shoes;
+          no veil, no jewellery'
+        back: plain back of the grey novice's habit, the white linen coif hanging over the back of her shoulders
+      wren.hair: very dark brown hair, almost black, cropped short, hidden completely under the white linen coif; only the edge of the dark fringe shows at her forehead
+      maribel.outfit:
+        base: a long winter house gown of dark plum-coloured wool to the floor, long fitted sleeves, a high neck with a narrow cream linen collar, a plain dark belt; a small cream knitted shawl over her shoulders;
+          plain dark leather shoes
+        back: plain back of the plum gown, the small cream shawl
+      maribel.hair: thick, wavy dark chestnut-brown hair pinned up neatly at the back of her head, a few loose strands at the temples
+      lady_isolde.outfit:
+        base: a long plain gown of soft dove-grey wool with long fitted sleeves and a high round neck, a narrow dark belt, a small silver locket on a fine chain; a thick knitted shawl of undyed cream wool round
+          her shoulders, crossed over her breast; plain dark leather shoes
+        back: plain back of the grey gown under the cream shawl
+  - at: 28/p53
+    set:
+      wren.outfit:
+        base: 'the habit of a Dawn Sisters'' novice: an ankle-length loose gown of undyed mid-grey wool with long plain sleeves and a high round neck, a plain grey wool cord tied at the waist; a close white
+          linen coif covering all her hair and her ears and coming down over her shoulders, tied under the chin with white strings, so only her face shows; over it a heavy plain dark-grey wool cloak to the
+          ankles, fastened at the throat with a plain horn toggle, the hood down; black wool stockings and plain black leather shoes'
+        back: the heavy dark-grey wool cloak hanging to her ankles, the white coif over its collar
+  - at: 28/p54
+    set:
+      wren.outfit:
+        base: 'the habit of a Dawn Sisters'' novice: an ankle-length loose gown of undyed mid-grey wool with long plain sleeves and a high round neck, a plain grey wool cord tied at the waist; a close white
+          linen coif covering all her hair and her ears and coming down over her shoulders, tied under the chin with white strings, so only her face shows; black wool stockings and plain black leather shoes;
+          no veil, no jewellery'
+        back: plain back of the grey novice's habit, the white linen coif hanging over the back of her shoulders
+  - at: 28/p56
+    set:
+      time: night, the third night
+      wren.outfit:
+        base: a plain long-sleeved white linen nightdress to the ankles with a high gathered neck, bare feet
+        back: plain back of the white nightdress
+      wren.hair: very dark brown hair, almost black, cropped short and ragged at the nape, a little evened out, the blunt fringe; no cap
+      maribel.outfit:
+        base: a plain long-sleeved cream flannel nightdress to the ankles, bare feet
+        back: plain back of the cream nightdress
+      maribel.hair: thick, wavy dark chestnut-brown hair loose for the night in one long plait over her shoulder
+  - at: 28/p59
+    set:
+      time: a grey winter day
+      practice_yard.season: deep snow over the packed earth, the low wall and the rack; snow lying along the top of the old wooden practice swords on the rack; the trough frozen
+      wren.outfit:
+        base: 'the habit of a Dawn Sisters'' novice: an ankle-length loose gown of undyed mid-grey wool with long plain sleeves and a high round neck, a plain grey wool cord tied at the waist; a close white
+          linen coif covering all her hair and her ears and coming down over her shoulders, tied under the chin with white strings, so only her face shows; over it a heavy plain dark-grey wool cloak to the
+          ankles, fastened at the throat with a plain horn toggle, the hood down; black wool stockings and plain black leather shoes'
+        back: the heavy dark-grey wool cloak hanging to her ankles, the white coif over its collar
+      wren.hair: very dark brown hair, almost black, cropped short, hidden completely under the white linen coif; only the edge of the dark fringe shows at her forehead
+      maribel.outfit:
+        base: a long winter house gown of dark plum-coloured wool to the floor, long fitted sleeves, a high neck with a narrow cream linen collar; over it a long dark-green wool cloak with the hood down, fastened
+          at the throat; plain dark leather shoes
+        back: the long dark-green wool cloak hanging to the floor
+      maribel.hair: thick, wavy dark chestnut-brown hair pinned up neatly at the back of her head, a few loose strands at the temples
+  - at: 28/p65
+    set:
+      time: night, the fourth night
+      wren.outfit:
+        base: a plain long-sleeved white linen nightdress to the ankles with a high gathered neck, bare feet
+        back: plain back of the white nightdress
+      wren.hair: very dark brown hair, almost black, cropped short and ragged at the nape, a little evened out, the blunt fringe; no cap
+      maribel.outfit:
+        base: a plain long-sleeved cream flannel nightdress to the ankles, bare feet
+        back: plain back of the cream nightdress
+      maribel.hair: thick, wavy dark chestnut-brown hair loose for the night in one long plait over her shoulder
+  - at: 28/p75
+    set:
+      wren.outfit:
+        base: a plain long-sleeved white linen nightdress to the ankles with a high gathered neck, and over it a heavy plain dark-grey wool cloak hanging open, bare feet in the snow
+        back: the heavy dark-grey wool cloak over the nightdress
+      weather: night, snow falling softly
+  - at: 28/p79
+    set:
+      wren.outfit:
+        base: a plain long-sleeved white linen nightdress to the ankles with a high gathered neck, bare feet
+        back: plain back of the white nightdress
+  - at: 28/p91
+    set:
+      time: morning
+      weather: white winter morning, the snow stopped
+  # ── Part 29 / chapter 29: The First Breath ──────────────────────────────────
+  - at: 29/p01
+    set:
+      time: midday
+      weather: early spring after the thaw, thin pale sunshine, wet cobbles
+      wren.hair: very dark brown hair, almost black, cropped short and ragged at the nape, a little evened out, the blunt fringe; no cap
+      wren.outfit:
+        base: 'dressed as a young sellsword lad, bareheaded: a man''s sleeved jerkin of brown leather worn soft and dark at the seams, buckled and laced very tight, too big for her across the shoulders and hanging
+          loose to mid-thigh, its left sleeve mended below the elbow with a patch of darker brown leather sewn on with coarse stitches; a grey linen shirt; dark-brown wool breeches; a plain black leather
+          belt with a short knife in a sheath on the right hip and a plain sword with a black-wrapped grip in a plain black scabbard on the left hip; good black leather knee boots'
+        back: the plain back of the loose brown leather jerkin, the darker leather patch on the left sleeve below the elbow
+      wren.injury: ''
+      wren.dirt: ''
+      wren.holding: ''
+      gage.injury: the burn down the left side of his face healed to a long shiny pink scar from the temple to the jaw
+      gage.outfit:
+        base: a new plain steel cap, a long sleeveless buff leather coat to the knee over a faded brown quilted gambeson (no breastplate), a broad brown leather belt with a plain sword on the left hip, dark-brown
+          wool trousers, heavy scuffed black boots; a short black pipe, never lit
+        back: plain back of the long buff leather coat, no emblem
+      gage.holding: gage_harness
+    note: 'Winter quarters at Wendle. Ash''s jerkin mended (derived), the black sword on her hip (ch 27 "my sword"; ch 29 "At my sword"). Gage''s scar and new cap derived.'
+  - at: 29/p08
+    set:
+      gage.holding: ''
+  - at: 29/p10
+    set:
+      rook.identity: 'Rook: girl, 6 years old, small and thin for six but no longer starved, wiry, a small sharp face, a small pointed chin, striking pale silver-grey eyes with no colour in the irises, the colour
+        of new ice; weathered pink cheeks from the farm'
+      rook.hair: black hair grown out long enough for two short plaits to her shoulders, a blunt fringe, each plait tied at the end with a scrap of brown wool
+      rook.injury: a thin pale scar through the outer half of her right eyebrow
+      rook.outfit:
+        base: a plain brown wool dress to her shins, let down at the hem, long sleeves, a small grey knitted shawl crossed over her chest and tied behind; brown wool stockings and small scuffed brown leather boots
+        back: plain back of the brown wool dress, the grey shawl tied in a knot at the small of her back
+      rook.holding: ''
+      time: a grey late-winter day
+      weather: grey and cold, old snow in the hedge bottoms, wet mud
+    note: Rook at six (derived look; "her brown wool dress and her boots" ch 29). p09-p19 are the late-winter visit; p09 is shown as the narration "Rook was six".
+  - at: 29/p12
+    set:
+      rook.holding: captain
+  - at: 29/p13
+    set:
+      marta_fenn.holding: ''
+  - at: 29/p21
+    set:
+      time: the dark before dawn, the first Dawnday after the thaw
+      weather: clear and cold, the snow gone, the fields wet and black
+      rook.holding: ''
+  - at: 29/p23
+    set:
+      time: spring dawn
+      weather: a clear spring morning, everything wet and green, the thorn tree coming into leaf
+      fenn_farm.season: spring - the lane wet and green, the hedges thick and full of birds, the single thorn tree at the bottom coming into small green leaf, the hills green, no snow
+  - at: 29/p25
+    set:
+      rook.hair: black hair grown long enough for two plaits past her shoulders, a blunt fringe, each plait tied at the end with a new green ribbon bow
+    note: '"Her plaits were longer ... a new ribbon on the end of each plait, green. That was Maribel."'
+  - at: 29/p73
+    set:
+      time: noon
+  - at: 29/p83
+    set:
+      time: early afternoon
+  # ── Part 30 / chapter 30: Better Offer ──────────────────────────────────────
+  - at: 30/p01
+    set:
+      time: late afternoon
+      weather: high summer, hot and dry, haze over the burned country, the smell of burned ground on the wind
+      wren.age: about 17 years old - still slim, slight and small for her age, her face a little older and leaner than at 16, a young woman's face she keeps hard and plain as a lad's
+      wren.outfit:
+        base: 'dressed as a young sellsword lad: a flat brown wool cap pulled low over her cropped hair; a man''s sleeved jerkin of brown leather worn soft and dark at the seams, buckled and laced very tight,
+          too big for her across the shoulders and hanging loose to mid-thigh, its left sleeve mended below the elbow with a patch of darker brown leather sewn on with coarse stitches; a grey linen shirt;
+          dark-brown wool breeches; a plain black leather belt with a short knife in a sheath on the right hip and a plain sword with a black-wrapped grip in a plain black scabbard on the left hip; good black
+          leather knee boots'
+        back: the plain back of the loose brown leather jerkin, the darker leather patch on the left sleeve below the elbow, the flat brown cap
+      wren.hair: very dark brown hair, almost black, cropped short and ragged at the nape, under a flat brown wool cap pulled low, the blunt fringe showing
+      gage.holding: ''
+      brother_odo.holding: tam_ladle
+    note: 'Ash "with my cap on" (ch 30); cap derived. Wren is 17 ("I was seventeen").'
+  - at: 30/p04
+    set:
+      time: dusk
+      gage.holding: gazette
+  - at: 30/p13
+    set:
+      gage.holding: gage_pipe
+      dagny.holding: gazette
+  - at: 30/p23
+    set:
+      time: night
+      dagny.holding: ''
+  - at: 30/p47
+    set:
+      time: morning, the third day
+      gage.holding: ''
+  - at: 30/p66
+    set:
+      time: the dark before dawn
+  - at: 30/p72
+    set:
+      time: dawn
+  # ── Part 31 / chapter 31: Come Home ─────────────────────────────────────────
+  - at: 31/p01
+    set:
+      groom.outfit:
+        base: a brown wool work smock with the sleeves rolled, his useless right arm in its grubby linen sling across the front, a leather apron, buff breeches, muddy brown boots
+        back: plain back of the brown smock, the leather apron tied behind
+      time: dusk
+      weather: late summer, warm and still
+  - at: 31/p03
+    set:
+      wren.outfit:
+        base: 'the habit of a Dawn Sisters'' novice: an ankle-length loose gown of undyed mid-grey wool with long plain sleeves and a high round neck, a plain grey wool cord tied at the waist; a close white
+          linen coif covering all her hair and her ears and coming down over her shoulders, tied under the chin with white strings, so only her face shows; black wool stockings and plain black leather shoes;
+          no veil, no jewellery'
+        back: plain back of the grey novice's habit, the white linen coif hanging over the back of her shoulders
+      wren.hair: very dark brown hair, almost black, cropped short, hidden completely under the white linen coif; only the edge of the dark fringe shows at her forehead
+    note: The bound linen goes inside the habit (ch 31). p03 shows the change itself.
+  - at: 31/p11
+    set:
+      time: night
+  - at: 31/p12
+    set:
+      time: dusk, the next day
+      manor_gate.place: 'the forecourt of an old grey-stone manor seen from the house steps, looking down to the gateway, in late summer: a wide cobbled forecourt, clean; at its far end two new square gateposts of pale raw oak, still showing the saw marks, in place of the old stone posts, with a single new wooden gate hung between them on bright new iron hinges, standing wide open; a chest-high wall of grey fieldstone along the bottom of the forecourt; beyond the gate the gravel drive running away between two rows of lime trees cut back to black stumps putting out thin green shoots; on the left the stable archway; on the right the low kitchen wing with its window and the cellar steps'
+      manor_front.aftermath: 'late summer, two years after the fire: the stone clean, no ash; the lime trees along the drive cut back to blackened stumps with a thin green fuzz of new shoots; a long wooden ladder leaning against one end of the house up to the roof, where the leads are being mended; two new gateposts of pale raw oak at the end of the drive with the gate standing open'
+      practice_yard.season: late summer, the packed earth gone to grass between the stones, weeds along the low wall, a single wooden waster hanging alone on the rack
+      lem.holding: ''
+    note: '"The new gate posts were raw timber ... Two good oak posts, still pale, with the saw marks on them" (ch 31): replaces the propped beam of part 21.'
+  - at: 31/p23
+    set:
+      time: evening
+      maribel.identity: 'Maribel Ashgrove: young woman, about 21, slim and straight, taller than her sister, a soft oval face grown thinner, a determined chin, large serious grey eyes under straight dark brows, a dusting of freckles across the nose, a small line between her brows, an ink stain on her right forefinger'
+      maribel.outfit:
+        base: a plain dark slate-blue wool gown to the floor with long fitted sleeves and a high neck with a narrow white linen collar, a plain dark belt, plain dark leather shoes; no jewellery
+        back: plain back of the slate-blue gown
+      maribel.hair: thick, wavy dark chestnut-brown hair pinned up neatly at the back of her head, a few loose strands at the temples
+    note: Maribel at about 21 (derived from "now she was a woman, slim and straight in a plain dark gown with her hair pinned up and a pen-stain on her forefinger").
+  - at: 31/p31
+    set:
+      lady_isolde.outfit:
+        base: a long plain gown of very dark charcoal-grey wool with long fitted sleeves and a high square neck, a narrow black belt, a small silver locket on a fine chain; plain dark shoes
+        back: plain back of the dark charcoal gown
+      lady_isolde.hair: long dark chestnut-brown hair, a few threads of grey at the temples, braided close round her head in a tight crown, no loose strands
+      lord_edric.outfit:
+        base: a long, fitted dark-burgundy wool frock coat of fine cloth, worn shiny at the cuffs and elbows, over a grey waistcoat and a white shirt, a white linen napkin tucked in at his throat; small round wire spectacles on his nose
+        back: plain back of the dark-burgundy frock coat
+    note: '"in a dark gown with her hair braided close" (ch 31); Edric''s napkin and spectacles at table.'
+  - at: 31/p41
+    set:
+      time: grey early morning
+      wren.outfit:
+        base: a plain long-sleeved white linen nightdress to the ankles with a high gathered neck, bare feet
+        back: plain back of the white nightdress
+      wren.hair: very dark brown hair, almost black, cropped short and ragged at the nape, a little evened out, the blunt fringe; no cap
+      maribel.outfit:
+        base: a plain long-sleeved cream flannel nightdress to the ankles, bare feet
+        back: plain back of the cream nightdress
+      maribel.hair: thick, wavy dark chestnut-brown hair loose for the night in one long plait over her shoulder
+  - at: 31/p42
+    set:
+      time: summer morning, the hour after morning prayers
+      wren.outfit:
+        base: a plain day dress of faded dove-grey linen to the ankles, a little too long for her, long sleeves, a high neck closed with small cloth buttons, a narrow grey belt; plain black leather shoes; no jewellery
+        back: plain back of the grey linen day dress
+      maribel.outfit:
+        base: a plain dark slate-blue wool gown to the floor with long fitted sleeves and a high neck with a narrow white linen collar, a plain dark belt, plain dark leather shoes; no jewellery
+        back: plain back of the slate-blue gown
+      maribel.hair: thick, wavy dark chestnut-brown hair pinned up neatly at the back of her head, a few loose strands at the temples
+      petch.identity: 'Petch, the Ashgrove gamekeeper: man, about 47, short (165 cm) and wiry-thin, thinner than before, stringy, a narrow, deeply lined, nut-brown weathered face with hollow cheeks, a long thin nose, a drooping grey-brown moustache over a clean-shaven chin, small dark eyes creased from a lifetime of squinting, a quiet, patient, closed expression'
+      petch.holding: hunting_spear
+      ned_coster.holding: ''
+    note: Wren in "the dress she'd laid out" (derived, Maribel's old grey linen); Petch "thinner" after the campaign.
+  - at: 31/p56
+    set:
+      time: two in the afternoon
+      lord_edric.outfit:
+        base: a long, fitted dark-burgundy wool frock coat of fine cloth, worn shiny at the cuffs and elbows, over a grey waistcoat and a white shirt; small round wire spectacles pushed up on his forehead
+        back: plain back of the dark-burgundy frock coat
+      lord_edric.hair: straight dark-blond hair gone thin and grey, combed back from a high forehead, receding at the temples
+      petch.holding: ''
+    note: '"the thin grey hair and the stoop" (ch 31).'
+  # ── Part 32 / chapter 32: The Creditor ──────────────────────────────────────
+  - at: 32/p01
+    set:
+      time: noon, a week later
+      weather: a grey day, no rain, everything dripping from the night's rain
+      wren.outfit:
+        base: a plain day dress of faded dove-grey linen to the ankles, a little too long for her, long sleeves, a high neck closed with small cloth buttons, a narrow grey belt; plain black leather shoes; no jewellery
+        back: plain back of the grey linen day dress
+      wren.hair: very dark brown hair, almost black, cropped short and ragged at the nape, a little evened out, the blunt fringe; no cap
+      lord_edric.outfit:
+        base: his best coat, a long, fitted black wool frock coat of fine cloth, carefully brushed, over a black waistcoat and a white shirt with a plain white stock; small round wire spectacles
+        back: plain back of the black frock coat
+      voss.holding: ''
+    note: '"My father went down the steps to meet them in his best coat ... a small stooped figure in black" (ch 32).'
+  - at: 32/p09
+    set:
+      time: evening
+  - at: 32/p19
+    set:
+      voss.outfit:
+        base: a dark charcoal coat of fine plain wool, beautifully cut, buttoned high, a dark grey waistcoat, a plain white stock, dark breeches, polished black boots; the right hand bare, long and pale; a soft grey leather glove on the left hand only
+        back: plain back of the dark charcoal coat
+    note: The right glove comes off at the soup; the left stays on.
+  - at: 32/p47
+    set:
+      time: night
+      wren.outfit:
+        base: a plain long-sleeved white linen nightdress to the ankles with a high gathered neck, and over it a plain dark-blue wool dressing gown tied at the waist, bare feet
+        back: the plain dark-blue dressing gown
+  - at: 32/p60
+    set:
+      time: morning, eight o'clock
+      wren.outfit:
+        base: a plain day dress of faded dove-grey linen to the ankles, a little too long for her, long sleeves, a high neck closed with small cloth buttons, a narrow grey belt; plain black leather shoes; no jewellery
+        back: plain back of the grey linen day dress
+  - at: 32/p73
+    set:
+      time: late morning
+      voss.outfit:
+        base: a dark charcoal riding coat of fine plain wool, beautifully cut, to the knee, buttoned high, with no braid or ornament; a dark grey waistcoat, a plain white stock at the throat, dark breeches, tall polished black riding boots; soft grey leather gloves on both hands; a plain black hat with a low crown
+        back: plain back of the dark charcoal riding coat, cut close
+  - at: 32/p83
+    set:
+      time: night
+  # ── Part 33 / chapter 33: What I Know ───────────────────────────────────────
+  - at: 33/p01
+    set:
+      time: midnight, three nights after the visit
+      weather: rain
+      quill.outfit:
+        base: a rusty-black wool coat a size too big at the shoulders, soaked dark with rain, the collar turned up, over a faded mustard-yellow waistcoat, a grey linen shirt with ink-spotted cuffs, dark-grey breeches, black shoes; a dripping black hat
+        back: plain back of the soaked rusty-black coat, the collar turned up
+  - at: 33/p15
+    set:
+      time: daytime, weeks earlier
+      weather: dry
+    note: told scene, the stranger in the shop
+  - at: 33/p16
+    set:
+      time: midnight, three nights after the visit
+      weather: rain
+  - at: 33/p24
+    set:
+      time: morning, eight o'clock, that same day
+      weather: rain on the windows
+    note: p24-p36 are the morning before Quill's visit (the prose tells it after).
+  - at: 33/p37
+    set:
+      time: noon, the next day
+      weather: clearing after rain
+  - at: 33/p51
+    set:
+      time: dawn
+      weather: still, cold, mist on the water
+      wren.outfit:
+        base: a plain day dress of faded dove-grey linen, the hem held up and wet, long sleeves, a high neck closed with small cloth buttons, a narrow grey belt; bare feet, a pair of black leather boots tied together by the laces hanging round her neck
+        back: plain back of the grey linen day dress, the boots hanging at her chest
+      wren.dirt: bare feet and ankles black with marsh mud
+  - at: 33/p61
+    set:
+      maribel.outfit:
+        base: a plain dark slate-blue wool gown with the skirts kilted up to the knee and tucked into the belt, bare legs and bare feet, long fitted sleeves, a high neck with a narrow white linen collar
+        back: plain back of the slate-blue gown, the skirt kilted up
+      maribel.hair: thick, wavy dark chestnut-brown hair coming down from its pins in loose strands round her face and neck
+      maribel.holding: ''
+  # ── Part 34 / chapter 34: Proper Channels ───────────────────────────────────
+  - at: 34/p01
+    set:
+      time: morning, the second week after the visit
+      weather: late summer, mild
+      wren.outfit:
+        base: a plain day dress of faded dove-grey linen to the ankles, a little too long for her, long sleeves, a high neck closed with small cloth buttons, a narrow grey belt; plain black leather shoes; no jewellery
+        back: plain back of the grey linen day dress
+      wren.dirt: ''
+      maribel.outfit:
+        base: a plain dark slate-blue wool gown to the floor with long fitted sleeves and a high neck with a narrow white linen collar, a plain dark belt, plain dark leather shoes; no jewellery
+        back: plain back of the slate-blue gown
+      maribel.hair: thick, wavy dark chestnut-brown hair pinned up neatly at the back of her head, a few loose strands at the temples
+  - at: 34/p08
+    set:
+      time: day, the twenty-second day
+      weather: grey and cool
+  - at: 34/p14
+    set:
+      time: afternoon, the twenty-fifth day
+      weather: steady rain
+      clement.outfit:
+        base: a plain black wool cassock to the ankles, soaked dark with rain, a narrow standing collar with a small gold sunburst pin, a black leather belt, black shoes; a black travelling cloak streaming with water
+        back: plain back of the soaked black cassock and cloak
+      clement.holding: luminant_order
+  - at: 34/p35
+    set:
+      time: night
+      lady_isolde.hair: long dark chestnut-brown hair, a few threads of grey at the temples, its tight braided crown coming loose at the back, strands falling down her neck
+      clement.holding: ''
+  - at: 34/p41
+    set:
+      time: grey dawn
+  - at: 34/p44
+    set:
+      time: noon
+      lord_edric.outfit:
+        base: his good coat, a long, fitted black wool frock coat of fine cloth, carefully brushed, over a black waistcoat and a white shirt with a plain white stock; small round wire spectacles pushed up on his forehead
+        back: plain back of the black frock coat
+  - at: 34/p58
+    set:
+      time: dusk
+      nib.age: 'about 14 years old: tall and thin, all knees and elbows, a long sharp face, still a boy'
+      nib.outfit:
+        base: an old brown wool coat a little short in the sleeves over a grey linen shirt, patched brown wool breeches to the knee, grey wool stockings, scuffed shoes; straw in his hair, a streak of black on his nose
+        back: plain back of the old brown coat
+    note: Nib at 14 ("he is fourteen", ch 34); look derived.
+  - at: 34/p66
+    set:
+      time: night
+  # ── Part 35 / chapter 35: The Lane ──────────────────────────────────────────
+  - at: 35/p01
+    set:
+      time: the dark before dawn
+      weather: end of summer, clear
+      wren.outfit:
+        base: 'dressed as a young sellsword lad: a flat brown wool cap pulled low over her cropped hair; a man''s sleeved jerkin of brown leather worn soft and dark at the seams, buckled and laced very tight,
+          too big for her across the shoulders and hanging loose to mid-thigh, its left sleeve mended below the elbow with a patch of darker brown leather sewn on with coarse stitches; a grey linen shirt;
+          dark-brown wool breeches; a plain black leather belt with a short knife in a sheath on the right hip; good black leather knee boots'
+        back: the plain back of the loose brown leather jerkin, the darker leather patch on the left sleeve below the elbow, the flat brown cap
+      wren.hair: very dark brown hair, almost black, cropped short and ragged at the nape, under a flat brown wool cap pulled low, the blunt fringe showing
+    note: The sword rides in sacking across the grey's withers, not on her hip.
+  - at: 35/p04
+    set:
+      time: morning
+  - at: 35/p05
+    set:
+      time: late afternoon
+      fenn_farm.season: the end of summer - the lane dry and green, the hedges thick and dark green, the single thorn tree at the bottom in full dark leaf, the hills green and gold, stubble fields
+  - at: 35/p07
+    set:
+      rook.identity: 'Rook: girl, 7 years old, small and thin, grown all at once, sharp knees, wrists sticking out of her sleeves, a small grave face beginning to find its bones, a small pointed chin, striking pale silver-grey eyes with no colour in the irises, the colour of new ice; weathered pink cheeks from the farm'
+      rook.hair: thick black hair cut straight across at the chin with kitchen scissors, a blunt fringe, standing up a little at the crown
+      rook.outfit:
+        base: a plain brown wool frock an inch too short for her, long sleeves too short at the wrists, brown wool stockings and small scuffed brown leather boots
+        back: plain back of the brown wool frock
+      rook.holding: ''
+    note: Rook at seven ("hair ... cut straight across at the chin with kitchen scissors"; "a brown frock that was too short for her by an inch").
+  - at: 35/p12
+    set:
+      time: night
+    note: the loft, three nights of carving
+  - at: 35/p13
+    set:
+      time: late afternoon
+      rook.holding: applewood_heron
+  - at: 35/p16
+    set:
+      rook.holding: ''
+  - at: 35/p22
+    set:
+      rook.holding: captain
+  - at: 35/p34
+    set:
+      rook.holding: applewood_heron
+  - at: 35/p38
+    set:
+      time: dusk
+      rook.holding: ''
+  - at: 35/p61
+    set:
+      time: deep dusk
+      rook.holding: applewood_heron
+  # ── Part 36 / chapter 36: Harrow's End ──────────────────────────────────────
+  - at: 36/p01
+    set:
+      time: early morning
+      weather: early autumn, grey and still
+      wren.outfit:
+        base: 'the habit of a Dawn Sisters'' novice: an ankle-length loose gown of undyed mid-grey wool with long plain sleeves and a high round neck, a plain grey wool cord tied at the waist; a close white
+          linen coif covering all her hair and her ears and coming down over her shoulders, tied under the chin with white strings, so only her face shows; black wool stockings and plain black leather shoes;
+          no veil, no jewellery'
+        back: plain back of the grey novice's habit, the white linen coif hanging over the back of her shoulders
+      wren.hair: very dark brown hair, almost black, cropped short, hidden completely under the white linen coif; only the edge of the dark fringe shows at her forehead
+      wren.holding: prayer_book
+      nib.outfit:
+        base: a clean white linen shirt under an old brown wool coat a little short in the sleeves, patched brown wool breeches to the knee, grey wool stockings, scuffed shoes; his hair wetted down flat
+        back: plain back of the old brown coat
+      groom.outfit:
+        base: 'his good coat: a dark-brown wool coat with brass buttons, buttoned to the throat, his useless right arm in its grubby linen sling across the front of it; clean buff breeches, polished brown riding boots'
+        back: plain back of the dark-brown wool coat
+      maribel.outfit:
+        base: a plain long-sleeved cream flannel nightdress to the ankles, bare feet
+        back: plain back of the cream nightdress
+      maribel.hair: thick, wavy dark chestnut-brown hair loose for the night in one long plait over her shoulder
+    note: Maribel appears only in the memory panel p08 (at six that morning).
+  - at: 36/p09
+    set:
+      wren.holding: ''
+  - at: 36/p11
+    set:
+      time: evening, Cross Keys
+  - at: 36/p13
+    set:
+      time: afternoon, the fourth day
+      weather: autumn, a great clear sky, wind smelling of stone and heather
+  - at: 36/p17
+    set:
+      time: evening, the fifth day
+      weather: grey
+  - at: 36/p20
+    set:
+      voss.outfit:
+        base: a long dark charcoal coat of fine plain wool, beautifully cut, buttoned high, a dark grey waistcoat, a plain white stock, dark breeches, polished black boots; soft grey leather gloves on both hands; hatless
+        back: plain back of the long dark charcoal coat
+  - at: 36/p27
+    set:
+      time: night
+      voss.outfit:
+        base: a long dark charcoal coat of fine plain wool, beautifully cut, buttoned high, a dark grey waistcoat, a plain white stock, dark breeches, polished black boots; the right hand bare, long and pale; a soft grey leather glove on the left hand only
+        back: plain back of the dark charcoal coat
+      clement.identity: 'Brother Clement, notary of the Court of Debts at Solmere: man, about 30, thin, thinner and paler than before, a pale earnest narrow face, mild bright attentive brown eyes, a small careful mouth, a pen-callus on his right forefinger'
+      clement.outfit:
+        base: a plain black wool cassock to the ankles, buttoned down the front, a narrow standing collar with a small gold sunburst pin on it, a black leather belt with a small leather book-pouch, black shoes
+        back: plain back of the black cassock
+    note: Voss at his door (p20) wears both gloves; the right comes off at supper.
+  - at: 36/p37
+    set:
+      time: morning, the second day
+      weather: clear autumn
+  - at: 36/p43
+    set:
+      time: afternoon
+  - at: 36/p46
+    set:
+      time: dusk
+  - at: 36/p57
+    set:
+      time: morning, the third day
+  - at: 36/p70
+    set:
+      time: dusk
+  # ── Part 37 / chapter 37: The Draught ───────────────────────────────────────
+  - at: 37/p01
+    set:
+      time: night, the third day
+  - at: 37/p15
+    set:
+      wren.outfit:
+        base: 'the habit of a Dawn Sisters'' novice, no coif: an ankle-length loose gown of undyed mid-grey wool with long plain sleeves and a high round neck, a plain grey wool cord tied at the waist; bare feet, no
+          stockings, no shoes'
+        back: plain back of the grey novice's habit
+      wren.hair: very dark brown hair, almost black, cropped short and ragged, uncovered, a blunt fringe
+      wren.holding: ''
+    note: Coif, shoes and stockings off for the night on the floor (ch 37). The fever in the morning keeps her bareheaded in a nightshift-like state; the habit stays.
+  - at: 37/p29
+    set:
+      time: past two in the morning
+  - at: 37/p30
+    set:
+      wren.hair: very dark brown hair, almost black, cropped short, wet and plastered flat in ropes, uncovered
+  - at: 37/p36
+    set:
+      time: grey first light
+      rathe.outfit:
+        base: a quilted dark-green silk dressing-gown tied over a white nightshirt, a white nightcap pushed back, soft leather slippers
+        back: plain back of the quilted dark-green dressing-gown
+  - at: 37/p44
+    set:
+      time: noon
+      rathe.outfit:
+        base: an immaculate black physician's coat to the knee buttoned over a dove-grey waistcoat with a silver watch chain, a crisp white stock, black breeches and stockings, black buckled shoes
+        back: plain back of the black physician's coat
+      voss.outfit:
+        base: shirtsleeves of fine white linen, a dark grey waistcoat, a plain white stock, dark breeches, polished black boots, a dark charcoal coat carried over his arm; the right hand bare; a soft grey leather glove on the left hand only
+        back: plain back of the dark grey waistcoat over white shirtsleeves
+      wren.hair: very dark brown hair, almost black, cropped short and ragged, uncovered, a blunt fringe
+  - at: 37/p47
+    set:
+      time: afternoon
+  - at: 37/p51
+    set:
+      time: dusk
+  - at: 37/p59
+    set:
+      time: morning, the quarter-eve
+      wren.outfit:
+        base: 'the habit of a Dawn Sisters'' novice: an ankle-length loose gown of undyed mid-grey wool with long plain sleeves and a high round neck, a plain grey wool cord tied at the waist; a close white
+          linen coif covering all her hair and her ears and coming down over her shoulders, tied under the chin with white strings, so only her face shows; black wool stockings and plain black leather shoes;
+          no veil, no jewellery'
+        back: plain back of the grey novice's habit, the white linen coif hanging over the back of her shoulders
+      wren.hair: very dark brown hair, almost black, cropped short, hidden completely under the white linen coif; only the edge of the dark fringe shows at her forehead
+    note: The peeling knife is strapped under her left sleeve and the boot knife in her boot from here (hidden; not drawn except p60).
+  - at: 37/p61
+    set:
+      time: dusk, the quarter-eve
+      voss.outfit:
+        base: a long dark charcoal coat of fine plain wool, beautifully cut, buttoned high, a dark grey waistcoat, a plain white stock, dark breeches, polished black boots; soft grey leather gloves on both hands
+        back: plain back of the long dark charcoal coat
+  - at: 37/p77
+    set:
+      time: ten at night
+  # ── Part 38 / chapter 38: Quarter-Eve ───────────────────────────────────────
+  - at: 38/p01
+    set:
+      time: a quarter past ten at night, the quarter-eve
+      wren.outfit:
+        base: 'the habit of a Dawn Sisters'' novice: an ankle-length loose gown of undyed mid-grey wool with long plain sleeves and a high round neck, a plain grey wool cord tied at the waist; a close white
+          linen coif covering all her hair and her ears and coming down over her shoulders, tied under the chin with white strings, set a little crooked; black wool stockings and black leather ankle boots
+          laced tight'
+        back: plain back of the grey novice's habit, the white linen coif hanging over the back of her shoulders
+      nib.outfit:
+        base: a grubby white linen shirt with the sleeves rolled, patched brown wool breeches to the knee, grey wool stockings, scuffed shoes
+        back: plain back of the white shirt
+  - at: 38/p21
+    set:
+      voss.outfit:
+        base: shirtsleeves of fine white linen rolled to the elbow, a dark grey waistcoat, a plain white stock, dark breeches, polished black boots; no gloves
+        back: plain back of the dark grey waistcoat over white shirtsleeves
+      voss.identity: 'Baron Aldric Voss of the Ironhills: man, about 50, tall (186 cm) and spare, a long, quiet, clever clean-shaven face like a magistrate''s, a high forehead, a thin courteous mouth, grey eyes a little pale with a polished look, fine lines at the eyes, a faint grey tiredness under the eyes; long pale well-kept right hand; his LEFT hand and forearm black as ink from the fingertips to past the elbow, in a net of fine dark lines running up under the skin like the roots of a tree, the long fingers perfectly formed'
+    note: Gloves off from p25; the coat hangs on the chair at the east end of the table.
+  - at: 38/p43
+    set:
+      wren.holding: peeling_knife
+  - at: 38/p60
+    set:
+      wren.hair: very dark brown hair, almost black, cropped short and ragged, the white coif knocked half off, a lock cut away clean over her left ear
+  - at: 38/p63
+    set:
+      wren.injury: a small bloody nick at the top of her left shoulder through the habit; a thin bleeding cut along the back of her left forearm
+  - at: 38/p69
+    set:
+      voss.identity: 'Baron Aldric Voss of the Ironhills: man, looking about 45 now, tall (186 cm) and spare, a long, quiet, clever clean-shaven face like a magistrate''s, the grey tiredness gone, colour in his cheeks, the skin under the eyes filled, a thin courteous mouth, grey eyes bright; long pale right hand; his LEFT hand and forearm black as ink from the fingertips to past the elbow, in a net of fine dark lines running up under the skin like the roots of a tree'
+    note: After the first drink (ch 38, "the grey had gone out of it").
+  - at: 38/p71
+    set:
+      wren.holding: guard_sword
+  - at: 38/p72
+    set:
+      voss.injury: a long cut through his white shirt from the ribs to the hip on his right side, the edges laced with fine black root-lines, barely bleeding
+  - at: 38/p74
+    set:
+      voss.injury: a long cut through his white shirt from the ribs to the hip on his right side and a cut on his right forearm, both laced with fine black root-lines; a thin black-edged line across his left cheek from the cheekbone to the ear
+  - at: 38/p76
+    set:
+      wren.holding: peeling_knife
+    note: She threw the broken short sword (p119, which reads the ledger as of p75).
+  - at: 38/p79
+    set:
+      wren.holding: ''
+      wren.hair: very dark brown hair, almost black, cropped short and ragged and wild, uncovered, a lock cut away clean over her left ear
+      wren.outfit:
+        base: 'the habit of a Dawn Sisters'' novice, the coif lost: an ankle-length loose gown of undyed mid-grey wool with long plain sleeves and a high round neck, a plain grey wool cord tied at the waist; black wool stockings and black leather ankle boots laced tight'
+        back: plain back of the grey novice's habit
+  - at: 38/p83
+    set:
+      voss.hair: grey hair brushed back from a high forehead, gone dark brown at the roots
+      voss.identity: 'Baron Aldric Voss of the Ironhills: man, looking about 40 now, tall (186 cm) and spare, a long, clever clean-shaven face grown smooth and full, a high forehead, a thin mouth, bright grey eyes; long pale right hand; his LEFT hand and forearm black as ink from the fingertips to past the elbow, in a net of fine dark lines running up under the skin like the roots of a tree'
+  - at: 38/p87
+    set:
+      wren.holding: boot_knife
+  - at: 38/p91
+    set:
+      voss.identity: 'Baron Aldric Voss of the Ironhills, dead: man, about 55, tall and spare, a long clever clean-shaven face gone grey and old and slack, eyes open on the ceiling; his LEFT hand and forearm a dull lifeless black to past the elbow'
+      voss.hair: grey hair, dishevelled
+      voss.injury: a deep stab wound in the throat, blood down his neck and white shirt; a long cut from the ribs to the hip and a cut across the left cheek, open now
+  - at: 38/p96
+    set:
+      groom.outfit:
+        base: 'his good dark-brown wool coat with brass buttons, buttoned to the throat, smeared with grey drain slime, his useless right arm in its grubby linen sling across the front of it; buff breeches and brown riding boots wet and filthy'
+        back: plain back of the slimed dark-brown wool coat
+      groom.holding: hob_kitchen_knife
+      nib.dirt: drain slime on his shirt and knees, a streak of black on his nose
+  - at: 38/p98
+    set:
+      wren.injury: a small bloody nick at the top of her left shoulder through the habit; a thin bleeding cut along the back of her left forearm; a long shallow cut across her left palm, blood down the wrist; her grey left sleeve dark with blood to the elbow
+      wren.dirt: Voss's blood on her right cuff
+  - at: 38/p112
+    set:
+      wren.holding: ''
+      groom.holding: ''
+  - at: 38/p116
+    set:
+      wren.dirt: Voss's blood on her right cuff, drain slime on her knees and hands
+      weather: a clear cold night full of stars
+  # ── Part 39 / chapter 39: Home ──────────────────────────────────────────────
+  - at: 39/p01
+    set:
+      time: the second night, moonlit
+      weather: dry, cold, clear
+      wren.hair: very dark brown hair, almost black, cropped short and ragged, a lock cut away over her left ear, uncovered
+      wren.outfit:
+        base: 'the habit of a Dawn Sisters'' novice, filthy, its left sleeve black and stiff with dried blood from cuff to elbow: an ankle-length loose gown of undyed mid-grey wool with a high round neck, a grey cord at the waist; black wool stockings and black leather ankle boots'
+        back: plain back of the filthy grey habit
+      wren.injury: a long shallow cut across her left palm, wrapped in a strip of white petticoat; a small scabbed nick on the left shoulder; a thin scabbed cut along the back of her left forearm
+      groom.outfit:
+        base: 'his old brown wool coat with brown leather patches at the elbows, worn and stained, over a coarse linen shirt, his useless right arm in its grubby linen sling; buff breeches and brown riding boots'
+        back: plain back of the old brown coat, leather elbow patches
+  - at: 39/p04
+    set:
+      wren.outfit:
+        base: 'the habit of a Dawn Sisters'' novice, filthy, the left sleeve torn off at the shoulder seam leaving the bare left arm: an ankle-length loose gown of undyed mid-grey wool with a high round neck, a grey cord at the waist; black wool stockings and black leather ankle boots'
+        back: plain back of the filthy grey habit, the left sleeve gone
+  - at: 39/p06
+    set:
+      groom.outfit:
+        base: 'a coarse undyed linen shirt, his useless right arm in its grubby linen sling across the front of it; buff breeches and brown riding boots'
+        back: plain back of the coarse linen shirt
+      wren.outfit:
+        base: 'a man''s old brown wool coat with brown leather patches at the elbows, far too big for her, hanging to her knees, the sleeves turned back, over a filthy grey novice''s habit; black wool stockings and black leather ankle boots'
+        back: plain back of the big old brown coat hanging to her knees
+  - at: 39/p13
+    set:
+      time: the third morning, early
+      weather: mist in the hollows
+      linnet.outfit:
+        base: a plain shapeless grey linen frock to the shin, the hem picked clean where a number was, loose ends of black thread; a brown horse blanket round her shoulders; bare grey feet
+        back: a brown horse blanket over her shoulders
+      nib.injury: a small scabbed cut on his chin
+      nib.dirt: straw in his hair, a streak of black on his nose, a black nail
+      groom.outfit:
+        base: 'a coarse undyed linen shirt under a borrowed grey wool waistcoat, his useless right arm in its grubby linen sling; buff breeches and brown riding boots'
+        back: plain back of the grey waistcoat over the shirt
+  - at: 39/p29
+    set:
+      time: the fourth afternoon
+      weather: fine and dry
+  - at: 39/p31
+    set:
+      time: night
+      weather: clear, cold stars
+  - at: 39/p33
+    set:
+      time: dawn
+  - at: 39/p37
+    set:
+      time: dusk, the sixth day
+      wren.hair: very dark brown hair, almost black, cropped short, hidden under a white linen coif; only the edge of the dark fringe shows
+      lord_edric.outfit:
+        base: his best black wool coat, a black waistcoat, a plain white stock, black breeches and stockings, black shoes
+        back: plain back of the black coat
+      lord_edric.holding: ''
+    note: Edric's spectacles are off until p59 (described in pose).
+  - at: 39/p43
+    set:
+      time: evening
+  - at: 39/p67
+    set:
+      time: late night
+      wren.hair: very dark brown hair, almost black, cropped short and ragged, uncovered, a lock cut away over her left ear
+      maribel.outfit:
+        base: a plain long-sleeved dove-grey wool day dress, unlaced at the neck, grey wool stockings and no shoes
+        back: plain back of the dove-grey day dress
+      maribel.hair: thick, wavy dark chestnut-brown hair loose down her back to the waist
+    note: Wren carries the coif in her hand from the hall.
+  # ── Part 40 / chapter 40: Cold Feet ─────────────────────────────────────────
+  - at: 39/p82
+    set:
+      wren.outfit:
+        base: a plain dove-grey linen day dress with long sleeves and a narrow white collar, grey wool stockings, black leather ankle boots
+        back: plain back of the dove-grey day dress
+      wren.hair: very dark brown hair, almost black, cropped short and ragged in grown-out tufts, uncovered
+      wren.injury: a long cut across her left palm, freshly stitched with dark thread; a scabbed nick on the left shoulder and a thin scabbed cut along the back of the left forearm, hidden by the sleeve
+      wren.dirt: ''
+    note: washed from the basin and changed into a clean dress; sleeps in her clothes and boots on top of the covers, as at 40/p19 (Bennet, 2026-12-20)
+  - at: 40/p01
+    set:
+      time: morning, the first day home
+      weather: autumn, grey
+      wren.outfit:
+        base: a plain dove-grey linen day dress with long sleeves and a narrow white collar, grey wool stockings, black leather ankle boots
+        back: plain back of the dove-grey day dress
+      wren.hair: very dark brown hair, almost black, cropped short and ragged in grown-out tufts, uncovered
+      wren.injury: a long cut across her left palm, freshly stitched with dark thread; a scabbed nick on the left shoulder and a thin scabbed cut along the back of the left forearm, hidden by the sleeve
+      wren.dirt: ''
+      groom.outfit:
+        base: a brown wool smock with rolled sleeves, his useless right arm in its grubby linen sling across the front, muddy boots
+        back: plain back of the brown smock
+    note: Back in a day dress at home (derived; the prose says only "as a novice sits who is home on leave").
+  - at: 40/p05
+    set:
+      time: the third day, afternoon
+  - at: 40/p10
+    set:
+      time: the fourth night
+      lady_isolde.outfit:
+        base: her good dark gown of charcoal wool, high-necked and long-sleeved, plain, a small jet brooch at the throat
+        back: plain back of the charcoal gown
+  - at: 40/p18
+    set:
+      time: past midnight
+      maribel.outfit:
+        base: a plain long-sleeved white linen nightgown to the ankles with a ribbon tie at the neck, grey wool stockings
+        back: plain back of the white nightgown
+      maribel.hair: thick, wavy dark chestnut-brown hair loose down her back to the waist
+  - at: 40/p21
+    set:
+      time: morning, days before, at Cobb's Ford
+      maribel.outfit:
+        base: a dark blue riding habit with the skirt looped up, a small dark blue hat, a long grey wool cloak with a hood
+        back: the back of the long grey hooded cloak
+      maribel.hair: thick, wavy dark chestnut-brown hair pinned up under a small hat
+      nib.outfit:
+        base: a grubby white linen shirt under an old brown wool coat, patched brown breeches, grey stockings, scuffed shoes, a man's flat grey wool cap too big for him
+        back: plain back of the old brown coat
+    note: Maribel's story (p21-p29) is drawn as new art; the nursery resumes at p30.
+  - at: 40/p30
+    set:
+      time: about one in the morning
+      maribel.outfit:
+        base: a plain long-sleeved white linen nightgown to the ankles with a ribbon tie at the neck, grey wool stockings
+        back: plain back of the white nightgown
+      maribel.hair: thick, wavy dark chestnut-brown hair loose down her back to the waist
+  - at: 40/p61
+    set:
+      time: the first grey before dawn
+  - at: 40/p68
+    set:
+      time: grey morning, day 65
+      wren.outfit:
+        base: a plain dark blue wool gown from her girlhood, a narrow white collar, sleeves cut for a girl and two inches too short at the wrist, tight under the shoulders; grey wool stockings, black leather ankle boots
+        back: plain back of the dark blue gown, tight across the shoulders
+  - at: 40/p73
+    set:
+      wren.hair: very dark brown hair, almost black, cropped short, mostly hidden under a small plain white lawn cap pinned on
+  # ── Part 41 / chapter 41: Struck ────────────────────────────────────────────
+  - at: 41/p01
+    set:
+      time: morning, day 65
+      weather: clear and sunny, autumn
+      lord_edric.outfit:
+        base: his best black wool coat, a black waistcoat, a plain white stock, black breeches and stockings, black shoes; his spectacles on
+        back: plain back of the black coat
+      lady_isolde.outfit:
+        base: her good black silk gown, high-necked and long-sleeved, plain, no jewellery but her wedding ring
+        back: plain back of the black silk gown
+      maribel.outfit:
+        base: a plain grey wool gown, long-sleeved and high-necked
+        back: plain back of the grey gown
+      maribel.hair: thick, wavy dark chestnut-brown hair pinned up badly and coming down
+      groom.outfit:
+        base: a brown wool smock with rolled sleeves, his useless right arm in its grubby linen sling across the front, muddy boots
+        back: plain back of the brown smock
+  - at: 41/p65
+    set:
+      wren.injury: a long cut across her left palm, stitched with dark thread; her face gone grey and slack
+  - at: 41/p72
+    set:
+      wren.hair: very dark brown hair, almost black, cropped short and ragged, the lawn cap gone, hanging in her face
+      wren.outfit:
+        base: a plain dark blue wool gown from her girlhood, a narrow white collar, sleeves two inches too short at the wrist, tight under the shoulders; grey wool stockings, black leather ankle boots; pale grey iron shackles at her wrists and ankles
+        back: plain back of the dark blue gown, tight across the shoulders
+  - at: 41/p07
+    set:
+      old_mags.outfit:
+        base: a plain black wool dress with the sleeves pushed up, a white apron over it
+        back: plain back of the black dress, the white apron strings tied in a bow
+  # ── Part 42 / chapter 42: The Gathering ─────────────────────────────────────
+  - at: 42/p01
+    set:
+      time: day 65, on the road
+      weather: clear autumn
+  - at: 42/p06
+    set:
+      time: dusk, day 65
+  - at: 42/p09
+    set:
+      time: night, day 65
+  - at: 42/p11
+    set:
+      time: dawn, day 66
+      weather: grey
+  - at: 42/p16
+    set:
+      time: day 66
+      weather: clear autumn day
+  - at: 42/p20
+    set:
+      time: dusk, day 66
+  - at: 42/p21
+    set:
+      time: night, day 66
+  - at: 42/p26
+    note: She has picked all four locks (Bennet, 2026-12-20). No irons or chain on her from here on.
+    set:
+      wren.injury: a long cut across her left palm, stitched with dark thread; a raw red graze round her right ankle
+      wren.outfit:
+        base: a plain dark blue wool gown from her girlhood, a narrow white collar, sleeves two inches too short at the wrist, tight under the shoulders; grey wool stockings, black leather ankle boots; bare wrists
+        back: plain back of the dark blue gown, tight across the shoulders
+  - at: 42/p59
+    set:
+      wren.hair: very dark brown hair, almost black, cropped short and ragged, no cap, full of leaf-mould
+      wren.outfit:
+        base: a plain dark blue wool gown from her girlhood, torn to the knee and filthy with earth and leaf-mould, sleeves too short; grey wool stockings torn, black leather ankle boots; bare wrists
+        back: plain back of the torn dark blue gown, earth-stained
+  - at: 42/p63
+    set:
+      time: dawn, day 67
+      weather: grey and still, mist in the wood
+      crewe.injury: blood down the left side of his face, a dark rag tied round his thigh, no helm
+  # ── Part 43 / chapter 43: Wendle ────────────────────────────────────────────
+  - at: 43/p01
+    set:
+      time: cold grey dawn, day 68
+      weather: cold, grey, mist in the fields
+      wren.hair: very dark brown hair, almost black, cropped short and ragged, no cap
+      wren.injury: ''   # the heal comes back at 43/p02 and closes the palm and the ankle (Bennet, 2026-12-20)
+  - at: 43/p06
+    set:
+      time: morning
+  - at: 43/p08
+    set:
+      wren.outfit:
+        base: a stolen coarse brown linen smock to mid-thigh with a small hole in the left sleeve, a grey linen shirt under it, a boy's brown wool breeches, grey wool stockings, black leather ankle boots
+        back: plain back of the brown smock
+  - at: 43/p09
+    set:
+      wren.hair: very dark brown hair, almost black, cropped short and tucked up under a flat brown cloth cap
+  - at: 43/p10
+    set:
+      time: night, day 70
+      weather: dry, a cold wind
+  - at: 43/p16
+    set:
+      quill.outfit:
+        base: a long white linen nightshirt to the shins, a dark red velvet nightcap, bare thin ankles in old slippers
+        back: plain back of the long nightshirt
+  - at: 43/p18
+    set:
+      nib.outfit:
+        base: a grubby white linen shirt, patched brown breeches, grey stockings with no shoes, a brown horse blanket round his shoulders
+        back: a brown horse blanket over his shoulders
+      groom.outfit:
+        base: a coarse undyed linen shirt with brown braces over it, his useless right arm in its grubby linen sling; buff breeches and brown riding boots
+        back: plain back of the shirt, the braces crossing
+  - at: 43/p36
+    set:
+      time: evening, nine days earlier
+    note: told scene, the hospice yard
+  - at: 43/p37
+    set:
+      time: early morning, nine days earlier
+    note: told scene, the carts go out
+  - at: 43/p38
+    set:
+      time: night, day 70
+  - at: 43/p41
+    set:
+      time: dawn, day 71
+      weather: grey
+      linnet.outfit:
+        base: a plain grey wool frock a size too big for her, the cuffs rolled, the hem picked clean where a number was; grey wool stockings, small borrowed shoes
+        back: plain back of the big grey frock
+  - at: 43/p52
+    set:
+      time: night, day 71
+      nib.outfit:
+        base: a man's old brown wool coat with brown leather patches at the elbows, far too big for him, hanging to his shins, sleeves rolled, over a grubby white shirt and patched brown breeches, grey stockings
+        back: plain back of the huge old brown coat
+      wren.hair: very dark brown hair, almost black, cropped short and ragged, no cap
+  # ── Part 44 / chapter 44: The Ninth ─────────────────────────────────────────
+  - at: 44/p01
+    set:
+      time: midnight, day 71
+      weather: clear, stars
+      quill.outfit:
+        base: a long rusty-black wool coat to the shins, a size too big at the shoulders, the collar turned up, over a faded mustard-yellow waistcoat and a grey linen shirt, a battered black hat
+        back: plain back of the long rusty-black coat
+      wren.hair: very dark brown hair, almost black, cropped short and ragged, no cap
+      wren.outfit:
+        base: a stolen coarse brown linen smock to mid-thigh with a small hole in the left sleeve, a grey linen shirt under it, a boy's brown wool breeches, grey wool stockings, black leather ankle boots
+        back: plain back of the brown smock
+      wren.holding: brenna_sword_ribboned
+  - at: 44/p05
+    set:
+      time: the second morning, day 73
+      weather: bright
+      wren.holding: ''
+  - at: 44/p06
+    set:
+      wren.hair: very dark brown hair, almost black, cut very short to a hand's breadth all over, roughly, no cap
+  - at: 44/p07
+    set:
+      time: night, day 73
+      wren.outfit:
+        base: a coarse brown linen smock to mid-thigh with a small hole in the left sleeve over a grey linen shirt, a boy's brown wool breeches, grey stockings, black leather ankle boots, a plain dark-brown wool cloak with a hood thrown back; Brenna's black sword in its dark-brown scabbard slung diagonally across her back, the hilt above her right shoulder with a black ribbon round the guard
+        back: the back of the brown cloak, a sword slung diagonally across it, the hilt with its black ribbon above her right shoulder
+      nib.outfit:
+        base: a man's old brown wool coat with brown leather patches at the elbows, far too big for him, hanging to his shins, sleeves rolled, over a grubby white shirt and patched brown breeches, grey stockings, scuffed shoes
+        back: plain back of the huge old brown coat
+  - at: 44/p15
+    set:
+      time: dusk, day 75
+      weather: still, a pearl-grey sky
+      gage.outfit:
+        base: a long sleeveless buff leather coat to the knee hanging open and unbuttoned over a faded brown quilted gambeson, a broad brown leather belt with a plain sword on the left hip, dark-brown wool trousers, heavy scuffed black boots, bareheaded; a short black pipe, never lit
+        back: plain back of the long buff leather coat, no emblem
+  - at: 44/p42
+    set:
+      time: night, day 75
+      weather: clear, stars
+  - at: 44/p55
+    set:
+      time: grey morning, day 76
+  - at: 44/p69
+    set:
+      time: evening into night, day 76
+  - at: 44/p81   # round the fire, crossbows put down (the panel was blocked as violent with them in hand)
+    set:
+      bram_hessel.holding: ''
+      corin_hessel.holding: ''
+  - at: 44/p90
+    set:
+      time: dawn, day 77

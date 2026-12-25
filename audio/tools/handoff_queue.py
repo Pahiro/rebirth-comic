@@ -4,6 +4,10 @@
     handoff_queue.py 20-29 1-19         # queue these chapters, in this order (dry run: writes locally only)
     handoff_queue.py 20-29 1-19 --push  # ...and upload them, with cast.json and the README
 
+    handoff_queue.py 11-12 --rewrite --reuse 11 --push   # rewrite drafts (scripts/rw-NN.json, new numbers)
+
+Rewrite requests go in queue.json's own "rewrite" list and results/<id>_rw-NN.mp3, so they never replace the old
+edition's chapter with the same number. --reuse N keeps unchanged lines from old chapter N's request.
 Requests get the next free ids (a-0001, a-0002...) in the order given, and are recorded in
 audio/queue.json so a chapter is never queued twice by accident (--requeue to force it).
 Every line carries an `id` (a hash of its voice, role, direction, text, stress and effects). On a requeue the
@@ -54,11 +58,11 @@ def git(*args):
     return r.stdout if r.returncode == 0 else ""
 
 
-def baseline(chapter, queue):
+def baseline(chapter, queue, key="requests", rid=None):
     """(request_id, [line ids in order]) of the newest earlier request for this chapter, or None.
     Newer requests record their ids. Older ones are rebuilt from the script as committed alongside the request,
     and only trusted if the line count matches what the queue recorded."""
-    prior = [r for r in queue["requests"] if r["chapter"] == chapter]
+    prior = [r for r in queue.get(key, []) if r["chapter"] == chapter and (not rid or r["request_id"] == rid)]
     if not prior:
         return None
     last = prior[-1]
@@ -76,6 +80,15 @@ def baseline(chapter, queue):
     return last["request_id"], [line_id(l) for l in lines]
 
 
+def old_chapter(n):
+    """Edition 2 chapter whose recording shares the most lines with rewrite chapter n."""
+    if n <= 10:
+        return n
+    if n in (11, 12):
+        return 11
+    return {31: 30, 32: 32, 33: 34}.get(n, n - 1 if n <= 30 else n + 1)
+
+
 def rclone(*args):
     r = subprocess.run(["rclone", *args, "-q"], capture_output=True, text=True)
     if r.returncode:
@@ -87,13 +100,18 @@ def main():
     ap.add_argument("chapters", nargs="+")
     ap.add_argument("--push", action="store_true")
     ap.add_argument("--requeue", action="store_true")
+    ap.add_argument("--rewrite", action="store_true", help="chapters are prose/rewrite drafts, under new numbers")
+    ap.add_argument("--reuse", help="with --rewrite: old chapter whose unchanged lines to reuse, or `auto` for the numbering map")
+    ap.add_argument("--note", help="free-text note to Instinct, stored in each request as \"note\"")
     a = ap.parse_args()
 
     dest, bible = remote()
     cast = yaml.safe_load((AUDIO / "cast.yaml").read_text(encoding="utf-8"))["voices"]
     queue = json.loads(QUEUE.read_text()) if QUEUE.exists() else {"requests": []}
-    done = {r["chapter"] for r in queue["requests"]}
-    next_id = max([int(r["request_id"][2:]) for r in queue["requests"]] or [0]) + 1
+    key, stem = ("rewrite", "rw") if a.rewrite else ("requests", "ch")
+    album = bible["title"] + (" (rewrite)" if a.rewrite else "")
+    done = {r["chapter"] for r in queue.get(key, [])}
+    next_id = max([int(r["request_id"][2:]) for k in ("requests", "rewrite") for r in queue.get(k, [])] or [0]) + 1
 
     reqdir = STAGE / "requests"
     reqdir.mkdir(parents=True, exist_ok=True)
@@ -104,10 +122,15 @@ def main():
         if ch in done and not a.requeue:
             print(f"ch {ch}: already queued, skipped (--requeue to force)")
             continue
-        script = json.loads((AUDIO / "scripts" / f"ch-{ch:02d}.json").read_text(encoding="utf-8"))
+        script = json.loads((AUDIO / "scripts" / f"{stem}-{ch:02d}.json").read_text(encoding="utf-8"))
         rid = f"a-{next_id:04d}"
         next_id += 1
-        base = baseline(ch, queue)
+        base = baseline(ch, queue, key)
+        if not base and a.rewrite and a.reuse:
+            old = old_chapter(ch) if a.reuse == "auto" else int(a.reuse)
+            # The recording on the shelf is the one that exists; the newest request may never have been made.
+            shelved = json.loads((AUDIO / "shelf.json").read_text()).get(str(old))
+            base = baseline(old, queue, rid=shelved) or baseline(old, queue)
         old_n = {}
         if base:
             for i, lid in enumerate(base[1]):
@@ -126,15 +149,19 @@ def main():
             "book": bible["title"],
             "chapter": ch,
             "title": script["title"],
-            "output": f"results/{rid}_ch-{ch:02d}.mp3",
-            "tags": {"title": f"Chapter {ch}: {script['title']}", "album": bible["title"],
+            "output": f"results/{rid}_{stem}-{ch:02d}.mp3",
+            "tags": {"title": f"Chapter {ch}: {script['title']}", "album": album,
                      "artist": bible.get("author", ""), "track": ch},
             "voices": {v: cast[v] for v in script["voices"]},
             "line_store": "results/lines/",
             "lines": lines,
         }
+        if a.rewrite:
+            req["edition"] = "rewrite"
         if base:
             req["patch_of"] = base[0]
+        if a.note:
+            req["note"] = a.note
         (reqdir / f"{rid}.json").write_text(json.dumps(req, ensure_ascii=False, indent=1, default=str) + "\n", encoding="utf-8")
         new.append({"request_id": rid, "chapter": ch, "title": script["title"], "lines": len(lines),
                     "line_ids": [l["id"] for l in lines]})
@@ -157,7 +184,7 @@ def main():
     rclone("copy", str(STAGE / "cast.json"), f"{dest}/")
     rclone("copy", str(reqdir), f"{dest}/requests/", "--transfers", "8")
     rclone("mkdir", f"{dest}/results")
-    queue["requests"] += new
+    queue.setdefault(key, []).extend(new)
     QUEUE.write_text(json.dumps(queue, indent=1) + "\n")
     print(f"pushed {len(new)} requests to {dest}/requests/")
 

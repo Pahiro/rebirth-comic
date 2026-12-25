@@ -1,0 +1,8 @@
+# Crane on ch 2 (old-life High Luminant) — saved (condensed) by Claude
+1. **The hall after the cup (:80–97):** the Church's cup poisons the hero before every noble; Crane, beside the throne, would speak first and steady ("the Dawn's judgment"), keep "poison" out of mouths. The page gives the Church no voice. **The sword (:220–225):** "We cleanse them both" (:203) means fire at sunrise; Halden's sword before the pyre breaks Crane's own rite. If agreed beforehand, the sermon should account for it. **Halden alone at the pillar (:157–186):** Crane wouldn't leave the condemned man talking to the Lord Commander unwatched. **Fire into the mark (:242–248):** looks like proof the beast woke; he'd act in the next breath (pitch, knights, a line to the crowd).
+2. "higher than any man in history" (:124–126) flatters the man he's burning. "Who will stop him when he turns on *us*?" (:135–138) too bald: his method is the soft word. "Raised by the tainted one!" (:202) shouted: off-method.
+3. The King (:62–63) and Crane (:124) both say "a smith's son with a Fifth Grade Kindling". "Twelve years" ~10 times. The crowd's roar three times (:133, :146, :199).
+4. **The mark:** he'd have known before the altar; who showed it to him, and when? The nobles who watched him drink (:38–41). Rook's pale eyes (:199): pale-eyed children are something the Church keeps close; burning one costs later.
+5. The flames went into the mark: not wholly doctrine. Writes it in his book; keeps it out of reports.
+6. Proposals: the mark (a) Halden told the King, who told Crane the night before, fits his caution; the girl (a) privately a harmless ward, burned for tidiness, feeds his collecting habit; the cup (b) he supplied it.
+7. Holding to: :57–58, :126, :135, :203, :64–65, :185, :199.

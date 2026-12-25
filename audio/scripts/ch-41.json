@@ -308,7 +308,7 @@
    "n": 39,
    "voice": "LISLE",
    "role": "dialogue",
-   "text": "\"You have had the night.\"",
+   "text": "\"You know why I have come.\"",
    "direction": "clear, dry, level; a magistrate at a table",
    "pause_after": 0.5
   },
@@ -316,7 +316,7 @@
    "n": 40,
    "voice": "EDRIC",
    "role": "dialogue",
-   "text": "\"I have,\"",
+   "text": "\"I do,\"",
    "direction": "steady",
    "pause_after": 0.25
   },
@@ -338,7 +338,7 @@
    "n": 43,
    "voice": "LISLE",
    "role": "dialogue",
-   "text": "\"By the authority of the Luminant of Solmere and the Court of Debts, and in the name of the Dawn, whose light is upon all houses: Whereas Aldric, Baron Voss of the Ironhills, a faithful son of the Church and a patron of her works, was on the eve of the quarter-day last, in his own house at Harrow's End, in the course of an Examination held under the Church's seal, set upon and slain by a person, namely Wren, a daughter of the House of Ashgrove, a novice of the Sisters of the Dawn.\"",
+   "text": "\"In the name of the Dawn, whose light is upon all houses: Whereas Aldric, Baron Voss of the Ironhills, a faithful son of the Church, was in his own house at Harrow's End set upon and slain by Wren, a daughter of the House of Ashgrove, a novice of the Sisters of the Dawn.\"",
    "direction": "reading the writ; without colour; each word weighted the same",
    "pause_after": 0.5
   },
@@ -353,7 +353,7 @@
    "n": 45,
    "voice": "LISLE",
    "role": "dialogue",
-   "text": "\"The Court has received a deposition from a notary, which is held under seal, and will be heard in the proper place. Now therefore the Church demands of the Lord Edric, Baron Ashgrove, in whose household the said person is nourished, that he surrender her person to the Church's justice, to be dealt with in the Square of the Dawn at Solmere on the first Dawnday after the new moon. And failing this, the said house to be held answerable for the offence in all its lands, titles and goods, and to be attainted from this day.\"",
+   "text": "\"Now therefore the Church demands of the Lord of Ashgrove that he surrender her to the Church's justice, in the Square of the Dawn at Solmere. And failing this, his house to answer for it, in all its lands and its name.\"",
    "direction": "reading the writ; without colour; each word weighted the same",
    "pause_after": 0.5
   },
@@ -1027,39 +1027,49 @@
    "n": 131,
    "voice": "WREN_NARRATOR",
    "role": "narration",
+   "text": "It was anger. I didn't know it until it was already up. I'd been patient with him for seventeen years, as you're patient with weather; I had made his excuses for him, the debt and the entail and the war, when he'd never once asked me to. And he stood there with the ink still wet and said yes, as if I'd asked him the hour.",
+   "stress": [
+    "yes"
+   ],
+   "pause_after": 0.5
+  },
+  {
+   "n": 132,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
    "text": "And something in me opened.",
    "pause_after": 2.0
   },
   {
-   "n": 132,
+   "n": 133,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I did not do it. I didn't reach for it. I'd lain awake in the nursery for seventeen years with the shard under my ribs and held the door shut with my back, every night, and ten days before I had held it against a stone, and a quill, and a hand on my head. I had never once let it out in front of anyone that I was afraid to lose.",
    "pause_after": 0.5
   },
   {
-   "n": 133,
+   "n": 134,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "It came by itself.",
    "pause_after": 0.5
   },
   {
-   "n": 134,
+   "n": 135,
    "voice": "WREN_NARRATOR",
    "role": "narration",
-   "text": "It came up from the bottom of my chest like a wave, hot and gold and enormous, up through my throat and into my eyes. I felt them go. I felt the hall brighten round me, every face and every banner, as if someone had held a lamp up to the whole of it, and I saw the Examiner's face change, and the Lances' hands drop to their hilts, and a cry go up from the gallery, high and thin.",
+   "text": "It came up from the bottom of my chest like a wave, hot and gold and enormous, and it was all of that, every year of it at once, up through my throat and into my eyes. I felt them go. I felt the hall brighten round me, every face and every banner, as if someone had held a lamp up to the whole of it, and I saw the Examiner's face change, and the Lances' hands drop to their hilts, and a cry go up from the gallery, high and thin.",
    "pause_after": 0.5
   },
   {
-   "n": 135,
+   "n": 136,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I stood in the middle of the room and my eyes were burning, and I couldn't stop it.",
    "pause_after": 0.5
   },
   {
-   "n": 136,
+   "n": 137,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "Not here, I thought. Not in front of them. Not in front of him.",
@@ -1070,7 +1080,7 @@
    "pause_after": 0.5
   },
   {
-   "n": 137,
+   "n": 138,
    "voice": "SERVANT",
    "role": "dialogue",
    "text": "\"Radiant,\"",
@@ -1078,14 +1088,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 138,
+   "n": 139,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "said somebody. It was a whisper, in the dark.",
    "pause_after": 0.25
   },
   {
-   "n": 139,
+   "n": 140,
    "voice": "SERVANT",
    "role": "dialogue",
    "text": "\"Dawn above, that's no Ninth. She's Radiant...\"",
@@ -1096,28 +1106,28 @@
    "pause_after": 0.5
   },
   {
-   "n": 140,
+   "n": 141,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I looked at my father.",
    "pause_after": 0.5
   },
   {
-   "n": 141,
+   "n": 142,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "He hadn't moved. He stood at the head of the table in the full gold glare of it with his hand on the Roll, and the light lay on his grey hair and his spectacles, and I saw him look into my eyes, directly, steadily, for the first time in his life, and he did not flinch. He did not step back. He did not so much as blink. His face was white.",
    "pause_after": 0.5
   },
   {
-   "n": 142,
+   "n": 143,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "He looked at what I was with an expression I had never seen on it.",
    "pause_after": 0.5
   },
   {
-   "n": 143,
+   "n": 144,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "For one second I thought it was pride. Then I thought: no. I was seeing it wrong. It was only the light.",
@@ -1127,14 +1137,35 @@
    "pause_after": 0.5
   },
   {
-   "n": 144,
+   "n": 145,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "It went out of me like water out of a basin. It went all at once, and the hall came dark, and I stood in the middle of it swaying with the heat on my face and the sweat cold on my back.",
    "pause_after": 0.5
   },
   {
-   "n": 145,
+   "n": 146,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "What came in behind it was cold.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 147,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "I had been told. Maribel had lain in the crook of my arm in the dark and said he would do it, and that it would be the right sum, and none of that was any use to me now. I had been given up in front of a crowd once before, by the man who stood at my back, and I had thought that nobody would ever get near enough to do it again.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 148,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "My mother didn't look up. My sister had been taken out through the screens. My father stood behind the Roll, and I didn't know what he was. There were a hundred people round the walls who had known me since the day I was born, and for that moment there was not one of them I could have gone to.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 149,
    "voice": "LISLE",
    "role": "dialogue",
    "text": "\"That,\"",
@@ -1142,14 +1173,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 146,
+   "n": 150,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "said the Examiner, very softly,",
    "pause_after": 0.25
   },
   {
-   "n": 147,
+   "n": 151,
    "voice": "LISLE",
    "role": "dialogue",
    "text": "\"will be in my report.\"",
@@ -1157,7 +1188,7 @@
    "pause_after": 0.5
   },
   {
-   "n": 148,
+   "n": 152,
    "voice": "EDRIC",
    "role": "dialogue",
    "text": "\"I am sure it will,\"",
@@ -1165,14 +1196,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 149,
+   "n": 153,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "said my father.",
    "pause_after": 2.0
   },
   {
-   "n": 150,
+   "n": 154,
    "voice": "LISLE",
    "role": "dialogue",
    "text": "\"The Church accepts the lord's declaration,\"",
@@ -1180,44 +1211,44 @@
    "pause_after": 0.25
   },
   {
-   "n": 151,
+   "n": 155,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "said Lisle.",
    "pause_after": 0.5
   },
   {
-   "n": 152,
+   "n": 156,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "He said it in a different voice. I think it was the first time that he had spoken since the Roll that wasn't entirely in the way of business. He looked at my father over the table with a kind of reluctant respect, as one looks at a man who has made a very expensive purchase.",
    "pause_after": 0.5
   },
   {
-   "n": 153,
+   "n": 157,
    "voice": "LISLE",
    "role": "dialogue",
-   "text": "\"The person named in the writ is no member of the House. The House is therefore not answerable for her act, and is released from the attainder.\"",
+   "text": "\"The House does not answer for a stranger.\"",
    "direction": "a different voice; reluctant respect; then formal",
    "pause_after": 0.25
   },
   {
-   "n": 154,
+   "n": 158,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "He folded the parchment.",
    "pause_after": 0.25
   },
   {
-   "n": 155,
+   "n": 159,
    "voice": "LISLE",
    "role": "dialogue",
-   "text": "\"I am obliged to say that the Church will take the person herself. Being nameless and outside the protection of any household, she is outlaw. She is to be taken.\"",
+   "text": "\"I am obliged to say that the Church will take the stranger herself.\"",
    "direction": "a different voice; reluctant respect; then formal",
    "pause_after": 0.5
   },
   {
-   "n": 156,
+   "n": 160,
    "voice": "EDRIC",
    "role": "dialogue",
    "text": "\"I assumed you would,\"",
@@ -1225,14 +1256,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 157,
+   "n": 161,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "said my father.",
    "pause_after": 0.5
   },
   {
-   "n": 158,
+   "n": 162,
    "voice": "LISLE",
    "role": "dialogue",
    "text": "\"I have a physician in the column. Sister Aubrey.\"",
@@ -1240,14 +1271,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 159,
+   "n": 163,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "He did not look at me.",
    "pause_after": 0.25
   },
   {
-   "n": 160,
+   "n": 164,
    "voice": "LISLE",
    "role": "dialogue",
    "text": "\"I had hoped that she would not be needed. A rider, three days ago, from the Ironhills, with a report... Captain.\"",
@@ -1255,14 +1286,14 @@
    "pause_after": 0.5
   },
   {
-   "n": 161,
+   "n": 165,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "Crewe stepped forward.",
    "pause_after": 0.5
   },
   {
-   "n": 162,
+   "n": 166,
    "voice": "EDRIC",
    "role": "dialogue",
    "text": "\"The Sister will give what she judges needful,\"",
@@ -1270,14 +1301,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 163,
+   "n": 167,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "said my father. It was not a question. He did not look toward the yard.",
    "pause_after": 0.25
   },
   {
-   "n": 164,
+   "n": 168,
    "voice": "EDRIC",
    "role": "dialogue",
    "text": "\"I should like it written that I hope she judges it small.\"",
@@ -1285,7 +1316,7 @@
    "pause_after": 0.5
   },
   {
-   "n": 165,
+   "n": 169,
    "voice": "CREWE",
    "role": "dialogue",
    "text": "\"She will judge it as she is trained, my lord.\"",
@@ -1293,7 +1324,7 @@
    "pause_after": 0.5
   },
   {
-   "n": 166,
+   "n": 170,
    "voice": "EDRIC",
    "role": "dialogue",
    "text": "\"Yes,\"",
@@ -1301,14 +1332,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 167,
+   "n": 171,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "said my father.",
    "pause_after": 0.25
   },
   {
-   "n": 168,
+   "n": 172,
    "voice": "EDRIC",
    "role": "dialogue",
    "text": "\"I thought she might.\"",
@@ -1316,7 +1347,7 @@
    "pause_after": 0.5
   },
   {
-   "n": 169,
+   "n": 173,
    "voice": "LISLE",
    "role": "dialogue",
    "text": "\"My lord Ashgrove,\"",
@@ -1324,14 +1355,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 170,
+   "n": 174,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "said Lisle.",
    "pause_after": 0.25
   },
   {
-   "n": 171,
+   "n": 175,
    "voice": "LISLE",
    "role": "dialogue",
    "text": "\"Before the Church departs, will you permit me to ask for a thing?\"",
@@ -1339,7 +1370,7 @@
    "pause_after": 0.5
   },
   {
-   "n": 172,
+   "n": 176,
    "voice": "EDRIC",
    "role": "dialogue",
    "text": "\"You may ask.\"",
@@ -1347,7 +1378,7 @@
    "pause_after": 0.5
   },
   {
-   "n": 173,
+   "n": 177,
    "voice": "LISLE",
    "role": "dialogue",
    "text": "\"It is customary to leave the person in the household's charge until the road. It would be a courtesy.\"",
@@ -1355,14 +1386,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 174,
+   "n": 178,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "He glanced at the fire.",
    "pause_after": 0.25
   },
   {
-   "n": 175,
+   "n": 179,
    "voice": "LISLE",
    "role": "dialogue",
    "text": "\"I think, after what I've seen, that it can't be done.\"",
@@ -1370,7 +1401,7 @@
    "pause_after": 0.5
   },
   {
-   "n": 176,
+   "n": 180,
    "voice": "EDRIC",
    "role": "dialogue",
    "text": "\"No,\"",
@@ -1378,14 +1409,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 177,
+   "n": 181,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "said my father, and for the first time his voice was not quite level.",
    "pause_after": 0.25
   },
   {
-   "n": 178,
+   "n": 182,
    "voice": "EDRIC",
    "role": "dialogue",
    "text": "\"I do not suppose it can.\"",
@@ -1393,14 +1424,14 @@
    "pause_after": 0.5
   },
   {
-   "n": 179,
+   "n": 183,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "Behind him, in the grate, the log fell in, with a soft heavy sound, and sparks went up.",
    "pause_after": 0.5
   },
   {
-   "n": 180,
+   "n": 184,
    "voice": "EDRIC",
    "role": "dialogue",
    "text": "\"The House asks something, in return,\"",
@@ -1408,14 +1439,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 181,
+   "n": 185,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "my father said.",
    "pause_after": 0.25
   },
   {
-   "n": 182,
+   "n": 186,
    "voice": "EDRIC",
    "role": "dialogue",
    "text": "\"I should like it written.\"",
@@ -1423,7 +1454,7 @@
    "pause_after": 0.5
   },
   {
-   "n": 183,
+   "n": 187,
    "voice": "LISLE",
    "role": "dialogue",
    "text": "\"My lord.\"",
@@ -1431,30 +1462,30 @@
    "pause_after": 0.5
   },
   {
-   "n": 184,
+   "n": 188,
    "voice": "EDRIC",
    "role": "dialogue",
-   "text": "\"That the House of Ashgrove is released from the attainder, in its lands and its farms and its tolls. That the King's Road depot remains in the Crown's keeping, as it always has. And that the Church makes no inquiry into any household, or any farm, or any person to whom this stranger has ever shown a kindness.\"",
+   "text": "\"That the Church makes no inquiry into any household, or any farm, or any person to whom this stranger has ever shown a kindness.\"",
    "direction": "dry; asking for the terms",
    "pause_after": 0.25
   },
   {
-   "n": 185,
+   "n": 189,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "His voice was quite dry.",
    "pause_after": 0.25
   },
   {
-   "n": 186,
+   "n": 190,
    "voice": "EDRIC",
    "role": "dialogue",
-   "text": "\"I am sure that is what the writ intends. I should like it set down.\"",
+   "text": "\"I should like it set down.\"",
    "direction": "dry; asking for the terms",
    "pause_after": 0.5
   },
   {
-   "n": 187,
+   "n": 191,
    "voice": "LISLE",
    "role": "dialogue",
    "text": "\"It is already set down,\"",
@@ -1462,51 +1493,28 @@
    "pause_after": 0.25
   },
   {
-   "n": 188,
+   "n": 192,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "said Lisle, after a moment.",
    "pause_after": 0.5
   },
   {
-   "n": 189,
+   "n": 193,
    "voice": "EDRIC",
    "role": "dialogue",
    "text": "\"I'm obliged.\"",
    "pause_after": 0.5
   },
   {
-   "n": 190,
-   "voice": "LISLE",
-   "role": "dialogue",
-   "text": "\"It was in the instruction.\"",
-   "direction": "a small correct bow; sorry",
-   "pause_after": 0.25
-  },
-  {
-   "n": 191,
-   "voice": "WREN_NARRATOR",
-   "role": "narration",
-   "text": "He took a breath.",
-   "pause_after": 0.25
-  },
-  {
-   "n": 192,
-   "voice": "LISLE",
-   "role": "dialogue",
-   "text": "\"I should not like you to think that the Church had no sense of what it owed a house that has given it so much.\"",
-   "direction": "a small correct bow; sorry",
-   "pause_after": 0.25
-  },
-  {
-   "n": 193,
+   "n": 194,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "He bowed, a small, correct bow.",
    "pause_after": 0.25
   },
   {
-   "n": 194,
+   "n": 195,
    "voice": "LISLE",
    "role": "dialogue",
    "text": "\"I'm sorry for it, Lord Ashgrove. I was told that it was a difficult house.\"",
@@ -1514,7 +1522,7 @@
    "pause_after": 0.5
   },
   {
-   "n": 195,
+   "n": 196,
    "voice": "EDRIC",
    "role": "dialogue",
    "text": "\"It was,\"",
@@ -1522,70 +1530,70 @@
    "pause_after": 0.25
   },
   {
-   "n": 196,
+   "n": 197,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "said my father.",
    "pause_after": 2.0
   },
   {
-   "n": 197,
+   "n": 198,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "They took me out by the screens.",
    "pause_after": 0.5
   },
   {
-   "n": 198,
+   "n": 199,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "Four of them. They came from the line without a word, in their white surcoats and plumed helms, and one of them took my left arm and one my right, and the others went before and behind, and they did not hurt me. I let myself be walked. I walked with my head up. I looked back once, at the door, at the long table with the Roll on it by the fire.",
    "pause_after": 0.5
   },
   {
-   "n": 199,
+   "n": 200,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "My mother stood beside it. She hadn't moved. She stood with her eyes on the cloth, on the plate and the cup and the napkin, and I saw that she'd picked the napkin up. She had folded it small and square, and was holding it flat against her breast with both hands, as one holds a letter that has not yet been opened.",
    "pause_after": 0.5
   },
   {
-   "n": 200,
+   "n": 201,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "She didn't look up.",
    "pause_after": 0.5
   },
   {
-   "n": 201,
+   "n": 202,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "My father stood behind the Roll with his hand on the closed book, and his face as grey as ash. He looked at the cover. He didn't look at me.",
    "pause_after": 0.5
   },
   {
-   "n": 202,
+   "n": 203,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I went out.",
    "pause_after": 2.0
   },
   {
-   "n": 203,
+   "n": 204,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "It was done in the yard, in the sun.",
    "pause_after": 0.5
   },
   {
-   "n": 204,
+   "n": 205,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I had known it would be a cup. I'd smelled it in the hall, under the woodsmoke, before they had brought it out: a small thin sweet breath, the same I'd breathed in Voss's cellar. A woman in the grey of a Sister of the Dawn stood by the mounting-block with a covered tray, a plain square-faced woman of forty with her sleeves rolled, who did not meet my eyes. On the tray was a white jar with the wheel of the dawn on its stopper, and a plain horn cup.",
    "pause_after": 0.5
   },
   {
-   "n": 205,
+   "n": 206,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "Lilies, I thought.",
@@ -1595,7 +1603,7 @@
    "pause_after": 0.5
   },
   {
-   "n": 206,
+   "n": 207,
    "voice": "AUBREY",
    "role": "dialogue",
    "text": "\"It will not hurt,\"",
@@ -1603,14 +1611,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 207,
+   "n": 208,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "said Sister Aubrey, to the cup.",
    "pause_after": 0.25
   },
   {
-   "n": 208,
+   "n": 209,
    "voice": "AUBREY",
    "role": "dialogue",
    "text": "\"It's only milk.\"",
@@ -1618,7 +1626,7 @@
    "pause_after": 0.5
   },
   {
-   "n": 209,
+   "n": 210,
    "voice": "WREN_YOUNG",
    "role": "dialogue",
    "text": "\"I know what it is.\"",
@@ -1626,7 +1634,7 @@
    "pause_after": 0.5
   },
   {
-   "n": 210,
+   "n": 211,
    "voice": "AUBREY",
    "role": "dialogue",
    "text": "\"I am so sorry.\"",
@@ -1634,7 +1642,7 @@
    "pause_after": 0.5
   },
   {
-   "n": 211,
+   "n": 212,
    "voice": "WREN_YOUNG",
    "role": "dialogue",
    "text": "\"Yes.\"",
@@ -1642,42 +1650,42 @@
    "pause_after": 0.5
   },
   {
-   "n": 212,
+   "n": 213,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I did not struggle. It would have been the one thing that I could do that was no use. Two of them held my arms, gently, and one stood behind with his hands lightly on my shoulders, and Captain Crewe, with his scarred, pleasant face, stood in front with his arms folded, watching me. I'd thought they would hold my nose. They didn't. They held my head. The Sister tipped the cup against my lips, and I drank it, the whole of it, because it was only a question of time and I'd sooner it were done.",
    "pause_after": 0.5
   },
   {
-   "n": 213,
+   "n": 214,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "It was exactly the taste I'd known.",
    "pause_after": 0.5
   },
   {
-   "n": 214,
+   "n": 215,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "It went down cold, like a coin. Behind the sweetness there was iron, and a sourness at the root of the tongue, and the long slow slide of it down the throat into my chest: and I felt it go through me, as I'd felt it once before on a road in another life, lying in gravel, with my face turned up. It was a lock. It found the doors in me one by one, and it went through them, and each one shut.",
    "pause_after": 0.5
   },
   {
-   "n": 215,
+   "n": 216,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "The Draw went. I felt it go, like a hand taken off a rope. The fine fast clever net that I'd made of Cassian's skill and my own bone and had slung across the whole of me, the thing that made the edge go down my arm into a blade and turned a candle to a draught: gone. The cold came into my fingers. The strength went out of my back. I stood in a yard on my two feet, in a blue gown, and was nobody.",
    "pause_after": 0.5
   },
   {
-   "n": 216,
+   "n": 217,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I'd been so afraid.",
    "pause_after": 0.5
   },
   {
-   "n": 217,
+   "n": 218,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I had not known how much. I had known it, and put it where I put things, and kept it very quiet, and I stood there with my head tipped back and the empty cup at my lips and thought, it's the same. It is exactly the same. I'm going to die in a gutter with Halden's face over me. And it came to the very bottom, to the last door.",
@@ -1687,28 +1695,28 @@
    "pause_after": 0.5
   },
   {
-   "n": 218,
+   "n": 219,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "And stopped.",
    "pause_after": 0.5
   },
   {
-   "n": 219,
+   "n": 220,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "It stopped like water at a stone. Down in the dark, below the last of the shut rooms, in the place where the shard lay, with the Drover's coal and the coals of the little hearts, there was a door that the milk could not find.",
    "pause_after": 0.5
   },
   {
-   "n": 220,
+   "n": 221,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "It didn't open. It lay where it was, quite quiet. But the thing behind it turned over, once, in its sleep, and I felt, low in my chest, very faint, a long slow gathering note, like a bell struck a long way off.",
    "pause_after": 0.5
   },
   {
-   "n": 221,
+   "n": 222,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "It didn't take it, I thought.",
@@ -1718,14 +1726,14 @@
    "pause_after": 0.5
   },
   {
-   "n": 222,
+   "n": 223,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I did what I had to. It took a moment. I let my knees go, slowly, as a girl's do, and the hands on my arms took my weight. I let my head roll. I let my eyes close, and my mouth go slack, and I hung from the arms of two men in white with my hair in my face and the empty cup rolling on the cobbles.",
    "pause_after": 0.5
   },
   {
-   "n": 223,
+   "n": 224,
    "voice": "AUBREY",
    "role": "dialogue",
    "text": "\"There,\"",
@@ -1733,14 +1741,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 224,
+   "n": 225,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "said Sister Aubrey, softly.",
    "pause_after": 0.25
   },
   {
-   "n": 225,
+   "n": 226,
    "voice": "AUBREY",
    "role": "dialogue",
    "text": "\"There. It's done.\"",
@@ -1748,7 +1756,7 @@
    "pause_after": 0.5
   },
   {
-   "n": 226,
+   "n": 227,
    "voice": "CREWE",
    "role": "dialogue",
    "text": "\"She is out?\"",
@@ -1756,30 +1764,30 @@
    "pause_after": 0.5
   },
   {
-   "n": 227,
+   "n": 228,
    "voice": "AUBREY",
    "role": "dialogue",
-   "text": "\"She is out. It will hold till dusk. A spoon will hold a burned man a night; this was the cup, and it builds.\"",
+   "text": "\"She is out. It will hold till dusk.\"",
    "direction": "low; a little uneasy",
    "pause_after": 0.25
   },
   {
-   "n": 228,
+   "n": 229,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "There was a pause.",
    "pause_after": 0.25
   },
   {
-   "n": 229,
+   "n": 230,
    "voice": "AUBREY",
    "role": "dialogue",
-   "text": "\"I'd give the second at dusk, and then at dawn, and so on, every dawn and every dusk. If she shows any... She's very strong.\"",
+   "text": "\"I'd give her another at dusk, and every dawn and dusk after. If she shows any... She's very strong.\"",
    "direction": "low; a little uneasy",
    "pause_after": 0.5
   },
   {
-   "n": 230,
+   "n": 231,
    "voice": "CREWE",
    "role": "dialogue",
    "text": "\"How strong?\"",
@@ -1787,7 +1795,7 @@
    "pause_after": 0.5
   },
   {
-   "n": 231,
+   "n": 232,
    "voice": "AUBREY",
    "role": "dialogue",
    "text": "\"I couldn't say, Captain. I have given it to a duke's son. He was a day in bed.\"",
@@ -1795,7 +1803,7 @@
    "pause_after": 0.5
   },
   {
-   "n": 232,
+   "n": 233,
    "voice": "CREWE",
    "role": "dialogue",
    "text": "\"Then she's a very ordinary girl,\"",
@@ -1803,14 +1811,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 233,
+   "n": 234,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "said Crewe,",
    "pause_after": 0.25
   },
   {
-   "n": 234,
+   "n": 235,
    "voice": "CREWE",
    "role": "dialogue",
    "text": "\"and I shall be very glad to be rid of her.\"",
@@ -1818,7 +1826,7 @@
    "pause_after": 0.5
   },
   {
-   "n": 235,
+   "n": 236,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "He said it lightly. I was hanging in the dark with my eyes shut, and I did not hear him move. But somewhere very close, in the quiet of the yard, a man with a scar on his jaw and a pleasant voice stood looking at me for a good while, and I thought, with great precision, in the cold, behind my closed lids: that is a man who does not believe a word of it.",
@@ -1828,42 +1836,42 @@
    "pause_after": 2.0
   },
   {
-   "n": 236,
+   "n": 237,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "It was a black box on wheels.",
    "pause_after": 0.5
   },
   {
-   "n": 237,
-   "voice": "WREN_NARRATOR",
-   "role": "narration",
-   "text": "It stood at the foot of the drive, a heavy square cart with iron-banded sides and a barred slit at the back, drawn by two plain bays, with a Lance on the box and a Lance at either wheel. They carried me to it in their arms. They laid me on a bench inside, and folded my hands in my lap, and shackled my ankles to a ring in the floor with a good plain chain. They did not look at my face. The door was shut, and the bar went across, and the dark came down.",
-   "pause_after": 0.5
-  },
-  {
    "n": 238,
    "voice": "WREN_NARRATOR",
    "role": "narration",
-   "text": "For a while I lay still. It was the thing that I'd decided to do. I lay there, with my cheek against the old wood and my ankles heavy, and breathed through my nose, and felt for the door.",
+   "text": "It stood at the foot of the drive, a heavy square cart with iron-banded sides and a barred slit at the back, drawn by two plain bays, with a Lance on the box and a Lance at either wheel. They carried me to it in their arms. They laid me on a bench inside, and folded my hands in my lap, and put irons on my wrists, and shackled my ankles to a ring in the floor with a good plain chain. They did not look at my face. The door was shut, and the bar went across, and the dark came down.",
    "pause_after": 0.5
   },
   {
    "n": 239,
    "voice": "WREN_NARRATOR",
    "role": "narration",
-   "text": "It was there.",
+   "text": "For a while I lay still. It was the thing that I'd decided to do. I lay there, with my cheek against the old wood and my ankles heavy, and breathed through my nose, and felt for the door.",
    "pause_after": 0.5
   },
   {
    "n": 240,
    "voice": "WREN_NARRATOR",
    "role": "narration",
-   "text": "It was cold, and very faint, but it was there, whole, at the bottom of me, as it had always been. I could not move it. I could not pull on the strength, or turn the Draw, or speak to my own bones. All the rooms above it were locked and dark. But under them, in the cellar of the house, a thing that had slept since before I was born lay with its eyes open, and listened.",
+   "text": "It was there.",
    "pause_after": 0.5
   },
   {
    "n": 241,
+   "voice": "WREN_NARRATOR",
+   "role": "narration",
+   "text": "It was cold, and very faint, but it was there, whole, at the bottom of me, as it had always been. I could not move it. I could not pull on the strength, or turn the Draw, or speak to my own bones. All the rooms above it were locked and dark. But under them, in the cellar of the house, a thing that had slept since before I was born lay with its eyes open, and listened.",
+   "pause_after": 0.5
+  },
+  {
+   "n": 242,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "Five days on the King's Road, I thought. Six, or seven, to Solmere.",
@@ -1874,49 +1882,49 @@
    "pause_after": 0.5
   },
   {
-   "n": 242,
+   "n": 243,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "Think.",
    "pause_after": 0.5
   },
   {
-   "n": 243,
+   "n": 244,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "The cart jolted. It began to move. Through the barred slit at the back I could see a strip of the drive, the stumps of the limes going by in their two lines, and a rectangle of white sky. And on either side of the drive, at the edge of the gravel, as the cart came down it, I saw them.",
    "pause_after": 0.5
   },
   {
-   "n": 244,
+   "n": 245,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "They stood in a line. They were the household. The cook and the grooms, the laundry maids with their aprons over their faces, the scullions with their caps in their hands, in the cold bright morning, silent. Petch was at the head of them with his fourteen. He'd got every man in his own coat, and every hat off. He stood straight, with his spear grounded and his jaw set, looking at the cart.",
    "pause_after": 0.5
   },
   {
-   "n": 245,
+   "n": 246,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "As it passed him he brought his fist to his breast.",
    "pause_after": 0.5
   },
   {
-   "n": 246,
+   "n": 247,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "It was a very small thing. It wasn't a salute. It was the sign that a levy man gives at the end of a day's march to the sergeant who has brought them home. And fourteen men did it, together, one after another, down the whole line. The Lances at the wheels looked at one another. Nobody said a word.",
    "pause_after": 0.5
   },
   {
-   "n": 247,
+   "n": 248,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I closed my eyes.",
    "pause_after": 0.5
   },
   {
-   "n": 248,
+   "n": 249,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "Petch. The old hound. The levy. Ned Coster, at the end, with his hat crushed in his big hands and his young face working. I'd dragged him out of a ford by the collar, and he'd never known who it was.",
@@ -1926,70 +1934,70 @@
    "pause_after": 0.5
   },
   {
-   "n": 249,
+   "n": 250,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "When I opened them again the line was behind, and a stable door stood in the slit with a man in it, long and thin and freckled, leaning on a pitchfork he didn't need, with his one hand white on the shaft. He did not nod. He stood still, and his eyes met mine through the bars for the length of a breath, and I saw him say a word with his lips that I could not hear.",
    "pause_after": 0.5
   },
   {
-   "n": 250,
+   "n": 251,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "Ten.",
    "pause_after": 0.5
   },
   {
-   "n": 251,
+   "n": 252,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I nearly laughed.",
    "pause_after": 0.5
   },
   {
-   "n": 252,
+   "n": 253,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "The cart turned at the gate. I looked back. I'd known I would. I knew what I should see if I did. The house stood up out of the mist, grey and silent, with its slate roof and its ladder leaning on the end wall where somebody had never come back to mend the leads. And at the end of the first-floor passage, in my mother's room, the edge of the heavy green velvet curtain had lifted, a hand's breadth.",
    "pause_after": 0.5
   },
   {
-   "n": 253,
+   "n": 254,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "It was the smallest thing. A pale shape. A hand holding the cloth.",
    "pause_after": 0.5
   },
   {
-   "n": 254,
+   "n": 255,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I could not lift mine. They were in my lap, in iron. But I held them there, flat, with the fingers together, the way a soldier salutes over a grave.",
    "pause_after": 0.5
   },
   {
-   "n": 255,
+   "n": 256,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "The curtain fell.",
    "pause_after": 0.5
   },
   {
-   "n": 256,
+   "n": 257,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "The gate went by. The cart went out onto the road, and the long grey column of the Lances closed round it, and the gravel gave place to dust, and the dust to the hum of the wheels. A sound, I thought, that I'd hear for a very long time.",
    "pause_after": 0.5
   },
   {
-   "n": 257,
+   "n": 258,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I thought of the low ground at dawn, and the note it made under my feet, wide and deep and slow.",
    "pause_after": 0.5
   },
   {
-   "n": 258,
+   "n": 259,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "Not yet, I told it.",

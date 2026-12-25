@@ -1,0 +1,1075 @@
+# Part 24: The Bride (source/ch-24.md). Late summer, year 2, a week after ch 23; the company at the outposts.
+# Lem brings Hild's stopper at dusk ("S.H.B. Tomorrow. By noon."); Gage: "Take the grey." The night ride
+# (night-sight: silver, colourless), Halden remembered at the head of a column. The lye shed at the
+# crossroads hospice: the linen comes off (back shots from the shoulders up, the 20/p96 framing), the blood
+# under the nails, Agnet in the doorway, the linen on the pile, the nail-brush, "Hm." The ward in the grey
+# habit; Hild: "Smile at him." Halden at noon: the bow to Hild, the wards, the kneel by the dying man and
+# the prayer; Wren remembers the Black Wethers (18/p37, 18/p84, 18/p48 faded) and the cup (02/p16 faded).
+# The Sixth. His look (8/p63 faded: Solmere). "I'd hardly have known you." The yard: Scarrow, the Drover,
+# "the honour of leading it"; "I'll pray for them." The gate; Hild: "I'd not keep the other one waiting."
+# Back at the outposts in the helm; Gage's lamp; she doesn't go in. Awake by Tam.
+# Looks: Ash in the half-helm (21/p55's outfit) on duty and riding; bareheaded (23/p13) in camp at dusk; the
+# binding look (23/p06, wren-v53) in the shed; the novice habit and coif (22/p82). Halden bareheaded in
+# armour (18/p33). Everyone else unchanged.
+# New: outpost_camp (sheet, map), night_road, crossroads_hospice (sheet, map), crossroads_ward (sheet, map),
+# lye_shed (sheet); lem (sheet), dying_crossbowman, legless_boy (no sheets); props sisters_wagon (sheet),
+# hild_stopper, oat_sack, nail_brush, halden_helm, outpost_reports, ash_bundle.
+# Memory panels made locally with memory_panel.py (not sent to Instinct): p55 from 18-p37, p56 from 18-p84,
+# p57 from 18-p48, p59 from 02-p16, p65 from 08-p63.
+# Never drawn: Wren unbound from the front. After the linen comes off she's only hands, a back shot or
+# Agnet's view of her (Wren out of frame) until she's in the habit.
+# DRAFT 2026-11-24 for Bennet's review.
+part: 24
+part_title: The Bride
+cover: p63
+panels:
+  # ── The stopper ─────────────────────────────────────────────────────────────
+  - id: p01
+    frame: bleed
+    scene_break: true
+    location: outpost_camp
+    characters: [iron_company]
+    camera: {at: [30, 2], look_at: [16, 26], lens: wide, height: high}
+    blocking: the camp seen from the track at dusk, the black ridges towering behind it; small figures of sellswords round the cook fire, smoke going straight up
+    shot: high wide establishing shot of the whole camp under the ridges
+    action: a sellsword camp at dusk at the foot of huge black burned ridges, the cook fire lit, smoke rising straight up into a darkening sky
+    lighting: dusk, the last orange light on the tops of the ridges, the camp already in shadow, the fire glowing
+    text:
+      - {type: narration, text: "The outposts, at the foot of the ridges."}
+  - id: p02
+    frame: full
+    location: outpost_camp
+    characters: [wren]
+    pose: {wren: 'sitting on the wagon tongue with the sword across her knees, wiping the blade with a rag'}
+    camera: {at: [26, 16], look_at: [22.6, 20], lens: normal, height: eye}
+    positions: {wren: [22.6, 20]}
+    blocking: the bareheaded lad sits on the long wooden wagon tongue, the cook fire beyond on the left; the sword lies across his knees and he wipes it with a greasy rag
+    shot: medium shot
+    action: the lad sits alone on the wagon tongue cleaning a plain longsword with a rag; his sleeves are stained dark brown with dried blood to the elbow
+    props: [brenna_sword, oil_rag]
+    lighting: dusk, the cook fire's orange light on one side of his face
+  - id: p03
+    frame: inset
+    location: outpost_camp
+    characters: [wren]
+    pose: {wren: 'only her hands in frame, one holding the rag on the flat of the blade'}
+    shot: extreme close-up of hands on a sword blade
+    action: a small grimy hand rubs a rag along a plain grey blade; dried black blood is caked in the creases of the knuckles and packed under every fingernail
+    props: [brenna_sword, oil_rag]
+    lighting: dusk, firelight
+  - id: p04
+    frame: wide
+    location: outpost_camp
+    characters: [lem]
+    camera: {at: [22, 12], look_at: [24, 3], lens: normal, height: eye}
+    positions: {lem: [24, 4]}
+    blocking: the Sisters' covered cart rolls in along the track from the right, an old man hunched on the bench with the reins slack in his fists
+    shot: wide shot across the camp toward the track
+    action: a covered cart with a yellow sun wheel painted on its grey-white canvas creaks in along the track behind two shaggy mules, a sour old carter hunched on the bench
+    props: [sisters_wagon]
+    lighting: dusk, the sky still light behind the wagon
+  - id: p05
+    frame: full
+    location: outpost_camp
+    characters: [lem, old_tam]
+    pose: {lem: 'swinging a sack off his shoulder and dropping it on the ground', old_tam: 'standing at the pot with the ladle, looking round'}
+    camera: {at: [16, 16], look_at: [20.4, 20.4], lens: normal, height: eye}
+    positions: {lem: [21.6, 18.6], old_tam: [19, 21]}
+    blocking: the old carter on the right throws a fat sack of oats down by the fire without a word; the old cook on the left, at his pot, turns with the ladle in his hand
+    shot: medium two-shot
+    action: the sour old carter thumps a fat hessian sack of oats down on the ground by the cook fire; the short old cook looks round from his pot, ladle raised
+    props: [oat_sack, tam_ladle, tam_pot]
+    lighting: dusk, the cook fire
+  - id: p06
+    frame: full
+    location: outpost_camp
+    characters: [lem, wren]
+    pose: {lem: 'walking toward the lad, one fist closed', wren: 'sitting on the wagon tongue with the sword across her knees, looking up'}
+    camera: {at: [17, 23], look_at: [22.6, 20], lens: normal, height: eye}
+    positions: {lem: [21, 19.2], wren: [22.8, 20]}
+    blocking: the carter, nearer the camera on the left, crosses straight to the lad on the wagon tongue on the right; the lad looks up at him over the sword
+    shot: medium shot
+    action: the old carter stumps across to the lad on the wagon tongue, one gnarled fist closed round something small
+    props: [brenna_sword]
+    lighting: dusk, firelight on their faces
+  - id: p07
+    frame: inset
+    location: outpost_camp
+    characters: [lem, wren]
+    pose: {lem: 'only his gnarled old hand in frame, pressing something into the lad''s palm', wren: 'only her small open hand in frame, dried blood under the nails'}
+    shot: extreme close-up of two hands
+    action: an old man's gnarled brown hand drops a small round clay stopper into a small grimy open palm with black blood under the nails
+    props: [hild_stopper]
+    lighting: dusk, firelight
+  - id: p08
+    frame: half
+    location: outpost_camp
+    characters: [lem, wren]
+    facing: {lem: back}
+    pose: {lem: 'walking away toward his wagon, not looking back', wren: 'sitting on the wagon tongue, watching him go, her hand closed'}
+    camera: {at: [25, 22], look_at: [20, 12], lens: normal, height: eye}
+    positions: {wren: [23, 20], lem: [21, 13]}
+    blocking: the lad in the foreground on the right watches the carter's back go away toward his wagon; the carter doesn't look back
+    shot: over-the-shoulder medium shot
+    action: the old carter walks back to his wagon without a word; the lad watches him go, one hand closed
+    lighting: dusk
+  - id: p09
+    frame: inset
+    location: outpost_camp
+    characters: [wren]
+    pose: {wren: 'only her hand in frame, open, holding the stopper up'}
+    shot: extreme close-up of a clay stopper in a palm
+    action: a small plain clay stopper lies in the palm; its pale yellow wax top has an eight-spoked sun wheel pressed into it
+    props: [hild_stopper]
+    lighting: dusk, firelight
+  - id: p10
+    frame: inset
+    location: outpost_camp
+    characters: [wren]
+    pose: {wren: 'only her fingers in frame, turning the stopper over'}
+    shot: extreme close-up of the underside of the stopper
+    action: two fingers hold the stopper upside down; tiny scratches made with a pin show in the wax on its underside
+    props: [hild_stopper]
+    lighting: dusk, firelight
+    text:
+      - {type: narration, text: "S.H.B. Tomorrow. By noon."}
+  - id: p11
+    frame: inset
+    location: outpost_camp
+    characters: [wren]
+    pose: {wren: 'sitting very still, staring at nothing, the stopper in her fist'}
+    shot: close-up of the lad's face
+    action: the lad's face goes very still in the firelight
+    lighting: dusk, firelight
+    text:
+      - {type: narration, text: "Four hours. By noon."}
+  # ── Gage ────────────────────────────────────────────────────────────────────
+  - id: p12
+    frame: wide
+    location: outpost_camp
+    characters: [gage, wren]
+    pose: {gage: 'sitting on a stool in the open door of his tent, reading, a finger under the line', wren: 'walking up to the tent, the sword at her hip'}
+    camera: {at: [16, 8], look_at: [10, 10], lens: normal, height: eye}
+    positions: {gage: [10.4, 10], wren: [13, 9.4]}
+    blocking: the captain sits in the lit doorway of his tent on the left with a lantern hung above him, reading papers; the lad comes up from the right out of the dusk
+    shot: medium-wide shot of the tent door
+    action: the grey-bearded captain sits in his tent door by a hanging lantern, reading a sheaf of scrawled reports with one finger under the line; the lad walks up out of the dark
+    props: [outpost_reports, barn_lantern, gage_pipe]
+    lighting: nightfall, the lantern's yellow light in the tent door, blue dusk outside
+  - id: p13
+    frame: full
+    location: outpost_camp
+    characters: [wren, gage]
+    pose: {wren: 'standing in front of the tent door, very straight', gage: 'sitting, looking up from his papers'}
+    camera: {at: [9.4, 10.4], look_at: [13, 9.4], lens: normal, height: eye}
+    positions: {gage: [10.4, 10], wren: [13, 9.4]}
+    blocking: over the captain's shoulder, the lad stands in the lantern light in front of him, very straight
+    shot: over-the-shoulder medium shot
+    action: the lad stands in the lantern light and speaks to the seated captain
+    lighting: night, lantern light
+    text:
+      - {type: speech, speaker: wren, text: "I need the night. And the morning.", at: [0.712, 0.089], to: [0.369, 0.204]}
+      - {type: speech, speaker: wren, text: "I'll be back by dark tomorrow.", at: [0.459, 0.34], to: [0.369, 0.204]}
+  - id: p14
+    frame: inset
+    location: outpost_camp
+    characters: [gage]
+    pose: {gage: 'looking up from his papers, saying nothing, the cold pipe in his teeth'}
+    shot: close-up of the captain's face
+    action: the captain looks up at the lad for a long moment, the cold pipe in his teeth, and doesn't ask
+    props: [gage_pipe]
+    lighting: night, lantern light from above
+    gap: pause
+  - id: p15
+    frame: full
+    location: outpost_camp
+    characters: [gage]
+    pose: {gage: 'looking back down at his reports, taking the pipe out of his mouth'}
+    shot: medium close-up
+    action: the captain looks back down at his reports and takes the pipe out of his mouth
+    props: [outpost_reports, gage_pipe]
+    lighting: night, lantern light
+    text:
+      - {type: speech, speaker: gage, text: "Take the grey. He's fresher than you are."}
+  - id: p16
+    frame: wide
+    location: outpost_camp
+    characters: [wren, rusk_horse]
+    pose: {wren: 'in the half-helm, leading the grey horse by the reins past the sentry post', rusk_horse: 'walking, led'}
+    camera: {at: [26, 9], look_at: [30, 5], lens: normal, height: eye}
+    positions: {wren: [29, 6], rusk_horse: [28, 6.6]}
+    blocking: the lad in the dented helm leads the old grey horse out along the track past the sentry post; a sentry with a spear beside the post glances at them and away
+    shot: wide shot at night
+    action: in the dark, the lad leads the grey horse out of the lines along the track; a sentry by the stone post barely looks up
+    extras: one sellsword sentry with a spear, a dark cloak, standing by the sentry post, bored
+    lighting: night, starlight, a faint glow from the fire far behind
+    text:
+      - {type: narration, text: "I waited till the second watch changed.", at: [0.272, 0.954]}
+  # ── The ride ────────────────────────────────────────────────────────────────
+  - id: p17
+    frame: bleed
+    scene_break: true
+    location: night_road
+    characters: [wren, rusk_horse]
+    pose: {wren: 'riding the grey at a gallop, low over his neck', rusk_horse: 'galloping'}
+    shot: very wide shot of a lone rider on a long straight road
+    action: a lone rider on a grey horse gallops down a long straight road between dark hedges under a huge sky of stars; the road ahead is clear for a mile, every rut visible
+    lighting: night seen with night-sight, all a cold colourless silver, sharp and clear as moonlight though there is no moon, black shadows under the hedges
+    text:
+      - {type: narration, text: "It wasn't dark to me. It hadn't been for years."}
+  - id: p18
+    frame: full
+    location: night_road
+    characters: [wren, rusk_horse]
+    pose: {wren: 'riding hard, leaning forward, eyes fixed ahead under the helm rim', rusk_horse: 'galloping, ears forward'}
+    shot: medium shot from the side, moving
+    action: the lad rides hard on the old grey, eyes fixed ahead, the hedges streaking past behind
+    lighting: night, cold silver night-sight, no colour
+  - id: p19
+    frame: full
+    location: kings_road
+    characters: [halden, halden_horse, halden_knights]
+    pose: {halden: 'riding at the head of the column, far off, a small white figure', halden_horse: 'walking'}
+    shot: very wide shot from far off, as a memory
+    action: far off along a dusty road below burned ridges, a small white figure on a tall bay rides at the head of a column of armoured knights with white pennons, past a row of outposts; nobody looks this way
+    lighting: hazy summer afternoon, a little washed out, like a memory
+    text:
+      - {type: narration, text: "I'd seen him once since the ford, from a long way off."}
+  - id: p20
+    frame: inset
+    location: night_road
+    characters: [wren]
+    pose: {wren: 'riding, face set and pale under the helm rim'}
+    shot: close-up of the lad's face, riding
+    action: the lad's face under the dented helm, set and pale, the wind in the hair at her neck
+    lighting: night, cold silver night-sight
+    text:
+      - {type: narration, text: "Tomorrow he'd look at me."}
+  # ── The lye shed ────────────────────────────────────────────────────────────
+  - id: p21
+    frame: bleed
+    scene_break: true
+    location: crossroads_hospice
+    characters: [wren, rusk_horse]
+    pose: {wren: 'riding the blown grey in at the gate at a walk', rusk_horse: 'lathered, blowing, head low'}
+    camera: {at: [30, 2], look_at: [16, 22], lens: wide, height: high}
+    positions: {wren: [22, 6], rusk_horse: [22, 6]}
+    blocking: the lad on the lathered grey comes in through the gap in the wall at the bottom of the frame; the big grey barn with its thatched roof fills the back, brown tents on the right, the well and the shed on the left
+    shot: high wide establishing shot of the hospice yard
+    action: an hour after dawn, the lad rides the lathered grey horse into the yard of a big old plank barn, brown hospital tents beside it, nobody about yet
+    lighting: early morning, low gold sun from the east, long shadows, mist in the fields
+  - id: p22
+    frame: full
+    location: crossroads_hospice
+    characters: [wren, rusk_horse]
+    pose: {wren: 'hauling a full bucket up out of the well by the rope', rusk_horse: 'standing by the trough, sweat-dark, blowing'}
+    camera: {at: [13, 11], look_at: [8.6, 16], lens: normal, height: eye}
+    positions: {wren: [9.4, 16], rusk_horse: [10.6, 14]}
+    blocking: the lad hauls a dripping bucket up out of the round stone well; the grey stands blowing at the long stone trough on the right
+    shot: medium shot
+    action: the lad hauls a full bucket up out of the well; the grey drinks noisily at the stone trough, his coat dark with sweat
+    props: [water_bucket]
+    lighting: early morning sun
+  - id: p23
+    frame: half
+    location: crossroads_hospice
+    characters: [wren]
+    facing: {wren: back}
+    pose: {wren: 'carrying the full bucket in through the door of the small shed'}
+    camera: {at: [10, 13], look_at: [5.6, 14.6], lens: normal, height: eye}
+    positions: {wren: [6.8, 14.6]}
+    blocking: the lad, seen from behind, carries the slopping bucket in through the plank door of the small grey shed behind the trough
+    shot: medium shot from behind
+    action: the lad carries the bucket into the little plank shed and pulls the door to
+    props: [water_bucket]
+    lighting: early morning sun on the shed's grey planks
+  - id: p24
+    frame: full
+    location: lye_shed
+    characters: [wren]
+    facing: {wren: back}
+    pose: {wren: 'seen from behind, pulling the brown leather jerkin off over her head'}
+    shot: medium shot from behind in a dim shed
+    action: in the dim shed, lit by cracks of daylight between the planks, the lad pulls the loose leather jerkin off over her head, fast
+    props: [water_bucket]
+    lighting: half-dark, thin bright bars of daylight through the plank walls
+    text:
+      - {type: narration, text: "The jerkin. The shirt. The linen."}
+  - id: p25
+    frame: tall
+    location: lye_shed
+    characters: [wren]
+    facing: {wren: back}
+    pose: {wren: 'seen from behind, from the shoulders up, unwinding the linen from round her chest, one hand passing the strip round behind her back'}
+    blocking: 'medium close-up from behind: the girl''s cropped dark head and bare shoulders and shoulder blades, a band of pale linen round her ribs, one hand passing the loose end round behind her back as she unwinds it; the bottom edge of the frame cuts her off just below the shoulder blades'
+    shot: medium close-up from behind, framed from the shoulders up
+    action: seen from behind in the dim shed, the girl unwinds the long linen band from round her ribs, turn by turn, passing it from hand to hand behind her back
+    props: [binding_linen]
+    lighting: half-dark, a bar of daylight across her shoulder
+    style_ref: panels/20-p96.png
+  - id: p26
+    frame: inset
+    location: lye_shed
+    shot: close-up of a plank floor
+    action: a long strip of grimy grey-white linen drops in loose coils onto the plank floor beside a pair of black knee boots
+    props: [binding_linen]
+    lighting: half-dark, a bar of daylight across the floor
+    style_ref: panels/23-p13.png
+  - id: p27
+    frame: inset
+    location: lye_shed
+    characters: [wren]
+    pose: {wren: 'only her hand in frame, pressed flat against the plank wall to hold herself up'}
+    shot: extreme close-up of a hand on rough planks
+    action: a small hand pressed flat and hard against rough grey planks, fingers spread, the knuckles white, dried black blood under the nails, a bar of daylight across it
+    lighting: half-dark, a thin bright bar of daylight
+    gap: pause
+    text:
+      - {type: narration, text: "I breathed like a woman pulled out of a river."}
+  - id: p28
+    frame: inset
+    location: lye_shed
+    characters: [wren]
+    pose: {wren: 'only her hands in frame, scrubbing at her nails over the bucket'}
+    shot: extreme close-up of hands over a bucket
+    action: two wet hands scrub at each other over a wooden bucket with a lump of grey ash-soap and a fistful of sand; the black is still dried into the quicks of the nails
+    props: [water_bucket]
+    lighting: half-dark, daylight on the water
+    text:
+      - {type: narration, text: "The blood under my nails didn't come off."}
+  - id: p29
+    frame: inset
+    location: lye_shed
+    shot: close-up of a plank door
+    action: the plank door of the shed swings open and bright morning light floods in across the floor
+    lighting: a sudden blaze of morning daylight into the dark shed
+    style_ref: panels/23-p13.png
+  - id: p30
+    frame: full
+    location: lye_shed
+    characters: [sister_agnet]
+    pose: {sister_agnet: 'standing in the open doorway with a basket on her hip, looking straight in, very still'}
+    shot: medium-full shot of the doorway, from inside the shed
+    action: a very tall bony old Sister stands in the bright doorway with a basket of dirty bandages on her hip, looking straight into the shed at whoever is there
+    lighting: she is lit from behind by the morning, her face in half-shadow
+  - id: p31
+    frame: inset
+    location: lye_shed
+    shot: close-up of a heap of clothes on a plank floor
+    action: a heap of a lad's clothes on the plank floor, the jerkin, the breeches, the dented half-helm, and coiled on top the long grimy strip of linen like a sleeping snake, a bar of light across it
+    props: [ash_bundle]
+    lighting: daylight from the open door falling across the heap
+    style_ref: panels/23-p13.png
+  - id: p32
+    frame: inset
+    location: lye_shed
+    characters: [sister_agnet]
+    pose: {sister_agnet: 'looking down at the floor, unmoving'}
+    shot: extreme close-up of the old Sister's eyes
+    action: the old Sister's tired, deep-set pale eyes, looking down at the heap on the floor for a long time
+    lighting: half-shadow
+    gap: pause
+  - id: p33
+    frame: full
+    location: lye_shed
+    characters: [sister_agnet]
+    pose: {sister_agnet: 'basket set down at her feet, holding a nail-brush out toward the camera in one big red hand'}
+    shot: medium shot from the point of view of someone inside the shed
+    action: the old Sister has set her basket down; she holds a stiff wooden nail-brush straight out toward the viewer in one big raw red hand, her face giving away nothing
+    props: [nail_brush]
+    lighting: the doorway bright behind her
+    text:
+      - {type: speech, speaker: sister_agnet, text: "Hm."}
+  - id: p34
+    frame: inset
+    location: lye_shed
+    characters: [wren, sister_agnet]
+    pose: {wren: 'only her small wet hand in frame, reaching up to take the brush', sister_agnet: 'only her big red hand in frame, holding out the brush'}
+    shot: extreme close-up of two hands and a nail-brush
+    action: a small wet hand with black under its nails takes a wooden nail-brush from a big raw red one with swollen knuckles
+    props: [nail_brush]
+    lighting: daylight from the door
+  - id: p35
+    frame: half
+    location: lye_shed
+    characters: [sister_agnet]
+    facing: {sister_agnet: back}
+    pose: {sister_agnet: 'walking out with the basket on her hip, pulling the door shut behind her'}
+    shot: medium shot of the doorway
+    action: the old Sister picks up her basket and goes out into the bright yard, drawing the plank door shut behind her
+    lighting: the bright yard narrowing to a crack as the door shuts
+  - id: p36
+    frame: inset
+    location: lye_shed
+    characters: [wren]
+    pose: {wren: 'only her hands in frame, scrubbing her nails hard with the brush'}
+    shot: extreme close-up of hands and a nail-brush
+    action: the stiff nail-brush scrubs hard over small fingernails, the skin red raw, the nails coming clean
+    props: [nail_brush]
+    lighting: half-dark, a bar of daylight
+  # ── The grey ────────────────────────────────────────────────────────────────
+  - id: p37
+    frame: full
+    location: novice_tent
+    characters: [wren]
+    pose: {wren: 'kneeling by a cot, pushing a wooden box back under it, in the grey habit and white coif'}
+    shot: medium shot
+    action: in the empty novices' tent, the girl in the grey habit and white coif kneels and pushes her small iron-bound box back under the head of a cot
+    props: [wren_box, hospice_cot]
+    lighting: morning light through brown canvas
+  - id: p38
+    frame: inset
+    location: crossroads_hospice
+    characters: [rusk_horse]
+    pose: {rusk_horse: 'standing quietly in the horse line, head down in a nosebag'}
+    camera: {at: [8, 18.4], look_at: [7, 22], lens: normal, height: eye}
+    positions: {rusk_horse: [7, 22]}
+    shot: medium shot of a horse in a line
+    action: the old grey stands dozing in the horse line with his head in a nosebag, rubbed down, as if he'd been there all night
+    lighting: morning sun
+  - id: p39
+    frame: tall
+    location: crossroads_ward
+    characters: [wren]
+    pose: {wren: 'standing just inside the ward with her hands folded at her waist, glancing down at herself'}
+    camera: {at: [6, 4], look_at: [6, 2], lens: normal, height: eye}
+    positions: {wren: [6, 2.2]}
+    blocking: the girl in the grey habit stands just inside the doors at the top of the aisle, daylight behind her, hands folded at her waist, glancing down at the way the gown sits on her
+    shot: full-length shot
+    action: the girl stands at the head of the ward in the loose grey habit and white coif, her hands folded; the gown hangs on her as on a young woman, and she glances down at it
+    lighting: morning daylight behind her through the open doors
+    text:
+      - {type: narration, text: "Nothing was holding anything flat now."}
+  - id: p40
+    frame: wide
+    location: crossroads_ward
+    characters: [wren, mother_hild, wounded_men]
+    pose: {wren: 'bending over a cot, unwinding a dressing from a man''s arm', mother_hild: 'walking down the aisle toward her'}
+    camera: {at: [7, 30], look_at: [3, 24], lens: normal, height: eye}
+    positions: {wren: [3.2, 24.8], mother_hild: [6, 20]}
+    blocking: the girl bends over a cot on the left changing a man's dressing; the big abbess comes along the aisle toward her from the right
+    shot: medium-wide shot down the ward
+    action: in the crowded ward the girl changes a wounded man's dressing; the big abbess comes along the row and stops beside her
+    lighting: mid-morning, bars of sunlight through the plank walls, dust in the air
+  - id: p41
+    frame: full
+    location: crossroads_ward
+    characters: [mother_hild, wren]
+    pose: {mother_hild: 'looking the girl up and down, then nodding once', wren: 'straightening from the cot, hands folding'}
+    camera: {at: [2.6, 22.4], look_at: [6, 25], lens: normal, height: eye}
+    positions: {wren: [3.4, 24], mother_hild: [6, 25]}
+    blocking: over the girl's shoulder, the abbess looks her up and down and nods once
+    shot: over-the-shoulder medium shot
+    action: the big abbess looks the girl up and down, from coif to hem, and nods once, smiling her small closed smile
+    lighting: mid-morning, sunlight in bars
+    text:
+      - {type: speech, speaker: mother_hild, text: "Good. He's on the road.", at: [0.266, 0.086], to: [0.627, 0.171]}
+      - {type: speech, speaker: mother_hild, text: "Smile at him.", at: [0.687, 0.381], to: [0.627, 0.171]}
+  # ── Halden ──────────────────────────────────────────────────────────────────
+  - id: p42
+    frame: bleed
+    scene_break: true
+    location: crossroads_hospice
+    characters: [halden, halden_horse, halden_knights, dawn_sisters, novices]
+    pose: {halden: 'riding into the yard at the head of six knights', halden_horse: 'walking, head high'}
+    camera: {at: [31, 21], look_at: [20, 7], lens: wide, height: eye}
+    positions: {halden: [22, 9], dawn_sisters: [26, 19], novices: [16, 18]}
+    blocking: the golden-haired knight on a tall bay rides in through the gap in the wall at the head of six armoured knights under a white banner with a gold sunburst; Sisters, novices and walking wounded crowd the yard to watch
+    shot: wide shot across the yard to the gate
+    action: at noon the golden-haired knight rides into the hospice yard at the head of six knights under the sunburst banner, and the whole hospice turns out to see
+    extras: a few walking wounded with bandaged heads and arms in slings at the edges of the crowd; a squire on foot running behind the knights
+    lighting: noon, bright high sun, short shadows, dust in the air
+  - id: p43
+    frame: full
+    location: crossroads_hospice
+    characters: [halden]
+    pose: {halden: 'stepping down from the saddle, the helm under one arm, handing his reins aside without looking'}
+    shot: medium shot
+    action: the young knight swings down off his tall bay with his helm under his arm and hands the reins to a squire without looking; his fair hair shines in the sun
+    props: [halden_helm]
+    extras: a young squire in a white tabard taking the reins
+    lighting: noon, bright sun
+  - id: p44
+    frame: full
+    location: crossroads_hospice
+    characters: [halden, mother_hild]
+    pose: {halden: 'bowing very low to the abbess, the helm under his arm', mother_hild: 'standing in the barn door, hands folded'}
+    camera: {at: [26, 16], look_at: [22, 20.6], lens: normal, height: eye}
+    positions: {halden: [22, 19], mother_hild: [22, 21.2]}
+    blocking: at the open barn doors the knight, on the left, bows very low to the big abbess, lower than he needs to; the painted sun wheel on the door behind her
+    shot: medium two-shot
+    action: bareheaded in the sun, the young knight bows very low to the abbess at the barn door, smiling
+    props: [halden_helm]
+    lighting: noon, bright sun
+    text:
+      - {type: speech, speaker: halden, text: "Mother. Forgive me, I've brought half the army into your yard."}
+      - {type: speech, speaker: halden, text: "They'll behave.", at: [0.48, 0.456], to: [0.417, 0.352], wrap: 0.186}
+  - id: p45
+    frame: half
+    location: crossroads_hospice
+    characters: [mother_hild]
+    pose: {mother_hild: 'smiling, her eyes perfectly still'}
+    shot: close-up of the abbess
+    action: the abbess smiles graciously; her clear pale eyes do nothing at all
+    lighting: noon sun
+    text:
+      - {type: speech, speaker: mother_hild, text: "Sir Halden. The Dawn's house is honoured.", at: [1.112, 0.525], to: [0.419, 0.256]}
+  - id: p46
+    frame: inset
+    location: crossroads_hospice
+    characters: [dawn_sisters]
+    pose: {dawn_sisters: 'two Sisters glancing at each other'}
+    shot: close-up of two Sisters' faces
+    action: two Sisters in white coifs exchange a quick, surprised look
+    lighting: noon sun
+    text:
+      - {type: narration, text: "He asked to see the wards before anything else."}
+  # ── The wards ───────────────────────────────────────────────────────────────
+  - id: p47
+    frame: wide
+    location: crossroads_ward
+    characters: [halden, mother_hild, novices, wren, wounded_men]
+    pose: {halden: 'walking slowly up the aisle, looking at the men', mother_hild: 'walking beside him', wren: 'following at a distance among the novices, hands folded'}
+    camera: {at: [6, 30], look_at: [6, 6], lens: normal, height: eye}
+    positions: {halden: [6, 11], mother_hild: [7, 10.4], wren: [6, 4.6], novices: [5.4, 4]}
+    blocking: looking back down the ward toward the bright doors, the knight in white walks slowly up the aisle between the cots with the abbess beside him; the novices follow at a distance in a little huddle, the girl among them with her hands folded
+    shot: medium-wide shot down the aisle toward the doors
+    action: the young knight walks the rows of the crowded ward with the abbess beside him, the novices trailing behind
+    lighting: noon, the doors blazing with light behind them, sunlight in bars through the plank walls
+  - id: p48
+    frame: full
+    location: crossroads_ward
+    characters: [halden, wounded_men]
+    pose: {halden: 'bending over a cot, listening to a wounded man, smiling'}
+    shot: medium shot
+    action: the knight bends over a cot to talk to a bandaged soldier, who grins up at him
+    lighting: noon, sunlight in bars
+  - id: p49
+    frame: full
+    location: crossroads_ward
+    characters: [halden, legless_boy]
+    pose: {halden: 'crouching by the cot, looking where the boy shows him, not looking away', legless_boy: 'sitting up, lifting the blanket edge to show where his legs had been'}
+    camera: {at: [5, 12], look_at: [2.4, 9], lens: normal, height: eye}
+    positions: {halden: [4.4, 9.6], legless_boy: [2, 9]}
+    blocking: the knight crouches by the cot of a young soldier who sits up and shows him where his legs had been; the knight looks and doesn't look away
+    shot: medium two-shot
+    action: a freckled boy with no legs shows the knight where they had been; the knight looks steadily, gently
+    lighting: noon, sunlight in bars
+  - id: p50
+    frame: wide
+    location: crossroads_ward
+    characters: [dying_crossbowman]
+    pose: {dying_crossbowman: 'lying very still on his back, eyes open'}
+    camera: {at: [7, 14], look_at: [10, 18], lens: normal, height: eye}
+    positions: {dying_crossbowman: [10, 18]}
+    shot: medium-wide shot of a cot
+    action: halfway down the ward a burned man lies very still on his back in a cot, his eyes open on the roof beams
+    lighting: noon, a bar of sunlight falling just short of the cot
+    gap: pause
+  - id: p51
+    frame: tall
+    location: crossroads_ward
+    characters: [halden, dying_crossbowman]
+    pose: {halden: 'kneeling in the straw beside the cot in his white surcoat', dying_crossbowman: 'lying still, eyes open'}
+    camera: {at: [6.4, 21], look_at: [9.4, 18], lens: normal, height: eye}
+    positions: {halden: [8.8, 18], dying_crossbowman: [10, 18]}
+    blocking: the knight kneels down in the loose straw in the narrow gap beside the dying man's bed, his good white surcoat on the dirty floor
+    shot: full shot
+    action: the young knight kneels down in the straw beside the dying man's cot, his white surcoat spreading on the dirty floor
+    lighting: noon, sunlight in bars
+  - id: p52
+    frame: full
+    location: crossroads_ward
+    characters: [halden, dying_crossbowman]
+    pose: {halden: 'kneeling, holding the dying man''s hand in both of his, head bowed over it, eyes closed, praying', dying_crossbowman: 'lying still, eyes open'}
+    shot: close-up from the side
+    action: the knight holds the dying man's hand in both of his, bows his fair head over it and prays softly
+    lighting: noon, a bar of sunlight across the knight's golden hair
+  - id: p53
+    frame: wide
+    location: crossroads_ward
+    characters: [novices, dawn_sisters, wren]
+    pose: {novices: 'crying, hands over their mouths', dawn_sisters: 'one older woman in grey wiping her eyes', wren: 'standing among them with her hands folded, dry-eyed, very still'}
+    camera: {at: [6, 14], look_at: [6, 8], lens: normal, height: eye}
+    positions: {novices: [5.6, 8.6], dawn_sisters: [7.4, 9], wren: [6, 8.2]}
+    blocking: the knot of novices behind, weeping into their hands; one older woman in a grey veil wiping her eyes; in the middle of them the girl stands with her hands folded, quite still, dry-eyed
+    shot: medium-wide shot of the onlookers
+    action: the whole barn has gone quiet; the novices are crying and one of the older women in grey is; the girl among them stands perfectly still and watches
+    lighting: noon, dusty sunlight
+  - id: p54
+    frame: inset
+    location: crossroads_ward
+    characters: [wren]
+    pose: {wren: 'watching, face quite still'}
+    shot: close-up of the girl's face in the white coif
+    action: the girl's face in the white coif, perfectly still, her grey-green eyes on the kneeling knight
+    lighting: noon, soft light
+  - id: p55
+    frame: inset
+    gap: pause
+    location: ketter_ford
+    shot: wide shot of a company at a river, as a faded memory
+    action: eighty men in black sheepskin with long spears at a river's edge under a black banner with a white ram's head; the image washed out like a memory, edges fading to white
+    lighting: faded, desaturated memory tones with a soft white vignette
+    style_ref: false
+    text:
+      - {type: narration, text: "Eighty men."}
+  - id: p56
+    frame: inset
+    location: ford_camp
+    shot: wide shot of men round a small fire, as a faded memory
+    action: nineteen men in black sheepskin round a small fire, a sword lying across the empty place; the image washed out like a memory
+    lighting: faded, desaturated memory tones with a soft white vignette
+    style_ref: false
+    text:
+      - {type: narration, text: "Nineteen round a fire."}
+  - id: p57
+    frame: inset
+    location: ketter_ford
+    shot: a golden-haired knight on a horse with his chin on his hand, as a faded memory
+    action: a golden-haired knight in white sits his horse on a rise with his chin on his gauntleted hand, watching; the image washed out like a memory
+    lighting: faded, desaturated memory tones with a soft white vignette
+    style_ref: false
+    text:
+      - {type: narration, text: "And one man with his chin on his hand."}
+  - id: p58
+    frame: full
+    location: crossroads_ward
+    characters: [halden]
+    pose: {halden: 'kneeling, eyes closed, praying, his face sincere and moved'}
+    shot: close-up of the knight's face
+    action: the young knight's face as he prays, eyes closed, earnest and moved, a bar of sunlight across it
+    lighting: noon, a bar of sunlight
+    text:
+      - {type: narration, text: "He meant the prayer. That was the thing."}
+  - id: p59
+    frame: inset
+    location: hall_of_dawn
+    shot: a knight kneeling and offering a golden cup, as a faded memory
+    action: a golden-haired knight kneels and offers a golden cup in both hands, smiling warmly; the image washed out like a memory
+    lighting: faded, desaturated memory tones with a soft white vignette
+    style_ref: false
+    text:
+      - {type: narration, text: "I'd known it with a cup in my hand."}
+  - id: p60
+    frame: full
+    location: crossroads_ward
+    characters: [halden, dying_crossbowman]
+    pose: {halden: 'getting up from his knees, laying the dying man''s hand back on his chest very gently', dying_crossbowman: 'lying still, eyes open'}
+    shot: medium shot
+    action: the knight rises from the straw and lays the dying man's hand back on his chest, very gently, then brushes the straw from his knees
+    lighting: noon, sunlight in bars
+  # ── The Sixth ───────────────────────────────────────────────────────────────
+  - id: p61
+    frame: wide
+    location: crossroads_ward
+    characters: [halden, novices, wren]
+    facing: {halden: back}
+    pose: {halden: 'at the far end of the ward, turning round', wren: 'among the novices in the aisle, hands folded'}
+    camera: {at: [6, 20], look_at: [6, 34], lens: normal, height: eye}
+    positions: {halden: [6, 33.4], wren: [6, 26], novices: [5.2, 25.4]}
+    blocking: down the aisle, the knight reaches the blank plank wall at the far end and begins to turn; the novices and the girl stand in the aisle between the camera and him
+    shot: medium-wide shot up the aisle
+    action: at the far end of the ward the knight turns round
+    lighting: noon, dim at the far end, sunlight in bars
+  - id: p62
+    frame: full
+    location: crossroads_ward
+    characters: [halden]
+    pose: {halden: 'standing at the end of the ward, looking straight at someone, a slow pleased smile beginning'}
+    shot: medium close-up
+    action: the knight looks straight at the girl, as a man looks at the best thing on his plate, kept till last
+    lighting: noon, soft light
+    gap: pause
+  - id: p63
+    frame: tall
+    location: crossroads_ward
+    characters: [wren]
+    pose: {wren: 'sinking into a deep, slow curtsy, skirts spread wide with both hands, eyes lowered to the straw'}
+    shot: full-length shot
+    action: the girl in the grey habit sinks into a low, slow curtsy in the straw, her skirts spread wide in both hands, her eyes on the floor
+    lighting: noon, a bar of sunlight across the straw in front of her
+  - id: p64
+    frame: inset
+    location: crossroads_ward
+    characters: [wren]
+    pose: {wren: 'rising from the curtsy, eyes lifting'}
+    shot: close-up
+    action: the girl comes up out of the curtsy; her eyes lift
+    lighting: noon, soft light
+  - id: p65
+    frame: inset
+    location: hall_of_dawn
+    shot: a young knight kneeling to hand a girl a fan, as a faded memory
+    action: a laughing young knight kneels on marble and holds up a small paper fan in both hands to a small girl in grey silk; the image washed out like a memory
+    lighting: faded, desaturated memory tones with a soft white vignette
+    style_ref: false
+    text:
+      - {type: narration, text: "Not the way he'd looked at me in Solmere.", at: [1.007, 1.025]}
+  - id: p66
+    frame: tall
+    location: crossroads_ward
+    characters: [halden, wren]
+    pose: {halden: 'looking her over slowly from her coif to her hem, appraising, pleased', wren: 'standing with her hands folded, seen from behind over her shoulder'}
+    facing: {wren: back}
+    camera: {at: [6, 25.2], look_at: [6, 30], lens: normal, height: eye}
+    positions: {wren: [6, 26], halden: [6, 29]}
+    blocking: over the girl's coifed shoulder, the knight stands close and looks her over, slowly, from the coif down to the hem and back, the way a man looks at the woman he's going to marry
+    shot: over-the-shoulder medium shot
+    action: the knight's gaze travels slowly down the girl and back up, and he likes what he sees
+    lighting: noon, soft light
+  - id: p67
+    frame: inset
+    location: crossroads_ward
+    characters: [wren]
+    pose: {wren: 'face held perfectly still, eyes lowered, a faint flush'}
+    shot: extreme close-up of the girl's face
+    action: the girl's face held exactly where it is, her eyes lowered; a faint flush at her cheek
+    lighting: soft light
+    text:
+      - {type: narration, text: "Nobody had ever looked at me like that."}
+  - id: p68
+    frame: inset
+    location: crossroads_ward
+    characters: [wren]
+    pose: {wren: 'only her hands in frame, folded at her waist, the fingers tightening'}
+    shot: extreme close-up of folded hands
+    action: the girl's hands folded at her waist on the grey wool; the knuckles go white
+    lighting: soft light
+    text:
+      - {type: narration, text: "Something in my stomach turned over, slowly, like a fish."}
+  - id: p69
+    frame: full
+    location: crossroads_ward
+    characters: [halden, wren]
+    pose: {halden: taking her hand and bowing over it, wren: 'giving him her hand, face composed'}
+    camera: {at: [8, 27.6], look_at: [6, 27.4], lens: normal, height: eye}
+    positions: {wren: [6, 26.6], halden: [6, 28.2]}
+    blocking: side view, the girl on the left and the knight on the right; he takes her hand and bows over it
+    shot: medium two-shot from the side
+    action: the knight comes and takes the girl's hand and bows over it
+    lighting: noon, soft light
+    text:
+      - {type: speech, speaker: halden, text: "Lady Wren. I'd hardly have known you.", to: [0.461, 0.149], at: [0.405, 0.028]}
+      - {type: speech, speaker: wren, text: "Sir Halden."}
+  - id: p70
+    frame: full
+    location: crossroads_ward
+    characters: [halden]
+    pose: {halden: 'straightening up, smiling down at her'}
+    shot: medium close-up
+    action: the knight straightens and smiles down at her, a lovely, easy smile
+    lighting: noon, soft light
+    text:
+      - {type: speech, speaker: halden, text: "The Dawn's grey suits you."}
+      - {type: speech, speaker: halden, text: "I'd say you'd grown, but I'm told a gentleman doesn't."}
+  - id: p71
+    frame: inset
+    location: crossroads_ward
+    characters: [novices]
+    pose: {novices: 'sighing, hands clasped, gazing'}
+    shot: close-up of three novices
+    action: three farm-girl novices sigh together, hands clasped under their chins
+    lighting: soft light
+  # ── The yard ────────────────────────────────────────────────────────────────
+  - id: p72
+    frame: bleed
+    scene_break: true
+    location: crossroads_hospice
+    characters: [halden, wren, mother_hild, halden_knights]
+    pose: {halden: 'walking slowly, talking, hands behind his back', wren: 'walking beside him, hands folded', mother_hild: 'walking ten paces behind them'}
+    camera: {at: [30, 6], look_at: [20, 13], lens: wide, height: eye}
+    positions: {halden: [21, 12], wren: [19.8, 12], mother_hild: [24, 9], halden_knights: [12, 20]}
+    blocking: the knight and the girl walk slowly side by side across the sunny yard, the abbess ten paces behind them for propriety; the six knights wait by their horses near the shed
+    shot: wide shot of the yard
+    action: the knight walks with his betrothed across the sunny yard, talking easily, the abbess ten paces behind
+    lighting: early afternoon, bright sun
+    text:
+      - {type: narration, text: "He talked about the war like a good harvest."}
+  - id: p73
+    frame: full
+    location: crossroads_hospice
+    characters: [halden, wren]
+    pose: {halden: 'talking, gesturing east with one hand, eager', wren: 'walking beside him, looking up'}
+    shot: medium two-shot, walking
+    action: the knight gestures east toward the ridges as he talks, eager; the girl walks beside him and looks up
+    lighting: early afternoon sun
+    text:
+      - {type: speech, speaker: halden, text: "The beast that drives them. The thing the soldiers call the Drover.", at: [0.715, 0.368], to: [0.523, 0.17]}
+      - {type: speech, speaker: halden, text: "You'll have heard of it, even here.", to: [0.56, 0.412]}
+      - {type: speech, speaker: wren, text: "Even here, Sir Halden.", to: [0.281, 0.331], wrap: 0.178}
+  - id: p74
+    frame: full
+    location: crossroads_hospice
+    characters: [halden]
+    pose: {halden: 'smiling with relish, eyes bright'}
+    shot: medium close-up
+    action: the knight's handsome face lights up with relish
+    lighting: early afternoon sun
+    text:
+      - {type: speech, speaker: halden, text: "A true dragon. The first the army has faced in this war."}
+      - {type: speech, speaker: halden, text: "It'll be my plan that takes it."}
+  - id: p75
+    frame: inset
+    location: crossroads_hospice
+    characters: [wren]
+    pose: {wren: 'looking up at him, face composed and blank'}
+    shot: close-up
+    action: the girl looks up at him, her face a smooth, polite blank
+    lighting: early afternoon sun
+    text:
+      - {type: narration, text: "He was telling me the way you tell a glass."}
+  - id: p76
+    frame: full
+    location: crossroads_hospice
+    characters: [halden, wren]
+    pose: {halden: looking down at her kindly, wren: looking up at him}
+    camera: {at: [17.6, 13.4], look_at: [21, 12], lens: normal, height: eye}
+    positions: {wren: [19.8, 12], halden: [21, 12]}
+    blocking: over the girl's shoulder, the knight looks down at her kindly
+    shot: over-the-shoulder medium shot
+    action: the knight looks down at the girl kindly, reassuring her
+    lighting: early afternoon sun
+    text:
+      - {type: speech, speaker: halden, text: "You mustn't be frightened. I shan't be in any danger myself.", to: [0.536, 0.129]}
+      - {type: speech, speaker: halden, text: "That's the beauty of it.", to: [0.467, 0.253]}
+  - id: p77
+    frame: full
+    location: crossroads_hospice
+    characters: [halden]
+    pose: {halden: 'explaining, sketching the plan in the air with one hand'}
+    shot: medium shot
+    action: the knight sketches the plan in the air with one gloved hand as he talks
+    lighting: early afternoon sun
+    text:
+      - {type: speech, speaker: halden, text: "The companies go in first, to break up the herd and bring the beast down to the ground.", at: [0.558, 0.702], to: [0.379, 0.373]}
+      - {type: speech, speaker: halden, text: "And when it's spent itself on them, my Radiants and I go in and finish it."}
+  - id: p78
+    frame: half
+    location: crossroads_hospice
+    characters: [halden]
+    pose: {halden: 'smiling, pleased with the thought'}
+    shot: medium close-up
+    action: the knight smiles, pleased with the thought
+    lighting: early afternoon sun
+    text:
+      - {type: speech, speaker: halden, text: "There's a company of sellswords, the Iron Company, Gage's.", at: [1.002, 0.409], to: [0.453, 0.271]}
+      - {type: speech, speaker: halden, text: "Hard men. Just the sort to break a herd."}
+  - id: p79
+    frame: full
+    location: crossroads_hospice
+    characters: [halden, wren]
+    pose: {halden: 'smiling down at her, generous', wren: 'looking up at him, very still'}
+    shot: medium two-shot
+    action: the knight smiles down at the girl as if giving her a present; she looks up at him, very still
+    lighting: early afternoon sun
+    text:
+      - {type: speech, speaker: halden, text: "They're to have the honour of leading it.", at: [0.616, 0.554], to: [0.413, 0.16]}
+  - id: p80
+    frame: inset
+    location: crossroads_hospice
+    characters: [wren]
+    pose: {wren: 'eyes wide and fixed, nothing else moving'}
+    shot: extreme close-up of the girl's eyes
+    action: the girl's grey-green eyes, wide and fixed, under the edge of the white coif
+    lighting: sun
+    gap: pause
+    text:
+      - {type: narration, text: "The honour of leading it."}
+  - id: p81
+    frame: full
+    location: crossroads_hospice
+    characters: [halden]
+    pose: {halden: 'laughing, stopping himself, one hand raised'}
+    shot: medium shot
+    action: the knight laughs and stops himself, one hand half raised, delighted with his secret
+    lighting: early afternoon sun
+    text:
+      - {type: speech, speaker: halden, text: "They'll be glad of it. Men like that live for a chance like this.", at: [0.298, 0.494], to: [0.574, 0.253]}
+      - {type: speech, speaker: halden, text: "And then, when it's done, I'll come for you, and the King has as good as said—"}
+      - {type: speech, speaker: halden, text: "But I mustn't say what the King has said. Not yet."}
+  - id: p82
+    frame: full
+    location: crossroads_hospice
+    characters: [wren]
+    pose: {wren: 'smiling up at him, a perfect polite smile'}
+    shot: medium close-up
+    action: the girl smiles up at the knight, a perfect, polite, lovely smile; nothing behind it moves
+    lighting: early afternoon sun
+    text:
+      - {type: speech, speaker: wren, text: "Thank you, Sir Halden. You're very kind to tell me.", at: [0.271, 0.651], to: [0.398, 0.355]}
+  - id: p83
+    frame: half
+    location: crossroads_hospice
+    characters: [halden]
+    pose: {halden: 'smiling warmly, earnest'}
+    shot: medium close-up
+    action: the knight smiles warmly at her, earnest
+    lighting: early afternoon sun
+    text:
+      - {type: speech, speaker: halden, text: "I wanted you to know, so that you'd pray for us.", at: [1.089, 0.625], to: [0.484, 0.291]}
+  - id: p84
+    frame: inset
+    location: crossroads_hospice
+    characters: [wren]
+    pose: {wren: 'still smiling, eyes steady'}
+    shot: close-up
+    action: the girl, still smiling; her eyes are steady and cold
+    lighting: sun
+    text:
+      - {type: speech, speaker: wren, text: "I'll pray for them.", wrap: 0.277, at: [0.872, 0.668], to: [0.452, 0.415]}
+  # ── The gate ────────────────────────────────────────────────────────────────
+  - id: p85
+    frame: wide
+    location: crossroads_hospice
+    characters: [halden, halden_horse, halden_knights, novices, wren]
+    pose: {halden: 'riding out through the gate, turning in the saddle to lift his hand', wren: 'standing in the yard among the novices'}
+    camera: {at: [18, 17], look_at: [21, 5], lens: wide, height: eye}
+    positions: {halden: [22, 5.4], wren: [19.6, 11], novices: [17, 12]}
+    blocking: the novices line the yard; the knight rides out through the gap in the wall at the head of his six knights and turns in the saddle to lift his hand
+    shot: wide shot toward the gate
+    action: in the middle of the afternoon the knight rides away through the gate with his six knights, lifting his hand from the saddle; the novices crowd to watch him go
+    lighting: mid-afternoon sun, dust in the air
+  - id: p86
+    frame: inset
+    location: crossroads_hospice
+    characters: [wren]
+    pose: {wren: 'lifting one hand'}
+    shot: medium close-up
+    action: the girl lifts one hand in answer
+    lighting: mid-afternoon sun
+  - id: p87
+    frame: full
+    location: crossroads_hospice
+    characters: [mother_hild, wren]
+    pose: {mother_hild: 'standing beside the girl, watching the dust settle', wren: 'standing, hand lowered'}
+    camera: {at: [17, 6], look_at: [19.6, 11], lens: normal, height: eye}
+    positions: {wren: [19.6, 11], mother_hild: [21, 11.4]}
+    blocking: the abbess has come to stand beside the girl; both look away across the yard where the dust is settling
+    shot: medium two-shot
+    action: the big abbess stands beside the girl in the emptying yard as the dust of the riders settles
+    lighting: mid-afternoon sun, settling dust
+    text:
+      - {type: speech, speaker: mother_hild, text: "Well. He's very handsome.", to: [0.336, 0.127]}
+      - {type: speech, speaker: wren, text: "Yes, Mother.", to: [0.654, 0.205], at: [0.734, 0.119]}
+  - id: p88
+    frame: full
+    location: crossroads_hospice
+    characters: [mother_hild]
+    pose: {mother_hild: looking sideways at the girl with her clear grey eyes}
+    shot: medium close-up
+    action: the abbess looks sideways at the girl with her clear pale eyes, kindly and shrewd
+    lighting: mid-afternoon sun
+    text:
+      - {type: speech, speaker: mother_hild, text: "And he'll be a great man. Everybody says so.", at: [0.31, 0.502], to: [0.47, 0.279]}
+      - {type: speech, speaker: mother_hild, text: "I'd not keep the other one waiting too long, child. Whoever he is."}
+      - {type: speech, speaker: mother_hild, text: "That kind of thing doesn't keep, once you're married."}
+  - id: p89
+    frame: inset
+    location: crossroads_hospice
+    characters: [wren]
+    pose: {wren: 'looking at the gate, saying nothing'}
+    shot: close-up
+    action: the girl looks at the empty gate and doesn't answer
+    lighting: mid-afternoon sun
+  - id: p90
+    frame: wide
+    location: crossroads_hospice
+    characters: [wren]
+    pose: {wren: 'standing alone in the middle of the yard'}
+    camera: {at: [22, 2], look_at: [20, 12], lens: wide, height: eye}
+    positions: {wren: [19.6, 11]}
+    blocking: the girl in grey stands alone in the middle of the trodden yard; behind her the big barn; the dust hangs in the sunlight
+    shot: wide shot from the gate
+    action: the girl stands alone in the hospice yard until the dust has gone
+    lighting: mid-afternoon sun, the dust thinning
+  # ── The outposts ────────────────────────────────────────────────────────────
+  - id: p91
+    frame: bleed
+    scene_break: true
+    location: outpost_camp
+    characters: [wren, rusk_horse]
+    pose: {wren: 'riding the grey in along the track in the half-helm', rusk_horse: 'walking, tired'}
+    camera: {at: [36, 2], look_at: [26, 8], lens: wide, height: eye}
+    positions: {wren: [28, 4], rusk_horse: [28, 4]}
+    blocking: the lad in the dented helm rides the grey in along the track past the sentry post; two of the vanguard's white-surcoated riders trot past the other way
+    shot: wide shot along the track at nightfall
+    action: back at the outposts by dark, the lad rides in along the track in the dented helm as two of the vanguard's riders pass the other way
+    extras: two of the King's vanguard riders in white surcoats on tall horses, trotting past along the track
+    lighting: nightfall, the last blue light, the ridges black against it, the fire glowing in the camp
+  - id: p92
+    frame: full
+    location: outpost_camp
+    characters: [gage]
+    pose: {gage: 'sitting in his tent door by the lantern, looking up from his papers'}
+    camera: {at: [14, 9], look_at: [10.4, 10], lens: normal, height: eye}
+    positions: {gage: [10.4, 10]}
+    shot: medium shot of the tent door
+    action: the captain sits in the lantern light of his tent door with his reports and looks up as someone passes; he doesn't ask
+    props: [outpost_reports, barn_lantern, gage_pipe]
+    lighting: night, lantern light
+  - id: p93
+    frame: wide
+    location: outpost_camp
+    characters: [wren, gage]
+    pose: {wren: 'standing still in the dark just outside the lantern light, looking at the tent', gage: 'reading in the lit tent door, small in the distance'}
+    camera: {at: [17, 6], look_at: [10, 10], lens: normal, height: eye}
+    positions: {wren: [14.6, 8.6], gage: [10.4, 10]}
+    blocking: the lad stands in the dark on the right, just outside the circle of lantern light, looking at the captain reading in his lit tent door on the left
+    shot: wide shot
+    action: the lad stands in the dark just outside the light of the captain's lantern and looks in
+    lighting: night, a warm pool of lantern light, the lad in darkness at its edge
+  - id: p94
+    frame: inset
+    location: outpost_camp
+    characters: [wren]
+    pose: {wren: 'face half in shadow, lit on one side by the distant lantern, thinking'}
+    shot: close-up of the lad's face under the helm rim
+    action: the lad's face in the dark, half lit by the lantern, very still
+    lighting: night, faint lantern light on one cheek
+    text:
+      - {type: narration, text: "I could have told him."}
+  - id: p95
+    frame: full
+    location: outpost_camp
+    characters: [gage]
+    pose: {gage: 'putting his pipe down, looking up at someone with a steady, searching look'}
+    shot: close-up of the captain, as something imagined
+    action: the captain puts his pipe down and looks up with a steady, searching look, as he never has; the image a little soft and dim, like a thing imagined
+    props: [gage_pipe]
+    lighting: lantern light, a little soft and dim
+    text:
+      - {type: narration, text: "How do you know?"}
+  - id: p96
+    frame: half
+    location: outpost_camp
+    characters: [wren]
+    facing: {wren: back}
+    pose: {wren: 'turning away from the tent into the dark'}
+    camera: {at: [13.6, 8.4], look_at: [16, 16], lens: normal, height: eye}
+    positions: {wren: [14.6, 10.6]}
+    shot: medium shot from behind
+    action: the lad turns away from the lantern light and walks off into the dark between the tents
+    lighting: night, lantern light behind
+    text:
+      - {type: narration, text: "I didn't go in."}
+  - id: p97
+    frame: wide
+    location: outpost_camp
+    characters: [wren, old_tam]
+    pose: {wren: 'lying on her side in a blanket on the ground, her sword beside her, eyes open', old_tam: 'asleep on his back in his blanket next to her, mouth open, snoring'}
+    camera: {at: [12, 30], look_at: [9, 30], lens: normal, height: high}
+    positions: {wren: [9, 31], old_tam: [9, 28.6]}
+    blocking: at the end of the tent row the lad lies in a blanket on the ground with the sword beside her; the old cook lies asleep next to her, snoring
+    shot: high medium-wide shot
+    action: the lad lies in a blanket at the end of the tent row with her sword beside her, next to the old cook, who snores with his mouth open
+    props: [brenna_sword]
+    lighting: night, starlight, a red glow from the dying fire
+  - id: p98
+    frame: tall
+    location: outpost_camp
+    characters: [wren]
+    pose: {wren: 'lying on her side, eyes wide open in the dark'}
+    shot: close-up of the lad lying awake
+    action: the lad lies on her side in the dark with her eyes open, not sleeping at all
+    lighting: night, starlight, faint red from the embers

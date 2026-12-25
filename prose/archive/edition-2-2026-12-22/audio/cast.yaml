@@ -1,0 +1,572 @@
+# Audio cast for the full-cast audiobook. One entry per voice id used in audio/scripts/*.json.
+# Keep a voice the same in every chapter: recurring lines ("Foxes.", "Frost by morning.", "Come back.")
+# only land if the same voice says them each time. Ages are the character's age on the page.
+#
+# NO PITCH SHIFTING. Never change a voice's pitch or speed in post (asetrate, rubberband, etc.);
+# it wrecks the voice (Bennet, 2026-11-18). Ages and disguises come from the choice of engine voice
+# and from the delivery, never from processing. The only post effect allowed is VHAROTH's reverb.
+#
+# approved: a voice Bennet has signed off from a sample. Its engine voice is locked.
+#
+# Narration: Cassian narrates chapters 1-2 and the first lines of chapter 3; WREN_NARRATOR takes over
+# mid-sentence in chapter 3 ("...and that was the end of that.") and narrates everything after.
+
+voices:
+
+  # --- Narrators ---------------------------------------------------------------------------------
+  CASSIAN:
+    who: Cassian Vale, the Dragonsbane. Narrates ch 1-2 and speaks his own lines there.
+    approved: {engine_voice: Algenib, sample: results/samples/s-0002_CASSIAN_A_algenib.mp3, date: 2026-11-18}
+    age: 33
+    voice: >-
+      Adult man, baritone, a smith's son turned soldier. Tired, dry and plain-spoken, with gravel at
+      the bottom of it. Under-plays everything; the feeling is in what he doesn't say. Gruff
+      tenderness with Rook he tries to hide. Not heroic or booming: a man who has buried forty
+      friends.
+
+  WREN_NARRATOR:
+    who: Wren Ashgrove telling her story from the end of it, at 26-27 (arc 10). Narrates from ch 3 on.
+    approved: {engine_voice: Erinome, sample: results/samples/s-0001_WREN_NARRATOR_B_erinome.mp3, date: 2026-11-18}
+    age: >-
+      27, a YOUNG woman, not middle-aged. The first take (Gacrux) sounded about 50 and was rejected
+      (Bennet, 2026-11-18). Avoid mature or matronly engine voices.
+    voice: >-
+      Young woman of about 27, low in a young voice's range, even and dry; a soldier's mind in a
+      young woman's voice. Youthful timbre with old composure: the age is in the pacing, not the throat. Level and unhurried,
+      wry rather than sweet, never girlish or breathy. Plain short sentences land flat after a big
+      feeling ("I didn't say anything."). Rare direct address to the listener. She should sound like
+      the same person as CASSIAN in a different throat: the same pacing and understatement.
+      Never act the child's age in the narration; the child is a separate voice (WREN_CHILD etc.).
+
+  # --- Wren in scene (dialogue only), by age ------------------------------------------------------
+  WREN_CHILD:
+    who: Wren speaking, ages 5-7 (ch 3-4)
+    approved: {engine_voice: Leda, sample: results/samples/s-0006_WREN_CHILD_A_leda.mp3, date: 2026-11-18}
+    voice: >-
+      Small girl, clear and quiet, oddly composed for her age: she negotiates like a captain. When
+      she puts on a "best high little voice" to play a normal child, exaggerate it.
+  WREN_GIRL:
+    who: Wren speaking, ages 8-12 (ch 5-8)
+    approved: {engine_voice: Aoede, sample: results/samples/s-0005_WREN_GIRL_A_aoede.mp3, date: 2026-11-18}
+    voice: >-
+      Girl, a little older and lower than WREN_CHILD; calm, careful, a still face in her voice.
+      Clipped and practical under pressure.
+  WREN_YOUNG:
+    who: Wren speaking as herself, ages 14-17 (ch 9-29) - at home, at court, with Quill, Rook, Marta
+    approved: {engine_voice: Aoede, sample: results/samples/s-0004_WREN_YOUNG_A_aoede.mp3, date: 2026-11-18}
+    voice: >-
+      Young woman, mid-teens, low for her age and steady; the same composure, more steel. A lady's
+      polish when she's performing it at court; flat and terse when she's working. Gentle with Rook.
+      The same girl as WREN_ASH and WREN_NOVICE (try the same engine voice first).
+  WREN_NOVICE:
+    who: Wren as a novice of the Dawn Sisters (ch 16-27) - on the wards, with Mother Hild, Sister Agnet,
+      Petch, and with Halden at the hospice
+    approved: {engine_voice: Aoede, sample: results/samples/s-0003_WREN_NOVICE_A_aoede.mp3, date: 2026-11-18}
+    voice: >-
+      The same girl as WREN_YOUNG in her novice's grey: a baron's daughter's manners, soft-spoken,
+      demure and proper, every word placed; "Yes, Mother." Underneath it she's counting everything,
+      and when she threatens Hild it's in the same polite voice. Her lady's register, the opposite of
+      Ash. Same engine voice as WREN_YOUNG and WREN_ASH, different delivery only.
+  WREN_ASH:
+    who: Wren disguised as "Ash", the lad who joined the Iron Company at the Millbeck bridge (arc 2)
+    approved: {engine_voice: Aoede, sample: results/ch-20_wren-ash-sample-aoede.mp3, date: 2026-11-18}
+    voice: >-
+      Aoede, with NO pitch shift and no post-processing: the boy comes from the delivery alone. Low in
+      her own range, short words, Southmarch/country vowels, mumbles rather than explains; a
+      sellsword's plainness, nothing of the lady. It should mostly convince, but not perfectly.
+      Match the approved sample. After Dagny tells the company (ch 23) she keeps the Ash voice with them out of
+      habit, a shade less guarded.
+
+  # --- The old life -------------------------------------------------------------------------------
+  ROOK_TEEN:
+    who: Rook at 16 (ch 1-2), Cassian's ward
+    approved: {engine_voice: Zephyr, sample: results/samples/s-0064_ROOK_TEEN_A_zephyr.mp3, date: 2026-11-18}
+    voice: >-
+      Teenage girl, wiry and scowling; sharp, sarcastic, fiercely loyal. Hides crying behind
+      stubbornness. On the Sun Altar: calm and steady, trying to smile with a split lip. "Hey, old
+      man. Don't look away. Okay?" is the most important line in the series: say it plainly, warm,
+      unafraid.
+  HALDEN:
+    who: Ser Halden, Cassian's shield-brother, later Lord Commander of the Dawn Guard
+    approved: {engine_voice: Algieba, sample: results/samples/s-0026_HALDEN_B_algieba.mp3, date: 2026-11-18}
+    age: about 33 (ch 1-2); mid-30s in arc 2
+    voice: >-
+      Adult man, a handsome golden tenor-baritone; easy charm, born for crowds. Warm and brotherly in
+      ch 2, which is what makes the betrayal hurt; reasonable and low when he explains it.
+  HALDEN_YOUNG:
+    who: Sir Halden Brask in the new life, from 18 (ch 8) into his early 20s (arc 2)
+    approved: {engine_voice: Algieba, sample: results/samples/s-0025_HALDEN_YOUNG_B_algieba.mp3, date: 2026-11-18}
+    voice: >-
+      The same actor as HALDEN, younger and lighter: laughing, golden, newly knighted; nothing he has
+      done yet. Later a champion of the realm, the polish setting in.
+  KING_OSRIC:
+    who: King Osric the Third
+    approved: {engine_voice: Rasalgethi, sample: results/samples/s-0033_KING_OSRIC_A_rasalgethi.mp3, date: 2026-11-18}
+    voice: Old man, thin; dry and soft but carries perfectly in a great hall. Watchful.
+  CRANE:
+    who: High Luminant Crane of the Church of the Dawn (old life)
+    approved: {engine_voice: Sadaltager, sample: results/samples/s-0029_CRANE_A_sadaltager.mp3, date: 2026-11-18}
+    voice: >-
+      Older man, a preacher's resonant voice that works a crowd: velvet and soft, then rising and
+      whipping. Pious and dangerous.
+  CRANE_YOUNG:
+    who: The young acolyte at Wren's Kindling (ch 3) and the Church examiner at the Trials (ch 9).
+      He is young Crane; never named on the page.
+    approved: {engine_voice: Sadaltager, sample: results/samples/s-0030_CRANE_YOUNG_A_sadaltager.mp3, date: 2026-11-18}
+    voice: >-
+      Young man, early 20s: the SAME voice as CRANE, younger and lighter, so an attentive listener
+      can hear who he'll become. Kind, gentle, rehearsed; the smile never leaves the voice.
+
+  ROOK_CHILD:
+    who: Rook in the new life, ages 4-7 (ch 11 on)
+    approved: {engine_voice: Leda, sample: results/samples/s-0007_ROOK_CHILD_A_leda.mp3, date: 2026-11-18}
+    voice: >-
+      Small girl, very direct and quiet, watchful; asks plain questions ("Are you taking me?") and
+      states facts like the sky is blue. Not cute. The same stubborn core as ROOK_TEEN, unformed.
+
+  # --- Dragons ------------------------------------------------------------------------------------
+  VHAROTH:
+    who: Vharoth the Unending, ancient elder dragon
+    approved: {engine_voice: Alnilam, sample: results/samples/s-0009_VHAROTH_B_alnilam.mp3, date: 2026-11-18}
+    voice: >-
+      Colossal. Very deep male bass, slow and unhurried, ancient and amused; a thousand years bored
+      and starving for a worthy fight. Speaks through rock and bone more than air. Joy when he roars
+      "Again!"; quiet and satisfied as he dies.
+    effects: [cavernous reverb, but less than the approved sample (Bennet: a little too much reverb), with a shorter tail so the words stay clear; a sub-bass layer under it; NO pitch shift]
+    note: >-
+      Pick the deepest, slowest engine voice for him, not Cassian's. He's large because of the voice
+      and the room, never because of a pitch shift.
+
+  # --- Ashgrove ------------------------------------------------------------------------------------
+  ISOLDE:
+    who: Lady Isolde Ashgrove, Wren's mother
+    approved: {engine_voice: Despina, sample: results/samples/s-0020_ISOLDE_A_despina.mp3, date: 2026-11-18}
+    voice: >-
+      Adult woman, cultured and controlled; very quiet and very steady when she is most afraid. Cool
+      on the surface; the love only shows in what she does. Says little.
+  EDRIC:
+    who: Lord Edric Ashgrove, Wren's father, a baron going under
+    approved: {engine_voice: Enceladus, sample: results/samples/s-0065_EDRIC_B_enceladus.mp3, date: 2026-11-18}
+    voice: >-
+      Adult man, tired, flat and even; talks about people like accounts. Not cruel, worn out. Gives
+      orders in a crisis "one line at a time".
+  MARIBEL_CHILD:
+    who: Maribel Ashgrove, Wren's elder sister, ages 3-9 (ch 3-4)
+    approved: {engine_voice: Laomedeia, sample: results/samples/s-0012_MARIBEL_CHILD_B_laomedeia.mp3, date: 2026-11-18}
+    voice: Little girl; bossy, fierce and loving, prone to grand announcements.
+  MARIBEL_GIRL:
+    who: Maribel Ashgrove, ages 11-15 (ch 5-8)
+    approved: {engine_voice: Autonoe, sample: results/samples/s-0011_MARIBEL_GIRL_A_autonoe.mp3, date: 2026-11-18}
+    voice: >-
+      Girl in her early teens; fierce and protective at night, starting to learn her public face.
+      Older and steadier than MARIBEL_CHILD; younger and brighter than MARIBEL.
+  MARIBEL:
+    who: Maribel Ashgrove, age 17 and older (ch 9 on)
+    approved: {engine_voice: Autonoe, sample: results/samples/s-0010_MARIBEL_A_autonoe.mp3, date: 2026-11-18}
+    voice: >-
+      Girl to young woman; fierce at night, perfect by day. A bright public voice that can go dead
+      when nobody is watching; angry, silent crying. Wry and quick with Wren.
+  RODERIC:
+    who: Cousin Roderic Ashgrove, heir to the entail
+    approved: {engine_voice: Sadachbia, sample: results/samples/s-0069_RODERIC_A_sadachbia.mp3, date: 2026-11-18}
+    voice: Young man (16 in ch 4, older later); pleasant, practised kindness, entitled underneath.
+  NURSE:
+    who: The Ashgrove nursery nurse
+    approved: {engine_voice: Gacrux, sample: results/samples/s-0035_NURSE_B_gacrux.mp3, date: 2026-11-18}
+    voice: Middle-aged country woman, brisk, dismissive, fond.
+  HOLLIN:
+    who: Mistress Agathe Hollin, governess, 60
+    approved: {engine_voice: Gacrux, sample: results/samples/s-0036_HOLLIN_A_gacrux.mp3, date: 2026-11-18}
+    voice: Old woman, upright as a pike; crisp, dry, exasperated, grudgingly impressed.
+  RUSK:
+    who: Master Tobin Rusk, Wren's old sword master, about 60
+    approved: {engine_voice: Umbriel, sample: results/samples/s-0063_RUSK_B_umbriel.mp3, date: 2026-11-18}
+    voice: >-
+      Old man, big and slow, warm deep voice with a crack in it; a belly laugh. Kindly and wry,
+      a knight's manners, a farmer's patience. Never calls her Wren, always "my lady". Says the
+      weather instead of asking ("Frost by morning."). When he sings it's badly, deep and flat.
+
+  # --- Births, the Vales ------------------------------------------------------------------------------
+  MIDWIFE:
+    who: The midwife at Wren's birth
+    approved: {engine_voice: Callirrhoe, sample: results/samples/s-0037_MIDWIFE_B_callirrhoe.mp3, date: 2026-11-18}
+    voice: Middle-aged woman, warm, capable; urgent and low over a still baby.
+  HUNTER:
+    who: The senior drake-hunter from town
+    approved: {engine_voice: Orus, sample: results/samples/s-0038_HUNTER_A_orus.mp3, date: 2026-11-18}
+    voice: Middle-aged working man, aggrieved, counts in silver.
+  HOB:
+    who: Hob, the Ashgrove stable lad (21 in ch 6), drake-burned; Wren's first informant
+    approved: {engine_voice: Zubenelgenubi, sample: results/samples/s-0032_HOB_A_zubenelgenubi.mp3, date: 2026-11-18}
+    voice: Young working man, slow, wary, loyal; country voice.
+  QUILL:
+    who: Quill, the pawnbroker of Wendle
+    approved: {engine_voice: Sadachbia, sample: results/samples/s-0022_QUILL_A_sadachbia.mp3, date: 2026-11-18}
+    voice: >-
+      Middle-aged man, quick and sly, a sharp barking laugh like a fox; calls her "little miss".
+      Cheats her a little every time, fondly. "You've got the face on."
+  HEADWOMAN:
+    who: The headwoman of Lantern Hill, borderfolk
+    approved: {engine_voice: Kore, sample: results/samples/s-0039_HEADWOMAN_B_kore.mp3, date: 2026-11-18}
+    voice: Older woman, accented borderfolk speech, guarded; her face closes like a door.
+  LANTERN_WOMAN:
+    who: The woman at the last house in Lantern Hill
+    approved: {engine_voice: Vindemiatrix, sample: results/samples/s-0040_LANTERN_WOMAN_A_vindemiatrix.mp3, date: 2026-11-18}
+    voice: Adult woman, borderfolk, a polite smile without much in it; quiet sadness.
+  CHARITY_WOMAN:
+    who: A woman from Duke Merrow's charity, loading orphans
+    approved: {engine_voice: Laomedeia, sample: results/samples/s-0041_CHARITY_WOMAN_A_laomedeia.mp3, date: 2026-11-18}
+    voice: Cheerful, brisk, kindly-sounding; unsettling for it.
+  HOLM:
+    who: Sir Holm, a judge at the King's Trials
+    approved: {engine_voice: Charon, sample: results/samples/s-0042_HOLM_B_charon.mp3, date: 2026-11-18}
+    voice: Older knight, dry and fair, curious.
+  HERALD:
+    who: A royal herald
+    approved: {engine_voice: Orus, sample: results/samples/s-0043_HERALD_B_orus.mp3, date: 2026-11-18}
+    voice: Formal, ringing, practised proclamation.
+  MERROW:
+    who: Duke Merrow, 50, silver-haired, runs a "refugee charity" that trades in children
+    approved: {engine_voice: Achird, sample: results/samples/s-0031_MERROW_B_achird.mp3, date: 2026-11-18}
+    voice: >-
+      Older man, soft-spoken, warm and gracious, genuinely kind-sounding; that is the horror.
+      Never let the menace show.
+  FANE:
+    who: Master Fane, the Duke's man (steward of his house and his Refuge)
+    approved: {engine_voice: Iapetus, sample: results/samples/s-0044_FANE_A_iapetus.mp3, date: 2026-11-18}
+    voice: Thin, dry, precise; a clerk's voice that sizes you up.
+  TANNER_ELDER:
+    who: The elder of the two Tanner's Row brothers
+    approved: {engine_voice: Algenib, sample: results/samples/s-0045_TANNER_ELDER_B_algenib.mp3, date: 2026-11-18}
+    voice: Rough town man, mocking.
+  TANNER_YOUNGER:
+    who: The younger Tanner's Row brother
+    approved: {engine_voice: Umbriel, sample: results/samples/s-0070_TANNER_YOUNGER_B_umbriel.mp3, date: 2026-11-18}
+    voice: Rough town man, oily false kindness.
+  NIB:
+    who: Nib, Quill's runner, about 7
+    approved: {engine_voice: Puck, sample: results/samples/s-0047_NIB_A_puck.mp3, date: 2026-11-18}
+    voice: Small street boy, cocky, quick; pretends nothing touches him.
+  MARTA_FENN:
+    who: Widow Marta Fenn, Rook's foster mother at the hill farm
+    approved: {engine_voice: Gacrux, sample: results/samples/s-0027_MARTA_FENN_A_gacrux.mp3, date: 2026-11-18}
+    voice: Broad, practical farm woman, gruff warmth; calls Rook "love".
+  STEWARD:
+    who: The Ashgrove steward
+    approved: {engine_voice: Iapetus, sample: results/samples/s-0048_STEWARD_B_iapetus.mp3, date: 2026-11-18}
+    voice: Older household man, anxious, deferential.
+  NORTH_RIDER:
+    who: A rider fleeing south in the Ashfall
+    approved: {engine_voice: Fenrir, sample: results/samples/s-0049_NORTH_RIDER_A_fenrir.mp3, date: 2026-11-18}
+    voice: Man shouting from horseback, panicked, out of breath.
+  COMPANY_MAN:
+    who: An unnamed Iron Company sellsword at the Millbeck bridge
+    approved: {engine_voice: Algenib, sample: results/samples/s-0050_COMPANY_MAN_A_algenib.mp3, date: 2026-11-18}
+    voice: Man hoarse with smoke, laughing.
+  GAGE:
+    who: Brannoc Gage, captain of the Iron Company
+    approved: {engine_voice: Schedar, sample: results/samples/s-0014_GAGE_A_schedar.mp3, date: 2026-11-18}
+    voice: >-
+      Older soldier, weathered and laconic; pipe in his mouth. Says almost nothing and notices
+      everything. "Lad", always, even once he knows. Dry, a little amused, never unkind.
+  PETCH:
+    who: Petch, the Ashgrove huntsman who leads the levy
+    approved: {engine_voice: Orus, sample: results/samples/s-0068_PETCH_A_orus.mp3, date: 2026-11-18}
+    voice: Older countryman, few words, steady.
+  HILD:
+    who: Mother Hild, abbess of the Dawn Sisters' hospice at Brindle; sells Church stock out the back door
+    approved: {engine_voice: Gacrux, sample: results/samples/s-0023_HILD_A_gacrux.mp3, date: 2026-11-18}
+    voice: >-
+      Big older woman with a soft voice you have to lean in to hear. Kind on the surface; the eyes
+      don't join in. Adds everything up. Amused once she's been caught and has struck a bargain.
+  AGNET:
+    who: Sister Agnet, a tall grey nursing sister
+    approved: {engine_voice: Despina, sample: results/samples/s-0067_AGNET_B_despina.mp3, date: 2026-11-18}
+    voice: Older woman, dry and brusque, sees everything; "Hm." is her whole answer to most things.
+  ODO:
+    who: Brother Odo, the Iron Company's monk
+    approved: {engine_voice: Umbriel, sample: results/samples/s-0019_ODO_A_umbriel.mp3, date: 2026-11-18}
+    voice: Small round man, soft brown voice, apologetic and kind; a blessing in every sentence.
+  RED_LANTERN_MAN:
+    who: Hild's night buyer, a red lantern on his sleeve
+    approved: {engine_voice: Achird, sample: results/samples/s-0052_RED_LANTERN_MAN_A_achird.mp3, date: 2026-11-18}
+    voice: Lean man, easy and amused, a sellsword-trader.
+  BRAM:
+    who: Bram Hessel, one of the Hessel twins
+    approved: {engine_voice: Puck, sample: results/samples/s-0017_BRAM_A_puck.mp3, date: 2026-11-18}
+    voice: Young man, quick and cocky, a joker; the one with all his teeth.
+  CORIN:
+    who: Corin Hessel, the other twin; knocked out his own tooth so they'd match
+    approved: {engine_voice: Achird, sample: results/samples/s-0066_CORIN_B_achird.mp3, date: 2026-11-18}
+    voice: >-
+      Same actor as BRAM (they're twins), with a faint whistle on his s's from the gap in his teeth,
+      so a listener can tell which twin is lying. Inflates every story.
+  TAM:
+    who: Old Tam, the Iron Company's cook
+    approved: {engine_voice: Rasalgethi, sample: results/samples/s-0015_TAM_B_rasalgethi.mp3, date: 2026-11-18}
+    voice: Old man, grumbling and garrulous, sucks his teeth; sings off-key; says enough for everyone.
+  DAGNY:
+    who: Dagny, the Iron Company's axe-woman
+    approved: {engine_voice: Kore, sample: results/samples/s-0016_DAGNY_B_kore.mp3, date: 2026-11-18}
+    voice: Big woman with a big voice, a head and a half taller than anyone; laughs loud, teases hard.
+  GRAIN_MERCHANT:
+    who: A grain merchant selling to the Crown's quartermaster
+    approved: {engine_voice: Charon, sample: results/samples/s-0053_GRAIN_MERCHANT_B_charon.mp3, date: 2026-11-18}
+    voice: Oily, ingratiating, pleased with his price.
+  BRENNA:
+    who: Brenna Vale, Cassian's younger sister, the smith at Tollard (19 in ch 20)
+    approved: {engine_voice: Callirrhoe, sample: results/samples/s-0028_BRENNA_B_callirrhoe.mp3, date: 2026-11-18}
+    voice: >-
+      Young working woman, strong and brisk; a short laugh through the nose that Cassian would know.
+      Businesslike, proud of her work, private about her heart.
+  VALE_SMITH:
+    who: Cassian's father, the old smith, chest gone bad
+    approved: {engine_voice: Algenib, sample: results/samples/s-0054_VALE_SMITH_A_algenib.mp3, date: 2026-11-18}
+    voice: Old working man, gruff and wheezy, short sentences; sharp when something strikes a chord.
+  SIM_DUCKETT:
+    who: Sim Duckett, an Iron Company man (Ash borrowed his spare sword)
+    approved: {engine_voice: Umbriel, sample: results/samples/s-0055_SIM_DUCKETT_A_umbriel.mp3, date: 2026-11-18}
+    voice: Big slow man, country voice; feverish and rambling in ch 20, then shrewd.
+  QUARRY_FARMER:
+    who: The hill farmer whose boy the quarry drakes took (ch 21)
+    approved: {engine_voice: Enceladus, sample: results/samples/s-0056_QUARRY_FARMER_B_enceladus.mp3, date: 2026-11-18}
+    voice: Long, grey, hollow-cheeked man; sleepless, flat with grief.
+  HODGE:
+    who: Hodge, an Iron Company man who can't boil water
+    approved: {engine_voice: Enceladus, sample: results/samples/s-0057_HODGE_A_enceladus.mp3, date: 2026-11-18}
+    voice: Sleepy, slow, good-natured.
+  OUTRIDER:
+    who: An army outrider bringing word of the Drover
+    approved: {engine_voice: Fenrir, sample: results/samples/s-0058_OUTRIDER_A_fenrir.mp3, date: 2026-11-18}
+    voice: Young man, out of breath and frightened, trying to report properly.
+  CHURCH_MAN:
+    who: A Church man at the Drover's body (ch 27)
+    approved: {engine_voice: Iapetus, sample: results/samples/s-0059_CHURCH_MAN_B_iapetus.mp3, date: 2026-11-18}
+    voice: Deferential cleric, quick to explain.
+  NOVICE:
+    who: A young novice of the Dawn Sisters
+    approved: {engine_voice: Laomedeia, sample: results/samples/s-0060_NOVICE_A_laomedeia.mp3, date: 2026-11-18}
+    voice: Girl in her teens, breathless, starry-eyed.
+  MAGS:
+    who: Old Mags from the Ashgrove laundry, who kissed Rusk once
+    approved: {engine_voice: Gacrux, sample: results/samples/s-0061_MAGS_A_gacrux.mp3, date: 2026-11-18}
+    voice: Old countrywoman, sniffing, defensive, soft underneath.
+  VALE_MOTHER:
+    who: Cassian's mother, the smith's wife at Ember Cross
+    approved: {engine_voice: Sulafat, sample: results/samples/s-0062_VALE_MOTHER_B_sulafat.mp3, date: 2026-11-18}
+    voice: Adult working woman, warm, a lopsided smile you can hear; calls everyone "love".
+
+  # --- Arc 3 (ch 30-42), added 2026-11-23; not yet sampled ----------------------------------------
+  LEM:
+    who: Lem the carter of the Dawn Sisters' hospice at Brindle (arc 2-3); Mother Hild's messenger
+    approved: {engine_voice: Sadaltager, sample: results/samples/s-0071_LEM_B_sadaltager.mp3, date: 2026-11-23}
+    age: 60s
+    voice: >-
+      Old thin countryman, sour and dry, whistles through his teeth. Says as little as he can
+      ("I carry them. I don't read them."), but what he does say is kind underneath.
+  NED_COSTER:
+    who: Ned Coster, an Ashgrove levy man, 20, pulled out from under a drake at the ford (ch 31)
+    approved: {engine_voice: Umbriel, sample: results/samples/s-0072_NED_COSTER_B_umbriel.mp3, date: 2026-11-23}
+    age: 20
+    voice: Big plain fair-haired farm lad; shy, goes red, honest and halting.
+  VOSS:
+    who: Baron Aldric Voss of the Ironhills, mine-lord and Edric's creditor (ch 32, 37)
+    approved: {engine_voice: Algieba, sample: results/samples/s-0073_VOSS_A_algieba.mp3, date: 2026-11-23}
+    age: about 50
+    voice: >-
+      Tall, spare, clever gentleman; light, dry, perfectly pleasant, a magistrate's courtesy. Never
+      raises his voice. The menace is in how reasonable and kind he sounds, even over a child on a
+      cot. Not a growling villain.
+  CLEMENT:
+    who: Brother Clement, a notary of the Church's Court of Debts at Solmere (ch 32, 37)
+    approved: {engine_voice: Iapetus, sample: results/samples/s-0074_CLEMENT_A_iapetus.mp3, date: 2026-11-23}
+    age: about 30
+    voice: >-
+      Young thin priest, careful and precise, gently regretful; a mild bright clerk's voice. In
+      ch 37 it cracks with fear and conscience.
+  THOLE:
+    who: Master Thole, Baron Voss's steward, the buyer from the barn at Sallow Cross (ch 32, 41)
+    approved: {engine_voice: Orus, sample: results/samples/s-0075_THOLE_B_orus.mp3, date: 2026-11-23}
+    age: 40s
+    voice: Thin, hard man of business; in ch 41 thick with grief and outrage for his dead lord.
+  REYNE:
+    who: Tomas Reyne, a Wendle miller's son and grain trader, Maribel's suitor (ch 33-34)
+    approved: {engine_voice: Schedar, sample: results/samples/s-0076_REYNE_A_schedar.mp3, date: 2026-11-23}
+    age: 26
+    voice: >-
+      Grave, plain, honest young man; practical and exact about grain, awkward with ladies, a
+      small dry smile. Goes red when Maribel offers him tea.
+  CLERK:
+    who: The Church clerk sent to find Rook at Cobb's Ford (ch 35, 41)
+    approved: {engine_voice: Achird, sample: results/samples/s-0077_CLERK_A_achird.mp3, date: 2026-11-23}
+    age: about 35
+    voice: >-
+      Agreeable, ordinary, pleasant man with a walking stick; mild and patient, as to an obstinate
+      servant. The pleasantness is a tool.
+  MINE_GUARD:
+    who: A guard in grey on the stool at the test-room door (ch 37)
+    approved: {engine_voice: Algenib, sample: results/samples/s-0078_MINE_GUARD_A_algenib.mp3, date: 2026-11-23}
+    voice: Rough man, startled, two words.
+  GARROW:
+    who: Garrow, the stout man in the leather apron who holds the children down (ch 37)
+    approved: {engine_voice: Enceladus, sample: results/samples/s-0079_GARROW_A_enceladus.mp3, date: 2026-11-23}
+    voice: Stout, frightened, grovelling; a thin voice from a big man.
+  LINNET:
+    who: Linnet, child number 19 from Voss's test-room, about 8; pale-eyed (ch 37-39)
+    approved: {engine_voice: Achernar, sample: results/samples/s-0080_LINNET_A_achernar.mp3, date: 2026-11-23}
+    age: 8
+    voice: >-
+      Small girl, grey and flat, almost no feeling left in her voice; careful with words, as if
+      each one were new. Must sound distinct from ROOK_CHILD.
+  LISLE:
+    who: Corvin Lisle, the Church's Examiner from the Luminant's office (ch 38-39)
+    approved: {engine_voice: Schedar, sample: results/samples/s-0081_LISLE_A_schedar.mp3, date: 2026-11-23}
+    age: 40s
+    voice: >-
+      Lean, tired magistrate; clear, dry, level, formal. Reads a writ without colour. Not unkind,
+      and once or twice a reluctant respect shows through.
+  SERVANT:
+    who: An Ashgrove servant in the hall gallery (ch 39)
+    approved: {engine_voice: Achernar, sample: results/samples/s-0082_SERVANT_A_achernar.mp3, date: 2026-11-23}
+    voice: A frightened woman's whisper.
+  DAVY:
+    who: Davy Fenn, Marta's son, 15 (ch 41)
+    approved: {engine_voice: Puck, sample: results/samples/s-0083_DAVY_A_puck.mp3, date: 2026-11-23}
+    age: 15
+    voice: Gangly teenage boy, terrified, voice cracking; awkward kindness.
+  JORY:
+    who: Jory Ludd, an Iron Company sentry who joins the Ninth (ch 42)
+    approved: {engine_voice: Zubenelgenubi, sample: results/samples/s-0084_JORY_A_zubenelgenubi.mp3, date: 2026-11-23}
+    voice: Ordinary young sellsword; a sentry's challenge, then gaping, then shouting for the captain.
+
+  # --- Arc 3 rebuild (ch 34-44), added 2026-11-25; not yet sampled ---------------------------------
+  # engine_voice here is a proposal, not an approved voice. Cast through audio/tools/casting.py first.
+  CREWE:
+    who: Ser Matthias Crewe, Radiant captain of the Dawn's Lances; Halden's former vanguard captain (ch 41-42)
+    approved: {engine_voice: Umbriel, sample: none, date: 2026-11-26}
+    proposed: {engine_voice: Pulcherrima}
+    age: mid 30s
+    voice: >-
+      Easy, friendly, pleasant man with a soldier's calm; courteous to the point of kindness, never
+      raises his voice. The pleasantness is a tool: he never believes a word of it. Halden's captain.
+  RATHE:
+    who: Physician Rathe, the Church's physician at Harrow's End (ch 36-38)
+    approved: {engine_voice: Achird, sample: none, date: 2026-11-26}
+    proposed: {engine_voice: Charon}
+    age: about 50
+    voice: >-
+      Stout, pink, cheerful, kindly; a voice like a man who sells a very good cheese. Soft and
+      reassuring over a needle. At the end he screams like a hare.
+  AUBREY:
+    who: Sister Aubrey, the Dawn Sisters' physician with the Lances' column (ch 41-42)
+    approved: {engine_voice: Vindemiatrix, sample: none, date: 2026-11-26}
+    proposed: {engine_voice: Vindemiatrix}
+    age: about 40
+    voice: Plain, square-faced woman; low and apologetic; "It's only milk." Ashamed and doing the job.
+  DOBB:
+    who: Dobb, the Ashgrove toll-keeper at the Millbeck cross depot (ch 42)
+    approved: {engine_voice: Orus, sample: none, date: 2026-11-26}
+    proposed: {engine_voice: Orus}
+    voice: Older countryman, flat and careful; says one thing and means another.
+  SERGEANT:
+    who: The Church's grey-coat sergeant who escorts Wren to Harrow's End (ch 36-38)
+    approved: {engine_voice: Alnilam, sample: none, date: 2026-11-26}
+    proposed: {engine_voice: Algenib}
+    voice: Man of forty with a face like a closed door; two or three words, no feeling.
+
+
+  # --- Arc 4 (ch 45-58). Picked by Claude at Bennet's request, no samples (2026-12-21). -----------
+  MERRICK:
+    who: Merrick, thin sergeant of the Ninth, about 45; speaks in numbers (arc 4 on)
+    approved: {engine_voice: Alnilam, sample: none, date: 2026-12-21}
+    age: about 45
+    voice: Flat, dry, unhurried man; says a number and stops. No warmth on the surface, no jokes.
+  ABEL:
+    who: Abel Allard, 22, elder brother, earnest hill farmer turned sellsword (arc 4 on)
+    approved: {engine_voice: Schedar, sample: none, date: 2026-12-21}
+    age: 22
+    voice: Steady young countryman; earnest, answers for both brothers; a farmer's plainness.
+  RAFE:
+    who: Rafe Allard, 19, the younger brother, never going home (arc 4 on)
+    approved: {engine_voice: Sadachbia, sample: none, date: 2026-12-21}
+    age: 19
+    voice: Quicker and lighter than Abel; eager, a little restless.
+  PIM:
+    who: Pim, about 18, big, one-eyed, stammers since Scarrow; easy only with Rook (arc 4 on)
+    approved: {engine_voice: Enceladus, sample: none, date: 2026-12-21}
+    age: about 18
+    voice: Soft, breathy big young man; halting with adults, gentle and fluent with the child.
+  MOTHER_ALLARD:
+    who: Mistress Allard, the brothers' widowed mother at Low Skerry (ch 45)
+    approved: {engine_voice: Sulafat, sample: none, date: 2026-12-21}
+    age: about 50
+    voice: Warm, dry hill-farm woman; hard sayings said kindly.
+  WICK:
+    who: Wick, about 9, Quill's runner lent to Prowse; from Merrow's barn (ch 46-58)
+    approved: {engine_voice: Achernar, sample: none, date: 2026-12-21}
+    age: 9
+    voice: Small boy, quick and grave; says little, looks away; a child's voice, never cute.
+  PROWSE:
+    who: Prowse, the Varn chandler on Gutter Lane (ch 46-58)
+    approved: {engine_voice: Iapetus, sample: none, date: 2026-12-21}
+    age: about 55
+    voice: Careful shopkeeper; quiet, exact, keeps his own counsel.
+  SALLIS:
+    who: Sallis, harbourmaster of Varn; short, wide, angry (ch 46-58)
+    approved: {engine_voice: Orus, sample: none, date: 2026-12-21}
+    age: about 50
+    voice: Blunt, put-upon official; short sentences, says them to the sky.
+  REEVE:
+    who: The salt-works reeve north of Varn (ch 47)
+    approved: {engine_voice: Algenib, sample: none, date: 2026-12-21}
+    voice: Worn, ashamed working man.
+  PRISONER:
+    who: The starving island boy taken in the raid, about 15 (ch 47-48)
+    approved: {engine_voice: Fenrir, sample: none, date: 2026-12-21}
+    age: about 15
+    voice: Hoarse young islander, few words, in our tongue with the island order.
+  RAGNHILD:
+    who: Ragnhild Salt-Eye, thane of the Saltreach, about 50 (ch 48-57)
+    approved: {engine_voice: Pulcherrima, sample: none, date: 2026-12-21}
+    age: about 50
+    voice: Forward, weathered woman used to being obeyed; dry humour; never raises her voice to be heard.
+  ORM:
+    who: Orm, Ragnhild's old steersman (ch 48-53)
+    approved: {engine_voice: Rasalgethi, sample: none, date: 2026-12-21}
+    age: about 65
+    voice: Old islander, very few words, low.
+  ESKIL:
+    who: Eskil Ormsson, 23, Orm's son; joins the Ninth as pledge (ch 48 on)
+    approved: {engine_voice: Charon, sample: none, date: 2026-12-21}
+    age: 23
+    voice: Slow, low, even; our words in the island order; long pauses before the next word.
+  ISLANDER:
+    who: Any other islander man (ch 48-57)
+    approved: {engine_voice: Algenib, sample: none, date: 2026-12-21}
+    voice: Weathered island man.
+  ISLAND_WOMAN:
+    who: The old woman on Skerholm's harbour wall and other island women (ch 57)
+    approved: {engine_voice: Gacrux, sample: none, date: 2026-12-21}
+    voice: Old island woman, plain and tired.
+  ANSELM:
+    who: Prior Anselm of the headland house, about 60, kind-sounding (ch 50)
+    approved: {engine_voice: Sadaltager, sample: none, date: 2026-12-21}
+    age: about 60
+    voice: Mild, gentle, patient priest; speaks to the creature as to a child with a splinter. Never sinister in tone.
+  OLD_BROTHER:
+    who: The old grey brother buying vials at Prowse's (ch 49)
+    approved: {engine_voice: Rasalgethi, sample: none, date: 2026-12-21}
+    voice: Fussy, gentle old monk.
+  GREY_BROTHER:
+    who: Any younger grey-habited brother (ch 49-50)
+    approved: {engine_voice: Umbriel, sample: none, date: 2026-12-21}
+    voice: Ordinary young monk.
+  QUAY_BOY:
+    who: The Varn quay boy who brings word of Crewe (ch 58)
+    approved: {engine_voice: Laomedeia, sample: none, date: 2026-12-21}
+    age: about 11
+    voice: Breathless street boy.
+  TEAGUE:
+    who: Teague, Prowse's old boatman (ch 50)
+    approved: {engine_voice: Rasalgethi, sample: none, date: 2026-12-21}
+    voice: Old man, two words at most.

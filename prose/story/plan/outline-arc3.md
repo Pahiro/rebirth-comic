@@ -1,5 +1,18 @@
 # Arc 3 outline: The Examination (v0.3, 15 chapters; scene lists signed off 2026-11-25; prose drafted)
 
+> **Partly superseded.** `rewrite-framework.md` (2026-12-22) lists which chapters of this arc are rewritten or revised. Chapters it
+> doesn't name stay as they are, and the "Edition 2" entries below (old numbers) still describe them.
+
+## Edition 3: Arc 3 (new 31-43)
+
+What changes is in `rewrite-framework.md`; that file is the only place the list is kept. Scene lists are added
+here, one chapter at a time, for Bennet's sign-off.
+<!--SCENES-->
+
+---
+
+# Edition 2 (old numbers, kept for reference)
+
 Chapters 30-44, the end of Season 1. Wren is 17 at the start and 18 at the end; Rook goes from 6 to 7.
 About a year, from the spring Rook breathes (ch 29) to the next winter. Narration stays first person,
 past tense: Wren. By now the "I" is Wren's, and the arc is about her losing the last thing she still
@@ -45,13 +58,13 @@ prose differs from the scene lists in this file, **the prose is the authority**;
   Rook went to Nib at the old bridge ("You're late"), and is shown the power: the candle bends, the frost melts, Wren's eyes go gold. "I'm frightened of you. And I'm not." Maribel
   will carry the sword to Hob. The blue gown is on the chair at dawn; twenty horses are on the road.
 - **Ch 41.** Lisle, twenty Lances, **Ser Matthias Crewe** (Halden's former captain at Ketter's Ford; scar on the jaw). Lisle reads Halden's letter of mercy. Edric strikes her
-  name and asks, in return, that the House be released, the depot stay the Crown's, and the Church make no inquiry into any person who ever showed her kindness. Maribel nearly says it and
+  name and asks, in return, that the Church make no inquiry into any person she ever showed a kindness (the release and depot clauses were cut in the 2026-12-17 dialogue pass). Maribel nearly says it and
   stops herself. Wren's eyes flare; Lisle: "That will be in my report." Sister Aubrey doses her in the yard with the Lances holding her head; she fakes being out. Petch's fourteen, fists to their
   breasts. Hob mouths "Ten." Isolde at the curtain.
 - **Ch 42.** Cassian had once ridden *escort* for the Church (not been prisoner). Night 1 at the Millbeck depot (Dobb, the toll-keeper: "the best of what we have"). Night 2 at the old charcoal pits in the Greywood
-  (Crewe knows the wood). She picks the cart lock with Mags's hairpin. The pull: dozens of ash-drakes, wyverns, a mire-serpent, a slag-back and a one-eyed old leader, packs that never mix. Crewe's light cuts them
+  (Crewe knows the wood). She picks the locks of all her irons with Mags's hairpin. The pull: dozens of ash-drakes, wyverns, a mire-serpent, a slag-back and a one-eyed old leader, packs that never mix. Crewe's light cuts them
   down, but the old drake overturns the cart. **Six Lances and Sister Aubrey die;** Wren hears Aubrey and does not turn. Crewe finds the hairpin.
-- **Ch 43.** The milk wears off on day 3; she breaks the cuff on a milestone; she refuses to be Ash again. The notice: ten gold, alive, a mole on the right cheek. Quill: "You didn't lie to yourself beforehand... It only gets to be the shape you are."
+- **Ch 43.** The milk wears off on day 3; she refuses to be Ash again. The notice: ten gold, alive, a mole on the right cheek. Quill: "You didn't lie to yourself beforehand... It only gets to be the shape you are."
   Hild's carts left under the Sisters' own fever law nine days before Wren reaches Wendle; whether any child is saved is not yet known (the count comes later, e.g. in Maribel's oats notes). Rook: "You're late... I thought about it." Maribel's note: "Oats eleven and a half."
 - **Ch 44.** Quill's coal barge. The Iron Company's sentry (Jory Ludd) reads the notice on the tree; Gage: "Is this you?" Linnet: "Who had it first?" Wren asks Gage for three things, speaks terms
   (never sent in first; no paper; even shares; nobody left behind), and Dagny, who lost a brother at Ketter's, steps forward. Eight walk out with Odo's pot. "We're all ninth." "Wherever you are."
@@ -126,7 +139,7 @@ shop in Wendle, then asks Gage for people, and the Ninth begins.
 - **The assay house** under which the test-room and the "infirmary" sit; the manor is the lodging.
 - **Lance ranks**: rank and file Tempered; a few Radiant officers; Lisle is not a fighter.
 - **The surviving child**: Linnet (no. 19). Nib carries her out through the drain. The rest are left to others.
-- **The offscreen rescue of the children.** Nib carries word to Quill. Clement takes his book to Hild at Brindle.
+- **The offscreen rescue of the children.** Nib carries word to Quill. Clement takes his book to Solmere, and the Church keeps both (2026-12-20).
   Hild, who signed the Order and cannot forgive it, declares a fever ward at Harrow's End under the Sisters' own law
   (citing the fever Rathe recorded) and runs carts out before the Church seals the mine. The outcome is told in a later arc (a fortnight on); the
   others had been moved on. Told in a few lines by Quill in ch 43. Hild is *not* in the escape.
@@ -389,7 +402,7 @@ record a gathering "unheard of outside the Drover" and that dawnmilk "did not ho
 Days 66-69. She walks back toward Wendle, the last place the Church will look, and reaches Quill's shop at night. Hob is there with the sword. The
 ribbon on the hilt is her mother's: "Maribel, you ridiculous..." Nib is there, back from sending word to Maribel ("the grain is in"). Quill, sharp, takes her in, and the
 four of them plan. Rook is at his second house; Wren goes to her at dawn, and Rook says only "You came late." Quill brings the news: a Church notice with
-her description (the mole on her right cheek) and a bounty, the Champion's public mercy and private fear, and the children: Nib's word reached Quill; Clement's book reached Hild
+her description (the mole on her right cheek) and a bounty, the Champion's public mercy and private fear, and the children: Nib's word reached Quill; Clement's book went to Solmere with him, and neither comes back (2026-12-20)
 at Brindle; Hild sent carts to Harrow's End under the Sisters' own fever law; they left nine days before Wren reaches Wendle and nobody yet knows how many children they will reach. Quill's counsel: she must leave the Eastmarch
 by spring; she needs money, a route and people. Wren says "I can't go back to Ash." Hob and Nib decide to come.
 
@@ -449,7 +462,7 @@ Lem's token (ch 24); Maribel's cold feet (ch 3); the sword and the ribbon (ch 3)
 Hild's "I can only sign" (ch 30, 34); the Rake's odd seam (ch 33); the register order (ch 35).
 
 **Lays:** Voss's debt and the depot (arc 9); the ribbon (arc 10); the unguarded road and Edric's hand (arc 10); Voss's crimes, the black trials and blackmilk (arc 9);
-Clement's book (arc 9); Hild's fever ward (arc 9 witness); Ser Matthias Crewe (the hunter); Lisle's notes ("dawnmilk did not hold", a gathering "unheard of") (arc 4, 9);
+Clement's letter, kept by Edric; Clement himself, shut away by the Church (arc 4 hint, arc 6 rescue, arc 9 witness); Hild's fever ward (arc 9 witness); Ser Matthias Crewe (the hunter); Lisle's notes ("dawnmilk did not hold", a gathering "unheard of") (arc 4, 9);
 Linnet, a scout for the Ninth; the children Hild's carts reach, as witnesses; Halden's performed mercy and private fear (arc 5, 9).
 
 ## Questions for Bennet
@@ -462,7 +475,7 @@ Defaults taken by Claude (Bennet to change):
 1. **Arc title.** "The Examination" replaces "The Marriage Market" (there is no marriage plot).
 2. **Length.** Fifteen chapters (30-44); old ch 36-42 become ch 36-44.
 3. **Crewe's name** and rank (Ser Matthias Crewe, Radiant).
-4. **The children.** Hild's fever-ward carts leave offscreen; the result (some saved, some moved by the Cross Keys wagon) is told in a later arc.
+4. **The children.** Hild's fever-ward carts leave offscreen; they reach all of the children, told in ch 45 (2026-12-20).
 5. **Six Lances die** in the gathering.
 6. **Hild signs the Order** and is not in the escape.
 7. **Ch 35's line** "When I've killed a baron" is cut.

@@ -1,0 +1,888 @@
+# Part 40: Cold Feet (prose/chapters/ch-40.md). Ashgrove, days 60-65: five days of waiting, the last night, the dawn.
+# She does what she's told: Mags sews the palm; the morning room; the library door shut, Petch in and out; the one
+# glimpse of every ledger open and a sheet ruled in two columns, the second empty. The third day, the stable: "Where?"
+# "Quill's." "After they've taken me. You'll not follow them ... They'll send enough men ... You'd be killed in an
+# afternoon"; "Ten days ... you take Rook, and go"; "she'll need somebody that isn't me"; his one slow nod. The fourth
+# night: Isolde with candle and brush, the strokes through tufts as if the hair were still long; the black ribbon in her
+# pocket (from part 15) seen and tucked away; "It is not the same as being afraid for you"; her eyes go once to the
+# second beam; "Maribel isn't back ... She learned it from me." Past midnight: Maribel slides in, icy feet, shuddering.
+# Her story (drawn as new art, never on the page before): Marta at the gate with a poker, "Take her"; Rook with the
+# heron, "Is it soon?"; the Church clerk at the chapel, the inn, the bridge, writing; a rider, and he goes; the hill road
+# in Maribel's cloak; Nib under the old bridge in a man's cap with Linnet on the cob; Rook hands him the heron to hold
+# while she climbs; "You're late." "It isn't soon. I lied to her." The speeches she had ready; the thing that's worse:
+# "I've known since you were four" (the first night, 03 faded); "I was afraid of what I'd have to do if I knew." Wren
+# shows her: a grain of it in her raised hand, the candle stands up and bends toward her palm, the frost on the glass
+# runs, her eyes gold with no pupil. "You're warm ... It was never a fever." "The stone can't hear it." "I was right."
+# "Did you do it with that?" "No. With a knife." "Oh, you idiot." "I can carry anything ... What I can't carry is not
+# knowing what it is." "I'm frightened of you. And I'm not." "Are you cold?" "Yes." Later: the two columns; the code
+# (the price of oats in Wendle, and whether it rains); Reyne; "you are going to come home." Isolde's cold hands every
+# morning on the braid. "I'm so tired of being the one who knows." "Where's your sword?" "Behind the second beam." "I'm
+# glad you're warm." The grey morning: the blue gown from fourteen on the chair, too short in the arm; she touches the
+# room's things like the faces of the dead; at the window, the lime stumps, the new gateposts, the white road, and far
+# off the sound of a great many horses walking, and no voice at all.
+# Mana: the candle bending to her palm (p77) and her eyes going gold with no pupil (mana-visuals.md: ember, the tell);
+# a warmth on her face, the frost on the pane running.
+# Memory panels made locally with memory_panel.py (not sent to Instinct): p35 from 03-p45 (the first night in the
+# nursery, "You had a bad dream"), p60 from 04-p17 (the braid).
+# Looks: Wren in a plain grey day dress for the five days, then the dark blue gown from fourteen, too short in the arm.
+# Maribel in her riding habit for the story, a nightgown in bed. Isolde in her good dark gown. Rook at seven, Nib with a
+# man's cap, Linnet in the blanket.
+# New: props isolde_brush, edric_columns, lawn_cap.
+# DRAFT 2026-12-10 for Bennet's review.
+part: 40
+part_title: Cold Feet
+cover: p78
+panels:
+  # ── Doing as I'm told ───────────────────────────────────────────────────────
+  - id: p01
+    frame: full
+    scene_break: true
+    location: nursery
+    characters: [old_mags, wren]
+    pose: {old_mags: 'across from us, facing us, bent over the hand, holding it from underneath in one hand and drawing the needle and thread up with the other, intent', wren: 'in the near foreground with her back to us, only her cropped head from behind, her left shoulder and her left arm in the picture; the arm reaches away from us into the old woman''s lap, palm up, fingers pointing away from us at the old woman, the thumb on the left side of the picture and the little finger on the right'}
+    shot: close over-the-shoulder shot past the girl's left shoulder, looking down her own arm at her open hand
+    action: the old servant sews the cut across the girl's open left palm with a needle and strong dark thread; the girl watches and says nothing
+    lighting: morning light and a candle
+    text:
+      - {type: narration, text: "Nobody told me what to do, so I did what I was told."}
+    scene: Morning, the first day home. Wren and the old servant Mags sit facing each other in the nursery. Mags is sewing up the sword cut in the palm of Wren's left hand and asks nothing.
+    injury: {wren: 'a long cut straight across the middle of her left palm, closed with a row of dark stitches'}
+    facing: {wren: back}
+  - id: p02
+    frame: full
+    location: morning_room
+    characters: [wren]
+    pose: {wren: 'sitting very upright in a chair with her hands folded, the lamp unlit'}
+    shot: medium shot
+    action: she sits in the morning room with the lamp unlit and her hands folded, as a novice sits who's home on leave; nobody comes in
+    lighting: grey daylight
+    mirror: true
+  - id: p03
+    frame: full
+    location: manor_library
+    characters: [petch]
+    pose: {petch: 'coming out of the library door with his hat in his hand, face closed'}
+    shot: medium shot
+    action: the old gamekeeper comes out of the library with his hat in his hand and a look on his face she wouldn't like to put a name to
+    lighting: grey daylight
+  - id: p04
+    frame: inset
+    location: manor_library
+    characters: []
+    style_ref: panels/22-p07.png
+    shot: close shot through a half-open door onto a table
+    action: through the library door open for the length of a tray, every ledger on the long table open at once, and in the middle a single sheet ruled into two columns, the second empty
+    props: [edric_columns]
+    lighting: lamplight
+  # ── The stable ──────────────────────────────────────────────────────────────
+  - id: p05
+    frame: full
+    scene_break: true
+    location: ashgrove_stables
+    characters: [groom]
+    pose: {groom: standing in the stable doorway with his back to the light}
+    facing: {groom: back}
+    shot: medium shot from inside the stable
+    action: on the third day the groom stands in the stable doorway with his back to the light
+    lighting: a shaft of dusty light from the door
+    text:
+      - {type: speech, speaker: groom, text: "Where?", at: [0.124, 0.049], to: [0.395, 0.154]}
+  - id: p06
+    frame: full
+    location: ashgrove_stables
+    characters: [wren, rusk_horse]
+    pose: {wren: 'brushing down the grey''s neck, speaking very low', rusk_horse: standing}
+    shot: medium shot
+    action: she keeps the brush going down the grey's neck and speaks very low
+    lighting: dusty light
+    text:
+      - {type: speech, speaker: wren, text: "Quill's.", at: [0.88, 0.039], to: [0.812, 0.237]}
+      - {type: speech, speaker: offpanel, text: "After."}
+      - {type: speech, speaker: wren, text: "After they've taken me. You'll not follow them. You'll not try anything.", at: [0.328, 0.6], to: [0.662, 0.39]}
+    mirror: true
+  - id: p07
+    frame: full
+    location: ashgrove_stables
+    characters: [wren]
+    pose: {wren: 'brushing, not looking at him'}
+    shot: close-up
+    action: the brush goes down the grey's neck
+    lighting: dusty light
+    text:
+      - {type: speech, speaker: wren, text: "They'll not send a clerk and a cart for a girl who killed a baron. They'll send enough men. You'd be killed in an afternoon.", at: [0.677, 0.723], to: [0.473, 0.427]}
+      - {type: speech, speaker: wren, text: "You'll take the sword, and go to Wendle by the back road, and wait for me.", at: [0.291, 0.975], to: [0.42, 0.435]}
+  - id: p08
+    frame: full
+    location: ashgrove_stables
+    characters: [groom, wren]
+    pose: {groom: in the doorway, wren: 'putting the brush down, facing him'}
+    shot: medium two-shot
+    action: she puts the brush down
+    lighting: dusty light
+    text:
+      - {type: speech, speaker: wren, text: "Ten days. If I'm not at Quill's in ten days, you take Rook, and go. North.", at: [0.558, 0.485], to: [0.33, 0.269]}
+      - {type: speech, speaker: groom, text: "I'll not.", at: [0.64, 0.659], to: [0.796, 0.188]}
+      - {type: speech, speaker: wren, text: "You will, Hob. Because she'll need somebody that isn't me.", at: [0.281, 0.724], to: [0.331, 0.343]}
+  - id: p09
+    frame: full
+    location: ashgrove_stables
+    characters: [groom]
+    pose: {groom: 'standing in the shaft of dusty light, giving one slow nod'}
+    shot: medium close-up
+    action: he stands in the shaft of dusty light a long time, then, as if he's come to the end of a column and found it right, gives one slow nod and goes out
+    lighting: dusty light
+    text:
+      - {type: narration, text: "It was the nearest he could come to yes."}
+  # ── The brush ───────────────────────────────────────────────────────────────
+  - id: p10
+    frame: full
+    scene_break: true
+    location: nursery
+    characters: [lady_isolde]
+    pose: {lady_isolde: 'coming in with a candle in one hand and a hairbrush in the other, shutting the door with her heel'}
+    shot: medium shot
+    action: on the fourth night the door opens without a knock; the lady comes in with a candle and her brush and shuts the door with her heel
+    props: [isolde_brush]
+    lighting: night, one candle
+    text:
+      - {type: speech, speaker: lady_isolde, text: "Sit up.", at: [0.475, 0.063], to: [0.568, 0.096]}
+  - id: p11
+    frame: tall
+    location: nursery
+    characters: [lady_isolde, wren]
+    pose: {lady_isolde: 'kneeling on the bed behind her daughter, drawing the brush through the short rough hair at the back of her neck', wren: 'sitting on the end of the bed with her boots on, still'}
+    shot: medium two-shot
+    action: she kneels on the bed behind her and draws the brush through the short ragged tufts at the back of her neck in long slow strokes from the crown, as if the hair were still long
+    props: [isolde_brush]
+    lighting: candlelight
+  - id: p12
+    frame: inset
+    location: nursery
+    characters: [lady_isolde]
+    pose: {lady_isolde: 'only the pocket of her dark gown in frame, the end of a black ribbon showing'}
+    shot: extreme close-up
+    action: in the pocket of her dark gown as she bends, the end of a plain black silk ribbon, soft with years
+    props: [black_ribbon]
+    lighting: candlelight
+  - id: p13
+    frame: full
+    location: nursery
+    characters: [lady_isolde]
+    pose: {lady_isolde: 'tucking the ribbon down into her pocket smoothly, going on brushing'}
+    shot: medium close-up
+    action: she sees her daughter see it; she tucks it down into the pocket as a woman puts away a handkerchief, and goes on brushing
+    props: [black_ribbon, isolde_brush]
+    lighting: candlelight
+  - id: p14
+    frame: full
+    location: nursery
+    characters: [lady_isolde, wren]
+    pose: {lady_isolde: 'kneeling behind her daughter, drawing the brush through the short cropped tufts, speaking to the back of her daughter''s head', wren: 'sitting in front of her mother with her back to the viewer, the back of her cropped head and the grey collar of her dress at the edge of the frame'}
+    shot: close-up
+    action: a mother brushes the short ragged dark hair at the back of her daughter's neck; there is no long hair to brush
+    props: [isolde_brush]
+    lighting: candlelight
+    text:
+      - {type: speech, speaker: lady_isolde, text: "Your father is working. He has been working since the letter.", at: [0.27, 0.516], to: [0.419, 0.311]}
+      - {type: speech, speaker: lady_isolde, text: "I've known him twenty-two years. I have never once been told what he was working on.", at: [0.306, 0.886], to: [0.412, 0.321]}
+      - {type: speech, speaker: lady_isolde, text: "It is not the same as being afraid for you.", at: [0.703, 0.729], to: [0.423, 0.292]}
+    scene: Night. Lady Isolde kneels on the bed behind Wren, brushing Wren's short cropped hair, and talks to the back of her head.
+    injury: {wren: ''}
+    facing: {wren: back}
+  - id: p15
+    frame: full
+    location: nursery
+    characters: [lady_isolde]
+    pose: {lady_isolde: 'standing very straight with the candle, her eyes going up once to a roof beam'}
+    shot: medium shot
+    action: she lays the brush on the washstand; her eyes go up, once, to the second beam under the slope of the roof, and come down again
+    lighting: candlelight on the beams
+    text:
+      - {type: speech, speaker: lady_isolde, text: "There. It's done. Go to sleep. I'll leave this.", at: [0.179, 0.086], to: [0.316, 0.227]}
+  - id: p16
+    frame: full
+    location: nursery
+    characters: [lady_isolde]
+    facing: {lady_isolde: back}
+    pose: {lady_isolde: 'at the door with her hand on the latch, not turning'}
+    shot: medium shot from behind
+    action: she sets the candle on the sill and stops at the door with her hand on the latch
+    lighting: candlelight
+    text:
+      - {type: speech, speaker: lady_isolde, text: "Maribel isn't back. She said she'd be two days. It's four. I do not like a clerk on that lane.", at: [0.311, 0.4], to: [0.6, 0.257]}
+      - {type: speech, speaker: offpanel, text: "She's careful."}
+  - id: p17
+    frame: inset
+    location: nursery
+    characters: [lady_isolde]
+    pose: {lady_isolde: 'half turned at the door, her dry voice cracking once and mending'}
+    shot: close-up
+    action: the dry small thing in her voice cracks once, and is mended
+    lighting: candlelight
+    text:
+      - {type: speech, speaker: lady_isolde, text: "She is a great deal more careful than you. She learned it from me.", at: [-0.028, 0.855], to: [0.355, 0.413]}
+  # ── Cold feet ───────────────────────────────────────────────────────────────
+  - id: p18
+    frame: full
+    scene_break: true
+    location: nursery
+    characters: [wren]
+    pose: {wren: 'lying on her back on the bed, on top of the patchwork coverlet, head on the pillow, in her grey day dress and black boots, hands at her sides palms down, eyes open'}
+    shot: high shot looking down on a bed
+    action: the girl lies fully dressed on her back on top of a made narrow bed with a patchwork coverlet, eyes open, listening; the floor and its rug are beside the bed, empty
+    lighting: night, the candle guttering on the sill
+    text:
+      - {type: sfx, text: "click"}
+    scene: Wren's narrow wooden bed under the slope of the nursery roof, one candle on the windowsill. Past midnight. Wren lies awake, alone, on top of the made bed in her grey day dress and boots, waiting. Somebody is lifting the latch of the door.
+    injury: {wren: ''}
+  - id: p19
+    frame: full
+    location: nursery
+    characters: [maribel, wren]
+    pose: {maribel: 'on the viewer''s left, sliding in under the patchwork coverlet, holding its edge up, in a white nightgown, long hair loose, cold', wren: 'on the viewer''s right, lying on her back on top of the coverlet in her grey day dress, her black boots plainly seen at the foot of the bed, her head turned to her sister'}
+    shot: medium two-shot from above, looking down on the bed
+    action: the long-haired sister in a nightgown slides in under the coverlet beside the crop-haired sister, who lies on top of it fully dressed with her boots on
+    lighting: candle guttering
+    text:
+      - {type: speech, speaker: maribel, text: "You've got your boots on. You'll ruin the sheet.", at: [0.205, 0.086], to: [0.402, 0.158]}
+      - {type: speech, speaker: wren, text: "They'll not be coming back to count it.", at: [0.797, 0.393], to: [0.626, 0.193]}
+    scene: 'Wren''s narrow wooden bed under the slope of the nursery roof, one candle on the windowsill. Both sisters lie side by side in it: Maribel, 20, on the viewer''s left, in her white nightgown with her long hair loose, under the patchwork coverlet; Wren, 17, on the viewer''s right, cropped hair, still in her grey day dress and boots, on top of the coverlet. Maribel has just come home and slid in beside her sister, frozen.'
+    injury: {wren: ''}
+  - id: p20
+    frame: full
+    location: nursery
+    characters: [maribel, wren]
+    pose: {maribel: 'on the viewer''s left, lying on her side in her white nightgown, forehead against her sister''s shoulder, holding the grey sleeve with both hands, eyes shut, shuddering', wren: 'on the viewer''s right, lying on her back in her grey day dress, cropped hair, her face turned down to her sister, steady'}
+    shot: close two-shot
+    action: the long-haired sister in white presses her forehead to the shoulder of the crop-haired sister in grey and holds her sleeve with both hands
+    lighting: candle
+    text:
+      - {type: speech, speaker: maribel, text: "I'm sorry I'm late.", at: [0.133, 0.07], to: [0.5, 0.12]}
+      - {type: speech, speaker: wren, text: "You're not late. You're here. Is Rook safe?", at: [0.8, 0.514], to: [0.792, 0.333]}
+      - {type: speech, speaker: maribel, text: "She's with Nib. I'll tell it properly.", at: [0.414, 0.758], to: [0.525, 0.419]}
+    scene: 'Wren''s narrow wooden bed under the slope of the nursery roof, one candle on the windowsill. Both sisters lie side by side in it: Maribel, 20, on the viewer''s left, in her white nightgown with her long hair loose, under the patchwork coverlet; Wren, 17, on the viewer''s right, cropped hair, still in her grey day dress and boots, on top of the coverlet. Maribel is shaking with cold and tiredness and holds on to Wren''s sleeve; Wren lets her.'
+    injury: {wren: ''}
+  # ── Maribel's story ─────────────────────────────────────────────────────────
+  - id: p21
+    frame: full
+    scene_break: true
+    location: fenn_farm
+    characters: [marta_fenn]
+    pose: {marta_fenn: standing at her gate with a poker in her fist}
+    shot: medium shot from over the bridge
+    action: the broad widow at her gate with a poker, before the rider has got down off her horse
+    props: [fenn_gate]
+    lighting: morning
+    text:
+      - {type: speech, speaker: marta_fenn, text: "Take her.", at: [0.09, 0.054], to: [0.346, 0.236]}
+      - {type: narration, text: "She'd had Rook's bag packed since the day you left.", at: [0.554, 0.088]}
+  - id: p22
+    frame: full
+    location: fenn_farm
+    characters: [rook]
+    pose: {rook: 'coming out past Marta''s skirts with the carved heron in her hands, looking up'}
+    shot: low shot from horseback height
+    action: the small girl comes out past the widow's skirts with the heron in her hands and looks up
+    props: [applewood_heron]
+    lighting: morning
+    text:
+      - {type: speech, speaker: rook, text: "Is it soon?"}
+      - {type: narration, text: "I said it was soon. And then I couldn't take her."}
+  - id: p23
+    frame: wide
+    location: fenn_farm
+    characters: [lane_clerk]
+    pose: {lane_clerk: 'sitting on the parapet of a little bridge with a book on his knee, writing'}
+    shot: wide shot of a bridge by a chapel
+    action: the Church clerk sits on the little bridge with a book on his knee, writing things down
+    lighting: day
+    text:
+      - {type: narration, text: "At the chapel, then the inn, then the bridge. Only sitting with a book, writing things down.", at: [0.65, 0.945]}
+  - id: p24
+    frame: full
+    location: fenn_kitchen
+    characters: [maribel, rook, marta_fenn]
+    pose: {maribel: 'sitting in the kitchen with the child on her lap and a basket at her feet', rook: 'on her lap', marta_fenn: 'at the fire'}
+    shot: medium shot
+    action: in the widow's kitchen she sits with the child on her lap and a basket at her feet, as if she'd come for the chapel and stayed for the soup, and waits
+    props: [maribel_basket]
+    lighting: firelight
+  - id: p25
+    frame: full
+    location: fenn_farm
+    characters: [lane_clerk]
+    pose: {lane_clerk: 'shutting his book, going off at a trot beside a rider'}
+    extras: a rider on a sweating horse holding out a letter
+    shot: medium wide shot
+    action: on the third afternoon a rider comes up the road with a letter; the clerk reads it, shuts his book, and goes off with the rider at a trot
+    lighting: afternoon
+    text:
+      - {type: narration, text: "I think they wanted every clerk they had. For you."}
+  - id: p26
+    frame: wide
+    location: fenn_hill
+    characters: [maribel, rook]
+    pose: {maribel: 'riding the hill road with the child in front of her inside her cloak, hood up', rook: 'inside the cloak in front of her, silent'}
+    shot: wide shot of a rider on a hill road
+    action: next morning by the hill road, the child in front of her on the saddle inside her own cloak with the hood up; she doesn't say a word the whole way
+    lighting: early morning
+    focus: [0.5, 0]
+  - id: p27
+    frame: full
+    location: fenn_farm
+    characters: [nib, linnet, hob_cob]
+    pose: {nib: 'standing by the old bridge in a man''s flat cap, holding a cob by the head', linnet: 'up in the saddle of the cob, small and grey, silent', hob_cob: standing}
+    shot: medium shot by an old stone bridge
+    action: at the old bridge a boy in a man's cap, slept under it two nights, holding a cob by the head; up in the saddle a little grey girl who won't speak
+    lighting: dawn
+    text:
+      - {type: speech, speaker: nib, text: "I've a message that's Wren's.", at: [0.789, 0.094], to: [0.759, 0.341]}
+  - id: p28
+    frame: full
+    location: fenn_farm
+    characters: [rook, nib]
+    pose: {rook: 'putting the heron into his hand to hold while she climbs up', nib: 'holding out his hand'}
+    shot: close two-shot
+    action: the girl looks at the lady, then at him, and puts the heron into his hand to hold while she climbs up, as if she's decided he can be trusted with it
+    props: [applewood_heron]
+    lighting: dawn
+  - id: p29
+    frame: full
+    location: fenn_farm
+    characters: [rook, linnet, nib, hob_cob]
+    pose: {rook: 'sitting in the saddle in front of the grey girl, looking down at the boy', linnet: behind her in the saddle, nib: 'looking up, offended', hob_cob: standing}
+    shot: low shot from beside the cob
+    action: she sits herself down in the saddle in front of the grey girl and looks down at the boy
+    lighting: dawn
+    text:
+      - {type: speech, speaker: rook, text: "You're late.", at: [0.116, 0.054], to: [0.273, 0.091]}
+      - {type: narration, text: "He was so offended.", at: [0.368, 0.434]}
+  - id: p30
+    frame: full
+    location: nursery
+    characters: [wren, maribel]
+    pose: {maribel: 'on the viewer''s left, lying on her side against her sister''s shoulder in her white nightgown, eyes wet, miserable', wren: 'on the viewer''s right, lying on her back in her grey day dress, looking up at the roof, sad and steady, mouth closed'}
+    shot: close two-shot
+    action: the two sisters lie close together in the dark, both sad and quiet; nobody smiles
+    lighting: candle
+    text:
+      - {type: speech, speaker: maribel, text: "It isn't soon. I lied to her. It's a day, and then another day, and then you're gone.", at: [0.319, 0.734], to: [0.416, 0.434]}
+      - {type: speech, speaker: wren, text: "It's soon. It's the soonest I could.", at: [0.74, 0.817], to: [0.751, 0.406]}
+    scene: 'Wren''s narrow wooden bed under the slope of the nursery roof, one candle on the windowsill. Both sisters lie side by side in it: Maribel, 20, on the viewer''s left, in her white nightgown with her long hair loose, under the patchwork coverlet; Wren, 17, on the viewer''s right, cropped hair, still in her grey day dress and boots, on top of the coverlet. Maribel has finished telling how she left Rook. She is ashamed of having lied to the child. Neither of them is laughing.'
+    injury: {wren: ''}
+  # ── The speeches ────────────────────────────────────────────────────────────
+  - id: p31
+    frame: full
+    scene_break: true
+    location: nursery
+    characters: [maribel, wren]
+    pose: {maribel: 'on the viewer''s left, lying on her side facing her sister in her white nightgown, propped on one elbow, speaking, her face set, close to tears', wren: 'on the viewer''s right, lying on her back in her grey day dress, her cropped head turned to her sister, wide awake, listening'}
+    shot: close two-shot
+    action: the long-haired sister, propped on an elbow, tells the crop-haired sister something she has made up her mind to do
+    lighting: candle
+    text:
+      - {type: speech, speaker: maribel, text: "When the Church comes and asks about Rook, I'm going to stand up in the hall and tell them it was me.", at: [0.308, 0.676], to: [0.451, 0.354]}
+      - {type: speech, speaker: maribel, text: "My charity, and my visits.", at: [0.768, 0.844], to: [0.465, 0.345]}
+    scene: 'Wren''s narrow wooden bed under the slope of the nursery roof, one candle on the windowsill. Both sisters lie side by side in it: Maribel, 20, on the viewer''s left, in her white nightgown with her long hair loose, under the patchwork coverlet; Wren, 17, on the viewer''s right, cropped hair, still in her grey day dress and boots, on top of the coverlet. Maribel is telling Wren that she means to take the blame for Rook when the Church comes. Wren listens, alarmed.'
+    injury: {wren: ''}
+  - id: p32
+    frame: full
+    location: nursery
+    characters: [maribel]
+    pose: {maribel: 'half laughing, half crying'}
+    shot: close-up
+    action: her voice cracks
+    lighting: candle
+    text:
+      - {type: speech, speaker: maribel, text: "I've a part for Father: you sent her to that man. And one for Mother: you let him.", at: [0.29, 0.648], to: [0.487, 0.383]}
+      - {type: speech, speaker: maribel, text: "And one for you. Wren, you silly, brave, selfish idiot.", at: [0.77, 0.739], to: [0.614, 0.487]}
+      - {type: speech, speaker: offpanel, text: "They'd not believe a word of it."}
+  - id: p33
+    frame: full
+    location: nursery
+    characters: [maribel, wren]
+    pose: {maribel: 'lying on her back, eyes on the beams, her small cold hand finding her sister''s on the coverlet', wren: 'beside her'}
+    shot: high two-shot
+    action: she turns onto her back with her eyes on the beams, and her small cold hand finds her sister's on the coverlet
+    lighting: candle
+    text:
+      - {type: speech, speaker: maribel, text: "I'll tell you what's the matter. I've got something worse."}
+  - id: p34
+    frame: full
+    location: nursery
+    characters: [maribel]
+    pose: {maribel: speaking to the roof}
+    shot: close-up from above
+    action: she says it to the roof
+    lighting: candle
+    text:
+      - {type: speech, speaker: maribel, text: "I told you I chose not to know because you needed me not to.", at: [0.655, 0.7], to: [0.51, 0.384]}
+      - {type: speech, speaker: maribel, text: "It wasn't all of it. I knew. Not what. But I've known since you were four.", at: [0.265, 0.896], to: [0.496, 0.451]}
+  - id: p35
+    frame: inset
+    location: nursery
+    style_ref: false
+    characters: []
+    shot: close shot of two small sisters in a bed at night, as a faded memory
+    action: an older sister curled in behind a crying little girl in a nursery bed at night; the image washed out like a memory
+    lighting: faded, desaturated memory tones with a soft white vignette
+    text:
+      - {type: speech, speaker: offpanel, text: "You'd had a bad dream. And you looked at me and said yes, in a very level voice. It was not a baby's voice.", at: [1.104, 0.996]}
+  - id: p36
+    frame: full
+    location: nursery
+    characters: [maribel, wren]
+    pose: {maribel: 'lying on her back in her white nightgown, crying a little, her hand gripping her sister''s hand on the coverlet', wren: 'only her hand and her grey day-dress sleeve in frame, at the viewer''s right, the hand held in her sister''s, back of the hand up'}
+    shot: close-up of one sister, the other's hand in hers
+    action: lying in bed, she tightens her grip on her sister's hand; the hand she holds comes out of a plain grey sleeve
+    lighting: candle
+    text:
+      - {type: speech, speaker: maribel, text: "I decided it every year. Every bruise, your leg sewn, your hair off. She is my sister, and I'll not ask.", at: [0.336, 0.596], to: [0.474, 0.332]}
+      - {type: speech, speaker: offpanel, text: "What was it?", at: [0.801, 0.743]}
+    injury: {wren: ''}
+  - id: p37
+    frame: full
+    location: nursery
+    characters: [maribel]
+    pose: {maribel: 'crying quietly with her face to the ceiling, tears running into her hair'}
+    shot: close-up
+    action: she's crying quietly with her face to the ceiling, the wet running down her temples into her hair
+    lighting: candle guttering
+    text:
+      - {type: speech, speaker: maribel, text: "I was afraid of what I'd have to do if I knew. I'd have had to stop you.", at: [0.346, 0.613], to: [0.483, 0.309]}
+      - {type: speech, speaker: maribel, text: "And I couldn't have. And then I'd have known that I couldn't.", at: [0.694, 0.8], to: [0.476, 0.337]}
+  - id: p38
+    frame: full
+    location: nursery
+    characters: [wren]
+    pose: {wren: 'lying on her side, head on the pillow, in her grey day dress, her hands under the pillow out of sight, looking at her sister out of frame on the viewer''s left'}
+    shot: close-up
+    action: she turns on her side and looks at her sister in the dark
+    lighting: candle
+    text:
+      - {type: speech, speaker: wren, text: "I'll tell you.", at: [0.135, 0.054], to: [0.374, 0.386]}
+      - {type: speech, speaker: offpanel, text: "No. I don't want it out of you because you're going.", at: [0.293, 0.739]}
+    injury: {wren: ''}
+  - id: p39
+    frame: full
+    location: nursery
+    characters: [maribel, wren]
+    pose: {maribel: 'on the viewer''s left, a grown woman of 20, taller than her sister, lying on her back in her white nightgown, long hair loose, her head turned to look at her sister, her hand in her sister''s', wren: 'on the viewer''s right, lying on her side facing her sister in her grey day dress, holding her sister''s hand on the coverlet, back of her own hand up, steady, speaking'}
+    shot: close two-shot
+    action: lying face to face in the bed, the crop-haired younger sister holds her grown sister's hand and tells her something hard
+    lighting: candle
+    text:
+      - {type: speech, speaker: wren, text: "I am saying it because I'm going. It's the only reason I could have had. I'd sooner you knew it from me.", at: [0.339, 0.585], to: [0.264, 0.324]}
+      - {type: speech, speaker: wren, text: "I've got something in me.", at: [0.76, 0.655], to: [0.666, 0.363]}
+    injury: {wren: ''}
+  # ── The candle ──────────────────────────────────────────────────────────────
+  - id: p40
+    frame: full
+    scene_break: true
+    location: nursery
+    characters: [wren]
+    pose: {wren: 'lying on her side, holding one hand up between them in the dark, fingers spread'}
+    shot: medium close-up
+    action: she lets go of her sister's hand and holds her own up between them in the dark, fingers spread
+    lighting: dark, the candle guttering on the far sill
+    text:
+      - {type: narration, text: "I'd been a soldier too long to think that words did anything but get in the way."}
+    scene: 'Wren''s narrow wooden bed under the slope of the nursery roof, one candle on the windowsill. Both sisters lie side by side in it: Maribel, 20, on the viewer''s left, in her white nightgown with her long hair loose, under the patchwork coverlet; Wren, 17, on the viewer''s right, cropped hair, still in her grey day dress and boots, on top of the coverlet. Wren has run out of words. Instead she is going to show Maribel the power in her: she holds her left hand up between them.'
+    injury: {wren: 'a long cut straight across the middle of her left palm, closed with a row of dark stitches'}
+  - id: p41
+    frame: inset
+    location: nursery
+    characters: []
+    style_ref: panels/22-p07.png
+    shot: close-up of a candle flame on a windowsill
+    action: the candle on the sill ten feet away stops leaning in its draught and stands up straight, then bends slowly, with a small soft sound, toward the bed, the way a plant bends to a window; on the glass behind it a rime of old frost goes to water and runs
+    props: [chamber_candle]
+    lighting: candlelight, the flame bending sideways
+  - id: p42
+    frame: tall
+    gap: pause
+    location: nursery
+    characters: [wren]
+    pose: {wren: 'lying on her right side, her head on the pillow, in her grey day dress; her left arm raised from the elbow, the hand upright in front of her, the open palm turned to the viewer, fingers spread and pointing up, the thumb on the side nearest her face; her eyes steady gold'}
+    shot: medium close-up
+    fx: [{power: wren, from: deep in her chest, to: her eyes and her raised palm, flow: hold, shape: 'a soft warm ember glow in her open palm and her eyes gone steady gold, the iris lit right across with no pupil showing'}]
+    action: lying on her side in bed she holds her open left hand up; a soft warm glow gathers in the palm and stays there, and her eyes have gone gold
+    lighting: a dry soft warm glow from her palm on both their faces
+    injury: {wren: 'a long cut straight across the middle of her left palm, closed with a row of dark stitches'}
+  - id: p43
+    frame: full
+    location: nursery
+    characters: [maribel, wren]
+    pose: {maribel: 'on the viewer''s left, lying flat on her back in her white nightgown, head on the pillow turned toward her sister, eyes wide open, lips parted, not breathing, lit gold from the right', wren: 'on the viewer''s right, lying on her side facing her sister in her grey day dress, seen from behind her cropped head and shoulder; her left hand raised between them, fingers up, the smooth back of the hand to us and the glowing palm turned away from us; the thumb is on the right side of the hand, next to her own face, and the little finger is on the left side, next to her sister'}
+    shot: close two-shot
+    action: the long-haired sister lies flat in the bed and stares at the glowing hand held up between them
+    lighting: warm gold light on her face
+    injury: {wren: ''}
+    scene: 'Wren''s narrow wooden bed under the slope of the nursery roof, one candle on the windowsill. Both sisters lie side by side in it: Maribel, 20, on the viewer''s left, in her white nightgown with her long hair loose, under the patchwork coverlet; Wren, 17, on the viewer''s right, cropped hair, still in her grey day dress and boots, on top of the coverlet. Wren is showing her power: a soft warm glow in her raised left hand, her eyes steady gold with no pupil. Maribel sees it for the first time and has stopped breathing.'
+  - id: p44
+    frame: full
+    location: nursery
+    characters: [wren]
+    pose: {wren: 'lying on her right side facing us in her grey day dress, her head on the pillow at the left; her left arm reaches out toward us over the coverlet and the hand lies open, palm up, fingers toward us, the thumb on the right side of the picture, pointing toward the foot of the bed, the little finger on the left, nearest the pillow; the glow gone'}
+    shot: close-up
+    action: her hand lies open and empty on the coverlet; the light has gone out of it
+    lighting: dark, the candle guttering again
+    text:
+      - {type: speech, speaker: wren, text: "There. That's all of it. Or the part that I can show.", at: [0.814, 0.086], to: [0.675, 0.216]}
+    mirror: true
+    scene: 'Wren''s narrow wooden bed under the slope of the nursery roof, one candle on the windowsill. Both sisters lie side by side in it: Maribel, 20, on the viewer''s left, in her white nightgown with her long hair loose, under the patchwork coverlet; Wren, 17, on the viewer''s right, cropped hair, still in her grey day dress and boots, on top of the coverlet. Wren has shut the power off. The glow is gone, the room is cold again, and Maribel is staring at her, white-faced.'
+    injury: {wren: 'a long cut straight across the middle of her left palm, closed with a row of dark stitches'}
+  - id: p45
+    frame: full
+    location: nursery
+    characters: [maribel]
+    pose: {maribel: 'white-faced, lips moving'}
+    shot: close-up
+    action: her lips move
+    lighting: dim
+    text:
+      - {type: speech, speaker: maribel, text: "You're warm. You've been warm since the winter. Like a warming pan. I told myself it was a fever.", at: [0.309, 0.681], to: [0.496, 0.433]}
+      - {type: speech, speaker: offpanel, text: "It was never a fever."}
+  - id: p46
+    frame: full
+    location: nursery
+    characters: [wren]
+    pose: {wren: keeping her voice even}
+    shot: close-up
+    action: she keeps her voice even
+    lighting: dim
+    text:
+      - {type: speech, speaker: offpanel, text: "What is it?"}
+      - {type: speech, speaker: wren, text: "It's a thing I was born with. Something that isn't only human, Mari.", at: [0.552, 0.671], to: [0.5, 0.326]}
+      - {type: speech, speaker: wren, text: "Something that came into me before I was born, that I didn't choose.", at: [0.276, 0.874], to: [0.465, 0.327]}
+      - {type: speech, speaker: wren, text: "The Church wants it. They think I have it. They're right.", at: [0.715, 0.964], to: [0.513, 0.316]}
+  - id: p47
+    frame: full
+    location: nursery
+    characters: [maribel]
+    pose: {maribel: laughing a horrible little wet laugh}
+    shot: close-up
+    action: she laughs, a horrible little wet high sound
+    lighting: dim
+    text:
+      - {type: speech, speaker: maribel, text: "The stone.", at: [0.116, 0.053], to: [0.471, 0.247]}
+      - {type: speech, speaker: offpanel, text: "The stone can't hear it.", at: [0.745, 0.527]}
+      - {type: speech, speaker: maribel, text: "I said so, the night of the Kindling. I don't care what the stupid stone says. I was right.", at: [0.26, 0.642], to: [0.46, 0.39]}
+  - id: p48
+    frame: full
+    location: nursery
+    characters: [maribel, wren]
+    pose: {maribel: 'lying on her side in her white nightgown facing her sister, hands pushed between her knees out of sight, shaking, looking at her', wren: 'only the back of her cropped head and her grey shoulder in frame, at the viewer''s right, lying facing her sister'}
+    shot: close-up over the shoulder
+    action: she lies facing her sister and looks at her for a long time, shaking
+    lighting: dim
+    text:
+      - {type: speech, speaker: maribel, text: "Does it hurt?", at: [0.124, 0.054], to: [0.395, 0.246]}
+      - {type: speech, speaker: wren, text: "Sometimes.", at: [0.519, 0.676], to: [0.769, 0.464]}
+    injury: {wren: ''}
+    facing: {wren: back}
+  - id: p49
+    frame: full
+    location: nursery
+    characters: [maribel]
+    pose: {maribel: swallowing}
+    shot: close-up
+    action: she swallows
+    lighting: dim
+    text:
+      - {type: speech, speaker: maribel, text: "Did you do it with that? Nib said you killed Voss. He said it as if he were proud of it.", at: [0.302, 0.627], to: [0.469, 0.41]}
+      - {type: speech, speaker: offpanel, text: "No. With a knife."}
+  - id: p50
+    frame: full
+    location: nursery
+    characters: [maribel]
+    pose: {maribel: 'both hands over her mouth, relief and horror at once'}
+    shot: close-up
+    action: relief comes into her face, and a great appalled helpless sisterly horror, all at once
+    lighting: dim
+    text:
+      - {type: speech, speaker: maribel, text: "You stabbed him.", at: [0.134, 0.07], to: [0.485, 0.386]}
+      - {type: speech, speaker: offpanel, text: "In the throat. Hob's. In my boot.", at: [0.772, 0.411]}
+      - {type: speech, speaker: maribel, text: "Oh, Wren. Oh, you idiot. A knife in your boot. In a baron's own house.", at: [0.297, 0.615], to: [0.466, 0.433]}
+  - id: p51
+    frame: full
+    location: nursery
+    characters: [wren]
+    pose: {wren: voice going}
+    shot: close-up
+    action: her own voice goes, and she lets it
+    lighting: dim
+    text:
+      - {type: speech, speaker: offpanel, text: "Why didn't you tell me? Any of it?"}
+      - {type: speech, speaker: wren, text: "Because then you'd have had to carry it. Every dinner, between them, and know.", at: [0.692, 0.615], to: [0.538, 0.397]}
+      - {type: speech, speaker: wren, text: "It is a very heavy thing to be a person who knows.", at: [0.203, 0.705], to: [0.507, 0.396]}
+  - id: p52
+    frame: full
+    location: nursery
+    characters: [maribel]
+    pose: {maribel: taking her hands from her mouth}
+    shot: close-up
+    action: she takes her hands from her mouth
+    lighting: dim
+    text:
+      - {type: speech, speaker: maribel, text: "I carried it anyway. Since you were four. I only didn't know what it weighed.", at: [0.676, 0.725], to: [0.489, 0.385]}
+      - {type: speech, speaker: maribel, text: "I can carry anything, Wren. What I can't carry is not knowing what it is.", at: [0.274, 0.919], to: [0.496, 0.366]}
+  - id: p53
+    frame: full
+    location: nursery
+    characters: [maribel, wren]
+    pose: {maribel: 'eyes closed, reaching across with cold fingers to touch her sister''s cheek', wren: lying still}
+    shot: close two-shot
+    action: she reaches across the sheet in the dark and finds her sister's cheek with cold fingers, and the mole on it, and holds it there as she did when they were small
+    lighting: dim
+    text:
+      - {type: speech, speaker: maribel, text: "I'm frightened of you.", at: [0.164, 0.069], to: [0.336, 0.332]}
+      - {type: speech, speaker: wren, text: "I know.", at: [0.747, 0.111], to: [0.701, 0.335]}
+  - id: p54
+    frame: full
+    location: nursery
+    characters: [maribel]
+    pose: {maribel: 'opening her eyes, voice shaking'}
+    shot: close-up
+    action: she opens her eyes
+    lighting: dim
+    text:
+      - {type: speech, speaker: maribel, text: "And I'm not. I've been both for years. I'm tired. You are still the one who always let me have the warm side.", at: [0.639, 0.681], to: [0.488, 0.366]}
+      - {type: speech, speaker: maribel, text: "Whatever it is, it's still got to ask me whether I'm cold.", at: [0.224, 0.896], to: [0.453, 0.421]}
+  - id: p55
+    frame: full
+    location: nursery
+    characters: [wren, maribel]
+    pose: {wren: pulling the blanket up and drawing her sister in against her chest, maribel: her wet face in her sister's neck}
+    shot: medium two-shot
+    action: she pulls the blanket up and draws her sister in against her chest, clumsily, her sister lying on her arm; they haven't done it since they were small
+    lighting: dim
+    text:
+      - {type: speech, speaker: wren, text: "Are you cold?", at: [0.587, 0.633], to: [0.596, 0.527]}
+      - {type: speech, speaker: maribel, text: "Yes.", at: [0.33, 0.693], to: [0.462, 0.4]}
+    scene: 'Wren''s narrow wooden bed under the slope of the nursery roof, one candle on the windowsill. The sisters lie close together under the blanket: Wren, 17, cropped hair, grey day dress, holds Maribel, 20, long loose hair, white nightgown, in her arm. Maribel has accepted what Wren is.'
+    injury: {wren: ''}
+  # ── The two columns ─────────────────────────────────────────────────────────
+  - id: p56
+    frame: full
+    scene_break: true
+    location: nursery
+    characters: [maribel, wren]
+    pose: {maribel: 'lying in the crook of her sister''s arm in her white nightgown, cheek against her sister''s collarbone, eyes open, calm, speaking', wren: 'lying on her back in her grey day dress, cropped hair, one arm round her sister, looking up at the roof, listening'}
+    shot: close two-shot
+    action: the long-haired sister lies with her head on the crop-haired sister's shoulder and talks quietly
+    lighting: the candle a stub
+    text:
+      - {type: speech, speaker: maribel, text: "I know what Father's doing, a little. That sheet with the two columns.", at: [0.278, 0.086], to: [0.458, 0.306]}
+      - {type: speech, speaker: maribel, text: "One side's the paper, and the depot, and the farms. The other side's empty.", at: [0.38, 0.716], to: [0.533, 0.391]}
+    scene: 'Wren''s narrow wooden bed under the slope of the nursery roof, one candle on the windowsill. Much later, the candle nearly burned out. The sisters lie close together under the blanket: Wren, 17, cropped hair, grey day dress, on her back; Maribel, 20, long loose hair, white nightgown, in the crook of Wren''s arm. Maribel is planning how to save the house.'
+    injury: {wren: ''}
+  - id: p57
+    frame: full
+    location: nursery
+    characters: [maribel]
+    pose: {maribel: 'sniffing, steady'}
+    shot: close-up
+    action: she sniffs
+    lighting: candle stub
+    text:
+      - {type: speech, speaker: maribel, text: "I think he's going to give you up, in the hall. On paper. It's the only sum that comes out.", at: [0.293, 0.598], to: [0.516, 0.371]}
+      - {type: speech, speaker: maribel, text: "And I'll be furious anyway. And then I'll write to Quill.", at: [0.736, 0.682], to: [0.589, 0.489]}
+  - id: p58
+    frame: full
+    location: nursery
+    characters: [maribel]
+    pose: {maribel: a little pleased with herself through tears}
+    shot: close-up
+    action: a little pleased with herself through the tears
+    lighting: candle stub
+    text:
+      - {type: speech, speaker: maribel, text: "I've a code. It's the price of oats in Wendle, and whether it rains. I think it's rather good.", at: [0.276, 0.701], to: [0.428, 0.392]}
+      - {type: speech, speaker: offpanel, text: "It's very good."}
+  - id: p59
+    frame: full
+    location: nursery
+    characters: [maribel]
+    pose: {maribel: fierce}
+    shot: close-up
+    action: she says it fiercely
+    lighting: candle stub
+    text:
+      - {type: speech, speaker: maribel, text: "I'm going to get this house out of debt by spring.", at: [0.707, 0.574], to: [0.489, 0.389]}
+      - {type: speech, speaker: maribel, text: "And marry Tomas Reyne, who will be quite insufferable about it. And whatever happens, you are going to come home."}
+      - {type: speech, speaker: offpanel, text: "I can't.", at: [0.805, 0.771]}
+      - {type: speech, speaker: maribel, text: "I didn't say you could. I said you were going to.", at: [0.761, 0.93], to: [0.652, 0.738]}
+  - id: p60
+    frame: inset
+    location: nursery
+    style_ref: false
+    characters: []
+    shot: close shot of a woman's hands braiding long dark hair, as a faded memory
+    action: a woman's slender hands drawing three thick locks of very dark hair tight into a braid; the image washed out like a memory
+    lighting: faded, desaturated memory tones with a soft white vignette
+    text:
+      - {type: speech, speaker: offpanel, text: "She did yours every morning. Your braid. She never once did mine. I was jealous for years. Her hands were always cold, doing it.", at: [1.069, 0.883]}
+  - id: p61
+    frame: full
+    location: nursery
+    characters: [maribel]
+    pose: {maribel: looking at the window}
+    shot: close-up
+    action: she looks at the window; the first grey comes under the curtain
+    lighting: first grey light
+    text:
+      - {type: speech, speaker: maribel, text: "I thought it was the morning. Perhaps it wasn't.", at: [0.311, 0.618], to: [0.643, 0.31]}
+      - {type: speech, speaker: maribel, text: "You always know what to do. You always have."}
+  - id: p62
+    frame: full
+    location: nursery
+    characters: [wren]
+    pose: {wren: 'lying back on the pillow in her grey day dress, one hand over her face, palm against her eyes, the back of the hand to the viewer, smooth and unmarked, cracking'}
+    shot: close-up
+    action: she puts her hand over her face
+    lighting: grey light
+    text:
+      - {type: speech, speaker: wren, text: "No. I thought if I held it, nobody else would have to.", at: [0.213, 0.639], to: [0.379, 0.423]}
+      - {type: speech, speaker: wren, text: "Father as good as told me Harrow's End was a trap. And I walked into it with my eyes open.", at: [0.719, 0.743], to: [0.59, 0.512]}
+      - {type: speech, speaker: wren, text: "I'm so tired of being the one who knows.", at: [0.315, 0.944], to: [0.444, 0.541]}
+    injury: {wren: ''}
+  - id: p63
+    frame: full
+    location: nursery
+    characters: [maribel, wren]
+    pose: {maribel: 'arms round her sister, holding on', wren: 'held'}
+    shot: medium two-shot
+    action: her sister puts her arms round her and holds on, and lets her, in the old bed, for as long as she needs
+    lighting: grey light
+  # ── Where's your sword ──────────────────────────────────────────────────────
+  - id: p64
+    frame: full
+    scene_break: true
+    location: nursery
+    characters: [maribel]
+    pose: {maribel: 'standing on the cold boards in her nightgown, hair every way, doing up the ribbon at her neck, looking at the window'}
+    shot: medium shot
+    action: nearly light; she stands on the cold boards in her nightgown with her hair every way, doing up the ribbon at her neck
+    lighting: grey dawn
+    text:
+      - {type: speech, speaker: maribel, text: "Where's your sword?", at: [0.258, 0.486], to: [0.373, 0.195]}
+      - {type: speech, speaker: offpanel, text: "In the loft. Behind the second beam.", at: [0.704, 0.582]}
+      - {type: speech, speaker: maribel, text: "I'll see that it's with Hob.", at: [0.463, 0.753], to: [0.409, 0.326]}
+  - id: p65
+    frame: full
+    location: nursery
+    characters: [maribel]
+    pose: {maribel: holding out her cold hand}
+    shot: medium close-up
+    action: twenty years old, and a person her sister has never seen before, she holds out her cold hand
+    lighting: grey dawn
+    text:
+      - {type: speech, speaker: maribel, text: "Don't. Sleep. An hour. I'll wake you.", at: [0.263, 0.49], to: [0.403, 0.221]}
+  - id: p66
+    frame: full
+    location: nursery
+    characters: [maribel]
+    facing: {maribel: back}
+    pose: {maribel: 'at the door in her stockings, the door open a hand''s breadth, stopped'}
+    shot: medium shot from behind
+    action: she crosses to the door in her stockings and opens it a hand's breadth, and stops
+    lighting: grey dawn
+    text:
+      - {type: speech, speaker: maribel, text: "Wren. I'm glad you're warm.", at: [0.441, 0.147], to: [0.668, 0.19]}
+  - id: p67
+    frame: inset
+    location: nursery
+    characters: [wren]
+    pose: {wren: 'asleep, head on the pillow'}
+    shot: close-up
+    action: she sleeps
+    lighting: grey dawn
+    text:
+      - {type: sfx, text: "click"}
+  # ── The blue gown ───────────────────────────────────────────────────────────
+  - id: p68
+    frame: full
+    scene_break: true
+    location: nursery
+    characters: [wren]
+    pose: {wren: lying with her eyes shut beside an empty dented pillow}
+    shot: high shot
+    action: she wakes in the grey; the bed beside her is empty and cold, the pillow dented
+    lighting: grey morning
+    text:
+      - {type: narration, text: "You will come home. It was a thing a person said to a horse."}
+    scene: Grey morning. Maribel has gone; Wren wakes alone in the narrow bed, dresses in an old dark blue gown, and looks at the nursery for the last time before the Church comes for her.
+    injury: {wren: ''}
+  - id: p69
+    frame: inset
+    location: nursery
+    characters: []
+    style_ref: panels/22-p07.png
+    shot: close-up of a gown over a chair
+    action: a plain dark blue gown with a narrow collar laid across a chair-back, a clean lawn cap folded on top of it
+    props: [lawn_cap]
+    lighting: grey morning
+  - id: p70
+    frame: full
+    location: nursery
+    characters: [wren]
+    pose: {wren: 'standing by the window in a dark blue gown too short in the arm and tight under the shoulder'}
+    shot: medium shot
+    action: she puts on the gown; it is too short in the arm by two inches and tight under the shoulder; she stands by the window with the long crack in the sill and looks at the room
+    lighting: grey morning
+  - id: p71
+    frame: inset
+    location: nursery
+    characters: [wren]
+    pose: {wren: 'only her right hand and the dark blue sleeve in frame, the fingertips resting on the edge of the washstand, the back of the hand to the viewer, smooth and unmarked'}
+    shot: extreme close-up
+    action: she touches the edge of the washstand lightly with the tips of her fingers, saying goodbye to the room
+    lighting: grey morning
+    text:
+      - {type: narration, text: "Take what you came in."}
+    injury: {wren: ''}
+  - id: p72
+    frame: wide
+    location: nursery
+    characters: []
+    style_ref: panels/22-p07.png
+    shot: wide shot of an empty attic nursery
+    action: the nursery the same, two beds under the slope of the roof, the washstand, the chest, the shelf where a wooden horse once stood
+    lighting: grey morning
+  - id: p73
+    frame: full
+    location: nursery
+    characters: [wren]
+    pose: {wren: 'pinning the white lawn cap on her cropped hair'}
+    shot: medium close-up
+    action: she pins the cap
+    props: [lawn_cap]
+    lighting: grey morning
+  - id: p74
+    frame: bleed
+    location: manor_front
+    characters: []
+    style_ref: panels/22-p07.png
+    shot: high wide shot from an upper window down a drive
+    action: from the window, the limes dripping, the stumps in two black lines down the drive with the mist round them, the new oak gateposts with their saw-marks pale, and beyond the gate the road, empty, white and quiet, the dawn behind it the colour of a pearl
+    lighting: pearl-grey dawn, mist
+  - id: p75
+    frame: full
+    location: nursery
+    characters: [wren]
+    pose: {wren: 'standing inside the window in her dark blue gown and white cap, seen from outside through the glass, her left hand pressed flat on the pane so its palm faces the viewer, very still, listening'}
+    shot: close-up through the window glass
+    action: she goes very still at the window, listening
+    lighting: grey dawn
+    scene: Dawn. Wren, dressed and ready, stands inside at the nursery window. She has just heard the Church's riders on the road.
+    injury: {wren: 'a long cut straight across the middle of her left palm, closed with a row of dark stitches'}
+  - id: p76
+    frame: wide
+    location: valley_road
+    characters: []
+    style_ref: panels/22-p07.png
+    shot: wide shot down a misty road
+    action: far down the white road in the mist, the faint dark shapes of a great many horsemen walking
+    lighting: grey dawn mist
+    text:
+      - {type: narration, text: "Horses, walking. A great many. And no voice at all."}

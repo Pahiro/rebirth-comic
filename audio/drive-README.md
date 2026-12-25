@@ -37,6 +37,10 @@ Produce the requests in `request_id` order. Earlier chapter requests (a-0001 to 
 withdrawn and must not be produced. When a chapter has been queued more than once, only its newest
 request counts: skip an older one you haven't made yet, and don't remake one you have.
 
+**Rewrite requests** (`"edition": "rewrite"`, output `results/a-NNNN_rw-NN.mp3`) are a second edition with its own chapter
+numbers. They never replace the ordinary request with the same chapter number, and are never replaced by one. Everything
+else, including `keep` and the line store, works the same way.
+
 ## Request file: `requests/<request_id>.json`
 ```json
 {
@@ -62,6 +66,9 @@ request counts: skip an older one you haven't made yet, and don't remake one you
 ```
 `id`, `keep`, `line_store` and `patch_of` are described under "Line store" below. `patch_of` and `keep` appear only
 on a re-request of a chapter you have already made.
+
+A request may carry `"note"`: a free-text instruction from Bennet for that request (for example, a preview
+to send him on WhatsApp as well). Do what it says in addition to the usual result file.
 
 ## How to read a line
 - **`text` is read exactly as written, every word, in order.** It's the finished prose. Don't

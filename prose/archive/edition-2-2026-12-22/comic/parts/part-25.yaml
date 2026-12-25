@@ -1,0 +1,1086 @@
+# Part 25: The Forlorn Hope (prose/chapters/ch-25.md). The first cold day of autumn, year 2; the army at Scarrow.
+# The ridge at noon: the valley, the mixed herd (ash-drakes, slag-backs, kites in the beck), the Drover lifts its head
+# and calls; the shard lifts its head too; Gage: "That's a lot of beef." Dusk: the herald, Halden's order ("When the
+# beast is spent"), Dagny swears, "It's the contract", "Anybody wants to go, goes tonight." Nobody went. The twins' bet;
+# Odo's hand: "Whoever you are." The ridge at night in night-sight: the Drover looks back; every road goes into the
+# valley; the smoke plan. The night before: Tam sings, Dagny braids, the line scratched in the dirt, "You always break
+# them." First watch: the unlit pipe ("Never been paid off for good yet"); "Get some sleep after your watch, lass."
+# The call in the night. Dawn: mist in the neck, the line, "But you'll break it", the call, the herd stands and comes;
+# "Spears"; then they came out of it.
+# Looks: Ash in the half-helm (24/p91) by day and at dawn; bareheaded (24/p97) from dusk to the end of the night.
+# Dagny's braids pinned up tight from p63. Everyone else unchanged.
+# New: scarrow_ridge, scarrow_neck, scarrow_shoulder (part 26), scarrow_camp (sheets, one valley map + a camp map);
+# props company_spear, spear_bundle (sheets). Reused: orders_paper (the order), meat_barrel (Tam's seat),
+# dagny_bucket, gage_pipe, brenna_sword, hessel_crossbow, dagny_axe, tam_ladle.
+# DRAFT 2026-12-10 for Bennet's review.
+part: 25
+part_title: The Forlorn Hope
+cover: p10
+panels:
+  # ── The ridge at noon ───────────────────────────────────────────────────────
+  - id: p01
+    frame: bleed
+    scene_break: true
+    location: scarrow_crest
+    characters: [iron_company, halden_knights]
+    extras: a long column of thousands of soldiers, carts and banners halted along the ridge crest behind the sellswords
+    blocking: the camera stands on the grass right beside the halted column at eye height; the nearest men are on the left, large, seen from the knees up; the column runs away along the track toward one far point just right of the middle, each man, cart and banner smaller than the one before; every head is at the same eye-level horizon line
+    shot: wide eye-level shot along a halted marching column, strong one-point perspective
+    action: 'a whole marching army has stopped dead along the top of a bare ridge: sellswords nearest, then carts, then horsemen and white banners, dwindling into the distance, all standing still and looking the same way, off to the right'
+    lighting: noon on the first cold day of autumn, pale clear light, a thin cold sky
+    text:
+      - {type: narration, text: "Scarrow. The first cold day of autumn."}
+    style_ref: panels/24-p01.png
+  - id: p02
+    frame: wide
+    location: scarrow_ridge
+    characters: []
+    style_ref: panels/24-p01.png
+    camera: {at: [205, 420], look_at: [1200, 420], lens: wide, height: high}
+    blocking: from up here the valley runs straight away into the distance; the narrow neck right below, the gorse shoulders either side, the black-banked beck winding down its length
+    shot: high wide view down a long valley
+    action: a long green valley like a trough lies below, a mile across and three miles long, a beck with burned black banks winding down the middle; its whole floor is speckled grey with lying shapes
+    lighting: noon, pale cold light, a faint shimmer of heat over the valley floor
+  - id: p03
+    frame: full
+    location: scarrow_ridge
+    characters: [ash_drake]
+    pose: {ash_drake: 'hundreds of them lying close together all over the grass like cattle in a fold, low on all four legs, some asleep, a few walking slowly among the others'}
+    camera: {at: [205, 420], look_at: [700, 420], lens: tele, height: high}
+    shot: high telephoto shot of a herd on a valley floor
+    action: hundreds of long grey drakes lie close together all over the valley floor from one side to the other, grey on the green, the way cattle lie at noon; steam rises off their backs in the cold air
+    lighting: noon, cold air, steam rising, heat shimmer over the herd
+  - id: p04
+    frame: inset
+    location: scarrow_ridge
+    characters: [wren]
+    pose: {wren: 'standing on the crest, very still, staring down'}
+    shot: close-up of the lad's face under the helm
+    action: the lad's face under the brim of the dented half-helm, eyes fixed on the valley below, lips pressed together
+    lighting: noon, pale light, the brim's shadow over the brows
+  - id: p05
+    frame: half
+    location: scarrow_ridge
+    characters: [slag_back, ash_drake]
+    pose: {slag_back: 'two of them lying among the grey drakes like black heaps, low on all four short legs', ash_drake: 'lying all round them, low on four legs'}
+    camera: {at: [205, 420], look_at: [900, 380], lens: tele, height: high}
+    shot: telephoto detail of the herd
+    action: broad black humps like heaps of furnace slag lie here and there among the long grey drakes
+    lighting: noon
+  - id: p06
+    frame: half
+    location: scarrow_ridge
+    characters: [cinder_kite]
+    pose: {cinder_kite: 'a flock of twenty standing on one leg in the shallow water, wings folded, like herons, each on exactly two legs'}
+    camera: {at: [205, 420], look_at: [900, 520], lens: tele, height: high}
+    shot: telephoto detail of the beck
+    action: a flock of small grey wyverns stands in the shallows along the black-banked beck, each on one leg, wings folded, like herons
+    lighting: noon, light on the water
+    text:
+      - {type: narration, text: "Packs don't mix."}
+  - id: p07
+    frame: inset
+    location: scarrow_ridge
+    characters: [iron_company]
+    shot: close-up of a sellsword's mouth and stubbled jaw
+    action: a sellsword's lips move, counting under his breath, and stop half-open
+    lighting: noon
+  - id: p08
+    frame: wide
+    location: scarrow_ridge
+    characters: [drover, ash_drake]
+    pose: {drover: 'lying along the beck at the head of the valley, its head down, so still it looks like a long low hill, low on its four legs', ash_drake: 'lying all round it, tiny beside it'}
+    camera: {at: [205, 420], look_at: [1950, 430], lens: tele, height: high}
+    shot: extreme telephoto of the far end of the valley
+    action: at the far end of the valley, among the herd, something huge and dun lies along the beck that looks like a long low hill
+    lighting: noon, heat haze over the far end
+    gap: pause
+  - id: p09
+    frame: tall
+    location: scarrow_ridge
+    characters: [drover, ash_drake]
+    pose: {drover: 'lifting its huge blunt head off the ground, the crest of quills along its neck rising on end, still lying on its four legs', ash_drake: 'small grey shapes lying round it'}
+    camera: {at: [205, 420], look_at: [1950, 430], lens: tele, height: high}
+    shot: telephoto of the dragon lifting its head
+    action: the long dun hill lifts its head; a great crest of spear-long quills rises along its neck the way a dog's hackles go up
+    lighting: noon, haze
+  - id: p10
+    frame: full
+    splash: true
+    location: scarrow_ridge
+    characters: [drover]
+    pose: {drover: 'lying on its four legs with its huge blunt head raised and turned toward the viewer, the quills of its crest standing on end, the dewlap hanging under its jaw'}
+    shot: close portrait of the dragon's head and neck, looking straight up at the viewer
+    action: the Drover, a dragon the size of a barn the colour of dried mud, looks up at the ridge; small deep-set amber eyes under heavy bony brows, a fold of loose skin hanging under its jaw, its crest of quills on end
+    lighting: noon, flat pale light, dust and heat haze around it
+  - id: p11
+    frame: wide
+    location: scarrow_neck
+    characters: [drover]
+    pose: {drover: 'lying on its four legs, head raised, looking up at the ridge, seen from behind its shoulder'}
+    camera: {at: [1990, 400], look_at: [205, 420], lens: tele, height: low}
+    blocking: from behind the dragon's shoulder at the far end of the valley, its raised head and crest huge in the foreground, nothing but empty valley grass beside it and in front of it; two miles off the ridge is a low line against the sky with a thin broken row of specks along it, the army, too small to make out a single man; no people, horses or banners anywhere near the dragon
+    shot: over-the-shoulder telephoto from behind the dragon toward the ridge
+    foreground: "the dragon's raised crest of quills and the back of its head"
+    action: the dragon looks up the whole empty length of the valley at the far ridge, where a thin line of specks stands against the sky
+    lighting: noon
+  - id: p12
+    frame: full
+    location: scarrow_ridge
+    characters: [drover]
+    pose: {drover: 'head raised, the dewlap under its jaw swelling slowly like a bellows'}
+    shot: close-up of the dragon's throat
+    action: the loose fold of skin under the dragon's jaw swells slowly like a bellows filling, the scales on it spreading apart
+    lighting: noon
+  - id: p13
+    frame: wide
+    location: scarrow_ridge
+    characters: [iron_company, halden_knights]
+    pose: {iron_company: 'men along the crest putting their hands to their chests, wincing', halden_knights: 'horses throwing their heads up'}
+    camera: {at: [210, 380], look_at: [205, 460], lens: normal, height: eye}
+    blocking: along the crest, men stand in a row looking down; one after another they put a hand flat to their chests; behind them horses throw up their heads
+    shot: wide shot along the crest of the ridge
+    action: along the ridge men put their hands to their chests at the same moment as if something had struck them there; horses throw their heads up and show the whites of their eyes
+    lighting: noon
+    text:
+      - {type: narration, text: "You didn't hear it."}
+  - id: p14
+    frame: half
+    location: scarrow_camp
+    characters: []
+    extras: a brown sheepdog tied to a wagon wheel, head thrown back, howling
+    style_ref: panels/24-p01.png
+    camera: {at: [20, 30], look_at: [20, 24], lens: normal, height: low}
+    shot: medium shot of a dog by a wagon
+    action: a brown dog tied by a wagon wheel throws its head back and howls
+    lighting: noon
+  - id: p15
+    frame: half
+    location: scarrow_ridge
+    characters: [ash_drake]
+    pose: {ash_drake: 'hundreds of them, every one lifting its head off the grass at the same moment and turning it the same way, still low on four legs'}
+    camera: {at: [205, 420], look_at: [900, 420], lens: tele, height: high}
+    shot: telephoto of the herd
+    action: all over the valley floor every drake lifts its head at once and turns it toward the far end
+    lighting: noon
+  - id: p16
+    frame: inset
+    location: scarrow_ridge
+    characters: [wren]
+    pose: {wren: 'one hand pressed flat over her breastbone through the jerkin, fingers spread'}
+    shot: close-up of a hand pressed to a chest
+    action: a small grimy hand presses flat on the front of a loose brown leather jerkin over the breastbone; underneath, the faintest ember-orange warmth shows between the fingers
+    lighting: noon
+    text:
+      - {type: narration, text: "And the shard lifted its head too."}
+  - id: p17
+    frame: full
+    location: scarrow_ridge
+    characters: [wren, rusk_horse]
+    pose: {wren: 'standing beside the horse with one hand on its neck, staring down into the valley', rusk_horse: 'standing, head up, ears pricked toward the valley'}
+    camera: {at: [190, 410], look_at: [205, 420], lens: normal, height: eye}
+    positions: {wren: [205, 420], rusk_horse: [206, 422]}
+    blocking: the lad stands on the crest at the old grey horse's shoulder, his hand on its neck, both looking down into the valley on the right
+    shot: medium shot from behind and to the side
+    action: the lad stands at the grey horse's shoulder with his hand on its neck, staring down into the valley; his whole body is rigid
+    lighting: noon, pale cold light
+  - id: p18
+    frame: inset
+    location: scarrow_ridge
+    characters: [wren]
+    pose: {wren: 'only her hand in frame, lifted off the horse''s grey neck, trembling'}
+    shot: extreme close-up of a hand
+    action: a small grimy hand lifts off a grey horse's neck; it is shaking
+    lighting: noon
+  - id: p19
+    frame: inset
+    location: scarrow_ridge
+    characters: [wren]
+    pose: {wren: 'tucking her shaking hand into her armpit, arms folded, jaw clenched'}
+    shot: close-up of the lad from the chest up
+    action: the lad tucks the shaking hand into his armpit and folds his arms tight, jaw clenched, eyes still on the valley
+    lighting: noon
+  - id: p20
+    frame: full
+    location: scarrow_ridge
+    characters: [gage, wren]
+    pose: {gage: 'standing beside the lad with the cold pipe in his hand, looking down into the valley for a long time', wren: 'arms folded tight beside him'}
+    camera: {at: [215, 395], look_at: [205, 421], lens: normal, height: eye}
+    positions: {gage: [205, 423], wren: [205, 420]}
+    blocking: the captain stands on the left with the pipe out of his mouth, the lad on the right, both looking down past the camera
+    shot: medium two-shot from the valley side, looking back at the two on the crest
+    action: the grey-bearded captain looks down past the camera for a long time, the cold pipe in his hand
+    props: [gage_pipe]
+    lighting: noon
+  - id: p21
+    frame: inset
+    location: scarrow_ridge
+    characters: [gage]
+    pose: {gage: 'putting the cold pipe back between his teeth, deadpan'}
+    shot: close-up of the captain's face
+    action: the captain puts the pipe back in his teeth with a face like a board
+    props: [gage_pipe]
+    lighting: noon
+    text:
+      - {type: speech, speaker: gage, text: "Well."}
+      - {type: speech, speaker: gage, text: "That's a lot of beef.", wrap: 0.268}
+  # ── The order ───────────────────────────────────────────────────────────────
+  - id: p22
+    frame: wide
+    scene_break: true
+    location: scarrow_camp
+    characters: [herald, iron_company]
+    pose: {herald: 'riding a horse at a walk down the line of camps, a leather satchel at his hip'}
+    camera: {at: [36, 6], look_at: [14, 24], lens: wide, height: eye}
+    blocking: a rider in a quartered crimson-and-gold tabard comes along the reverse slope past the camps at dusk; the company's cook fire burns in the middle
+    shot: wide shot of the camp at dusk
+    action: a herald rides down the line of the free companies' camps at dusk with a satchel of sealed orders; the sellswords at the fire look up
+    lighting: dusk, the last orange light along the ridge crest, the camp in blue shadow, the fire glowing
+    focus: [0.5, 0]
+  - id: p23
+    frame: full
+    location: scarrow_camp
+    characters: [herald, gage]
+    pose: {herald: 'leaning down from the saddle, holding out a folded sealed paper', gage: 'standing by the wagon, reaching up to take it'}
+    camera: {at: [24, 24], look_at: [20, 26], lens: normal, height: eye}
+    positions: {gage: [19, 24], herald: [21, 27]}
+    blocking: at the wagon, the herald leans from his horse on the right and hands down a sealed paper; the captain on the left takes it
+    shot: medium shot
+    action: the herald hands a folded paper with an unbroken red wax seal down to the captain at the wagon
+    props: [orders_paper]
+    lighting: dusk, firelight from the left
+  - id: p24
+    frame: inset
+    location: scarrow_camp
+    characters: [gage]
+    pose: {gage: 'reading the paper by the fire, a thick finger under the line'}
+    shot: close-up of the captain reading
+    action: by the light of the cook fire the captain reads to himself with a thick finger under the line, frowning, lips moving
+    props: [orders_paper]
+    lighting: dusk, firelight from below
+  - id: p25
+    frame: full
+    location: scarrow_camp
+    characters: [gage, dagny, bram_hessel, corin_hessel, old_tam, wren, iron_company]
+    pose: {gage: 'standing by the fire reading the paper aloud, slowly', dagny: 'sitting on her upturned pail, listening', old_tam: 'sitting on his barrel', bram_hessel: 'sitting on the log', corin_hessel: 'sitting on the log', wren: 'sitting on the wagon tongue, bareheaded'}
+    camera: {at: [26, 14], look_at: [20, 21], lens: wide, height: eye}
+    positions: {gage: [20, 22.6], dagny: [22, 20.4], old_tam: [18, 20], bram_hessel: [19.4, 17.6], corin_hessel: [20.6, 17.6], wren: [20, 22.8]}
+    blocking: the captain stands at the north side of the fire by the wagon reading aloud; Tam on his barrel on the left, Dagny on her pail on the right, the twins on the log in the foreground with their backs half to us; the bareheaded lad on the wagon tongue behind the captain
+    shot: wide shot of the company round the fire
+    action: the company sits round the fire in the dusk while the captain reads the paper out loud in his big flat voice, one finger under the line
+    props: [orders_paper, meat_barrel, dagny_bucket]
+    lighting: dusk turning to night, firelight on the faces
+    text:
+      - {type: narration, text: "Advance at first light into the neck. Engage the herd."}
+  - id: p26
+    frame: full
+    location: scarrow_camp
+    characters: [dagny, bram_hessel, corin_hessel, old_tam]
+    pose: {dagny: 'sitting very still', bram_hessel: 'staring at the fire', corin_hessel: 'staring at the fire', old_tam: 'sitting, the ladle across his knees'}
+    shot: medium shot of faces round the fire
+    action: faces in the firelight, listening, going still one after another
+    props: [tam_ladle]
+    lighting: firelight
+    text:
+      - {type: narration, text: "When the beast is spent, on three horns, the Radiants advance."}
+  - id: p27
+    frame: inset
+    location: scarrow_camp
+    characters: [gage]
+    pose: {gage: 'folding the paper closed'}
+    shot: close-up of the captain's hands folding the paper
+    action: the captain's thick hands fold the paper shut along its creases, the broken red seal showing
+    props: [orders_paper]
+    lighting: firelight
+    text:
+      - {type: narration, text: "By order of Sir Halden Brask."}
+  - id: p28
+    frame: wide
+    location: scarrow_ridge
+    characters: []
+    style_ref: panels/24-p01.png
+    camera: {at: [205, 420], look_at: [1200, 420], lens: wide, height: high}
+    shot: wide view of the valley at nightfall
+    action: the dark valley at nightfall far below, the shapes of the herd faint, heat rising off them into the cold
+    lighting: nightfall, deep blue, the last light gone
+    gap: pause
+  - id: p29
+    frame: full
+    location: scarrow_camp
+    characters: [dagny, gage]
+    pose: {dagny: 'sitting on her upturned pail, staring at the captain', gage: 'standing by the fire, the folded paper in his hand'}
+    camera: {at: [17, 17], look_at: [21, 21.5], lens: normal, height: eye}
+    positions: {dagny: [22, 20.4], gage: [20, 22.6]}
+    blocking: Dagny on her pail on the right looks up at the captain standing on the left by the fire
+    shot: medium two-shot across the fire
+    action: the big red-haired axewoman stares at the captain across the fire, very flat
+    props: [orders_paper, dagny_bucket]
+    lighting: night, firelight
+    text:
+      - {type: speech, speaker: dagny, text: "When the beast is spent.", at: [0.767, 0.125], to: [0.82, 0.32]}
+      - {type: speech, speaker: gage, text: "That's what it says.", wrap: 0.237}
+  - id: p30
+    frame: full
+    location: scarrow_camp
+    characters: [dagny, gage]
+    pose: {dagny: 'leaning forward on her pail, jabbing a finger at the ground', gage: 'standing, face unmoved'}
+    camera: {at: [17, 17], look_at: [21, 21.5], lens: normal, height: eye}
+    positions: {dagny: [22, 20.4], gage: [20, 22.6]}
+    blocking: Dagny on the right leans forward and jabs a finger down; the captain on the left doesn't move
+    shot: medium two-shot across the fire
+    action: Dagny jabs a finger at the ground between them; the captain looks back at her without moving
+    props: [dagny_bucket]
+    lighting: night, firelight
+    text:
+      - {type: speech, speaker: dagny, text: "Spent on us.", at: [0.682, 0.206], to: [0.681, 0.403], wrap: 0.171}
+      - {type: speech, speaker: gage, text: "That's what it means.", wrap: 0.28}
+  - id: p31
+    frame: full
+    location: scarrow_camp
+    characters: [dagny]
+    pose: {dagny: 'on her feet, swearing furiously, both fists up, braids swinging'}
+    shot: low medium shot
+    action: Dagny is on her feet swearing at the sky, both fists up, her long copper braids swinging, her face red; nobody stops her
+    lighting: night, firelight from below
+    text:
+      - {type: shout, speaker: dagny, text: "—!!"}
+  - id: p32
+    frame: inset
+    location: scarrow_camp
+    characters: [dagny]
+    pose: {dagny: 'sitting slumped on her upturned pail with her face in her big hands'}
+    shot: medium close-up
+    action: Dagny sits down heavily on her upturned pail and puts her face in her hands
+    props: [dagny_bucket]
+    lighting: night, firelight
+  - id: p33
+    frame: half
+    location: scarrow_camp
+    characters: [bram_hessel]
+    pose: {bram_hessel: 'sitting on the log, elbows on knees, not grinning'}
+    shot: close-up
+    action: one of the blond twins sits on the log staring into the fire, not grinning for once
+    lighting: night, firelight
+    text:
+      - {type: speech, speaker: bram_hessel, text: "It's the Wethers."}
+  - id: p34
+    frame: half
+    location: scarrow_camp
+    characters: [corin_hessel]
+    pose: {corin_hessel: 'sitting on the log, elbows on knees, staring at the fire'}
+    shot: close-up
+    action: his identical brother beside him stares at the fire
+    lighting: night, firelight
+    text:
+      - {type: speech, speaker: corin_hessel, text: "It's the Wethers with a dragon on the end.", at: [0.505, 0.75], to: [0.41, 0.465]}
+  - id: p35
+    frame: wide
+    location: scarrow_camp
+    characters: [iron_company]
+    pose: {iron_company: 'a few sellswords sitting in the dark beyond the firelight, faces hidden'}
+    camera: {at: [20, 20], look_at: [20, 8], lens: normal, height: eye}
+    shot: wide shot past the fire into the dark
+    action: beyond the edge of the firelight, sellswords sit in the dark, only the shapes of shoulders and the gleam of a steel cap showing
+    lighting: night, the firelight dying away into darkness
+    text:
+      - {type: speech, speaker: offpanel, text: "Three horns. If they come."}
+  - id: p36
+    frame: inset
+    location: scarrow_camp
+    characters: [gage]
+    pose: {gage: putting the folded paper inside his long buff coat}
+    shot: close-up of the captain
+    action: the captain puts the folded order away inside his buff leather coat
+    props: [orders_paper]
+    lighting: night, firelight
+    text:
+      - {type: speech, speaker: gage, text: "It's the contract.", wrap: 0.243}
+  - id: p37
+    frame: full
+    location: scarrow_camp
+    characters: [gage, dagny, old_tam, iron_company]
+    pose: {gage: 'standing by the fire speaking quietly to the whole ring, hands at his sides', dagny: 'sitting on her pail, face lifted from her hands', old_tam: sitting on his barrel}
+    camera: {at: [20, 15], look_at: [20, 22], lens: wide, height: eye}
+    positions: {gage: [20, 22.6], dagny: [22, 20.4], old_tam: [18, 20]}
+    blocking: the captain stands at the far side of the fire facing the ring, Tam on the left, Dagny on the right
+    shot: wide shot across the fire
+    action: the captain talks to the whole ring round the fire, not loudly; every face is turned to him
+    props: [meat_barrel, dagny_bucket]
+    lighting: night, firelight
+    text:
+      - {type: speech, speaker: gage, text: "We signed for the campaign. All of it. Not the bits we liked.", at: [0.291, 0.021], to: [0.423, 0.123]}
+      - {type: speech, speaker: gage, text: "Break it, and we're sixty men with swords and no pay. You know what that's called.", to: [0.474, 0.36], at: [0.493, 0.806]}
+  - id: p38
+    frame: half
+    location: scarrow_camp
+    characters: [iron_company]
+    shot: close-up of a sellsword in the dark
+    action: a scarred sellsword at the edge of the firelight answers without looking up
+    lighting: night, firelight
+    text:
+      - {type: speech, speaker: iron_company, text: "Bandits.", to: [0.343, 0.525]}
+  - id: p39
+    frame: half
+    location: scarrow_camp
+    characters: [gage]
+    pose: {gage: 'taking the cold pipe out of his mouth'}
+    shot: close-up
+    action: the captain takes the cold pipe out of his mouth
+    props: [gage_pipe]
+    lighting: night, firelight
+    text:
+      - {type: speech, speaker: gage, text: "Bandits. Or dead."}
+  - id: p40
+    frame: full
+    location: scarrow_camp
+    characters: [gage]
+    pose: {gage: standing by the fire turning the cold pipe in his fingers}
+    shot: medium shot
+    action: the captain turns the cold pipe in his fingers and looks at it as he talks
+    props: [gage_pipe]
+    lighting: night, firelight from below
+    text:
+      - {type: speech, speaker: gage, text: "Twenty-two years. We've never once broken a contract. That's why we get them.", at: [0.746, 0.063], to: [0.399, 0.196]}
+      - {type: speech, speaker: gage, text: "When the Iron Company signs, it comes.", at: [0.4, 0.541], to: [0.399, 0.196]}
+  - id: p41
+    frame: full
+    location: scarrow_camp
+    characters: [gage, old_tam]
+    pose: {gage: putting the pipe back in his teeth, old_tam: getting up off his barrel}
+    camera: {at: [22, 15], look_at: [19, 21], lens: normal, height: eye}
+    positions: {gage: [20, 22.6], old_tam: [18, 20]}
+    blocking: the captain at the back by the fire, Tam getting up off his barrel on the left
+    shot: medium two-shot
+    action: the captain puts his pipe back; old Tam heaves himself up off his barrel to see to the pot
+    props: [gage_pipe, meat_barrel, tam_pot]
+    lighting: night, firelight
+    text:
+      - {type: speech, speaker: gage, text: "Anybody wants to go, goes tonight. Before. Not after.", to: [0.647, 0.129], at: [0.437, 0.082]}
+      - {type: speech, speaker: gage, text: "Tam. Is there anything in that pot?", to: [0.77, 0.427], wrap: 0.242, at: [0.806, 0.556]}
+      - {type: speech, speaker: old_tam, text: "There's always something in the pot.", to: [0.374, 0.35], wrap: 0.256, at: [0.285, 0.673]}
+  - id: p42
+    frame: wide
+    location: scarrow_camp
+    characters: [iron_company, old_tam]
+    pose: {old_tam: 'stirring the pot with the ladle', iron_company: 'sitting round the fire, nobody getting up'}
+    camera: {at: [36, 20], look_at: [20, 20], lens: wide, height: high}
+    shot: high wide shot of the ring round the fire
+    action: the whole company sits on round the fire; nobody gets up, nobody goes to the horse line; Tam stirs the pot
+    props: [tam_pot, tam_ladle]
+    lighting: night, firelight
+    text:
+      - {type: narration, text: "Nobody went."}
+  - id: p43
+    frame: full
+    location: scarrow_camp
+    characters: [bram_hessel, corin_hessel]
+    pose: {bram_hessel: 'sitting shoulder to shoulder with his twin, one hand raised beside his face with the first two fingers up, his other hand out of frame', corin_hessel: 'sitting shoulder to shoulder with his twin, grinning sideways at him, both hands below the bottom of the frame'}
+    shot: close two-shot of the twins from the chest up
+    action: the blond twins sit shoulder to shoulder by the fire; one holds up two fingers with his gap-toothed grin, the other grins back at him, taking the bet; only that one raised hand is in the picture
+    lighting: night, firelight
+    text:
+      - {type: speech, speaker: bram_hessel, text: "Two silver says I kill more than you."}
+      - {type: speech, speaker: corin_hessel, text: "Done. And another says you're dead by noon."}
+  - id: p44
+    frame: full
+    location: scarrow_camp
+    characters: [bram_hessel, corin_hessel]
+    pose: {bram_hessel: 'turning to his brother, indignant', corin_hessel: 'shrugging, deadpan'}
+    shot: medium two-shot
+    action: one twin turns to the other, indignant; the other shrugs
+    lighting: night, firelight
+    text:
+      - {type: speech, speaker: bram_hessel, text: "If I'm dead, how are you going to collect?"}
+      - {type: speech, speaker: corin_hessel, text: "I'll take it off your body.", to: [0.696, 0.206], at: [0.649, 0.11]}
+  - id: p45
+    frame: full
+    location: scarrow_camp
+    characters: [bram_hessel, corin_hessel, iron_company]
+    pose: {bram_hessel: pulling a disgusted face, corin_hessel: grinning, iron_company: one or two laughing a little behind them}
+    shot: medium shot
+    action: one twin pulls a face of disgust, the other grins; behind them somebody laughs a little
+    lighting: night, firelight
+    text:
+      - {type: speech, speaker: bram_hessel, text: "That's disgusting.", wrap: 0.273}
+      - {type: speech, speaker: corin_hessel, text: "That's brotherly.", wrap: 0.245, to: [0.653, 0.205]}
+  - id: p46
+    frame: full
+    location: scarrow_camp
+    characters: [brother_odo, iron_company]
+    pose: {brother_odo: 'walking slowly round the ring, his hand resting on the head of a seated sellsword', iron_company: 'one bowing his head under the hand, another turning away'}
+    shot: medium shot
+    action: the round little priest goes quietly round the ring, resting his hand on each man's head for a moment and murmuring; one bows his head, one doesn't
+    lighting: night, firelight
+  - id: p47
+    frame: full
+    location: scarrow_camp
+    characters: [brother_odo, wren]
+    pose: {brother_odo: standing beside the lad with his hand resting lightly on the top of her bare head, wren: 'sitting on the wagon tongue, bareheaded, looking up at him'}
+    camera: {at: [22, 21], look_at: [20, 22.6], lens: normal, height: eye}
+    positions: {wren: [20, 22.6], brother_odo: [19.4, 23.2]}
+    blocking: the bareheaded lad sits on the wagon tongue on the right; the priest stands on the left, his hand on her dark cropped hair
+    shot: medium two-shot
+    action: the priest rests his warm plump hand lightly on the lad's cropped dark hair; the lad looks up at him
+    lighting: night, firelight
+    text:
+      - {type: speech, speaker: brother_odo, text: "The Dawn keep you, child.", at: [0.762, 0.104], to: [0.435, 0.157]}
+      - {type: speech, speaker: brother_odo, text: "Whoever you are.", wrap: 0.223, at: [0.318, 0.329], to: [0.435, 0.157]}
+  # ── The ridge at night ──────────────────────────────────────────────────────
+  - id: p48
+    frame: wide
+    scene_break: true
+    location: scarrow_ridge
+    characters: [wren]
+    pose: {wren: 'lying flat on her stomach in the cold grass at the very edge of the crest, chin on her folded arms, looking down'}
+    camera: {at: [180, 400], look_at: [205, 420], lens: normal, height: low}
+    blocking: the lad lies alone on his stomach at the edge of the crest, the drop in front of him, the valley beyond
+    shot: low wide shot from behind and to the side
+    action: the bareheaded lad lies alone on his stomach in the cold grass at the edge of the ridge, chin on his arms, looking down into the valley
+    lighting: night seen with night-sight, all a cold colourless silver, sharp and clear as moonlight though there is no moon, the stars overhead
+  - id: p49
+    frame: tall
+    location: scarrow_ridge
+    characters: [ash_drake, slag_back]
+    pose: {ash_drake: 'hundreds lying close together all over the valley floor, low on four legs', slag_back: 'a few lying among them'}
+    camera: {at: [205, 420], look_at: [1000, 420], lens: wide, height: high}
+    shot: high view down the valley at night
+    action: the whole herd lies all over the valley floor in silver, hundreds of shapes, their heat going up off them into the cold in a long slow shimmer
+    lighting: night-sight, cold colourless silver, heat shimmer rising
+  - id: p50
+    frame: full
+    location: scarrow_ridge
+    extras: hundreds of sleeping drakes lie all over the valley floor between, each a small dark hump
+    characters: [drover]
+    pose: {drover: 'far away at the head of the valley, lying along the beck, its head resting on its forelegs, its crest flat, its two eyes open, two tiny points of light turned toward the viewer'}
+    camera: {at: [205, 420], look_at: [1950, 430], lens: normal, height: high}
+    shot: high wide view down the whole valley, the dragon small and far off
+    action: far off at the head of the valley the dragon lies along the black line of the beck, small in the picture, no wider than one eighth of the frame, yet many times the size of the sleeping drakes round it; its head is on its forelegs and its open eyes look up toward the viewer
+    lighting: night-sight, cold silver, no glow
+  - id: p51
+    frame: inset
+    location: scarrow_ridge
+    characters: [wren]
+    pose: {wren: 'lying on her stomach, chin on her arms, eyes on the valley'}
+    shot: extreme close-up of eyes under a dark fringe
+    action: the lad's eyes under the dark ragged fringe, steady, looking down
+    lighting: night-sight, silver
+    text:
+      - {type: narration, text: "It could see me. I think."}
+  - id: p52
+    frame: half
+    location: scarrow_camp
+    characters: []
+    style_ref: panels/24-p95.png
+    camera: {at: [30, 10], look_at: [5, 9], lens: normal, height: eye}
+    shot: medium shot of a tent door
+    action: the captain's grey tent at night, a lantern burning inside its open door, a shadow moving on the canvas
+    lighting: night, lantern light in the door
+    text:
+      - {type: narration, text: "Tell Gage? He'd still go in."}
+  - id: p53
+    frame: half
+    location: scarrow_ridge
+    characters: [ash_drake]
+    pose: {ash_drake: 'dozens lying asleep along both banks of the beck, low on four legs'}
+    camera: {at: [205, 420], look_at: [1000, 500], lens: tele, height: high}
+    shot: telephoto down the beck
+    action: drakes lie asleep along both banks of the beck all the way to the far end, hundreds of them
+    lighting: night-sight, silver
+    text:
+      - {type: narration, text: "Alone? Dead halfway up the beck."}
+  - id: p54
+    frame: half
+    location: scarrow_camp
+    characters: [rusk_horse]
+    pose: {rusk_horse: 'standing tethered on the horse line, dozing, one hind hoof cocked'}
+    camera: {at: [20, 30], look_at: [20, 36], lens: normal, height: eye}
+    shot: medium shot of a horse on a line
+    action: the old grey horse dozes on the horse line in the dark among the others, saddle off
+    lighting: night, faint firelight
+    text:
+      - {type: narration, text: "Ride away? They'd go without me."}
+  - id: p55
+    frame: half
+    location: scarrow_neck
+    characters: []
+    style_ref: panels/24-p01.png
+    camera: {at: [470, 597], look_at: [700, 560], lens: wide, height: eye}
+    shot: wide shot of the empty neck at night
+    action: the empty neck of the valley at night, flat grass between the gorse shoulders, the beck glinting, the herd's shapes beyond
+    lighting: night-sight, silver
+    text:
+      - {type: narration, text: "Every road went into the valley."}
+  - id: p56
+    frame: full
+    location: scarrow_ridge
+    characters: [wren]
+    pose: {wren: 'lying on her stomach, one hand open on the grass in front of her, looking at it'}
+    shot: medium close-up over the lad's shoulder at her hand on the grass
+    action: the lad's hand lies open on the cold grass at the edge of the crest; he looks at it
+    lighting: night-sight, silver
+    text:
+      - {type: narration, text: "In the smoke, I'd stop being a lad."}
+  - id: p57
+    frame: wide
+    location: scarrow_ridge
+    characters: [radiants]
+    pose: {radiants: 'a few sitting apart on the crest far along the ridge, small, faint white-gold light at their edges'}
+    camera: {at: [205, 420], look_at: [205, 700], lens: tele, height: eye}
+    shot: telephoto along the ridge crest
+    action: far along the ridge, a few white-robed warrior-priests sit apart round a small fire, a faint warm white-gold light at the edges of their bodies
+    lighting: night-sight silver, with one small warm white-gold glow far off
+    text:
+      - {type: narration, text: "Radiant shows.", at: [0.185, 0.833]}
+  - id: p58
+    frame: full
+    location: scarrow_ridge
+    characters: [drover]
+    pose: {drover: 'lying with its head on its forelegs, eyes open, looking straight up the valley at the viewer'}
+    shot: close-up of the dragon's head resting on its forelegs
+    action: the dragon's huge blunt head on its forelegs, small deep-set eyes open, looking back
+    lighting: night-sight silver, no glow
+  - id: p59
+    frame: inset
+    location: scarrow_ridge
+    characters: [wren]
+    pose: {wren: 'lying on her stomach, one hand pressed under her breastbone'}
+    shot: close-up of the lad's face and the hand at her breastbone
+    action: the lad presses a hand under his breastbone, his face set and uneasy
+    lighting: night-sight, silver
+    text:
+      - {type: narration, text: "We wanted the same thing. I didn't like that."}
+  # ── The night before ────────────────────────────────────────────────────────
+  - id: p60
+    frame: wide
+    scene_break: true
+    location: scarrow_camp
+    characters: [iron_company]
+    pose: {iron_company: 'sitting quietly round the fire, nobody talking'}
+    camera: {at: [36, 10], look_at: [20, 21], lens: wide, height: high}
+    shot: high wide shot of the camp at night
+    action: the camp at night, quieter than usual, the company round a low fire under the stars
+    lighting: night, the fire low and orange, stars
+  - id: p61
+    frame: full
+    location: scarrow_camp
+    characters: [old_tam]
+    pose: {old_tam: 'sitting on his barrel with the long ladle across his knees, singing softly, eyes half shut'}
+    shot: medium shot
+    action: old Tam sits on his barrel with the ladle across his knees, singing very softly, an old slow tune
+    props: [meat_barrel, tam_ladle]
+    lighting: night, low firelight
+    text:
+      - {type: narration, text: "An old hill tune. I'd never heard him sing it."}
+  - id: p62
+    frame: inset
+    location: scarrow_camp
+    characters: [old_tam]
+    pose: {old_tam: 'looking across the fire, still singing, something moving behind his face'}
+    shot: close-up of Tam's face
+    action: the old cook looks across the fire mid-song; something moves behind his bright blue eyes and is gone
+    lighting: night, firelight
+  - id: p63
+    frame: full
+    location: scarrow_camp
+    characters: [dagny]
+    pose: {dagny: 'sitting on her upturned pail by the fire, braiding her hair up tight against her head by feel, no mirror'}
+    shot: medium shot
+    action: Dagny sits on her pail by the fire doing her copper braids up again tight against her head by feel, quick and sure
+    props: [dagny_bucket]
+    lighting: night, firelight
+  - id: p64
+    frame: inset
+    location: scarrow_camp
+    characters: [dagny]
+    pose: {dagny: 'only her hands and the side of her head in frame, pinning a braid flat'}
+    shot: extreme close-up of big freckled hands at a braid
+    action: big freckled hands pin a tight copper braid flat against the side of her head
+    lighting: firelight
+  - id: p65
+    frame: half
+    location: scarrow_camp
+    characters: [bram_hessel, corin_hessel]
+    pose: {bram_hessel: 'asleep sitting on the log, back to back with his brother', corin_hessel: 'asleep, back to back with his brother'}
+    shot: medium shot
+    action: the twins sleep sitting on the log back to back, heads lolling
+    lighting: firelight
+  - id: p66
+    frame: half
+    location: scarrow_camp
+    characters: [brother_odo]
+    pose: {brother_odo: 'kneeling by the wagon wheel, hands folded, lips moving'}
+    shot: medium shot
+    action: the priest kneels by the big wagon wheel praying, his lips moving
+    lighting: firelight
+  - id: p67
+    frame: full
+    location: scarrow_camp
+    characters: [wren]
+    pose: {wren: 'sitting on the wagon tongue, bareheaded, elbows on knees, looking round the ring'}
+    shot: medium shot
+    action: the bareheaded lad sits in his place looking round the ring at each of them in turn
+    lighting: night, firelight
+    text:
+      - {type: narration, text: "I counted them. Wondered which."}
+  - id: p68
+    frame: full
+    location: scarrow_camp
+    characters: [gage]
+    pose: {gage: 'crouching, only his arm and hand in frame, scratching lines in the dirt with a stick'}
+    shot: overhead close shot of the ground
+    action: a stick held in a thick hand scratches a long line in the dirt with a short hook at one end against a curved hill, and small marks along it
+    lighting: dusk, firelight
+    text:
+      - {type: narration, text: "At dusk. The left of the neck."}
+      - {type: speech, speaker: gage, text: "Me at the corner. Ash. Dagny. Twins behind."}
+  - id: p69
+    frame: inset
+    location: scarrow_camp
+    characters: [old_tam]
+    pose: {old_tam: 'leaning in over the scratched lines, grinning his gap-toothed grin'}
+    shot: close-up of Tam
+    action: old Tam grins over the drawing in the dirt
+    lighting: dusk, firelight
+    text:
+      - {type: speech, speaker: old_tam, text: "Somebody's got to hand you lot spears. You always break them."}
+  # ── First watch ─────────────────────────────────────────────────────────────
+  - id: p70
+    frame: wide
+    scene_break: true
+    location: scarrow_camp
+    characters: [wren]
+    pose: {wren: 'sitting alone on the end of the wagon tongue at the edge of the firelight, on watch'}
+    camera: {at: [14, 14], look_at: [24, 24], lens: wide, height: eye}
+    positions: {wren: [20, 22]}
+    blocking: the lad sits on the end of the wagon tongue, the fire low behind; the ridge black against the stars ahead
+    shot: wide shot
+    action: the lad keeps first watch alone on the wagon tongue at the edge of the firelight, looking up at the ridge against the stars
+    lighting: night, low red fire, stars
+  - id: p71
+    frame: full
+    location: scarrow_camp
+    characters: [gage, wren]
+    pose: {gage: 'sitting down beside the lad on the wagon tongue, the cold pipe in his teeth', wren: 'sitting, looking at the ridge'}
+    camera: {at: [23, 19], look_at: [20, 22], lens: normal, height: eye}
+    positions: {gage: [20, 22.6], wren: [20, 22]}
+    blocking: the captain sits on the wagon tongue on the left, the lad on the right; neither looks at the other
+    shot: medium two-shot from the front
+    action: the captain sits down beside the lad on the wagon tongue without a word; they both look ahead into the dark
+    props: [gage_pipe]
+    lighting: night, low red firelight from the side
+  - id: p72
+    frame: inset
+    location: scarrow_camp
+    characters: [gage]
+    pose: {gage: 'only his mouth and jaw in frame, the pipe in his teeth'}
+    shot: extreme close-up of the pipe
+    action: the short black pipe in the captain's teeth; the bowl is cold and empty, never once lit
+    props: [gage_pipe]
+    lighting: night, firelight
+  - id: p73
+    frame: full
+    location: scarrow_camp
+    characters: [wren, gage]
+    pose: {wren: turning her head to the captain, gage: taking the pipe out of his mouth and looking at it}
+    camera: {at: [23, 19], look_at: [20, 22], lens: normal, height: eye}
+    positions: {gage: [20, 22.6], wren: [20, 22]}
+    blocking: the lad on the right turns to ask; the captain on the left takes the pipe out and looks at it
+    shot: medium two-shot
+    action: the lad asks; the captain takes the pipe out of his mouth and looks at it
+    props: [gage_pipe]
+    lighting: night, firelight
+    text:
+      - {type: speech, speaker: wren, text: "Why don't you ever light it?", at: [0.761, 0.057], to: [0.774, 0.176]}
+      - {type: speech, speaker: gage, text: "Bought the tobacco twenty years ago. Good stuff, from the south.", at: [0.394, 0.523], to: [0.37, 0.194]}
+  - id: p74
+    frame: full
+    location: scarrow_camp
+    characters: [gage]
+    pose: {gage: 'turning the pipe over in his fingers, looking at it'}
+    shot: medium close-up
+    action: the captain turns the pipe over in his thick fingers, half smiling at it
+    props: [gage_pipe]
+    lighting: night, firelight
+    text:
+      - {type: speech, speaker: gage, text: "I'd smoke it the day I was paid off for good. A porch somewhere, my boots off."}
+      - {type: speech, speaker: gage, text: "It's in a tin in my kit. I take it out sometimes and smell it.", to: [0.393, 0.341]}
+  - id: p75
+    frame: inset
+    location: scarrow_camp
+    characters: [gage]
+    pose: {gage: putting the pipe back in his teeth}
+    shot: close-up
+    action: the captain puts the pipe back
+    props: [gage_pipe]
+    lighting: night, firelight
+    text:
+      - {type: speech, speaker: gage, text: "Never been paid off for good yet.", at: [-0.041, 0.725], to: [0.438, 0.38]}
+  - id: p76
+    frame: full
+    location: scarrow_camp
+    characters: [gage, wren]
+    facing: {gage: back, wren: back}
+    pose: {gage: 'sitting on the wagon tongue, waiting', wren: 'sitting beside him, silent'}
+    camera: {at: [17, 21.5], look_at: [30, 23], lens: normal, height: eye}
+    positions: {gage: [20, 22.6], wren: [20, 22]}
+    blocking: from behind, the two sit side by side on the wagon tongue looking at the ridge against the stars, the captain on the left, the lad on the right
+    shot: medium shot from behind the two of them
+    action: the big captain and the small lad sit side by side on the wagon tongue in silence, looking at the ridge
+    lighting: night, starlight, the fire behind them
+    text:
+      - {type: narration, text: "He'd been waiting a year. For me."}
+  - id: p77
+    frame: inset
+    location: scarrow_camp
+    characters: [wren]
+    pose: {wren: 'sitting very still, mouth closed, eyes on the ridge'}
+    shot: close-up of the lad's face
+    action: the lad's face in profile, mouth shut, saying nothing
+    lighting: night, faint firelight
+    gap: pause
+  - id: p78
+    frame: full
+    location: scarrow_camp
+    characters: [gage, wren]
+    pose: {gage: 'standing up slowly, his hand resting on the lad''s shoulder', wren: 'sitting, not looking up'}
+    camera: {at: [23, 19], look_at: [20, 22], lens: normal, height: eye}
+    positions: {gage: [20, 22.8], wren: [20, 22]}
+    blocking: the captain stands on the left with his big hand on the seated lad's shoulder; the lad on the right doesn't look up
+    shot: medium shot
+    action: the captain gets up slowly and rests his hand on the lad's shoulder
+    lighting: night, firelight
+    text:
+      - {type: speech, speaker: gage, text: "Get some sleep after your watch, lass.", at: [0.552, 0.668], to: [0.744, 0.45]}
+  - id: p79
+    frame: inset
+    location: scarrow_camp
+    characters: [wren]
+    pose: {wren: 'sitting, eyes wide, not answering'}
+    shot: extreme close-up of the lad's eyes
+    action: the lad's eyes, wide open, not moving
+    lighting: night, firelight
+    text:
+      - {type: narration, text: "The first time. I didn't answer it."}
+  - id: p80
+    frame: half
+    location: scarrow_camp
+    characters: [gage]
+    facing: {gage: back}
+    pose: {gage: 'walking away toward his tent'}
+    camera: {at: [20, 22], look_at: [5, 9], lens: normal, height: eye}
+    shot: medium shot from behind
+    action: the captain walks away to his tent, its lantern burning in the door
+    lighting: night, lantern light ahead
+  - id: p81
+    frame: half
+    location: scarrow_camp
+    characters: []
+    style_ref: panels/24-p95.png
+    camera: {at: [20, 22], look_at: [5, 9], lens: normal, height: eye}
+    shot: medium shot of the tent
+    action: the lamp in the captain's tent goes out; the tent is dark
+    lighting: night, dark, starlight only
+  # ── The call in the night ───────────────────────────────────────────────────
+  - id: p82
+    frame: full
+    location: scarrow_camp
+    characters: [dagny, iron_company]
+    pose: {dagny: 'asleep on the ground beside her upturned pail, one big hand resting on the haft of her axe, which lies flat on the grass beside her with its whole head in clear view', iron_company: asleep in blankets round the dead fire}
+    shot: medium shot
+    action: 'the fire has burned down to red; Dagny sleeps on the ground by her pail with her braids done up tight and her hand on her axe; others snore in their blankets. The axe matches its sheet exactly: one straight ash haft about 1 m long, and one big solid wedge-shaped steel head, as tall as her forearm is long, set square across the top end of the haft, with the short flat poll behind.'
+    props: [dagny_bucket, dagny_axe]
+    lighting: night, the embers glowing red
+  - id: p83
+    frame: wide
+    location: scarrow_ridge
+    characters: []
+    style_ref: panels/24-p01.png
+    camera: {at: [100, 400], look_at: [205, 420], lens: wide, height: low}
+    shot: low wide shot of the ridge against the sky
+    action: the black line of the ridge against a sky full of slow stars
+    lighting: deep night, stars
+  - id: p84
+    frame: wide
+    location: scarrow_ridge
+    characters: [ash_drake]
+    pose: {ash_drake: 'hundreds all over the valley floor lifting their heads at once in the dark, low on four legs'}
+    camera: {at: [205, 420], look_at: [1000, 420], lens: wide, height: high}
+    shot: high wide view of the valley at night
+    action: in the dark valley every drake lifts its head at the same moment
+    lighting: night-sight, cold colourless silver
+  - id: p85
+    frame: inset
+    location: scarrow_camp
+    characters: [wren]
+    pose: {wren: 'on watch on the wagon tongue, a hand at her breastbone, eyes toward the ridge'}
+    shot: close-up
+    action: the lad on watch puts a hand to his chest and looks toward the ridge; around him everyone sleeps
+    lighting: night, embers
+    text:
+      - {type: narration, text: "Nobody else woke."}
+  # ── Dawn: the neck ──────────────────────────────────────────────────────────
+  - id: p86
+    frame: bleed
+    scene_break: true
+    location: scarrow_neck
+    characters: [iron_company]
+    pose: {iron_company: 'hundreds of soldiers walking down into the mist in silence, in loose lines, spears on their shoulders'}
+    camera: {at: [300, 400], look_at: [500, 400], lens: wide, height: high}
+    blocking: seen from high on the slope above, four companies walk down into a white bank of mist lying along the neck and spread out across it from one gorse shoulder to the other
+    shot: high wide shot of the neck at dawn
+    action: four free companies walk down in silence into a white bank of mist lying waist-high along the neck, and spread out across it from shoulder to shoulder
+    lighting: grey dawn, cold, mist glowing pale
+  - id: p87
+    frame: wide
+    location: scarrow_neck
+    characters: [iron_company]
+    pose: {iron_company: 'a long line of men standing on the grass with spears upright, whole standing figures, the mist round them thin enough to see their belts, legs and boots through it as dim grey shapes'}
+    camera: {at: [494, 597], look_at: [480, 400], lens: tele, height: eye}
+    blocking: looking south along the line from its north end, a quarter of a mile of men standing shoulder to shoulder; a thin, torn, waist-high mist drifts between and in front of them, and every man's legs show through it down to the ground
+    shot: telephoto along the line
+    action: the line stands across the neck in thin drifting waist-high mist, their legs dim but clearly there through it, the line fading into grey in the distance
+    lighting: grey dawn, mist
+    ratio: 1
+    focus: [1, 0.5]
+  - id: p88
+    frame: full
+    location: scarrow_neck
+    characters: [gage, wren, dagny, bram_hessel, corin_hessel, old_tam]
+    pose: {gage: 'standing at the corner of the line with a spear, the cold pipe in his teeth', wren: 'standing on his right in the half-helm, the sword in her hand', dagny: 'standing on her right, the axe resting on her shoulder with its big head up behind the shoulder in clear view, braids pinned tight to her head', bram_hessel: kneeling behind with a spanned crossbow, corin_hessel: kneeling behind with a spanned crossbow, old_tam: standing behind the captain with a bundle of spears under one arm and the ladle stuck through his belt}
+    camera: {at: [507, 594], look_at: [500, 597], lens: normal, height: eye}
+    positions: {gage: [500, 598], wren: [500, 597], dagny: [500, 596], bram_hessel: [497, 597], corin_hessel: [497, 596], old_tam: [498, 598.6]}
+    blocking: seen from in front of the line, the steep gorse slope of the north shoulder rises on the right; the captain stands at the corner against it, the lad in the half-helm to his left in the picture, Dagny beyond; the twins kneel behind them; old Tam behind the captain with the spears
+    shot: medium-wide shot of the company at the corner, from the valley side
+    action: 'the Iron Company holds the corner of the line in the mist; the captain with spear and pipe, the small lad with a plain longsword, the big axewoman, the kneeling twins, and old Tam behind with a bundle of spare spears and his ladle stuck through his belt. The axe matches its sheet exactly: one straight ash haft about 1 m long, and one big solid wedge-shaped steel head, as tall as her forearm is long, set square across the top end of the haft, with the short flat poll behind.'
+    props: [company_spear, brenna_sword, dagny_axe, hessel_crossbow, spear_bundle, tam_ladle, gage_pipe]
+    lighting: grey dawn, mist round their legs
+  - id: p89
+    frame: wide
+    location: scarrow_ridge
+    characters: [halden_knights, radiants]
+    pose: {halden_knights: 'sitting their horses in a long still white line along the crest', radiants: 'a little apart from them, still, a faint white-gold light at their edges'}
+    camera: {at: [480, 597], look_at: [205, 600], lens: tele, height: low}
+    shot: low telephoto up at the ridge from the line
+    action: up on the ridge behind, the vanguard sits its horses in a long white line against the sky; the Radiants a little apart; the banners hang limp in the still air
+    lighting: grey dawn, the sky pale behind them
+  - id: p90
+    frame: full
+    location: scarrow_neck
+    characters: [old_tam, gage]
+    pose: {old_tam: 'standing close behind the captain, one closed fist round the middle of an upright spear shaft that he holds forward past the captain''s shoulder, his other arm down out of frame', gage: 'looking straight ahead, his own spear upright in his far hand'}
+    camera: {at: [503, 600], look_at: [499, 598], lens: normal, height: eye}
+    positions: {gage: [500, 598], old_tam: [498, 598.6]}
+    blocking: Tam behind on the left holds a spear forward over the captain's shoulder; the captain on the right looks ahead into the mist
+    shot: medium close two-shot from the waist up
+    action: old Tam holds out a second spear past the captain's shoulder, his fist wrapped simply round the shaft, thumb over fingers
+    props: [company_spear]
+    lighting: grey dawn, mist
+    text:
+      - {type: speech, speaker: old_tam, text: "You've already got one. But you'll break it."}
+  - id: p91
+    frame: inset
+    location: scarrow_neck
+    characters: [gage]
+    pose: {gage: 'only his hand and the spear in frame, driving the butt into the turf'}
+    shot: close-up of a hand planting a spear
+    action: a thick hand drives the second spear's butt into the turf beside him so it stands upright in the mist
+    props: [company_spear]
+    lighting: grey dawn, mist
+  - id: p92
+    frame: wide
+    location: scarrow_neck
+    characters: [iron_company, dagny]
+    pose: {iron_company: a man in the line putting his hand up to his breastbone without knowing it, dagny: 'standing in the line, braced, the axe held upright in front of her in both hands, one hand above the other on the same haft, its head up at shoulder height'}
+    camera: {at: [530, 594], look_at: [500, 595], lens: normal, height: eye}
+    positions: {dagny: [500, 596]}
+    blocking: in the line, the man on Dagny's right puts his hand to his chest; all along the line men flinch
+    shot: wide shot along the front of the line
+    action: 'all along the line men feel something in their chests at once; the man beside Dagny puts his hand up to his breastbone. The axe matches its sheet exactly: one straight ash haft about 1 m long, and one big solid wedge-shaped steel head, as tall as her forearm is long, set square across the top end of the haft, with the short flat poll behind.'
+    lighting: grey dawn, mist
+    props: [dagny_axe]
+    focus: [0.5, 0]
+  - id: p93
+    frame: tall
+    location: scarrow_neck
+    characters: [ash_drake, slag_back]
+    pose: {ash_drake: 'hundreds standing up out of the mist all at once, every head turned the same way, low on four legs', slag_back: 'black humps rising among them'}
+    camera: {at: [494, 597], look_at: [900, 450], lens: wide, height: eye}
+    shot: wide shot over the mist into the valley
+    action: out in the valley the shapes stand up out of the mist all at once, the way a flock gets up off a field; hundreds; every head turned east
+    lighting: grey dawn, the mist moving round them
+    gap: pause
+  - id: p94
+    frame: wide
+    location: scarrow_neck
+    characters: [ash_drake, slag_back]
+    pose: {ash_drake: 'hundreds turning together and starting to run toward the viewer, low on four legs', slag_back: 'black humps running in front'}
+    camera: {at: [494, 597], look_at: [800, 500], lens: wide, height: low}
+    tilt: -4
+    shot: low wide shot over the mist
+    action: the herd turns all together and comes, a grey mass breaking into a run behind the mist
+    lighting: grey dawn, mist
+  - id: p95
+    frame: wide
+    location: scarrow_neck
+    characters: [gage, iron_company]
+    pose: {gage: 'standing at the corner with his spear, the gorse beside him shivering', iron_company: 'in line, braced'}
+    camera: {at: [496, 602], look_at: [520, 590], lens: wide, height: low}
+    tilt: 5
+    shot: low wide shot along the ground
+    beat: windup
+    react: [the beck slopping over its banks, the gorse on the slope shivering, the mist tearing and rolling]
+    action: the ground shakes; the mist ahead tears and rolls; the beck slops over its banks; the gorse beside the captain shivers
+    props: [company_spear]
+    lighting: grey dawn, mist
+    text:
+      - {type: sfx, text: "HSSSSSSSHHH"}
+  - id: p96
+    frame: full
+    location: scarrow_neck
+    characters: [gage, wren, dagny, iron_company]
+    pose: {gage: 'crouching with his spear out, butt in the turf', wren: crouched with the sword out in both hands, dagny: braced with the axe up, iron_company: 'the line going down, spears out, butts in the turf'}
+    camera: {at: [494, 600], look_at: [520, 594], lens: wide, height: low}
+    positions: {gage: [500, 598], wren: [500, 597], dagny: [500, 596]}
+    blocking: from behind and below, the line drops, spears out, butts in the turf, points up and forward into the mist; the captain at the left end against the slope, the lad beside him with a sword, Dagny beyond
+    shot: low shot from behind the line
+    action: the line goes down; spears come out, butts in the turf, points up and forward
+    props: [company_spear, brenna_sword, dagny_axe]
+    lighting: grey dawn, mist
+    text:
+      - {type: speech, speaker: gage, text: "Spears.", at: [0.211, 0.191], to: [0.285, 0.423]}
+  - id: p97
+    frame: full
+    location: scarrow_neck
+    characters: [wren]
+    pose: {wren: 'crouched, the sword held out in front of her in both hands, braced'}
+    shot: medium close-up from the front
+    beat: windup
+    fx: [{power: wren, from: her wrists, to: her shoulders, flow: hold, shape: "thin ember lines running under the skin of her forearms up to the shoulders and stopping there"}]
+    action: the lad holds the sword out in both hands; thin lines of ember light run up under the skin of his wrists and forearms to the shoulders and stop there
+    props: [brenna_sword]
+    lighting: grey dawn, mist; the faint ember glow under the skin of her arms
+  - id: p98
+    frame: half
+    location: scarrow_neck
+    characters: [bram_hessel, corin_hessel]
+    pose: {bram_hessel: 'kneeling, loosing his crossbow into the mist', corin_hessel: 'kneeling, loosing at the same moment'}
+    shot: medium shot
+    action: the twins loose together into the mist at nothing yet
+    props: [hessel_crossbow]
+    lighting: grey dawn, mist
+    text:
+      - {type: sfx, text: "THOK"}
+  - id: p99
+    frame: bleed
+    location: scarrow_neck
+    characters: [ash_drake, slag_back]
+    pose: {ash_drake: 'a solid wall of them bursting out of the mist at a run, mouths open, throats glowing, low on four legs', slag_back: 'low black shapes running in front, faster'}
+    camera: {at: [500, 597], look_at: [540, 590], lens: wide, height: low}
+    tilt: -6
+    shot: low wide shot straight into the charge
+    beat: windup
+    blur: "the mist, streaking toward the viewer"
+    action: a grey wall of scales and open mouths and glowing throats bursts out of the white mist at a run, as high as a man's chest; in front, low and black, the slag-backs
+    lighting: grey dawn, the orange glow in the backs of throats
+    text:
+      - {type: narration, text: "Then they came out of it."}

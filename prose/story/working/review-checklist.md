@@ -14,6 +14,25 @@ Comprehensive checklist for reviewing chapter prose before panel scripting. Use 
 - **Geography:** Are locations correctly placed? Ashgrove on King's Road two days from pass; Cobb's Ford off the main road; Brindle a day east; etc.
 - **The Church:** Is the Church's role, hierarchy, and reach consistent? High Luminant above Luminants; the Sun Altar rite; Church police; etc.
 
+## Story logic first (from 2026-12-17; see `plan/series-map.md` §1–2)
+
+Check these before anything below. They catch the arc 3 failure: a plot that works because of a rule, and
+dialogue that explains the rule.
+
+- **Wants:** For each person in the scene, what do they want here, and would they do this if the plot didn't
+  need it? If a beat needs someone to act against their want, change the beat.
+- **The solution:** Does the problem get solved because someone chooses something in character, or because a
+  law, procedure or coincidence makes it work? Rules don't solve problems; people do.
+- **Machinery:** Does the chapter rest on more than the arc's one mechanism (`series-map.md`, test 3)? Is a rule
+  explained in dialogue? Cut or simplify the plot rather than adding a line to explain it.
+- **How to fix a "how?" or "why?" hole.** In this order: (1) simplify the plot so the question doesn't arise;
+  (2) show it with an object or an act; (3) leave it unsaid if a reader won't ask it while reading. Only then,
+  one line, in the voice of someone who'd know it. Never a speech. The arc 3 review answered each hole with a
+  line of explanation, and the dialogue got heavier with every fix.
+- **Dialogue:** Run the rules at the top of `characters/voices.md`: one want per speaker; nobody tells the
+  listener what they know; no procedure; no speech over ~60 words unless it's a reading or a story; world
+  words only from people who'd use them (its table). Count the long speeches: three in a chapter is a flag.
+
 ## Story mechanics and plot
 
 - **Scene purpose:** What changes in each scene? (Someone learns, decides, loses or gains something.) If nothing changes, cut it.
@@ -44,11 +63,8 @@ Comprehensive checklist for reviewing chapter prose before panel scripting. Use 
 
 ## Character voice and behavior
 
-- **Voice consistency:** Does each character speak and think in their own voice?
-  - Edric: distant, measured, thinks in sums; never says hard things straight
-  - Isolde: formal, precise; carries sadness; speaks through form until broken
-  - Rusk: dry, kind, straightforward; speaks simply
-  - Wren: strategic, controlled; narration is direct; shows little feeling
+- **Voice consistency:** Does each character speak and think in their own voice? Check each speaker's lines
+  against their entry in `characters/voices.md` (words they use, words they never use, how they dodge).
 - **Ordinary behavior:** Do people do the obvious, sensible thing?
   - If Wren does something only her power/knowledge explains, say so once on the page without displaying the power
   - Servants and household staff act like real people with routines, not background
@@ -66,7 +82,7 @@ Comprehensive checklist for reviewing chapter prose before panel scripting. Use 
   - A girl half a man's size doesn't drag him; she drops him or gets leverage
   - Wren's power is hidden; if she does something supernatural, show the strain or the tell
   - Injuries affect mobility and capability realistically
-- **Mechanics of things:** Walk through doors, locks, pegs, weapons step by step. If she breaks out of a pen, the pen is usable later only if the breakage is repairable.
+- **Mechanics of things:** Walk through doors, locks, pegs, weapons step by step. If she breaks out of a pen, the pen is usable later only if the breakage is repairable. Do this walk-through in your notes or the scene table, not on the page: the page shows the one step a reader needs.
 
 ## Household and aftermath
 

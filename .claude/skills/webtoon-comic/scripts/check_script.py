@@ -58,6 +58,7 @@ STYLE_WORDS = ["photorealistic", "hyperrealistic", "realistic style", "3d render
                "unreal engine", "oil painting", "watercolor", "watercolour", "pixel art", "chibi",
                "painterly", "in the style of", "anime style", "manga style", "cartoon style",
                "pencil sketch", "cinematic still"]
+SIMILE = re.compile(r"\b(?:like an?|as if|as though|as an? \w+ (?!as\b)\w+s)\b", re.I)
 TEXT_LEAK = ["speech bubble", "word balloon", "caption", "sign that reads", "text that says",
              "written on", "says \"", "saying \""]
 
@@ -108,6 +109,68 @@ def state_at(ledger, key):
         if parse_at(ev["at"]) <= key:
             state.update(ev.get("set") or {})
     return state
+
+
+def scenes_in_force(panels):
+    """{panel id: what is going on there}. A panel's `scene:` holds for every later panel at the same
+    location, so a cutaway to another place doesn't lose it. A new `scene:`, `scene: none` or a
+    `scene_break: true` ends it. Each panel is drawn alone: without this a close-up in the middle of a
+    fight is drawn as a man standing about."""
+    now, out = {}, {}
+    for p in panels or []:
+        if p.get("scene_break"):
+            now = {}
+        loc = p.get("location")
+        if "scene" in p:
+            s = str(p["scene"] or "").strip()
+            now[loc] = "" if s.lower() == "none" else s
+        out[p.get("id")] = now.get(loc, "")
+    return out
+
+
+def present_in_force(panels):
+    """{panel id: {character: {at, pose}}}: who is standing about at that place, carried like `scene:`.
+    A `present:` entry adds or moves someone; `name: null` takes them out."""
+    now, out = {}, {}
+    for p in panels or []:
+        if p.get("scene_break"):
+            now = {}
+        loc = p.get("location")
+        for who, v in (p.get("present") or {}).items():
+            here = now.setdefault(loc, {})
+            if v is None:
+                here.pop(who, None)
+            else:
+                here[who] = {**here.get(who, {}), **v}
+        out[p.get("id")] = {k: dict(v) for k, v in now.get(loc, {}).items()}
+    return out
+
+
+def add_bystanders(panel, here, loc, state):
+    """The panel with everyone `present` whom its camera would see added to its characters."""
+    if not here:
+        return panel
+    chars, pose = list(panel.get("characters") or []), dict(panel.get("pose") or {})
+    places = dict(panel.get("positions") or {})
+    for who in chars:                       # a listed character's own pose and position win
+        if who in here and panel.get("camera"):
+            places.setdefault(who, here[who]["at"])
+    added = []
+    if panel.get("camera") and loc.get("map") and not is_close(panel):
+        rest = {w: v for w, v in here.items() if w not in chars and w not in (panel.get("unseen") or [])}
+        seen = cam.analyse(map_now(panel["location"], loc, state), panel["camera"], {w: v["at"] for w, v in rest.items()})
+        for who, _, _, off in seen["placed"]:
+            if not off:
+                added.append(who)
+                chars.append(who)
+                places[who] = rest[who]["at"]
+                pose[who] = "in the background, " + str(rest[who].get("pose") or "watching")
+    out = {**panel, "characters": chars, "pose": pose}
+    if places:
+        out["positions"] = places
+    if added:
+        out["bystanders"] = added
+    return out
 
 
 def find_unnegated(text, term):
@@ -334,6 +397,9 @@ def is_close(panel):
 def build_prompt(bible, panel, state, refs=(), style_ref=None):
     loc = bible["locations"][panel["location"]]
     chars = panel.get("characters") or []
+    # `injury: {wren: ''}` on a panel: only what shows in this frame. The ledger's wound goes in every prompt
+    # otherwise, and the model puts it on whatever skin it can see (rebirth 40: palm stitches on the back of the hand)
+    state = {**state, **{f"{c}.injury": v or "" for c, v in (panel.get("injury") or {}).items()}}
     shot = str(panel.get('shot') or 'medium shot')
     # The framing goes first: the model weighs early text most, and with a location sheet
     # attached it otherwise redraws the sheet's establishing view for every panel.
@@ -385,6 +451,9 @@ def build_prompt(bible, panel, state, refs=(), style_ref=None):
                        f"lying motionless and taking no part in the action")
         extras = f" plus {panel['extras']}" if panel.get("extras") else ""
         pieces.append(f"Featuring {people}{extras}: " + " | ".join(lines))
+        if any("palm" in str(state.get(f"{c}.injury") or "") for c in chars):
+            pieces.append("A cut on the palm is on the inner side of the hand only: it shows only where the palm is turned "
+                          "to the viewer, and the back of the hand, the knuckles and the wrist are smooth and unmarked")
         # Two people in frame: the model lends one person's hat to the other unless told not to.
         # "no cap" is not a cap (Wren's cropped hair says "no cap"); creatures have no hats to lend
         hat = lambda l: any(find_unnegated(l, w) for w in ("cap", "hat", "beanie", "helmet", "hood", "bandana"))  # noqa: E731
@@ -400,8 +469,17 @@ def build_prompt(bible, panel, state, refs=(), style_ref=None):
         pieces.append("No people in frame")
     if panel.get("props"):
         pieces.append("Objects in the scene: " + "; ".join(prop_desc(bible, i) for i in panel["props"]))
+    if panel.get("scene"):
+        pieces.append("What is going on at this moment, which the picture must fit (it decides the pose, the "
+                      "tension, where the eyes look and where the light comes from; someone named only here is "
+                      "out of frame, or shows only as the part the composition names): "
+                      + str(panel["scene"]).strip())
     pieces.append(f"Action: {panel['action'].strip()}")
     pieces += fx_lines(bible, panel)
+    if panel.get("bystanders"):
+        who = [str(bible["characters"][c]["identity"]).split(":")[0].strip() for c in panel["bystanders"]]
+        pieces.append(f"In the background and taking no part, but clearly to be seen where the placement puts them: "
+                      f"{'; '.join(who)}. They are small, never in front of the main figures")
     if panel.get("blocking"):
         pieces.append(f"Positions: {panel['blocking'].strip()}")
     for k in bible.get("prompt_state_keys") or []:
@@ -488,7 +566,18 @@ def check(comic, part_no):
                      "proportions, or the look will drift between generations")
 
     seen = set()
+    scenes = scenes_in_force(script.get("panels"))
+    present = present_in_force(script.get("panels"))
     for panel in script.get("panels") or []:
+        panel = {**panel, "scene": scenes.get(panel.get("id"), "")}
+        try:    # a panel added later has a high number; state_at: p76 gives it the world as of p76
+            state_key = panel_key(part_no, panel.get("state_at") or panel.get("id"))
+            panel = add_bystanders(panel, present.get(panel.get("id")), bible["locations"].get(panel.get("location")) or {},
+                                   state_at(ledger, state_key))
+        except cam.MapError as e:
+            errors.append(f"{panel.get('id')}: present: {e}")
+        except ValueError:
+            pass    # a malformed id is reported below
         pid = panel.get("id", "?")
         tag = f"{pid}"
         try:
@@ -538,7 +627,7 @@ def check(comic, part_no):
             errors.append(f"{tag}: camera given but location '{panel['location']}' has no map")
         elif panel.get("camera"):
             try:
-                st_now = state_at(ledger, (part_no, int(str(panel.get("id", "p0"))[1:] or 0)))
+                st_now = state_at(ledger, state_key)
                 view = cam.analyse(map_now(panel["location"], loc, st_now), panel["camera"], panel.get("positions"))
                 text = " ".join(str(panel.get(f, "")) for f in ("action", "blocking", "extras"))
                 for name, desc, why in view["hidden"]:
@@ -574,7 +663,7 @@ def check(comic, part_no):
         for i in panel.get("props") or []:
             if i not in props:
                 errors.append(f"{tag}: prop '{i}' isn't defined under props: in bible.yaml")
-        state = state_at(ledger, key)
+        state = state_at(ledger, state_key)
         for c, f in (panel.get("facing") or {}).items():
             if c not in (panel.get("characters") or []):
                 errors.append(f"{tag}: facing given for '{c}', who isn't in characters")
@@ -641,6 +730,17 @@ def check(comic, part_no):
 
         if not any(e.startswith(tag + ":") for e in errors):
             prompts.append((pid, panel, state))
+
+    people = [p for p in script.get("panels") or [] if p.get("characters")]
+    bare = [str(p.get("id", "?")) for p in people if not scenes.get(p.get("id"))]
+    if bare:
+        warns.append(f"part: {len(bare)} of {len(people)} panels with people have no scene: in force "
+                     f"({', '.join(bare[:12])}{', ...' if len(bare) > 12 else ''}); each panel is drawn alone, so "
+                     f"say what is going on (SKILL.md, 'Say what is going on')")
+    similes = [str(p.get("id", "?")) for p in script.get("panels") or [] if SIMILE.search(str(p.get("action") or ""))]
+    if similes:
+        warns.append(f"part: the action of {', '.join(similes)} has a simile; the generator draws it literally or "
+                     f"not at all. Say what is seen instead")
 
     splashes = [p.get("id", "?") for p in script.get("panels") or [] if p.get("splash")]
     if len(splashes) > 2:
@@ -717,6 +817,10 @@ def location_sheet_prompt(bible, look, prev, style_ref):
     return ". ".join(p.rstrip(".") for p in pieces) + "."
 
 
+HEALED = ("The person is fully healed: clean smooth skin on the hands, wrists, face and legs, with no cut, stitches, "
+          "scar, blood or mark anywhere, even where the attached sheet shows one")
+
+
 def sheet_prompt(bible, look, prev, style_ref):
     if "place" in look:
         return location_sheet_prompt(bible, look, prev, style_ref)
@@ -751,6 +855,14 @@ def sheet_prompt(bible, look, prev, style_ref):
     for k, v in look.items():
         if k not in ("heritage", "identity", "sheet_layout") + LOOK_KEYS:
             pieces.append(f"{k.capitalize()}, shown in every view where it would be visible: {v}")
+    # a palm faces the thigh in all three standing views; drawn anyway, the cut landed on the back of the
+    # hand on fourteen of Wren's sheets and from there on every panel they were attached to (rebirth 40-44)
+    if "palm" in str(look.get("injury") or ""):
+        pieces.append("The palms face inward against the thighs in every view, so the cut on the palm can NOT be seen "
+                      "anywhere on this sheet: the backs of both hands, the knuckles and the wrists are clean, smooth "
+                      "skin with no cut, stitches, scar or mark, even where the attached sheet shows one")
+    elif prev and prev["look"].get("injury") and not look.get("injury"):
+        pieces.append(HEALED)
     pieces.append(bible.get("negative", "no text").strip() + ", no labels, no arrows, no colour swatches")
     return ". ".join(p.rstrip(".") for p in pieces) + "."
 

@@ -89,7 +89,7 @@ Each antagonist also mirrors something about Wren or her people, so they're more
 | 1 | **Duke Merrow** | Runs the "refugee charity" that sells children and supplies the Church with dragon-touched ones | A man who sells children, against the girl who will rescue one | Selling Wren herself at his yearly private sale in the tithe barn at Sallow Cross, where she has let his steward's men sweep her up as a stray from Wendle market (set up ch 10, sprung ch 11) | Ch 11: her first real cruelty; ch 12: "taken ill". **Master Fane**, his steward, keeps the Refuge and the ledger |
 | 2 | **Mother Hild** | Abbess of the Dawn Sisters' field hospital; sells stolen elixirs and dawnmilk | A small corruption that Wren chooses to use, not punish | Selling dawnmilk at night | Spared, as the price of Wren's cover; the cost lands in ch 27, when the stillroom is short after Scarrow and Sim Duckett dies. She returns as a witness in arc 9, and it costs her the habit, the house and her liberty: a redemption with a price |
 | 3 | **Baron Aldric Voss** | A mine-lord in his fifties with two dead wives; his mines use dragon-touched children; the blackmilk test-room is in his mine | Buys a house's debt the way Merrow bought children | On the eve of quarter-day, in the test-room, trying to dose and drain the Examination's novice (ch 38) | Killed in self-defence with a knife in the throat, in front of Clement, Garrow and Rathe, after a sword fight in which his black hand feeds on her (ch 38, rebuilt 2026-12-08). His wasting sickness (two dead wives) and black hand are his own failed cure; he wants a body with a real dragon heart. On the page: "The grey was the sickness. The black is the remedy" (ch 38). The cause of the disowning. Ashgrove's paper: Voss deferred it a quarter in writing when Wren left for the Examination; it passes to his heir, a cousin at Solmere who wants money, not the road (ch 39); Maribel's grain pays it after the frost |
-| 3, 6 | **Cousin Roderic Ashgrove** | Edric's nephew and heir to the entail | The heir who gets everything Wren is denied | **Arc 6:** caught arranging Edric's "accident" to inherit early | She lets him walk into the accident he arranged. **She saves the father who disowned her, and he never knows.** |
+| 3, 6 | **Cousin Roderic Ashgrove** | Edric's nephew and heir to the entail | The heir who gets everything Wren is denied | **Arc 6:** caught tipping a poison into Edric's cup at Maribel's dinner, to inherit before the King seals Edric's petition for Maribel's son | Wren switches the cups and **he dies** of the fit he meant for Edric (Bennet, 2026-12-17; `plan/series-map.md`, arc 6). **She saves the father who disowned her, and he never knows.** |
 | 4 | **Prior Anselm** (placeholder) | Runs the coastal hatchery where Sarneth's young are butchered | — | Butchering a hatchling when she breaks in | She leaves him in the flooded hatchery for Sarneth to find |
 | 4 | **Ragnhild Salt-Eye** (placeholder) | Thane of the Saltreach raiders; raids the coast because the Church's trade has stripped the sea | A grey enemy: the arc's honourable rival | — | An uneasy alliance against Sarneth, then a truce. Not a villain. |
 | 5, 7, 9 | **Captain Sefton Marr** (placeholder) | Captain of the **Red Lanterns**, a rival mercenary company: a sellsword with no code | The Ninth's opposite | **Arc 9:** sells Wren's location to the Church | Killed in the rescue (by Joren's arrow?) |
@@ -98,6 +98,13 @@ Each antagonist also mirrors something about Wren or her people, so they're more
 
 
 ### Duke Merrow: the kind man with one locked door (arc 1; Bennet, 2026-11-10)
+
+> **New fate (edition 3, 2026-12-22; replaces "The night" and "Fate" below; scene list signed off in `outline-arc1.md`).** Wren
+> doses him with his own draught, puts him in a child's sack and number, writes him into his own ledger as *Disposed* and sends him
+> off in one of his buyer's vans, whose driver is paid not to look or hear. He reaches the Ironhills. Voss, who needs bodies for the black
+> trials, uses him, then passes what's left to the Church, and he talks. That is why the Church examines her (new ch 33); Voss: "I had
+> a duke in that one" (new ch 37). Fane and the buyer (Thole) are left alive in the pen. **Both heard her name, so
+> Voss buys Ashgrove's debt because of her (Bennet, 2026-12-22).** The table above and the text below describe the old chapters.
 Merrow doesn't think he's a villain. He thinks he's kind, and most of the court agrees. What makes him
 dangerous is that nearly everything he does has a Light story he believes, and the one thing that
 doesn't, he never looks at in daylight.
@@ -150,8 +157,8 @@ doesn't, he never looks at in daylight.
 
 ## Arc 3 hunters (ch 41-44; Claude's calls, flagged for Bennet)
 
-- **Ser Matthias Crewe**, Radiant captain of the Dawn's Lances, once Halden's captain at the white line on the rise at Ketter's Ford (ch 18). Wren's hunter: pleasant, friendly, no curiosity that would cost him. He tests her (offers her the Greywood), finds Mags's bent hairpin, and is not fooled by the dawnmilk. Character file: `characters/crewe.md`.
-- **Examiner Corvin Lisle**, a legalist magistrate of the Court of Debts and Church; keeps to the letter of every deal, his own and the Church's. Reads the writ, takes the outlaw, writes "That will be in my report." Stays at Ashgrove two days to ask about the cart, not about anyone's kindness. Character file: `characters/lisle.md`.
+- **Ser Matthias Crewe**, Radiant captain of the Dawn's Lances, once Halden's captain at the white line on the rise at Ketter's Ford (ch 18). Wren's hunter: pleasant, friendly, no curiosity that would cost him. He tests her (offers her the Greywood), finds Mags's bent hairpin, and is not fooled by the dawnmilk. Hunts her through arcs 4–6; in arc 9 he stands aside when the crowd turns (Bennet, 2026-12-17). Character file: `characters/crewe.md`.
+- **Examiner Corvin Lisle**, a legalist magistrate of the Court of Debts and Church; keeps to the letter of every deal, his own and the Church's. Reads the writ, takes the outlaw, writes "That will be in my report." Stays at Ashgrove two days to ask about the cart, not about anyone's kindness. His story ends with Season 1 (Bennet, 2026-12-17). Character file: `characters/lisle.md`.
 - **Physician Rathe** and **Garrow** (overseer), Voss's men at Harrow's End; Rathe is left with a quill in his thigh and the sense to say nothing; Garrow is on his knees ("I only hold the shoulders"). **Thole** escapes up the stair and runs the Church's errand to Solmere.
 - **Sister Aubrey**, the Lances' physician who gives the dawnmilk ("It's only milk"), dies under a baggage cart in the Greywood.
 

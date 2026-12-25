@@ -1,0 +1,738 @@
+# Part 43: Wendle (prose/chapters/ch-43.md). Days 67-71: the road, Wendle, Quill's back room, the dyer's loft.
+# The milk wears off on the third day: the house lights room by room as she climbs a hill; she sits on the verge and
+# cries a minute; steals a smock, breeches and cap off a line, leaves a silver; buries the blue gown and cap under a
+# thorn; breaks the ankle cuff on a milestone with the Draw back, drops it down a well. The cap: "Ash" ... "I can't be
+# him again"; she puts it on anyway: it's a cap. Wendle at night by the tanners' lane; the notice at the cross (ten
+# gold, alive; the barn's "ten gold" faded); the gazette below (the Champion prays for mercy); Halden's voice. Quill's
+# alley door, the knock; the runner boy; Quill in nightshirt and velvet cap: "You've got the face on." The back room:
+# Nib asleep on the settle; "You said I wasn't to wait." "I waited." "It was thirteen days!" "You stank." Hob by the
+# safe with the bundle: "Your sister gave it to me." The sword with Brenna's mark and a black ribbon three times round
+# the guard: she thinks Maribel. Quill watching, kind. The telling; "Six." "Seven." Aubrey; Hob: "She was on the wrong
+# cart." Quill: "Then you'd not lied to yourself ... It only gets to be the shape you are." "All right." "Have some
+# wine. It's terrible." The children: Nib brought Linnet; Quill's runner to Brindle; Lem and the window; Hild's two
+# carts and twelve Sisters, fever "in the Church's own physician's hand"; nine days ago; a word in a fortnight. "She
+# says she's not to be thanked." The dyer's loft at dawn: Rook and Linnet on the top stair; "You've got a hole in your
+# sleeve." "You're late." "Twenty-eight days." "I'm a bit cross." The barn; "I thought about it." The hold. Linnet:
+# "You got up." The heron passed: "He's standing in water." Night, the room below: "You can't stay"; Crewe; Lisle back
+# at Ashgrove going through the house with a comb; Maribel's oats note: "Mother has found a black ribbon she thought
+# lost." It was her mother. North: the Iron Company, "as myself". Hob: "I'm coming." Nib and Hob's coat. She laughs
+# till she cries. "At night. By the river. I'll have a boat." "They're both mine. Whoever they are."
+# Mana: the house lighting room by room (p02) drawn as a warm tracery of ember lines waking up her arms and neck, eyes
+# a flicker of gold; the Draw breaking the cuff (p07) a small ember glow at her fingers on the iron.
+# Memory panels made locally with memory_panel.py (not sent to Instinct): p12 from 11-p40 (the Duke's "Ten gold").
+# p36-p37 (Lem in the yard, Hild's carts going out) are told, never seen on the page: new art, people in extras.
+# FLAG for Bennet: ch 43 says Quill's back room has "a big iron safe" and a settle; the bible's quill_back_room (part 6)
+# has neither. Added as extras in these panels; say if the room sheet should change.
+# Looks: Wren in a stolen brown smock, breeches and cap; Quill in nightshirt and velvet cap; Hob in shirt and braces;
+# Nib in a blanket, stockinged feet; Rook at seven in her brown frock; Linnet in a grey frock a size too big.
+# New: locations hedge_field, cottage_washline, wendle_cross_night (sheet), quill_alley, dyer_loft (sheet); characters
+# runner_boy, dyer_woman; props wanted_notice, brenna_sword_ribboned (sheets), oats_note.
+# DRAFT 2026-12-10 for Bennet's review.
+part: 43
+part_title: Wendle
+cover: p56
+panels:
+  # ── The house lights ────────────────────────────────────────────────────────
+  - id: p01
+    frame: wide
+    scene_break: true
+    location: hedge_field
+    characters: [wren]
+    pose: {wren: 'walking along a hedge in a torn blue gown, tired, wrists and ankles bare, starting up a long hill'}
+    shot: wide shot
+    action: in a cold grey dawn a girl in a torn blue gown walks along a hedge and comes to the foot of a long hill
+    lighting: cold grey dawn
+    text:
+      - {type: narration, text: "The milk wore off on the third day.", at: [0.348, 1.017]}
+    injury: {wren: ''}
+    scene: Cold grey dawn, three days after the escape. Wren walks alone through empty farmland, worn out, still in the torn gown; the drug has not yet let go of her.
+  - id: p02
+    frame: tall
+    location: hedge_field
+    characters: [wren]
+    pose: {wren: 'standing with one hand on a gatepost, wrists bare, the back of the hand smooth and unmarked, head up, eyes widening'}
+    shot: medium shot
+    fx: [{power: wren, from: her chest, to: her arms and neck, flow: gather, shape: 'fine warm ember lines waking one after another along her arms and up her neck like windows lit by a taper, a flicker of gold in her eyes'}]
+    action: she puts her foot on the hill and feels the house light up, room by room, each with its small bright click, and stands with her hand on a gatepost, every nerve ringing
+    lighting: grey dawn, a warm flicker on her skin
+    text:
+      - {type: narration, text: "The Draw. The net. The strength. The speed. The heal.", at: [0.298, 0.011]}
+    injury: {wren: ''}
+    scene: 'The drug has just worn off. Everything it locked in Wren comes back at once: strength, speed, senses.'
+  - id: p03
+    frame: inset
+    location: hedge_field
+    characters: [wren]
+    pose: {wren: 'sitting on the grass verge with her arms round her knees, wrists bare, backs of both hands to the viewer, smooth and unmarked, crying'}
+    shot: medium close-up
+    action: she sits down on the verge and cries for about a minute
+    lighting: grey dawn
+    injury: {wren: ''}
+  - id: p04
+    frame: full
+    location: cottage_washline
+    characters: [wren]
+    pose: {wren: 'unpegging a brown smock from a washing line, quick, crouched, wrists bare, backs of both hands to the viewer, smooth and unmarked'}
+    shot: medium shot
+    action: behind a cottage at the edge of a village she takes the smock and the breeches off the line and leaves a silver coin on the post, in the time a hen takes to cross a yard
+    lighting: early morning
+    text:
+      - {type: narration, text: "Then I got up and stole a smock."}
+    injury: {wren: ''}
+    scene: Early morning behind a stranger's cottage. Wren is stealing clothes off the line so that nobody will know her, and leaving a coin for them.
+  - id: p05
+    frame: inset
+    location: cottage_washline
+    characters: [wren]
+    pose: {wren: 'only her hands in frame pressing a stone down on a buried bundle of blue cloth under a thorn bush, wrists bare, backs of both hands to the viewer, smooth and unmarked'}
+    shot: extreme close-up
+    action: under a thorn bush the blue gown and the lawn cap go under the earth with a stone on them
+    lighting: morning
+    injury: {wren: ''}
+  - id: p08
+    frame: full
+    location: hedge_field
+    characters: [wren]
+    pose: {wren: 'standing in a ditch beside a hedge in the brown smock holding a cloth cap in both hands, looking at it, backs of both hands to the viewer, smooth and unmarked'}
+    shot: medium close-up
+    action: she stands in the ditch in a stranger's trousers with the cap in her hand a long time
+    lighting: morning
+    text:
+      - {type: narration, text: "Ash. A lad in a cap. Nobody looks at a lad."}
+    injury: {wren: ''}
+    scene: Morning, open country. Wren has dressed as a boy again. She used to hide as a lad called Ash, and she is deciding whether she still can.
+  - id: p09
+    frame: full
+    location: hedge_field
+    characters: [wren]
+    pose: {wren: 'pulling the cap on over her cropped hair, walking on along the hedge, backs of both hands to the viewer, smooth and unmarked'}
+    shot: medium shot
+    action: she puts the cap on and goes on
+    lighting: morning
+    text:
+      - {type: narration, text: "They've seen my face. They've seen the eyes. I can't be him again."}
+      - {type: narration, text: "It was a cap. It wasn't the same.", at: [0.666, 0.698]}
+    injury: {wren: ''}
+  # ── The notice ──────────────────────────────────────────────────────────────
+  - id: p10
+    frame: wide
+    scene_break: true
+    location: wendle_lane
+    characters: [wren]
+    pose: {wren: 'walking up a dark lane in the smock and cap, collar up'}
+    shot: wide shot of a dark lane
+    action: she comes into Wendle at night by the tanners' lane, the hides hanging black over the tannery wall; no lights in the row
+    lighting: night, no lights
+    text:
+      - {type: narration, text: "Wendle, by the tanners' lane.", at: [0.297, 1.041]}
+  - id: p11
+    frame: tall
+    location: wendle_cross_night
+    characters: []
+    style_ref: panels/22-p07.png
+    shot: medium shot of a market cross and a post under a lantern
+    action: under a lantern hung on the iron arm a cream notice with a red sunburst seal is nailed to the post by the market cross
+    props: [wanted_notice]
+    lighting: night, one lantern
+    text:
+      - {type: narration, text: "Ten gold, alive. Whosoever shall shelter her is accountable."}
+  - id: p12
+    frame: inset
+    location: tithe_barn
+    style_ref: false
+    characters: []
+    shot: dim shot of men over a pen in a barn, as a faded memory
+    action: a lantern held over a pen in a dark barn, men looking in; the image washed out like a memory
+    lighting: faded, desaturated memory tones with a soft white vignette
+    text:
+      - {type: narration, text: "For this one, ten."}
+  - id: p13
+    frame: inset
+    location: wendle_cross_night
+    characters: []
+    style_ref: panels/22-p07.png
+    shot: close-up of a printed sheet pasted to a post
+    action: below the notice a torn gazette page pasted to the post with a great black heading
+    props: [wanted_notice]
+    lighting: lantern
+    text:
+      - {type: narration, text: "The Champion of the Realm Prays for Mercy.", at: [0.279, 0.962]}
+  - id: p14
+    frame: full
+    location: wendle_cross_night
+    characters: [wren]
+    pose: {wren: 'standing in the dark at the end of the square, collar up, face shadowed by the cap'}
+    shot: medium shot
+    action: she stands in the dark at the end of the street and reads it from there, then puts up her collar
+    lighting: night, the lantern far off
+    text:
+      - {type: narration, text: "Take her alive. Use no violence. And let her say nothing."}
+  # ── Quill ───────────────────────────────────────────────────────────────────
+  - id: p15
+    frame: full
+    scene_break: true
+    location: quill_alley
+    characters: [wren, runner_boy]
+    pose: {wren: 'knocking at a plain plank door', runner_boy: 'peering out of a hand''s breadth of open door'}
+    shot: medium shot
+    action: round by the alley to a door with no number; she knocks once, twice, once; it opens a hand's breadth on a small boy who looks at her face and cap and smock, and vanishes
+    lighting: night
+    text:
+      - {type: sfx, text: "tok. tok-tok. tok."}
+  - id: p16
+    frame: full
+    location: quill_alley
+    characters: [quill]
+    pose: {quill: 'standing in the open door with a candle, in a long nightshirt and a velvet cap, mouth twisting'}
+    shot: medium shot
+    action: the door opens wide on a thin man with a candle, in a long nightshirt and a velvet cap, with a face like a fox that has been up all night
+    lighting: candle
+    text:
+      - {type: speech, speaker: quill, text: "Little miss.", at: [0.104, 0.054], to: [0.431, 0.125]}
+  - id: p17
+    frame: full
+    location: quill_alley
+    characters: [quill]
+    pose: {quill: 'eyes going from her face to her boots and back, mouth caught between a laugh and a curse'}
+    shot: close-up
+    action: his quick eyes go from her face to her boots and back
+    lighting: candle
+    text:
+      - {type: speech, speaker: quill, text: "You've got the face on. The one you've had since you were ten, with a sack of drake scales.", at: [0.609, 0.662], to: [0.314, 0.325]}
+      - {type: speech, speaker: quill, text: "Come in. Quick. And for the love of the Dawn, don't let anyone see you've been crying."}
+  # ── Nib ─────────────────────────────────────────────────────────────────────
+  - id: p18
+    frame: wide
+    scene_break: true
+    location: quill_back_room
+    characters: [nib, groom]
+    pose: {nib: 'asleep on a settle by the fire with a blanket round his shoulders, boots by the hearth', groom: 'standing against the wall by a big iron safe, a sacking bundle in the crook of his good arm'}
+    extras: a big black iron safe against the wall, a wooden settle by the hearth, a loaf and a jug on the table
+    shot: wide shot of the room
+    action: the room behind the shop, a low beam, the fire lit, a loaf and a jug on the table; on the settle a boy asleep in a blanket; against the wall by the iron safe a one-armed man with a bundle
+    lighting: firelight and candle
+  - id: p19
+    frame: full
+    location: quill_back_room
+    characters: [nib, wren]
+    pose: {nib: 'flinging himself across the floor in stockinged feet and hitting her round the middle, face in her smock', wren: 'staggered, arms going round him'}
+    shot: medium shot
+    action: the boy wakes, looks blankly for a breath, his small face goes to pieces, and he comes across the floor in his stockings and hits her round the middle so hard it hurts
+    lighting: firelight
+    text:
+      - {type: speech, speaker: nib, text: "You said. You said I wasn't to wait.", at: [0.193, 0.069], to: [0.546, 0.226]}
+      - {type: speech, speaker: wren, text: "I did.", at: [0.179, 0.36], to: [0.571, 0.244]}
+      - {type: speech, speaker: nib, text: "I waited.", at: [0.375, 0.414], to: [0.591, 0.282]}
+  - id: p20
+    frame: full
+    location: quill_back_room
+    characters: [nib]
+    pose: {nib: 'drawing back, eyes red, furious'}
+    shot: close-up
+    action: he draws back with his eyes red, furious
+    lighting: firelight
+    text:
+      - {type: speech, speaker: nib, text: "It was thirteen days! I counted! You stank!", at: [0.201, 0.086], to: [0.487, 0.29]}
+      - {type: speech, speaker: nib, text: "You've got a smock on! It's got a hole!", at: [0.378, 0.515], to: [0.528, 0.421]}
+  - id: p21
+    frame: full
+    location: quill_back_room
+    characters: [wren, nib, groom]
+    pose: {wren: 'holding the crying boy hard, looking over his head', nib: 'crying into her smock', groom: 'standing still against the wall by the safe in the background'}
+    shot: medium shot
+    action: he bursts into tears and she holds him hard, and over his head she sees the other man, who hasn't moved
+    lighting: firelight
+  # ── The sword ───────────────────────────────────────────────────────────────
+  - id: p22
+    frame: full
+    scene_break: true
+    location: quill_back_room
+    characters: [groom]
+    pose: {groom: 'stepping forward, his RIGHT arm hanging useless in its grubby linen sling across his chest, holding out the long sacking bundle with his LEFT hand only, long freckled face still'}
+    shot: medium close-up
+    action: he looks at her a long moment, then steps forward and holds out the long bundle in his good left hand; the right arm stays in its sling and touches nothing
+    props: [sword_in_sacking]
+    lighting: firelight
+    text:
+      - {type: speech, speaker: groom, text: "Your sister gave it to me. Before light. In the stable. She said it was nothing, and that I wasn't to ask.", at: [0.332, 0.529], to: [0.447, 0.256]}
+      - {type: speech, speaker: groom, text: "She'd come across the yard in her stockings."}
+    scene: Night, the back room of Quill's pawnshop. Wren has just come in from the road; Hob has brought her sword, which Maribel smuggled out to him. He hands it to her.
+  - id: p23
+    frame: full
+    location: quill_back_room
+    characters: [wren]
+    pose: {wren: 'unwrapping the sacking on the table, looking down'}
+    shot: high shot over the table
+    action: she unwraps it on the table; the stiff scabbard, the worn grip, and round the guard a black ribbon
+    props: [brenna_sword_ribboned]
+    lighting: firelight
+  - id: p24
+    frame: inset
+    location: quill_back_room
+    characters: [wren]
+    pose: {wren: only her thumb in frame on a crossguard wound with black ribbon}
+    shot: extreme close-up
+    action: under her thumb the small flat hammer mark on the crossguard, and a plain black silk ribbon wound three times and tied in a small tight flat knot
+    props: [brenna_sword_ribboned]
+    lighting: firelight
+    scene: Night, the back room of Quill's pawnshop. Wren has just come in from the road; Hob has brought her sword, which Maribel smuggled out to him. She has unwrapped it and finds a black silk ribbon tied round the guard.
+  - id: p25
+    frame: full
+    location: quill_back_room
+    characters: [wren]
+    pose: {wren: 'bending over the sheathed sword on the table, the loose end of the black ribbon held between finger and thumb, the ribbon still knotted round the sword''s guard, face softening'}
+    shot: medium close-up
+    action: the sword lies on the table in front of her; she holds the loose end of the black silk ribbon that is tied round its guard, without untying it
+    lighting: firelight
+    text:
+      - {type: narration, text: "Mari, you ridiculous... The first thing she'd ever done without telling me."}
+    scene: Night, the back room of Quill's pawnshop. Wren has just come in from the road; Hob has brought her sword, which Maribel smuggled out to him. She thinks her sister tied the black ribbon there, and it moves her. The ribbon stays tied to the sword.
+    props: [brenna_sword_ribboned]
+  - id: p26
+    frame: inset
+    location: quill_back_room
+    characters: [quill]
+    pose: {quill: 'on the settle with his chin in his hand, watching, the fire on his foxy face'}
+    shot: close-up
+    action: on the settle with his chin in his hand, the fire on his face, he says nothing
+    lighting: firelight
+    text:
+      - {type: narration, text: "For the first time in my life, Quill was watching me and being kind.", at: [0.661, 0.969]}
+  # ── Seven ───────────────────────────────────────────────────────────────────
+  - id: p27
+    frame: wide
+    scene_break: true
+    location: quill_back_room
+    characters: [wren, groom, nib, quill]
+    pose: {wren: 'at the table with a bowl of broth, speaking flat', groom: on the bench beside her with his arm along the table, nib: 'on the floor against her leg in his blanket, eating bread', quill: 'across the table, head on one side, eyes half shut, fingers going on the table-top'}
+    shot: medium wide shot of the table
+    action: she tells it in order at the table over a bowl of broth she can't finish; the one-armed man beside her, the boy on the floor against her leg eating the bread, the pawnbroker listening as he listens to a price
+    lighting: firelight
+    text:
+      - {type: speech, speaker: wren, text: "There were six of them. I counted them on the ground. I looked at every one.", at: [0.618, 1.057], to: [0.452, 0.443]}
+  - id: p28
+    frame: full
+    gap: pause
+    location: quill_back_room
+    characters: [quill]
+    pose: {quill: 'very quiet, not looking at her'}
+    shot: close-up
+    action: he says it very quietly and doesn't look at her
+    lighting: firelight
+    text:
+      - {type: speech, speaker: quill, text: "Seven. Six Lances, and a Sister of the Dawn. She'd been under a baggage cart. There wasn't much.", at: [0.312, 0.618], to: [0.489, 0.38]}
+  - id: p29
+    frame: full
+    location: quill_back_room
+    characters: [wren]
+    pose: {wren: 'face blank, voice not her own'}
+    shot: close-up
+    action: she doesn't recognise her voice
+    lighting: firelight
+    text:
+      - {type: speech, speaker: wren, text: "Aubrey. She said that it was only milk.", at: [0.283, 0.594], to: [0.47, 0.447]}
+  - id: p30
+    frame: full
+    location: quill_back_room
+    characters: [groom]
+    pose: {groom: 'slow, laying words like planks'}
+    shot: close-up
+    action: he says it slowly, as a man lays a plank
+    lighting: firelight
+    text:
+      - {type: speech, speaker: groom, text: "She was in the wrong place. Seems to me. She was on the wrong cart.", at: [0.289, 0.486], to: [0.431, 0.315]}
+      - {type: speech, speaker: offpanel, text: "She was on the cart that I put there."}
+  - id: p31
+    frame: full
+    location: quill_back_room
+    characters: [wren]
+    pose: {wren: 'putting her spoon down, hard-voiced'}
+    shot: medium close-up
+    action: she puts her spoon down
+    lighting: firelight
+    text:
+      - {type: speech, speaker: wren, text: "I sent for the drakes, Hob, with my hand on the floor.", at: [0.225, 0.537], to: [0.551, 0.299]}
+      - {type: speech, speaker: wren, text: "I said it to myself in the dark. Some of them will die, and it will be me."}
+      - {type: speech, speaker: wren, text: "I said that I couldn't promise about her.", at: [0.236, 0.782], to: [0.522, 0.428]}
+  - id: p32
+    frame: full
+    location: quill_back_room
+    characters: [quill]
+    pose: {quill: 'hand off his chin, fingers flat on his knee, eyes small and bright and not kind'}
+    shot: close-up
+    action: he takes his hand from his chin; his eyes on hers are small and bright and not at all kind
+    lighting: firelight
+    text:
+      - {type: speech, speaker: quill, text: "Then you'd not lied to yourself. The ones who lie to themselves beforehand are always the ones that come back.", at: [0.683, 0.708], to: [0.63, 0.358]}
+      - {type: speech, speaker: quill, text: "You knew what you were buying and you counted the cost. I shouldn't care to be you.", at: [0.256, 1.002], to: [0.519, 0.39]}
+  - id: p33
+    frame: full
+    location: quill_back_room
+    characters: [quill]
+    pose: {quill: 'leaning forward, thin mouth not quite smiling'}
+    shot: close-up
+    action: the thin mouth makes what might be a smile and isn't
+    lighting: firelight
+    text:
+      - {type: speech, speaker: offpanel, text: "That isn't comfort."}
+      - {type: speech, speaker: quill, text: "It isn't meant for comfort. You'll carry her. You'll carry the other six. You'll carry the man on the table.", at: [0.648, 0.72], to: [0.563, 0.405]}
+      - {type: speech, speaker: quill, text: "It's not a weight you can put down. It only gets to be the shape you are.", at: [0.254, 0.952], to: [0.38, 0.63]}
+  - id: p34
+    frame: full
+    location: quill_back_room
+    characters: [wren, groom, nib]
+    pose: {wren: looking down at the table, groom: his one hand on the table near hers, nib: his head against her knee}
+    shot: close shot
+    action: she sees the groom's hand on the table, and the boy's head against her knee
+    lighting: firelight
+    text:
+      - {type: speech, speaker: wren, text: "All right.", at: [0.169, 0.43], to: [0.467, 0.252]}
+      - {type: speech, speaker: offpanel, text: "All right. Now. Have some wine. It's terrible."}
+  # ── The children ────────────────────────────────────────────────────────────
+  - id: p35
+    frame: full
+    scene_break: true
+    location: quill_back_room
+    characters: [quill]
+    pose: {quill: 'pouring wine from the jug, eyes on the ceiling, telling it like a price'}
+    shot: medium close-up
+    action: he pours and tells it by heart in a dry quick voice with his eyes on the ceiling
+    lighting: firelight
+    text:
+      - {type: speech, speaker: offpanel, text: "The children."}
+      - {type: speech, speaker: quill, text: "I was coming to the children.", at: [0.756, 0.519], to: [0.622, 0.271]}
+      - {type: speech, speaker: quill, text: "Your boy came in on the second day with a girl in front of him who wouldn't let go of his shirt.", at: [0.259, 0.881], to: [0.45, 0.37]}
+  - id: p36
+    frame: full
+    location: hospice
+    style_ref: false
+    characters: []
+    extras: a sour old carter with mule reins over his arm standing in a convent yard listening to a street runner; at a lit window above, the dark shape of an old abbess standing very still
+    shot: medium shot of a convent yard at evening
+    action: in the hospice yard an old carter with the mule's reins on his arm hears a runner to the end; above, at a window, an abbess stands a very long time
+    lighting: evening
+    text:
+      - {type: speech, speaker: offpanel, text: "The Church has children in the Ironhills who'll not see the winter."}
+  - id: p37
+    frame: wide
+    location: kings_road
+    style_ref: false
+    characters: []
+    extras: two plain hospice carts with canvas covers driven out along a road, an old carter on the first, twelve women in grey Sisters' habits walking and riding beside them
+    shot: wide shot of two carts leaving along a road
+    action: two hospice carts go out on the road, the old carter on the first, twelve Sisters in grey with them
+    lighting: grey morning
+    text:
+      - {type: narration, text: "Fever. In the Church's own physician's hand."}
+  - id: p38
+    frame: full
+    location: quill_back_room
+    characters: [quill]
+    pose: {quill: 'grinning the quick fox grin, spreading his hands'}
+    shot: close-up
+    action: the quick fox grin
+    lighting: firelight
+    text:
+      - {type: speech, speaker: quill, text: "She wrote that the Sisters would take the sick children of the works.", at: [0.758, 0.536], to: [0.56, 0.284], wrap: 0.273}
+      - {type: speech, speaker: quill, text: "And she'd be obliged if the Church would send its sorrow. The carts went nine days ago.", at: [0.315, 0.593], to: [0.509, 0.341], wrap: 0.323}
+      - {type: speech, speaker: quill, text: "Whether she's in time, I don't know. I'll have a word in a fortnight.", at: [0.706, 0.877], to: [0.529, 0.341]}
+  - id: p39
+    frame: full
+    location: quill_back_room
+    characters: [wren]
+    pose: {wren: starting forward}
+    shot: close-up
+    action: she starts to speak
+    lighting: firelight
+    text:
+      - {type: speech, speaker: wren, text: "I should have...", at: [0.144, 0.053], to: [0.413, 0.242]}
+      - {type: speech, speaker: offpanel, text: "No, you shouldn't. You did a thing, and it let the rest of it start.", at: [0.669, 0.568]}
+      - {type: speech, speaker: offpanel, text: "What it comes to is not a sum you could have done."}
+  - id: p40
+    frame: full
+    location: quill_back_room
+    characters: [wren, nib]
+    pose: {wren: hand over her mouth, nib: 'on the floor in his blanket, small-voiced'}
+    shot: medium close-up
+    action: she puts her hand over her mouth
+    lighting: firelight
+    text:
+      - {type: speech, speaker: nib, text: "She says she's not to be thanked."}
+      - {type: speech, speaker: wren, text: "No. No, I don't suppose she is.", at: [0.576, 0.596], to: [0.359, 0.302]}
+  # ── Rook ────────────────────────────────────────────────────────────────────
+  - id: p41
+    frame: full
+    scene_break: true
+    location: dyer_loft
+    characters: [dyer_woman]
+    pose: {dyer_woman: 'going down the stair without a word, blue-stained arms'}
+    shot: medium shot
+    action: at dawn at the dyer's at the end of the town, up a stair to a loft; a stout silent woman with arms stained blue looks at her and goes down without a word
+    lighting: grey dawn through the loft window
+  - id: p42
+    frame: bleed
+    location: dyer_loft
+    characters: [rook, linnet]
+    pose: {rook: 'sitting on the top stair board in a brown frock, chin up, a little wooden heron held on her knee', linnet: 'sitting a little apart on the same board in a grey frock a size too big, hands folded in her lap'}
+    shot: medium shot from the loft doorway
+    action: two children sit side by side on the top stair with a respectful distance between them; the small one in brown with a heron on her knee, the smaller one in grey with her hands folded like a person at a service; they both look up
+    props: [applewood_heron]
+    lighting: grey dawn
+  - id: p43
+    frame: full
+    location: dyer_loft
+    characters: [rook]
+    pose: {rook: 'sitting perfectly composed, chin up, heron in both hands, small level voice'}
+    shot: close-up
+    action: she doesn't move; her face in the grey light is perfectly composed
+    props: [applewood_heron]
+    lighting: grey dawn
+    text:
+      - {type: speech, speaker: rook, text: "You've got a hole in your sleeve.", at: [0.185, 0.07], to: [0.325, 0.211]}
+      - {type: speech, speaker: offpanel, text: "I stole it.", at: [0.357, 0.557]}
+      - {type: speech, speaker: rook, text: "You're late.", at: [0.715, 0.665], to: [0.556, 0.423]}
+  - id: p44
+    frame: full
+    location: dyer_loft
+    characters: [wren, rook]
+    pose: {wren: going down on her knees on the boards in front of the child, rook: considering her}
+    shot: medium two-shot
+    action: she goes down on her knees on the boards in front of her
+    lighting: grey dawn
+    text:
+      - {type: speech, speaker: rook, text: "Marta said it'd be soon. Maribel said it'd be soon. I'm not stupid. It's been twenty-eight days.", at: [0.324, 0.595], to: [0.266, 0.27]}
+      - {type: speech, speaker: wren, text: "I'm sorry, Rook.", at: [0.734, 0.645], to: [0.674, 0.426]}
+  - id: p45
+    frame: full
+    location: dyer_loft
+    characters: [rook]
+    pose: {rook: 'looking down at the heron, running her thumb along its neck'}
+    shot: close-up
+    action: she turns the heron over and runs her thumb along its wrong neck
+    props: [applewood_heron]
+    lighting: grey dawn
+    text:
+      - {type: speech, speaker: rook, text: "I'm a bit cross. I thought you might not. Come.", at: [0.252, 0.649], to: [0.295, 0.386]}
+  - id: p46
+    frame: full
+    location: dyer_loft
+    characters: [rook]
+    pose: {rook: raising her pale clear eyes}
+    shot: extreme close-up
+    action: she raises her eyes, very pale and very clear, with that thing at the edge of the light
+    lighting: grey dawn
+    text:
+      - {type: speech, speaker: rook, text: "I was in a barn, once. They said soon. And it was not. I didn't cry. I only thought about it.", at: [0.328, 0.91], to: [0.49, 0.596]}
+  - id: p47
+    frame: full
+    gap: pause
+    location: dyer_loft
+    characters: [wren, rook]
+    pose: {wren: 'kneeling, her two arms wrapped round the child''s back', rook: 'face in her neck, her own two small arms up round her neck with both small hands on the back of her head'}
+    shot: close two-shot
+    action: she holds the child; the child's face is in her neck and the child's two small hands hold the back of her head; four hands in all, two of each, nothing more
+    lighting: grey dawn
+  # ── Linnet ──────────────────────────────────────────────────────────────────
+  - id: p48
+    frame: full
+    location: dyer_loft
+    characters: [linnet]
+    pose: {linnet: 'sitting on her stair, hands in her lap, face flat, pale eyes watching'}
+    shot: close-up
+    action: the other child hasn't moved; she watches with her pale pale eyes, as an animal looks out of a hole
+    lighting: grey dawn
+    text:
+      - {type: speech, speaker: linnet, text: "You got up.", at: [0.119, 0.054], to: [0.27, 0.164]}
+      - {type: speech, speaker: offpanel, text: "I did.", at: [0.694, 0.428]}
+  - id: p49
+    frame: full
+    location: dyer_loft
+    characters: [linnet, rook]
+    pose: {linnet: glancing at Rook, rook: 'head on the older girl''s shoulder, indignant'}
+    shot: medium two-shot
+    action: the girl in grey looks at the girl in brown
+    lighting: grey dawn
+    text:
+      - {type: speech, speaker: linnet, text: "Nib said you'd come. I didn't think so. She's very cross about it.", at: [0.258, 0.086], to: [0.585, 0.271]}
+      - {type: speech, speaker: rook, text: "I'm not.", at: [0.641, 0.467], to: [0.436, 0.405]}
+      - {type: speech, speaker: linnet, text: "You are.", at: [0.836, 0.575], to: [0.654, 0.292]}
+  - id: p50
+    frame: full
+    location: dyer_loft
+    characters: [rook]
+    pose: {rook: 'holding out the heron, thumb off it'}
+    shot: close-up
+    action: she looks at the grey frock and the hands in the lap and takes her thumb off the heron
+    props: [applewood_heron]
+    lighting: grey dawn
+    text:
+      - {type: speech, speaker: rook, text: "It's got a wrong neck. You can hold it, if you like.", at: [0.255, 0.544], to: [0.3, 0.311]}
+  - id: p51
+    frame: full
+    location: dyer_loft
+    characters: [linnet]
+    pose: {linnet: 'holding the little wooden heron by the body in both hands like a bird, feeling its neck with her thumb'}
+    shot: close-up
+    action: she takes it by the body very carefully, as if it were a bird, and feels the neck and the leg and the beak a hair too long
+    props: [applewood_heron]
+    lighting: grey dawn
+    text:
+      - {type: speech, speaker: linnet, text: "He's standing in water.", at: [0.141, 0.07], to: [0.278, 0.305]}
+      - {type: speech, speaker: offpanel, text: "He's on a marsh.", at: [0.299, 0.506]}
+      - {type: speech, speaker: linnet, text: "I know.", at: [0.802, 0.581], to: [0.381, 0.352]}
+  # ── You can't stay ──────────────────────────────────────────────────────────
+  - id: p52
+    frame: wide
+    scene_break: true
+    location: quill_back_room
+    characters: [wren, quill, groom, nib]
+    pose: {wren: at the table, quill: tapping the table, groom: 'at the end of the table, one hand on his knee', nib: at the table}
+    shot: medium wide shot by candlelight
+    action: later, the shutters closed and a single candle; the four of them round the table
+    lighting: one candle
+    text:
+      - {type: speech, speaker: quill, text: "You can't stay. Ten gold, alive.", at: [0.17, 0.974], to: [0.414, 0.397]}
+      - {type: speech, speaker: quill, text: "And your Captain Crewe has a hole in his leg and a great wish to know how it got there.", at: [0.736, 1.283], to: [0.499, 0.382]}
+  - id: p53
+    frame: full
+    location: quill_back_room
+    characters: [quill]
+    pose: {quill: smiling thinly}
+    shot: close-up
+    action: he smiles thinly
+    lighting: candle
+    text:
+      - {type: speech, speaker: quill, text: "The Examiner's back at Ashgrove, going through the house with a comb.", at: [0.241, 0.591], to: [0.526, 0.473], wrap: 0.27}
+      - {type: speech, speaker: quill, text: "Who made the shackles, who dressed you that morning, who put what in your cap.", at: [0.742, 0.749], to: [0.555, 0.454], wrap: 0.252}
+      - {type: speech, speaker: quill, text: "Your father answers so that there isn't anything in it.", at: [0.362, 0.901], to: [0.545, 0.516], wrap: 0.229}
+  - id: p54
+    frame: inset
+    location: quill_back_room
+    characters: []
+    style_ref: panels/22-p07.png
+    shot: extreme close-up of a small folded note
+    action: a half-sheet folded small with oat chaff on it, in a round firm ladylike hand
+    props: [oats_note]
+    lighting: candle
+    text:
+      - {type: narration, text: "Oats eleven and a half. Hens laying well. Mother has found a black ribbon she thought lost.", at: [0.265, 1.006]}
+  - id: p55
+    frame: full
+    gap: pause
+    location: quill_back_room
+    characters: [wren]
+    pose: {wren: 'sitting very still with the note in one hand, her other hand flat on the ribboned hilt in her lap'}
+    shot: close-up
+    action: she reads it three times and stops at the last line, very still, her hand flat on the black silk round the guard in her lap
+    props: [brenna_sword_ribboned, oats_note]
+    lighting: candle
+    text:
+      - {type: narration, text: "It hadn't been Maribel. It had been my mother.", at: [0.244, 0.023]}
+  - id: p56
+    frame: full
+    location: quill_back_room
+    characters: [quill]
+    pose: {quill: 'looking at the fire, approving'}
+    shot: close-up
+    action: across the table the pawnbroker, who misses nothing, looks at the fire
+    lighting: candle and embers
+    text:
+      - {type: speech, speaker: quill, text: "It's a bad code. It's the best I've seen.", at: [0.287, 0.567], to: [0.534, 0.362]}
+  - id: p57
+    frame: full
+    location: quill_back_room
+    characters: [wren]
+    pose: {wren: folding the note very small and putting it inside her shirt}
+    shot: medium close-up
+    action: she folds it very small and puts it inside her shirt against the skin
+    props: [oats_note]
+    lighting: candle
+    text:
+      - {type: speech, speaker: offpanel, text: "East is the army, west is Solmere, south is Voss's country. That leaves north, and north is free companies.", at: [0.333, 0.578]}
+      - {type: speech, speaker: wren, text: "The Iron Company is north.", at: [0.721, 0.644], to: [0.578, 0.435]}
+  - id: p58
+    frame: full
+    location: quill_back_room
+    characters: [wren]
+    pose: {wren: 'turning her hands over on the table, steady'}
+    shot: close-up
+    action: she turns her hands over
+    lighting: candle
+    text:
+      - {type: speech, speaker: wren, text: "I'd like to say goodbye. To his face. And I'll go as myself.", at: [0.269, 0.575], to: [0.455, 0.256]}
+      - {type: speech, speaker: wren, text: "I've been a lad, and a novice, and a lady, and a stray in a pen.", at: [0.763, 0.631], to: [0.633, 0.476]}
+      - {type: speech, speaker: wren, text: "I'll go as a girl in a smock with a sword. I'd sooner they heard it from me.", at: [0.464, 0.855], to: [0.502, 0.437]}
+  - id: p59
+    frame: full
+    location: quill_back_room
+    characters: [quill]
+    pose: {quill: 'hands folded, dry'}
+    shot: close-up
+    action: he looks at her a long moment
+    lighting: candle
+    text:
+      - {type: speech, speaker: quill, text: "You'll not have a cart or a clerk of me. I'll not have my name on a Church outlaw's accounts.", at: [0.299, 0.62], to: [0.442, 0.374]}
+      - {type: speech, speaker: offpanel, text: "I didn't ask.", at: [0.804, 0.551]}
+      - {type: speech, speaker: quill, text: "No. You never do. It's what I like least in you.", at: [0.768, 0.825], to: [0.536, 0.395]}
+  - id: p60
+    frame: full
+    location: quill_back_room
+    characters: [groom]
+    pose: {groom: 'at the end of the table, one hand on his knee, face shut, meeting her eyes'}
+    shot: close-up
+    action: he has said nothing; his face is shut
+    lighting: candle
+    text:
+      - {type: speech, speaker: groom, text: "I'm coming. I'll look after the child. The two of them. And the boy, when he sits still.", at: [0.287, 0.506], to: [0.465, 0.29]}
+      - {type: speech, speaker: groom, text: "I'm one arm. I'd say I'm a good hand at a horse, and a pot, and being there.", at: [0.622, 0.714], to: [0.498, 0.32]}
+      - {type: speech, speaker: offpanel, text: "Yes. You are.", at: [0.318, 0.907]}
+  - id: p61
+    frame: full
+    location: quill_back_room
+    characters: [nib]
+    pose: {nib: 'glaring, swamped in a man''s old brown coat'}
+    shot: medium close-up
+    action: the boy glares, swamped in a man's old brown coat
+    lighting: candle
+    text:
+      - {type: speech, speaker: nib, text: "And me. Quill said I could if I came home with a coat. I've got a coat. I've got Hob's.", at: [0.307, 0.523], to: [0.459, 0.344]}
+      - {type: speech, speaker: offpanel, text: "I didn't lend it."}
+  - id: p62
+    frame: full
+    location: quill_back_room
+    characters: [wren]
+    pose: {wren: 'sitting at the table, both forearms folded flat on the tabletop and her forehead down on them, shoulders shaking, laughing until she cries; a folded letter tucked into the front of her smock; the ribboned sword across her knees below the table edge'}
+    shot: medium close-up
+    action: she puts her head down on her folded arms on the table and laughs until she cries; nobody says anything
+    props: [brenna_sword_ribboned]
+    lighting: candle
+  - id: p63
+    frame: wide
+    location: quill_back_room
+    characters: [quill, groom, nib]
+    pose: {quill: looking at her across the candle, groom: looking at her, nib: looking at her}
+    shot: medium wide shot from her side of the table
+    action: when she raises her head they're all looking at her the same way, the way men look at a thing that has come through a long day on a road and will do it again tomorrow
+    lighting: candle
+    text:
+      - {type: speech, speaker: offpanel, text: "Then we'll go in the morning.", at: [0.18, 0.823]}
+      - {type: speech, speaker: quill, text: "At night. In the dark. By the river. I'll have a boat. And the children?", at: [0.565, 1.087], to: [0.275, 0.324]}
+  - id: p64
+    frame: inset
+    location: dyer_loft
+    characters: [rook, linnet]
+    pose: {rook: 'asleep in a heap in the corner under a horse blanket', linnet: 'asleep beside her under the same blanket'}
+    shot: medium shot in grey dark
+    action: in the loft the two children asleep in a heap in the corner under a horse-blanket
+    lighting: dim
+  - id: p65
+    frame: full
+    location: quill_back_room
+    characters: [wren]
+    pose: {wren: 'looking up toward the loft, plain'}
+    shot: close-up
+    action: it comes out whole in the candle-light, as a plain fact, the weight of a sword
+    lighting: candle
+    text:
+      - {type: speech, speaker: wren, text: "They come. They're both mine. Whoever they are.", at: [0.198, 0.085], to: [0.328, 0.226]}
+      - {type: speech, speaker: offpanel, text: "Yes. I thought that they might be.", at: [0.715, 0.445]}

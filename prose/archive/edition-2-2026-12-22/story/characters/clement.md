@@ -1,0 +1,13 @@
+# Brother Clement
+
+Notary of the Court of Debts at Solmere (ch 32-39). Young (about thirty), thin, brown-haired, pale, earnest, a pen-callus on his forefinger (not "ink": that was Fane, ch 10-11), "a mild bright attentive eye" that writes things down. Canon comes from the prose; the prose wins. Review agent: `.claude/agents/clement.md`. Rebuilt 2026-11-25.
+
+- **Ch 32:** at table across from Wren (the page doesn't place him further); delivers the Church's polite refusals to Isolde ("a most excellent point... It is, however, the Indulgence of the Levy as regards debts owing to the Crown"); writes something down about Wren from the cob.
+- **Ch 34:** delivers the Order alone in the rain ("I would sooner it had been another man"); says "I do not know" when Edric asks what happens if she is found remarkable; adds the lever on the Cobb's Ford lane, unhappily, without looking at Maribel.
+- **Ch 36-37:** at the table and the stone; offers to carry a letter to Wren's family ("I think you should write one"), shaking; stops writing in the chapel when Voss says "How very remarkable."
+- **Ch 38:** in the test-room with his book on a portable desk. "I was told it was a fever. I was told the novice was to be... *observed*." Writes everything. Wren: "Write that there were twelve cots... Go home, Brother. Write your book." "I must tell the truth."
+- **Ch 39:** rides a horse to death to send Edric a letter: "I write before the Church does... It was not as it will be told. She was bound on a cot and a child was dosed before her eyes, and the Baron reached for her with his own hand... There was a child... I should have asked more questions at your table. —B.C." He is going to Solmere with the book as soon as the letter is sent.
+- **After ch 39 (off the page; decided 2026-12-20):** he had no time to make a copy. He rides to Solmere with the only book and tells the truth. The Church takes the book and shuts him in one of its own houses, "resting", because he won't agree to keep quiet. The writ in ch 41 never mentions him (the old "deposition held under seal" line was cut from the prose).
+- **Arc 4 (ch 45):** Ashgrove learns he is "resting" and has no letters.
+- **Arc 6 (ch 84, about three years on; decided 2026-12-20):** keeps himself whole by reciting his account every night, word for word. Odo, locked up next door, hears him and won't leave without him. He won't leave without his book; they don't find it. He goes to Quill as the Ninth's clerk and writes it again from memory.
+- **Arc 9:** Maribel reads his letter to Edric in the Square; he comes himself to say it's true. (Hild's carts in ch 43 are driven by Quill's word, not Clement's.)

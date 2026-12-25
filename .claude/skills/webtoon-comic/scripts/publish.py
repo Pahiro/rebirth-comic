@@ -17,6 +17,8 @@ The site is plain static files, so any web server can host it. Parts without sli
 remembers each visitor's place (localStorage) and the title page offers to continue from it. On the
 contents pages, the parts (or chapters) a visitor has read to the end are hidden in every arc, finished or
 not, behind a "Show N read parts" toggle under the arc's heading; opening one is remembered.
+On the prose contents page each chapter also has a "Mark read" / "Mark unread" button, and each arc a "Mark
+all as read" one; the marks are kept in the visitor's browser (localStorage `read:ch-NN`).
 
 Optional settings, all with fallbacks:
   bible.yaml   site: {hero: 01-p23, tagline: "...", epigraph: "...", blurb: "..."}   hero = panel behind the title
@@ -116,6 +118,15 @@ img{display:block;max-width:100%}
 .arc-items{display:contents}
 .arc.fold .arc-items>.is-read{display:none}
 .arc-head .read{color:var(--ember)}
+.arc-acts{display:flex;flex-wrap:wrap;gap:0 8px}
+.arc-toggle[hidden]{display:none}
+.ch-row{display:flex;align-items:stretch;gap:6px}
+.ch-row .chapter{flex:1;min-width:0}
+.ch-row.is-read .chapter{opacity:.6}
+.mark{flex:none;width:104px;padding:0 8px;border:0;border-radius:6px;background:none;color:var(--ash);
+  font:400 14px/1.2 var(--text);cursor:pointer}
+.mark:hover,.mark:focus-visible{background:var(--char);color:var(--bone)}
+@media (max-width:480px){.mark{width:64px}}
 .arc-toggle{justify-self:start;margin-top:12px;padding:7px 14px;border:0;border-radius:999px;background:none;
   font:400 15px/1 var(--text);color:#cfc7b8;box-shadow:inset 0 0 0 1px var(--line);cursor:pointer}
 .arc-toggle:hover,.arc-toggle:focus-visible{background:var(--char);color:var(--bone)}
@@ -181,6 +192,7 @@ READER_JS = r"""
   th.style.transform='scaleX('+f.toFixed(4)+')';
   if(scrollY>last+6&&scrollY>120)bar.classList.add('hide');else if(scrollY<last-6)bar.classList.remove('hide');
   last=scrollY;clearTimeout(t);t=setTimeout(()=>{try{localStorage.setItem(key,JSON.stringify({f}));
+  if(f>0.97)localStorage.setItem('read:'+document.body.dataset.part,'1');
   if(!document.body.dataset.part.startsWith('ch-'))localStorage.setItem('last',JSON.stringify({part:document.body.dataset.part,f,at:Date.now()}))}catch(e){}},300)}
  addEventListener('scroll',tick,{passive:true});tick();})();
 """
@@ -196,24 +208,46 @@ INDEX_JS = r"""
 
 
 ARCS_JS = r"""
-(()=>{const done=k=>{try{const s=JSON.parse(localStorage.getItem('pos:'+k)||'null');return!!s&&s.f>0.97}catch(e){return false}};
+(()=>{const get=k=>{try{return localStorage.getItem(k)}catch(e){return null}};
+ const put=(k,v)=>{try{v===null?localStorage.removeItem(k):localStorage.setItem(k,v)}catch(e){}};
+ // read = marked (by hand, or by reader.js at the end of the page), or a saved place at the very end
+ const atEnd=k=>{try{const s=JSON.parse(get('pos:'+k)||'null');return!!s&&s.f>0.97}catch(e){return false}};
+ const done=k=>get('read:'+k)==='1'||atEnd(k);
+ const mark=(k,on)=>{put('read:'+k,on?'1':null);if(!on&&atEnd(k))put('pos:'+k,null)};
  const keyOf=a=>{const h=a.getAttribute('href')||'',m=h.match(/\/part-(\d+)\/|\/read\/(ch-\d+)\//);return m?(m[1]||m[2]):null};
  const mem=id=>'arc-open:'+location.pathname+id;
- document.querySelectorAll('.arc[data-keys]').forEach(sec=>{
-  const read=[...sec.querySelectorAll('.arc-items>a[href]')].filter(a=>{const k=keyOf(a);return k&&done(k)});
-  if(!read.length)return;
-  read.forEach(a=>a.classList.add('is-read'));
-  const all=!sec.querySelector('.arc-items>:not(.is-read)'),unit=sec.dataset.unit||'parts',n=read.length;
-  const head=sec.querySelector('.arc-head'),meta=head.querySelector('.meta'),b=document.createElement('button');
-  b.type='button';b.className='arc-toggle';b.setAttribute('aria-controls',sec.id+'-items');
-  meta.insertAdjacentHTML('beforeend',' · <span class=read>'+(all&&sec.dataset.full?'read':n+' read')+'</span>');head.appendChild(b);
-  const set=(open,keep)=>{sec.classList.toggle('fold',!open);b.setAttribute('aria-expanded',open);
-   b.textContent=open?'Hide the '+unit+' you\u2019ve read':'Show '+(all?'all '+n:n+' read')+' '+(n===1?unit.replace(/s$/,''):unit);
-   if(keep)try{open?localStorage.setItem(mem(sec.id),'1'):localStorage.removeItem(mem(sec.id))}catch(e){}};
-  let open=false;try{open=localStorage.getItem(mem(sec.id))==='1'}catch(e){}
-  set(open||location.hash==='#'+sec.id);
-  b.onclick=()=>set(sec.classList.contains('fold'),true);
-  addEventListener('hashchange',()=>{if(location.hash==='#'+sec.id)set(true)});});})();
+ const button=(cls,fn)=>{const b=document.createElement('button');b.type='button';b.className=cls;b.onclick=fn;return b};
+ document.querySelectorAll('.arc').forEach(sec=>{
+  const links=[...sec.querySelectorAll('.arc-items>a[href]')].filter(keyOf);
+  const prose=!!links.length&&links[0].classList.contains('chapter');
+  if(!links.length||(!prose&&!sec.dataset.keys))return;
+  const unit=prose?'chapters':sec.dataset.unit||'parts';
+  let head=sec.querySelector('.arc-head');   // chapters outside every configured arc have no heading
+  if(!head){head=document.createElement('header');head.className='arc-head';sec.prepend(head)}
+  const meta=head.querySelector('.meta'),count=document.createElement('span');if(meta)meta.appendChild(count);
+  const items=links.map(a=>{const it={k:keyOf(a),box:a};
+   if(prose){it.box=document.createElement('div');it.box.className='ch-row';a.replaceWith(it.box);
+    it.b=button('mark',()=>{const next=items[items.indexOf(it)+1];mark(it.k,!done(it.k));draw();
+     if(!it.b.offsetParent)(next&&next.b.offsetParent?next.b:toggle).focus()});
+    it.name=a.querySelector('.n').textContent;it.box.append(a,it.b)}
+   return it});
+  const acts=document.createElement('div');acts.className='arc-acts';head.appendChild(acts);
+  let open=get(mem(sec.id))==='1'||location.hash==='#'+sec.id;
+  const toggle=button('arc-toggle',()=>{open=!open;put(mem(sec.id),open?'1':null);draw()});
+  toggle.setAttribute('aria-controls',sec.id+'-items');acts.appendChild(toggle);
+  const allB=prose&&sec.dataset.keys?button('arc-toggle',()=>{items.forEach(i=>mark(i.k,true));draw();toggle.focus()}):null;
+  if(allB){allB.textContent='Mark all as read';acts.appendChild(allB)}
+  function draw(){let n=0;
+   items.forEach(i=>{const r=done(i.k);n+=r;i.box.classList.toggle('is-read',r);
+    if(i.b){i.b.textContent=r?'Mark unread':'Mark read';i.b.setAttribute('aria-label',i.name+': mark as '+(r?'unread':'read'))}});
+   const all=!sec.querySelector('.arc-items>:not(.is-read)');
+   count.innerHTML=n?' · <span class=read>'+(all&&sec.dataset.full?'read':n+' read')+'</span>':'';
+   sec.classList.toggle('fold',!open);toggle.hidden=!n;toggle.setAttribute('aria-expanded',open);
+   toggle.textContent=open?'Hide the '+unit+' you\u2019ve read':'Show '+(all?'all '+n:n+' read')+' '+(n===1?unit.replace(/s$/,''):unit);
+   if(allB)allB.hidden=all}
+  draw();
+  addEventListener('pageshow',e=>{if(e.persisted)draw()});
+  addEventListener('hashchange',()=>{if(location.hash==='#'+sec.id){open=true;draw()}});});})();
 """
 
 

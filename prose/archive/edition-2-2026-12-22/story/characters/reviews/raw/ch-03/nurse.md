@@ -1,0 +1,8 @@
+# Nurse on ch 3 — saved (condensed) by Claude
+Assumes "the wet nurse" (:64) and "the nurse" (:82, 140, 166) are her.
+1. **Fever (:63–65):** she'd sponge, sit up, go to the physician; Isolde is abed the month (:35). Holding the baby three days she'd feel something odd under the breastbone (:46–47). **Nights (:117, 121–123):** she sleeps in the nursery; she'd hear a child breathing in the dark an hour a night, and a four-year-old out of the window, along the ledge, swinging the bell rope. Maribel finds her, Nurse never does. **Fair (:140, 166–167):** after losing her she'd expect to be shouted at, not let go of either girl again. **Kindling:** a Ninth Grade daughter in a poor house threatens her place; she'd be near the chapel.
+3. **She's absent the same way three times** (asleep :117, ribbons :140, weeping then sending for the priest :64): the story needs her out of the way and a reader will see it.
+4. The baby stares (:18); slow to walk and talk; the house going under (:38, cuffs :24, horses and field sold :137–138): a nursemaid is the first thing a failing house trims. Servants never feel the money trouble on the page.
+5. The child was dying at five weeks and then wasn't; looks at people like a grown woman; Ninth Grade. She fears the child is marked; won't tell the priest.
+6. Proposals: wet nurse and nurse one woman (she lost a baby of her own) or two; her name; why she doesn't wake (she knows and lets her; or deep sleeper).
+7. Holding to: "Babies look at everything." (:82); the priest's "not meant to stay" (:64–65); Maribel's "Like Papa looks at the steward" (:84); Captain (:87–88); "I don't care what the stupid stone says" (:234–236).

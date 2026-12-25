@@ -1,0 +1,1316 @@
+# Part 15: The Novice (source/ch-15.md). Arc 2 opens: four weeks after the burying, the house rain-washed
+# but the ash still in the hedge bottoms, the new raw-timber gates; the King's Road full of soldiers from
+# the bell tower, and their fires at night. Dawnday: the chaplain reads the Dawn's call (her source on the
+# page: fed, clothed, paid; ladies asked for particularly). Day 1: the King's rider reads the levy call at
+# the gates; "Twenty men"; "Petch." / "someone has to count it". Dinner: Halden's letter, "Safe, and
+# suitable"; "The Dawn Sisters"; Edric does the sums; "You'll shave your head" / "It's done."; Isolde's
+# forms, the napkin folded square. That night Isolde on the end of the bed: "I have nearly lost you twice";
+# "I heard you. All of it. But I have to go."; "Then I'll go with her" / "No. I have to stay." The dark:
+# "Will it be true?"; the child at Cobb's Ford, "Don't tell me why" / "What does she like?" / "Hens."
+# Day 6: the levy in two lines, Ned Coster, Will Carrow (Bess the laundry girl among the families), Jem
+# Hatch with the rusty halberd (Bennet 2026-11-15: so ch 18's "halberd go down" is his death), Petch in
+# his father's leather coat; "Bring them home." Day 10: both answers; "sorely short of horses". Day 11:
+# the box repacked: the tack-room clothes, the sword from under the nursery board, Captain on top. Day 12,
+# before dawn: "Take the grey."; the Third; "Write to your father."; Maribel at the nursery window: "Come
+# home." The marsh: the hum (M2), "It's nothing."; the army's fires going out in the grey before dawn.
+# Looks: Wren 15 in the slate-blue gown, the nightdress, nightdress and shawl (tack room), the dark-brown
+# travelling gown and cloak. Maribel 18 in the dark-green gown and the nightdress with her hair down.
+# Isolde in the moss-green gown, and in her nightgown with the night plait. Petch in his father's coat.
+# New: the King's rider, Ned, Will, Jem, Bess, the levy, the cart horse; the halberd, pitchfork, spear,
+# the box, the sisters' bed, the chamberstick; the King's Road in the valley; the marsh.
+# Memory panels (made locally with memory_panel.py, not sent to Instinct): p41 from 12-p27 (the window),
+# p43 from 14-p10 (the ash), p59 from 14-p60 (Rook on the gate).
+# Mirrors: p72 the file out through the gates answers 13/p08 (the levy that wasn't); p35 the napkin folded
+# square answers the braid tied off ("There"); p90 Maribel at the nursery window answers 12-p27.
+part: 15
+part_title: The Novice
+cover: p90
+cover_focus: 0.11
+panels:
+  - id: p01
+    frame: bleed
+    scene_break: true
+    location: manor_front
+    camera: {at: drive_out, look_at: front_door, lens: wide, height: eye}
+    blocking: the gateway stands across the middle distance with the house beyond it; the right-hand gatepost is cracked through and leans OUTWARD, away from the gates, its top tilted toward the right edge of the
+      frame and further from the gates than its foot, its cap knocked askew, broken stones heaped at its foot; a heavy raw timber beam is propped diagonally against its outer, right-hand side, holding it up; a
+      separate straight upright raw timber post stands between the leaning post and the gates; the left-hand gatepost stands whole and straight; both posts square, each topped with a flat stepped stone cap and a small pointed stone pyramid, never a ball; the new gates of raw, still-yellow planks stand closed between them, the left-hand leaf hung on the whole post and the right-hand leaf
+      hung on the upright timber post
+    shot: wide establishing shot from the drive, looking up at the house front
+    action: the old grey-stone manor house, its stone washed clean by rain, standing among its trees in late-summer sun with its roof, chimneys and bell tower whole; grey ash lying in drifts along the bottoms
+      of the hedges either side of the drive
+    lighting: bright, rain-washed late-summer morning, clear sky
+    style_ref: panels/14-p04.png
+    text:
+    - {type: narration, text: 'The rain had come in the third week, and washed the roads.'}
+    - {type: narration, text: From the drive Ashgrove looked almost the way it always had.}
+    - {type: narration, text: But the ash was still there if you looked.}
+  - id: p02
+    frame: bleed
+    location: orchard
+    shot: wide shot across the orchard and the fields beyond it, from the top of the orchard wall
+    action: half the apple trees standing black and leafless out of long new green grass like the posts of an unfinished fence; beyond the orchard wall the fields running east black with burned stubble down to a distant river
+    lighting: bright late-summer morning
+    style_ref: panels/14-p04.png
+    text:
+      - {type: narration, text: "The fields to the east were black stubble down to the river."}
+      - {type: narration, text: "The orchard was half burned trees, standing up out of the long grass like the posts of a fence nobody had finished."}
+    ratio: 1
+  - id: p03
+    frame: full
+    location: manor_gate
+    camera: {at: behind_gates, look_at: gates, lens: normal, height: eye}
+    blocking: the new gates fill the middle of the frame; the good gatepost on the right, the cracked one on the left with a raw timber beam propped against it
+    shot: medium shot of the gateway from inside the forecourt
+    action: a pair of new plank gates of raw, still-yellow timber standing closed across the gateway, the right-hand leaf hung on the whole stone gatepost, the left-hand leaf hung on a heavy raw timber beam
+      propped against the cracked, leaning gatepost; fresh wood shavings in the cracks between the cobbles
+    lighting: bright morning sun on the yellow wood
+    style_ref: panels/14-p04.png
+    text:
+    - {type: narration, text: The gates were new. The carpenter from Millbeck had come and gone. He hadn't charged for it.}
+    - {type: narration, text: Nobody had said why.}
+  - id: p04
+    frame: bleed
+    scene_break: true
+    location: valley_road
+    extras: a long column of foot soldiers in steel caps marching east four abreast under a gold sunburst banner on a crimson field; supply wagons behind them; dust standing up over the road like smoke; further
+      back armoured knights riding two by two with squires leading warhorses, and long strings of remounts
+    shot: high wide shot looking down the valley from the bell tower
+    action: far below, the royal road runs east along the valley floor, filled from end to end with a column of marching soldiers and wagons under a crimson-and-gold sunburst banner, the dust rising over
+      the hedges like smoke
+    lighting: hazy late-summer afternoon sun, golden dust
+    style_ref: panels/14-p04.png
+    text:
+    - {type: narration, text: And the King's Road was full of soldiers.}
+    - {type: narration, text: 'They''d started coming the week after the burying, and they hadn''t stopped.'}
+    - {type: narration, text: You could hear them from the bell tower all day.}
+  - id: p05
+    frame: wide
+    gap: pause
+    location: valley_road
+    shot: high wide shot down the dark valley from the bell tower
+    action: in the dark valley a long line of small orange campfires runs along both sides of the road from end to end, as far as the eye can see, under a starry sky
+    lighting: night, starlight and the small orange glow of hundreds of campfires
+    style_ref: panels/13-p01.png
+    text:
+      - {type: narration, text: "At night their fires ran along the valley as far as you could see."}
+    ratio: 1
+  - id: p06
+    frame: full
+    scene_break: true
+    location: ashgrove_chapel
+    characters: [chaplain, lord_edric, lady_isolde, maribel, wren, farm_folk]
+    facing: {lord_edric: back, lady_isolde: back, maribel: back, wren: back, farm_folk: back}
+    blocking: the camera is at the back of the chapel looking straight down the central aisle to the altar; every pew faces the altar, away from the camera, so everyone in them is seen from behind; the old
+      chaplain stands at the far end before the altar steps, facing the camera and the pews, reading from a paper; the family sit side by side in the front pew on the left of the aisle, the backs of their heads
+      toward the camera, Edric nearest the aisle, then Isolde, Maribel and Wren at the far left end; the household and farm folk fill the pews between the camera and the family, also facing the altar
+    shot: wide shot from the back of the nave, straight down the central aisle toward the altar
+    action: after the hymn the very old chaplain unfolds a paper and reads from it; the family and the household sit still in the pews, all facing forward toward him and the altar
+    lighting: grey morning light through the sun-wheel window, candles on iron stands
+    text:
+    - {type: narration, text: 'On the Dawnday after the first columns passed, the chaplain read the Dawn''s call after the hymn.'}
+  - id: p07
+    frame: inset
+    location: ashgrove_chapel
+    characters: [chaplain]
+    pose: {chaplain: 'holding a paper close to his eyes, reading aloud'}
+    shot: medium close-up of the chaplain at the altar steps
+    action: the frail old chaplain holds the paper close to his watery eyes and reads it out
+    lighting: candlelight and grey window light
+    text:
+    - {type: speech, speaker: chaplain, text: 'The Sisters will follow the army with their hospitals, and will take novices for the duration of the war...'}
+    - {type: speech, speaker: chaplain, text: '...fed and clothed and paid a novice''s wage from the Church''s purse.'}
+    - {type: speech, speaker: chaplain, text: And ladies of good family are asked for particularly. For the example it will set.}
+  - id: p08
+    frame: full
+    location: ashgrove_chapel
+    characters: [lord_edric, lady_isolde, maribel, wren]
+    pose: {wren: sitting very still with her eyes down on her folded hands, lady_isolde: 'sitting perfectly upright, looking straight ahead', lord_edric: sitting looking straight ahead, maribel: 'sitting
+        still, looking straight ahead'}
+    blocking: the four of them in a row in the front pew, seen from the front, from where the chaplain stands at the altar steps; Edric on the left, then Isolde, Maribel, and Wren on the right at the end of
+      the pew; behind them the rows of pews run back to the back of the chapel, with the household sitting in them facing the camera, small and soft in the distance; at the far end of the aisle, in the back wall,
+      the tall arched double doors of dark oak with iron hinges; the altar, the sun wheel and the round sun-wheel window are behind the camera and not in the picture
+    shot: medium shot of the front pew from in front, at eye level, looking toward the back of the chapel
+    action: the family sit in a row in the pew without moving; the youngest at the end has her eyes on her folded hands
+    lighting: grey window light, candlelight
+    text:
+    - {type: narration, text: Nobody in our pew moved.}
+    - {type: narration, text: 'I sat with my eyes on my folded hands all through the sermon, and counted.'}
+  - id: p09
+    frame: bleed
+    scene_break: true
+    location: manor_gate
+    characters: [crown_rider]
+    pose: {crown_rider: riding at a trot up the drive}
+    camera: {at: [22, 30], look_at: drive, lens: tele, height: eye}
+    blocking: the gateway frames the drive; the left-hand gatepost is cracked through and leans to the left, its cap knocked askew, with a heavy raw timber beam propped upright against it; the right-hand gatepost
+      stands whole and straight; both posts square, each topped with a flat stepped stone cap and a small pointed stone pyramid, never a ball; the new gates of raw, still-yellow planks stand open, swung back inward, the left-hand leaf hung on the timber beam and the right-hand leaf on the whole post; the rider is
+      out on the drive beyond the gates, coming toward the camera
+    shot: long shot down the drive from the forecourt
+    action: a lone rider in a crimson-and-gold tabard trots up the gravel drive between the hedges on a dusty bay horse, a plume of dust behind him
+    lighting: hot late-summer morning sun
+    text:
+    - {type: narration, text: 'On the twenty-eighth day after the burying,'}
+    - {type: narration, text: a rider in the King's colours came up the drive and read out the call at our new gates.}
+  - id: p10
+    frame: full
+    location: manor_gate
+    characters: [lord_edric, steward, crown_rider]
+    facing: {lord_edric: back, steward: back}
+    pose: {crown_rider: 'sitting his horse just inside the new gates, holding an unrolled scroll and reading from it', lord_edric: standing on the steps with his hands behind his back, steward: standing a
+        step behind his lord with a ledger under his arm}
+    camera: {at: front_door, look_at: gates, lens: normal, height: eye}
+    positions: {lord_edric: [23, 44], steward: [21.5, 44.8], crown_rider: [22, 14]}
+    blocking: Edric and the steward in the foreground at the top of the steps with their backs to the camera, Edric on the left; far down the forecourt the rider on his horse just inside the new yellow gates,
+      reading
+    shot: wide shot over their shoulders, down the forecourt to the gates
+    action: seen from behind, the lord and his steward listen with their backs to us while, down at the new gates, the royal rider reads from a scroll unrolled across his saddle
+    lighting: hot morning sun, sharp shadows on the cobbles
+    props: [herald_scroll]
+    text:
+    - {type: narration, text: 'My father heard it standing on the steps, with the steward behind him.'}
+  - id: p11
+    frame: inset
+    location: manor_gate
+    characters: [wren]
+    pose: {wren: 'standing in the shadow of the stable archway with one hand on the stone, listening'}
+    shot: medium shot of the girl in the arch of the stable wing
+    action: half in the shadow of the stable archway, the girl in the slate-blue gown stands still with one hand on the stone and listens
+    lighting: deep shade in the arch, bright sun beyond
+    text:
+    - {type: narration, text: I heard it from the stable door.}
+    camera: {at: [34, 30], look_at: stable_arch, lens: normal, height: eye}
+    positions: {wren: [39.5, 32]}
+  - id: p12
+    frame: full
+    location: manor_gate
+    characters: [crown_rider]
+    pose: {crown_rider: reading aloud from the long scroll hanging from its roller across his saddle}
+    props: [herald_scroll]
+    shot: medium shot of the rider on his horse, from the forecourt
+    action: the dusty, sunburned rider reads in a hard carrying voice from a long scroll that hangs from its wooden roller down past his horse's shoulder; behind him the new yellow gates stand open
+    lighting: hot sun, dust in the air
+    text:
+      - {type: narration, text: "It was a long call and most of it was the King's titles. The rest was simple."}
+      - {type: speech, speaker: crown_rider, text: "Every lord of the Eastmarch shall send his levy to the army at Brindle within the month.", at: [0.271, 0.373], to: [0.519, 0.249]}
+      - {type: speech, speaker: crown_rider, text: "One man in five from every household that can spare him, armed as best he can."}
+      - {type: speech, speaker: crown_rider, text: "Companies of free soldiers to be hired wherever they may be found."}
+      - {type: speech, speaker: offpanel, text: "The lords on the King's Road to keep it open, and supply the army as it passes.", at: [0.285, 1.122]}
+    camera: {at: [22, 24], look_at: gates, lens: normal, height: eye}
+    positions: {crown_rider: [22, 15]}
+  - id: p13
+    frame: wide
+    location: manor_gate
+    characters: [lord_edric, steward]
+    pose: {lord_edric: standing on the steps looking down at the empty forecourt, steward: 'standing a step behind him, ledger under his arm'}
+    camera: {at: [16, 36], look_at: front_steps, lens: normal, height: eye}
+    positions: {lord_edric: [21.5, 43.5], steward: [23.5, 44.2]}
+    blocking: Edric on the left on the steps, the steward a step behind him on the right
+    shot: medium-wide shot up at the front steps from the forecourt
+    action: the rider gone, dust hanging in the air; the lord stands on the steps with the steward behind him
+    lighting: hot morning sun
+    text:
+      - {type: speech, speaker: steward, text: "Twenty men.", at: [0.273, 0.591], to: [0.46, 0.114]}
+      - {type: speech, speaker: steward, text: "My lord.", to: [0.575, 0.174]}
+    focus: [0.5, 0]
+  - id: p14
+    frame: bleed
+    gap: pause
+    location: manor_gate
+    camera: {at: steps_top, look_at: forecourt_mid, lens: wide, height: high}
+    shot: high wide shot from the top of the steps over the empty forecourt
+    action: the wide cobbled forecourt lies empty in the sun, swept clean except for drifts of grey ash in the corners, down to the new yellow gates
+    lighting: hot, still, late-summer morning sun
+    style_ref: panels/14-p20.png
+    text:
+    - {type: narration, text: My father didn't answer for a while.}
+    - {type: narration, text: 'He stood on the steps and looked at the yard, as if the twenty men were already standing in it.'}
+    - {type: speech, speaker: offpanel, text: 'And who leads them?'}
+  - id: p15
+    frame: full
+    location: chapel_ground
+    shot: medium shot of a grave under a big old yew tree
+    action: under the dark spreading boughs of an old yew, a long mound of new earth already greening over, with a plain wooden marker at its head and dead flowers on it
+    lighting: hot sun outside the yew's deep shade
+    style_ref: panels/14-p53.png
+    text:
+    - {type: narration, text: 'That was the question. In another house it would have been the lord, or his son, or his knight.'}
+    - {type: narration, text: My father had no son. His knight was under the yew.}
+    - {type: narration, text: "His nephew was in Solmere for the season, with his wife. Nobody suggested him."}
+  - id: p16
+    frame: full
+    location: manor_gate
+    characters: [lord_edric, steward]
+    pose: {lord_edric: 'looking away, out of frame, toward the road', steward: 'standing with his mouth half open, about to speak'}
+    blocking: Edric on the left looking off to the left, out of frame; the steward on the right a step behind, his mouth half open
+    shot: medium two-shot on the steps
+    action: the lord says one name; the steward opens his mouth and shuts it again; the lord looks away, out of frame, toward the road
+    lighting: sun
+    text:
+      - {type: speech, speaker: lord_edric, text: "Petch."}
+      - {type: speech, speaker: lord_edric, text: "He's been on every drive in the Greywood for thirty years. The men will go where he goes.", at: [0.288, 0.482], to: [0.344, 0.14]}
+      - {type: speech, speaker: lord_edric, text: "I'll be needed here. If the King's Road is to be kept and the army fed, someone has to count it."}
+    camera: {at: [28, 39], look_at: front_steps, lens: normal, height: eye}
+    positions: {lord_edric: [21, 44], steward: [23.5, 44.8]}
+  - id: p17
+    frame: full
+    location: belfry
+    characters: [wren]
+    facing: {wren: back}
+    pose: {wren: 'standing at the parapet with her hands on the stone, looking out'}
+    props: [manor_bell]
+    shot: medium-wide shot from behind the bell, past it to the girl at the parapet
+    action: past the big bronze bell and its rope hanging from the clapper, the girl stands alone at the parapet with her back to us, looking out over the valley at a long haze of dust rising above the road
+    lighting: hot noon sun, dust haze on the horizon
+    text:
+    - {type: narration, text: He went in to write his letters. I went up to the bell tower and watched the dust.}
+    - {type: narration, text: He was right. That was the worst of it. He'd have been no use in a line.}
+    - {type: narration, text: He'd have been a great deal of use at a desk.}
+  - id: p18
+    frame: wide
+    location: edric_study
+    characters: [lord_edric]
+    pose: {lord_edric: 'sitting bent over his desk, writing, his face lowered to the paper'}
+    shot: medium shot through the study doorway
+    action: in his book-lined study the lord sits bent over a desk heaped with papers and an open ledger, writing in columns, his face turned down to the page
+    lighting: sun through a small window falling across the desk
+    text:
+      - {type: narration, text: "He'd chosen the place where he could do the most.", at: [0.297, -0.026]}
+      - {type: narration, text: "It was only that it was also the place where he'd never have to look at anybody.", at: [0.635, 1.026]}
+    focus: [0.5, 0]
+  - id: p19
+    frame: full
+    scene_break: true
+    location: great_hall
+    characters: [lord_edric, lady_isolde, maribel, wren, steward]
+    props: [halden_letter]
+    pose: {lord_edric: sitting at the head of the table reading from an open letter, steward: standing behind his lord's chair}
+    camera: {at: [7.5, 4.0], look_at: [2.4, 5.0], lens: normal, height: eye}
+    positions: {lord_edric: [2.6, 3.9], lady_isolde: [3.6, 5.0], maribel: [1.6, 5.0], wren: [1.6, 6.1], steward: [2.6, 2.9]}
+    blocking: 'Edric at the head of the table on the left, reading a letter, with the old steward standing behind his chair; Isolde nearest the camera on the near side, half turned from us; across the table, facing the camera, Maribel and then Wren to the right of her; the family always sit in the same places: Edric alone in the head chair; Isolde at his right hand; Maribel facing her across the board, and Wren beside Maribel, one place further from Edric; only these four places are laid; the steward never sits, he stands behind Edric''s chair'
+    shot: medium-wide shot across the long table
+    action: at dinner by candlelight the lord reads aloud from a letter at the head of the table; his wife and daughters sit with their food in front of them; the steward stands behind his chair
+    lighting: evening, candles on the table, the fire in the great fireplace
+    text:
+    - {type: narration, text: Halden's letter had come in the same bag as the call.}
+    - {type: narration, text: 'My father read it out at dinner, in the flat even voice he used for the accounts.'}
+  - id: p20
+    frame: full
+    location: great_hall
+    characters: [lord_edric]
+    props: [halden_letter]
+    pose: {lord_edric: reading from the letter held up in front of him}
+    shot: medium shot of the lord at the head of the table
+    action: the lord reads from the letter in his flat voice, his face giving nothing away
+    lighting: candlelight
+    text:
+      - {type: narration, text: "Sir Halden Brask had been given the honour of the King's vanguard in the Eastmarch."}
+      - {type: narration, text: "He regretted, with all his heart, that the wedding must wait until the campaign was won.", at: [0.232, 0.442], wrap: 0.349}
+      - {type: speech, speaker: lord_edric, text: "In the meantime he begs that Lady Wren be kept somewhere safe and suitable,", at: [0.667, 0.695], to: [0.511, 0.339]}
+      - {type: speech, speaker: lord_edric, text: "far from a road that must carry the whole army east, for the sake of her person and her name."}
+    camera: {at: [2.6, 8.5], look_at: [2.6, 3.9], lens: tele, height: eye}
+  - id: p21
+    frame: inset
+    location: great_hall
+    characters: [lord_edric]
+    props: [halden_letter]
+    pose: {lord_edric: turning the letter over to look at its blank back}
+    shot: close-up of the lord turning the letter over
+    action: the lord turns the letter over and looks at the blank back of it
+    lighting: candlelight
+    text:
+      - {type: narration, text: "He signed it with the warmest affection. My father turned it over to see if there was anything on the back. There wasn't.", wrap: 0.437}
+      - {type: speech, speaker: lord_edric, text: "Safe. And suitable."}
+    camera: {at: [2.6, 8.5], look_at: [2.6, 3.9], lens: tele, height: eye}
+  - id: p22
+    frame: full
+    location: great_hall
+    characters: [wren]
+    pose: {wren: 'sitting at the table, watching her father across it, very still'}
+    shot: medium close-up of the girl at the table, looking across it
+    action: the cropped-haired girl sits at her place in the candlelight and watches her father, her knife and fork untouched
+    lighting: candlelight, the fire behind
+    text:
+      - {type: narration, text: "I watched him add it up. A house in Solmere for the season had cost what three farms paid in a year."}
+      - {type: narration, text: "My mother's sister in the west had six children and a husband who didn't like visitors."}
+      - {type: narration, text: "Safe cost money, and suitable cost more, and we had a new gate we hadn't paid for and twenty men to arm.", wrap: 0.773}
+    camera: {at: [4.4, 6.3], look_at: [1.6, 6.1], lens: tele, height: eye}
+  - id: p23
+    frame: inset
+    location: great_hall
+    characters: [wren]
+    pose: {wren: 'speaking quietly, eyes on her father'}
+    shot: close-up of the girl's face
+    action: the girl speaks, quietly
+    lighting: candlelight
+    text:
+      - {type: speech, speaker: wren, text: "The Dawn Sisters.", at: [1.054, 0.574], to: [0.579, 0.55]}
+    camera: {at: [4.4, 6.3], look_at: [1.6, 6.1], lens: tele, height: eye}
+  - id: p24
+    frame: wide
+    location: great_hall
+    characters: [lord_edric, lady_isolde, maribel, wren, steward]
+    pose: {lord_edric: looking down the table at his younger daughter, lady_isolde: turning her head to look at her younger daughter, maribel: turning to stare at her sister beside her, steward: staring at
+        the girl over his spectacles}
+    camera: {at: [2.6, 10.5], look_at: [2.6, 4.5], lens: normal, height: eye}
+    positions: {lord_edric: [2.6, 3.9], lady_isolde: [3.6, 5.0], maribel: [1.6, 5.0], wren: [1.6, 6.1], steward: [2.6, 2.9]}
+    blocking: 'seen from the empty foot of the table, looking down its length to the head; Edric at the far end in the head chair, facing the camera, and the old steward standing on his feet behind that chair; Isolde on the left side of the table nearest Edric; on the right side Maribel and then, nearest the camera, Wren; every face turned toward Wren; the family always sit in the same places: Edric alone in the head chair; Isolde at his right hand; Maribel facing her across the board, and Wren beside Maribel, one place further from Edric; only these four places are laid; the steward never sits, he stands behind Edric''s chair'
+    shot: wide shot down the length of the table
+    action: everyone at the table has turned to look at the youngest daughter
+    lighting: candlelight
+    text:
+    - {type: narration, text: Everybody looked at me.}
+  - id: p25
+    frame: full
+    location: great_hall
+    characters: [wren]
+    pose: {wren: 'sitting with her eyes on her plate, speaking evenly'}
+    shot: medium shot of the girl at the table
+    action: the girl speaks steadily without lifting her eyes from her plate
+    lighting: candlelight
+    text:
+      - {type: speech, speaker: wren, text: "They keep a hospital behind the army. Novices serve in it. It's behind the lines, so it's safe. It's the Church, so it's suitable.", at: [0.284, 0.153], to: [0.5, 0.474]}
+      - {type: speech, speaker: wren, text: "The Sisters feed their novices, and pay them. The chaplain read the call at Dawnday: they're asking for ladies.", at: [0.686, 0.847], to: [0.5, 0.474]}
+      - {type: speech, speaker: wren, text: "The army will pass all winter. They're short of hands. I could be of use.", to: [0.502, 0.463], pos: below}
+    camera: {at: [4.4, 6.3], look_at: [1.6, 6.1], lens: tele, height: eye}
+  - id: p26
+    frame: full
+    gap: pause
+    location: great_hall
+    characters: [lord_edric]
+    pose: {lord_edric: 'looking up from his plate, his knife still in his hand, thinking'}
+    shot: close-up of the lord's gaunt face, looking up
+    action: the lord looks up slowly from his plate, his eyes narrowing as he adds something up
+    lighting: candlelight carving the hollows of his face
+    text:
+      - {type: narration, text: "My father looked up.", at: [0.2, 0.06]}
+      - {type: narration, text: "A daughter fed at the Church's table instead of his own. A wage coming the other way instead of a fee going out."}
+      - {type: narration, text: "A betrothed who had asked for safe and suitable, and would be getting devout.", at: [0.283, 0.731]}
+      - {type: narration, text: "I'd done the columns for him. I sat with my eyes on my plate and let him read them.", at: [0.287, 0.86]}
+    camera: {at: [2.6, 8.5], look_at: [2.6, 3.9], lens: tele, height: eye}
+  - id: p27
+    frame: inset
+    location: great_hall
+    characters: [wren]
+    pose: {wren: 'eyes lowered to her plate, her face closed'}
+    shot: extreme close-up of the girl's lowered eyes
+    action: the girl's grey-green eyes lowered, steady, keeping something back
+    lighting: candlelight
+    text:
+      - {type: narration, text: "I'd been carried into a Dawn Sisters' tent four times in the old life.", at: [-0.133, 0.801]}
+      - {type: narration, text: "I knew exactly where they pitched them: a mile behind the army, never more than a day."}
+      - {type: narration, text: "I didn't say that.", pos: below}
+    camera: {at: [4.4, 6.3], look_at: [1.6, 6.1], lens: tele, height: eye}
+  - id: p28
+    frame: inset
+    location: great_hall
+    characters: [maribel]
+    pose: {maribel: 'putting her fork down on her plate, staring at her sister'}
+    shot: close insert of the elder sister setting down her fork
+    action: the elder sister puts down her fork and stares at her younger sister
+    lighting: candlelight
+    text:
+      - {type: speech, speaker: maribel, text: "You'll shave your head?", at: [1.068, 0.489], to: [0.6, 0.324]}
+    camera: {at: [4.4, 5.2], look_at: [1.6, 5.0], lens: tele, height: eye}
+  - id: p29
+    frame: full
+    location: great_hall
+    characters: [wren]
+    pose: {wren: reaching up with one hand to touch the short ragged hair at the back of her neck}
+    shot: medium close-up of the girl, half turned, her hand at the back of her neck
+    action: the girl puts one hand up to the back of her neck, where her very dark hair is cropped short and ragged
+    lighting: candlelight
+    text:
+    - {type: speech, speaker: wren, text: 'They don''t shave. Short, for under the coif. That''s all.'}
+    - {type: speech, speaker: wren, text: It's done.}
+    camera: {at: [4.4, 6.3], look_at: [1.6, 6.1], lens: tele, height: eye}
+  - id: p30
+    frame: half
+    location: great_hall
+    characters: [maribel]
+    pose: {maribel: laughing helplessly with one hand over her mouth}
+    shot: close-up of the elder sister
+    action: the elder sister laughs before she can stop it, her hand flying up over her mouth
+    lighting: candlelight
+    camera: {at: [4.4, 5.2], look_at: [1.6, 5.0], lens: tele, height: eye}
+  - id: p31
+    frame: full
+    location: great_hall
+    characters: [lady_isolde]
+    pose: {lady_isolde: 'sitting perfectly upright at the table, smiling pleasantly'}
+    shot: medium shot of the lady at the table
+    action: the lady sits upright with a pleasant, social smile and speaks as if about the weather
+    lighting: candlelight
+    text:
+      - {type: speech, speaker: lady_isolde, text: "No.", at: [0.798, 0.074], to: [0.498, 0.32]}
+      - {type: speech, speaker: lady_isolde, text: "A baron's daughter does not go to the wards, Edric. She does not carry basins for common soldiers.", at: [0.709, 0.483], to: [0.548, 0.346]}
+      - {type: speech, speaker: lady_isolde, text: "She does not sit up with men who are dying in their own filth,", to: [0.545, 0.342]}
+      - {type: speech, speaker: lady_isolde, text: "and she does not do it in front of half the army.", to: [0.551, 0.341]}
+      - {type: speech, speaker: lady_isolde, text: "She is betrothed to a knight of the King's household. What will be said of her?", to: [0.467, 0.344], at: [0.298, 1.002]}
+    camera: {at: [0.8, 5.2], look_at: [3.6, 5.0], lens: tele, height: eye}
+  - id: p32
+    frame: full
+    location: great_hall
+    characters: [lord_edric, lady_isolde]
+    pose: {lord_edric: answering without looking up from his plate, lady_isolde: turning her head to her husband}
+    shot: medium two-shot across the corner of the table
+    action: the lord answers without looking up; the lady turns her head to him
+    lighting: candlelight
+    text:
+      - {type: speech, speaker: lord_edric, text: "That she's devout.", to: [0.698, 0.242], at: [0.709, 0.121]}
+      - {type: speech, speaker: lady_isolde, text: "What will his mother say?", to: [0.306, 0.283], at: [0.321, 0.075]}
+    camera: {at: [6, 3], look_at: [3, 4.5], lens: tele, height: eye}
+  - id: p33
+    frame: full
+    location: great_hall
+    characters: [lord_edric]
+    props: [halden_letter]
+    pose: {lord_edric: picking up the letter again and looking at it}
+    shot: medium shot of the lord at the head of the table with the letter
+    action: the lord picks up the letter again, looks at it, and puts it down
+    lighting: candlelight
+    text:
+      - {type: speech, speaker: lord_edric, text: "That she's devout.", at: [0.331, 0.1], to: [0.531, 0.348]}
+      - {type: speech, speaker: lord_edric, text: "He'll like it. You can see he'll like it. A devout bride looks well on a man.", at: [0.705, 0.614], to: [0.531, 0.348]}
+    camera: {at: [2.6, 8.5], look_at: [2.6, 3.9], lens: tele, height: eye}
+  - id: p34
+    frame: full
+    location: great_hall
+    characters: [lord_edric, steward]
+    pose: {lord_edric: 'turned in his chair, speaking up to the steward behind him', steward: 'bending to listen, the ledger under his arm'}
+    shot: medium two-shot at the head of the table
+    action: the lord turns in his chair and speaks to the steward behind him instead of to his wife
+    lighting: candlelight
+    text:
+      - {type: speech, speaker: offpanel, text: "Edric!"}
+      - {type: speech, speaker: lord_edric, text: "There's the wage. Such as it is. And a mouth fewer on the stores till spring.", to: [0.374, 0.32]}
+    camera: {at: [0.8, 3.4], look_at: [2.6, 3.4], lens: tele, height: eye}
+  - id: p35
+    frame: inset
+    location: great_hall
+    shot: close insert of a woman's hands at the table's edge
+    action: a woman's slim hands fold a white linen napkin into an exact square and lay it beside her plate, the edges together
+    lighting: candlelight
+    camera: {at: [0.9, 5.0], look_at: [3.4, 5.0], lens: tele, height: high}
+  - id: p36
+    frame: full
+    location: great_hall
+    characters: [lady_isolde]
+    pose: {lady_isolde: 'sitting very upright with her hands folded in her lap, not eating, looking at nothing'}
+    shot: medium shot of the lady, still, while the others eat
+    action: the lady sits perfectly upright with her hands in her lap, the folded napkin beside her plate, and does not eat
+    lighting: candlelight, the candles burned lower
+    text:
+      - {type: narration, text: "My mother didn't say anything else. She sat with her hands in her lap until the dinner was done."}
+    camera: {at: [0.8, 5.2], look_at: [3.6, 5], lens: tele, height: eye}
+    positions: {lady_isolde: [3.6, 5]}
+    blocking: Isolde seated, facing the camera across the board
+    zoom: 1.7
+    focus: [0.5, 0.4]
+  - id: p37
+    frame: full
+    scene_break: true
+    location: nursery
+    characters: [lady_isolde]
+    props: [chamber_candle]
+    pose: {lady_isolde: standing in the open doorway holding up a candle}
+    shot: medium shot of the doorway from inside the dark room
+    action: the door of the dark bedroom opens without a knock, and the lady stands in it holding a candle, in her nightgown with her hair in a long plait over her shoulder
+    lighting: night, the single candle flame lighting her from below, the room dark
+    text:
+    - {type: narration, text: She came to our room that night. She had never done that.}
+  - id: p38
+    frame: full
+    location: nursery
+    characters: [lady_isolde, maribel, wren]
+    props: [chamber_candle, sisters_bed]
+    pose: {lady_isolde: 'sitting sideways on the edge of the mattress near the foot of the bed, not on the footboard: the low bed puts the mattress top at her knee height, so her hips sink into the quilt, her thighs are level, her knees bend at a right angle and her bare feet rest flat on the floor; the candle held in her lap; her hair in one single long plait hanging forward over her shoulder, never two plaits', maribel: sitting up in bed, wren: sitting up in bed}
+    blocking: the two sisters sit up side by side at the head of the bed under the window, Maribel on the left and Wren on the right; their mother sits on the foot of the bed nearest the camera, turned toward them, the candle in her lap
+    shot: medium-wide shot from beside the foot of the bed
+    action: the mother sits down on the foot of her daughters' bed with the candle; both girls sit up under the quilt
+    lighting: night, the one candle flame, deep shadows
+    text:
+      - {type: narration, text: "She sat down on the end of our bed. Maribel sat up. So did I."}
+    ratio: 1
+    focus: [0.5, 0]
+  - id: p39
+    frame: inset
+    location: nursery
+    characters: [lady_isolde]
+    props: [chamber_candle]
+    pose: {lady_isolde: looking down into the candle flame}
+    shot: close-up of the mother's face over the candle
+    action: the mother looks into the candle flame for a long moment
+    lighting: candle flame from below
+    text:
+    - {type: speech, speaker: lady_isolde, text: Don't go.}
+    - {type: narration, text: 'I''d known she''d come. I''d thought she''d come with the forms: the wards, the basins, the name. She didn''t.'}
+  - id: p40
+    frame: full
+    location: nursery
+    characters: [lady_isolde]
+    props: [chamber_candle]
+    pose: {lady_isolde: 'sitting on the foot of the bed, speaking evenly, looking at the candle'}
+    shot: medium close-up of the mother on the foot of the bed
+    action: the mother speaks quite evenly, her eyes on the candle in her lap
+    lighting: candle flame
+    text:
+      - {type: speech, speaker: lady_isolde, text: "I sat at that window all night. In the spring.", at: [0.751, 0.442], to: [0.497, 0.294]}
+      - {type: speech, speaker: lady_isolde, text: "I sat there with my hands in my lap and I didn't move,"}
+      - {type: speech, speaker: lady_isolde, text: "because if I moved I would have to do something, and there was nothing to do.", at: [0.631, 0.845], to: [0.497, 0.294]}
+  # Image made locally: memory_panel.py from 12-p27.png. Not sent to Instinct.
+  - id: p41
+    frame: inset
+    location: manor_front
+    characters: [lady_isolde]
+    shot: tall shot looking up at the nursery window, as a faded memory
+    action: up behind the tall narrow nursery window a woman sits exactly upright with her hands in her lap; the image washed out like a memory, edges fading to white
+    lighting: faded, desaturated memory tones with a soft white vignette
+    camera: {at: [19, 34], look_at: [17, 46], lens: normal, height: low}
+  - id: p42
+    frame: full
+    location: nursery
+    characters: [lady_isolde]
+    props: [chamber_candle]
+    pose: {lady_isolde: 'sitting on the foot of the bed, speaking evenly'}
+    shot: medium close-up of the mother
+    action: the mother goes on, her voice quite even, her face very still
+    lighting: candle flame
+    text:
+      - {type: speech, speaker: lady_isolde, text: "And this summer I went out into the ash in my good gown and called your name across the yard...", at: [0.664, 0.448], to: [0.514, 0.257]}
+      - {type: speech, speaker: lady_isolde, text: "...like I was no lady at all."}
+  # Image made locally: memory_panel.py from 14-p10.png. Not sent to Instinct.
+  - id: p43
+    frame: inset
+    location: orchard
+    characters: [lady_isolde]
+    shot: wide shot up the burned orchard, as a faded memory
+    action: a lady with her long hair down stands in the grey burned grass holding up a dead lantern, calling; the image washed out like a memory, edges fading to white
+    lighting: faded, desaturated memory tones with a soft white vignette
+    focus: [0.5, 0]
+  - id: p44
+    frame: full
+    gap: pause
+    location: nursery
+    characters: [lady_isolde]
+    props: [chamber_candle]
+    pose: {lady_isolde: looking up from the candle straight at her younger daughter}
+    shot: close-up of the mother's face, looking straight at the camera
+    action: the mother lifts her eyes from the candle and looks straight at her younger daughter
+    lighting: candle flame from below, her eyes bright
+    text:
+      - {type: speech, speaker: lady_isolde, text: "I have nearly lost you twice, Wren.", at: [0.692, 0.58], to: [0.486, 0.379]}
+      - {type: speech, speaker: lady_isolde, text: "I will not wait a day's ride off among the dying for a third.", at: [0.665, 0.846], to: [0.486, 0.379]}
+  - id: p45
+    frame: inset
+    location: nursery
+    characters: [wren]
+    pose: {wren: 'sitting up in bed, completely still, her eyes wide'}
+    shot: close-up of the younger girl
+    action: the younger girl sits completely still, her eyes wide in the candlelight
+    lighting: candle flame
+    text:
+    - {type: narration, text: I had never heard her say my name like that. I'd never heard her say anything like that at all.}
+    - {type: narration, text: Beside me Maribel had gone completely still. I could feel it through the mattress.}
+  - id: p46
+    frame: full
+    location: nursery
+    characters: [wren]
+    pose: {wren: 'sitting up in bed with her hands flat on the quilt, her face hard and thoughtful'}
+    shot: medium close-up of the younger girl, her face half lit
+    action: the younger girl sits with her hands flat on the quilt, her face set, weighing something
+    lighting: candle flame, half her face in darkness
+    text:
+    - {type: narration, text: 'I looked at her, and I weighed it. I''m not proud of that.'}
+    - {type: narration, text: 'My mother on one side, and what it would cost her, all winter, with nothing to do and her hands in her lap.'}
+    - {type: narration, text: 'And on the other side a company on a road somewhere with a captain who''d died once already,', pos: below}
+    - {type: narration, text: 'and a list I''d made at five, and twelve years of a war I knew the end of.', pos: below}
+    - {type: narration, text: 'Under all of it sat the Church. A habit in their own house would hide me, or hand me to them.', pos: below}
+  - id: p47
+    frame: inset
+    location: nursery
+    characters: [wren]
+    pose: {wren: 'speaking quietly, looking at her mother'}
+    shot: close-up of the younger girl
+    action: the younger girl speaks quietly to her mother
+    lighting: candle flame
+    text:
+      - {type: speech, speaker: wren, text: "I heard you. All of it.", at: [1.09, 0.816], to: [0.484, 0.556]}
+      - {type: speech, speaker: wren, text: "But I have to go."}
+      - {type: narration, text: "She didn't ask what I had to go to. I think she was afraid of the answer."}
+    focus: [0.5, 0]
+  - id: p48
+    frame: full
+    location: nursery
+    characters: [maribel]
+    pose: {maribel: 'sitting up straight in bed, speaking out suddenly'}
+    shot: medium close-up of the elder sister
+    action: the elder sister sits up straight and speaks out
+    lighting: candle flame
+    text:
+      - {type: speech, speaker: maribel, text: "Then I'll go with her.", at: [0.658, 0.497], to: [0.502, 0.316]}
+  - id: p49
+    frame: full
+    location: nursery
+    characters: [lady_isolde, maribel]
+    props: [chamber_candle]
+    pose:
+      lady_isolde: turned toward her elder daughter, her mouth a little open with nothing coming out, one hand lifted off the quilt and stopped in the air
+      maribel: sitting up in bed, looking at her mother
+    blocking: the mother on the left on the foot of the bed, turned to the right toward her elder daughter; Maribel on the right sitting up in bed; between them the mother's hand stopped in the air
+    shot: medium two-shot across the bed
+    action: the mother turns to her elder daughter; her lips part and nothing comes, and her hand lifts off the quilt and stops in the air between them
+    lighting: candle flame between them
+  - id: p50
+    frame: inset
+    location: nursery
+    characters: [lady_isolde]
+    props: [chamber_candle]
+    pose: {lady_isolde: 'looking back at her daughter, eyes held steady'}
+    shot: close-up of the mother's face, from her elder daughter's side
+    action: the mother's face in the candlelight, the grey at her temple, her eyes meeting her daughter's and holding them
+    lighting: candle flame
+    text:
+    - {type: narration, text: 'Maribel looked at her. Really looked at her: at her face in the candlelight, at her hand, the grey at her temple.'}
+    - {type: narration, text: "I watched her do the sum. I'd never seen her do one before."}
+  - id: p51
+    frame: inset
+    location: nursery
+    characters: [maribel]
+    pose: {maribel: 'speaking, her face changed, older'}
+    shot: close-up of the elder sister
+    action: the elder sister answers, and her face has changed
+    lighting: candle flame
+    text:
+      - {type: speech, speaker: maribel, text: "No.", at: [0.91, 0.149], to: [0.491, 0.47]}
+      - {type: narration, text: "Her voice had changed.", at: [1.032, 0.451]}
+  - id: p52
+    frame: inset
+    location: nursery
+    shot: close insert of a woman's hand on a white quilt
+    action: a woman's slim hand comes slowly back down and lies in her lap on a white nightgown
+    lighting: candle flame
+    text:
+      - {type: speech, speaker: maribel, text: "No. I have to stay.", to: [0.182, 0.113], at: [0.528, 0.289]}
+  - id: p53
+    frame: full
+    location: nursery
+    characters: [lady_isolde]
+    props: [chamber_candle]
+    facing: {lady_isolde: back}
+    pose: {lady_isolde: 'standing in the open doorway with her back to the room, the candle in her hand, stopped'}
+    shot: medium shot from the bed toward the door
+    action: the mother stands in the doorway with her back to the room and the candle in her hand, and stops there, as if she will say something else
+    lighting: the candle throwing her shadow back into the room
+    text:
+    - {type: narration, text: 'She didn''t. She went out, and shut the door, and we heard her go along the passage, slowly, and her own door close.'}
+  - id: p54
+    frame: full
+    scene_break: true
+    location: nursery
+    characters: [maribel, wren]
+    props: [sisters_bed]
+    pose: {maribel: 'lying on her back in bed, looking at the ceiling', wren: 'lying on her back in bed, looking at the ceiling'}
+    blocking: seen from above, the two sisters lie side by side on their backs under the quilt, Maribel on the left and Wren on the right, both looking up
+    shot: overhead shot down on the bed
+    action: the two sisters lie side by side in the dark, both awake, looking up at the ceiling
+    lighting: dark, faint blue moonlight from the window
+    text:
+      - {type: narration, text: "We lay in the dark for a long time."}
+      - {type: speech, speaker: maribel, text: "You'll be all right. You always are. It's the rest of us.", to: [0.35, 0.271], at: [0.28, 0.171]}
+  - id: p55
+    frame: inset
+    location: nursery
+    characters: [maribel, wren]
+    pose: {maribel: 'lying on her back, speaking to the ceiling', wren: lying on her back beside her}
+    blocking: Maribel on the left, Wren on the right, their heads on the pillows
+    shot: close two-shot of their faces on the pillows
+    action: the sisters lie side by side, faces turned up, talking without looking at each other
+    lighting: dark, faint moonlight
+    text:
+      - {type: speech, speaker: maribel, text: "Will you write?", to: [0.477, 0.209]}
+      - {type: speech, speaker: wren, text: "Every week.", to: [0.807, 0.44]}
+      - {type: speech, speaker: maribel, text: "Will it be true?", to: [0.231, 0.369]}
+  - id: p56
+    frame: inset
+    location: nursery
+    shot: close insert under the end of the quilt
+    action: under the white quilt in the dark, a young woman's bare cold feet press against a smaller girl's shins
+    lighting: dark, faint moonlight
+    text:
+    - {type: narration, text: I didn't answer that. She didn't make me. Her feet found my shins. They were cold. They always were.}
+  - id: p57
+    frame: full
+    location: nursery
+    characters: [wren]
+    pose: {wren: 'lying awake on her back, her eyes open in the dark'}
+    shot: close-up of the younger girl's face on the pillow
+    action: the younger girl lies awake, her eyes open, thinking
+    lighting: dark, faint moonlight on her face
+    text:
+      - {type: narration, text: "The Iron Company wintered in the south. It always had, the first time. There'd be no riding up the lane at Cobb's Ford from there."}
+      - {type: narration, text: "There'd be a whole winter of nobody coming."}
+      - {type: speech, speaker: wren, text: "Mari.", at: [0.408, 0.689], to: [0.507, 0.54]}
+      - {type: speech, speaker: offpanel, text: "Mm."}
+  - id: p58
+    frame: full
+    location: nursery
+    characters: [wren]
+    pose: {wren: 'lying on her back, speaking quietly to the ceiling'}
+    shot: close-up of the younger girl, speaking
+    action: the younger girl speaks quietly into the dark
+    lighting: faint moonlight
+    text:
+      - {type: speech, speaker: wren, text: "There's a child. On a hill farm at Cobb's Ford. The Fenns' farm, at the top of the lane, past the thorn tree.", at: [0.323, 0.69], to: [0.5, 0.521]}
+      - {type: speech, speaker: wren, text: "A widow and her son, and a little girl. She sits on the gate and watches the road."}
+  # Image made locally: memory_panel.py from 14-p60.png. Not sent to Instinct.
+  - id: p59
+    frame: inset
+    location: fenn_farm
+    characters: [rook]
+    shot: medium shot of the little girl on the gate, as a faded memory
+    action: a tiny pale-eyed girl sits on a farm gate watching the lane; the image washed out like a memory, edges fading to white
+    lighting: faded, desaturated memory tones with a soft white vignette
+    text:
+      - {type: speech, speaker: offpanel, text: "If I can't come, go up. That's all. Just go and see her.", at: [1.027, 0.264]}
+  - id: p60
+    frame: full
+    location: nursery
+    characters: [maribel]
+    pose: {maribel: 'lying on her back, eyes open in the dark, her jaw set'}
+    shot: close-up of the elder sister's face on the pillow
+    action: the elder sister lies with her eyes open in the dark for a long time before she speaks
+    lighting: faint moonlight
+    text:
+      - {type: narration, text: "Maribel's feet went still."}
+      - {type: speech, speaker: maribel, text: "Don't tell me why.", at: [0.334, 0.79], to: [0.491, 0.518]}
+      - {type: speech, speaker: offpanel, text: "I won't. Just go.", at: [0.728, 0.909]}
+  - id: p61
+    frame: wide
+    gap: pause
+    location: valley_road
+    extras: a string of loose remounts being driven east along the road in the dark by two riders, dim shapes
+    shot: wide shot of the dark road far off, seen through the nursery window glass
+    action: far off in the dark valley a long string of horses is driven east along the road, small dim shapes under the stars
+    lighting: night, starlight, a few distant campfires
+    style_ref: panels/13-p01.png
+    text:
+    - {type: narration, text: 'Out on the road, a long way off, somebody was driving remounts east in the dark.'}
+  - id: p62
+    frame: inset
+    location: nursery
+    characters: [maribel]
+    pose: {maribel: 'lying on her back, asking grudgingly'}
+    shot: close-up of the elder sister
+    action: the elder sister asks, grudging
+    lighting: faint moonlight
+    text:
+      - {type: speech, speaker: maribel, text: "What does she like?", at: [-0.086, 0.533], to: [0.496, 0.462]}
+      - {type: speech, speaker: offpanel, text: "Hens. She likes the hens."}
+  - id: p63
+    frame: full
+    location: nursery
+    characters: [maribel, wren]
+    props: [sisters_bed]
+    pose: {maribel: 'lying on her back in bed with her eyes open, her face set and cross, her arm under the quilt reaching across toward her sister', wren: 'lying on her back in bed beside her sister, eyes open, looking up at the ceiling'}
+    blocking: 'seen from straight above, the two sisters lie side by side on their backs under the white quilt, their heads on the two pillows, Maribel on the left and Wren on the right; the quilt is pulled up to their chests and both their arms are under it; under the quilt the shape of Maribel''s arm crosses the small gap between them toward Wren; no hands are visible anywhere, they are hidden under the quilt'
+    shot: overhead shot looking straight down on the two girls in bed, from their heads to their waists
+    action: the two sisters lie side by side in the dark, both awake; the elder has reached across under the quilt and holds on to her sister, the hold hidden by the quilt
+    lighting: faint blue moonlight from the window, deep shadows
+    text:
+    - type: narration
+      text: Maribel breathed out, a long breath, the way she did when she'd made up her mind about something and was cross about it.
+    - {type: narration, text: Her hand found my wrist under the quilt and held on.}
+    - {type: narration, text: 'It was the first secret I had ever told her. In two lives, I mean.'}
+  - id: p64
+    frame: bleed
+    scene_break: true
+    location: manor_gate
+    characters: [levy_men, ned_coster, will_carrow, jem_hatch, petch, farm_folk, bess]
+    pose: {jem_hatch: standing at the end of the back line holding the rusty halberd upright, ned_coster: standing in the front line holding his pitchfork upright, will_carrow: standing in the front line
+        holding an old spear upright, petch: 'standing alone in front of the two lines, facing the house, his boar-spear grounded'}
+    camera: {at: steps_top, look_at: gates, lens: wide, height: high}
+    positions:
+      levy_men: [22, 27]
+      ned_coster: [18, 28]
+      will_carrow: [25, 28]
+      jem_hatch: [29, 26]
+      petch: [22, 31]
+      farm_folk: [22, 21]
+      bess: [26, 21]
+    blocking: twenty men stand in two ragged lines across the middle of the forecourt facing the house; Petch alone in front of them; their wives, mothers and children crowd behind them, between the lines
+      and the new gates
+    shot: high wide shot from the top of the front steps over the forecourt
+    action: twenty farm men in their own coats stand in two lines on the cobbles with old spears, pitchforks with the tines hammered straight, a woodsman's axe and one rusty halberd; their families crowd
+      behind them; the gamekeeper stands alone in front
+    lighting: clear, cool late-summer morning sun
+    props: [rusty_halberd, levy_pitchfork, armoury_spear]
+    text:
+    - {type: narration, text: The levy marched on the sixth day.}
+    - {type: narration, text: 'They stood in two lines on the cobbles the way Petch put them, in their own coats, with what they had.'}
+  - id: p65
+    frame: wide
+    location: manor_gate
+    characters: [levy_men]
+    props: [rusty_halberd, levy_pitchfork, armoury_spear]
+    shot: low close shot along the front line at hand height
+    action: along the line, work-roughened hands grip old spears from the armoury, pitchforks with their tines hammered straight, a woodsman's axe; at the end of the line rises the rusty halberd
+    lighting: morning sun glinting on newly scraped iron
+    text:
+      - {type: narration, text: "Somebody had found eight old spears in the armoury."}
+      - {type: narration, text: "The rest had pitchforks with the tines hammered straight, and a woodsman's axe,"}
+      - {type: narration, text: "and the same rusty halberd that somebody's grandfather had brought home from a war.", at: [0.606, 1.462]}
+    camera: {at: [22, 33], look_at: [22, 27], lens: tele, height: eye}
+    positions: {levy_men: [22, 28]}
+  - id: p66
+    frame: inset
+    location: manor_gate
+    characters: [ned_coster]
+    props: [levy_pitchfork]
+    pose: {ned_coster: 'standing in line holding his pitchfork upright, smiling nervously'}
+    shot: medium close-up of the stocky farmer
+    action: a stocky, sandy-bearded farmer stands in line with his pitchfork, smiling a little too hard
+    lighting: morning sun
+    text:
+      - {type: narration, text: "I knew all of them. Ned Coster, who brought the eggs to the kitchen door and had a wife who sang.", at: [1.096, 0.108]}
+    camera: {at: [22, 33], look_at: [18, 28], lens: tele, height: eye}
+    positions: {ned_coster: [18, 28]}
+  - id: p67
+    frame: inset
+    location: manor_gate
+    characters: [will_carrow, bess]
+    props: [armoury_spear]
+    pose: {will_carrow: 'standing in line with his spear, glancing back over his shoulder', bess: 'standing among the families behind, her hands twisted in her apron, looking at him'}
+    blocking: Will in the foreground on the left, glancing back over his right shoulder; behind him on the right, among the families, Bess the laundry girl in her white kerchief watches him
+    shot: medium two-shot, the lad in front and the girl behind
+    action: a gangly young man with a red scarf holds an old spear and glances back over his shoulder at a freckled laundry girl among the families, who twists her apron in her hands
+    lighting: morning sun
+    text:
+      - {type: narration, text: "Will Carrow, who was nineteen and had been courting the laundry girl since the spring.", at: [-0.045, 0.755]}
+    camera: {at: [22, 33], look_at: [25.5, 25], lens: tele, height: eye}
+    positions: {will_carrow: [25, 28], bess: [26, 22]}
+  - id: p68
+    frame: full
+    location: manor_gate
+    characters: [jem_hatch]
+    props: [rusty_halberd]
+    pose: {jem_hatch: 'standing at the end of the line holding the rusty halberd upright beside him, looking straight ahead, silent'}
+    shot: medium shot of the big hedger with the halberd, low angle
+    action: at the end of the back line a big, silent, broken-nosed man stands holding the tall rusty halberd upright beside him, looking straight ahead at nothing
+    lighting: morning sun on the rust
+    text:
+    - type: narration
+      text: Jem Hatch, with the halberd, who'd held a pitchfork at the gate the night of the Ashfall and never said a word about it after.
+    camera: {at: [24, 32], look_at: [26, 26], lens: tele, height: low}
+    positions: {jem_hatch: [26, 26]}
+  - id: p69
+    frame: full
+    location: manor_gate
+    characters: [petch]
+    pose: {petch: 'standing at ease in front of the lines, his boar-spear grounded, quiet and watchful'}
+    shot: medium shot of the gamekeeper, at his eye level
+    action: a short, brown, quiet man in an old cracked leather coat stands in front of the lines with his boar-spear grounded beside him
+    lighting: morning sun
+    text:
+      - {type: narration, text: "Petch stood in front of them with his boar-spear, in a leather coat that had been his father's."}
+      - {type: narration, text: "He had walked the Greywood beside Master Rusk on every drive since he'd come, and never once asked why the hearts were missing.", at: [0.644, 0.802]}
+    camera: {at: [22, 38], look_at: [22, 31], lens: tele, height: eye}
+    positions: {petch: [22, 31]}
+  - id: p70
+    frame: full
+    location: manor_gate
+    characters: [lord_edric, petch, levy_men]
+    pose: {lord_edric: standing at the foot of the steps reading a list from a paper, petch: 'standing in front of the lines, facing him'}
+    camera: {at: [34, 36], look_at: [22, 36], lens: wide, height: eye}
+    positions: {lord_edric: [22, 42], petch: [22, 31], levy_men: [22, 27]}
+    blocking: Edric at the foot of the steps on the right of frame, reading from a paper; Petch and the two lines of men on the left, facing him
+    shot: medium-wide shot across the forecourt toward the steps
+    action: the lord stands at the foot of the steps and reads the men's names from a paper, one line at a time
+    lighting: morning sun
+    text:
+    - {type: narration, text: 'My father came down the steps with a paper and read their names, one line at a time, in the flat voice.'}
+    - {type: speech, speaker: lord_edric, text: Jem Hatch.}
+    - {type: speech, speaker: offpanel, text: My lord.}
+  - id: p71
+    frame: full
+    location: manor_gate
+    characters: [lord_edric, petch]
+    pose: {lord_edric: 'looking at the gamekeeper, his arms down at his sides', petch: 'facing the lord, standing straight, the boar-spear held upright in his right hand, its shaft resting against his near shoulder'}
+    blocking: Edric on the right, Petch on the left, face to face in profile; each man has exactly two arms and two hands; framed from the chest up, so both men's hands are below the bottom edge of the picture and only the spear shaft rises past Petch's shoulder
+    shot: medium two-shot in profile, from the chest up, hands out of frame
+    action: the lord and the gamekeeper face each other; neither of them says anything more than they have to
+    lighting: morning sun
+    text:
+      - {type: speech, speaker: lord_edric, text: "Petch.", at: [0.621, 0.04], to: [0.705, 0.093]}
+      - {type: speech, speaker: petch, text: "My lord.", to: [0.365, 0.33], at: [0.483, 0.227]}
+      - {type: speech, speaker: lord_edric, text: "Bring them home.", to: [0.708, 0.282], at: [0.653, 0.571]}
+      - {type: speech, speaker: petch, text: "Yes, my lord.", to: [0.323, 0.349], at: [0.264, 0.686]}
+    camera: {at: [30, 36.5], look_at: [22, 36.5], lens: tele, height: eye}
+    positions: {lord_edric: [22, 38], petch: [22, 35]}
+  - id: p72
+    frame: bleed
+    location: manor_gate
+    characters: [levy_men, jem_hatch, farm_folk]
+    facing: {levy_men: back, jem_hatch: back, farm_folk: back}
+    props: [rusty_halberd]
+    pose: {jem_hatch: 'walking last in the file, carrying the halberd upright at his right side like a staff: his right hand grips the haft at shoulder height, the whole 2 m haft visible beside his body from just above the cobbles to the rusty head high above his head; the haft never passes behind or through his body'}
+    camera: {at: [22, 30], look_at: gates, lens: normal, height: eye}
+    blocking: the file of men walks away from the camera out through the new yellow gates and down the drive; Jem nearest the camera at the back of the file, slightly right of centre, the halberd held upright beside him with its rusty head standing above everyone's heads; the wives and mothers walk beside them
+    shot: wide shot from the forecourt, from behind, down to the gates
+    action: the levy goes out through the new raw-timber gates in a long untidy file, their backs to us, the rusty halberd at the back; the women walk beside them down the drive
+    lighting: morning sun
+    text:
+      - {type: narration, text: "They went out through the new gates in a long untidy file, with the halberd at the back.", at: [0.679, 0.04]}
+  - id: p73
+    frame: wide
+    location: valley_road
+    characters: [farm_folk]
+    facing: {farm_folk: back}
+    extras: far off down the road, a small file of men going away east between the hedges, the halberd at the back
+    shot: wide shot from behind the women at the edge of the road
+    action: a row of women in shawls stand in the ash at the edge of the road with their backs to us and watch a small file of men go away east until the hedges take them
+    lighting: morning sun, ash pale along the verge
+    text:
+      - {type: narration, text: "The wives and mothers walked beside them as far as the road,"}
+      - {type: narration, text: "and then stood there in the ash and watched them go east until the hedges took them.", wrap: 0.379}
+    ratio: 0.8
+  - id: p74
+    frame: full
+    location: manor_gate
+    characters: [wren]
+    pose: {wren: 'standing in the stable archway, watching, her arms at her sides'}
+    shot: medium shot of the girl in the shadow of the stable arch
+    action: the girl stands in the stable archway and watches the empty forecourt the men have left
+    lighting: morning sun beyond the arch, shade on her
+    text:
+    - {type: narration, text: My father stood on the steps until they were out of sight. Then he went in to his desk.}
+    - {type: narration, text: 'I stood in the stable door and watched twenty men I knew go east on a road I''d walked,'}
+    - {type: narration, text: to a war I knew the shape of.}
+    - {type: narration, text: 'The first time, I''d known which men would come back. This time I didn''t. Nobody did.'}
+    camera: {at: [34, 30], look_at: stable_arch, lens: normal, height: eye}
+    positions: {wren: [39.5, 32]}
+  - id: p75
+    frame: full
+    scene_break: true
+    location: edric_study
+    characters: [lord_edric]
+    props: [halden_letter, hild_letter]
+    pose: {lord_edric: 'sitting at his desk holding a small letter, reading it'}
+    shot: medium shot of the lord at his desk with two opened letters
+    action: at his desk the lord sits with two opened letters, one of fine white paper with a gold sunburst seal, one of coarse cream paper with a plain brown seal, reading the plain one
+    lighting: morning sun through the small window
+    text:
+    - {type: narration, text: 'The answers came back on the tenth day, both in one morning.'}
+    - {type: narration, text: 'Sir Halden thought it a beautiful thought, worthy of his bride, and a credit to her house.'}
+    - type: narration
+      text: Mother Hild of the hospice at Brindle wrote in a small square hand that the Sisters would see to her habit and her keep.
+  - id: p76
+    frame: inset
+    location: edric_study
+    props: [hild_letter]
+    shot: close insert of the coarse cream letter in his hands
+    action: a man's hand with a silver signet ring holds a letter of coarse cream paper close-written in a small square black hand; his thumb rests under one line
+    lighting: morning sun
+    text:
+      - {type: narration, text: "A gift to the hospice was customary, at the family's discretion, and the Sisters were sorely short of horses."}
+      - {type: narration, text: "My father read that line twice.", at: [0.917, 1.002]}
+  - id: p77
+    frame: full
+    scene_break: true
+    location: nursery
+    characters: [wren]
+    props: [wren_box, sisters_bed, chamber_candle]
+    pose: {wren: 'kneeling on the floor beside the open box, lifting folded gowns out of it'}
+    shot: medium shot of the girl kneeling by the open box
+    action: by candlelight the girl kneels beside an open iron-bound box and lifts out her mother's careful packing, plain shifts and dark gowns folded with paper between them, and lays it all on the bed
+    lighting: night, one candle on the floor
+    text:
+    - {type: narration, text: 'I packed my box myself, on the last night, after my mother had packed it.'}
+    - {type: narration, text: 'Everything a girl would need to go to the Church, and nothing she''d need to go anywhere else.'}
+    - {type: narration, text: I took it all out.}
+  - id: p78
+    frame: full
+    location: tack_room
+    characters: [wren]
+    pose: {wren: reaching deep behind a row of saddles on their racks in the dark}
+    shot: medium shot in the dark tack room
+    action: in the pitch-dark tack room the girl in her nightdress and shawl reaches far behind the saddles on their racks, feeling for something
+    lighting: near darkness, a little grey moonlight from the small dusty window
+    text:
+    - {type: narration, text: 'When the house was asleep I went down to the tack room in my stockings, and felt behind the saddles in the dark.'}
+    - {type: narration, text: 'The cap and the breeches and the shirt, and the belt.'}
+  - id: p79
+    frame: full
+    location: nursery
+    characters: [wren]
+    props: [arming_sword]
+    pose: {wren: 'kneeling by the hearth holding up a loose floorboard with one hand, lifting a long sacking bundle out of the gap with the other'}
+    shot: medium shot of the girl kneeling at the hearth
+    action: kneeling by the cold nursery hearth, the girl lifts a loose floorboard and draws out a long bundle in sacking, the plain iron pommel of a short sword showing at one end
+    lighting: night, one candle on the floor
+    text:
+      - {type: narration, text: "I lifted the loose board by the nursery hearth, and took the sword out in its sacking."}
+      - {type: narration, text: "It had been a little long for me at eight. It was a little short for me now."}
+    zoom: 1.2
+  - id: p80
+    frame: inset
+    location: nursery
+    props: [wren_box, arming_sword]
+    shot: close insert looking down into the open box
+    action: looking down into the open box, the short sword lies flat along the bottom; the breeches, shirt, cap and belt laid over it; a girl's hands lay her mother's folded gowns back on top, paper between
+      them
+    lighting: candlelight
+    text:
+    - {type: narration, text: You'd have had to take everything out to find it.}
+  - id: p81
+    frame: full
+    location: nursery
+    props: [captain]
+    shot: close shot of a shelf of old toys
+    action: on the nursery shelf among old toys stands a small carved wooden horse with most of its paint worn off and one ear chipped
+    lighting: candlelight
+    text:
+    - {type: narration, text: 'On the nursery shelf, where it had stood for fifteen years, was a wooden horse with most of its paint worn off.'}
+    - {type: narration, text: Maribel had lent him to me when I was a few weeks old. I'd never given him back.}
+  - id: p82
+    frame: inset
+    location: nursery
+    props: [wren_box, captain]
+    shot: close insert into the box
+    action: a girl's small hand sets the worn wooden horse on top of the folded gowns in the box
+    lighting: candlelight
+    text:
+    - {type: narration, text: 'I put Captain in the box, on top, where my hand would find him.'}
+  - id: p83
+    frame: bleed
+    scene_break: true
+    location: manor_gate
+    characters: [groom, cart_horse, rusk_horse]
+    props: [farm_cart, wren_box]
+    pose: {groom: standing at the cart horse's head, cart_horse: standing in the shafts of the cart, rusk_horse: standing saddled beside the cart}
+    camera: {at: [30, 40], look_at: [22, 30], lens: wide, height: eye}
+    positions: {cart_horse: [22, 31], groom: [20.5, 31], rusk_horse: [25, 35]}
+    blocking: the cart stands in the forecourt facing the gates with the iron-bound box roped in the back and a lantern hung under it; the old grey horse stands saddled on its right; the groom at the cart
+      horse's head
+    shot: wide shot across the dark forecourt
+    action: in the dark before dawn a farm cart waits in the forecourt with a box roped into the back and a lantern hung under the axle; beside it stands the old dappled grey, saddled
+    lighting: before dawn, dark blue, the small yellow glow of the lantern under the cart
+    text:
+    - {type: narration, text: 'We left before dawn, because Brindle was a long day and the road would be thick with wagons by noon.'}
+    - {type: narration, text: "I'd ridden up the lane the evening before. Rook was asleep, and I was glad of it."}
+    - {type: narration, text: 'Hob had the cart in the yard with my box roped into the back. Beside it, saddled, stood the grey.'}
+  - id: p100
+    frame: inset
+    overlap: 0.15
+    location: manor_kitchen
+    characters: [nurse]
+    pose: {nurse: 'standing in the kitchen doorway in her shawl, bobbing a small curtsy, wiping her eyes with the corner of the shawl'}
+    shot: medium close-up of the old nurse in the lit kitchen doorway
+    action: in the dark before dawn the old nurse stands in the lit kitchen doorway in her shawl, bobs, wipes her eyes with the corner of it, and turns to go in
+    lighting: before dawn, dark blue; warm firelight from the kitchen behind her
+    text:
+      - {type: narration, text: "Nurse stood at the kitchen door in her shawl, and bobbed, and went in before I could say anything.", at: [0.3, 0.03]}
+    focus: [0.5, 0]
+  - id: p84
+    frame: full
+    location: manor_gate
+    characters: [lord_edric, rusk_horse, wren]
+    pose: {lord_edric: 'standing on the front steps in his coat, looking at the grey horse', wren: standing at the foot of the steps in her travelling cloak, rusk_horse: standing saddled}
+    camera: {at: [16, 37], look_at: front_steps, lens: normal, height: eye}
+    positions: {lord_edric: [22, 44], wren: [22.5, 41], rusk_horse: [25, 41]}
+    blocking: Edric on the steps in the middle, looking down at the grey on the right; Wren at the foot of the steps between them, her back half to us
+    shot: medium-wide shot up at the steps
+    action: the lord stands on the steps in his coat, unslept, and looks at the old grey horse, and at his daughter, and at the cart
+    lighting: before dawn, blue, lamplight from the open door behind him
+    text:
+      - {type: narration, text: "My father was on the steps in his coat. I don't think he'd been to bed."}
+      - {type: speech, speaker: lord_edric, text: "Take the grey. The Sisters will have him for the gift.", at: [0.268, 0.262], to: [0.315, 0.119]}
+  - id: p85
+    frame: inset
+    location: manor_gate
+    characters: [rusk_horse]
+    pose: {rusk_horse: 'standing patiently, head low'}
+    shot: close-up of the old grey horse's head
+    action: the old dappled grey stands with his long patient head low, his dark eye half closed
+    lighting: before dawn, lantern light on the grey coat
+    text:
+      - {type: narration, text: "That was all. A horse was cheaper than a purse, and the Sisters had asked for horses.", at: [-0.052, 0.127]}
+      - {type: narration, text: "But he'd given me the grey.", at: [-0.294, 0.346], wrap: 0.255}
+      - {type: speech, speaker: offpanel, text: "Thank you, Father.", at: [0.593, 0.893]}
+  - id: p86
+    frame: full
+    location: manor_gate
+    characters: [lady_isolde, wren]
+    pose: {lady_isolde: 'coming down the steps toward her daughter, perfectly composed', wren: standing at the foot of the steps}
+    blocking: Isolde coming down the steps on the left, Wren waiting at the foot of them on the right
+    shot: medium two-shot at the foot of the steps
+    action: the lady comes down the steps, fully dressed with her hair up, her face smooth and empty as a mask, and stops in front of her daughter
+    lighting: before dawn, lamplight from the doorway
+    text:
+      - {type: narration, text: "My mother came out behind him. She'd put the armour on in the night, every piece of it.", at: [0.653, 0.05]}
+    camera: {at: [18, 37], look_at: [22, 41.5], lens: tele, height: eye}
+    positions: {lady_isolde: [21.5, 43.5], wren: [23, 41]}
+  - id: p87
+    frame: full
+    location: manor_gate
+    characters: [wren]
+    pose: {wren: 'sinking into a deep formal curtsy with her skirts gathered in front of her in both hands, her eyes lowered to her hands'}
+    shot: medium shot of the girl curtsying
+    action: the girl in the dark travelling cloak sinks into a deep formal curtsy, her skirts gathered in front of her, her eyes on her hands, and holds it
+    lighting: before dawn, lamplight on the cobbles
+    text:
+    - {type: narration, text: 'I gave her the Third, the curtsy for your own house, and I held it until I was finished.'}
+    camera: {at: [18, 37], look_at: [22, 41.5], lens: tele, height: eye}
+    positions: {wren: [23, 41]}
+  - id: p88
+    frame: inset
+    location: manor_gate
+    characters: [lady_isolde]
+    pose: {lady_isolde: 'looking at her daughter''s cropped hair, her face still'}
+    shot: close-up of the lady's face, eyes lifted a little
+    action: the lady's composed face; her eyes are on her daughter's cropped hair
+    lighting: lamplight
+    text:
+      - {type: narration, text: "When I came up she was looking at my hair."}
+      - {type: speech, speaker: lady_isolde, text: "Write to your father.", at: [1.092, 0.614], to: [0.453, 0.371]}
+      - {type: speech, speaker: offpanel, text: "Yes, Mother."}
+    camera: {at: [18, 37], look_at: [22, 41.5], lens: tele, height: eye}
+    positions: {lady_isolde: [22, 42]}
+  - id: p89
+    frame: full
+    location: manor_gate
+    characters: [lord_edric, lady_isolde]
+    pose: {lord_edric: standing in the open doorway, lady_isolde: 'standing beside him in the doorway, very straight, her hands folded'}
+    camera: {at: [22, 37], look_at: front_door, lens: normal, height: low}
+    positions: {lord_edric: [21.4, 45.8], lady_isolde: [22.6, 45.8]}
+    blocking: the two of them side by side in the lit doorway at the top of the steps, Edric on the left and Isolde on the right
+    shot: low shot up the steps to the lit doorway
+    action: the lady has gone back up the steps without touching her daughter and stands beside her husband in the doorway, very straight, her hands folded
+    lighting: before dawn, warm lamplight behind them in the doorway
+  - id: p90
+    frame: tall
+    gap: pause
+    location: manor_front
+    characters: [maribel]
+    pose: {maribel: leaning out of the open upstairs window with her arms folded on the sill}
+    shot: tall shot looking up from the forecourt at the upstairs window
+    action: high up the dark house front the tall narrow nursery window stands open, and a young woman in a nightdress leans out of it with her long hair down and her arms folded on the sill against the cold
+    lighting: before dawn, dark blue, a little lamplight from the door below
+    text:
+    - {type: narration, text: I was in the saddle and Hob was up on the cart when I heard the window.}
+    camera: {at: [19, 34], look_at: [17, 46], lens: normal, height: low}
+  - id: p91
+    frame: inset
+    location: manor_front
+    characters: [maribel]
+    pose: {maribel: 'leaning on the sill, not waving, speaking just loud enough'}
+    shot: close-up of the elder sister at the window
+    action: the elder sister at the window doesn't wave; she speaks, not loudly
+    lighting: dark blue pre-dawn
+    text:
+    - {type: speech, speaker: maribel, text: Come home.}
+    - {type: narration, text: 'Not loudly. Just loud enough to carry across the yard. My mother, on the steps, didn''t turn round.'}
+    camera: {at: [17, 36], look_at: [17, 46], lens: tele, height: low}
+  - id: p92
+    frame: full
+    location: manor_gate
+    characters: [wren, rusk_horse, groom, cart_horse]
+    props: [farm_cart]
+    facing: {wren: back}
+    pose: {wren: 'riding the grey toward the gates, one hand lifted', rusk_horse: walking toward the gates, groom: sitting up on the cart seat, cart_horse: pulling the cart}
+    camera: {at: [22, 38], look_at: gates, lens: normal, height: eye}
+    positions: {wren: [22, 20], rusk_horse: [22, 20], cart_horse: [22, 25], groom: [22, 27]}
+    blocking: the rider on the grey ahead, going away from us through the new yellow gates, one hand lifted; the cart following behind her with the groom on the seat and the lantern swinging under the axle
+    shot: medium-wide shot from behind, down the forecourt to the gates
+    action: the girl lifts her hand, then rides the grey out through the new gates, and the cart comes after her with the lantern swinging under the axle
+    lighting: before dawn, dark blue, the swinging yellow lantern
+    text:
+    - {type: narration, text: I lifted my hand. Then I turned the grey and rode out through the new gates.}
+  - id: p93
+    frame: bleed
+    scene_break: true
+    location: marsh_road
+    characters: [wren, rusk_horse, groom, cart_horse]
+    props: [farm_cart]
+    pose: {wren: riding at a walk, rusk_horse: walking, groom: driving the cart, cart_horse: walking in the shafts}
+    blocking: the rider and the cart small on the road along the near edge of the marsh, going from left to right; the marsh fills the frame beyond them
+    shot: wide shot across the marsh to the road
+    action: a small rider on a grey and a cart with a lantern pass along the road at the edge of a wide dark marsh of reeds and black water, with mist lying flat on it like a lake
+    lighting: before dawn, dark, white mist, the tiny yellow lantern
+    text:
+    - {type: narration, text: 'The road east runs past the marsh. My father had tried to drain it twice, and sell it once, and nobody would have it.'}
+    - {type: narration, text: Reeds and black water and a smell of iron.}
+    - {type: narration, text: 'Even the drakes had gone round it, the night of the Ashfall.'}
+  - id: p94
+    frame: full
+    location: marsh_road
+    characters: [wren, rusk_horse]
+    pose: {wren: 'sitting rigid in the saddle, one hand pressed flat on the horse''s neck, her eyes wide, her breath caught', rusk_horse: 'walking calmly, ears forward'}
+    shot: medium close-up of the rider, the reeds behind her
+    action: the girl in the saddle goes rigid, one hand flat on the grey's neck, her eyes wide and unfocused, as if listening with her whole body; the horse walks calmly on
+    lighting: before dawn, mist, cold blue
+    text:
+      - {type: narration, text: "I was halfway past it when the grey's hooves went quiet, and the ground hummed."}
+      - {type: narration, text: "It came up through him, and through the saddle, and into me. Not a sound."}
+      - {type: narration, text: "Something under a sound, low, the way a big bell goes on after it's stopped ringing, when you put your hand on the metal.", at: [0.325, 0.794]}
+      - {type: narration, text: "It ran up my legs and into my chest, and the place there that had torn on the road to Millbeck, and stayed."}
+  - id: p95
+    frame: inset
+    location: marsh_road
+    characters: [groom, cart_horse]
+    props: [farm_cart]
+    pose: {groom: sitting on the cart seat whistling through his teeth, cart_horse: walking in the shafts}
+    shot: medium shot of the cart coming along behind
+    action: behind, the groom with the scarred face sits on the cart seat whistling through his teeth, the reins in his one good hand, the lantern swinging under the axle
+    lighting: lantern glow in the mist
+    text:
+      - {type: narration, text: "The grey didn't notice. He walked on with his ears forward. Behind me Hob was whistling through his teeth, and the cart creaked.", at: [0.758, 1.005]}
+  - id: p96
+    frame: full
+    gap: pause
+    location: marsh_road
+    characters: [wren, rusk_horse]
+    pose: {wren: 'sitting still in the saddle, turned to stare out over the marsh', rusk_horse: standing still on the road}
+    shot: wide shot from behind the rider, over her shoulder, out across the marsh
+    facing: {wren: back}
+    action: the rider has pulled up and sits still, turned to stare out over the black water and the reeds; out in the marsh one slow ring spreads across a still black pool where nothing has touched it
+    lighting: before dawn, mist, cold blue, the black water faintly shining
+    text:
+      - {type: narration, text: "I pulled up. It was still there. Under the water, under the reeds, under the black mud my father couldn't sell."}
+      - {type: narration, text: "Humming against me, the way nothing had since the road to Millbeck, when the door I'd forced had opened and let the light out.", at: [0.629, 0.602]}
+  - id: p97
+    frame: inset
+    location: marsh_road
+    characters: [groom]
+    pose: {groom: 'leaning forward on the cart seat, asking'}
+    shot: close-up of the groom on the cart
+    action: the groom leans forward on the cart seat, puzzled
+    lighting: lantern glow
+    text:
+      - {type: speech, speaker: groom, text: "My lady?", to: [0.436, 0.252]}
+  - id: p98
+    frame: inset
+    location: marsh_road
+    characters: [wren]
+    pose: {wren: 'looking away from the marsh, her face closing'}
+    shot: close-up of the girl's face, the hood of her cloak down on her shoulders and her cropped hair bare
+    action: the girl turns her face from the marsh, and it closes
+    lighting: cold blue mist
+    text:
+      - {type: speech, speaker: wren, text: "It's nothing.", at: [0.81, 0.061], to: [0.7, 0.209]}
+  - id: p99
+    frame: bleed
+    gap: pause
+    location: valley_road
+    characters: [wren, rusk_horse, groom, cart_horse]
+    props: [farm_cart]
+    facing: {wren: back, groom: back}
+    pose: {wren: riding at a walk, rusk_horse: walking, groom: driving, cart_horse: walking}
+    blocking: the rider and the cart small in the foreground, going away from the camera up the road; the whole valley opening out ahead of them to the east
+    shot: wide shot from behind, up the road as it climbs out of the valley
+    action: the rider and the cart climb the road out of the valley away from us; ahead, all along the east, the army's campfires are going out one by one in the grey before dawn
+    lighting: the first grey light before dawn, the last orange campfires dying along the valley
+    text:
+    - {type: narration, text: 'I rode on, and it faded behind me,'}
+    - {type: narration, text: and by the time the road climbed out of the valley there was nothing under us but road.}
+    - {type: narration, text: 'Ahead, along the whole length of the east, the army''s fires were going out one by one in the grey before dawn.'}

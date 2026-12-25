@@ -1,0 +1,1088 @@
+# Part 19: Until I Come Back (source/ch-19.md, re-cut 2026-11-17 to end on the VALE board).
+# The first frost: the drakes go east and the war stops for the year. Orders: winter quarters at Tollard
+# ("Tollard. I knew the name."); the hospice too, told at prayers.
+# Two days' leave: the grey from Brindle, the ploughed black country, the hills, the thorn tree and the stone.
+# The gate: Rook grown, the fox and the hare on the bar; "You were a long time." / "I know."; empty hands.
+# Marta ("She can count to twenty"), Davy at sixteen. Round the farm. The bench at noon: "I'm going away";
+# "How many days is spring?"; the walk to the brambles. Marta: "She waits, you know." Two quarters paid;
+# "There may be a lady." Captain: "You can have him until I come back." / "Until you come back." Three on
+# the bar. "Are you coming back?" / "Yes." She lifts one hand.
+# Quill's shop by one candle: Nib grown; the purse; the Fenns, the forward grain (M4), Lowrie's Rake for a
+# mule, the Ironhills factor (M7); "You're mad, little miss."; Quill's terms ("One in ten... I never saw you."); "Whose name?" / "Yours."; the second ledger
+# from under the floor. The door: the ghost of the east road, gone for a soldier; "ghosts don't draw pay."
+# The march south in rain (Hild on her mule); three animals on an empty gate; six days with the snow behind;
+# Tollard, the toll-house like a tooth; green fields; two lives a quarter of an hour apart.
+# The second morning: Sim Duckett's spare (Sim seen, comic only); Gage: "an old man and his girl".
+# The smithy (3/p51-p53 mirrored): the hammer, two light and a heavy; the board, VALE; she can't go on.
+# Captions only for what the picture can't show (comic rule 8, 2026-11-17).
+# Looks: Ash in the helm and bareheaded (sword across her back now: sim_spare), the novice's habit; Rook at
+# nearly five (new: hair to the jaw, boots, shawl); Nib grown (new: the gap grown in, a coat too small);
+# Davy at sixteen; Sim Duckett (new). New places: hill country, the ploughed burned country, the south road,
+# Tollard (valley, barns, smithy). Props: sim_spare, vale_board (sheets).
+part: 19
+part_title: Until I Come Back
+panels:
+  # ── The first frost ─────────────────────────────────────────────────────────
+  - id: p01
+    frame: bleed
+    scene_break: true
+    location: cinder_ridges
+    characters: [ash_drake]
+    pose: {ash_drake: 'a long file of them, small with distance, walking away low on all four legs'}
+    shot: high wide shot over frosted black ground toward the ridges at dawn
+    action: a long file of small grey ash-drakes walks away east over white-frosted black ground toward the jagged black ridges, small with distance, their backs to the camera; the frost white on everything, the ridges black against a pale cold sky
+    lighting: first light of a hard frost, pale cold sky, no fire-glow on the ridges
+    text:
+      - {type: narration, text: "The drakes went east with the first frosts."}
+  - id: p02
+    frame: wide
+    location: fallow_mill
+    characters: [gage, wren, dagny, old_tam, iron_company]
+    pose: {gage: standing in the yard reading aloud from a folded paper held in both hands, wren: 'standing at the back of the crowd, listening'}
+    blocking: the thick-set captain stands on the left in the beaten yard reading from a paper; the company stands round him in a loose half-ring; the slight lad in the dented half-helm stands at the back on the right
+    camera: {at: yard_south, look_at: miller_yard, lens: normal, height: eye}
+    positions: {gage: [18, 31], wren: [13, 24], dagny: [21, 29], old_tam: [20, 33]}
+    shot: medium-wide shot across the frosted yard in front of the burned mill
+    action: the captain reads aloud from a folded paper to the company gathered round him in the frosted yard, breath smoking, the burned mill house behind them
+    lighting: cold bright morning, white frost on the ground and the tents
+    props: [orders_paper]
+    text:
+      - {type: narration, text: "The war stopped for the year, as if somebody had shut a door on it.", at: [0.345, -0.006]}
+      - {type: narration, text: "The company's old lord at Tollard had sent for us.", at: [0.726, 0.985]}
+  - id: p03
+    frame: inset
+    location: fallow_mill
+    characters: [wren]
+    pose: {wren: standing very still}
+    shot: close-up of the lad's eyes under the brim of the dented steel half-helm
+    action: under the brim of the half-helm the lad's grey-green eyes have gone very still
+    lighting: cold bright morning
+    text:
+      - {type: narration, text: "Tollard. I knew the name."}
+  - id: p04
+    frame: wide
+    location: hospice
+    characters: [mother_hild, wren, novices]
+    pose: {mother_hild: 'standing in front of the novices, speaking, one hand on the keys at her belt', wren: kneeling among the other novices with her head bowed, novices: kneeling in a row with their heads bowed}
+    blocking: the big abbess stands on the left in front of the barn doors; six novices in white coifs kneel in a row on the frosted ground facing her; the slight novice is fourth in the row
+    shot: medium-wide shot of morning prayers in the frosted yard
+    action: the abbess speaks to the six novices kneeling in a row on the frosted ground before the painted barn doors; all six heads are bowed
+    lighting: cold grey dawn, frost on the yard
+    text:
+      - {type: narration, text: "The hospice would winter there too. I bent my head with the rest.", at: [0.342, 1.013]}
+  # ── Two days' leave ─────────────────────────────────────────────────────────
+  - id: p05
+    frame: full
+    scene_break: true
+    location: hospice
+    characters: [wren, rusk_horse]
+    pose: {wren: 'leading the grey horse out by the bridle', rusk_horse: walking}
+    shot: medium shot of the lad leading the old grey horse out past the rows of tents
+    action: the slight lad in the dented half-helm, a sword slung across his back, leads the old dappled grey horse out between the brown tents in the early morning
+    lighting: cold clear early morning
+    text:
+      - {type: narration, text: "Two days' leave. Fourteen weeks since I'd been up the lane."}
+  - id: p06
+    frame: bleed
+    location: ploughed_country
+    characters: [wren, rusk_horse]
+    pose: {wren: 'riding the grey at a walk, small in the distance', rusk_horse: walking}
+    shot: high wide shot of a small rider on a road through the ploughed black country
+    action: a small rider on a grey horse goes west along a narrow road between endless grey-black ploughed furrows, a few burned trees standing up bare and black out of them
+    lighting: pale cold late-autumn daylight
+  - id: p07
+    frame: wide
+    location: hill_lane
+    characters: [wren, rusk_horse]
+    pose: {wren: riding the grey at a walk, rusk_horse: walking}
+    shot: wide shot down a hedged hill lane, the rider coming toward the camera
+    action: the rider on the grey comes along a lane between high hedges gone brown and gold and thick with red berries; beyond a hedge a thin line of white smoke goes straight up
+    lighting: soft late-autumn sunlight
+    text:
+      - {type: narration, text: "Somebody was burning leaves.", at: [0.316, 0.966]}
+    focus: [0.5, 0]
+  - id: p08
+    frame: full
+    location: fenn_farm
+    characters: [wren, rusk_horse]
+    pose: {wren: 'walking up the lane on foot, leading the grey by the bridle', rusk_horse: walking}
+    shot: medium-wide shot at the bottom of the lane, the thorn tree in the foreground
+    action: at the bottom of the lane the crooked thorn tree has lost half its leaves; yellow leaves lie scattered on the flat stone under it; the lad has got down and leads the grey past it up the lane without stopping
+    lighting: soft late-morning autumn light
+  - id: p09
+    frame: bleed
+    location: fenn_farm
+    characters: [rook, wren]
+    facing: {wren: back}
+    pose: {rook: 'sitting on the top bar of the gate at the top of the lane, very small with distance, looking down the lane', wren: 'walking up the lane away from the camera, leading the grey'}
+    blocking: the lad and the grey are in the near foreground halfway up the lane, seen from behind; at the far top of the lane a tiny girl sits on the top bar of the yard gate
+    shot: wide shot from behind the lad looking up the lane to the gate at the top
+    action: halfway up the lane, seen from behind, the lad leads the grey up toward the yard gate at the top; on the gate's top bar a tiny girl sits watching, two small wooden animals on the bar beside her
+    lighting: soft late-morning autumn light
+    props: [applewood_fox, applewood_hare]
+    text:
+      - {type: narration, text: "She was on the gate."}
+  - id: p10
+    frame: full
+    location: fenn_farm
+    characters: [rook]
+    pose: {rook: 'sitting on the top bar of the gate, her boots hanging, hands on the bar, looking down the lane'}
+    shot: medium shot of the small girl on the gate from below
+    action: the small girl sits on the top bar of the gate with her new boots hanging down, a carved wooden fox and hare on the bar beside her facing down the lane; she watches without waving
+    lighting: soft autumn light
+    props: [applewood_fox, applewood_hare]
+    text:
+      - {type: narration, text: "She'd grown. You only see it in children you don't see every day."}
+  - id: p11
+    frame: wide
+    location: fenn_farm
+    characters: [rook, wren]
+    pose: {rook: 'sitting on the top bar of the gate, looking down at the lad', wren: standing at the gate with the half-helm under one arm}
+    blocking: the small girl sits on the gate's top bar on the right; the bareheaded lad stands at the gate on the left with the helm under his arm and the grey behind him
+    shot: medium two-shot at the gate
+    action: the lad stands at the gate, bareheaded, the dented helm under his arm; the small girl on the top bar looks down at him
+    lighting: soft autumn light
+    props: [applewood_fox, applewood_hare]
+    text:
+      - {type: speech, speaker: rook, text: "You were a long time.", at: [0.727, 0.41], to: [0.629, 0.127], wrap: 0.316}
+      - {type: speech, speaker: wren, text: "I know.", to: [0.335, 0.256], at: [0.482, 0.72]}
+  - id: p12
+    frame: inset
+    location: fenn_farm
+    characters: [wren]
+    pose: {wren: 'her free hand hanging open and empty at her side'}
+    shot: close-up of the lad's free hand hanging at his side, open and empty
+    action: a small hand hangs open and empty at the side of the brown leather jerkin, nothing in it
+    lighting: soft autumn light
+    text:
+      - {type: narration, text: "Nothing had come out of the applewood."}
+  - id: p13
+    frame: full
+    location: fenn_farm
+    characters: [rook]
+    pose: {rook: 'on the gate, looking away past the camera down the lane'}
+    shot: medium close-up of the small girl on the gate, her eyes going past the camera
+    action: the small girl looks away down the lane, toward the bottom of the hill
+    lighting: soft autumn light
+  - id: p14
+    frame: tall
+    location: fenn_farm
+    characters: [rook, wren]
+    pose: {rook: 'climbing down off the gate, then walking a step behind the lad', wren: 'walking into the yard leading the grey'}
+    blocking: the lad walks into the yard on the right leading the grey; the small girl has climbed down off the gate and walks a step behind him on the left
+    shot: medium-wide shot through the open gate into the yard
+    action: the lad leads the grey into the muddy yard; the small girl walks a step behind him, not touching him
+    lighting: soft autumn light
+  # ── Marta and Davy ──────────────────────────────────────────────────────────
+  - id: p15
+    frame: bleed
+    location: fenn_farm
+    characters: [marta_fenn, wren, rook]
+    pose: {marta_fenn: standing in the farmhouse doorway with a wooden bowl on her hip, wren: standing in the yard, rook: standing just behind the lad}
+    blocking: the broad widow stands in the farmhouse doorway on the left with a bowl on her hip; the lad stands in the yard on the right with the small girl just behind him
+    shot: medium-wide shot of the farmhouse door from the yard
+    action: the widow in the doorway looks at the lad, and at the sword across his back, and doesn't ask
+    lighting: soft autumn light
+    text:
+      - {type: speech, speaker: marta_fenn, text: "She's eating. And she's growing. And she's talking, which is more than she did.", at: [0.613, -0.353], to: [0.25, 0.138]}
+      - {type: speech, speaker: marta_fenn, text: "Davy's teaching her her numbers. She can count to twenty. She'll tell you.", at: [0.286, 0.678], to: [0.215, 0.206]}
+      - {type: speech, speaker: rook, text: "I can count to twenty.", at: [0.706, 0.958], to: [0.779, 0.496], wrap: 0.283}
+  - id: p16
+    frame: full
+    location: fenn_farm
+    characters: [rook, wren]
+    pose: {rook: turning her head to give the woman in the doorway a long look of great betrayal, wren: standing}
+    blocking: the small girl in front on the left glares off to the left at the doorway; the lad stands behind her on the right
+    shot: medium shot of the small girl's indignant face, the lad behind her
+    action: the small girl gives the woman in the doorway a look of great betrayal
+    lighting: soft autumn light
+    text:
+      - {type: speech, speaker: wren, text: "I know. Marta told me.", wrap: 0.29, to: [0.576, 0.144], at: [0.344, 0.09]}
+  - id: p17
+    frame: wide
+    location: fenn_farm
+    characters: [davy_fenn]
+    pose: {davy_fenn: 'standing in the barn doorway with a pail, nodding stiffly, his eyes on the ground'}
+    shot: medium-wide shot of the barn door across the yard
+    action: a tall gangly lad with a wooden pail has come out of the barn; he nods once toward the camera without lifting his eyes, then turns toward the hens
+    lighting: soft autumn light
+    text:
+      - {type: narration, text: "He'd stopped being frightened of me. He'd only stopped being able to look at me."}
+    focus: [0.5, 0]
+  # ── Round the farm ──────────────────────────────────────────────────────────
+  - id: p18
+    frame: wide
+    location: fenn_farm
+    characters: [rook, wren]
+    pose: {rook: 'pointing at a brown hen by the hen-house', wren: 'standing a step behind her, looking where she points'}
+    blocking: the small girl points at the hens by the hen-house on the left; the lad stands a step behind her on the right
+    shot: medium-wide shot by the hen-house
+    action: the small girl points out a brown hen by the slatted hen-house; the lad stands behind her and looks
+    lighting: soft autumn light
+    text:
+      - {type: narration, text: "A hen that had died. A new hen."}
+  - id: p19
+    frame: tall
+    location: fenn_farm
+    characters: [rook, wren]
+    pose: {rook: 'standing on the second branch of an old apple tree, holding the trunk, proud', wren: 'standing below, looking up'}
+    blocking: the small girl stands on a low branch of the apple tree at the top of the frame; the lad stands on the ground below on the right, looking up
+    shot: low shot up an old gnarled apple tree behind the barn
+    action: the small girl stands on the second branch of a gnarled, nearly bare old apple tree, one hand on the trunk; the lad looks up at her from below
+    lighting: soft autumn light through bare branches
+  - id: p20
+    frame: inset
+    location: fenn_farm
+    characters: [rook]
+    pose: {rook: 'holding up both hands with all ten fingers spread'}
+    shot: close-up of the small girl holding up all ten fingers, intent
+    action: the small girl holds up both hands with all ten fingers spread, counting, very serious
+    lighting: soft autumn light
+  # ── The bench ───────────────────────────────────────────────────────────────
+  - id: p21
+    frame: wide
+    scene_break: true
+    location: fenn_farm
+    characters: [wren, rook]
+    pose: {wren: 'sitting on the bench by the farmhouse door eating bread', rook: 'sitting beside her eating in small bites, her eyes on the lane'}
+    blocking: the lad sits on the left end of a plain wooden bench against the farmhouse wall by the door; the small girl sits beside him on the right, looking off down the lane
+    shot: medium-wide shot of the bench by the farmhouse door
+    action: the two sit on a plain wooden bench against the farmhouse wall eating bread and cheese; the small girl eats in small bites with her eyes on the lane
+    lighting: pale noon light
+    props: [half_helm]
+    text:
+      - {type: narration, text: "I had to tell her."}
+  - id: p22
+    frame: full
+    location: fenn_farm
+    characters: [wren]
+    pose: {wren: 'sitting on the bench, looking down at the small girl beside her'}
+    shot: medium close-up of the lad on the bench
+    action: the bareheaded lad looks down at the small girl beside him, bread in his hand
+    lighting: pale noon light
+    text:
+      - {type: speech, speaker: wren, text: "I'm going away."}
+  - id: p23
+    frame: inset
+    location: fenn_farm
+    characters: [rook]
+    pose: {rook: 'sitting still, the bread halfway to her mouth'}
+    shot: close-up of the small girl, stopped with the bread halfway to her mouth
+    action: the small girl has stopped eating, the bread halfway to her mouth; she doesn't look up
+    lighting: pale noon light
+  - id: p24
+    frame: full
+    location: fenn_farm
+    characters: [wren, rook]
+    pose: {wren: sitting on the bench speaking quietly, rook: sitting looking at the bread in her hand}
+    blocking: the lad sits on the left; the small girl sits on the right looking down at the bread in her lap
+    shot: medium two-shot on the bench
+    action: the lad speaks quietly; the small girl looks at the bread in her hand
+    lighting: pale noon light
+    text:
+      - {type: speech, speaker: wren, text: "A long way. South. Till the spring."}
+      - {type: speech, speaker: wren, text: "I can't come in the winter. It's too far. I'll come as soon as the snow's gone.", at: [0.378, 0.595], to: [0.375, 0.344]}
+  - id: p25
+    frame: full
+    location: fenn_farm
+    characters: [rook]
+    pose: {rook: 'sitting on the bench, looking up sideways with her pale eyes'}
+    shot: medium close-up of the small girl looking up sideways
+    action: the small girl looks up sideways out of her pale eyes
+    lighting: pale noon light
+    text:
+      - {type: speech, speaker: rook, text: "How many days is spring?", to: [0.532, 0.292], at: [0.34, 0.157]}
+  - id: p26
+    frame: full
+    location: fenn_farm
+    characters: [wren]
+    pose: {wren: 'sitting on the bench, answering'}
+    shot: medium close-up of the lad
+    action: the lad answers her steadily
+    lighting: pale noon light
+    text:
+      - {type: speech, speaker: wren, text: "A lot.", to: [0.478, 0.313], at: [0.305, 0.047]}
+      - {type: speech, speaker: wren, text: "More than twenty.", at: [0.703, 0.056], to: [0.582, 0.142]}
+  - id: p27
+    frame: inset
+    location: fenn_farm
+    characters: [rook]
+    pose: {rook: 'looking down at her own spread fingers in her lap'}
+    shot: close-up looking down at a small girl's hands spread open in her lap
+    action: the small girl looks down at her ten spread fingers
+    lighting: pale noon light
+  - id: p28
+    frame: inset
+    location: fenn_farm
+    characters: []
+    shot: close-up of a hunk of bread and cheese set down on a wooden bench
+    action: a hunk of brown bread with a bite out of it lies on the bare boards of a wooden bench, set down and left
+    lighting: pale noon light
+    props: [farm_bread]
+    style_ref: panels/18-p71.png
+  - id: p29
+    frame: tall
+    location: fenn_farm
+    characters: [rook, wren]
+    facing: {rook: back}
+    pose: {rook: 'walking away round the corner of the house, not fast', wren: 'sitting still on the bench, not following'}
+    blocking: the small girl walks away along the farmhouse wall on the right toward its corner, seen from behind; the lad sits still on the bench on the left, watching her go
+    shot: medium-wide shot along the farmhouse wall
+    action: the small girl walks away along the wall and round the corner of the house, not fast; the lad sits on the bench and doesn't follow
+    lighting: pale noon light
+    text:
+      - {type: narration, text: "I knew that walk."}
+      - {type: narration, text: "I'd known it on a girl of twelve who'd been told to stay at the camp."}
+  - id: p30
+    frame: full
+    location: fenn_farm
+    characters: [marta_fenn, wren]
+    pose: {marta_fenn: 'sitting on the bench beside the lad, looking out at the yard', wren: 'sitting on the bench, looking at the corner of the house'}
+    blocking: the broad widow sits on the left end of the bench; the lad sits on the right
+    shot: medium two-shot on the bench
+    action: the widow has come out and sat down on the bench beside the lad; neither looks at the other
+    lighting: pale early-afternoon light
+    text:
+      - {type: speech, speaker: marta_fenn, text: "She'll come back round. She always does. She goes and sits by the brambles.", at: [0.285, -0.066], to: [0.336, 0.269]}
+      - {type: speech, speaker: wren, text: "I know.", to: [0.766, 0.15], at: [0.743, 0.033]}
+  - id: p31
+    frame: full
+    location: fenn_farm
+    characters: [marta_fenn, wren]
+    pose: {marta_fenn: sitting on the bench speaking without looking at him, wren: 'sitting on the bench, very still'}
+    blocking: the widow on the left, the lad on the right
+    shot: medium two-shot from the other side
+    action: the widow speaks without looking at him; the lad sits very still
+    lighting: pale early-afternoon light
+    text:
+      - {type: speech, speaker: marta_fenn, text: "She waits, you know. Every day. Even when I tell her nobody's coming.", at: [0.276, 0.064], to: [0.326, 0.205]}
+      - {type: speech, speaker: wren, text: "I know.", at: [0.837, 0.1], to: [0.747, 0.19]}
+  - id: p32
+    frame: inset
+    location: fenn_farm
+    characters: [marta_fenn]
+    pose: {marta_fenn: looking sideways at the lad}
+    shot: close-up of the widow looking sideways
+    action: the widow looks sideways at the lad with her small sharp eyes
+    lighting: pale early-afternoon light
+    text:
+      - {type: speech, speaker: marta_fenn, text: "I'm not saying it to make you feel bad.", at: [-0.132, -0.02], to: [0.419, 0.341]}
+      - {type: speech, speaker: marta_fenn, text: "I'm saying it so you know.", at: [-0.149, 0.467], to: [0.476, 0.341]}
+  # ── The money, and the lady ─────────────────────────────────────────────────
+  - id: p33
+    frame: full
+    location: fenn_farm
+    characters: [wren, marta_fenn]
+    pose: {wren: 'counting coins into the woman''s hand', marta_fenn: 'holding out her broad hand for the coins'}
+    blocking: the lad on the right counts silver into the open hand of the widow on the left
+    shot: medium close-up of coins going into a broad hand
+    action: the lad counts silver coins into the widow's broad open palm
+    lighting: pale early-afternoon light
+    text:
+      - {type: narration, text: "Two quarters. The snow would come before the next quarter day."}
+  - id: p34
+    frame: full
+    location: fenn_farm
+    characters: [wren, marta_fenn]
+    pose: {wren: 'sitting on the bench, speaking carefully', marta_fenn: 'tucking the coins away inside the front of her dress, looking at him'}
+    blocking: the widow on the left, the lad on the right
+    shot: medium two-shot on the bench
+    action: the widow tucks the coins away inside her dress and looks at the lad for a long moment
+    lighting: pale early-afternoon light
+    text:
+      - {type: speech, speaker: wren, text: "There may be a lady. On her rounds. Through the winter.", at: [0.273, -0.031], to: [0.682, 0.253]}
+      - {type: speech, speaker: wren, text: "She'll have a groom with her, and a basket. Let her in.", at: [0.352, 0.545], to: [0.679, 0.355]}
+      - {type: speech, speaker: marta_fenn, text: "A lady?", at: [0.584, 0.16], to: [0.463, 0.25]}
+  - id: p35
+    frame: full
+    location: fenn_farm
+    characters: [wren, marta_fenn]
+    pose: {wren: sitting on the bench, marta_fenn: 'getting up off the bench, picking up her bowl'}
+    blocking: the widow stands up on the left with her bowl; the lad stays sitting on the right
+    shot: medium two-shot
+    action: the widow gets up and picks up her wooden bowl
+    lighting: pale early-afternoon light
+    text:
+      - {type: speech, speaker: wren, text: "She won't ask you anything. Don't ask her anything.", at: [0.54, 0.495], to: [0.757, 0.405]}
+      - {type: speech, speaker: marta_fenn, text: "I wasn't going to.", to: [0.33, 0.247], wrap: 0.225}
+  - id: p36
+    frame: full
+    location: fenn_farm
+    characters: [marta_fenn, wren]
+    pose: {marta_fenn: 'stopped in the farmhouse doorway, looking back over her shoulder, the bowl on her hip', wren: sitting on the bench}
+    blocking: the widow stands in the doorway on the left looking back; the lad sits on the bench on the right
+    shot: medium shot of the doorway, the lad in the foreground
+    action: in the doorway the widow stops and looks back over her shoulder at the lad
+    lighting: pale early-afternoon light
+    text:
+      - {type: speech, speaker: marta_fenn, text: "Does she know whose the child is?", to: [0.474, 0.169], at: [0.679, 0.024]}
+      - {type: speech, speaker: wren, text: "She knows it's mine to worry about.", at: [0.304, 0.424], to: [0.659, 0.359]}
+  - id: p37
+    frame: inset
+    location: fenn_farm
+    characters: [marta_fenn]
+    pose: {marta_fenn: turning away into the dark doorway}
+    shot: close-up of the widow turning into the doorway
+    action: the widow turns away into the dark of the house
+    lighting: pale early-afternoon light
+    text:
+      - {type: speech, speaker: marta_fenn, text: "Hm. Well. That's more than I know.", at: [0.385, -0.095], to: [0.621, 0.219]}
+  # ── Captain ─────────────────────────────────────────────────────────────────
+  - id: p38
+    frame: wide
+    scene_break: true
+    location: fenn_farm
+    characters: [rook, wren]
+    pose: {rook: 'standing in front of the lad, her face perfectly calm', wren: 'sitting on the bench'}
+    blocking: the small girl stands on the left in front of the bench; the lad sits on the bench on the right
+    shot: medium-wide shot of the bench, the corner of the house behind
+    action: the small girl has come back round the corner of the house and stands in front of the lad on the bench, her face perfectly calm
+    lighting: low mid-afternoon autumn sun
+  - id: p39
+    frame: inset
+    location: fenn_farm
+    characters: [rook]
+    pose: {rook: 'standing with her hands at her sides'}
+    shot: close-up of a small girl's wrist below her shawl
+    action: a fresh red bramble scratch runs across the small girl's left wrist
+    lighting: low mid-afternoon sun
+  - id: p40
+    frame: full
+    location: fenn_farm
+    characters: [wren]
+    pose: {wren: 'taking something small out of the front of his jerkin'}
+    shot: medium close-up of the lad reaching into the front of his jerkin
+    action: the lad takes something small out of the front of his leather jerkin
+    lighting: low mid-afternoon sun
+    text:
+      - {type: narration, text: "I hadn't been sure, till then, whether I'd give it to her."}
+  - id: p41
+    frame: inset
+    location: fenn_farm
+    characters: [wren]
+    pose: {wren: holding out an old wooden toy horse on her open palm}
+    shot: close-up of an old wooden toy horse held out on an open palm
+    action: an old carved wooden horse with most of its paint worn off lies on a small open palm; a trace of the red saddle; one ear chewed away
+    lighting: low mid-afternoon sun
+    props: [captain]
+    text:
+      - {type: narration, text: "One ear was chewed. That had been me, at about a year old.", at: [0.43, 0.011]}
+  - id: p42
+    frame: full
+    location: fenn_farm
+    characters: [rook, wren]
+    pose: {rook: 'looking at the toy horse, not taking it', wren: holding the toy horse out to her}
+    blocking: the small girl stands on the left looking at the horse; the lad on the right holds it out to her
+    shot: medium two-shot
+    action: the lad holds the wooden horse out; the small girl looks at it and doesn't take it
+    lighting: low mid-afternoon sun
+    text:
+      - {type: speech, speaker: wren, text: "His name's Captain.", to: [0.663, 0.105], at: [0.522, 0.038], wrap: 0.237}
+      - {type: speech, speaker: rook, text: "He's got no paint.", wrap: 0.25, at: [0.357, 0.16], to: [0.259, 0.216]}
+      - {type: speech, speaker: wren, text: "He's old.", at: [0.67, 0.368], to: [0.686, 0.243]}
+  - id: p43
+    frame: full
+    location: fenn_farm
+    characters: [rook]
+    pose: {rook: 'frowning at the horse, considering'}
+    shot: medium close-up of the small girl considering
+    action: the small girl frowns at the wooden horse, considering
+    lighting: low mid-afternoon sun
+    text:
+      - {type: speech, speaker: rook, text: "Older than you?"}
+      - {type: speech, speaker: offpanel, text: "Older than me.", at: [0.692, 0.242]}
+      - {type: narration, text: "It was clearly a great age.", at: [0.302, 0.656]}
+  - id: p44
+    frame: full
+    location: fenn_farm
+    characters: [wren]
+    pose: {wren: holding the horse out a little further}
+    shot: medium close-up of the lad holding the horse out
+    action: the lad holds the wooden horse out a little further
+    lighting: low mid-afternoon sun
+    text:
+      - {type: speech, speaker: wren, text: "Somebody gave him to me when I was very small. To keep until I could talk.", to: [0.444, 0.227], at: [0.268, 0.089]}
+      - {type: speech, speaker: wren, text: "You can have him until I come back.", at: [0.738, 0.509], to: [0.636, 0.353]}
+  - id: p45
+    frame: inset
+    location: fenn_farm
+    characters: [rook]
+    pose: {rook: 'looking up, very still'}
+    shot: extreme close-up of the small girl's pale eyes looking up
+    action: the small girl's pale silver-grey eyes look up for a long time
+    lighting: low mid-afternoon sun
+  - id: p46
+    frame: full
+    location: fenn_farm
+    characters: [rook]
+    pose: {rook: 'holding the wooden horse in both hands, turning it over'}
+    shot: medium close-up of the small girl holding the horse in both hands
+    action: the small girl holds the old wooden horse in both hands and turns it over, looking at the chewed ear
+    lighting: low mid-afternoon sun
+  - id: p47
+    frame: inset
+    location: fenn_farm
+    characters: [rook]
+    pose: {rook: 'her thumb resting on the horse''s back'}
+    shot: close-up of a small thumb on the faded red saddle of the wooden horse
+    action: a small thumb rests on the place where the red saddle had been
+    lighting: low mid-afternoon sun
+  - id: p48
+    frame: full
+    location: fenn_farm
+    characters: [rook, wren]
+    pose: {rook: 'holding the horse against her chest, nodding once', wren: sitting on the bench}
+    blocking: the small girl on the left holds the horse to her chest; the lad sits on the right
+    shot: medium two-shot
+    action: the small girl holds the horse to her chest and nods once, as if they have agreed terms
+    lighting: low mid-afternoon sun
+    text:
+      - {type: speech, speaker: rook, text: "Until you come back.", to: [0.3, 0.172], wrap: 0.302}
+      - {type: speech, speaker: wren, text: "Yes.", to: [0.587, 0.206], at: [0.593, 0.132]}
+  - id: p49
+    frame: tall
+    location: fenn_farm
+    characters: [rook]
+    pose: {rook: 'leaning along the top bar of the gate, setting the wooden horse down between the fox and the hare'}
+    shot: medium shot of the small girl on the gate
+    action: the small girl has climbed back up on the gate and sets the wooden horse on the top bar between the carved fox and the carved hare, all three facing down the lane
+    lighting: low late-afternoon sun
+    props: [applewood_fox, applewood_hare]
+  - id: p50
+    frame: wide
+    location: fenn_farm
+    characters: [rook]
+    pose: {rook: 'sitting behind the three wooden animals on the top bar, her boots hanging'}
+    shot: low shot from the lane up at the gate
+    action: three small wooden animals stand in a row on the gate's top bar facing down the lane, a fox, a horse and a hare; the small girl sits on the bar behind them with her boots hanging
+    lighting: low late-afternoon sun
+    props: [applewood_fox, applewood_hare]
+    focus: [0.5, 0]
+  # ── Going down the lane ─────────────────────────────────────────────────────
+  - id: p51
+    frame: bleed
+    location: fenn_farm
+    characters: [wren, rusk_horse, rook]
+    pose: {wren: 'walking down the lane leading the grey, looking back up over his shoulder', rusk_horse: walking, rook: 'sitting on the gate far up the hill, very small, calling down'}
+    blocking: the lad leads the grey down the lane in the near foreground; far up at the top of the lane the tiny girl sits on the gate
+    shot: high wide shot down the lane in the last of the afternoon
+    action: the lad leads the grey down the long lane in the low gold light; far behind and above him the small figure sits on the gate
+    lighting: the last of the afternoon, long gold light and long shadows
+    text:
+      - {type: speech, speaker: rook, text: "Are you coming back?", to: [0.578, 0.162], at: [0.479, 0.239], wrap: 0.308}
+      - {type: speech, speaker: wren, text: "Yes.", at: [0.776, 0.335], to: [0.728, 0.41]}
+  - id: p52
+    frame: wide
+    location: fenn_farm
+    characters: [rook]
+    pose: {rook: 'sitting on the gate far up the hill, tiny, behind three tiny shapes on the bar'}
+    shot: long shot up the whole lane from the thorn tree at the bottom
+    action: from the bottom of the hill, the gate at the top of the lane is small with distance; three tiny shapes stand on its top bar and a small girl sits behind them
+    lighting: long gold evening light
+    props: [applewood_fox, applewood_hare]
+  - id: p53
+    frame: inset
+    location: fenn_farm
+    characters: [rook]
+    pose: {rook: 'sitting on the gate, lifting one hand'}
+    shot: long-lens shot of the small figure on the gate lifting one hand
+    action: far off on the gate the small girl lifts one hand
+    lighting: long gold evening light
+    text:
+      - {type: narration, text: "She'd never done that before."}
+    zoom: 1.3
+    focus: [0.5, 0]
+  # ── Quill ───────────────────────────────────────────────────────────────────
+  - id: p54
+    frame: full
+    scene_break: true
+    location: quill_shop
+    characters: [quill, wren]
+    pose: {quill: sliding the bolt on the shop door, wren: standing just inside the door}
+    blocking: the thin pawnbroker shoots the bolt on the shop door on the right; the lad in the helm stands just inside it on the left
+    shot: medium shot by the shop door
+    action: the thin pawnbroker shoots the bolt on the shop door behind the lad in the helm
+    lighting: one candle on the counter, near dark
+    text:
+      - {type: speech, speaker: quill, text: "Little miss.", to: [0.64, 0.087], at: [0.637, 0.031]}
+  - id: p55
+    frame: wide
+    location: quill_shop
+    characters: [nib, quill]
+    pose: {nib: 'sitting on the end of the counter sorting buttons into little piles', quill: 'behind the counter'}
+    blocking: a lanky boy sits on the left end of the counter sorting buttons beside an open tin; the pawnbroker stands behind the counter on the right
+    shot: medium-wide shot of the counter by candlelight
+    action: on the end of the counter a lanky boy sorts buttons from an open tin into piles by the light of a single candle; the shelves of other people's things rise into the dark behind
+    lighting: one candle, deep shadows
+    props: [button_tin, candle_stub]
+  - id: p56
+    frame: inset
+    location: quill_shop
+    characters: [nib]
+    pose: {nib: 'looking up warily'}
+    shot: close-up of the boy looking up warily
+    action: the boy looks up at the lad in the helm the way you'd look at a dog you weren't sure of
+    lighting: one candle
+  - id: p57
+    frame: full
+    location: quill_shop
+    characters: [quill, nib]
+    pose: {quill: 'leaning on the counter, talking quietly', nib: 'slipping away through the back door, far in the background'}
+    blocking: the pawnbroker leans on the counter in the foreground; behind him on the left the boy slips out through the back door
+    shot: medium shot of the pawnbroker at the counter
+    action: the pawnbroker leans on the counter; behind him the boy slips away through the back door
+    lighting: one candle
+    text:
+      - {type: speech, speaker: quill, text: "He doesn't know what to do with you.", to: [0.4, 0.162], at: [0.391, 0.105]}
+      - {type: speech, speaker: quill, text: "Nobody ever came back for him before.", at: [0.28, 0.506], to: [0.403, 0.33]}
+  - id: p58
+    frame: inset
+    location: quill_shop
+    characters: [wren]
+    pose: {wren: 'setting a purse down on the counter'}
+    shot: close-up of a heavy leather purse set down on the scarred counter
+    action: a small hand sets a heavy brown leather purse down on the scarred counter by the candle
+    lighting: one candle
+    text:
+      - {type: narration, text: "Most of what I had. The scale money was more than all the rest."}
+  - id: p59
+    frame: full
+    location: quill_shop
+    characters: [wren, quill]
+    pose: {wren: standing at the counter, quill: writing in a long narrow book on the counter}
+    blocking: the lad stands at the counter on the left; the pawnbroker writes behind it on the right
+    shot: medium two-shot across the counter
+    action: the pawnbroker writes in the shop's long narrow daybook while the lad speaks
+    lighting: one candle
+    props: [quill_daybook, coin_purse]
+    text:
+      - {type: speech, speaker: wren, text: "The Fenns. Through to the spring. I've paid Marta two quarters.", to: [0.267, 0.189], at: [0.292, 0.08]}
+      - {type: speech, speaker: wren, text: "I want her paid at midwinter whether I send word or not. If the snow's too deep for the carter, somebody walks it up.", at: [0.344, 0.718], to: [0.325, 0.417]}
+      - {type: speech, speaker: quill, text: "Done.", to: [0.746, 0.589]}
+  - id: p60
+    frame: full
+    location: quill_shop
+    characters: [wren, quill]
+    pose: {wren: speaking evenly, quill: 'looking up from his book, the pen stopped'}
+    blocking: the lad on the left, the pawnbroker on the right
+    shot: medium two-shot
+    action: the pawnbroker's pen stops; he looks up
+    lighting: one candle
+    props: [quill_daybook, coin_purse]
+    text:
+      - {type: speech, speaker: wren, text: "And I want you to buy grain.", to: [0.344, 0.152]}
+  - id: p61
+    frame: full
+    location: quill_shop
+    characters: [wren]
+    pose: {wren: 'standing at the counter, speaking evenly'}
+    shot: medium close-up of the lad across the counter
+    action: the lad lays it out across the counter, level and quiet, the candle under his face
+    lighting: one candle
+    text:
+      - {type: speech, speaker: wren, text: "From the hill farms the fire didn't reach. Above Cobb's Ford and west of it.", at: [0.716, -0.023], to: [0.489, 0.256]}
+      - {type: speech, speaker: wren, text: "Next year's harvest, at this year's price. Four coppers the bushel.", at: [0.626, 0.487], to: [0.538, 0.275]}
+      - {type: speech, speaker: wren, text: "They keep it in their own barns till I ask for it.", to: [0.454, 0.289]}
+  - id: p62
+    frame: full
+    location: quill_shop
+    characters: [quill]
+    pose: {quill: looking at the lad a long time}
+    shot: medium close-up of the pawnbroker
+    action: the pawnbroker looks at the lad for a long time
+    lighting: one candle
+    text:
+      - {type: speech, speaker: quill, text: "Grain's four coppers because there's ten thousand men and nobody to sell to but the Crown,", at: [0.297, 0.008], to: [0.456, 0.279]}
+      - {type: speech, speaker: quill, text: "and the Crown pays in paper.", to: [0.609, 0.256], at: [0.781, 0.446]}
+      - {type: speech, speaker: offpanel, text: "I know.", at: [0.221, 0.616]}
+  - id: p63
+    frame: full
+    location: quill_shop
+    characters: [quill, wren]
+    pose: {quill: speaking, wren: answering}
+    blocking: the pawnbroker on the right, the lad on the left
+    shot: medium two-shot
+    action: the two face each other across the counter
+    lighting: one candle
+    text:
+      - {type: speech, speaker: quill, text: "Next year there'll be twenty thousand men. Or none.", to: [0.651, 0.188], at: [0.286, 0.104]}
+      - {type: speech, speaker: wren, text: "There'll be more. And it won't be four coppers.", at: [0.412, 0.614], to: [0.288, 0.406]}
+  - id: p64
+    frame: inset
+    location: quill_shop
+    characters: [quill]
+    pose: {quill: laying his pen down square with the edge of the counter}
+    shot: close-up of long ink-stained fingers laying a pen down square with the edge of the counter
+    action: long ink-stained fingers lay the pen down exactly square with the counter's edge
+    lighting: one candle
+    text:
+      - {type: speech, speaker: quill, text: "What else?", to: [0.556, 0.105], at: [1.016, 0.092]}
+  - id: p65
+    frame: full
+    location: quill_shop
+    characters: [wren]
+    pose: {wren: standing at the counter}
+    shot: medium close-up of the lad
+    action: the lad answers, quite calm
+    lighting: one candle
+    text:
+      - {type: speech, speaker: wren, text: "There's a silver claim in the Ironhills called Lowrie's Rake.", to: [0.397, 0.208], at: [0.296, 0.047]}
+  - id: p66
+    frame: full
+    location: quill_shop
+    characters: [quill]
+    pose: {quill: 'laughing sharply, one hand clapped over his mouth'}
+    shot: medium close-up of the pawnbroker laughing into his hand
+    action: the pawnbroker barks a laugh and claps his hand over his mouth
+    lighting: one candle
+    text:
+      - {type: narration, text: "It came out of him like a fox barking."}
+      - {type: speech, speaker: quill, text: "Lowrie's Rake. Little miss. Old Lowrie's been digging the Rake for eleven years.", at: [0.691, 0.568], to: [0.566, 0.367]}
+      - {type: speech, speaker: quill, text: "He's had enough silver out of it to fill a thimble, and he's drunk the thimble."}
+  - id: p67
+    frame: full
+    location: quill_shop
+    characters: [quill, wren]
+    pose: {quill: 'still grinning, talking through his fingers', wren: unsmiling}
+    blocking: the pawnbroker on the right, grinning; the lad on the left, unsmiling
+    shot: medium two-shot
+    action: the pawnbroker talks through his fingers, still grinning; the lad doesn't smile
+    lighting: one candle
+    text:
+      - {type: speech, speaker: quill, text: "He's in the Wheatsheaf most nights, selling a share to anybody for the price of a drink.", at: [0.303, 0.052], to: [0.606, 0.155]}
+      - {type: speech, speaker: quill, text: "He'd sell the whole thing for a mule.", at: [0.639, 0.409], to: [0.566, 0.292]}
+      - {type: speech, speaker: wren, text: "Then buy it for a mule.", to: [0.261, 0.353], wrap: 0.27, at: [0.278, 0.522]}
+  - id: p68
+    frame: full
+    location: quill_shop
+    characters: [quill]
+    pose: {quill: 'not laughing any more, speaking slowly'}
+    shot: medium close-up of the pawnbroker, the smile gone
+    action: the pawnbroker has stopped laughing; he speaks slowly, watching the lad
+    lighting: one candle
+    text:
+      - {type: speech, speaker: quill, text: "There's a factor been at him too. Twice. Baron Voss's man, from the deep workings up at Harrow's End. Offered him less than a mule.", at: [0.307, 0.572], to: [0.535, 0.315]}
+      - {type: speech, speaker: quill, text: "Lowrie told him to go to the Dark."}
+      - {type: speech, speaker: quill, text: "Why would Voss want a dead claim, little miss?"}
+  - id: p69
+    frame: inset
+    location: quill_shop
+    characters: [wren]
+    pose: {wren: meeting his eyes}
+    shot: close-up of the lad's eyes under the helm
+    action: the lad's eyes under the helm brim are steady
+    lighting: one candle
+    text:
+      - {type: speech, speaker: wren, text: "I don't know.", at: [-0.148, 0.242], to: [0.504, 0.63]}
+      - {type: narration, text: "Which was true.", at: [-0.098, 0.568]}
+  - id: p70
+    frame: wide
+    location: ashgate_road
+    characters: []
+    shot: wide shot of a winter camp in the snow, as a faded memory
+    action: from a snowbound army camp, six men with packs and picks on their shoulders slip away up a snowy hillside in a line, small and dark against the white; the image washed out like a memory, edges fading to white
+    lighting: faded, desaturated memory tones with a soft white vignette
+    style_ref: panels/18-p86.png
+    text:
+      - {type: narration, text: "The third winter of the old war: six men deserted in a week to go and dig."}
+      - {type: narration, text: "I didn't know anything about silver. I knew about men who run off to dig it.", at: [0.716, 1.044]}
+  - id: p71
+    frame: full
+    location: quill_shop
+    characters: [quill]
+    pose: {quill: 'sitting back on his stool, looking at the lad'}
+    shot: medium shot of the pawnbroker sitting back on his stool
+    action: the pawnbroker sits back on his stool and looks at the lad as if at a rare and foolish thing
+    lighting: one candle
+    text:
+      - {type: speech, speaker: quill, text: "You're mad, little miss.", at: [0.204, 0.042], to: [0.437, 0.243]}
+      - {type: speech, speaker: quill, text: "I've watched people throw their money away for twenty years and never once seen anybody do it so neatly.", at: [0.712, 0.483], to: [0.437, 0.243]}
+  - id: p72
+    frame: full
+    location: quill_shop
+    characters: [wren, quill]
+    pose: {wren: waiting, quill: picking his pen up again}
+    blocking: the lad on the left waits; the pawnbroker on the right picks up his pen
+    shot: medium two-shot across the counter
+    action: the pawnbroker picks the pen up again
+    lighting: one candle
+    text:
+      - {type: speech, speaker: wren, text: "Will you do it?", to: [0.239, 0.122]}
+      - {type: speech, speaker: quill, text: "One in ten of whatever comes of it."}
+      - {type: speech, speaker: quill, text: "And if anybody with a seal comes asking, I never saw you. I bought grain because grain was cheap, and a claim because a fool was selling."}
+  - id: p97
+    frame: full
+    location: quill_shop
+    characters: [quill, wren]
+    pose: {quill: 'pen poised over the ledger, looking up at the lad', wren: 'standing at the counter, nodding once'}
+    blocking: the pawnbroker on the right behind the counter, pen over the open ledger, looking up; the lad on the left at the counter
+    shot: medium two-shot across the counter from the lad's side
+    action: the lad agrees with one word; the pawnbroker, pen ready over the ledger, looks up and asks the next thing
+    lighting: one candle
+    text:
+      - {type: speech, speaker: wren, text: "Done."}
+      - {type: speech, speaker: quill, text: "Whose name?", to: [0.577, 0.177]}
+      - {type: speech, speaker: wren, text: "Yours.", to: [0.285, 0.254], at: [0.335, 0.381]}
+  - id: p73
+    frame: full
+    location: quill_shop
+    characters: [wren]
+    pose: {wren: 'pushing the purse across the counter'}
+    shot: medium close-up of the lad pushing the purse across
+    action: the lad pushes the heavy purse across the counter
+    lighting: one candle
+    props: [coin_purse]
+    text:
+      - {type: speech, speaker: wren, text: "I haven't got one. Not one I can sign. And the soldier hasn't got one either."}
+      - {type: speech, speaker: wren, text: "Yours. In your ledger. The second one."}
+  - id: p74
+    frame: wide
+    location: quill_shop
+    characters: [quill]
+    pose: {quill: 'counting coins into small piles on the counter, coin by coin'}
+    shot: medium-wide shot of the counter by candlelight
+    action: the pawnbroker has tipped the purse out and counts the silver into small neat piles by the candle, coin by coin
+    lighting: one candle
+    props: [silver_coins, coin_purse, candle_stub]
+    text:
+      - {type: narration, text: "This time it was business."}
+  - id: p75
+    frame: full
+    location: quill_shop
+    characters: [quill]
+    pose: {quill: 'crouching behind the counter, lifting a thick black book out from under a loose floorboard'}
+    shot: low shot behind the right-hand end of the counter
+    action: behind the right-hand end of the counter the pawnbroker crouches and lifts a thick black-bound book out from under a loose floorboard
+    lighting: one candle above, the floor in shadow
+  - id: p76
+    frame: inset
+    location: quill_shop
+    characters: [quill]
+    pose: {quill: 'writing in the black ledger near the back'}
+    shot: close-up of ink-stained fingers writing in a black ledger near the back
+    action: ink-stained fingers write a line on a page near the back of the thick black ledger
+    lighting: one candle
+    text:
+      - {type: speech, speaker: quill, text: "Mad."}
+      - {type: speech, speaker: offpanel, text: "I know."}
+  # ── The door ────────────────────────────────────────────────────────────────
+  - id: p77
+    frame: wide
+    location: wendle_lane
+    characters: [quill, wren, rusk_horse]
+    pose: {quill: standing in the shop doorway holding a candle in a dish, wren: untying the grey from a ring in the wall, rusk_horse: standing}
+    blocking: the pawnbroker stands in the lit shop doorway on the left with a candle; the lad unties the grey horse in the dark lane on the right
+    shot: medium-wide shot of the dark lane outside the shop
+    action: the pawnbroker stands in his doorway with a candle while the lad unties the grey in the dark lane
+    lighting: night, one candle in the doorway, the lane black
+    text:
+      - {type: speech, speaker: quill, text: "There's talk.", at: [0.264, 0.503], to: [0.158, 0.1]}
+  - id: p78
+    frame: full
+    location: wendle_lane
+    characters: [quill]
+    pose: {quill: 'looking out at the dark lane, the candle in his hand'}
+    shot: medium close-up of the pawnbroker in the doorway
+    action: the pawnbroker looks out at the dark lane, not at the lad
+    lighting: one candle in the dark
+    text:
+      - {type: speech, speaker: quill, text: "The east road. The ghost. They're saying it's joined up."}
+      - {type: speech, speaker: quill, text: "A lad came out of the smoke at the Millbeck bridge and took the head off a drake. Nobody knows who."}
+      - {type: speech, speaker: quill, text: "And a carter from Ketter's Ford says a lad in a helm went into the river after the levy and came out with three."}
+  - id: p79
+    frame: inset
+    location: wendle_lane
+    characters: [wren]
+    pose: {wren: 'standing still by the horse'}
+    shot: close-up of the dented steel half-helm with candlelight glinting on it
+    action: candlelight lifts and shines on the dented steel half-helm
+    lighting: one candle held up
+    text:
+      - {type: speech, speaker: offpanel, text: "Same lad, they're saying. Ghost of the east road, gone for a soldier."}
+  - id: p80
+    frame: full
+    location: wendle_lane
+    characters: [wren, quill]
+    pose: {wren: standing by the horse, quill: 'sniffing, about to shut the door'}
+    blocking: the pawnbroker in the doorway on the left; the lad by the horse on the right
+    shot: medium two-shot
+    action: the pawnbroker sniffs and starts to close the door
+    lighting: one candle in the dark
+    text:
+      - {type: speech, speaker: wren, text: "What do you say?", to: [0.706, 0.25], at: [0.663, 0.105]}
+      - {type: speech, speaker: quill, text: "I say ghosts don't draw pay. Mind how you go, little miss.", at: [0.356, 0.546], to: [0.28, 0.226]}
+  - id: p81
+    frame: inset
+    location: wendle_lane
+    characters: []
+    shot: close-up of a shop door shut in a dark lane
+    action: a shut plank door in a dark lane, a thin line of candlelight under it going out
+    lighting: night, nearly black
+    style_ref: panels/16-p97.png
+    text:
+      - {type: sfx, text: "CLACK", sfx: soft}
+  # ── South ───────────────────────────────────────────────────────────────────
+  - id: p82
+    frame: bleed
+    scene_break: true
+    location: south_road
+    characters: [mother_hild, hild_mule, iron_company]
+    pose: {mother_hild: 'riding the mule at the head of a line of carts, one hand on the keys at her belt', hild_mule: walking}
+    blocking: the company marches away down the road in the far distance; in the foreground the big abbess rides a mule at the head of a line of covered hospice carts
+    shot: high wide shot down a long road in the rain
+    action: a column of marching men goes away south down a muddy road in the rain; a mile behind them a line of covered carts follows, the big abbess riding at their head on a mule with her hand on her keys
+    lighting: grey morning, steady cold rain
+    extras: a line of six covered hospice carts with grey canvas tilts behind the abbess
+    text:
+      - {type: narration, text: "We marched south two days later."}
+  - id: p83
+    frame: full
+    location: south_road
+    characters: [wren, rusk_horse]
+    pose: {wren: 'riding at the back of the column hunched in the rain, collar turned up', rusk_horse: walking}
+    shot: medium shot of the lad riding at the back of the column
+    action: the lad rides the grey at the back of the column in the rain, the jerkin collar turned up, rain running off the helm
+    lighting: grey steady rain
+  - id: p84
+    frame: wide
+    location: fenn_farm
+    characters: []
+    shot: wide shot of the gate at the top of the lane in the rain, seen from the yard side
+    action: in the rain the empty yard gate at the top of the lane; on its top bar three small wooden animals stand in a row facing down the hill toward the empty stone under the thorn tree; nobody there
+    lighting: grey steady rain
+    props: [captain, applewood_fox, applewood_hare]
+    style_ref: panels/14-p57.png
+  - id: p85
+    frame: wide
+    location: south_road
+    characters: [iron_company]
+    shot: wide shot from ahead of the column, the hills behind it
+    action: the column marches toward the camera down a bare road; behind it a grey wall of snow cloud stands at the back of the sky over the hills it has crossed
+    lighting: cold flat afternoon light, the snow cloud dark grey behind
+    text:
+      - {type: narration, text: "Six days. The snow came after us all the way. It didn't catch us.", at: [0.351, -0.009]}
+  - id: p86
+    frame: bleed
+    location: tollard_valley
+    characters: [iron_company]
+    shot: high wide shot from the hills down into the valley
+    action: the column comes down the road out of the last hills into a wide brown valley; below, a slow green river, a grey town on both banks, and a long low stone bridge with a square toll-house standing up in the middle of it
+    lighting: mild grey afternoon, no snow
+    text:
+      - {type: narration, text: "Tollard."}
+  - id: p87
+    frame: wide
+    location: tollard_valley
+    characters: [wren, rusk_horse]
+    pose: {wren: 'riding the grey, head turned to look at the fields', rusk_horse: walking}
+    shot: medium-wide shot of the lad riding past green fields with sheep
+    action: the lad rides past a green pasture with sheep and trees still in yellow leaf, head turned, looking at them
+    lighting: mild grey afternoon
+    text:
+      - {type: narration, text: "I hadn't seen a field that wasn't black since the summer.", wrap: 0.454, at: [0.748, 0.074]}
+  - id: p88
+    frame: wide
+    location: tollard_barns
+    characters: [iron_company]
+    shot: wide shot of the long barns by the river at dusk
+    action: the company's wagons pull up at the long thatched barns by the river; men carry gear in through the big open doors; far off across the town, at its far end, a squat chapel tower against the sky with covered carts going toward it
+    lighting: grey dusk, lamplight in the barn doors
+    text:
+      - {type: narration, text: "The hospice took the chapel, a quarter of an hour's walk away."}
+      - {type: narration, text: "I'd never been so close to both of my lives at once.", at: [0.711, 1.018]}
+  # ── The second morning ──────────────────────────────────────────────────────
+  - id: p89
+    frame: full
+    scene_break: true
+    location: tollard_barns
+    characters: [wren, sim_duckett]
+    pose: {wren: 'sitting on an upturned crate at the barn door, oiling a sword across her knees with a rag', sim_duckett: 'leaning in the barn doorway behind, watching'}
+    blocking: the bareheaded lad sits on an upturned crate by the barn door in the foreground on the left, a sword across his knees; a big heavy man leans in the doorway in the background on the right, watching
+    shot: medium shot of the lad on the crate by the barn door
+    action: the lad sits on an upturned crate oiling a plain old sword, drawn bare out of its scabbard and lying across his knees, the empty scabbard leaning against the crate; behind him in the doorway a big moon-faced man with a broken nose watches the sword
+    lighting: mild grey morning
+  - id: p90
+    frame: full
+    location: tollard_barns
+    characters: [gage, wren, sim_duckett]
+    pose: {gage: 'standing over the lad, jerking his head back at the big man in the doorway', wren: looking up from the sword, sim_duckett: in the doorway behind}
+    blocking: the captain stands on the left; the lad sits on the crate in the middle looking up; the big man leans in the doorway on the right behind
+    shot: medium-wide shot at the barn door
+    action: the captain stands over the lad and jerks his head back at the big man in the doorway
+    lighting: mild grey morning
+    text:
+      - {type: speech, speaker: gage, text: "That's Sim Duckett's spare.", at: [0.648, 0.125], to: [0.317, 0.136]}
+      - {type: speech, speaker: gage, text: "Sim Duckett wants it back.", at: [0.331, 0.303], to: [0.311, 0.203]}
+      - {type: speech, speaker: wren, text: "Yes, Captain.", at: [0.44, 0.552], to: [0.596, 0.439]}
+  - id: p91
+    frame: full
+    location: tollard_barns
+    characters: [gage]
+    pose: {gage: looking into the empty bowl of his pipe}
+    shot: medium close-up of the captain looking into his empty pipe
+    action: the captain takes his pipe out and looks into the bowl, which is empty
+    lighting: mild grey morning
+    text:
+      - {type: speech, speaker: gage, text: "There's a smithy at the bridge end, this side. Does good work. Old man and his girl."}
+      - {type: speech, speaker: gage, text: "Go and get yourself measured for a proper one. The company'll stand you the price, and you'll pay it back by the spring.", at: [0.644, 0.93], to: [0.37, 0.376]}
+      - {type: speech, speaker: offpanel, text: "Yes, Captain."}
+  - id: p92
+    frame: wide
+    location: tollard_barns
+    characters: [wren]
+    pose: {wren: 'sitting alone on the crate, the sword across his knees, looking at nothing'}
+    shot: wide shot of the lad alone at the barn door
+    action: the captain has gone; the lad sits alone on the crate with the sword across his knees
+    lighting: mild grey morning
+    text:
+      - {type: narration, text: "An old man and his girl. At the bridge end."}
+  - id: p93
+    frame: inset
+    location: tollard_barns
+    characters: [wren]
+    pose: {wren: 'laying the sword down on the crate'}
+    shot: close-up of hands laying a sword down on a wooden crate
+    action: small hands lay the old sword down on the crate and let go of it
+    lighting: mild grey morning
+    text:
+      - {type: narration, text: "I'd known since I bought him the contract. I hadn't let myself think about it."}
+  # ── The board (3/p51-p53 mirrored) ──────────────────────────────────────────
+  - id: p94
+    frame: bleed
+    location: tollard_smithy
+    characters: [wren]
+    facing: {wren: back}
+    pose: {wren: standing still in the road}
+    shot: wide shot from behind the lad standing in the road, looking at the smithy
+    action: the slight bareheaded lad stands alone in the cobbled road, seen from behind; ahead on the left the low stone smithy trails smoke from its chimney, its yard full of iron; carts roll past onto the long bridge on the right
+    lighting: mild grey morning, smoke drifting
+    text:
+      - {type: sfx, text: "tink", sfx: soft, at: [0.468, 0.306]}
+      - {type: sfx, text: "tink", sfx: soft, at: [0.468, 0.334]}
+      - {type: sfx, text: "CLANG", sfx: metal, at: [0.237, 0.396]}
+  - id: p95
+    frame: inset
+    overlap: 0.15
+    location: tollard_smithy
+    characters: []
+    shot: close-up of the new board over the smithy door
+    action: a new raw-pine plank board nailed over a door, with one smooth band scorched dark across its middle; no letters drawn
+    lighting: mild grey morning
+    props: [vale_board]
+    style_ref: panels/18-p71.png
+    text:
+      - {type: sfx, text: "VALE", angle: -15, sfx: wood, at: [0.363, 0.26]}
+      - {type: narration, text: "The A was a little bigger than the rest. He'd never been able to do an A.", pos: below}
+  - id: p96
+    frame: full
+    location: tollard_smithy
+    characters: [wren, toll_keeper]
+    pose: {wren: 'standing frozen in the road, arms at her sides, lips parted', toll_keeper: 'far behind on the bridge, shouting at a cart'}
+    blocking: the lad stands frozen in the foreground facing the camera; the smithy is blurred behind on the left; far behind on the right, on the bridge, a stout man shouts at a cart
+    shot: medium close-up of the lad from the front, the smithy blurred behind
+    action: the slight bareheaded lad stands frozen in the road, lips parted, unable to move; behind him carts roll by onto the bridge
+    lighting: mild grey morning
+    text:
+      - {type: sfx, text: "tink", sfx: soft, at: [0.142, 0.088]}
+      - {type: sfx, text: "CLANG", sfx: metal, at: [0.142, 0.138]}
+      - {type: narration, text: "I couldn't make my feet go any further.", at: [0.759, 0.505]}

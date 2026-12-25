@@ -503,7 +503,7 @@ panels:
     lighting: noon, bright sun
     text:
       - {type: speech, speaker: halden, text: "Mother. Forgive me, I've brought half the army into your yard."}
-      - {type: speech, speaker: halden, text: "They'll behave.", at: [0.362, 0.481], to: [0.417, 0.275]}
+      - {type: speech, speaker: halden, text: "They'll behave.", at: [0.48, 0.456], to: [0.417, 0.352], wrap: 0.186}
   - id: p45
     frame: half
     location: crossroads_hospice
@@ -796,7 +796,7 @@ panels:
     lighting: early afternoon sun
     text:
       - {type: speech, speaker: halden, text: "The beast that drives them. The thing the soldiers call the Drover.", at: [0.715, 0.368], to: [0.523, 0.17]}
-      - {type: speech, speaker: halden, text: "You'll have heard of it, even here.", to: [0.589, 0.524]}
+      - {type: speech, speaker: halden, text: "You'll have heard of it, even here.", to: [0.56, 0.412]}
       - {type: speech, speaker: wren, text: "Even here, Sir Halden.", to: [0.281, 0.331], wrap: 0.178}
   - id: p74
     frame: full

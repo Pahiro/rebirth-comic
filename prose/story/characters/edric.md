@@ -165,3 +165,13 @@ Tells Petch to find where the sealed wagons go (ch-32.md:215); "I have not looke
 **Ch 41.** Strikes her name and writes "for a cause that he does not give" (ch-41.md:135); "You are a stranger" (ch-41.md:139); asks release, the depot, and no inquiry into kindness; Lisle: "It is already set down."
 **Holding to:** the inquiry clause (ch-41.md:241) - Lisle's later questions about the cart (ch-43.md:343) must stay inside it.
 - **Truth for arc 10:** what he knew and when; his reasons (a lord answers for his household; the strike is the only door); the depot kept from the Compact; Isolde's ribbon; Mags's pin; the ladder; Dobb's "best of what we have" (ch 42). Open (see `reviews/arc3-edric.md`): why he does not send Wren away the night she comes home; what he did with the five days; why the wagons were never asked about after Petch's report.
+
+**The night after (decided 2026-12-20, offstage).** Isolde has Wren's place laid at supper; he sits down to it and says
+nothing, then and every night after. Maribel tells him "You gave her to them"; he answers sideways, about the house
+("Ashgrove is not attainted"), and she does the sum herself. Asked what if Wren doesn't get out: "Then I shall have been
+wrong about her for seventeen years." (wording a proposal; reported by Maribel in ch 77). His worry never shows in words:
+the library light all night, the ruled sheet, the ladder unmended, the notice read as he read Clement's letter.
+**The homecoming (ch 133).** He weeps and holds her tightly and won't let go; his first words are "Are you hurt?" (ch 39).
+His one break from never saying a hard thing straight out is not words: his body does it. Private, never in public.
+
+**Clement's letter (decided 2026-12-20).** After ch 39 he keeps it and tells no one, so he strikes her name in ch 41 with the proof of her self-defence in the house. He doesn't say so on the page. Arc 4 (ch 45): hears Clement is "resting" and moves the letter somewhere safer. Arc 6 (ch 78): leaves it on Maribel's table in Solmere without a word. Arc 9: it is read in the Square.

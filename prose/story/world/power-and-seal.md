@@ -1,5 +1,11 @@
 # Power scaling and the rules of the seal (DRAFT v0.1)
 
+> **Pull, call and strength (2026-12-22, `plan/rewrite-framework.md`).** **The pull** is the shard: always on, she can't shut it off, and drakes
+> drift towards her over days, then wait at a distance. **The call** is the Drover's heart: only when she chooses, every drake in
+> reach at once, and she can't steer them. One opened door in new ch 41 proves to her that nothing *comes* unless she calls, so
+> the escape is her choice. **From the Ashfall on, ordinary drakes are no match for her once she stops hiding.** She struggles only
+> when hiding, drugged, or facing a true dragon or an Elder.
+
 Built on what chapters 1–3 already fix:
 - Cassian found his channels at 14 and reached Ascendant at 32, "a stage that existed only in old
   songs", seven months before the Throat.
@@ -37,6 +43,21 @@ Use this table to keep fights consistent.
 | **Ascendant** | The body becomes a channel for the world's mana | Can stand against an Elder | Cassian at 32, the only one in living memory |
 | *(the eighth)* | *What the Church erased: a shard-born Ascendant who holds too many dominions becomes an Elder* | — | Every Elder who was once human (Hesk). Wren, at the end. |
 
+### The Ninefold Draw is the ladder (Bennet asked for both back, 2026-12-23; the details are a proposal)
+
+Each breath is stacked on the one before, without letting go. **How many she can stack is her stage**, and it's the number the reader follows.
+
+| Breaths | 1 | 2-3 | 4-5 | 6 | 7 | 8 | 9 |
+|---|---|---|---|---|---|---|---|
+| Stage | Awakened | Channelled | Cored | Tempered | Radiant | Sovereign | Ascendant |
+
+- **The Church teaches seven, and to let each one go,** which is where the third of a knight's strength is lost. It doesn't say there are two more. The few Sovereigns found the eighth themselves.
+- **One to seven are pushed in. The eighth isn't:** she lets go of all seven, holds nothing, and the world breathes in for her.
+- **Why Wren can't do it.** At Tollard (new 21) letting go takes the lid off the drake hearts in her: the company's horses smell a drake, and Tam's mare is lost. She never reaches the bottom, and can't practise near anyone. At Harrow's End (new 36-37) she empties herself into the hill with open hands and it begins to breathe in for her; the first time she shuts her hands because the drakes are coming down on the town, the second because she wants Voss dead more. On the tarn (new 44) she gets to the bottom for the first time and won't let go of Halden, Osric and Crane. In the trench (new 54) she lets go of all of it.
+- **The ninth:** nobody alive can tell her how. Cassian's came at Cael Morrow, standing among the dead Fourth Legion. She dreads what it will cost.
+- **She can hear other people's breaths.** Corwin Holm has eight (new 9).
+- **Sovereign doesn't make arc 5 easy.** The sea breathed in for her and she hasn't let it out, so it's still. If she uses the eighth near water, the water gets up (new 57). Letting that breath out is how the seas come back.
+
 **Every breakthrough tears the channels and rebuilds them.** Each one is a set piece with a cost:
 fever, blood, weeks of pain she has to hide. Pushing too fast can cripple or kill. That's the
 tension that stops the climb being free.
@@ -60,14 +81,14 @@ open, draconic mana, and the hearts.
 | 14 | ch 9, the trials | Tempered, **shows as high Cored** | — | The top youths are Cored. She wins on skill alone (revised 2026-11-20): no edge at all, the silk cut by the wrist and seven years of mornings, and the stone stays dark because there is nothing for it to hear. Twenty-nine marks to Avery's twenty-seven (ch 9) |
 | 15 | ch 13, the Ashfall | **Radiant** | She breaks through riding to Gage, too early and by force | Her channels bleed for weeks; she hides it at Rusk's funeral |
 | 15–17 | arc 2 | Radiant | Her first true dragon's heart, at the end of the arc | As "Ash" she fights at Tempered so no one asks questions |
-| 18–19 | arc 4 | **Sovereign** + sea | Sarneth's heart forces the breakthrough in the middle of her grief | She can't hold the dominion yet, so the seas go still for a season |
-| 19–22 | arcs 5–6 | Sovereign + nature, shadow | Ostrakar's and Hesk's hearts, given | The seas come back as she grows into them: the first proof that she is holding them |
+| 18–19 | arc 4 (new 54) | **Sovereign** + sea | She empties herself in the trench, which saves her but gives her no power. She kills Sarneth by the lure, as a girl with no light at all. The heart then fills the empty house: the eighth breath | A fortnight's fever. She can't hold the dominion yet, so the seas go still, and she can't use the eighth near a town |
+| 19–22 | arcs 5–6 | Sovereign (held properly) + nature, shadow | Ostrakar's and Hesk's hearts, given | The seas come back as she grows into them: the first proof that she is holding them |
 | 23 | arc 7 | **Ascendant** + rot | Morvaine's heart, at the worst possible moment | The breakthrough and the near-break of her rule are the same night |
 | 24–25 | arc 8 | Ascendant + storm | Ythril's heart | — |
 | 25–26 | arc 9 | Ascendant, **locked** | Blackmilk (below) | Powerless on the altar |
 | 26–27 | arc 10 | Ascendant + time, then fire, then **the eighth** | Auren's heart, then Vharoth's | She becomes what the Elders were, and chooses what to do with it |
 
-**Why she isn't simply unstoppable in Season 1:** until arc 4 she's never more than Radiant, and she
+**Why she isn't simply unstoppable in Season 1:** until the end of arc 4 she's never more than Radiant, and she
 must look Cored or less. A true dragon still nearly kills her. A Sovereign (the King's Champion, the
 Lance-Commander) could still kill her outright, which is why being found out is the real danger.
 
@@ -322,6 +343,9 @@ breaks her rule, and Rook steps between them. It's played out in the real world,
 | Halden | Radiant | Strong enough to be a real champion, which is why his cowardice is a choice |
 | Rook | Channelled at 6, Cored at 9, Tempered at 12, **Radiant at 15** | Matches the old life, where she was Radiant and "terrifying" at 16 |
 | Joren | Channelled | An archer; never a power-fighter |
+| Merrick | Cored | Twenty years a sergeant; a shield-wall man |
+| Abel and Rafe Allard, Pim, Jory Ludd | Channelled | The Ninth's ordinary soldiers (2026-12-21) |
+| Eskil Ormsson | Channelled | A sailor's strength; harpoon and line; learns the shield wall in arc 5 |
 | Ser Corwin Holm, the King's Champion | Sovereign | Kills Dagny at the Sun Altar (arc 9); see `antagonists.md` |
 | The King's Champion | Sovereign | |
 
@@ -478,3 +502,7 @@ breaks her rule, and Rook steps between them. It's played out in the real world,
 5. The Elders' wills live on inside her and are freed in the new realm, so the willing Elders get
    their rest. Yes?
 6. **Break the thread before the rematch** (no safety net), instead of as her last act?
+
+## An Elder's name (Bennet, 2026-12-21)
+
+An Elder's name comes to Wren with its heart, the way its dominion does: she has never heard it, and then she knows it "the way you know your own" (ch 55, Sarneth). Before the heart, the page calls an Elder only what the people near it call it (the islanders: "her below", "the sea-mother"). Use the same for the other six.

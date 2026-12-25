@@ -210,6 +210,9 @@ def cmd_sheets(a, comic):
     only = set(a.only.split(",")) if a.only else None
     images = set(a.image or [])
     led = load_ledger(comic)
+    # sheets already asked for (by an earlier part's batch) and not back yet: never ask twice
+    waiting = {q["target"]: r for r, q in led["requests"].items()
+               if q.get("kind") == "sheet" and q.get("state") == "requested"}
     # one request per sheet; a later look of the same character points at the earlier request
     by_key, reqs, files = {}, [], set()
     def order(kv):   # characters first; a character's looks in version order (v9 before v10, not by string)
@@ -224,6 +227,10 @@ def cmd_sheets(a, comic):
             continue
         if (comic / img).exists() and not a.change and not images:
             continue    # already drawn (approved or awaiting review): redo it only with --change or --image
+        if img in waiting and not a.change and not images and not getattr(a, "replace", None):
+            by_key[key] = waiting[img]   # a later look in this batch points at that waiting request
+            print(f"{waiting[img]}  sheet {key:<22} -> {img}  (already requested, waiting)")
+            continue
         rid = take_id(a, led, img)
         prompt = cs.sheet_prompt(bible, e["look"], None, None) + original_note(bible)
         attach = []
@@ -231,6 +238,10 @@ def cmd_sheets(a, comic):
         versions = manifest[key]
         idx = next(i for i, v in enumerate(versions) if v["image"] == img)
         earlier = cs.closest_prev(comic, versions, versions[idx])   # the nearest look, not just v-1
+        if not prev and earlier and earlier["image"] in waiting and earlier["image"] != img:
+            prev = waiting[earlier["image"]]   # its earlier look was asked for in another part's batch, or is being redrawn
+        if earlier and earlier["look"].get("injury") and not e["look"].get("injury"):
+            prompt += " " + cs.HEALED + "."
         if prev:
             prompt += (f" This is a later look of the same {('person' if ':' not in key else 'thing')} as request "
                        f"{prev}: keep everything identical to that sheet except what the description changes.")
@@ -358,10 +369,20 @@ def cmd_pull(a, comic):
     inbox.mkdir(exist_ok=True)
     rclone("copy", f"{a.remote}/results/", str(inbox))
     got = 0
+    # One result per request: the newest image. A retry leaves the old .failed.txt (or a rejected .jpg) beside
+    # the accepted file; reading both flipped the request and refiled the same art as new on every pull.
+    newest = {}
+    for f in inbox.iterdir():
+        if f.suffix.lower() in (".png", ".jpg", ".jpeg", ".webp"):
+            rid = f.name.split("_", 1)[0]
+            if rid not in newest or f.stat().st_mtime > newest[rid].stat().st_mtime:
+                newest[rid] = f
     for f in sorted(inbox.iterdir()):
         rid = f.name.split("_", 1)[0]
         req = led["requests"].get(rid)
         if not req or req["state"] == "cancelled":   # a cancelled result is never filed
+            continue
+        if newest.get(rid, f) != f:
             continue
         if req["state"] == "received":
             # the generator may redo a result in place (same file name). Refile it only when the Drive

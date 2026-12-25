@@ -12,9 +12,9 @@ const h = (tag, attrs = {}, ...kids) => {
   for (const kid of kids.flat()) if (kid != null && kid !== false) el.append(kid.nodeType ? kid : String(kid));
   return el;
 };
-const api = async (path, body) => {
-  const r = await fetch(path, body === undefined ? {} : {
-    method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
+const api = async (path, body, opts = {}) => {
+  const r = await fetch(path, body === undefined ? opts : {
+    ...opts, method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
   const j = await r.json().catch(() => ({ error: `HTTP ${r.status}` }));
   if (!r.ok || j.error) throw new Error(j.error || `HTTP ${r.status}`);
   return j;
@@ -34,6 +34,7 @@ const STORY_KEYS = ['shot', 'action', 'lighting', 'blocking', 'extras'];
 const S = {
   part: 1, data: null, cur: null, edit: null, saved: null, sel: null, multi: new Set(), render: null,
   renderSeq: 0, renderTimer: null, jobsSeen: new Map(),
+  queue: new Map(), inflight: null, pumping: null, written: new Map(), saveSeq: 0, loadSeq: 0, failed: false, toCheck: new Map(),
 };
 
 // ── boot ──────────────────────────────────────────────────────────────────
@@ -44,13 +45,13 @@ async function boot() {
   try { const p = +localStorage.getItem('part'); if (parts.includes(p)) S.part = p; } catch {}
   $('#part').value = S.part;
   $('#part').onchange = async e => {
-    await flushSave();
+    commit();
     S.part = +e.target.value; try { localStorage.setItem('part', S.part); } catch {}
     S.cur = null; await load(); };
   $$('nav button').forEach(b => b.onclick = () => showTab(b.dataset.tab));
-  $('#pull').onclick = async () => trackJob(await api('/api/pull', { part: S.part }));
-  $('#publish').onclick = async () => trackJob(await api('/api/publish', {}));
-  $('#save').onclick = save;
+  $('#pull').onclick = async () => { try { await flushSave(); trackJob(await api('/api/pull', { part: S.part })); } catch (e) { toast(e.message, 5000); } };
+  $('#publish').onclick = async () => { try { await flushSave(); trackJob(await api('/api/publish', {})); } catch (e) { toast(e.message, 5000); } };
+  $('#save').onclick = commit;
   $('#auto-place').onclick = () => {
     for (const t of items()) if (['speech', 'shout', 'whisper', 'song', 'thought', 'narration'].includes(t.type)
         && !String(t.pos || '').match(/^(above|below)/)) { delete t.at; t.pos = 'auto'; }
@@ -71,8 +72,14 @@ async function boot() {
   $('#pv-render').onclick = renderPart;
   $('#lightbox').onclick = () => $('#lightbox').hidden = true;
   $('#modal').onclick = e => { if (e.target.id === 'modal') closeModal(); };
-  window.addEventListener('beforeunload', e => { if (isDirty() || S.saving) { save(); e.preventDefault(); } });
-  setInterval(() => { if (isDirty() && !S.saving && !S.saveTimer) scheduleSave(0); }, 2000);   // safety net
+  // leaving the browser tab counts as leaving the panel; closing it sends whatever is still queued
+  document.addEventListener('visibilitychange', () => { if (document.hidden) commit(); });
+  window.addEventListener('beforeunload', e => {
+    document.activeElement?.blur(); commit();
+    if (S.failed || (S.inflight && S.queue.has(S.inflight))) e.preventDefault();
+  });
+  window.addEventListener('pagehide', sendQueueNow);
+  setInterval(() => { if (S.failed) pump(); }, 10000);      // a save that failed is tried again
   document.addEventListener('keydown', onKey);
   document.addEventListener('paste', onPaste);
   await load();
@@ -80,6 +87,7 @@ async function boot() {
 }
 
 function showTab(t) {
+  if (t !== 'panels') commit();
   $$('nav button').forEach(b => b.classList.toggle('on', b.dataset.tab === t));
   $$('.tab').forEach(s => s.classList.toggle('on', s.id === `tab-${t}`));
 }
@@ -96,7 +104,17 @@ async function drawPartCounts() {
 }
 
 async function load() {
-  S.data = await api(`/api/state/${S.part}`);
+  const seq = ++S.loadSeq, part = S.part;
+  if (S.pumping) await S.pumping;
+  const mark = S.saveSeq;
+  const data = await api(`/api/state/${part}`);
+  if (seq !== S.loadSeq) return;      // a newer load (or another part) has taken over
+  S.data = data; data.part = part;
+  // panels saved since the server read the file, or still waiting to be saved, are newer than its answer
+  for (const e of data.panels) {
+    const key = `${part}/${e.panel.id}`, w = S.written.get(key);
+    if (w && (w.seq > mark || S.queue.has(key))) e.panel = clone(w.panel);
+  }
   drawPartCounts();
   for (const j of S.data.jobs) S.jobsSeen.set(j.id, j.state);
   drawPanelList(); drawSheets(); drawRequests();
@@ -106,7 +124,7 @@ async function load() {
 
 function onKey(e) {
   const typing = /INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName);
-  if ((e.ctrlKey || e.metaKey) && e.key === 's') { e.preventDefault(); save(); }
+  if ((e.ctrlKey || e.metaKey) && e.key === 's') { e.preventDefault(); commit(); }
   else if (e.altKey && e.key === 'ArrowDown') { e.preventDefault(); step(1); }
   else if (e.altKey && e.key === 'ArrowUp') { e.preventDefault(); step(-1); }
   else if (e.key === 'Escape') { $('#lightbox').hidden = true; closeModal(); if (S.multi.size > 1 && !typing) { selectOnly(S.sel); drawInspector(); drawHandles(); } }
@@ -177,9 +195,21 @@ function drawPanelList() {
           e.new_alt ? h('span', { class: 'tag newalt', style: 'margin-left:6px', title: 'a redraw arrived; the old version is kept to compare' }, 'NEW') : null,
           e.request?.state === 'requested' ? h('span', { class: 'tag wait', style: 'margin-left:6px' }, e.request.id) : null,
           e.instinct && !e.new_alt && e.request?.state !== 'requested' ? h('span', { class: 'tag inst', style: 'margin-left:6px' }, 'Instinct') : null),
-        h('div', { class: 'sub' }, `${p.frame || 'full'} · ${p.shot || ''}`),
-        h('div', { class: 'sub' }, (p.text || []).map(t => t.text).join(' / ') || '(silent)'))));
+        h('div', { class: 'sub' }, rowFraming(p)),
+        h('div', { class: 'sub' }, rowText(p)))));
   }
+}
+
+// Refresh one row's words after an edit, without rebuilding the list (and reloading every thumbnail).
+const rowFraming = p => `${p.frame || 'full'} · ${p.shot || ''}`;
+const rowText = p => (p.text || []).map(t => t.text).join(' / ') || '(silent)';
+function updateRow(e) {
+  const row = $(`.p-item[data-id="${e.panel.id}"]`);
+  if (!row) return;
+  const [framing, text] = $$('.sub', row);
+  framing.textContent = rowFraming(e.panel); text.textContent = rowText(e.panel);
+  const img = $('img', row);
+  if (img) img.style.transform = e.panel.mirror ? 'scaleX(-1)' : '';
 }
 
 function step(d) {
@@ -191,8 +221,8 @@ function step(d) {
 // ── whole panels: reorder, delete, restore (ids never change, so art and status stay with the panel) ──
 async function movePanel(d) {
   if (!S.cur) return;
-  await flushSave();
   try {
+    await flushSave();
     await api(`/api/panel-move/${S.part}/${S.cur}`, { dir: d });
     await load();
   } catch (e) { toast(e.message, 4000); }
@@ -202,9 +232,9 @@ async function deletePanel() {
   if (!S.cur) return;
   const pid = S.cur;
   if (!confirm(`Delete panel ${pid} from part ${S.part}? Its art moves to panels/deleted/, and you can restore it from "Deleted" in the panel list.`)) return;
-  await flushSave();
   const ids = S.data.panels.map(e => e.panel.id), i = ids.indexOf(pid);
   try {
+    await flushSave();
     await api(`/api/panel-delete/${S.part}/${pid}`, {});
     S.cur = ids[i + 1] || ids[i - 1] || null; S.edit = null; S.saved = null;
     await load();
@@ -239,8 +269,8 @@ async function moveItemsToPanel(d) {
   const ids = S.data.panels.map(e => e.panel.id), to = ids[ids.indexOf(S.cur) + d];
   if (!to) return;
   const idx = S.multi.size > 1 ? group() : [S.sel];
-  await flushSave();
   try {
+    await flushSave();
     await api(`/api/text-move/${S.part}`, { from: S.cur, to, indexes: idx });
     selectOnly(null);
     await load();
@@ -251,7 +281,7 @@ async function moveItemsToPanel(d) {
 function isDirty() { return S.edit && JSON.stringify(S.edit) !== JSON.stringify(S.saved); }
 
 async function openPanel(pid, keepEdits = false) {
-  if (pid !== S.cur) await flushSave();
+  if (pid !== S.cur) { if ($('#inspector')?.contains(document.activeElement)) document.activeElement.blur(); commit(); }
   const e = panelEntry(pid);
   if (!e) return;
   const same = pid === S.cur && keepEdits && isDirty();
@@ -271,12 +301,11 @@ function afterEdit(rerender = true) {
   $('#panel-up').disabled = at <= 0;
   $('#panel-down').disabled = at < 0 || at >= ids.length - 1;
   showSaveState();
-  if (rerender) scheduleSave();
   const nb = (S.edit.clear || []).length;
   $('#clear-reset').hidden = !nb;
   $('#clear-reset').textContent = `× ${nb} box${nb === 1 ? '' : 'es'}`;
   drawInspector();
-  scheduleRender(rerender ? 250 : 0);
+  scheduleRender(rerender ? 30 : 0);
 }
 
 function setPanel(key, value) {
@@ -284,7 +313,25 @@ function setPanel(key, value) {
   afterEdit();
 }
 
+// What is going on at panel id: its own scene, or the one carried from an earlier panel at the same place
+// (the same rule as scenes_in_force in check_script.py).
+function sceneAt(id) {
+  const now = {};
+  for (const e of S.data.panels) {
+    const p = e.panel.id === S.cur ? S.edit : e.panel;
+    if (p.scene_break) for (const k in now) delete now[k];
+    if ('scene' in p) now[p.location] = { text: /^\s*none\s*$/i.test(p.scene || '') ? '' : p.scene, from: p.id };
+    if (p.id === id) return now[p.location];
+  }
+}
+
 function items() { return S.edit.text || (S.edit.text = []); }
+
+// How wide balloon i's lines are as drawn now, in wrap: units (short balloons are broken up to come out round).
+function drawnWrap(i) {
+  const it = S.render?.items.find(o => o.i === i);
+  return it?.base ? it.tw / it.base : items()[i].type === 'narration' ? 0.62 : 0.4;
+}
 
 function setItem(i, key, value) {
   const t = items()[i];
@@ -367,56 +414,85 @@ function arrange(how) {
   afterEdit();
 }
 
-// Autosave: every change is written ~0.8 s after the last edit. A save is pinned to the part and panel
-// it was made for, and marks only what it actually sent as saved, so edits made while it is in flight
-// are saved next.
+// Saving: edits stay in the browser until you leave the panel (another panel, part or tab, or Ctrl+S).
+// commit() queues the panel and returns at once; pump() writes the queue in the background, one at a
+// time. Anything that needs the file up to date (move, delete, redo, publish, preview) awaits flushSave().
 function showSaveState() {
-  const el = $('#dirty');
-  el.hidden = !(isDirty() || S.saving);
-  el.textContent = 'saving…';
+  const el = $('#dirty'), busy = S.queue.size || S.inflight;
+  el.hidden = !(isDirty() || busy);
+  el.textContent = S.failed ? 'not saved, retrying' : isDirty() ? 'unsaved' : 'saving…';
 }
 
-function scheduleSave(delay = 800) {
-  clearTimeout(S.saveTimer);
-  S.saveTimer = setTimeout(() => { S.saveTimer = null; save(); }, delay);
+function commit() {
+  if (S.cur && S.data && isDirty()) {
+    const part = S.data.part, pid = S.cur, key = `${part}/${pid}`, panel = clone(S.edit);
+    S.queue.set(key, { part, pid, panel });
+    S.written.set(key, { panel, seq: ++S.saveSeq });
+    S.saved = panel;
+    const e = panelEntry(pid);
+    if (e) { e.panel = clone(panel); updateRow(e); }
+    pump();
+  }
   showSaveState();
+}
+
+const sendPanel = j => api(`/api/panel/${j.part}/${j.pid}`, j.panel, { keepalive: true });
+
+// Resolves to null when everything was written, else to the first error. Never rejects.
+function pump() {
+  return S.pumping ||= (async () => {
+    const failed = new Map();
+    let error = null;
+    while (S.queue.size) {
+      const [key, job] = S.queue.entries().next().value;
+      S.queue.delete(key); S.inflight = key;
+      try {
+        await sendPanel(job);
+        failed.delete(key);
+        if (!S.toCheck.has(job.part)) S.toCheck.set(job.part, new Set());
+        S.toCheck.get(job.part).add(job.pid);
+      } catch (e) {
+        failed.set(key, job);
+        error ||= `Part ${job.part} ${job.pid} not saved: ${e.message}`;
+      }
+      S.inflight = null;
+    }
+    for (const [key, job] of failed) S.queue.set(key, job);
+    if (error && !S.failed) toast(error, 6000);
+    S.failed = !!error; S.pumping = null;
+    showSaveState();
+    checkSaved();
+    return error;
+  })();
 }
 
 async function flushSave() {
-  clearTimeout(S.saveTimer); S.saveTimer = null;
-  while (S.saving) await S.saving;
-  if (isDirty()) await save();
+  commit();
+  while (S.pumping || S.queue.size) {
+    const error = await pump();
+    if (error) throw new Error(error);
+  }
 }
 
-async function save() {
-  if (!S.edit) return;
-  if (S.saving) { await S.saving; if (!isDirty()) return; }
-  clearTimeout(S.saveTimer); S.saveTimer = null;
-  if (!isDirty()) return;
-  const part = S.part, pid = S.cur, sent = clone(S.edit);
-  let done;
-  S.saving = new Promise(r => done = r);
-  showSaveState();
+function sendQueueNow() {
+  commit();
+  for (const j of S.queue.values()) sendPanel(j).catch(() => {});
+}
+
+// The script check reads the whole part, so it runs after the saves, in its own process on the server.
+async function checkSaved() {
+  if (S.checking) return;
+  S.checking = true;
   try {
-    const r = await api(`/api/panel/${part}/${pid}`, sent);
-    if (part === S.part) {
-      const pe = panelEntry(pid);
-      if (pe) pe.panel = clone(sent);
-      if (pid === S.cur) S.saved = sent;
-      drawPanelList();
+    while (S.toCheck.size) {
+      const [part, ids] = S.toCheck.entries().next().value;
+      S.toCheck.delete(part);
+      const r = await api(`/api/check/${part}?ids=${[...ids].join(',')}`);
+      const probs = [...r.errors.map(x => `⛔ ${x}`), ...r.warnings.map(x => `⚠ ${x}`)];
+      if (probs.length && JSON.stringify(probs) !== S.lastProbs) toast(probs.join(' · '), 7000);
+      S.lastProbs = JSON.stringify(probs);
     }
-    const probs = [...r.errors.map(x => `⛔ ${x}`), ...r.warnings.map(x => `⚠ ${x}`)];
-    if (probs.length && JSON.stringify(probs) !== S.lastProbs) toast(probs.join(' · '), 7000);
-    S.lastProbs = JSON.stringify(probs);
-  } catch (e) {
-    toast(`Not saved: ${e.message}`, 6000);
-    S.saveFailed = true;
-  } finally {
-    S.saving = null; done();
-    showSaveState();
-    if (S.saveFailed) { S.saveFailed = false; return; }   // don't hammer a failing server; the safety net retries
-    if (isDirty()) scheduleSave(0);
-  }
+  } catch (e) { console.warn('script check:', e.message); } finally { S.checking = false; }
 }
 
 // ── stage: real render + drag handles ────────────────────────────────────
@@ -429,6 +505,8 @@ async function doRender() {
   const seq = ++S.renderSeq, pid = S.cur;
   $('#stage').classList.add('busy');
   try {
+    if (S.pumping) await S.pumping;      // the neighbours are drawn from the file
+    if (seq !== S.renderSeq) return;
     const r = await api(`/api/render/${S.part}/${pid}${S.clearView ? '?clear=1' : ''}`, S.edit);
     if (seq !== S.renderSeq) return;
     S.render = r;
@@ -519,7 +597,10 @@ function drawHandles() {
           if (!moved) return;
           const tx = tgt[0] + dx / k, ty = tgt[1] + dy / k;
           const clamp = v => Math.max(-0.3, Math.min(1.3, v));
-          items()[it.i].to = [round(clamp((tx - x0) / pw)), round(clamp((ty - y0) / ph))];
+          const t = items()[it.i];
+          // automatic placement would move the balloon to suit its new tail: pin it where it is
+          if (!t.at && (!t.pos || t.pos === 'auto')) pinAt(it, (a + c) / 2, (b + d) / 2);
+          t.to = [round(clamp((tx - x0) / pw)), round(clamp((ty - y0) / ph))];
           if (!S.multi.has(it.i)) selectOnly(it.i); else S.sel = it.i;
           afterEdit();
         });
@@ -647,15 +728,15 @@ function drawInspector() {
         ['speech', 'shout', 'whisper'].includes(t.type) ? field('Style', sel(BALLOON_STYLES, t.style || '', v => { if (v) setItem(i, 'style', v); else { delete t.style; afterEdit(); } }, "speaker's default")) : null,
         ['speech', 'whisper'].includes(t.type) ? field('Impact', h('label', { title: "the style's ornament border (lightning, flowers...) without making it a shout" },
           h('input', { type: 'checkbox', checked: !!t.ornate, onchange: e => { if (e.target.checked) setItem(i, 'ornate', true); else { delete t.ornate; afterEdit(); } } }), ' Ornate border')) : null),
-      field('Text', txt(t.text, (v, done) => { t.text = v; if (done) afterEdit(); else { scheduleSave(); scheduleRender(500); } }, 3, { id: 'it-text' })),
+      field('Text', txt(t.text, (v, done) => { t.text = v; if (done) afterEdit(); else { showSaveState(); scheduleRender(500); } }, 3, { id: 'it-text' })),
       h('div', { class: 'row' },
         field('Text size', h('div', { class: 'btns', style: 'margin:0' },
           h('button', { onclick: () => setItem(i, 'size', round(Math.max(0.5, (t.size || 1) / 1.15))) }, 'A−'),
           h('span', { style: 'align-self:center;min-width:44px;text-align:center' }, `${Math.round((t.size || 1) * 100)}%`),
           h('button', { onclick: () => setItem(i, 'size', round(Math.min(3, (t.size || 1) * 1.15))) }, 'A+'))),
         field('Width', h('div', { class: 'btns', style: 'margin:0' },
-          h('button', { onclick: () => setItem(i, 'wrap', round(Math.max(0.1, (t.wrap || (t.type === 'narration' ? 0.62 : 0.4)) / 1.2))) }, 'Narrower'),
-          h('button', { onclick: () => setItem(i, 'wrap', round(Math.min(0.95, (t.wrap || (t.type === 'narration' ? 0.62 : 0.4)) * 1.2))) }, 'Wider')))),
+          h('button', { onclick: () => setItem(i, 'wrap', round(Math.max(0.1, Math.min(t.wrap || 1, drawnWrap(i)) / 1.2))) }, 'Narrower'),
+          h('button', { onclick: () => setItem(i, 'wrap', round(Math.min(0.95, Math.max(t.wrap || 0, drawnWrap(i)) * 1.2))) }, 'Wider')))),
       t.size || t.wrap ? h('button', { onclick: () => { delete t.size; delete t.wrap; afterEdit(); } }, 'Reset size') : null,
       field('Position', sel(POSITIONS, t.at ? '' : t.pos, v => setItem(i, 'pos', v), t.at ? `pinned at ${t.at.join(', ')} (dragged)`
         : S.data.auto_place && ['speech', 'shout', 'whisper', 'song', 'thought', 'narration'].includes(t.type) ? 'auto: avoid faces (part default)' : 'default spot')),
@@ -704,8 +785,13 @@ function drawInspector() {
       } }), 'Mirror (flip left-right)'));
 
   // story (changes the prompt)
+  const sc = sceneAt(p.id), carried = sc?.text && sc.from !== p.id;
   const story = h('div', {},
     h('p', { class: 'hint' }, 'These words go into the drawing prompt. Change them before asking Instinct to redraw.'),
+    field(carried ? `What is going on (carried from ${sc.from})` : 'What is going on',
+      txt(p.scene, (v, done) => { if (done) setPanel('scene', v); }, 4,
+        { placeholder: carried ? sc.text : 'Nothing set. Say who is doing what to whom, and where the light comes from.' })),
+    h('p', { class: 'hint' }, 'Holds for the panels after this one in the same place, until another panel changes it. Write none to end it.'),
     ...STORY_KEYS.filter(k => k in p || ['shot', 'action', 'lighting'].includes(k)).map(k =>
       field(k[0].toUpperCase() + k.slice(1), txt(p[k], (v, done) => { if (done) setPanel(k, v); }, k === 'shot' ? 1 : 3))),
     h('div', { class: 'hint' }, `Characters: ${(p.characters || []).join(', ') || 'none'} · location: ${p.location}`));
@@ -899,9 +985,9 @@ function askRedo(kind, target, entry) {
     ta, keepRow,
     h('div', { class: 'btns' }, h('button', { onclick: closeModal }, 'Cancel'),
       h('button', { class: 'primary', onclick: async () => {
-        if (unsaved) await save();
         closeModal();
         try {
+          await flushSave();
           const job = await api('/api/request', { part: S.part, kind, target, change: ta.value, keep_prev: keep.checked });
           if (kind === 'panel') await api(`/api/status/${S.part}/${S.cur}`, { state: 'redo', note: ta.value });
           trackJob(job);
@@ -1086,9 +1172,9 @@ async function approveSheet(s, approved) {
 // ── preview ───────────────────────────────────────────────────────────────
 async function renderPart() {
   const btn = $('#pv-render');
-  await flushSave();
   btn.disabled = true; btn.textContent = 'Rendering…';
   try {
+    await flushSave();
     const r = await api(`/api/render/${S.part}`, { pdf: $('#pv-pdf').checked, png: $('#pv-png').checked, title: $('#pv-title').value, credit: $('#pv-credit').value });
     $('#phone-scroll').replaceChildren(...r.slices.map(u => h('img', { src: u, alt: '' })));
     $('#pv-notes').replaceChildren(...r.notes.map(n => h('div', {}, n)));

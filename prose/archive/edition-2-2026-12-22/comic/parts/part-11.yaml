@@ -1,0 +1,1252 @@
+# Part 11: Caught in the Act (source/ch-11.md; its opening, up to "My neck was cold", moved to part 10 on
+# 2026-11-10). The closed cart; Fane: "Five" (she keeps her face turned away; he doesn't know her); the barn and the pens; "Nib?" / "Who's asking?"; Rook in the dark
+# ("You're warm"), the scar, "Are you a soldier?" / "Yes." / "Are you taking me?" / "Tonight."; the sale: the
+# Duke, Fane, the hooded buyer (gold ring, red mud) and his man; "Ten gold. For this one, ten."; "Lady Wren." /
+# "So I came."; the dark; the buyer's man on his own blade; Rook walks out past the Duke and he goes into her
+# pen; the ledger by candlelight ("Four silver, for her keep"); every peg but one; the convoy; Rusk on the road
+# ("My lady"; Quill told him, so he waited and held the horses; "Is she here?" / "Yes."; he doesn't sing); Quill's back door: "Your change."
+# Wren 15, beaten and cropped (from part 10), then partly mended on the box. Rook 4 is new (v5, pinned to v1),
+# and a blanket look on the box. Nib 12 in the barn, filthy. Rusk in his riding coat at night.
+#
+# MEMORY PANELS (made locally with memory_panel.py, never sent to Instinct):
+#   p22  <- 02-p11 (Rook at sixteen, the white scar, the grin) crop 150,0,950,760 --mirror (scar to her right brow, as ch 11)
+#   p66  <- 08-p79 (the woman lifting the pale boy into the cart)
+#   p69  <- 07-p38 crop 0,640,800,1448 (Lantern Hill in its doorways, the headwoman in front; the tinker's report, ch 7) — was 07-p42, cut 2026-11-20
+# SHEETS: round 1 is every new character, place and prop plus the first of each chained look; the --note
+# sheets go alone:
+#   handoff.py comic 11 sheets --only rook --note "A different age: a tiny, starved four-year-old child, about 95 cm tall, with a small child's body and proportions. From the attached earlier sheet keep ONLY her heritage, her pale colourless eyes and the shape of her face; NOT her height, build, scars, outfit, spear or injuries."
+# Mirrors (redrawn compositions, not memories): p44 her hand on the bar as the lantern goes out, like 10/p70 (the candlestick); p30 Rook asleep against Wren's side answers part 1, where
+# Rook leans her head on Cassian's shoulder in the ash; p101 the small hand on the sleeve answers p17.
+part: 11
+part_title: Caught in the Act
+cover: p43
+panels:
+
+  # ---- The cart ----
+  - id: p01
+    frame: wide
+    scene_break: true
+    location: tanners_row
+    characters: [tanner_elder, wren]
+    props: [closed_cart]
+    pose: {tanner_elder: 'walking toward the back of the cart with the girl slung over his left shoulder like a sack, his arm clamped across the backs of her knees', wren: 'slung limp over his shoulder, head and arms hanging down his back, her face hidden'}
+    blocking: the closed cart stands in the dark yard at the end of the alley with its back toward the camera and its two horses in front of it, facing away from us, half hidden by the cart; the iron bar is off, the back door swung wide open and the tailboard let down level on its chains below it like a step, the dark inside showing; the big man walks away from us toward it with the small girl slung over his shoulder, her head and arms hanging down his back
+    shot: medium-wide shot of the yard at the end of the row, from behind the man
+    action: at full dark the big man carries the limp girl over his shoulder like a sack to the open back of the closed cart in the yard at the end of the row
+    lighting: full dark, the cart's single lamp
+    text:
+      - {type: narration, text: "The closed cart came at full dark."}
+  - id: p02
+    frame: full
+    location: closed_cart_inside
+    characters: [wren, cart_strays]
+    pose: {wren: 'huddled small in the far corner, her knees drawn right up under her chin, her tied hands round her shins, her bare feet tucked in close against her bottom, her face pressed down against her knees; a small, slight girl with short legs in proportion, her feet no further forward than her knees'}
+    blocking: the two thin boys huddle together against the plank wall on the left; the coughing girl and the tiny crying child against the wall on the right; the dark-haired girl sits in the far corner between them; five children in all, no more
+    shot: medium shot across the dark inside of the cart
+    action: in the dark inside the closed cart exactly five children (two thin boys of about 8 and 9, a girl of about 7 with a cough, a tiny child of about 4 crying, and the dark-haired girl of 15 who looks twelve) huddle on the planks, their wrists tied in front of them, their bare feet free; one little one cries
+    lighting: near darkness, thin lines of lamplight through the gaps in the planks
+    text:
+      - {type: narration, text: "There were five of us in the back of it by the time it went out the east road:", wrap: 0.701, at: [0.369, 0.019]}
+      - {type: narration, text: "two boys from the bridge, a girl with a cough, a little one who wouldn't stop crying, and me.", at: [0.329, 0.133]}
+      - {type: narration, text: "They'd tied our hands. Nobody had bothered to tie our feet. Where would we go?", at: [0.305, 0.261]}
+      - {type: narration, text: "I sat in the corner with my face against my knees and held everything down.", at: [0.718, 0.832]}
+      - {type: narration, text: "That was the hardest part of the night, and nobody saw it.", at: [0.697, 0.941]}
+  - id: p03
+    frame: full
+    location: closed_cart_inside
+    characters: [wren]
+    pose: {wren: 'her face lifted a little off her knees, eyes shut, jaw clenched, perfectly still'}
+    shot: close-up of her battered face in a stripe of light
+    action: in a thin stripe of light through the planks, the girl's battered face, the split lip, the swollen eye and the cut in her scalp held still with her eyes shut and her jaw clenched
+    lighting: near darkness, one stripe of lamplight across her face
+    text:
+      - {type: narration, text: "My body wanted to mend. By midnight, left to itself, the lip would have closed and the bruises gone, the way they always did now.", at: [0.426, 0.741], wrap: 0.913}
+      - {type: narration, text: "A stray who came out of the cart with a clean face would be a stray somebody looked at twice.", at: [0.481, 0.844], wrap: 0.87}
+      - {type: narration, text: "So I held it all down in the dark, the split lip and the swollen eye", at: [0.665, 0.935], wrap: 0.859}
+      - {type: narration, text: "and the cut on my scalp where the knife had slipped, and kept them open, and felt every one.", at: [0.539, 1.024], wrap: 0.846}
+    gap: tight
+
+  # ---- Fane ----
+  - id: p04
+    frame: wide
+    location: closed_cart_inside
+    characters: [master_fane, wren, cart_strays]
+    props: [fane_lantern]
+    pose: {master_fane: 'standing outside at the open back of the cart, holding a lantern up, a silhouette against the glare', wren: 'huddled among the other children, seen from behind, her cropped head bowed'}
+    facing: {wren: back}
+    blocking: the five children huddle in the near half of the cart with their backs to the camera, the dark-haired girl among them on the right; the tall silhouette with the lantern stands outside the let-down tailboard at the far end; five children in all, no more
+    shot: shot from deep inside the cart toward the open back
+    action: the back of the cart has come down; a tall thin silhouette holds a lantern up in the opening, its glare filling the dark cart; the five children (two thin boys of about 8 and 9, a girl of about 7 with a cough, a tiny child of about 4 crying, and the dark-haired girl of 15 who looks twelve) shrink from it
+    lighting: night, the hard glare of one lantern
+    text:
+      - {type: narration, text: "The cart stopped twice. The third time, it stopped for good, and the back came down, and there was a lantern.", at: [0.32, 1.08]}
+  - id: p05
+    frame: full
+    location: refuge_yard
+    characters: [master_fane]
+    props: [fane_lantern]
+    pose: {master_fane: 'holding the lantern up at the open back of the cart, looking in, his face lit from below'}
+    shot: close-up of his face over the lantern
+    action: the thin steward holds the lantern up and looks into the cart at each child once, his long careful face lit from below
+    lighting: night, lantern light from below
+    text:
+      - {type: narration, text: "The man holding it had a long, careful face and ink on his second finger."}
+      - {type: narration, text: "Last night he'd stood a pace behind a duke in my father's hall and bowed exactly as low as a baron is owed."}
+      - {type: narration, text: "He held the lantern up and looked at each of us once, the way you'd look at a column of figures."}
+  - id: p06
+    location: closed_cart_inside
+    characters: [wren, cart_strays]
+    pose: {wren: 'huddled at the open back of the cart among the other children, her battered face half turned away from the lantern, looking down at the tiny crying child pressed against her side'}
+    blocking: the tailboard is let down; the two thin boys on the left, the coughing girl behind them, the dark-haired girl on the right with the tiny crying child pressed against her side; five children in all, no more
+    shot: high-angle shot looking down into the open back of the cart from just behind the lantern, as the steward sees it
+    action: in the lantern glare exactly five children (two thin boys of about 8 and 9, a girl of about 7 with a cough, a tiny child of about 4 crying, and the dark-haired girl of 15 who looks twelve) huddle in the back of the cart; the girl among them keeps her bruised face half turned away from the light, down toward the tiny crying child against her, her dark hair hacked off ragged at the neck, soot over everything
+    lighting: night, the hard glare of one lantern from above
+    text:
+      - {type: narration, text: "I kept my face half turned away from the light, down toward the little one who wouldn't stop crying,", at: [0.277, 1.022]}
+      - {type: narration, text: "the way a frightened girl would. He looked at me.", at: [0.438, 1.298]}
+      - {type: narration, text: "He didn't know me. I'd counted on it. Last night I'd had a braid down my back and a face nobody had hit.", at: [0.545, 1.542]}
+      - {type: narration, text: "Now I had an eye swollen shut and hair hacked off at the neck, and soot over the rest.", at: [0.674, 1.819]}
+  - id: p07
+    frame: half
+    location: refuge_yard
+    characters: [master_fane]
+    props: [merrow_ledger, fane_lantern]
+    pose: {master_fane: 'writing a line in the ledger held open on his forearm, the lantern hung on one finger'}
+    shot: medium close-up
+    action: the steward writes a line in the open ledger held on his forearm
+    lighting: night, lantern light
+    text:
+      - {type: narration, text: "People don't see a stray's face. They see the dirt on it.", at: [-0.111, 0.084]}
+      - {type: speech, speaker: master_fane, text: "Five."}
+      - {type: narration, text: "...said Master Fane, and wrote it down.", at: [1.072, 1.009]}
+
+  # ---- The barn ----
+  - id: p08
+    frame: wide
+    scene_break: true
+    location: tithe_barn
+    characters: []
+    shot: near-black shot from just inside the barn doors
+    action: total darkness inside a long barn, only the faintest grey hint of roof beams high above and the glow of a lantern behind the camera
+    lighting: almost total darkness
+    style_ref: panels/07-p68.png
+    text:
+      - {type: narration, text: "The smell came first. I'd smelled it before, in the old life, in towns we came to after the siege lines had moved on.", at: [0.318, -0.032]}
+      - {type: narration, text: "Straw that hadn't been changed. Too many bodies in too little air. Fear, which has a smell, whatever people tell you, sour and thin.", at: [0.655, 1.046]}
+  - id: p09
+    location: tithe_barn
+    characters: [refuge_porter, barn_children]
+    props: [pens, fane_lantern]
+    pose: {refuge_porter: 'walking away down the aisle with the lantern held up, seen from behind'}
+    facing: {refuge_porter: back}
+    extras: dark shapes of sleeping children in heaps in the straw behind the bars on both sides
+    blocking: the man with the lantern walks away down the middle of the aisle from the camera; the barred pens line both sides into the dark
+    shot: tall shot down the length of the barn from the doors
+    action: the lantern swinging ahead shows a long stone barn with a row of barred wooden pens down each side, and heaps of small sleeping shapes in the straw behind the bars
+    lighting: darkness and one swinging lantern down the aisle
+    text:
+      - {type: narration, text: "It was a barn. A long stone tithe barn, older than anything else on the farm, with its high windows nailed shut."}
+      - {type: narration, text: "Somebody had taken the old stalls and closed the fronts with wooden bars a hand's breadth apart, with a hasp and a peg on each,", at: [0.283, 0.175]}
+      - {type: narration, text: "set in a solid plank down the edge of the door where no arm through the bars could bend back to it.", at: [0.636, 0.548]}
+      - {type: narration, text: "Eight of them down each side.", at: [0.693, 0.606]}
+    focus: [1.2, 0.5]
+    ratio: 2
+  - id: p10
+    frame: full
+    location: barn_pen
+    characters: [barn_children]
+    props: [pens]
+    extras: small, thin, dirty children asleep in heaps in the straw behind the bars, curled against each other
+    shot: close shot through the bars of a pen
+    action: through the bars, in the passing lantern light, small children sleep in heaps in the dirty straw like puppies
+    lighting: darkness, the warm edge of a passing lantern
+    text:
+      - {type: narration, text: "Straw on the floor of each one, and in the straw, in heaps like puppies, children.", at: [0.321, 0.07]}
+      - {type: narration, text: "More than twenty. I stopped counting at thirty because I needed my hands steady.", at: [0.306, 0.771]}
+      - {type: narration, text: "None of them woke when the door opened. That was the second thing. Children wake at anything.", at: [0.361, 0.888]}
+      - {type: narration, text: "These didn't. These had learned not to.", at: [0.236, 0.991]}
+  - id: p11
+    location: tithe_barn
+    characters: [refuge_porter, wren]
+    props: [pens]
+    pose: {refuge_porter: 'standing at the pen door with his back half to the camera, his arm raised to the latch plank, his hands hidden by his own shoulder and the plank', wren: 'sitting in the straw inside the pen with her back against the bars, her knees drawn up, her hands hidden in her lap under her sleeves'}
+    blocking: the man stands in the aisle on the right pegging the bar door shut; the girl sits inside the pen on the left with her back against the bars
+    shot: medium-wide side shot along the pen fronts
+    action: the man shuts the girl in, reaching to the latch plank of the pen door with his back half turned to us, his hands out of sight; inside, the girl sits in the straw with her back to the bars, her hands hidden in her lap
+    lighting: lantern light about to be carried away
+    text:
+      - {type: narration, text: "Fane's man cut the cords on our wrists and put us in wherever there was room. Me in the third pen on the left.", at: [0.297, 0.995]}
+      - {type: narration, text: "He dropped the peg and took the lantern away, and the door shut, and the bar came down on the outside.", at: [0.513, 1.312], wrap: 0.672}
+      - {type: narration, text: "I sat in the dark straw with my back against the bars and breathed.", at: [0.627, 1.563]}
+  - id: p12
+    frame: wide
+    location: tithe_barn
+    characters: [barn_children]
+    props: [pens]
+    shot: wide shot across the dark aisle toward the pens on the right
+    action: across the black aisle the barred fronts of the pens on the right show faintly, shapes asleep behind them
+    lighting: near darkness, the faintest grey
+    style_ref: panels/07-p68.png
+    text:
+      - {type: whisper, speaker: offpanel, text: "Nib?", at: [0.504, 0.414]}
+      - {type: narration, text: "Nobody answered for a long time.", at: [0.656, 0.955]}
+  - id: p13
+    frame: inset
+    location: barn_pen
+    characters: [nib]
+    props: [pens]
+    pose: {nib: 'his face pressed close to the bars of a pen, trying to look tough, his eyes wet'}
+    shot: close-up of his face between two bars in the near dark
+    action: a boy's thin freckled face presses to the bars of a pen across the aisle, trying very hard to look like nothing at all
+    lighting: near darkness, a faint grey on his face
+    text:
+      - {type: narration, text: "Then, from the pens on the right, a boy's voice, trying very hard to sound like nothing at all:", at: [-0.007, 0.071]}
+      - {type: whisper, speaker: nib, text: "Who's asking?", at: [0.649, 0.861], to: [0.48, 0.613]}
+  - id: p14
+    frame: inset
+    location: barn_pen
+    characters: [wren]
+    pose: {wren: 'turned to the bars, whispering across the aisle'}
+    shot: close-up of her face through the bars
+    action: the girl whispers across the aisle through the bars
+    lighting: near darkness
+    text:
+      - {type: whisper, speaker: wren, text: "A friend of a man with a goose-quill behind his ear. He wants his change.", at: [1.094, 0.899], to: [0.494, 0.46]}
+  - id: p15
+    frame: wide
+    location: barn_pen
+    characters: [nib]
+    pose: {nib: 'pressing the heel of his hand hard against his mouth, his eyes squeezed shut, his shoulders shaking'}
+    shot: close-up through the bars
+    action: the boy presses his hand hard over his mouth, eyes squeezed shut, trying not to cry in front of the others
+    lighting: near darkness
+    text:
+      - {type: narration, text: "There was a silence. Then a sound I knew, from a hundred camps.", at: [0.34, 0.732]}
+      - {type: narration, text: "A boy of twelve trying not to cry in front of the others, and nearly managing it.", at: [0.689, 0.954]}
+    focus: [0.5, 0.4]
+    ratio: 0.7
+  - id: p16
+    frame: wide
+    location: tithe_barn
+    characters: [wren]
+    props: [pens]
+    pose: {wren: 'sitting with her back to the bars, speaking low and level into the dark'}
+    shot: wide shot of the dark barn, the girl small at the left
+    action: the girl sits at the bars of her pen and speaks into the dark barn; nothing moves
+    lighting: near darkness
+    text:
+      - {type: speech, speaker: wren, text: "Go to sleep. All of you. You'll want it.", at: [0.405, 0.263], to: [0.088, 0.561]}
+      - {type: narration, text: "The barn went quiet. Even the coughing stopped. I sat in the dark and listened to them sleep.", at: [0.67, 0.965]}
+
+  # ---- Rook ----
+  - id: p17
+    frame: inset
+    gap: pause
+    location: barn_pen
+    characters: [wren, rook]
+    pose: {wren: 'only her arm in frame, resting on her knee', rook: 'only her tiny hand in frame, laid on the girl''s arm'}
+    shot: insert close-up in the near dark; only an arm and a tiny hand in frame
+    action: a tiny, filthy child's hand rests on a girl's arm in the dark
+    lighting: near darkness, the faintest grey
+    text:
+      - {type: narration, text: "I didn't know she was there until she touched me."}
+  - id: p18
+    frame: full
+    location: barn_pen
+    characters: [wren, rook]
+    props: [pens]
+    pose: {wren: 'sitting against the bars, very still, eyes wide, looking down', rook: 'pressed in tight against the girl''s side, her head under the girl''s arm'}
+    extras: a heap of small sleepers at the back of the pen
+    shot: medium close shot in the near dark
+    action: a tiny child has crawled out of the heap of sleepers and pressed herself in against the girl's side for the warmth; the girl sits very still, eyes wide
+    lighting: near darkness, faint grey shapes
+    text:
+      - {type: narration, text: "She'd crawled out of the heap of sleepers at the back of the pen without a sound.", at: [0.304, 0.85]}
+      - {type: narration, text: "I'd been a soldier for fifteen years and I hadn't heard her come.", at: [0.645, 0.969]}
+      - {type: whisper, speaker: rook, text: "You're warm.", at: [0.768, 0.736], to: [0.577, 0.622]}
+  - id: p19
+    frame: tall
+    location: tithe_barn
+    characters: []
+    props: [pens]
+    shot: tall shot looking up the stone wall to a nailed shutter high above
+    action: high up in the dark stone wall, a thin crack in a nailed shutter lets in one thin grey line of moonlight that falls slanting down across the dark aisle and in through the bars of a pen
+    lighting: darkness, one thin blade of cold moonlight
+    style_ref: panels/07-p68.png
+  - id: p20
+    frame: full
+    location: barn_pen
+    characters: [rook]
+    pose: {rook: 'turning her small face up into the line of moonlight, looking up, very still'}
+    shot: close shot at her eye level
+    action: a tiny, starved four-year-old girl turns her face up into the thin line of moonlight, mostly eyes, pale ice-coloured eyes, her black hair cropped short and ragged
+    lighting: one thin line of cold moonlight across her face, darkness around
+    text:
+      - {type: narration, text: "She turned her face up into it to look at me. She was so small. I'd never seen her small."}
+      - {type: narration, text: "She'd been nine when I found her, nine and starving, all elbows and eyes, standing in the ash.", at: [0.342, 0.644]}
+      - {type: narration, text: "This one was four and starving, and she was mostly eyes, and the eyes were the colour of new ice.", at: [0.587, 0.775]}
+      - {type: narration, text: "Her black hair had been cropped short with something blunt, like mine.", at: [0.714, 0.907]}
+  - id: p21
+    frame: wide
+    overlap: 0.15
+    location: barn_pen
+    characters: [rook]
+    pose: {rook: 'looking up, still'}
+    shot: extreme close-up of her right eyebrow and eye
+    action: a half-healed cut through a tiny child's right eyebrow, the scab still dark
+    lighting: cold moonlight
+    text:
+      - {type: narration, text: "There was a cut through her right eyebrow. Half healed, the scab still dark,", at: [0.3, 0.796]}
+      - {type: narration, text: "as if something had caught her there, a bar or a ring on somebody's hand, a few weeks ago.", at: [0.593, 0.976]}
+    focus: [0.5, 1]
+    ratio: 1
+  - id: p22
+    frame: inset
+    location: hall_of_dawn
+    characters: [rook]
+    shot: memory panel (02-p11)
+    action: memory of Rook at sixteen, the white scar and the sly grin
+    lighting: faded memory tones
+    text:
+      - {type: narration, text: "I knew that scar. I'd looked at it every day for seven years. A thin white line through her right eyebrow,"}
+      - {type: narration, text: "that she'd say she got falling off a wall, when anybody asked, and grin, and change the subject."}
+      - {type: narration, text: "I'd believed her. I'd never once thought to ask which wall."}
+    mirror: true
+  - id: p23
+    frame: full
+    location: barn_pen
+    characters: [wren]
+    pose: {wren: 'sitting in the straw, her face breaking, tears running down through the soot, her mouth shut'}
+    shot: close-up of her face
+    action: in the line of moonlight the girl's battered, sooty face breaks; tears run clean lines down through the soot without a sound
+    lighting: cold moonlight across her face
+    text:
+      - {type: narration, text: "She'd been in a pen at four, and she'd never told me. Seven years, and she'd never told me."}
+      - {type: narration, text: "I'd taught her a spear, and she'd made me her father, and I'd died without knowing the worst thing that had ever happened to her,"}
+      - {type: narration, text: "because she'd carried it on her own, the way she carried everything, and I'd let her."}
+  - id: p24
+    frame: full
+    location: barn_pen
+    characters: [wren, rook]
+    props: [pens]
+    # reworded 2026-11-12: r-1670 was blocked by the safety filter
+    pose: {wren: 'sitting in the straw with her back to the bars, head bowed, her face hidden in her hands', rook: 'sitting close against her side, looking up at her, very still'}
+    shot: medium-wide side shot across the pen, the two small figures in one thin line of moonlight, everything else dark
+    action: the girl sits in the straw with her head bowed and her face in her hands; the little one sits close against her side and looks up at her, quiet and still
+    lighting: one thin line of moonlight in vast darkness
+    text:
+      - {type: narration, text: "For the first time in two lives, I couldn't say a single word, not as a captain, not as a lady, not as anything."}
+      - {type: narration, text: "She watched me do it. She didn't cry. I don't think she knew how any more."}
+  - id: p25
+    frame: half
+    location: barn_pen
+    characters: [rook]
+    pose: {rook: 'looking up at the girl, whispering, thoughtful'}
+    shot: close-up of her face in the moonlight
+    action: the tiny child whispers up at her
+    lighting: cold moonlight
+    text:
+      - {type: whisper, speaker: rook, text: "You talk like a soldier. To them. Before."}
+      - {type: whisper, speaker: offpanel, text: "Do I?"}
+      - {type: whisper, speaker: rook, text: "Are you a soldier?", to: [0.521, 0.566]}
+  - id: p26
+    frame: full
+    location: barn_pen
+    characters: [wren, rook]
+    props: [pens]
+    pose: {wren: 'sitting against the bars, looking down at the child, her wet face steady now', rook: 'tucked against her side, looking up'}
+    blocking: the girl on the right with her back to the bars; the tiny child on the left against her side, looking up at her
+    shot: medium two-shot at their eye level
+    action: in the line of moonlight the girl looks down at the tiny child against her side and answers
+    lighting: cold moonlight between them, darkness all round
+    text:
+      - {type: narration, text: "I'd been one for most of two lives. I supposed I still was."}
+      - {type: whisper, speaker: wren, text: "Yes.", to: [0.55, 0.34]}
+  - id: p27
+    frame: half
+    location: barn_pen
+    characters: [rook]
+    pose: {rook: 'thinking, her face perfectly still, then asking, her eyes on the girl''s face'}
+    shot: close-up of her face
+    action: the tiny child thinks it all the way through, her face perfectly still, then asks
+    lighting: cold moonlight
+    text:
+      - {type: narration, text: "She thought about that, the way she'd always thought about things, all the way through, with her face perfectly still."}
+      - {type: whisper, speaker: rook, text: "Are you taking me?", to: [0.546, 0.614]}
+  - id: p28
+    frame: tall
+    location: tithe_barn
+    characters: [barn_children]
+    props: [pens, clerk_table]
+    extras: sleeping children just visible through the bars of the pens; in the third pen on the left, through the bars, two tiny figures glimpsed together in the thread of moonlight
+    blocking: high shot from the roof beams; the open aisle runs down the middle between the two long low plank roofs of the hayloft that cover the pens on both sides; the barred fronts of the pens show along both sides of the aisle under the loft edges; one thread of moonlight falls across the aisle floor and in through the bars of the third pen on the left; the empty clerk's table at the far end
+    shot: very high shot looking down the whole length of the barn
+    action: from the roof beams, the whole dark barn, the closed barred pens under the loft down both sides, the clerk's table at the far end, and one thread of moonlight across the aisle into the third pen on the left, where two tiny figures sit together
+    lighting: darkness, one thread of moonlight
+    text:
+      - {type: narration, text: "There were thirty children in that barn, and a duke on the road, and a man with a lantern who wrote everything down."}
+      - {type: narration, text: "I'd come for every one of them."}
+  - id: p29
+    frame: full
+    gap: pause
+    location: barn_pen
+    characters: [wren]
+    pose: {wren: 'looking straight down at the child, her face hard and certain'}
+    shot: close-up of her face from the child's eye level, looking up
+    action: seen from the child's height, the girl looks straight down and answers, her battered face hard and certain
+    lighting: cold moonlight
+    text:
+      - {type: whisper, speaker: wren, text: "Tonight."}
+  - id: p30
+    frame: wide
+    location: barn_pen
+    characters: [wren, rook]
+    pose: {wren: 'sitting against the bars, one arm round the child, looking ahead into the dark', rook: 'asleep with her head against the girl''s side, under her arm'}
+    shot: medium-wide shot, the two in the line of moonlight
+    action: the tiny child has put her head down against the girl's side in the warm and gone to sleep; the girl sits with an arm round her, looking into the dark
+    lighting: cold moonlight
+    text:
+      - {type: narration, text: "She looked at me a while longer. Then she put her head down against my side, in the warm, and went to sleep,"}
+      - {type: narration, text: "as if somebody had said it to her before, and meant it, and she'd just been waiting for them to come back and do it."}
+
+  # ---- The sale ----
+  - id: p31
+    frame: tall
+    scene_break: true
+    location: tithe_barn
+    characters: [master_fane, hooded_buyer, buyers_man, duke_merrow]
+    props: [fane_lantern, merrow_ledger]
+    pose: {master_fane: stepping in first with the lantern held high and a ledger under his arm, hooded_buyer: 'stepping in behind him, his hood up, holding his cloak shut', buyers_man: 'a step behind the hooded man, broad and quiet', duke_merrow: 'coming in last, his hands folded'}
+    blocking: the tall double doors stand open at the far end of the aisle; four men come in through them, the lantern first
+    shot: long shot down the aisle from the third pen on the left toward the doors
+    action: a little after midnight the barn doors open; four men come in behind a lantern, a thin steward with a ledger, a hooded man, his broad servant, and a gentle silver-haired old man with his hands folded
+    lighting: darkness, one lantern coming in, night blue behind the doors
+    text:
+      - {type: narration, text: "They came a little after midnight. I heard the carriage first, on the track from the back gate.", at: [0.33, -0.833]}
+      - {type: narration, text: "He'd sent his household to bed, and Fane's man with them. There was nobody else.", at: [0.69, 0.657]}
+      - {type: narration, text: "Nobody would be able to say afterwards that they'd seen anything, because nobody had.", at: [0.682, 0.748]}
+  - id: p32
+    frame: full
+    location: tithe_barn
+    # reworded 2026-11-12: r-1616 was blocked by the safety filter; the sleepers are blanket heaps, no faces
+    characters: [duke_merrow, master_fane]
+    props: [pens, fane_lantern]
+    extras: in the stalls on both sides, only dark shapeless heaps of rough blankets in the straw behind the bars, no faces visible
+    pose: {duke_merrow: 'walking slowly down the aisle with his hands folded in front of him, glancing into the stalls', master_fane: 'a pace ahead of him, holding the lantern up'}
+    shot: medium-wide shot down the aisle
+    action: the duke walks slowly down the aisle between the barred stalls with his hands folded, calm and gentle-faced, while the steward lights the way a pace ahead with the lantern held high
+    lighting: warm lantern light moving down the aisle
+    text:
+      - {type: narration, text: "He came down between the pens slowly, with his hands folded, the way he'd walked along the row of children on the cathedral steps."}
+  - id: p33
+    frame: half
+    location: barn_pen
+    characters: [duke_merrow]
+    props: [pens]
+    extras: beyond the bars, a small sleeper curled up under a rough blanket in the straw, only a tuft of dark hair showing at the top of the blanket
+    pose: {duke_merrow: 'only his arm and hand in frame, reaching in between two bars toward the sleeper'}
+    shot: close shot through the bars; only the duke's hand and sleeve in frame
+    action: a soft, pale old hand in a grey velvet sleeve reaches in between two wooden bars toward a sleeper curled under a blanket in the straw, slow and gentle
+    lighting: warm lantern light
+    text:
+      - {type: narration, text: "At one or two he put his hand through the bars and touched a sleeping head. Very gently.", at: [0.404, 0.976]}
+  - id: p34
+    frame: full
+    location: tithe_barn
+    characters: [duke_merrow, hooded_buyer]
+    pose: {duke_merrow: 'turning to the hooded man, speaking softly, one hand opening toward the pens', hooded_buyer: 'standing listening, his hood up, his left hand holding the cloak shut'}
+    blocking: the duke on the left; the hooded man on the right
+    shot: medium two-shot
+    action: the duke turns to the hooded man and speaks softly, as if he didn't want to wake them
+    lighting: lantern light
+    text:
+      - {type: speech, speaker: duke_merrow, text: "These are the ones I told you of. Strong. Healthy.", at: [0.324, 0.403], to: [0.332, 0.188]}
+      - {type: speech, speaker: duke_merrow, text: "Nobody will come asking after any of them, I promise you that. My steward's very careful.", at: [0.51, 0.764], to: [0.332, 0.188]}
+  - id: p35
+    frame: inset
+    location: tithe_barn
+    characters: [hooded_buyer]
+    pose: {hooded_buyer: 'only his left hand in frame, gripping his cloak shut at the chest'}
+    shot: insert close-up of his hand on the cloak
+    action: a big hand grips a charcoal-grey cloak shut, a heavy plain gold ring on the third finger
+    lighting: lantern light glinting on gold
+    text:
+      - {type: narration, text: "The hooded man said something I didn't catch. He had a heavy gold ring on the hand that held his cloak shut."}
+  - id: p36
+    frame: inset
+    overlap: 0.15
+    location: tithe_barn
+    characters: [hooded_buyer]
+    pose: {hooded_buyer: 'only his boots in frame, standing in the straw'}
+    shot: insert close-up at floor level; only his boots in frame
+    action: tall black riding boots standing in the straw, caked to the ankle in dark brick-red mud like old blood
+    lighting: lantern light low on the straw
+    text:
+      - {type: narration, text: "When he stopped at the pen across from mine, the lantern caught his boots,", at: [1.105, 0.233]}
+      - {type: narration, text: "and they were caked to the ankle in mud. Not the brown mud of the Eastmarch. Red.", at: [1.087, 0.518]}
+      - {type: narration, text: "A dark brick red, like old blood, the kind you only get in one place I knew of, where the hills are full of iron.", at: [1.068, 0.833]}
+  - id: p37
+    frame: half
+    location: barn_pen
+    characters: [wren]
+    props: [pens]
+    pose: {wren: 'her head down, watching through her ragged fringe, very still'}
+    shot: close-up of her face behind the bars, eyes glinting up through her hair
+    action: behind the bars the girl keeps her head down and watches through her ragged fringe
+    lighting: edge of the lantern light
+  - id: p38
+    frame: wide
+    location: tithe_barn
+    characters: [master_fane, duke_merrow, wren]
+    props: [pens, fane_lantern, merrow_ledger]
+    pose: {master_fane: holding the lantern up to the bars and reading from the open ledger, duke_merrow: 'stopping in front of the pen, looking in', wren: sitting inside behind the bars with her head down}
+    blocking: the steward and the duke stand in the aisle on the right outside the pen; the girl sits inside behind the bars on the left
+    shot: medium-wide side shot along the pen front
+    action: the steward brings the lantern to her pen and reads from his ledger; the duke stops in front of it and looks in
+    lighting: lantern light through the bars in stripes
+    text:
+      - {type: narration, text: "Fane brought the lantern to my pen and held it up against the bars, to show him my face.", at: [0.703, 0.753]}
+      - {type: narration, text: "The Duke stopped in front of it.", at: [0.685, 1.022]}
+      - {type: speech, speaker: master_fane, text: "This one came tonight. Wendle. A girl. Twelve, perhaps.", at: [0.709, -0.164], to: [0.701, 0.164]}
+    focus: [0.5, 0]
+  - id: p39
+    frame: full
+    location: tithe_barn
+    characters: [duke_merrow]
+    props: [pens]
+    pose: {duke_merrow: 'bending a little to look through the bars, his kind lined face going sorry'}
+    shot: close-up of his face through the bars, from inside the pen
+    action: seen from inside the pen through the bars, the duke's kind, lined face goes sorry
+    lighting: warm lantern light on his face
+    text:
+      - {type: narration, text: "The Duke looked at me through the bars, at the soot and the swollen eye"}
+      - {type: narration, text: "and the blood dried on my chin, and the hacked-off hair, and his kind, lined face went sorry.", at: [0.334, 0.588]}
+      - {type: speech, speaker: duke_merrow, text: "Oh, poor thing. They're rough, those men. I've told them."}
+  - id: p40
+    frame: half
+    location: tithe_barn
+    characters: [duke_merrow, hooded_buyer]
+    pose: {duke_merrow: 'turning his head to the hooded man, mild and businesslike', hooded_buyer: 'standing beside him, hood up'}
+    blocking: the duke on the left turning to the hooded man on the right
+    shot: medium two-shot
+    action: the duke turns to the hooded man and names a price, mild as milk
+    lighting: lantern light
+    text:
+      - {type: speech, speaker: duke_merrow, text: "She's older than the others, but the face will mend. Ten gold. For this one, ten.", at: [-0.107, 0.661], to: [0.102, 0.333]}
+      - {type: narration, text: "He said it out loud. I'd wanted him to. I'd come all this way to hear it."}
+  - id: p41
+    frame: full
+    location: barn_pen
+    characters: [wren]
+    props: [pens]
+    pose: {wren: 'lifting her head and looking straight out through the bars, battered and absolutely steady'}
+    shot: close-up of her face through the bars
+    action: the girl lifts her head and looks straight out through the bars, her battered sooty face absolutely steady
+    lighting: lantern light in stripes across her face
+  - id: p42
+    location: tithe_barn
+    characters: [duke_merrow]
+    props: [pens]
+    pose: {duke_merrow: 'only his soft hand in frame, resting on one wooden bar of the pen'}
+    shot: insert close-up of his hand on the bar
+    action: the duke's soft old hand rests on one wooden bar of the pen
+    lighting: lantern light
+    text:
+      - {type: narration, text: "I watched him not know me. Then I watched it come,"}
+      - {type: narration, text: "the way a man walking in the dark puts his foot on a step that isn't there."}
+      - {type: narration, text: "His face didn't move. Something behind it did. He looked at me,", at: [0.684, 0.627]}
+      - {type: narration, text: "and at his own hand on the bar, the one he touched their heads with,", at: [0.648, 0.721]}
+      - {type: narration, text: "and for one breath, under his own lantern, the Duke of Merrow saw what he was.", at: [0.709, 0.83]}
+  - id: p43
+    frame: wide
+    location: barn_pen
+    characters: [duke_merrow, wren]
+    props: [pens]
+    facing: {wren: back}
+    pose: {duke_merrow: 'standing in the aisle just beyond the bars, lantern light on his face, his expression gone very still', wren: 'seen from behind, sitting up straight in the straw, facing him through the bars'}
+    blocking: the back of the girl's cropped head and her left shoulder fill the near foreground on the left, inside the pen; the duke stands in the aisle beyond the bars on the right
+    shot: over-the-shoulder shot from inside the pen, behind the girl, looking out through the bars at the duke
+    action: the duke stands in the aisle and looks through the bars at the girl; she sits upright and looks straight back at him
+    lighting: lantern light in stripes
+    text:
+      - {type: speech, speaker: duke_merrow, text: "Lady Wren.", at: [0.84, 0.254], to: [0.636, 0.086]}
+      - {type: speech, speaker: wren, text: "You said I should come and see them, Your Grace. So I came.", at: [0.653, 0.982], to: [0.341, 0.19]}
+  - id: p44
+    frame: inset
+    gap: pause
+    location: tithe_barn
+    characters: [master_fane, wren]
+    props: [fane_lantern]
+    pose: {master_fane: 'only his hand in frame, holding the lantern by its ring pressed against the outside of the bars', wren: 'only her small sooty hand in frame, resting still round one wooden bar from the inside, beside the lantern'}
+    shot: insert close-up of the lantern against the bars, low and level, composed like 10/p70 (the hand round the candlestick)
+    action: the tin lantern is pressed against the outside of the wooden bars; a small sooty hand rests round the bar beside it from inside the pen, not touching the lantern; inside the horn panes the candle flame lies over flat, as if pressed down, and goes out
+    lighting: the last of the lantern light
+    text:
+      - {type: narration, text: "I put the lantern out.", at: [0.252, 0.992]}
+
+  # ---- The dark ----
+  - id: p45
+    frame: tall
+    location: tithe_barn
+    characters: []
+    shot: near-black frame
+    action: almost total darkness in the barn, the faintest suggestion of wooden bars and a figure moving
+    lighting: almost total darkness
+    style_ref: panels/07-p68.png
+    text:
+      - {type: narration, text: "I'm not going to tell you all of it. It was dark, and it was quick, and none of it would have looked like much."}
+  - id: p46
+    location: tithe_barn
+    characters: [master_fane, hooded_buyer, buyers_man, duke_merrow]
+    pose: {master_fane: 'standing blind in the aisle, both hands groping out in front of him', hooded_buyer: 'turning blindly, one hand out, feeling for the door', buyers_man: 'crouched, a knife half drawn, staring blind into the dark', duke_merrow: 'standing quite still in the middle of the aisle, his hands folded'}
+    blocking: the four men stand scattered down the aisle between the pens; the camera is low inside a pen on the left, looking out through the bars
+    shot: wide shot from inside a pen, through the bars, down the aisle
+    action: the barn as seen by eyes that can see in the dark, all in faint colourless silver-grey; four men stand in the aisle like blind men, hands out in front of them, none of them looking at the camera
+    lighting: no lamp; a faint cold colourless silver-grey from one crack in a shutter high up, everything legible but drained of colour
+    style_ref: panels/07-p68.png
+    text:
+      - {type: narration, text: "It wasn't dark to me. It hadn't been, not properly, since the first heart;", at: [0.561, -0.987]}
+      - {type: narration, text: "I'd hunted drakes by night for seven years on what was left of the moon.", at: [0.643, -0.733]}
+      - {type: narration, text: "In the barn there was the crack in the shutter and nothing else, and it was enough.", at: [0.6, -0.447]}
+      - {type: narration, text: "I could see the bars, and the straw, and four men standing in it with their hands out in front of them,", at: [0.297, -0.095]}
+      - {type: narration, text: "like blind men, which was what they were now.", at: [0.738, 0.84]}
+  - id: p47
+    frame: inset
+    location: tithe_barn
+    characters: []
+    props: [pens]
+    shot: insert close-up of a pen door's iron hasp from outside
+    action: a barred pen door bursts outward; the wooden peg in its iron hasp snaps in two, splinters flying
+    lighting: faint colourless silver-grey, near darkness
+    text:
+      - {type: narration, text: "But the wood was old, and so was the peg.", at: [0.382, 0.693]}
+  - id: p48
+    frame: wide
+    location: tithe_barn
+    characters: [master_fane, hooded_buyer]
+    pose: {master_fane: 'crumpling to the straw without a sound, a dark silhouette', hooded_buyer: 'stumbling with his hands out in the dark, about to hit the stone wall head first'}
+    shot: wide shot in near darkness, two silhouettes
+    action: in the near dark one thin silhouette crumples into the straw without a sound; another, hooded, blunders with his hands out into the stone wall
+    lighting: near darkness, faint grey night through the open door
+    text:
+      - {type: narration, text: "Fane went down without a sound, which is the way men go down when they're hit by something they didn't know was there."}
+      - {type: narration, text: "The hooded man was trying to find the door, and he found the wall instead, with his head, I helped a little.", at: [0.645, 1.067]}
+  - id: p49
+    frame: inset
+    location: tithe_barn
+    characters: [buyers_man]
+    pose: {buyers_man: 'only his hand and the blade in frame, drawing a long knife from his belt'}
+    shot: insert close-up in the dark; a faint grey glint on steel
+    action: a long knife slides out of its sheath in the dark, a thin grey glint along the blade
+    lighting: near darkness, a glint
+    text:
+      - {type: narration, text: "That left the Duke, who hadn't moved at all, and the buyer's man. The buyer's man drew a knife. I heard it come out.", at: [0.012, 1.075]}
+  - id: p50
+    frame: tall
+    location: tithe_barn
+    characters: [buyers_man, wren]
+    pose: {buyers_man: 'lunging with the knife, his weight going over', wren: 'small, inside his reach, turning his knife arm back in on him'}
+    shot: tall shot of two silhouettes in the dark
+    action: two dark shapes in the faint grey, a broad man lunging, a small figure inside his reach turning his arm, his weight coming down on his own blade
+    lighting: near darkness, faint grey from the doors
+    text:
+      - {type: narration, text: "What I did then, I didn't decide. I'd done it a thousand times,"}
+      - {type: narration, text: "on a hundred fields, so many times that my hands knew it better than I did."}
+      - {type: narration, text: "There was the arm, and the turn, and the weight of him coming down on his own blade."}
+      - {type: narration, text: "Then there was no sound but the children, waking, and starting to cry."}
+  - id: p51
+    frame: inset
+    location: tithe_barn
+    characters: [wren]
+    props: [clerk_table, candle_stub]
+    pose: {wren: 'only her hands in frame, striking a tinderbox over a candle stub'}
+    shot: insert close-up of the clerk's table
+    action: small hands strike a tinderbox over a stub of candle on the clerk's table; the first small flame catches
+    lighting: one small new flame in darkness
+  - id: p52
+    frame: wide
+    location: tithe_barn
+    characters: []
+    props: [pens]
+    extras: a broad young man in a brown leather jerkin lying on his back in the straw between the pens, motionless, his eyes open, a knife handle at his chest
+    shot: medium-wide shot from a little above, candlelight
+    action: a broad young man lies on his back in the straw of the aisle between the pens, quite still, his eyes open; nobody else in the picture
+    lighting: small candlelight, long shadows
+    # was panels/07-p68.png (a smooth, people-free nursery): it came back too anime (2026-11-12); 11-p50 is the same man in the same barn
+    style_ref: panels/11-p50.png
+    text:
+      - {type: narration, text: "He was younger than I'd thought. His eyes were open."}
+  - id: p53
+    frame: full
+    location: tithe_barn
+    characters: [wren, barn_children]
+    props: [pens, candle_stub]
+    pose: {wren: 'standing in the aisle holding the candle, looking down at the floor in front of her, motionless'}
+    extras: small frightened faces pressed to the bars of the pens on both sides, watching her
+    shot: medium shot, the girl in the aisle, the pens behind her
+    action: the battered girl stands in the aisle with the candle, looking down; on both sides small frightened faces at the bars watch her
+    lighting: candlelight
+    text:
+      - {type: narration, text: "I'd killed a great many men. I'd never killed one with these hands."}
+      - {type: narration, text: "I stood and looked at him for a while, and the children looked at me, and nobody said anything.", at: [0.667, 0.945]}
+  - id: p54
+    frame: half
+    location: tithe_barn
+    characters: [duke_merrow]
+    pose: {duke_merrow: 'standing in the middle of the aisle with his hands still folded, motionless'}
+    shot: medium shot
+    action: the duke stands where he was in the middle of the barn, his hands still folded, motionless
+    lighting: candlelight from one side
+  - id: p56
+    frame: full
+    location: tithe_barn
+    characters: [rook, duke_merrow]
+    pose: {rook: 'walking out of the pen on her own past the old man, small and straight, not looking at him', duke_merrow: 'standing with his hands folded, turning his head to watch her go by'}
+    blocking: low shot; the tiny child walks past from right to left in the near foreground; the duke stands behind her in the aisle, looking down at her
+    shot: low shot at the child's height
+    action: a tiny child in a sacking shift walks out of the pen on her own past the duke and doesn't look at him at all; he turns his head and looks at her
+    lighting: candlelight
+    text:
+      - {type: narration, text: "She'd stayed inside. She came out now. She didn't need to be carried. She walked out past him on her own,"}
+  - id: p57
+    frame: half
+    location: tithe_barn
+    characters: [duke_merrow]
+    pose: {duke_merrow: 'looking down at something passing, his face slack and grey'}
+    shot: close-up of his face
+    action: the duke looks down at the child's pale eyes, and his face goes slack and grey
+    lighting: candlelight
+    text:
+      - {type: narration, text: "He looked at her. At her eyes. I watched him see them."}
+      - {type: narration, text: "For a moment he didn't say anything."}
+  - id: p58
+    frame: full
+    location: tithe_barn
+    characters: [duke_merrow]
+    pose: {duke_merrow: 'stepping toward the camera with one open hand held out, his kind lined face gentle and reasonable, coaxing'}
+    shot: medium close-up from the girl's eye level, looking up at him
+    action: the duke steps toward the camera with his hand held out, his kind face gentle and coaxing, as if talking to a frightened child
+    lighting: candlelight from below
+    text:
+      - {type: narration, text: "Then he found his voice."}
+      - {type: speech, speaker: duke_merrow, text: "Lady Wren. Let us be sensible. Think of your sister. Think of your father's roof."}
+      - {type: speech, speaker: duke_merrow, text: "Nobody need ever—"}
+  - id: p59
+    frame: tall
+    location: tithe_barn
+    characters: [wren, duke_merrow]
+    pose: {wren: 'one bare foot driven hard into his stomach in a straight front kick, her body square behind it', duke_merrow: 'folding over the kick, staggering backwards, his arms flung out'}
+    blocking: the small girl on the left kicking; the big duke on the right doubling over and reeling backwards toward the open pen door behind him
+    shot: medium side shot, low
+    action: the small barefoot girl drives a straight kick into the big duke's stomach; he folds over it and reels backwards toward the open door of the pen behind him
+    lighting: candlelight
+    text:
+      - {type: narration, text: "He was a big man, soft and heavy, twice my size. I let him take one more step."}
+  - id: p60
+    frame: wide
+    location: tithe_barn
+    characters: [wren, hooded_buyer, duke_merrow]
+    pose: {wren: 'bent low, shoving with both hands, rolling the limp heavy man in through the open pen door like a sack', hooded_buyer: 'limp and senseless, being rolled over the threshold of the pen', duke_merrow: 'sitting in the straw at the back of the pen, clutching his stomach'}
+    extras: the thin steward in black already lying senseless in the straw inside the pen
+    blocking: the open pen door in the middle; the girl outside it on the left rolling the hooded man in; inside the pen the duke sits winded at the back on the right
+    shot: medium-wide shot along the aisle
+    action: the girl rolls the limp hooded man in through the open pen door like a sack of grain; inside, the thin steward already lies in the straw, and the duke sits at the back, winded, clutching his stomach
+    lighting: candlelight
+    text:
+      - {type: narration, text: "I rolled them in after him like sacks of grain, both of them still breathing.", at: [0.639, 1.256]}
+  - id: p61
+    frame: inset
+    overlap: 0.15
+    location: tithe_barn
+    characters: [wren]
+    props: [pens]
+    pose: {wren: 'only her hand in frame, pushing a whole wooden peg down into the iron hasp of a shut pen door'}
+    shot: insert close-up of the hasp; only a girl's hand in frame
+    action: a small sooty hand drops a whole wooden peg down into the iron hasp of a shut pen door; the snapped halves of the old peg lie in the straw below
+    lighting: candlelight
+  - id: p62
+    frame: half
+    gap: pause
+    location: barn_pen
+    characters: [duke_merrow]
+    pose: {duke_merrow: 'on his knees in the straw, both hands holding the bars of the pen, his face pressed close to them, silent'}
+    shot: close shot through the bars
+    action: the duke kneels in the straw behind the bars of his own pen and holds them with both hands, silent
+    lighting: candlelight
+
+  # ---- The ledger ----
+  - id: p63
+    frame: full
+    location: tithe_barn
+    characters: [wren, rook]
+    props: [merrow_ledger, clerk_table, candle_stub]
+    pose: {wren: 'standing at the clerk''s table, holding the open ledger up to the candle, turning a page fast', rook: 'standing at her elbow beside the table, watching her read'}
+    blocking: the table stands across the far end of the barn under the nailed window; the girl sits at it facing the camera, the candle on the table; the tiny child stands at her left elbow
+    shot: medium shot of the table at the end of the barn
+    action: the girl stands at the plain table holding the ledger up to the candle and flicks through it fast, like a soldier reading a dispatch; the tiny child stands at her elbow watching; behind them in the dark, children crying in the pens
+    lighting: darkness, warm candlelight on the page and up into their faces
+    text:
+      - {type: narration, text: "The children were awake now, all of them, and crying, and the house was just across the yard."}
+      - {type: narration, text: "I held it to the candle and went through it the way I used to read a dispatch in the saddle:"}
+      - {type: narration, text: "the shape of it first, then the lines that mattered."}
+      - {type: narration, text: "She came and stood at my elbow and watched me, the way she'd watch me sharpen a spear, years from now, in another life."}
+  - id: p64
+    frame: full
+    location: tithe_barn
+    characters: []
+    props: [merrow_ledger]
+    shot: close-up from above of the open ledger pages
+    action: the open ledger in the candlelight, neat columns ruled in thin red lines and filled with tiny neat brown handwriting, small blots of white wax pressed with an eight-spoked wheel at the ends of some lines
+    lighting: warm candlelight on the page, darkness around it
+    style_ref: panels/06-p85.png
+    text:
+      - {type: narration, text: "It was very well kept. That was the worst of it. Columns, ruled in red."}
+      - {type: narration, text: "A number for each child, and a name where there was one, and mostly there wasn't. Where from. What money changed hands."}
+      - {type: narration, text: "And a last column, headed *Disposed*, in a neat clerk's hand. *Shown, Solmere*: the ones in grey, who sang."}
+      - {type: narration, text: "*Ironhills, labour, 3 silver*: boys, mostly. *His Grace attending. Private sale*, once a year, in gold."}
+  - id: p65
+    frame: inset
+    location: tithe_barn
+    characters: []
+    props: [merrow_ledger]
+    shot: extreme close-up of one small round blot of white wax at the end of a line, pressed with an eight-spoked wheel
+    action: a small round blot of white sealing wax at the end of a ruled line, pressed with a wheel of eight spokes
+    lighting: warm candlelight
+    style_ref: panels/06-p85.png
+    text:
+      - {type: narration, text: "And a fourth kind, against which there was no price at all,", at: [-0.033, 0.089]}
+      - {type: narration, text: "only a small round seal pressed into a blot of white wax at the end of the line. A wheel with eight spokes. *To Wendle.*", at: [-0.047, 0.841]}
+      - {type: narration, text: "Every child against that seal had the same word in the column for remarks.", at: [0.318, 1.125]}
+      - {type: narration, text: "*Pale.*", at: [0.021, 1.312]}
+  - id: p66
+    frame: wide
+    location: cathedral_steps
+    characters: [wren]
+    shot: memory panel (08-p79)
+    action: memory of the woman lifting the pale boy into the cart
+    lighting: faded memory tones
+    text:
+      - {type: narration, text: "I knew one line to look for. In the summer I was twelve, there'd been a boy, about four, pale,", at: [0.331, 0.098]}
+      - {type: narration, text: "*shown at the cathedral, Solmere*, and two weeks after, *to Wendle*, and the seal.", at: [0.679, 1.004]}
+    focus: [0, 0.3]
+  - id: p67
+    frame: half
+    location: tithe_barn
+    characters: [wren]
+    props: [merrow_ledger, candle_stub]
+    pose: {wren: 'turning a page fast, her eyes caught on one line, very still for an instant'}
+    shot: medium close-up across the candle
+    action: turning the pages fast, the girl's eyes catch on one line and stop for an instant, lit from below by the candle
+    lighting: warm candlelight from below, darkness behind
+    text:
+      - {type: narration, text: "Further back, four children against the seal, and beside them, in the same neat hand: *sent on for the black trials, per W.*", wrap: 0.95, at: [0.383, 0.99]}
+      - {type: narration, text: "I didn't know what the black trials were. I didn't stop to wonder. I didn't forget it.", at: [0.195, 1.308]}
+  - id: p68
+    frame: full
+    location: tithe_barn
+    characters: [wren]
+    props: [merrow_ledger]
+    pose: {wren: 'only her hand in frame, one fingertip resting under a single line of writing'}
+    shot: extreme close-up of one line of the ledger page; only a girl's fingertip in frame
+    action: a sooty fingertip rests under one line of tiny neat handwriting on the ruled page; at the end of the line the seal column is empty
+    lighting: warm candlelight on the page
+    text:
+      - {type: narration, text: "Then I turned forward, to last autumn, and I found her."}
+      - {type: narration, text: "*Girl. About 3. Pale. Lantern Hill. Given by the headwoman for her safety. 4 silver received, for her keep.*"}
+  - id: p69
+    frame: inset
+    location: lantern_hill
+    characters: [wren, headwoman]
+    shot: memory panel (07-p38)
+    action: memory of the Lantern Hill headwoman standing guarded in her doorway
+    lighting: faded memory tones
+    text:
+      - {type: narration, text: "Lantern Hill. Four years ago a tinker had come back to Quill's counter with it: the headwoman's face had closed like a door, because she'd thought he was the Church.", at: [-0.07, 0.568]}
+      - {type: narration, text: "Then the kind man had come up the ridge road in grey,", at: [-0.115, 0.887]}
+      - {type: narration, text: "and a village that counted its hens had paid him four silver to hide her better.", at: [-0.117, 1.11]}
+  - id: p70
+    frame: inset
+    overlap: 0.15
+    location: tithe_barn
+    characters: []
+    props: [merrow_ledger]
+    shot: extreme close-up of the empty end of one line on the ledger page, the seal column blank
+    action: the end of one ruled line on the ledger page, where the seal column is empty, with a white wax seal on the line above it
+    lighting: warm candlelight on the page
+    style_ref: panels/06-p85.png
+    text:
+      - {type: narration, text: "The seal column, on her line, was empty.", at: [0.327, 0.997]}
+  - id: p71
+    frame: full
+    gap: pause
+    location: tithe_barn
+    characters: [wren, rook]
+    props: [clerk_table, candle_stub]
+    pose: {wren: 'standing at the table, turned to look at the child beside her', rook: 'standing at her elbow in her sacking shift, looking back at her, solemn'}
+    blocking: the girl sits at the table on the right, turned toward the tiny child standing at her elbow on the left
+    shot: medium close two-shot over the candle
+    action: by the candle the girl turns and looks at the tiny child standing at her elbow; the child looks back, solemn
+    lighting: warm candlelight between them
+    text:
+      - {type: narration, text: "I looked at her, standing at my elbow in the candlelight. Four silver, for her keep."}
+  - id: p73
+    frame: tall
+    location: tithe_barn
+    characters: [wren, barn_children, duke_merrow]
+    props: [pens, candle_stub]
+    pose: {wren: 'walking down the aisle with the candle, lifting the peg of each pen as she passes', duke_merrow: 'standing behind the bars of the one shut pen, in the dark'}
+    extras: pen doors swinging open down both sides, children creeping out into the aisle
+    blocking: the girl walks away from the camera down the aisle, pen doors standing open behind her on both sides; in the near left foreground the third pen alone stays shut, the old man inside it
+    shot: tall shot down the aisle
+    action: the girl goes down the barn with the candle lifting every peg; the pen doors swing open and children creep out; only one pen stays shut, with the duke inside it
+    lighting: candlelight moving down the barn
+
+  # ---- The convoy ----
+  - id: p74
+    frame: full
+    scene_break: true
+    location: refuge_yard
+    characters: [wren]
+    props: [closed_cart, buyers_carriage]
+    pose: {wren: holding the carriage door open with one hand and waving the little ones in with the other}
+    extras: older children wrapped in warm blankets, two to a blanket, helping the younger ones up into the back of the closed cart under its lantern
+    blocking: the closed cart stands on the cart track outside the barn doors on the left; the black carriage stands behind it on the right with its horses in the traces and nobody on the box
+    shot: wide shot of the dark yard by the barn
+    action: the escape; in the dark yard by the barn the girl holds the black carriage's door open for the little ones while the older children, wrapped in blankets, help each other up into the back of the closed cart
+    lighting: night, starlight and moonlight, one lantern on the cart
+    text:
+      - {type: narration, text: "Thirty-four of them. I counted twice.", at: [0.268, 0.802]}
+  - id: p75
+    frame: wide
+    location: refuge_yard
+    characters: [nib, wren]
+    props: [buyers_carriage]
+    pose: {nib: 'sitting up on the high driver''s box of the black carriage holding the reins, looking down', wren: 'standing below by the front wheel, looking up at him'}
+    blocking: the boy up on the box of the carriage on the left holding the reins; the girl on the ground by the wheel on the right
+    shot: medium-wide low shot
+    action: the boy has climbed up onto the box of the black carriage and taken the reins as if born holding them; the girl looks up at him
+    lighting: night, moonlight
+    text:
+      - {type: narration, text: "Nib climbed up on the box of the carriage without being told and took up the reins as if he'd been born holding them.", at: [0.327, 0.886]}
+      - {type: speech, speaker: wren, text: "Can you drive?", to: [0.626, 0.515]}
+  - id: p76
+    frame: half
+    location: refuge_yard
+    characters: [nib]
+    pose: {nib: 'up on the box with the reins gathered, looking down at her, deadly serious'}
+    shot: low-angle medium close-up
+    action: the boy on the box answers, deadly serious
+    lighting: moonlight
+    text:
+      - {type: speech, speaker: nib, text: "I can count."}
+      - {type: narration, text: "...which wasn't an answer, and was."}
+      - {type: speech, speaker: nib, text: "Where?"}
+      - {type: speech, speaker: offpanel, text: "Wendle. Follow me, and don't stop."}
+  - id: p77
+    frame: full
+    location: refuge_yard
+    characters: [rook]
+    props: [closed_cart]
+    pose: {rook: 'sitting alone in the middle of the cart''s driver''s box, a big grey blanket round her shoulders dragging on the boards, waiting'}
+    shot: medium shot of the front of the cart
+    action: alone in the middle of the closed cart's driver's box, where the driver goes, the tiny child sits wrapped in a blanket that drags on the boards, waiting
+    lighting: night, moonlight
+    text:
+      - {type: narration, text: "She was sitting on the box of the cart when I came round to it, in the middle,"}
+      - {type: narration, text: "where the driver goes, with a blanket round her shoulders that dragged on the boards. Nobody had put her there."}
+  - id: p78
+    frame: full
+    location: east_road
+    characters: []
+    props: [closed_cart, buyers_carriage]
+    shot: wide shot from behind as they go
+    action: the closed cart and the black carriage roll away along the dark road, the bare ridges black against the night sky behind them
+    lighting: night, moonlight
+    style_ref: panels/08-p90.png
+    text:
+      - {type: narration, text: "I got up beside her and took the reins, and she leaned into my side, into the warm,"}
+      - {type: narration, text: "and we went out of the back gate and west down the east road, with the ridges black behind us."}
+  - id: p79
+    location: east_road
+    characters: [wren, rook]
+    props: [closed_cart]
+    pose: {wren: 'sitting on the cart''s box holding the reins, looking ahead down the road', rook: asleep against her side under the blanket}
+    shot: medium-wide side shot of the cart's box
+    action: on the box of the cart in the dark the girl drives, looking ahead down the road; the tiny child sleeps against her side under the blanket
+    lighting: night, moonlight
+    text:
+      - {type: narration, text: "It's six hours from Sallow Cross to Wendle with a loaded cart. I didn't hurry the horses.", at: [0.652, 0.047]}
+      - {type: narration, text: "I let my body mend a little, on the box in the dark,", at: [0.784, 0.153], wrap: 0.388}
+      - {type: narration, text: "enough to open the eye, not so much that anyone at home would wonder.", at: [0.804, 0.281], wrap: 0.281}
+      - {type: narration, text: "I didn't feel any of it. She was asleep against me, and I was counting the miles.", at: [0.712, 0.408]}
+    frame: tall
+    focus: [0.3, 0.5]
+
+  # ---- Rusk ----
+  - id: p80
+    scene_break: true
+    location: east_road
+    characters: [rusk, rusk_horse]
+    props: [hooded_lantern]
+    pose: {rusk: 'riding hard toward the camera on the old grey horse, a hooded lantern held up in his fist'}
+    shot: wide shot down the long straight road past the thorn wood
+    action: far down the long straight road past the thorn wood a single hooded lantern comes fast on an old grey horse
+    lighting: deep night an hour before dawn, one lantern
+    text:
+      - {type: narration, text: "He found us an hour before dawn, on the long straight past the thorn woods.", at: [0.345, 0.129]}
+      - {type: narration, text: "I saw the lantern first, coming fast, a hooded lantern on a grey horse,", at: [0.642, 0.22]}
+      - {type: narration, text: "the way it had come up behind me in the dark the first night I went after a drake alone.", at: [0.323, 0.906]}
+    frame: tall
+  - id: p81
+    skip_refs: [details, 'prop:buyers_carriage']
+    frame: full
+    location: east_road
+    characters: [wren, rook, nib]
+    props: [closed_cart, buyers_carriage]
+    pose: {wren: 'sitting on the cart''s box with the reins, in a torn dress, blood dried on her chin, her hair hacked off at the neck', rook: asleep against her side under the blanket, nib: small on the box of the black carriage behind}
+    shot: medium-wide shot from the rider's height into the lantern light
+    blocking: the closed cart comes head-on toward the camera with its horses in front; the girl and the tiny child sit side by side on the open driver's box at the front of the cart; the black carriage follows on the road behind the cart, the boy small on its box
+    action: in the lantern light, the closed cart comes down the road with its wooden body shut, a black carriage behind it with a boy on the box, and at the reins a battered girl in a torn dress with her hair hacked off and a tiny child asleep against her; nobody else is visible, the children are all shut inside the cart
+    lighting: lantern light from the front
+  - id: p82
+    frame: full
+    location: east_road
+    characters: [rusk]
+    pose: {rusk: 'sitting his horse, looking at her for a long time, his face unreadable'}
+    shot: close-up of his face over the lantern
+    action: the old knight looks at her for a long time, at her face and then at her hands
+    lighting: lantern light from below
+    text:
+      - {type: narration, text: "Master Rusk looked at me for a long time. At my face, and then at my hands, the way he always did.", at: [0.328, 0.996]}
+  - id: p83
+    frame: inset
+    gap: pause
+    location: east_road
+    characters: [rusk]
+    pose: {rusk: 'still looking at her, not lifting his eyes'}
+    shot: close-up of his eyes
+    action: the old knight's eyes stay on her; he doesn't look up
+    lighting: lantern light
+    text:
+      - {type: narration, text: "He didn't look at the sky."}
+      - {type: speech, speaker: rusk, text: "My lady."}
+  - id: p84
+    frame: half
+    location: east_road
+    characters: [rusk, wren]
+    pose: {rusk: 'only his big right hand in frame, held out open', wren: 'only her small hand in frame, laying the reins in his palm'}
+    shot: insert close-up of two hands between them on the box
+    action: a big weathered hand held out open; a small sooty hand lays the reins in it
+    lighting: lantern light
+  - id: p85
+    frame: bleed
+    location: east_road
+    characters: [rusk, wren, rook]
+    props: [closed_cart]
+    pose: {rusk: 'driving, looking straight ahead', wren: 'sitting between him and the child, looking ahead', rook: asleep against her side under the blanket}
+    blocking: on the cart's box, the old knight on the left driving, the girl in the middle, the tiny child asleep on the right
+    shot: medium-wide shot of the box from the front
+    action: the three sit on the cart's box in the dark, the old knight driving, the girl between him and the sleeping child, nobody speaking
+    lighting: deep night, the hooded lantern hung on the box
+    text:
+      - {type: narration, text: "We went a mile like that."}
+      - {type: speech, speaker: rusk, text: "Your nurse came home at dark without you, crying. Your father sent me to find you.", at: [0.299, 0.966], to: [0.33, 0.141]}
+      - {type: speech, speaker: rusk, text: "Your cloak's behind the counter of a pawnshop in Wendle, with your shoes. I found them at nine o'clock.", at: [0.719, 1.356], to: [0.388, 0.218]}
+  - id: p86
+    frame: full
+    location: east_road
+    characters: [rusk, wren]
+    pose: {rusk: 'driving, the reins in his good hand, looking straight ahead, not at her', wren: 'beside him on the box, turning her head to look up at him'}
+    blocking: on the cart's box the old knight on the left driving; the girl on the right turning to look up at him
+    shot: medium two-shot of the two on the box from the side
+    action: the old knight drives without looking at her; the girl beside him turns and looks up at him
+    lighting: deep night, the hooded lantern hung on the box
+    text:
+      - {type: speech, speaker: rusk, text: "Quill told me the rest. He'd been waiting for me since dark, he said.", at: [0.332, 0.448], to: [0.301, 0.22]}
+      - {type: speech, speaker: rusk, text: "He'd promised you, and he told me anyway, every word.", at: [0.329, 0.611], to: [0.301, 0.22]}
+      - {type: speech, speaker: rusk, text: "He thinks you're a little lady who's going to get her throat cut, and he wanted somebody at your back.", at: [0.326, 0.847], to: [0.301, 0.22]}
+      - {type: speech, speaker: offpanel, text: "He said if I went in before the Duke came, you'd have done it all for nothing.", at: [0.705, 1.097], to: [0.45, 0.592]}
+      - {type: speech, speaker: offpanel, text: "So I sat on the road at the end of the thorn woods and held the horses.", at: [0.288, 1.289], to: [0.332, 1.3]}
+      - {type: speech, speaker: offpanel, text: "If you hadn't come by dawn, I was going in.", at: [0.708, 1.448], to: [0.658, 1.3]}
+      - {type: narration, text: "So he'd held the horses after all."}
+  - id: p87
+    frame: full
+    location: east_road
+    characters: [rusk]
+    pose: {rusk: 'driving, looking straight ahead, jaw set'}
+    shot: close-up of his face in profile
+    action: the old knight drives, staring ahead, his jaw set
+    lighting: lantern light
+    text:
+      - {type: speech, speaker: rusk, text: "Two men in an alley. *Two.* You've killed drakes since you were eight. I thought about that the whole night.", at: [0.338, 0.747], to: [0.455, 0.441]}
+      - {type: speech, speaker: rusk, text: "Nobody takes you, my lady. Not unless you let them.", at: [0.715, 0.96], to: [0.455, 0.441]}
+      - {type: speech, speaker: offpanel, text: "No.", at: [0.75, 1.177]}
+      - {type: speech, speaker: rusk, text: "You could have told me. I'd have gone to the reeve.", to: [0.49, 0.536], at: [0.393, 1.111]}
+  - id: p88
+    frame: half
+    location: east_road
+    characters: [wren]
+    pose: {wren: 'looking ahead down the road, quiet'}
+    shot: close-up of her battered face in profile
+    action: the girl answers, looking ahead down the road
+    lighting: lantern light
+    text:
+      - {type: speech, speaker: wren, text: "And the reeve would have gone to the Duke.", at: [0.84, 0.906], to: [0.545, 0.498]}
+      - {type: narration, text: "He didn't answer that. There wasn't an answer, and he knew it."}
+  - id: p89
+    frame: full
+    location: east_road
+    characters: [wren]
+    pose: {wren: 'turning to look at him, steady, tired'}
+    shot: close-up of her face
+    action: the girl turns to him, steady and tired, the swollen eye half open now
+    lighting: lantern light
+    text:
+      - {type: speech, speaker: wren, text: "It had to be this way. Him, in the barn, with the buyer, and the price out loud.", at: [0.61, 0.647], to: [0.517, 0.475]}
+      - {type: speech, speaker: wren, text: "Anything else, and the barn's empty in a week, and there's another farm with a higher wall, and I never find it.", at: [0.264, 0.906], to: [0.503, 0.55]}
+      - {type: speech, speaker: wren, text: "It had to be him choosing. I'm sorry I didn't tell you. I'm not sorry I did it.", to: [0.581, 0.559], at: [0.721, 1.14]}
+      - {type: narration, text: "That was the truth, all of it. I didn't have a lie left in me that night."}
+  - id: p91
+    frame: half
+    location: east_road
+    characters: [wren]
+    pose: {wren: looking down at the child asleep against her}
+    shot: close-up of her face
+    action: the girl looks down at the child asleep against her and answers
+    lighting: grey dawn light
+    text:
+      - {type: speech, speaker: offpanel, text: "Is she here?", at: [1.049, 0.491]}
+      - {type: narration, text: "He'd guessed there was a she, four years ago on the Wendle road,", at: [-0.043, 0.983]}
+      - {type: narration, text: "and in four years I'd never told him anything more than that she was somebody I owed.", at: [-0.027, 1.271]}
+      - {type: speech, speaker: wren, text: "Yes.", at: [0.856, 0.815], to: [0.554, 0.492]}
+  - id: p92
+    frame: full
+    location: east_road
+    characters: [rusk]
+    pose: {rusk: 'looking away up the road, rubbing his face with his maimed left hand'}
+    shot: close-up of him
+    action: the old knight looks away up the road and rubs his face with his three-fingered hand
+    lighting: grey dawn light
+    text:
+      - {type: narration, text: "He looked down at the child asleep against me, at the cropped head and the cut through the eyebrow.", at: [0.372, 0.578]}
+      - {type: narration, text: "Then he looked away up the road, and rubbed his face with his three-fingered hand, and didn't say anything else.", at: [0.318, 0.713]}
+    gap: tight
+  - id: p93
+    gap: normal
+    location: east_road
+    characters: []
+    props: [closed_cart, buyers_carriage]
+    shot: very wide shot of the road at dawn
+    action: the small cart and the black carriage behind it go along the long straight road in the grey dawn, the grey horse trailing behind, tiny in the bare country
+    lighting: cold grey dawn
+    style_ref: panels/08-p25.png
+    text:
+      - {type: narration, text: "He didn't sing. He always sang, on the way home. He didn't sing.", at: [0.312, 0.012]}
+    frame: bleed
+    ratio: 1.5
+
+  # ---- Quill's back door ----
+  - id: p94
+    frame: full
+    scene_break: true
+    location: quill_yard
+    characters: [quill]
+    pose: {quill: 'standing in his open back door on the step, still dressed, the pen behind his ear'}
+    shot: medium-wide shot from the yard
+    action: the pawnbroker stands in his open back door, still dressed from the night before, the pen behind his ear
+    lighting: cold early-morning light
+    text:
+      - {type: narration, text: "Quill opened his back door at the first knock, as if he'd been sitting on the other side of it all night.", at: [0.345, 0.002]}
+  - id: p95
+    skip_refs: [details, 'prop:buyers_carriage']
+    frame: wide
+    location: quill_yard
+    characters: [quill, rusk, wren]
+    props: [closed_cart, buyers_carriage]
+    pose: {quill: 'on the step, looking at the cart', rusk: standing at the horses' heads, wren: standing in the yard in her torn dress}
+    extras: the cart in the yard packed with children in blankets, the black carriage behind it in the gateway
+    blocking: the pawnbroker on the step at the back door on the right; the girl in the yard in the middle; the old knight at the cart horses on the left; the cart and the carriage fill the yard behind them
+    shot: wide shot of the yard from beside the house
+    action: the pawnbroker looks at the cart full of children, and the black carriage behind it, and the old knight, and the girl
+    lighting: cold early-morning light
+    text:
+      - {type: narration, text: "He looked at Master Rusk, and at me.", at: [0.697, 0.876]}
+  - id: p96
+    frame: half
+    location: quill_yard
+    characters: [quill]
+    pose: {quill: 'staring past them all at the carriage box, his face going very still'}
+    shot: close-up of his face
+    action: the pawnbroker's eyes find the boy on the carriage box, and his face goes very still
+    lighting: cold morning light
+    text:
+      - {type: narration, text: "Then he saw who was on the box of the carriage, and he stopped looking at anything else.", at: [-0.03, 0.039]}
+  - id: p97
+    frame: wide
+    location: quill_yard
+    characters: [nib, quill]
+    pose: {nib: 'standing in front of the pawnbroker at the foot of the step, digging in his pocket', quill: 'on the step, looking down at him'}
+    blocking: the boy stands at the foot of the step on the left; the pawnbroker on the step on the right
+    shot: medium-wide shot
+    action: the boy has walked across the yard and stopped in front of the pawnbroker, digging in his pocket
+    lighting: cold morning light
+    focus: [0.5, 0]
+  - id: p98
+    frame: half
+    location: quill_yard
+    characters: [nib]
+    props: [brass_button]
+    pose: {nib: 'only his grubby hand in frame, held out open'}
+    shot: insert close-up of an open palm
+    action: a boy's grubby open palm holds one copper coin and two brass buttons
+    lighting: cold morning light
+    text:
+      - {type: narration, text: "There was a copper in it, and two brass buttons.", at: [0.809, 0.046]}
+      - {type: speech, speaker: offpanel, text: "Your change.", at: [-0.126, 0.408]}
+      - {type: narration, text: "Quill took it. He didn't count it.", at: [-0.111, 0.944]}
+  - id: p99
+    frame: wide
+    location: quill_yard
+    characters: [wren, quill]
+    props: [merrow_ledger]
+    pose: {wren: holding the ledger out to him, quill: taking the ledger in both hands without opening it}
+    blocking: the girl on the left holds out the grey ledger; the pawnbroker on the step on the right takes it
+    shot: medium two-shot
+    action: the girl gives the pawnbroker the grey ledger; he takes it in both hands and holds it without opening it
+    lighting: cold morning light
+    text:
+      - {type: narration, text: "I gave him the ledger and he took that too,", at: [0.752, 0.455]}
+      - {type: narration, text: "and held it without opening it, the way he'd held the purse.", at: [0.66, 0.998]}
+      - {type: speech, speaker: wren, text: "Under the floor. Next to the other one.", to: [0.237, 0.555], at: [0.297, 1.28]}
+    focus: [0.5, 0]
+  - id: p102
+    frame: half
+    location: quill_shop
+    characters: [wren, quill]
+    props: [brass_button, button_tin]
+    pose: {wren: 'only her sooty hand in frame, setting a single brass button down on the counter', quill: 'only his ink-stained hand in frame, lifting the lid off a small dented tin'}
+    shot: insert close-up on the counter top
+    action: a girl's sooty hand sets one dull brass soldier's button down on the worn wooden counter; beside it the pawnbroker's ink-stained hand has the little dented button tin open, ready to drop it in
+    lighting: cold grey morning light from the open back door
+    text:
+      - {type: narration, text: "He looked at it a moment, and dropped it in the tin, and put the lid on."}
+  - id: p100
+    frame: half
+    location: quill_yard
+    characters: [quill]
+    pose: {quill: 'holding the ledger, opening his mouth to say something and finding nothing'}
+    shot: close-up of his face
+    action: the pawnbroker opens his mouth and finds nothing to say
+    lighting: cold morning light
+    text:
+      - {type: speech, speaker: quill, text: "Little miss,"}
+      - {type: narration, text: "...said Quill, and then didn't seem to know what came after it."}
+  - id: p101
+    frame: full
+    gap: pause
+    location: quill_yard
+    characters: [wren, rook]
+    pose: {wren: 'only her arm and the edge of her torn sleeve in frame', rook: 'only her tiny hand in frame, reaching out from a blanket to hold the girl''s sleeve'}
+    shot: close-up of a sleeve and a tiny hand
+    action: from the cart behind her a tiny hand comes out of a blanket and finds the girl's torn sleeve and holds on
+    lighting: cold morning light

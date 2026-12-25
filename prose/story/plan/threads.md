@@ -1,5 +1,8 @@
 # Threads: things on the page we might call back to
 
+> **Old chapter numbers** (edition 2) until each arc is swapped in; see `plan/rewrite-framework.md`. When a rewritten chapter is approved, check
+> every row that names its old chapter: kept, moved or dropped.
+
 The callback ledger in `pacing-review.md` holds plants with a **planned** payoff. This file holds
 everything else the prose has put on the page that a later chapter could pick up: loose plants,
 repeated lines, character habits and the narrator's voice. When a thread gets a payoff, move it into
@@ -19,7 +22,7 @@ Seeded from chapters 1–8; updated through ch 14. Arc 2 threads (ch 15–29) ar
 | **Captain**, Maribel's wooden horse: "That's Captain. He's brave. You can have him until you can talk." Wren talked; she never gave him back | ch 3 | **Arc 2 (Bennet, 2026-11-12):** Wren gives him to Rook before the first winter, "You can have him until I come back"; Maribel, visiting the farm that winter, cries when she sees him (`outline-arc2.md`) *(draft: given ch 19; Maribel cries, ch 21. Move to the ledger on sign-off)* | *(ch 21: Maribel cried the first time she saw him, then helped Rook paint the red saddle back on; "Do you know why?" / "No." Rook doesn't believe it)*
 | **The silent birth room.** No one talking; the midwife rubbing a still baby, *"come on, come on, little one"*; then the slap and the gasp. Wren only reports what she hears and feels; she never interprets it | ch 2 | Never explained by narration. *(idea)* Arc 10, when Isolde learns the truth: "You didn't breathe. Not for the longest time." Wren knows then whose breath it was. The midwife (ch 3's stair talks) could carry it earlier, in a line Wren overhears |
 | **"Why here?"** Wren's wrong theory that Vharoth chose the girl, the house and the timing: "A day's ride from the forge, and born in the year Cassian would have gone to the stone. I had long since decided whose doing that was. *Not yet, little king.* A dragon's joke, or a dragon's mercy." | ch 3 (planted 2026-11-20 revision) | Hesk corrects her in arc 6: the thread looks for you at your Kindling year; "Every time, I woke at the stone." Ember Cross had no one, so it took the nearest door (`power-and-seal.md`, "Where the thread lands") |
-| **"Something with jewels in it."** Maribel: "You owe me the most enormous favour. Something with jewels in it." | ch 7 | Wren pays it at Maribel's wedding to Tomas Reyne (arc 3), out of drake money. No narration, just the box |
+| **"Something with jewels in it."** Maribel: "You owe me the most enormous favour. Something with jewels in it." | ch 7 | Wren pays it at Maribel's wedding to Tomas Reyne (arc 3), out of drake money. No narration, just the box | **(paid ch 58: a small box from a Varn goldsmith; no narration)**
 | **The door Isolde never opens.** The night of the false drake she stood outside the closed nursery door with her candle, Maribel against it on the inside with her hand on the latch, and talked through it; "See that she's at breakfast, Maribel." / "She never opened the door." Her window looks over the orchard (ch 7, revised 2026-11-20: one night, not six) | ch 7 | She opens it, at last, in arc 10, when the truth comes out. Mirror the ch 7 framing |
 | **Isolde's touches**, each rarer than the last: her hand flat between Wren's shoulders after the Kindling, "which was how she steered" (ch 3); the palm turned over at the handshake (ch 4); the braiding, "Most days, it was the only time my mother touched me" (ch 4); the back of her hand on Wren's forehead (ch 5); her hands on Wren's shoulders "the way they never did" (ch 6); having to stand to reach the braid (ch 8) | ch 5, 6, 8 | Count them. The next one should cost something. ch 9: her fingers stop halfway down the braid the morning after the proposal, then go on |
 | **Edric starts to ask and doesn't.** He stops Isolde "before she got to the armoury" (ch 4, at supper). At the casualty lists: "I watched him start to ask. He didn't." Also "Whatever you're doing with them, I don't want to know" to Rusk | ch 6, 8, 9 ("I watched him start to add something up, and decide not to.") | Edric's pattern is not asking. In arc 10 he finally asks, and it's too late |
@@ -28,7 +31,7 @@ Seeded from chapters 1–8; updated through ch 14. Arc 2 threads (ch 15–29) ar
 | **"I'll hold the horses."** Wren at dinner: "I could hold the horses." Rusk: "I'll hold the horses." / "I'll not take pay for holding horses." | ch 5, 6; ch 10 ("there was no holding the horses for this"), ch 11: Rusk, told by Quill, sits on the east road and holds the horses all night anyway: "So he'd held the horses after all." | Someone who loves Wren says it later (Rook, arc 5; Joren, arc 7) |
 | **"Buy yourself a ribbon you like."** / "I didn't buy a ribbon." | ch 6 | After Rusk's death, she buys one. Or Rook buys her one |
 | **"Somebody I owe."** Her answer to Rusk about Rook, on the road home from Wendle | ch 7 (title). Ch 27: Gage asks whom the hilt kiss was for and gets a different answer, "A dead man," so the phrase stays ch 7's | Someone asks her the same about Rusk, or Rook asks it about Wren |
-| **Rusk's knight who ate hearts**: "A good knight, before... In the end the Church came for him, and nobody saw him after. He chewed them, my lady. Like a dog with a bone. I never saw one go to ash." Unnamed | ch 6 | *(idea)* His name turns up in a Church record (arc 6 or 9), or Wren meets what the Church made of men like him |
+| **Rusk's knight who ate hearts**: "A good knight, before... In the end the Church came for him, and nobody saw him after. He chewed them, my lady. Like a dog with a bone. I never saw one go to ash." Unnamed | ch 6 | Arc 6, ch 84: Wren finds him in the last cell of the Church house, kept for decades. He remembers Rusk (2026-12-20) |
 | **"Goodnight, Maribel."** Isolde's only words to her through the closed door, the way she says it at the foot of the stairs; at breakfast she looks once and asks for the salt (revised 2026-11-20: was "See that she's at breakfast", which made her an accomplice) | ch 7 | Her way of choosing not to know. *(idea)* Arc 10 |
 | **Quill's tinker**, ten years selling needles, thread and ribbon on the ridge road; his cover, a wet nurse for his sister in Wendle; Lantern Hill "will not have him back", and Quill won't send him again ("Ask twice... they hide them somewhere you'll never see") | ch 7 | *(idea)* Rook meets him in arc 8. Not the ch 12 carter |
 | **The pale-eyed boy in the loft** at Tarrow, about a year old when Wren is 11; his mother stood at the foot of the ladder with a hay-fork till Quill's tinker had gone. Wren only hears of him, in Quill's report; Quill makes her say why she wants him ("I want to know he's hidden"), and she's ashamed to be glad he's a boy | ch 7 | About 5 at ch 11, so he can be one of the thirty-four (Wick, arc 4). Not singled out on the page yet: Wren never recognises him |
@@ -38,7 +41,7 @@ Seeded from chapters 1–8; updated through ch 14. Arc 2 threads (ch 15–29) ar
 | **Merrow's pale-eyed orphan**, "Four, my lady", whose head the Duke pats "very gently" | ch 8 | Ch 11: his line in the ledger, *shown at the cathedral, Solmere*, then *to Wendle* and the seal. He's gone to the Church. *(idea)* Wren looks for him among the scarred children in arc 3 or 9 |
 | **The farm wife at the last house in Lessing** (revised 2026-11-20; was Lantern Hill), in Quill's reading of the tinker's list: "Said the Dawn never sent her any, and she'd have liked a daughter." Echoes Cassian's mother in ch 3 ("the Dawn didn't send one") | ch 7 | Lessing is where the old-life Rook was sold at four: this is the family who would have bought her. Wren never makes the link *(idea)*. Rook's foster mother in this life is Marta Fenn (ch 12) |
 | **The Lantern Hill headwoman**, whose face "shut like a door" when Quill's tinker asked; they took him for the Church's man (ch 7, Quill's report; Wren never sees her) | ch 7, 11 | She hid the child, then gave her to the kind man in grey "for her safety" (ch 11). *(idea)* The tinker's asking is what frightened her into it |
-| **Wat Fenner**, dead at seventeen at Wyle Crossing. In the old life he opened an inn in Varn and named his first son Cass | ch 8 | Wren passes through Varn (where Cassian found Pell) and there's no inn. Silent panel |
+| **Wat Fenner**, dead at seventeen at Wyle Crossing. In the old life he opened an inn in Varn and named his first son Cass | ch 8 | Wren passes through Varn (where Cassian found Pell) and there's no inn. Silent panel | **(paid ch 46)**
 | **The Lord of Harlow Reach**, holding the lordship that should have been Rusk's. "Draughty place. The roof leaks." ch 9: he turns in his chair to see who Sir Tobin Rusk is | ch 8, 9 | After Rusk dies, Wren meets him again. Or Harlow Reach's roof comes up in arc 6 |
 | **"The Dawn Sisters"**: Maribel wants Wren to have a dowry "so you don't have to go to the Dawn Sisters and shave your head" | ch 8 | Arc 2: Wren goes to the Dawn Sisters' hospice by choice. Maribel's horror is funny and sad *(draft: paid ch 15 — "You'll shave your head." / "They don't shave. Short, for under the coif. That's all. … It's done." Move to the ledger on sign-off)* |
 | **"I want Mother to stop counting the candles."** | ch 8 | Maribel's marriage, or Wren's money, and the candles in Isolde's room |
@@ -267,7 +270,7 @@ What makes Wren's narration sound like her. Keep these, but don't lean on them.
 | **Rook never takes a cup from anybody's hand** (ch 2, "a small, quick shake of the head"); she drinks from Cassian's flask (ch 1). Minutes later Halden holds the cup out to Cassian with both hands, and he takes it | ch 1, 2, 44 | Mirror in ch 38: number nineteen's "small, weary, practised shake" at the dropper. Contrast in ch 44: this Rook drinks from Odo's bowl without looking up, and Wren notices; Linnet asks "Who had it first?". Never explained; arc 10, Auren's glimpse |
 | **Old-life Rook's route** (never on the page): the seal, the black trials, the cart she got out of, Lessing. Mirrors: number nineteen at Harrow's End, who opens her mouth "the way you'd open a door you'd been told to" (ch 38); the applewood fox, "Foxes are clever. They always get out." (ch 12); "I fell off a wall" (ch 1–2) | ch 1, 2, 11, 12, 38 | Silent mirror only; Wren never learns it. Rook's own arc (arc 8) could brush it if she finds the ledger line |
 | **Eleven sealed wagons**, "paid for the stabling, and for not counting" | ch 32 | Edric's real reason; the convoys (arc 9) |
-| **Clement writes in his little book**, watching the gallery window | ch 32 | He names her in ch 38, writes to Edric (ch 39) and carries the book to Solmere (arc 9) |
+| **Clement writes in his little book**, watching the gallery window | ch 32 | He names her in ch 38, writes to Edric (ch 39) and carries the book to Solmere, where the Church takes it and him |
 | **Isolde's napkin** (ch 31) and **Voss's napkin**, both folded in half | ch 31, 32, 34 | The disowning (ch 41) |
 
 ## Added with ch 33–44 (rebuilt 2026-11-25, drafts)
@@ -296,9 +299,10 @@ What makes Wren's narration sound like her. Keep these, but don't lean on them.
 | **Lilies**: the smell at graves, in the cup at the feast (ch 2), in the test-room, in the dawnmilk | ch 36-38, 41 | Wren tastes lilies at the Sun Altar (arc 9) |
 | **Dawnmilk "did not hold"** (it takes her human side and leaves the shard) | ch 41, 42 | Blackmilk is the Church's answer (arc 9) |
 | **Nib's lamp, "I'm looking at the wall"; "I don't mind a bit"** | ch 37 | Nib knows what she is |
-| **Linnet** (no. 19) named by Nib, "the one that sings when nobody's looking"; "Who had it first?" | ch 38, 39, 43, 44 | A scout for the Ninth |
-| **Forty-odd children left behind; Hild's two carts sent nine days before Wren reaches Wendle; outcome unknown; a grey wagon from Cross Keys may have moved some** | ch 43, 44 | The count comes a fortnight on (Maribel's oats note or a later arc) |
-| **Brother Clement's book and his letter to Edric** | ch 32, 36-39 | The Church's record; he carries it to Solmere (arc 9) |
+| **Linnet** (no. 19) named by Nib, "the one that sings when nobody's looking"; "Who had it first?" | ch 38, 39, 43, 44 | Leaves the Ninth in ch 45 for Quill's (2026-12-21); one of his runners with Wick (ch 95) | (ch 45: leaves by her own asking; ch 58: learning her numbers at Quill's)
+| **Forty-odd children left behind; Hild's two carts sent nine days before Wren reaches Wendle; outcome unknown; a grey wagon from Cross Keys may have moved some** | ch 43, 44 | Closed in ch 45: Quill's letter says the carts got there in time for all of them (2026-12-20) |
+| **Brother Clement's book and his letter to Edric** | ch 32, 36-39 | The book is lost to the Church and Clement is shut away. Edric keeps the letter and tells no one; "resting" (arc 4, ch 45); Edric leaves it on Maribel's table, and the Ninth, in there for Odo, brings Clement out without the book (arc 6, ch 84); Maribel reads the letter in the Square (arc 9, ch 126) |
+| **"The man with the book"** (Rook, of Clement, whose hint about the lane cost her her home) | ch 34, 44 | She's the one who talks him out of the Church house (arc 6, ch 84) |
 | **Edric: "Are you hurt?"; "I let you go."** | ch 39 | Arc 10: what he knew |
 | **The Roll, struck through**: "No daughter of his"; the terms he asked for (depot, farms, any kindness) | ch 41 | The Sun Altar (arc 9): Isolde and Edric claim her |
 | **Wren's eyes flare in the hall**; "Radiant"; Lisle: "That will be in my report" | ch 41 | Crane (arc 6) |
@@ -317,7 +321,7 @@ What makes Wren's narration sound like her. Keep these, but don't lean on them.
 | **"Wherever you are."** | ch 44 | The old-life line (ch 1-2) |
 | **Gage's tobacco tin** given to Wren: "a thing to come back to" | ch 44 | Gage's porch (a later arc) |
 | **Dagny: "When you've hair worth braiding"**; her brother at Ketter's | ch 44 | Rook's braids at her wedding (epilogue) |
-| **Heron Tarn, Kettleby Fell, Low Skerry**: the unanswered hill-village letters | ch 44 | The Ninth's first contracts |
+| **Heron Tarn, Kettleby Fell, Low Skerry**: the unanswered hill-village letters | ch 44 | The Ninth's first contracts | **(paid ch 45)**
 | **Petch's report on the Church's sealed wagons**: they go up the hill track north of Cross Keys and are not seen to come down (Edric gives it to Wren as "one more figure") | ch 32, 34 | Edric never asks what is in them; arc 9 testimony |
 | **Isolde's last instruction: "The Sixth, to your host. And you will not take wine."** | ch 36, 37 | Wren drinks water and curtsies the Sixth; the armour is the only thing Isolde could give |
 | **Isolde's glance at the second beam** (she knows where the sword is) | ch 40 | She ties the ribbon on it (ch 43); arc 10 |
@@ -330,4 +334,81 @@ What makes Wren's narration sound like her. Keep these, but don't lean on them.
 | **Voss's heir**, a cousin at Solmere who "will want money, not a road"; the paper deferred a quarter in writing | ch 39 | Maribel pays it after the frost (arc 3/10 offstage); the cousin as a later creditor *(idea)* |
 | **Edric "told, by nobody"** of grain at Wendle that will sell at the frost; "I have not asked whose" | ch 39 | Edric's chosen not-knowing; arc 10 |
 | **The man who stays**: "I've a wife, lass" | ch 44 | Someone at Gage's fire who didn't come, met again *(idea)* |
-| **The Allards** (mother's farm at Low Skerry) and **Pim** (lost an eye in the front rank at Scarrow) | ch 44 | Low Skerry is an early contract for the Ninth |
+| **The Allards** (mother's farm at Low Skerry) and **Pim** (lost an eye in the front rank at Scarrow) | ch 44 | Low Skerry is an early contract for the Ninth (ch 45: their mother asks Abel to stay). **Merrick stood Pim's rank at Scarrow** (2026-12-21, unsaid); *(idea)* Pim finds out late, and it changes nothing |
+
+## Payoffs proposed by the series map (2026-12-17, not signed off)
+
+`series-map.md` gives these loose threads a home. Move each to the ledger when its chapter is written.
+
+| Thread | Proposed payoff |
+|---|---|
+| Wat Fenner's inn in Varn (ch 8) | **(paid ch 46)** Prowse's chandler's stands where the inn stood; one silent panel |
+| Rook turns her face to the wall (ch 12) | **(paid ch 51)** "You'll stay with Hob"; she lies with her face to the wall |
+| The carved animals (ch 12–29) | **(paid ch 54)** in a row on the cross-plank in the *Gull*'s bow, facing out, the fox first; Eskil brings them on the old sail |
+| "I'll hold the horses" (ch 5, 6, 11) | ch 62: Rook says it, asking for a weapon |
+| "They had waited at the pass until the fire went out" (ch 1) | ch 64, 94: Halden waits again, at the Spine and north of the plague |
+| Rook's spear and ribbon; Rusk's salute taught (ch 4) | ch 69 |
+| "Why here?" (ch 3) | ch 81: Hesk, "Every time, I woke at the stone" |
+| Roderic walks the house; "put the wife aside" (ch 4, 9) | ch 82: his own cup |
+| "Don't look at things like Father does" (ch 7) | ch 95–97: the near-break |
+| "I should have let the dragon have you all" (ch 2) | ch 97, word for word, unfinished |
+| Dagny's braids promise | ch 106; at the wedding (ch 150) |
+| "Go on. I'll be here." (Rusk, ch 6, 12) | ch 110: Rook says it as Wren leaves to race Ythril |
+| The cup from Halden's hand (ch 2) | ch 116: Wren drinks it knowingly |
+| "You never do what I tell you" (new, ch 107) | ch 150: "the only one I ever obeyed" |
+| **Wren's place laid at supper** (new, offstage from the night of ch 41; Isolde lays it, Edric sits to it without a word, every night) | ch 133: nobody tells her; she sees it and Isolde pulls out the chair. Never mentioned before (not in Maribel's notes, not in ch 77) (Bennet, 2026-12-20) |
+| "Are you hurt?" (Edric, ch 39) | ch 133: his first words when he holds her, weeping (Bennet, 2026-12-20) |
+| The fish under ice (ch 41, the "Yes") | ch 133: it comes up; Edric weeps |
+| **The altar, mirrored (paid ch 56, one unexplained paragraph; the comic carries it):** ch 2, Rook across the altar from Cassian, out of reach while he's chained ("Don't look away") | ch 56: Rook across the reef pool, and nothing between them; Wren holds her and can't let go. Mirror composition in the comic, never explained in narration (Bennet, 2026-12-21) |
+| "Then I shall have been wrong about her for seventeen years." (new, Edric to Maribel the night of ch 41, offstage; wording a proposal) | ch 77: Maribel gives it to Wren as proof of his faith |
+
+## Added with arc 4 (ch 45–58, drafted 2026-12-21; not signed off)
+
+| Thread | Where | Could pay off |
+|---|---|---|
+| **The child's slate**, a mark for every mouth, "I'd never yet kept a slate that lied" | ch 45, 48 | Wren's counting; a mark rubbed out for a death |
+| **Mistress Allard: "Somebody's always first. That's what *first* means."**; Abel's roof | ch 45 | Abel's death or his going home (fates open) |
+| **Merrick: "Three."**; Merrick speaks in numbers, agrees by nodding once | ch 45, 48, 58 | |
+| **The levy boy with the unstrung bow** in the column at Varn's Lanne gate | ch 46 | Joren in arc 5 (never named here) |
+| **Wick's horn-handled knife**: given to Rook in the bow; Rook gives it back: "You'll need it. In case." / "It wasn't your fault. I asked." | ch 52, 58 | Wick as Quill's runner, arc 7 (ch 95) |
+| **Wren's silence to Wick** (her one unkindness, owned in narration) | ch 58 | A word to him, much later |
+| **The green fire on the point; the holed stone** ("I heard you") | ch 48, 51 | The islands answer again (Eskil lights one?) |
+| **"Small thing"** (Ragnhild's name for Wren); "Small things bite" | ch 48, 51, 52, 54, 57 | |
+| **Teague**, Prowse's old boatman who asks no questions | ch 50 | |
+| **The Brindle dawn hymn** hummed by Anselm over the slab | ch 50 | Any Church house; Wren can't hear it the same again |
+| **"They don't feel as we do."** (Anselm, of the young) | ch 50 | The Church's view of every made thing; arc 8's forced cores |
+| **The two grey brothers** who saw Pim on the stair; Crewe brings two to Varn | ch 50, 58 | Crewe's trail, arcs 5–6 |
+| **The islanders' flat palm** when a boat goes (Eskil, then Rook) | ch 55, 57 | Rook does it when Wren leaves for the threshold (arc 10)? |
+| **"Before. Every time."** Wren's promise to tell Rook where, never "stay" | ch 57, 58 | Every departure after; the threshold, where she tells her and goes |
+| **"You're crying." / "You never cry."**; Rook pats a neck twice (Wren, then Hob) | ch 56, 58 | |
+| **Sea-clear edges in Wren's sage eyes**; Rook sees and keeps it secret; Ragnhild names it | ch 57 | Each Elder adds a colour? (proposal) |
+| **The witch with fire in her hands** (the islanders' story) | ch 57, 58 | The "sea-witch" rumour, arc 6 |
+| **Wren breathes water** | ch 55 | Arc 5+: any drowning; the Spine's lakes |
+| **Vharoth opened his other eye** (after ch 5's "one eye") | ch 55 | Each Elder's death; the rematch |
+| **Sallis: "Don't come back to Varn."** | ch 58 | |
+| **"Believed to be in the West."** added to the notice | ch 58 | The notice keeps chasing her |
+| **"Married Tomas at midsummer."** Maribel's four words, torn off short | ch 58 | Ch 77, the sisters' meeting |
+| **The small box from a Varn goldsmith**, sent by Wick for Quill to forward | ch 58 | **Pays "something with jewels in it" (ch 7)** without saying so |
+| **Eskil: "Is a horse like a boat?"** / "No." (everyone) | ch 58 | Eskil's first fall; the Hessels' teasing to the Spine |
+| **Hob's month on the quay** with his hand on a bollard; "I'm back." / "Did you, now." | ch 58 | |
+
+## Edition 3 drafts (new numbers; move into the tables when the rewrite is approved)
+
+| Thread | Where | Could pay |
+|---|---|---|
+| **Merrick's stick**: the feather, then three separate notches | new 31, 43, 44, 46, 57 | The road north, when she tells him |
+| **"What bit of me you'd use."** Dagny | new 50 | Arc 5; the day Wren has to use Rook's name on her |
+| **"You should have some water."** Rook to Halden through the wall | new 45, 57 | Halden and Rook face to face |
+| **The 104 boys of the Varn shore**, on the wrong list | new 45, 57 | Halden's exposure |
+| **Edric's page with the comma** about Rathe's hands | new 38 | Any trial; Edric's death or pardon |
+| **The Returned column**, filled in | new 12, 42 | Arc 9, the Church's books |
+| **The clapping rhyme**: seven winters | new 56 | Vharoth's waking |
+| **"You're to do it in your own voice."** | new 56 | The nine young, grown |
+| **Abel's hand, Jory's leg** | new 44, 50 | The Ninth's losses; Hob teaching Jory |
+| **The house in the ash country that burned**, nine eggs | new 49 | Why Vharoth came |
+| **Prowse's light in Gutter Lane** | new 57 | Wick |
+| **The breath count**: Wren's number, and Rook's (three at new 44) | new 3-57 | The ninth, arc 7; Rook passing her |
+| **"You just open your hands."** Rook, six | new 30, paid once new 54 | The ninth breath; the threshold |
+| **Holm holds his breath to listen to Wren's** at the Trials; he hears the count, says nothing | new 9 | He knew before anyone what she was (arc 9, with the row on Holm watching the daughters) |
+| **Rusk got to five** at the gate | new 6, 15 | Teaching the Ninth to breathe |
+| **The breath the sea hasn't let out** | new 56, 57 | Arc 5, the seas come back |

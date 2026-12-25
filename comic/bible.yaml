@@ -497,7 +497,9 @@ characters:
     heritage: northern European-looking, ruddy cheeks
     identity: "Old Mags from the laundry: woman, about 65, short and round, a cheerful wrinkled face, red work-roughened hands"
     hair: white hair under a white linen cap
-    outfit: a faded blue wool dress with the sleeves pushed up, a damp white apron
+    outfit:
+      base: a faded blue wool dress with the sleeves pushed up, a damp white apron
+      back: plain back of the faded blue dress, the white apron strings tied in a bow
 
   # ---- Chapter 6 ----
   quill:
@@ -1109,6 +1111,310 @@ characters:
     identity: "a young soldier, a boy of about 17 with a round freckled face, snub nose and big brown eyes, thin, sitting up in his cot"
     hair: short red-brown hair, cropped close
     outfit: "sitting up on a hospice cot in an undyed linen shirt, the grey wool blanket lying flat on the cot below his hips where his legs should be, both legs gone above the knee"
+  ash_bay:   # derived (ch 30): Ash's company horse, "the bay ... his nose"
+    aka: [bay, horse, gelding]
+    creature: true
+    sheet: true
+    identity: "a sellsword's riding horse: a plain dark bay gelding of about 15 hands, a dark red-brown coat, black mane, tail and lower legs, no white markings, a small nick out of his left ear; a plain worn brown saddle with a rolled grey blanket behind it, a plain brown bridle"
+  lem_mule:   # derived (ch 30): "a mule that had opinions"
+    aka: [mule]
+    creature: true
+    sheet: false
+    identity: "the hospice cart mule: a bony grey mule with a ragged mane, long ears laid back, a sour look, an old patched harness"
+  voss:   # ch 32 (prose/story/characters/voss.md): "a tall, spare man of fifty or so ... He looked like a magistrate"
+    aka: [baron, Baron Voss, the baron, Voss, tall man]
+    heritage: northern European-looking, pale skin of a man who has been indoors a good deal
+    identity: "Baron Aldric Voss of the Ironhills: man, about 50, tall (186 cm) and spare, a long, quiet, clever clean-shaven face like a magistrate's, a high forehead, a thin courteous mouth, grey eyes a little pale with a polished look, fine lines at the eyes; a pleasant, attentive expression; long pale well-kept right hand"
+    hair: grey hair brushed straight back from a high forehead, neatly cut, touching his collar
+    outfit:
+      base: a dark charcoal riding coat of fine plain wool, beautifully cut, to the knee, buttoned high, with no braid or ornament; a dark grey waistcoat, a plain white stock at the throat, dark breeches, tall polished black riding boots; soft grey leather gloves on both hands; a plain black hat with a low crown
+      back: plain back of the dark charcoal riding coat, cut close
+  thole:   # ch 32: "the thin man in good boots ... Master Thole, the baron's steward"; the hooded buyer of ch 11 (hooded_buyer)
+    aka: [steward, Master Thole, bearded man]
+    heritage: northern European-looking, fair skin weathered by wind   # same as hooded_buyer
+    identity: "Master Thole, Baron Voss's steward: man, about 45, tall and lean, a square jaw with a close-trimmed greying beard, a thin hard mouth, watchful pale-blue eyes; big bony capable hands, a clerk's hands with a farmer's knuckles, a heavy plain gold ring with a flat worn seal-face on the third finger of his left hand"   # derived; the ring and beard match the hooded buyer of part 11
+    hair: short greying brown hair cut close
+    outfit:
+      base: a plain dark-brown wool steward's coat to the knee over a buff waistcoat, a white shirt, dark-brown breeches, very good black riding boots, well polished, with a faint rust-red line of clay along the stitching where the sole meets the upper
+      back: plain back of the dark-brown coat
+  clement:   # ch 32 (prose/story/characters/clement.md)
+    aka: [Brother Clement, priest, notary, young priest]
+    heritage: northern European-looking, pale indoor skin
+    identity: "Brother Clement, notary of the Court of Debts at Solmere: man, about 30, thin, a pale earnest narrow face, mild bright attentive brown eyes, a small careful mouth, a pen-callus on his right forefinger"
+    hair: straight brown hair cut short and neatly combed
+    outfit:
+      base: a plain black wool cassock to the ankles, buttoned down the front, a narrow standing collar with a small gold sunburst pin on it, a black leather belt with a small leather book-pouch, black shoes; a black travelling cloak
+      back: plain back of the black cassock and cloak
+  voss_horse:   # ch 32: "a man on a tall black horse"
+    aka: [black horse]
+    creature: true
+    sheet: false
+    identity: "a tall, glossy black riding horse of about 17 hands, no white on it, a fine black leather saddle and bridle with plain steel fittings"
+  clement_cob:   # ch 32: "a priest on a cob"
+    aka: [cob]
+    creature: true
+    sheet: false
+    identity: "a quiet grey cob, short and sturdy, a plain black saddle and bridle"
+  voss_riders:   # ch 32: "a pair of outriders in plain buff with steel caps ... two grooms with the baggage"
+    aka: [outriders, riders, grooms]
+    sheet: false
+    heritage: northern European-looking, weathered skin
+    identity: "the baron's riders: hard plain men of 25 to 40 on brown horses"
+    outfit:
+      base: plain buff leather coats, steel caps, swords at the hip, brown boots; the grooms in brown wool with baggage rolls
+      back: plain backs of the buff coats
+  tomas_reyne:   # ch 33: "twenty-six or so, thin and brown and sunburnt, with big capable ink-stained hands ... a long grave honest nose, and dark eyes"
+    aka: [Reyne, Master Reyne, young man, miller's son]
+    heritage: northern European-looking, fair skin tanned brown by the sun
+    identity: "Tomas Reyne, a miller's son of Wendle: young man, about 26, tall and thin, sunburnt, a long grave honest face with a long straight nose, serious dark-brown eyes, big capable hands stained with ink, a little awkward"
+    hair: short dark-brown hair, a little untidy, sun-streaked
+    outfit:
+      base: a plain brown wool riding coat, worn but well kept, over a buff waistcoat and a white linen shirt with the cuffs a little ink-stained, dark breeches, sturdy brown riding boots; a flour-pale smudge on one cuff
+      back: plain back of the brown riding coat
+  quill_pony:   # ch 33: "a borrowed pony ... a short-legged beast with a bad temper"
+    aka: [pony]
+    creature: true
+    sheet: false
+    identity: "a short-legged shaggy dun pony with a bad-tempered eye and laid-back ears, an old saddle, wet through"
+  reyne_mare:   # ch 33: "a tall, sensible, grey mare"
+    aka: [grey mare]
+    creature: true
+    sheet: false
+    identity: "a tall, sensible dapple-grey mare with a calm eye, a plain brown saddle with saddle-bags and a small sack tied on the crupper"
+  lane_clerk:   # ch 35: "A man of thirty-five or so in a good dark coat and a flat cap, with a leather satchel on a strap and a walking stick he didn't lean on"
+    aka: [clerk, stranger, man in a flat cap]
+    sheet: true
+    heritage: northern European-looking, fair skin a little flushed from walking
+    identity: "a Church clerk travelling on the Register's business: man, about 35, of middle height, an agreeable, ordinary, clean-shaven face, a pleasant smile, observant light-brown eyes"
+    hair: short brown hair under a flat dark cloth cap
+    outfit:
+      base: a good dark-grey wool coat to the knee, buttoned, a plain white shirt, dark breeches and stockings, dusty buckled shoes; a leather satchel on a strap across his body; a plain walking stick
+      back: plain back of the dark-grey coat, the satchel strap across it
+  rathe:   # ch 36: "a stout, pink, cheerful man of fifty, immaculately clean, with a short white beard and small plump hands"
+    aka: [Physician Rathe, physician, stout man]
+    heritage: northern European-looking, pink well-scrubbed skin
+    identity: "Physician Rathe, the Church's physician at Harrow's End: man, about 50, stout and round, a pink cheerful well-scrubbed face, a short neat white beard, small clear bright eyes like a bird's, small plump clean hands"
+    hair: thin white hair combed neatly across a pink scalp
+    outfit:
+      base: an immaculate black physician's coat to the knee buttoned over a dove-grey waistcoat with a silver watch chain, a crisp white stock, black breeches and stockings, black buckled shoes
+      back: plain back of the black physician's coat
+  grey_sergeant:   # ch 36: "a man of forty with a face like a closed door"
+    aka: [sergeant, man in grey]
+    heritage: northern European-looking, weathered skin
+    identity: "the sergeant of the baron's grey escort: man, about 40, solid and square, a flat closed weathered face, a broken nose, cold pale eyes, a clipped grey moustache"
+    hair: short iron-grey hair under a plain grey hat
+    outfit:
+      base: a plain grey wool riding coat without any badge, a grey waistcoat, grey breeches, black boots, a plain sword at the hip, a flat leather document case at his saddle
+      back: plain back of the grey coat, no badge
+  greycoats:   # ch 36: "four men ... in plain grey coats without a badge, on four plain grey horses"
+    aka: [men in grey, grey men, escort, guards]
+    sheet: false
+    heritage: northern European-looking, weathered skin
+    identity: "the baron's grey men: plain hard men of 25 to 45, expressionless"
+    outfit:
+      base: plain grey wool coats without any badge, grey breeches, black boots, swords or cudgels
+      back: plain backs of the grey coats
+  grey_horses:   # ch 36: "four plain grey horses"
+    aka: [grey horses]
+    creature: true
+    sheet: false
+    identity: "plain dull-grey riding horses with plain black saddles and bridles"
+  rathe_man:   # ch 36: "the physician's man, a young one, in a clean apron"
+    aka: [physician's man, young man in an apron]
+    sheet: false
+    heritage: northern European-looking, pale skin
+    identity: "the physician's assistant: young man, about 20, thin, a pale blank careful face"
+    hair: short fair hair
+    outfit: a clean white linen apron over a grey shirt and breeches, sleeves rolled
+  linnet:   # ch 36 (prose/story/characters/linnet.md): child no. 19 of the test-room, about eight, pale-eyed
+    aka: [girl, small girl, nineteen, child]
+    heritage: northern European-looking, very pale skin greyed with stone dust
+    identity: "Linnet, child no. 19: girl, about 8, small and very thin, a small pinched grey face, striking pale silver-grey eyes with no colour in the irises, the colour of new ice, careful and watchful"
+    hair: thin fine hair cropped short and greyed with stone dust
+    outfit:
+      base: a plain shapeless grey linen frock to the shin, the number 19 stitched in black thread on its hem at the front; bare grey feet
+      back: plain back of the grey linen frock
+  test_children:   # ch 36: the line of grey children with numbers on their hems
+    aka: [children, grey children, the line]
+    sheet: false
+    heritage: northern European-looking, very pale skin greyed with stone dust
+    identity: "children from 5 to 13 years old, thin and grey-faced, grey hair, eyes on the heels of the child in front, silent; two or three with pale ice-coloured eyes"
+    outfit:
+      base: plain shapeless grey linen frocks, each with a number stitched in black thread on the front of the hem; bare feet
+      back: plain backs of the grey frocks
+  miners:   # ch 36
+    aka: [miners, shift, men]
+    sheet: false
+    heritage: northern European-looking, skin black with dust
+    identity: "Ironhills miners, men of every age, stiff-walking, black from the drift to the knees and grimed to the eyes"
+    outfit:
+      base: rough brown and grey work clothes black with dust, leather caps, heavy boots
+      back: plain dusty backs
+  garrow:   # ch 38: "a stout man in a leather apron"
+    aka: [Garrow, stout man, man in a leather apron]
+    heritage: northern European-looking, ruddy weathered skin
+    identity: "Garrow, the cellar orderly: man, about 45, stout and broad, a heavy soft fleshy face with a stubbled double chin, small wet frightened eyes, broad thick hands"
+    hair: thinning lank brown hair
+    outfit:
+      base: a long stained brown leather apron over a coarse grey shirt with the sleeves rolled to the elbow, grey breeches, wooden clogs
+      back: the leather apron's ties crossed over the back of the grey shirt
+  stair_guard:   # ch 38: "He was not much more than a boy"; a short sword, a plain one
+    aka: [young guard, guard at the stair, boy]
+    heritage: northern European-looking, pale skin
+    identity: "a young guard of the baron's: man, about 18, lanky, a narrow beardless face with a few spots, frightened brown eyes"
+    hair: short straight fair hair
+    outfit:
+      base: a plain grey wool coat without any badge, grey breeches, black boots, a plain short sword in a black scabbard at his hip
+      back: plain back of the grey coat
+  door_guard:   # ch 38: the man by the door with a cudgel
+    aka: [man by the door, guard with a cudgel]
+    sheet: false
+    heritage: northern European-looking, weathered skin
+    identity: "a big heavy guard of the baron's, about 35, a broad flat face"
+    hair: cropped dark hair
+    outfit: a plain grey wool coat without any badge, grey breeches, black boots, a heavy wooden cudgel
+  thole_riders:   # ch 39: "Five riders ... in plain buff with steel caps"
+    aka: [riders, five riders, men in buff]
+    sheet: false
+    heritage: northern European-looking, weathered skin
+    identity: "hired riders, hard men of 25 to 40"
+    outfit:
+      base: plain buff leather coats, plain round steel caps, brown breeches, boots, swords at the hip
+      back: plain backs of the buff coats
+  thole_bay:   # ch 39: "a sixth in front on a tall bay who sat his horse like a clerk"
+    aka: [tall bay]
+    creature: true
+    sheet: false
+    identity: "a tall rangy bay horse with a black mane and tail and a plain black saddle"
+  crewe:   # ch 41 (prose/story/characters/crewe.md): "a man in white with a captain's gold at his collar and a scar down the left side of his jaw"
+    aka: [captain, Captain Crewe, Ser Matthias Crewe, man with the scar]
+    heritage: northern European-looking, fair skin weathered by sun
+    identity: "Ser Matthias Crewe, Radiant captain of the Dawn's Lances: man, about 35, tall and well-made, a pleasant open clean-shaven face, a long pale scar down the left side of his jaw from below the ear to the chin, friendly pale blue eyes, an even, unhurried expression"
+    hair: short light-brown hair, neatly cut
+    outfit:
+      base: polished steel breastplate and plain steel greaves under a long white surcoat with a gold sunburst on the breast, a short white cloak, a narrow band of captain's gold braid at the collar, a long sword at the hip, white gauntlets tucked in his belt; a white-plumed steel helm carried on the saddle bow
+      back: plain back of the white surcoat and short white cloak
+  lisle:   # ch 41 (prose/story/characters/lisle.md): "a lean brown clean-shaven man with a magistrate's tired face"
+    aka: [Examiner, Corvin Lisle, man in black, examiner]
+    heritage: southern-looking, light brown skin
+    identity: "Examiner Corvin Lisle of the Luminant's office: man, about 50, lean, a smooth tired clean-shaven brown face of a magistrate who has sat on a great many benches, grey tired eyes, not unkind, a thin straight mouth"
+    hair: short grey-black hair receding at the temples
+    outfit:
+      base: a plain black wool coat to the knee buttoned high, a white stock, black breeches and boots, a small gold sunburst pin at the collar; a plain black hat
+      back: plain back of the black coat
+  sister_aubrey:   # ch 41: "a plain square-faced woman of forty with her sleeves rolled"
+    aka: [Sister Aubrey, Sister, physician]
+    heritage: northern European-looking, ruddy skin
+    identity: "Sister Aubrey, a physician of the Dawn Sisters: woman, about 40, solid, a plain square face, a short straight nose, steady grey eyes that won't meet yours, capable square hands"
+    hair: brown hair hidden under a grey veil
+    outfit:
+      base: the plain grey wool habit of a Sister of the Dawn with the sleeves rolled to the elbow, a white wimple and a short grey veil, a white apron, a small brass sunburst on a cord at her breast, black shoes
+      back: plain back of the grey habit and veil
+  lances:   # ch 41: "Twenty. In white surcoats with the gold sunburst on the breast, and white-plumed helms, and long swords"
+    aka: [Lances, the Dawn's Lances, men in white, Lance]
+    sheet: false
+    heritage: northern European-looking
+    identity: "the Dawn's Lances, the Church's own knights: tall armoured men"
+    outfit:
+      base: polished steel breastplates under long white surcoats with a gold sunburst on the breast, steel helms with tall white plumes, long swords at the hip, white cloaks
+      back: plain white backs of the surcoats and cloaks
+  lance_greys:   # ch 41: "grey horses all of a height, so well matched they might have come out of one mare"
+    aka: [grey horses]
+    creature: true
+    sheet: false
+    identity: "tall dapple-grey warhorses all of one height and colour, with white-and-gold horse cloths"
+  lisle_bay:   # ch 41: "on a tall bay"
+    aka: [tall bay]
+    creature: true
+    sheet: false
+    identity: "a tall dark bay horse with a black saddle and plain black bridle"
+  household:   # ch 41: the Ashgrove household in rows
+    aka: [household, servants, maids, scullions, grooms]
+    sheet: false
+    heritage: northern European-looking
+    identity: "the household of a poor baron's manor: cooks, scullions, laundry maids, grooms, of every age"
+    outfit:
+      base: plain working clothes in brown, grey and undyed linen, aprons and caps
+      back: plain working clothes
+  dobb:   # ch 42: "a toll-keeper called Dobb, who had known me from my cradle"
+    aka: [Dobb, toll-keeper]
+    sheet: false
+    heritage: northern European-looking, ruddy weathered skin
+    identity: "Dobb, the Ashgrove toll-keeper at the Millbeck depot: man, about 55, thickset, a heavy grey-whiskered ruddy face, a flat mouth"
+    hair: grey hair thinning on top
+    outfit: an Ashgrove-brown wool coat with brass buttons, a leather apron, boots; a lantern
+  mire_serpent:   # ch 42: "a long pale mire-serpent out of the pools, sliding between the legs of the horses"
+    aka: [mire-serpent, serpent]
+    creature: true
+    sheet: true
+    identity: >-
+      a mire-serpent: a long legless pale grey-white serpent about 6 m long and as thick as a man's thigh, a blunt flat wedge of a head with small
+      milky eyes, wet mottled skin like old fish-belly, a mouth of fine needle teeth; no legs and no wings, ever
+  leader_drake:   # ch 42: "a great scarred grey thing, twice the size of the others, with one eye gone and a head like a shovel"
+    aka: [old drake, leader, big drake]
+    creature: true
+    sheet: true
+    identity: >-
+      an old leader ash-drake: a long, low, heavy, wingless grey reptilian beast twice the size of a common ash-drake, about 7 m long, low on all
+      four legs, grey scales scarred pale like old bark, a broad flat head like a shovel, its LEFT eye gone, the socket an old puckered scar, the
+      right eye small and dull orange
+  runner_boy:   # ch 43: "a boy of about nine with a runner's thin legs" on Quill's door
+    aka: [boy, runner]
+    sheet: false
+    heritage: northern European-looking, pale skin
+    identity: "a street boy of about nine, thin, with a runner's thin legs, a sharp narrow face smudged with dirt"
+    hair: tangled mousy hair
+    outfit: a patched grey shirt and short brown breeches, bare feet
+  dyer_woman:   # ch 43: "a stout silent person with arms like hams"
+    aka: [woman, dyer]
+    sheet: false
+    heritage: northern European-looking, ruddy skin
+    identity: "a dyer's wife of about fifty, stout and silent, with heavy arms like hams, a flat closed face"
+    hair: grey hair under a kerchief
+    outfit: a coarse brown dress with the sleeves rolled to the shoulder, her forearms and hands stained blue to the elbow with woad, a sacking apron
+  jory_ludd:   # ch 44: "He was twenty ... a long jaw and a sunburn and a nose that had been broken at the ford"
+    aka: [Jory, sentry, lad]
+    sheet: true
+    heritage: northern European-looking, fair skin sunburned red
+    identity: "Jory Ludd, a young sellsword of the Iron Company: man, 20, gangly and tall, a long jaw, a nose broken and set a little crooked, a peeling sunburn across the nose and cheeks, earnest pale grey eyes"
+    hair: short straw-coloured hair sticking up
+    outfit:
+      base: a faded brown quilted gambeson too short in the arms, a brown wool cap, brown breeches, scuffed boots; a plain spear
+      back: plain back of the faded brown gambeson
+  merrick:   # ch 44: "a thin sergeant I'd known as Merrick, who'd never in his life said a word at a fire"
+    aka: [sergeant, Merrick]
+    sheet: true
+    heritage: northern European-looking, weathered olive-pale skin
+    identity: "Merrick, a sergeant of the Iron Company: man, about 45, thin as a rake, a long silent hollow-cheeked face, a grey stubbled jaw, deep-set tired dark eyes, never smiles"
+    hair: thin iron-grey hair cut close
+    outfit:
+      base: a worn dark-grey padded jack with rusty rivets, grey breeches, black boots, a plain longsword carried bare on his shoulder or at his hip in a black scabbard
+      back: plain back of the dark-grey padded jack
+  allard_brothers:   # ch 44: "a pair of brothers called Allard, whose mother had a farm at Low Skerry"
+    aka: [Allards, brothers]
+    sheet: true
+    heritage: northern European-looking, ruddy farm-weathered skin
+    identity: "the Allard brothers, two young sellswords who are plainly brothers: men about 22 and 19, broad-shouldered farm boys, square ruddy faces, snub noses, the elder with a short brown beard, the younger clean-shaven with a gap in his teeth"
+    hair: thick curly brown hair, both of them
+    outfit:
+      base: matching patched brown leather jerkins over undyed shirts, brown breeches, muddy boots, a short spear each
+      back: plain backs of the patched brown leather jerkins
+  pim:   # ch 44: "a fat, silent, one-eyed lad called Pim, who had been in the front rank at Scarrow ... and had left the eye there"
+    aka: [Pim, one-eyed lad]
+    sheet: true
+    heritage: northern European-looking, pale skin
+    identity: "Pim, a young sellsword of the Iron Company: man, about 18, heavy and soft-bodied, a round fat silent face, his LEFT eye gone under a black cloth patch on a cord, a fresh pink scar running out from under the patch to the cheekbone, the right eye small and blue"
+    hair: lank fair hair cut in a bowl
+    outfit:
+      base: a stained brown quilted gambeson strained across his belly, brown breeches, boots, a wooden bowl and spoon at his belt, a short-hafted axe
+      back: plain back of the stained brown gambeson
+  barge_woman:   # ch 44: "a stout woman at the tiller who did not speak"
+    aka: [woman, bargewoman]
+    sheet: false
+    heritage: northern European-looking, ruddy weathered skin
+    identity: "a stout silent bargewoman of about fifty, broad and heavy-shouldered, a flat weathered face that gives nothing away"
+    hair: grey hair under a dark kerchief
+    outfit: a coarse black wool coat and skirt smeared with coal dust, a sacking apron, heavy boots, her big hands black with coal
 powers:
   human:
     look: pale, cool white light like moonlight on steel, with small white sparks
@@ -1140,9 +1446,7 @@ props:
   dagny_axe:
     sheet: true
     description: >-
-      a long-hafted bearded battle axe about 1 m long: a broad single steel blade whose lower edge
-      sweeps down into a hooked beard, a straight ash-wood haft wrapped in dark leather at the grip,
-      a short iron spike at the top; the blade nicked and dark with use
+      a long-hafted battle axe about 1 m long: a heavy, solid, wedge-shaped steel head, broad and thick, filled in solid all the way from the socket to the edge, with a gently curved cutting edge about 25 cm tall, its lower corner squared off and only slightly longer than the upper one; no hook, no crescent, no cut-out behind the blade, no spikes; a short flat hammer-like poll at the back; a straight ash-wood haft wrapped in dark leather at the grip; the blade nicked and dark with use
   pell_bow:
     sheet: true
     description: >-
@@ -1713,6 +2017,158 @@ props:
   sisters_wagon:   # derived (ch 24): "the Sisters' wagon", driven by Lem
     sheet: true
     description: "the Dawn Sisters' hospice wagon: a long four-wheeled farm wagon with a hooped cover of weathered off-white canvas, a big yellow eight-spoked sun wheel painted on each side of the canvas, the plank sides painted faded grey, drawn by two shaggy brown mules in rope-mended harness; a plank driver's bench at the front; nothing else painted on it"
+  # ── Part 25-26: Scarrow ──
+  company_spear:   # derived (ch 25-26): the line's spears ("Spears out, butts in the turf"); Gage breaks three
+    sheet: true
+    description: "a plain sellsword's spear about 2.4 m long: a straight shaft of dark ash wood, scuffed and greasy where the hands go, a long narrow leaf-shaped iron head about 30 cm long on a short socket held with two nails, a small iron butt-spike; no crossbar, no pennon, no decoration"
+  spear_bundle:   # derived (ch 25): "a bundle of spare spears under one arm"
+    sheet: true
+    description: "a bundle of six spare spears like company_spear (plain dark ash shafts about 2.4 m long, narrow leaf-shaped iron heads) tied together round the middle with a loop of rope, carried under one arm with the heads up"
+  brenna_sword_black:   # ch 26: "It was black from the hilt to the point, and there wasn't a nick in it." Same sword after the Drover; "my black sword" (ch 27)
+    sheet: true
+    sheet_refs: [prop:brenna_sword]
+    description: "Brenna Vale's plain soldier's longsword after the dragon's fire, about 115 cm long: exactly the same shape as before, a straight double-edged blade about 90 cm long with no fuller and no groove, the point a little blunt, a plain straight iron crossguard a span wide with square ends, a hand-and-a-half grip wrapped in black leather over cord, a plain flat round iron disc pommel; but the whole blade is now a deep dull black from the hilt to the point, like iron straight out of a forge fire and never polished, with a faint dark rainbow sheen along the edges; not one nick or notch in it; the small hammer mark below the cross still faintly visible in the black; when carried, in a plain dark-brown leather scabbard; no decoration, no ribbon"
+  girth_bill:   # ch 27: "It was a bill ... for one girth, mended, and new buckles, two coppers"; Quill's note on the back
+    description: "a small torn half-sheet of cheap grey paper, a tradesman's bill, folded twice, a few lines of scrawl on the front and many lines of tiny cramped writing filling the back; no readable letters"
+  edric_spectacles:   # ch 28: "Maribel had got him spectacles after all, then. He held them behind his back"
+    description: "a pair of small round reading spectacles with thin steel wire rims and folding steel arms"
+  grandmother_silver:   # ch 28: "Father has sold Grandmother's silver"
+    description: "a pair of tall old silver candlesticks and a silver salver, tarnished, half wrapped in brown sacking on a desk, a ball of string beside them"
+  gage_harness:   # ch 29: "the harness he was mending"
+    description: "a length of old brown leather horse harness with a cracked strap and an iron buckle, a curved sail-needle and waxed thread through it"
+  gazette:   # ch 30: "the sheet from the capital, folded in four, with the King's sunburst at the head"
+    sheet: true
+    description: "a single large sheet of greyish paper folded in four, a small printed gold sunburst at the head, close columns of handwriting below; worn soft at the folds, sweat-stained at one corner"
+  halden_release_letter:   # ch 30: "thick, cream-coloured, with a seal in gold wax ... a little crooked"
+    sheet: true
+    description: "a thick folded letter of heavy cream paper, sealed with gold wax pressed a little crooked with a sunburst; inside, close lines in a fine, handsome, slanting hand"
+  isolde_note:   # ch 30: "a half-sheet, folded once, with her seal on it and no name on the outside"
+    description: "a half-sheet of good white paper folded once, sealed with a small blot of dark green wax, nothing written on the outside; inside, three short lines in a small upright hand"
+  hild_scrap:   # ch 30: "a scrap of grey paper torn from the margin of a ward book, folded very small"
+    description: "a small torn scrap of rough grey paper folded very small, a few lines in a cramped black hand"
+  waterskin:   # ch 30: Dagny's "full waterskin"
+    description: "a full leather waterskin, dark brown and fat with water, a wooden stopper on a thong, a carrying strap"
+  gage_ledger:   # ch 30: "a ledger on his knee"
+    description: "a thick company ledger bound in scuffed brown leather, ruled pages of columns in brown ink"
+  hall_supper_31:   # map-tables: the reduced Ashgrove supper, ch 31
+    sheet: true
+    description: "the near end of a long oak dining table laid for only four: four pewter plates, four pewter cups and plain steel cutlery, one at the head, one at the foot and one on each side facing each other; two short new tallow candles in plain brass sticks giving a smoky flame, in the middle; one pewter dish of mutton and a bowl of boiled potatoes between them; one open account ledger beside the plate at the head; the rest of the long table bare and empty; nothing else"
+  lint_sack:   # ch 31: "the longest of the lint sacks ... heavier than lint", Brenna's sword hidden inside
+    description: "a long, lumpy hessian sack about 1.2 m long, tied at the neck with twine, stuffed with lint, something long and stiff inside it"
+  hall_dinner_32:   # map-tables: the dinner for the baron, ch 32
+    sheet: true
+    description: "the near end of a long oak dining table laid for seven: seven pewter plates, seven pewter cups and plain steel cutlery, one place at the head, one at the foot, two on one side and three on the other; a white linen napkin at each place; three short tallow candles in plain brass sticks down the middle; one tureen of soup, later one dish of mutton; the rest of the long table bare; nothing else"
+  clement_notebook:   # ch 32: "a little book from his sleeve and a stub of pencil"
+    description: "a small notebook bound in soft black leather, the size of a palm, and a short stub of pencil"
+  canon_book:   # ch 32: the canon of the Indulgence of the Levy, "in your grandfather's library"
+    description: "a heavy old book bound in cracked brown calfskin, open at a page of dense black-letter text, a small gold sunburst stamped on its spine"
+  grey_gloves:   # ch 32: Voss's gloves
+    description: "a pair of soft grey kid leather riding gloves, fine and close-fitting"
+  grain_samples:   # ch 33: Reyne's two samples of wheat
+    description: "a small open hessian sack of wheat on a kitchen table, and two handfuls of golden wheat grain held out side by side in two cupped palms"
+  letters_bundle:   # ch 33: Maribel's arms full of letters
+    description: "an armful of folded letters and opened answers in various hands and seals, held flat against the chest"
+  grain_sacks:   # ch 33: "the sacks of grain on the kitchen floor"
+    description: "three fat hessian sacks of grain standing on a stone kitchen floor, tied at the neck with twine"
+  luminant_order:   # ch 34: "the wheel of the dawn, in gold wax, as big as a coin"
+    sheet: true
+    description: "a stiff folded sheet of heavy white parchment, dense formal black writing, a large round seal of gold wax the size of a coin pressed with a spoked sun wheel, and a second small square signature in brown ink beneath it; carried in a flat black leather document case"
+  sword_in_sacking:   # ch 34: Brenna's sword in its sacking, behind the second beam in the loft
+    description: "a plain longsword in a stiff black leather scabbard, wrapped round in old hessian sacking tied with twine, only the black-wrapped grip and the plain crossguard showing at one end"
+  applewood_heron:   # ch 35: "a heron. A little grey one, on one leg, with its neck drawn in and its beak a hair too long, out of a bit of limewood"
+    sheet: true
+    description: "a small hand-carved wooden heron about 10 cm tall, carved from pale limewood, unpainted, standing on one thin leg with the other tucked up, its neck drawn in close and its long beak a little too long, the knife cuts still showing"
+  chapel_stone_case:   # ch 36: "a plain grey slab the size of a plate, in a case lined with velvet"
+    description: "a plain flat grey stone slab the size of a dinner plate lying in an open wooden case lined with faded blue velvet"
+  wyrmstone:   # ch 36: "the size of a hen's egg, a dark, glossy, roughly polished lump of something like glass, black ... a vein of a white metal"
+    sheet: true
+    description: "a dark glossy roughly polished stone the size of a hen's egg, black as the inside of a cup, a single thin bright vein of white metal running through it from end to end, lying on black velvet in a small iron-bound case"
+  fever_vial:   # ch 36: "a small stoppered vial with a bit of red thread on its neck ... cloudy"
+    sheet: true
+    description: "a small stoppered glass vial the length of a finger, a bit of red thread tied round its neck, the liquid inside cloudy white like milk dropped in water with one slow pale thread of smoke turning in it; beside it on a small tray a hollow silver quill as long as a finger with a sharp point"
+  prayer_book:   # ch 36: the novice's prayer-book
+    description: "a small fat prayer-book bound in worn black leather with a small brass clasp and a faded red ribbon marker"
+  silver_watch:   # ch 36: Rathe's watch
+    description: "a small round silver pocket watch on a chain, the lid open"
+  pitchfork:   # ch 36: Hob's pitchfork strapped behind the saddle
+    description: "a long-handled wooden hay pitchfork with three iron tines"
+  peeling_knife:   # ch 37: "a little thing with a bone handle, six inches long, as keen as a razor and nearly as slim"
+    sheet: true
+    description: "a small slim kitchen peeling knife six inches long, a narrow razor-keen steel blade worn thin with sharpening, a plain yellowed bone handle, wrapped in a strip of checked blue-and-white dishcloth"
+  boot_knife:   # ch 37: "a slim bare knife with a plain hilt"
+    description: "a slim bare steel knife about the length of a hand and a half, a plain iron crossguard and a plain wooden grip bound with cord, no sheath"
+  book_of_hours:   # ch 37
+    description: "a small thick book of hours bound in worn brown calfskin with brass corners and a faded green ribbon marker"
+  stone_dish:   # ch 37: "in a brass dish, under a watch-glass"
+    description: "a shallow round brass dish holding a dark glossy egg-sized black stone with a thin vein of white metal, covered with a clear domed watch-glass"
+  truckle_bed:   # ch 37: Nib's truckle in Wren's room
+    description: "a low narrow wooden truckle bed on short legs with a thin straw mattress and a grey blanket, long enough for a boy lying full length, never short or square"
+  iron_cot:   # ch 38: "twelve cots, iron-framed, with leather straps hanging from them"
+    sheet: true
+    description: "a narrow iron-framed cot 190 cm long and 70 cm wide, long and narrow, never short or square, on four short iron legs, a stained canvas pallet and a thin canvas pillow, worn leather straps with iron buckles at both wrists and both ankles; drawn with a plain featureless grey artist's mannequin of a grown man lying full length on it"
+  draught_cup:   # ch 38: "a cup the size of a bowl, black, and beside the cup a small glass dropper on a square of velvet"
+    sheet: true
+    description: "a wide black glazed stoneware cup the size of a bowl, beside it a small glass dropper with a black rubber bulb lying on a square of dark red velvet"
+  voss_sword:   # ch 38: "A narrow plain blade in a scabbard of worn black leather, with a wire grip gone dull with handling"
+    sheet: true
+    description: "an old narrow plain straight sword, a slender double-edged blade about 85 cm long, a simple curved steel crossguard, a grip of twisted steel wire gone dull with handling, a plain round pommel; a scabbard of worn black leather"
+  guard_sword:   # ch 38: "a short sword, a plain one ... a guardsman's sword, heavy and plain and badly balanced"
+    sheet: true
+    description: "a plain heavy guardsman's short sword, a broad straight blade about 55 cm long, a plain iron crossguard, a leather-wrapped grip, a plain iron pommel"
+  hurdle_litter:   # ch 38: "a hurdle between them, a long flat litter of canvas on two poles"
+    description: "a long flat litter of grey canvas stretched between two long wooden poles, the canvas stained"
+  thole_knife:   # ch 38: Thole's "long knife"
+    description: "a long straight steel knife with a narrow blade the length of a forearm and a plain horn handle"
+  hob_kitchen_knife:   # ch 38: "the long kitchen knife in his one hand"
+    description: "a long broad kitchen carving knife with a worn wooden handle and brass rivets"
+  clement_letter:   # ch 39: "a single sheet, folded small, in a thin careful clerkly hand"
+    sheet: true
+    description: "a single sheet of cream paper, creased from being folded small, covered in a thin careful slanting clerkly hand in brown-black ink, signed with two initials at the foot"
+  canteen:   # ch 39
+    description: "a battered round tin canteen in a worn leather cover on a strap"
+  wash_basin:   # ch 39: "a basin in her hands and a clean white cloth over her arm"
+    description: "a white china wash basin with a thin blue rim, steaming water in it, a clean folded white linen cloth"
+  isolde_brush:   # ch 40: "her brush"
+    description: "a lady's oval hairbrush with a polished dark wood back and handle and stiff pale boar bristles"
+  edric_columns:   # ch 40: "a single sheet ruled into two columns in his small clerk's hand, with nothing yet written in the second"
+    description: "a single sheet of paper ruled down the middle into two columns, the left column filled with small neat clerk's writing, the right column empty"
+  lawn_cap:   # ch 40: "a clean lawn cap folded on top of it"
+    description: "a small plain white lawn cap, folded"
+  ashgrove_roll:   # ch 41: "a great book bound in dark red leather with the Ashgrove oak on the cover in tarnished gold"
+    sheet: true
+    description: "a great thick old register bound in dark red leather worn pale at the corners, an oak tree tooled on the cover in tarnished gold, lying in an open wooden case on a green cloth, beside it a brass-bound inkwell and a quill pen; inside, heavy yellowed pages of names in many old hands"
+  lisle_writ:   # ch 41: "a rolled parchment in a case at his saddle"
+    description: "a long parchment writ unrolled in two hands, dense black script, a heavy red wax seal with the Church's sunburst hanging on a ribbon"
+  halden_seal_letter:   # ch 41: "a small one, thick and creamy, with a seal in blue wax"
+    description: "a small folded letter of thick creamy paper with a broken seal of blue wax"
+  isolde_napkin:   # ch 41: "she'd picked the napkin up. She had folded it small and square"
+    description: "a white linen napkin folded small and square"
+  prison_cart:   # ch 41: "a black box on wheels ... a heavy square cart with iron-banded sides and a barred slit at the back, drawn by two plain bays"
+    sheet: true
+    description: "a heavy square prison cart painted black, a closed box body with iron-banded plank sides and a flat roof, one narrow barred slit in the back door, a heavy iron bar across the door, a driver's box at the front, on four iron-tyred wheels, drawn by two plain bay horses harnessed side by side in front of it; inside, a plank bench along one side and an iron ring in the floor for a chain"
+  prison_cart_wreck:   # ch 42 from p49: knocked over by the old drake
+    sheet: true
+    sheet_refs: ["prop:prison_cart"]
+    description: "the same heavy black prison cart wrecked and lying on its SIDE on the ground, never upright: the long closed box rests flat on one of its plank side walls, its flat roof and its underside both stand upright, all four iron-tyred wheels stick out sideways in the air from the underside, one of them broken; the back door at the end of the box is smashed and hangs open sideways, the barred slit in it turned on end; one plank is gone; the shafts are broken and there are no horses"
+  hairpin:   # ch 42: "a plain steel pin, six inches long, with a flat head ... the end bent into a hook"
+    sheet: true
+    description: "a plain steel hairpin six inches long with a small flat round head, its far end bent into a tiny hook"
+  wanted_notice:   # ch 43: "on good cream paper, with a sunburst at the top in red wax"
+    sheet: true
+    description: "a Church outlaw notice: a single large sheet of good cream paper nailed at its corners to a wooden post, a red wax seal pressed with a sunburst at the top, below it dense lines of black handwriting (never legible); a smaller grey printed gazette page pasted underneath it with a heavy black heading bar"
+  brenna_sword_ribboned:   # ch 43: the sword back from Hob, a black silk ribbon "wound three times and tied in a small tight flat knot" round the guard
+    sheet: true
+    sheet_refs: [prop:brenna_sword_black]
+    description: "Brenna Vale's plain black longsword about 115 cm long in its plain dark-brown leather scabbard: only the hilt shows, a plain straight iron crossguard a span wide with square ends, a hand-and-a-half grip wrapped in black leather over cord, a plain flat round iron disc pommel; a plain black silk braiding ribbon a finger wide wound exactly three times round the crossguard where it meets the grip, tied in one small tight flat knot with two short ends hanging; nothing else on it"
+  oats_note:   # ch 43: "a half-sheet, folded small, in a round firm ladylike hand"
+    description: "a small half-sheet of paper folded small, written in a round firm hand in brown ink, a dusting of oat chaff on it"
+  tobacco_tin:   # ch 44: "A little round tin, with a dented lid and a picture of a ship on it, so worn the colours had gone"
+    sheet: true
+    description: "a small round flat tin about 8 cm across, the lid dented, with a picture of a sailing ship painted on the lid worn almost away so the colours have gone to grey ghosts"
+  village_letters:   # ch 44: "Letters from hill villages. Kettleby Fell. Low Skerry. Heron Tarn."
+    description: "a sheaf of a dozen creased letters on cheap paper in clumsy different hands, some with a stain, tied loosely with string"
+  letter_tin:   # ch 44: "They're in a tin, under your cot"
+    description: "a battered square black document tin about 30 cm across with a hinged lid, stuffed with folded letters"
 locations:
   throat_slope:
     setting: exterior
@@ -3528,6 +3984,21 @@ locations:
           at: [2, 24]
           size: [1.9, 0.7]
           desc: the cot on the west side where the novice changes a dressing
+        burns_row:   # ch 27: "laid them at the far end of the barn in a row of their own"
+          line:
+          - [4, 32]
+          - [9, 32]
+          aliases: [burns row]
+          desc: the burns row, a row of cots of their own across the far north end of the ward
+        sim_cot:
+          at: [6.5, 32]
+          size: [0.7, 1.9]
+          desc: the fourth cot in the burns row, where Sim Duckett lies
+        bandage_table:
+          at: [7, 4]
+          size: [1.6, 0.8]
+          aliases: [table]
+          desc: the bandage table near the doors, stacked with rolls of linen
         far_wall:
           line:
           - [0, 36]
@@ -3545,6 +4016,499 @@ locations:
     layout: >-
       the plank door is in the front (east) wall; the shelves of crocks along the back (west) wall; the mops in the
       back left corner; the hooks on the left wall; exactly one door
+  # ── Part 25-26: Scarrow ────────────────────────────────────────────────────
+  # One map for the valley (metres; x runs east into the valley, y north). The ridge and the camp are west,
+  # the neck is at x=500 and runs north-south 400 m from the south shoulder (y=200) to the north shoulder (y=600).
+  # The Iron Company holds the north end of the line, against the north shoulder. The beck leaves the valley
+  # along the foot of the north shoulder. Each level (ridge top, the neck floor, the gorse slope) is its own location.
+  scarrow_ridge:   # derived (ch 25): "We came over the ridge above Scarrow at noon"
+    setting: exterior
+    sheet: true
+    description: >-
+      the top of a long bare grassy ridge in autumn, high above a valley: short cold grass and a few grey rocks along the
+      crest, the ground falling away steeply in front into a long green valley like a trough, a mile across and three miles
+      long, with steep sides; a beck running down the middle of the valley floor, a thin line of water with a black burned
+      strip along both banks; at the near end of the valley it narrows to a neck a quarter of a mile wide between two round
+      shoulders of hill covered in dark gorse, the north shoulder steep and rocky; at the far east end the valley closes in
+      under high black burned ridges; the valley floor is green grass; seen from the crest, the near slope below is never
+      flat ground at the viewer's feet but a steep drop
+    layout: "seen from the crest looking east: the valley runs straight away from the viewer; the neck is right below at the near end, the north shoulder on the left, the south shoulder on the right; the beck comes out of the valley along the foot of the north shoulder and through the left side of the neck; the far end of the valley closes under black ridges; exactly one beck, exactly two shoulders"
+    map: &scarrow_map
+      size: [2000, 800]
+      landmarks:
+        ridge: {line: [[200, 0], [200, 800]], aliases: [the ridge], desc: the bare grassy crest of the ridge above the neck, where the army stood along the skyline}
+        free_camp: {at: [100, 400], size: [120, 300], aliases: [free companies' camp], desc: the free companies' camp behind the ridge on its west side}
+        neck: {at: [500, 400], size: [40, 400], aliases: [the neck], desc: the neck of the valley, a quarter of a mile of flat grass from shoulder to shoulder where the line stands}
+        north_shoulder: {at: [520, 650], size: [160, 100], aliases: [north shoulder, the slope], desc: the steep north shoulder of hill, rough with dark gorse and grey rock, coming down to the beck}
+        south_shoulder: {at: [520, 150], size: [160, 100], aliases: [south shoulder], desc: the south shoulder of hill, gorse-covered, above the south end of the neck}
+        beck: {line: [[1950, 430], [1200, 480], [700, 570], [500, 585], [200, 585]], aliases: [the beck, stream, water], desc: the beck, black burned along both banks, running out of the valley along the foot of the north shoulder}
+        willows: {line: [[520, 220], [700, 260]], aliases: [burned willows], desc: burned black willows along a side ditch at the south end of the neck}
+        valley_floor: {at: [1200, 420], size: [1400, 700], aliases: [the valley floor], desc: the long green valley floor where the herd lies}
+        valley_head: {at: [1950, 430], size: [100, 200], aliases: [head of the valley], desc: the far east end of the valley under the black ridges, where the Drover lies along the beck}
+        far_ridges: {line: [[2000, 0], [2000, 800]], aliases: [black ridges], desc: the high black burned ridges closing the far east end of the valley}
+        corner: {at: [500, 598], size: [3, 3], aliases: [the corner, Gage's corner], desc: the left corner of the line, where the line meets the foot of the north shoulder}
+        rocks: {at: [520, 642], size: [20, 10], aliases: [the rocks, rocks at the top of the gorse], desc: the grey rocks at the top of the gorse on the north shoulder}
+      viewpoints:
+        ridge_edge: {at: [205, 420], desc: on the crest above the neck, looking down into the valley}
+        behind_line: {at: [494, 597], desc: just behind the Iron Company's place in the line, looking east over the spears}
+        before_line: {at: [530, 590], desc: in the valley in front of the line, looking back west at the spears and the north shoulder}
+        on_slope: {at: [522, 625], desc: on the gorse of the north shoulder above the line, looking down}
+  scarrow_neck:   # derived (ch 25-26): the valley floor at the neck, where the line stands
+    setting: exterior
+    sheet: true
+    description: >-
+      the neck of a long green valley, a quarter of a mile of flat cold grass between two round shoulders of hill; on the
+      north side the hill comes down steep and rough with dark gorse and grey rock to the edge of a beck about 3 m wide, the
+      water black over dark stones and both its banks burned black; on the south side, far off, another gorse-covered
+      shoulder with a ditch of burned black willows below it; behind, to the west, the long bare ridge rises against the
+      sky; in front, to the east, the open valley floor runs away for miles to high black ridges at its far end; no trees,
+      no buildings, no walls, no fence
+    layout: "the line stands across the neck from north to south; looking east from behind the line, the north shoulder and the beck are on the left, the open valley ahead, the south shoulder far off on the right; looking west from the valley, the ridge rises behind the line and the north shoulder is on the right; exactly one beck"
+    map: *scarrow_map
+  scarrow_shoulder:   # derived (ch 26): on the gorse of the north shoulder, a different level from the neck floor
+    setting: exterior
+    sheet: true
+    description: >-
+      on the steep north shoulder of a hill above a valley's neck: a slope of thick dark-green gorse waist-high, full of
+      grey rocks, rising to a band of bare grey rocks at the top; below the slope, at its foot, the beck and the flat grass
+      of the neck; the neck and the line of men are below the edge of the slope and are seen only as distant figures, never
+      at the same level as the viewer
+    layout: "the gorse slope falls away downhill toward the neck; the rocks are at the top; from the slope the neck is below and to the south, the valley to the east, the ridge to the west"
+    map: *scarrow_map
+  scarrow_camp:   # derived (ch 25): the Iron Company's place in the free companies' camp behind the ridge
+    setting: exterior
+    sheet: true
+    description: >-
+      a sellsword company's camp in autumn on rough cold grass on the reverse slope behind a long bare ridge: the ridge crest
+      rises along the east side against the sky; a row of brown and grey canvas tents along the west side, the captain's
+      larger grey tent at the south end of the row with its door flap tied open; in the middle one cook fire in a ring of
+      trodden earth with Old Tam's big black iron pot hanging from a tall iron tripod over it; round the fire an upturned
+      barrel, an upturned wooden pail, a felled log; one covered supply wagon standing north of the fire with its long wooden
+      tongue lying on the ground pointing south toward the fire; a horse line of tethered horses on the north side; far off
+      along the reverse slope the fires of three other companies' camps; nothing else
+    layout: "the ridge crest along the east side; the tents along the west side, the captain's tent at the south end; the fire in the middle; the barrel west of the fire, the pail east of it, the log south of it; the wagon north of the fire, its tongue pointing south at the fire; the horse line along the north side; exactly one cook fire, exactly one wagon"
+    details:
+      - {image: refsheets/prop-tam_pot-v1.png, note: "Old Tam's big black iron cook pot hanging from its tall iron tripod over the fire"}
+    map:
+      size: [40, 40]
+      depth_scale: 0.6
+      landmarks:
+        ridge: {line: [[40, 0], [40, 40]], aliases: [the ridge, crest], desc: the ridge crest rising along the east side against the sky}
+        tents: {line: [[4, 8], [4, 34]], aliases: [tent row, tents], desc: the row of brown and grey tents along the west side}
+        gage_tent: {at: [5, 9], size: [4, 4], aliases: [captain's tent, lamp], desc: the captain's larger grey tent at the south end of the row, door flap tied open facing east, a lantern inside the door}
+        fire: {at: [20, 20], size: [1.6, 1.6], aliases: [cook fire, pot, tripod], desc: the cook fire, with Tam's big black iron pot on its tall iron tripod}
+        tam_barrel: {at: [18, 20], size: [0.6, 0.6], aliases: [barrel], desc: Tam's upturned barrel, west of the fire}
+        dagny_bucket: {at: [22, 20.4], size: [0.4, 0.4], aliases: [bucket, pail], desc: Dagny's upturned pail, east of the fire}
+        log: {at: [20, 17.6], size: [3, 0.5], aliases: [felled log], desc: the felled log south of the fire, where the twins sit}
+        wagon: {at: [20, 26], size: [2, 4.5], aliases: [supply wagon, wagon wheel], desc: the covered supply wagon north of the fire}
+        tongue: {line: [[20, 23.8], [20, 21.5]], aliases: [wagon tongue], desc: the wagon's long wooden tongue lying on the ground, pointing south at the fire}
+        horse_line: {line: [[8, 36], [34, 36]], aliases: [horses], desc: the horse line along the north side}
+        other_camps: {at: [20, -60], size: [60, 10], aliases: [other companies' fires], desc: the other companies' camps far off along the reverse slope to the south}
+  scarrow_pool:   # derived (ch 27): "A mile below the neck the beck went over a lip of rock into a pool, black and deep and still, with alders round it"
+    setting: exterior
+    sheet: true
+    description: >-
+      a deep still pool in a beck at night, in a fold of bare hills a mile below a valley's neck: the beck comes over a
+      low lip of dark rock at the top end in a thin white spill and falls into a round pool about 8 m across, black and
+      deep and still, with smooth dark stones at its edges and a few flat stones under the water at the shallow end where
+      a person can sit; a ring of tall dark alders round it, their roots in the water; grass and bracken on the banks;
+      the beck running out at the bottom end between stones
+    layout: "the lip of rock and the little fall are at the top (north) end; the shallow end with the flat stones is at the south end; the alders stand all round; the beck leaves at the south-east; exactly one pool, exactly one fall"
+  scarrow_rowan:   # derived (ch 27): "on the north shoulder above the corner, where the gorse hadn't burned, under a rowan with its berries red"
+    setting: exterior
+    sheet: true
+    description: >-
+      high on the north shoulder of a hill above a valley's neck, on a patch of green turf among unburned dark-green gorse:
+      a single rowan tree about 6 m tall with grey bark and feathery leaves turning orange, heavy with bunches of bright red
+      berries; beyond, below, the neck of the valley with black burned gorse on the slope; the long bare ridge on the far side
+    layout: "the rowan stands alone on the turf; the slope falls away south toward the neck; the burned part of the gorse is lower down, to the east"
+  crossroads_stillroom:   # derived (ch 27): the field hospice's stillroom at the crossroads, "with the door open and the lamp lit"
+    setting: interior
+    sheet: true
+    description: >-
+      a small field stillroom: a narrow room of rough grey oak planks partitioned off in the corner of an old barn, a plank
+      door; plain wooden shelves on the left wall and the back wall: rolls of white lint, jars of salve, a brown crock of
+      honey, bundles of willow bark tied with string, and on the back wall at chest height a row of small cobalt-blue glass
+      flasks with yellow wax stoppers; one long shelf below them for squat white jars; a small plain plank writing table on
+      the right with a tin lamp, an open ledger, an inkpot and a pen, and a stool; straw on the earth floor
+    layout: the door is behind the viewer; the shelves on the left and back walls; the blue flasks on the back wall at chest height with the long shelf for the white jars just below them; the writing table against the right wall with the lamp on it
+  hild_tent:   # derived (ch 27): "There was a letter for me in Mother Hild's tent"
+    setting: interior
+    sheet: false
+    description: >-
+      inside a square brown canvas tent in daylight: a trodden grass floor, a plain camp table with a neat stack of letters
+      and papers and a tin lamp, a folding stool, a plain wooden chest, a grey blanket folded on a camp bed; brown canvas
+      walls glowing with daylight
+  snow_road:   # derived (ch 28): the King's Road west to Ashgrove at midwinter, through the burned country under snow
+    setting: exterior
+    sheet: true
+    description: >-
+      a wide country road at midwinter running straight across flat burned farmland under deep snow: everything white,
+      the fields, the road and the sky; long crooked lines of black burned hedges standing up out of the snow, scorched
+      bare black trees standing alone in the white fields like letters on a page; a few farms, some with new white roofs,
+      others only roofless stone walls standing up out of the snow; a dark slow river winding beside the road, the only
+      dark thing; no ash showing, no people
+  wendle_barracks:   # derived (ch 29): "the yard of the old barracks at Wendle", the free companies' winter quarters
+    setting: exterior
+    sheet: true
+    description: >-
+      the yard of an old stone barracks in a town in early spring: a big square yard of worn cobbles with puddles, surrounded
+      on three sides by long two-storey buildings of grey stone with small deep windows and slate roofs, wooden outside stairs
+      going up to the upper floors, an arched gateway on the fourth side onto the street; covered supply wagons being loaded,
+      horses tied at rails, piles of kit, saddles and harness on the cobbles; thin pale spring sunlight
+    layout: "the gateway is in the south wall; the long barrack blocks on the east, north and west; wagons along the west side; exactly one gateway"
+  # No sheets on purpose: the sheets of the parent places show the house / the valley, which then get drawn in.
+  manor_drive:
+    setting: exterior
+    description: "the wet cobbled forecourt of a manor and the gravel drive beyond it, seen from high up in the house and looking away from it: cobbles below, two weathered stone gateposts, the drive running straight away between rows of cut lime stumps to bare winter fields and grey hills; no building anywhere in view"
+  scarrow_crest:
+    setting: exterior
+    description: "the broad, flat grassy top of a long bare ridge, short cold autumn grass and a few grey rocks, a trodden cart track running along it into the distance, nothing but open sky beyond the edges"
+  fenn_lane:   # ch 29: the public lane the farms stand along ("They came out of the farms all along the lane"); not the Fenn yard track
+    setting: exterior
+    description: >-
+      a narrow public country lane of packed earth and wheel ruts running along a green hillside between two low drystone
+      walls, with hedges full of new leaf, small fields and scattered farms on either side, each farm set well back
+      behind its own shut gate in the wall; the lane goes on past every gate, downhill to the grey roofs of a small
+      village by a river ford and a little chapel with a small square bell tower; bare green hills beyond
+  fenn_hill:   # derived (ch 29): the hill behind the Fenn farm: "a long ridge of grass with an outcrop of grey rock on it"
+    setting: exterior
+    sheet: true
+    description: >-
+      the top of a steep green hill in early spring: a long ridge of short grass with sheep paths worn into it and one low
+      outcrop of grey lichened rock about 1.5 m high, a good backrest; from the top the whole valley below: a river winding
+      away east and west, the King's Road along it, the grey roofs of a small village by a ford at the bottom, a little
+      chapel with a small square bell tower; green fields and hedges; far off to the east, on the horizon, a line of dark
+      ridges; morning sky
+    layout: "the rock outcrop is on the crest; the valley lies below to the south; the village and chapel at the bottom of the hill; the dark ridges far off on the left, east"
+  corran_camp:   # derived (ch 30): the Iron Company's summer camp on the Corran with the vanguard lines
+    setting: exterior
+    sheet: true
+    description: >-
+      a sellsword company's summer camp on the bank of a broad slow brown river, the Corran: two rough rows of brown and grey
+      canvas tents on dry trampled grass, a cook fire in a ring of stones with a big black iron pot hung over it on an iron tripod,
+      a covered supply wagon drawn up beside the fire, packs and saddles on the ground, a long horse line along a rope between
+      stakes down by the water; a line of black willows on the far bank across the river; beyond the camp, a mile off, flat burned
+      country, grey and black, faint haze
+    layout: "the river runs along the near edge of the camp, the willows on the far bank; the fire and the wagon in the middle of the camp; the horse line down by the water's edge; the captain's tent at the head of the rows; the ford below the willows downstream"
+  corran_bank:   # derived (ch 30): the water's edge by the horse line
+    setting: exterior
+    sheet: true
+    description: >-
+      the grassy bank of a broad slow brown river at the edge of a camp: a short steep slope of trampled grass going down to
+      the water, a horse line rope between two stakes along the bank with tethered horses, a muddy watering place at the edge;
+      across the water a line of black willows on the far bank; the camp's tents just over the top of the bank behind
+    layout: "the river runs left to right across the foreground; the willows on the far bank; the bank slopes up behind to the camp"
+  gage_tent:   # derived (ch 30): Gage's own tent
+    setting: interior
+    sheet: true
+    description: >-
+      the inside of a sellsword captain's plain canvas tent: brown canvas walls, a low camp cot with a grey blanket, an upturned
+      crate used as a table with a ledger and an ink pot on it, a saddle and pack on the ground, a lantern hung from the ridge
+      pole, the door flap tied back showing daylight and the camp outside
+    layout: "the door flap is in the front wall; the cot along the left wall; the crate table at the foot of the cot"
+  manor_library:   # derived (ch 31): "the room he did the accounts in ... a long table down the middle of it, covered in ledgers"
+    setting: interior
+    sheet: true
+    description: >-
+      the library of an old, shabby manor house: a long narrow room lined with dark wooden bookshelves of old leather books and ledgers, worn
+      floorboards, a cold stone fireplace full of old ashes in one end wall, one long oak table down the middle of the room covered in open
+      and stacked account ledgers, papers and an ink stand, two plain chairs; one tall mullioned window in the long wall looking out on a
+      yard and a row of lime trees
+    layout: "the door is in the near end wall; the fireplace in the far end wall; the long table down the middle; exactly one tall window, in the right-hand long wall"
+  chapel_yard:   # derived (ch 31): the yard in front of the Ashgrove chapel
+    setting: exterior
+    sheet: true
+    description: >-
+      the small walled yard in front of a manor's old chapel of pale grey stone: wet rough grass and a flagged path to the chapel's arched
+      west doors, which stand open; a low wall of grey fieldstone round the yard with a wooden gate onto a green lane; one big ancient yew
+      tree in the corner; summer morning
+    layout: "the chapel doors are at the far side of the yard; the gate onto the lane in the near wall; the yew in the left corner"
+  ashgrove_marsh:   # ch 33: "a long, low, ugly stretch of black water and reed and sedge that nobody had ever drained"
+    setting: exterior
+    sheet: true
+    description: >-
+      a long low marsh at the bottom of a farm at dawn: flat black water, reed beds and sedge tussocks, an old half-sunk causeway of
+      tussocks and stones running out into it, a small round of open water in the middle with one dead grey willow at its edge, a rotting
+      duck-punt half sunk at the near edge, a heron standing on one leg; mist lying on the water like milk; the last ploughland and a
+      hedge on the rise behind
+    layout: "the causeway runs from the near edge out to the round of open water in the middle; the dead willow on the far side of the open water; the punt at the near edge on the left"
+  tack_room:   # derived (ch 34): the Ashgrove tack room
+    setting: interior
+    sheet: true
+    description: >-
+      a small whitewashed tack room in an old stable: saddles on wooden pegs along one wall, bridles and harness hanging, a wooden saddle
+      trestle in the middle, a wooden manger built into the end wall with straw under it, a lantern on a hook, a small dusty window, the door
+      shut; smell of leather and oil
+    layout: "the door is in the near wall; the saddle pegs along the left wall; the manger in the far end wall; the trestle in the middle"
+  fenn_kitchen:   # derived (ch 35): the Fenn farmhouse kitchen
+    setting: interior
+    sheet: true
+    description: >-
+      the kitchen of a small, hard-worked hill farmhouse: low smoke-blackened beams, whitewashed stone walls, a flagged floor, a wide open
+      hearth with a fire and a black kettle on a hook, a high-backed wooden settle beside the fire, a scrubbed deal table in the middle with
+      a basin and a heap of bean pods, a dresser with plain crockery, one small deep window, a dark doorway to the back kitchen
+    layout: "the hearth is in the left wall with the settle facing it; the table in the middle; the door to the yard in the near wall; the back-kitchen doorway in the far wall; exactly one small window, in the right wall"
+  ironhills_track:   # ch 36: "a hill track north-east into sheep country ... the first spoil"
+    setting: exterior
+    sheet: true
+    description: >-
+      a stony hill track winding up through open sheep country under a huge sky: dry-stone walls, brown heather and grey rock; along the foothills
+      a line of grey spoil heaps scarring the hillsides one beyond another, a thin brown smoke over the nearest; a cart-road below stained a rusty,
+      clayey, brick-dark red like old blood
+  harrows_end:   # ch 36: the town and works under the hill
+    setting: exterior
+    sheet: true
+    description: >-
+      a mean little mining town under a grey hill at dusk: one street of grey stone cottages, a chapel with no spire, an inn with no sign; at
+      the top of the street a stone wall twice a man's height enclosing the works, a long low ugly shed of black stone with a tall iron chimney,
+      a great wooden water-wheel turning slowly in a cut, a spoil heap as big as a church; beyond the wall an old grey stone manor house with a slate roof
+      and shuttered windows; below the manor, set apart in a yard of its own, a squat round windowless stone building with a conical slate roof like a
+      stunted tower, the assay house; the mud of the street a dark rusty red
+    layout: "the street climbs from the bottom to the works wall at the top; the manor behind and above the works on the left; the assay house in its own yard below the manor, to the right"
+  harrow_manor_front:   # ch 36: Voss at his own front door
+    setting: exterior
+    sheet: true
+    description: >-
+      the front of an old grey stone manor house in the Ironhills: a short flight of worn stone steps up to a plain heavy oak door, lamplight in the
+      doorway, shuttered windows either side, a gravel sweep stained rusty red; a high stone wall at the side
+  harrow_passage:   # ch 38: "Down the back stair, past the kitchens, in the dark"; no sheet, one panel
+    setting: interior
+    description: "a long narrow servants' passage in an old stone manor at night: bare whitewashed walls, a worn flagged floor, a low ceiling, a few plain plank doors along both sides; no furniture, no fireplace, no carpet, no windows"
+  harrow_dining:   # ch 36
+    setting: interior
+    sheet: true
+    description: >-
+      a plain dark-panelled dining room in an old stone manor: a square oak table laid for four with white linen, pewter and good glass, four
+      candles in silver sticks, a sideboard, a fire in a plain stone fireplace, heavy dark curtains drawn over the window
+    layout: "the fireplace in the left wall; the window with drawn curtains in the far wall; the door in the near wall; the table in the middle"
+  assay_whiteroom:   # ch 36: "a small whitewashed room off the hall"
+    setting: interior
+    sheet: true
+    description: >-
+      a small bare whitewashed room off the hall of an old stone manor: a plain table with a clean white cloth in the middle, two hard chairs, one
+      tall window with a chair beside it, a scrubbed wooden floor, nothing on the walls
+    layout: "the window in the right wall with a chair by it; the table in the middle; the door in the near wall"
+  harrow_terrace:   # ch 36: the grounds, the wall, the black door, the assay house
+    setting: exterior
+    sheet: true
+    description: >-
+      the terrace and back grounds of an old stone manor in a mining town at dusk: a flagged terrace with a low parapet, below it a kitchen yard and a
+      row of storehouses and a dry stone well; the high back wall where the street of cottages comes up against the stone, with one narrow black door in
+      it no wider than a gardener's; beyond the dry well, in its own yard, a squat round windowless stone tower with a conical slate roof and a black
+      iron-banded door at its base, a man on a stool beside the door
+    layout: "the terrace in the foreground; the back wall with the narrow black door on the left; the round assay house beyond the dry well on the right"
+  harrow_guestroom:   # ch 36: Wren's room at Harrow's End
+    setting: interior
+    sheet: true
+    description: >-
+      a plain guest bedroom in an old stone manor: a narrow bed with a white coverlet, a washstand with a ewer and basin, one chair, a small shuttered
+      window, whitewashed walls, a plain oak door
+    layout: "the door in the near wall; the bed along the left wall; the washstand by the right wall; the window in the far wall"
+  harrow_chapel:   # ch 37: "a squat grey box with no spire, with a plain altar and a row of benches"
+    setting: interior
+    sheet: true
+    description: >-
+      the inside of a small squat grey stone chapel in a mining town: bare grey stone walls, a plain stone altar at the far end on one low step with
+      two brass lamps on it and a small gilt sunburst on the wall above, two short rows of plain wooden benches either side of a flagged aisle, a
+      plain oak door at the near end, two small high plain windows; it smells of stone and wet wool
+    layout: "the altar on its low step at the far end; the benches in two short rows either side of the central aisle; the door at the near end; one small high window in each side wall"
+  harrow_stable:   # ch 37: the stable at Harrow's End, at ten at night
+    setting: interior
+    sheet: true
+    description: >-
+      the inside of an old stone stable at night: a row of plain wooden stalls down one side, straw on the floor, a wooden manger along the back of
+      each stall, harness on pegs, a lantern turned very low hanging from a beam, a plank door at the near end
+    layout: "the stalls along the right wall; the aisle on the left; the door at the near end; the lantern on the beam over the middle stall"
+  assay_cellar:   # ch 38: "It was round ... thirty feet across, with a floor of flags and a vaulted roof of black brick"
+    setting: interior
+    sheet: true
+    description: >-
+      a round underground chamber 9 m across under a stone tower: a floor of grey flagstones, a low vaulted roof of black brick, curved walls of old
+      grey stone; along the curved wall in a row stand exactly twelve narrow iron-framed cots, each 190 cm long, long and narrow, never short or
+      square, with a canvas pallet and leather straps hanging at the wrists and ankles; a plain table in the middle with a good bright lamp with a
+      glass chimney; a curved stone stair of fourteen steps comes down the wall at the south side from a studded oak door with a great bar; in the
+      wall a little to the left of the stair foot, at the height of a man's knee, a square of old iron grating rusted red with four pins at its
+      corners; a wooden chair at the east end of the table; a small portable writing desk against the south-west wall beside the grating; the air heavy and close
+    layout: "the stair comes down the south wall from the door at the top; the grating is in the wall just west of the stair foot at knee height; the twelve cots run round the curved wall from the south-west, through the north, to the south-east, cot one by the grating side and cot twelve on the east side near the stair; the table and lamp in the exact middle; the chair at the east end of the table; the writing desk against the south-west wall, between cot one and the grating"
+    map:
+      size: [10, 10]
+      depth_scale: 0.4
+      landmarks:
+        table: {at: [5, 5], size: [1.2, 0.8], aliases: [lamp, cup, dropper, the table], desc: the plain table in the middle with the bright glass-chimney lamp, a black cup and a glass dropper on velvet}
+        stair: {line: [[6.2, 0.6], [3.8, 0.4]], aliases: [stairs, stair foot, stairwell, the stair], desc: the curved stone stair coming down the south wall from the barred door}
+        stair_door: {at: [3.8, 0.4], size: [1, 0.3], aliases: [barred door, door at the top], desc: the studded oak door at the head of the stair, barred from outside}
+        grating: {at: [3.0, 0.8], size: [0.6, 0.2], aliases: [iron grating, the grating, drain], desc: the square rusted iron grating in the wall at knee height}
+        desk: {at: [2.4, 1.3], size: [0.6, 0.5], aliases: [writing desk, book, Clement's desk], desc: the small portable writing desk against the south-west wall beside the grating}
+        chair: {at: [6.3, 4.3], size: [0.5, 0.5], aliases: [chair, coat], desc: the wooden chair at the east end of the table with a coat hung on its back}
+        cot1: {at: [1.8, 2.8], size: [0.8, 2], aliases: [cot 1], desc: iron cot 1 against the curved wall, its head to the wall, leather straps hanging}
+        cot2: {at: [1.2, 4.2], size: [0.8, 2], aliases: [cot 2], desc: iron cot 2 against the curved wall, its head to the wall, leather straps hanging}
+        cot3: {at: [1.2, 5.7], size: [0.8, 2], aliases: [cot 3], desc: iron cot 3 against the curved wall, its head to the wall, leather straps hanging}
+        cot4: {at: [1.7, 7.1], size: [0.8, 2], aliases: [cot 4], desc: iron cot 4 against the curved wall, its head to the wall, leather straps hanging}
+        cot5: {at: [2.8, 8.2], size: [0.8, 2], aliases: [cot 5], desc: iron cot 5 against the curved wall, its head to the wall, leather straps hanging}
+        cot6: {at: [4.2, 8.8], size: [0.8, 2], aliases: [cot 6], desc: iron cot 6 against the curved wall, its head to the wall, leather straps hanging}
+        cot7: {at: [5.8, 8.8], size: [0.8, 2], aliases: [cot 7], desc: iron cot 7 against the curved wall, its head to the wall, leather straps hanging}
+        cot8: {at: [7.2, 8.2], size: [0.8, 2], aliases: [cot 8], desc: iron cot 8 against the curved wall, its head to the wall, leather straps hanging}
+        cot9: {at: [8.3, 7.1], size: [0.8, 2], aliases: [cot 9], desc: iron cot 9 against the curved wall, its head to the wall, leather straps hanging}
+        cot10: {at: [8.8, 5.7], size: [0.8, 2], aliases: [cot 10, the tenth cot], desc: iron cot 10 against the curved wall, its head to the wall, leather straps hanging}
+        cot11: {at: [8.8, 4.2], size: [0.8, 2], aliases: [cot 11, the eleventh cot], desc: iron cot 11 against the curved wall, its head to the wall, leather straps hanging}
+        cot12: {at: [8.2, 2.8], size: [0.8, 2], aliases: [cot 12, the twelfth cot], desc: iron cot 12 against the curved wall, its head to the wall, leather straps hanging}
+  assay_drain:   # ch 38: "It ran down at a slant, smooth with a century of water"
+    setting: interior
+    sheet: true
+    description: >-
+      inside an old stone drain at night: a low round tunnel of fitted stone barely high enough to crawl in on hands and knees, running down at a
+      slant, its floor smooth and wet with a century of water, slime on the walls, a trickle of water along the bottom; pitch dark but for a faint
+      square of light far behind
+  spoil_gully:   # ch 38: "It came out in the beck, in a gully at the back of the works, under the spoil, in a night with stars"
+    setting: exterior
+    sheet: true
+    description: >-
+      a narrow stony gully at night under a huge grey spoil heap at the back of a mine works: a shallow beck of dry stones with a thin trickle,
+      the round black mouth of an old stone drain in the bank, steep rubble slopes, stars overhead; up the hill the black round cone of the assay
+      house against the stars and lanterns moving in a yard
+  forty_mile_stone:   # ch 39: "where the hill road came down to the King's Road in a long bare slope, and an old grey stone with a number on it stood in a ring of nettles"
+    setting: exterior
+    sheet: true
+    description: >-
+      a bare crossroads at early morning where a hill road comes down a long bare grassy slope to meet the King's Road: an old grey milestone
+      about waist-high with a carved number on its face standing in a ring of nettles at the junction; mist lying in the hollows; the King's Road
+      running off east into the mist
+  cross_keys:   # ch 36/39: "the inn, leaning on its milestone, with the dog asleep in the road"
+    setting: exterior
+    sheet: true
+    description: >-
+      a long white road along a valley under the rise of a hill, and at its foot a squat old stone coaching inn that leans visibly to one side
+      against a tall old milestone at its corner, a stable yard beside it, a dog asleep in the road
+  river_ford:   # ch 39: "down to the river by a ford ... with the water to the horses' bellies and the stars very cold"
+    setting: exterior
+    sheet: true
+    description: >-
+      a broad shallow river at night between low wooded banks: dark water running fast over stones, a gravel bar in the middle, a line of
+      flat stones along the bank, stars very cold overhead
+  greywood_road:   # ch 42: the King's Road days from any city, along the south edge of the Greywood
+    setting: exterior
+    sheet: true
+    description: "a wide, empty country road of packed pale earth with a stone kerb along each side, running through open farmland in autumn; along its whole north side stands the edge of an old dark wood, a long black wall of oak, birch and thorn with the last brown leaves on it; on the south side low fields and hedges and low hills; nothing but country to the horizon: no town, no city, no towers, no buildings, no crowds"
+    layout: "the road runs straight away into the distance; the wood is always on the left side of the road and the open fields on the right; empty hills and sky at the end of the road"
+  cart_overturned:   # ch 42 p49: cart_inside after the old drake knocks it over
+    setting: interior
+    description: "inside a black prison cart that has been knocked over and lies on its side: the cramped box is tipped a quarter turn, so a plank side wall is now the floor, the plank floor with its torn iron ring now stands upright as a wall on one side, and the roof stands upright as the wall on the other; the plank bench sticks out of the wall on its side; straw, splinters and loose irons have slid into a heap at the bottom; the back door, lying on its side, is smashed open, its barred slit now upright, and firelight comes through it"
+  cart_inside:   # ch 41-42: inside the black prison cart
+    setting: interior
+    sheet: true
+    description: >-
+      inside a closed black prison cart: a cramped dark box of old iron-banded planks about 2 m long and 1.4 m wide, a plank bench along the left
+      side, an iron ring bolted to the floor with a chain, a barred slit in the back door letting in a strip of light, damp straw on the floor,
+      everything smelling of old iron
+    layout: "the back door with its barred slit at the near end; the bench along the left wall; the iron ring in the middle of the floor; the front wall behind the driver's box at the far end"
+  millbeck_depot:   # ch 42: "the King's Road posting-house at the crossroads, with its sheds and its stable and its loading dock"
+    setting: exterior
+    sheet: true
+    description: >-
+      the cobbled yard of a King's Road posting-house and depot at a crossroads at dusk: long timber grain sheds with a raised loading dock, a stone
+      stable, a stone counting-house with a lit window, a stone pump in the middle of the yard, an arched gateway onto the road, and beyond it the
+      old grey-stone bridge over the Millbeck
+  charcoal_clearing:   # ch 42: "a round clearing, perhaps a hundred and fifty paces across, with the black pits of the old charcoal burners in a ring at its edge"
+    setting: exterior
+    sheet: true
+    description: >-
+      a round clearing in an old oak wood at dusk, about 110 m across: rough grass trodden flat, a ring of old black charcoal-burners' pits at its
+      edge choked with nettles, a stream in a bed of stones at the south end coming out of the wood; the Greywood standing close round it on three
+      sides, old black oak and birch and thorn, dripping; a ride leading off into the trees on the north side
+    layout: "the stream at the south end; the ride into the wood on the north side; the charcoal pits in a ring round the edge; the camp in the middle"
+    map: &clearing_map
+      size: [140, 180]
+      landmarks:
+        cart: {at: [70, 70], size: [2, 3], aliases: [prison cart, the cart, black cart], desc: the black prison cart in the middle of the clearing}
+        fires: {at: [70, 70], size: [26, 26], aliases: [fire ring, campfires], desc: the ring of camp fires round the cart, about 13 m out}
+        picket_line: {line: [[96, 55], [96, 85]], aliases: [picket line, horses], desc: the horse picket line on the east side of the camp}
+        baggage_cart: {at: [70, 100], size: [2, 4], aliases: [baggage cart, the Sister's cart], desc: the baggage cart, 30 m north of the prison cart}
+        stream: {line: [[40, 14], [100, 18]], aliases: [stream, the water], desc: the stream in its bed of stones at the south end}
+        pits: {at: [70, 70], size: [110, 110], aliases: [charcoal pits], desc: the ring of black nettle-choked charcoal pits at the edge of the clearing}
+        ride: {at: [70, 128], size: [6, 4], aliases: [ride, the north ride], desc: the opening of the ride into the wood on the north side}
+        ridge: {line: [[30, 168], [110, 168]], aliases: [the ridge, bracken], desc: the bracken ridge above the clearing on the north side}
+        treeline: {at: [70, 70], size: [118, 118], aliases: [trees, the wood, Greywood], desc: the black wall of the Greywood round the clearing}
+  clearing_ridge:   # ch 42: "I climbed a ridge above the clearing, on the north side, and lay on my belly in the bracken"
+    setting: exterior
+    sheet: true
+    description: >-
+      a bracken-covered ridge at dawn on the north side above a round clearing in an old wood, looking down through thin birches into the clearing
+      below, long threads of grey smoke going straight up in still air; the clearing itself lies below, small and far off
+    map: *clearing_map
+  greywood_pool:   # ch 42: "in the black of a pool, on a bank"
+    setting: exterior
+    sheet: false
+    description: >-
+      a black pool deep in an old oak wood at night, a nettle bank and a rotten fallen log, owls in the dark trees
+  hedge_field:   # ch 43: a hedge, the foot of a long hill, "a field with my hand on a gatepost"
+    setting: exterior
+    sheet: false
+    description: >-
+      open farmland at a cold grey dawn: a long hawthorn hedge beside a grassy verge, a wooden field gate on a stone gatepost, a long bare hill
+      rising beyond, mist in the low fields
+  cottage_washline:   # ch 43: "on a line, behind a cottage at the edge of a village"
+    setting: exterior
+    sheet: false
+    description: >-
+      the back garden of a small thatched cottage at the edge of a village in the morning: a washing line strung between two poles with a brown
+      smock, brown breeches, a grey shirt and a cap pegged on it, a hen in the yard, a ditch and a thorn bush along the bottom of the garden
+  wendle_cross_night:   # ch 43: the market cross at night, a lantern on the iron arm, the notice nailed to the post
+    setting: exterior
+    sheet: true
+    description: >-
+      the empty market square of a small grimy market town at night: trodden muddy cobbles, timber-framed houses leaning over the square, dark
+      shutters, no stalls; in the middle a weathered stone market cross on three steps with a wooden post beside it and an iron arm holding a lit
+      lantern; a cream paper notice nailed to the post, a smaller printed sheet pasted below it
+    layout: "the cross on its steps in the middle of the square; the post with the lantern arm on the cross's near side; the tanners' lane opening at the far corner"
+  quill_alley:   # ch 43: "round by the alley, behind the dyers' yard, to a door with no number on it"
+    setting: exterior
+    sheet: false
+    description: >-
+      a narrow black alley at night behind a town's dyers' yard: high wet brick walls, a stained gutter, and a low plain plank door with no number
+      on it set in the back wall of a house
+  dyer_loft:   # ch 43: "a low shed with a stained blue door and a tub in the yard that smelled of woad... There was a stair, and a loft"
+    setting: interior
+    sheet: true
+    description: >-
+      a low timber loft over a dyer's shed at dawn: bare boards, sloping rafters hung with skeins of blue-dyed wool drying, one small loft window
+      letting in grey light, a horse blanket and straw in the corner; a steep wooden stair coming up through a square hole in the floor at the
+      near end, the top stair a broad board at floor level
+    layout: "the stair hole at the near end of the loft; the small window in the far gable; the bedding in the right-hand corner under the eaves"
+  coal_barge:   # ch 44: "a coal barge with a lamp that he would not light ... under the willows at the foot of the tanners' lane"
+    setting: exterior
+    sheet: true
+    description: >-
+      a long low black coal barge on a slow black river at night: an open hold full of old sacks, a tiller at the stern, a long pole, a cold
+      unlit lamp on a hook; willow trees and low dark banks going by, stars on the water; the far lights of a small town going small behind
+    layout: "the tiller and the stern seat at the back; the open sack-filled hold in the middle with the two horses standing in it; the blunt bow at the front"
+  hill_barn:   # ch 44: "lay in barns by day"
+    setting: interior
+    sheet: false
+    description: >-
+      the inside of an old stone hill barn by day: rough stone walls, a beaten earth floor with loose hay, bright cracks of daylight between the
+      roof slates, wide double doors half open on a green hillside
+  pellam_camp:   # ch 44: "a long green flat above a river, a place called Pellam's Mill ... the sentry at the north end with his back to a tree"
+    setting: exterior
+    sheet: true
+    description: >-
+      a sellsword company's camp at dusk on a long green flat above a broad slow river: rows of brown and grey canvas tents, small cook fires with
+      blue smoke going up into a pearl-grey sky, horse-lines, wagons drawn up in a line along the river side; at the north end of the camp a single
+      big old oak tree beside the path in, a notice nailed to its trunk; an old water mill with a broken wheel far off down the river
+    layout: "the river along the east side; the wagons in a line along the river; the tents and fires in the middle; the oak and the path in at the north end; the horse-lines on the west side"
+    map:
+      size: [120, 160]
+      landmarks:
+        oak: {at: [60, 150], aliases: [tree, the tree, sentry tree, notice tree], desc: the big old oak beside the path at the north end, the notice nailed to it}
+        path_in: {line: [[60, 158], [60, 135]], aliases: [path], desc: the path into the camp from the north past the oak}
+        river: {line: [[112, 0], [112, 160]], aliases: [the river], desc: the broad slow river along the east side}
+        wagons: {line: [[100, 30], [100, 120]], aliases: [wagon line], desc: the wagons drawn up in a line along the river side}
+        wagon_box: {at: [96, 70], aliases: [wagon-box, up-ended wagon-box], desc: an up-ended wagon-box at the edge of the camp by the wagons, a seat by the fire}
+        odo_fire: {at: [70, 100], aliases: [pot, cook fire, tripod], desc: the cook fire with the black pot hung on an iron tripod over the coals}
+        fires: {at: [60, 80], size: [60, 70], aliases: [campfires], desc: the small cook fires among the tents}
+        tents: {at: [55, 80], size: [70, 80], aliases: [tent rows], desc: the rows of brown and grey canvas tents}
+        horse_lines: {line: [[15, 40], [15, 120]], aliases: [horse lines, picket], desc: the horse-lines along the west side}
+        green: {at: [60, 135], size: [40, 14], aliases: [the green, open grass], desc: the open grass between the oak and the first fires where the company gathers}
 prompt_state_keys: [time, weather]
 
 constraints:

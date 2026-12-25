@@ -1,0 +1,1103 @@
+# Part 26: The Drover (prose/chapters/ch-26.md). The same morning, at the neck of Scarrow.
+# The charge hits the line: spears break on the slag-backs' brows, Hodge goes down, the heap; Gage works the corner
+# like a pump, Tam hands him spears, Dagny's axe; tar along the line, the south company breaks, the kites, the man on
+# Dagny's right. "Hold." The heap; the herd slows; the Drover stands up and bounds down the valley, lands a hundred
+# yards off, and breathes on the south end: the gorse goes up and the smoke rolls along the neck. "Dagny. My place."
+# Up the north shoulder into the smoke; Gage: "Ash!" (he follows; Tam takes the corner, which the comic never shows).
+# In the smoke she opens the door (Radiant: light out through the skin), can't breathe against the linen, cuts it.
+# The foreleg; the head; the tail (into the rocks, ribs); the arc at knee height through the drakes; the Drover rears
+# and breathes; the sheet of light bends and breaks (left forearm burned, the jerkin sleeve gone); the sword up into
+# the dewlap to the cross; lifted and shaken; onto its neck, a quill through the thigh; the soft place at the back of
+# the skull, the door all the way open; it falls. The herd breaks. The heart: the light floods in, ribs knit, the arm
+# skins over; the heart crumbles to ash; not hungry; frightened. She burns like a beacon, damps it down; the black
+# sword; helm on; down the slope; the company standing in a ring.
+# Looks: Ash in the half-helm (25/p86) to p53; bareheaded from p54 (the helm knocked off) with blood at the mouth;
+# left jerkin and shirt sleeve burned away from the elbow and the forearm burned raw from p65; the thigh wound
+# from p72; healed (skin whole, clothes still torn and bloody) from p89; helm back on, jerkin buckled tight from p99.
+# Dagny sooty with blood in a braid from p36. The Drover dead from p78 (pose: dead, no glow).
+# Never shown: Wren's chest. The linen is cut with her hand inside her jerkin (p44), the jerkin stays laced.
+# New: prop brenna_sword_black (sheet, chained to brenna_sword). Locations scarrow_neck / scarrow_shoulder (from part 25).
+# Ledger: scarrow_neck.aftermath (the heap), scarrow_neck.fire (the south end burning), scarrow_shoulder.aftermath.
+# DRAFT 2026-12-10 for Bennet's review.
+part: 26
+part_title: The Drover
+cover: p77
+panels:
+  # ── The wall ────────────────────────────────────────────────────────────────
+  - id: p01
+    frame: bleed
+    location: scarrow_neck
+    characters: [ash_drake, slag_back]
+    pose: {ash_drake: 'a solid wall of them running straight at the viewer out of the white mist, mouths open, throats glowing orange, low on four legs', slag_back: 'three low black shapes running in front, faster than anything so heavy should run, low on four short legs'}
+    camera: {at: [500, 597], look_at: [540, 592], lens: wide, height: low}
+    shot: low wide shot straight into the charge
+    beat: windup
+    blur: "the torn mist, streaking toward the viewer"
+    action: a grey wall of scales and open mouths and glowing throats comes out of the white mist at a run, chest-high and as wide as the neck; low and black in front of it, the slag-backs
+    lighting: grey morning, mist tearing, orange glow in the backs of throats
+    text:
+      - {type: narration, text: "A grey wall."}
+  - id: p02
+    frame: full
+    location: scarrow_neck
+    characters: [slag_back]
+    pose: {slag_back: 'charging straight at the viewer, head down, low on four short thick legs'}
+    shot: low close shot of a charging slag-back, its bone face filling the frame
+    foreground: "the flat blunt shield of bone on its face, like the face of an anvil"
+    action: a slag-back charges head down, its whole face one flat blunt shield of bone like an anvil, small dull eyes under its lower edge
+    lighting: grey morning, mist
+  - id: p03
+    frame: wide
+    location: scarrow_neck
+    characters: [slag_back, iron_company]
+    pose: {slag_back: 'slamming into the spear points, low on four legs', iron_company: 'the front rank crouched behind spears that snap against the bone'}
+    camera: {at: [520, 570], look_at: [500, 590], lens: wide, height: eye}
+    tilt: -5
+    shot: wide shot along the line from in front and to the side
+    beat: impact
+    react: [spear shafts snapping into flying splinters all along the line, turf thrown up, men knocked back a step]
+    action: the herd hits the line; the spears go into the slag-backs' bony brows and snap all along the neck like a fence going over in a gale
+    lighting: grey morning, mist
+    text:
+      - {type: sfx, text: "KRRAAKK"}
+  - id: p04
+    frame: full
+    location: scarrow_neck
+    characters: [slag_back, hodge]
+    pose: {slag_back: 'ploughing straight through the front rank, low on four legs', hodge: 'falling backwards under it, arms flung up'}
+    camera: {at: [506, 591], look_at: [500, 594], lens: normal, height: low}
+    shot: low medium shot
+    beat: impact
+    react: [men thrown aside, a broken spear spinning in the air, turf and mist churned]
+    action: a slag-back goes straight through the front rank as if it isn't there; a lanky sellsword goes down under it and it keeps going
+    lighting: grey morning, mist
+  - id: p05
+    frame: full
+    location: scarrow_neck
+    characters: [ash_drake, iron_company]
+    pose: {ash_drake: 'pouring through the gap in the line, low on four legs', iron_company: 'a sellsword from the back rank stepping forward into the gap with a spear'}
+    shot: medium shot of the gap in the line
+    action: ash-drakes pour in through the hole behind the slag-back; a man from the back rank steps into the gap and the line closes, and bends
+    lighting: grey morning, mist
+  - id: p06
+    frame: wide
+    location: scarrow_neck
+    characters: [ash_drake, iron_company]
+    pose: {ash_drake: 'climbing over each other in a writhing heap on top of the spears, low on four legs', iron_company: 'the line bent backwards under the weight'}
+    camera: {at: [494, 600], look_at: [505, 594], lens: wide, height: low}
+    shot: low wide shot from behind the line
+    action: drakes climb over the ones in front, over the dead and dying, until there are drakes on top of drakes on top of the spears in a writhing heap, and the line bends back under it like a bow
+    lighting: grey morning, mist, orange glow of throats
+  - id: p07
+    frame: full
+    location: scarrow_neck
+    characters: [wren, ash_drake]
+    pose: {wren: 'thrusting the sword upward under the jaw of a drake coming over the top of the heap at her', ash_drake: 'coming down head-first off the heap, low on four legs'}
+    camera: {at: [503, 596], look_at: [500, 597], lens: wide, height: low}
+    positions: {wren: [500, 597]}
+    shot: low shot from beside the lad
+    beat: impact
+    react: [black blood spraying, the drake's head snapping back]
+    fx: [{power: wren, from: her wrists, to: her shoulders, flow: hold, shape: "thin ember lines under the skin of her forearms"}]
+    action: the small lad in the half-helm drives the sword up under the jaw of the first drake to come over the top at him
+    props: [brenna_sword]
+    lighting: grey morning, mist
+  - id: p08
+    frame: half
+    location: scarrow_neck
+    characters: [wren, ash_drake]
+    pose: {wren: 'stabbing the point into a drake''s eye', ash_drake: 'lunging, low on four legs'}
+    shot: tight close shot of a sword point and a drake's eye
+    beat: impact
+    react: [black blood spurting, the drake's head jerking back]
+    action: the sword point goes into the second drake's eye
+    props: [brenna_sword]
+    lighting: grey morning
+  - id: p09
+    frame: half
+    location: scarrow_neck
+    characters: [wren, ash_drake]
+    pose: {wren: 'kicking a burning drake in the chest with her boot', ash_drake: 'on fire along its back from its own kind''s tar, toppling backward, low on four legs'}
+    shot: medium shot
+    beat: aftermath
+    action: a third drake comes on with burning tar on its back, spat by one behind it; the lad puts a boot in its chest and drives it back onto the others
+    lighting: grey morning, the drake's back on fire
+  - id: p10
+    frame: full
+    location: scarrow_neck
+    characters: [gage, slag_back]
+    pose: {gage: 'at the corner against the gorse slope, working his spear in short hard strokes like a pump, the shaft snapping on a slag-back''s brow', slag_back: 'battering at the spear, low on four legs'}
+    camera: {at: [505, 602], look_at: [500, 598], lens: normal, height: eye}
+    positions: {gage: [500, 598]}
+    shot: medium shot of the captain at the corner, the gorse slope behind him
+    beat: impact
+    react: [the spear shaft splintering, splinters flying]
+    action: the captain holds the corner with short strokes in and out like a man working a pump; his spear snaps on a slag-back's bony brow
+    props: [company_spear, gage_pipe]
+    lighting: grey morning, mist
+  - id: p11
+    frame: inset
+    location: scarrow_neck
+    characters: [old_tam, gage]
+    pose: {old_tam: 'thrusting a fresh spear forward into the captain''s hand from behind', gage: 'only his hand in frame, closing on the new shaft'}
+    shot: close-up over Tam's shoulder
+    action: old Tam puts a fresh spear into the captain's open hand from behind without being asked
+    props: [company_spear, spear_bundle]
+    lighting: grey morning
+  - id: p12
+    frame: full
+    location: scarrow_neck
+    characters: [dagny, ash_drake]
+    pose: {dagny: 'seen from the side, facing right toward the beast, mouth wide open in a roar, both gloved hands close together near the bottom end of the haft above her head, the haft slanting up and back behind her head', ash_drake: 'on the right, coming at her over the heap, low on all four legs'}
+    shot: low medium shot of the axewoman from the side, the axe seen flat side on
+    beat: windup
+    action: Dagny roars with the long axe raised to strike, her braids pinned tight to her skull. The axe head is at the far end of the haft, up behind her head, its cutting edge turned up and forward, the way it will travel; the flat poll points back. The axe is one straight ash haft with one broad solid steel blade fixed at its far end like a woodcutter's axe, filled in solid from haft to edge, with a short flat hammer-like poll on the opposite side; no crescent, no hook, no second blade.
+    props: [dagny_axe]
+    lighting: grey morning
+  - id: p13
+    frame: inset
+    location: scarrow_neck
+    characters: [dagny, ash_drake]
+    pose: {dagny: 'on the left, bent forward at the waist, both gloved hands on the haft near its bottom end', ash_drake: 'on the right, its neck under the blade, collapsing, low on four legs'}
+    shot: close shot from the side of the axe at the end of its downward stroke, the axe seen flat side on
+    beat: aftermath
+    react: [black blood and grey scale chips thrown up]
+    action: the axe has come straight down and stopped. The haft runs almost level across the picture, from her two hands on the left to the axe head on the right. The blade hangs down from the end of the haft with its cutting edge pointing straight down, sunk into the beast's scaled neck; the flat poll points straight up. The axe is one straight ash haft with one broad solid steel blade fixed at its far end like a woodcutter's axe, filled in solid from haft to edge, with a short flat hammer-like poll on the opposite side; no crescent, no hook, no second blade.
+    props: [dagny_axe]
+    lighting: grey morning
+  - id: p14
+    frame: wide
+    location: scarrow_neck
+    characters: [ash_drake, iron_company]
+    pose: {ash_drake: 'spitting long gushes of burning black tar from the heap, low on four legs', iron_company: 'men in the line reeling back on fire, screaming'}
+    camera: {at: [494, 599], look_at: [505, 570], lens: wide, height: eye}
+    shot: wide shot along the line to the south
+    action: burning tar goes down the line to the right in long gushes; men scream and beat at their burning sleeves
+    lighting: grey morning, the hot orange light of burning tar, black smoke
+  - id: p15
+    frame: wide
+    location: scarrow_neck
+    characters: [iron_company, ash_drake]
+    pose: {iron_company: 'tiny figures at the far end of the line breaking and running back', ash_drake: 'pouring through after them'}
+    camera: {at: [494, 599], look_at: [500, 250], lens: tele, height: eye}
+    shot: telephoto down the length of the line
+    action: far off at the south end of the neck the line of one of the southern companies gives way; men run
+    lighting: grey morning, mist and smoke
+  - id: p16
+    frame: full
+    location: scarrow_neck
+    characters: [cinder_kite]
+    pose: {cinder_kite: 'twenty of them flying low over the heads of the line, wings spread wide, exactly two legs each, talons out'}
+    camera: {at: [496, 597], look_at: [540, 600], lens: wide, height: low}
+    shot: low angle looking up as the kites come over
+    action: kites come over the herd out of the mist, low, wings wide, twenty of them, silent, grey with orange showing through their wings
+    lighting: grey morning, light through their wings
+  - id: p17
+    frame: half
+    location: scarrow_neck
+    characters: [wren, cinder_kite]
+    pose: {wren: 'ducking as a kite passes just over her helm', cinder_kite: 'gliding past just overhead, talons trailing'}
+    shot: medium shot
+    action: a kite skims over the lad's helm close enough to stir the air
+    props: [brenna_sword]
+    lighting: grey morning
+  - id: p18
+    frame: half
+    location: scarrow_neck
+    characters: [corin_hessel, bram_hessel]
+    pose: {corin_hessel: 'shouting, swinging his crossbow up at the sky', bram_hessel: 'kneeling, still shooting into the heap'}
+    shot: medium two-shot
+    action: one twin shouts and swings his crossbow up to shoot at the sky; his brother keeps shooting into the heap
+    props: [hessel_crossbow]
+    lighting: grey morning
+  - id: p19
+    frame: full
+    location: scarrow_neck
+    characters: [dagny, iron_company, ash_drake]
+    pose: {dagny: 'fighting on, the axe raised high in both hands, its whole head in clear view', iron_company: 'the man on her right with both hands over his face, his spear dropped', ash_drake: 'coming down off the heap at him, low on four legs'}
+    camera: {at: [507, 594], look_at: [500, 595.5], lens: normal, height: eye}
+    positions: {dagny: [500, 596]}
+    shot: medium shot
+    action: 'the man on Dagny''s right has let go of his spear to put his hands over his face, clawed by a kite; a drake comes down off the heap at him. The axe matches its sheet exactly: one straight ash haft about 1 m long, and one big solid wedge-shaped steel head, as tall as her forearm is long, set square across the top end of the haft, with the short flat poll behind.'
+    lighting: grey morning
+    props: [dagny_axe]
+  - id: p20
+    frame: full
+    location: scarrow_neck
+    characters: [gage]
+    pose: {gage: 'at the corner with his spear, not shouting, eyes along the line'}
+    shot: medium close-up of the captain
+    action: the captain stands at the corner, soot on his face, not shouting, his voice carrying the whole length of the line
+    props: [company_spear, gage_pipe]
+    lighting: grey morning, smoke
+    text:
+      - {type: speech, speaker: gage, text: "Hold. Hold. Hold."}
+  # ── The long hold ───────────────────────────────────────────────────────────
+  - id: p21
+    frame: wide
+    location: scarrow_neck
+    characters: [ash_drake, iron_company]
+    pose: {ash_drake: 'living ones climbing a heap of the dead, coming down off it one at a time, low on four legs', iron_company: 'the line holding behind its spears'}
+    camera: {at: [494, 598], look_at: [506, 596], lens: wide, height: eye}
+    shot: wide shot from behind the line
+    action: the heap of dead drakes in front of the line has grown so high the living ones climb it and come down one at a time
+    lighting: grey morning, mist and smoke
+    text:
+      - {type: narration, text: "We held. A long time, or no time."}
+  - id: p22
+    frame: half
+    location: scarrow_neck
+    characters: [bram_hessel, corin_hessel]
+    pose: {bram_hessel: 'shooting into the heap', corin_hessel: 'back to back with him, shooting at the sky'}
+    shot: medium two-shot
+    action: the twins shoot turn and turn about, one into the heap, one into the sky, never looking round at each other
+    props: [hessel_crossbow]
+    lighting: grey morning
+  - id: p23
+    frame: half
+    location: scarrow_neck
+    characters: [old_tam, gage]
+    pose: {old_tam: 'holding a half-empty bundle of spears, broken shafts at his feet', gage: 'taking another spear'}
+    shot: medium two-shot
+    action: Tam's bundle is half gone; broken spear shafts lie round the captain's boots
+    props: [spear_bundle, company_spear]
+    lighting: grey morning
+  - id: p24
+    frame: full
+    location: scarrow_neck
+    characters: [wren]
+    pose: {wren: 'standing in the line, chest heaving, lifting her head to look over the heap'}
+    shot: medium shot
+    action: the lad, splashed with black blood, gets a breath, and another, and looks up over the heap
+    props: [brenna_sword]
+    lighting: grey morning, the mist thinning
+    text:
+      - {type: narration, text: "The herd slowed."}
+  - id: p25
+    frame: tall
+    location: scarrow_neck
+    characters: [drover, ash_drake]
+    pose: {drover: 'standing up on its four pillar legs at the far end of the valley, crest raised', ash_drake: 'the herd between, milling'}
+    camera: {at: [500, 597], look_at: [1950, 430], lens: tele, height: eye}
+    shot: telephoto over the heap up the valley
+    action: the mist has burned off; far up the valley at the head of the beck, the Drover is standing up
+    lighting: morning, the mist gone, smoke drifting
+    gap: pause
+  # ── The Drover comes ────────────────────────────────────────────────────────
+  - id: p26
+    frame: wide
+    location: scarrow_neck
+    characters: [drover, ash_drake]
+    pose: {drover: 'bounding down the valley in mid-leap, its short heavy wings open, all four legs off the ground', ash_drake: 'scattering out of its way'}
+    camera: {at: [700, 300], look_at: [1100, 450], lens: wide, height: eye}
+    shot: wide shot from the side of the valley
+    beat: windup
+    action: the Drover comes down the valley like a landslide, bounding thirty feet at a time over the backs of its own herd, its short wings opening and beating once at each stride
+    lighting: morning, dust
+  - id: p27
+    frame: full
+    location: scarrow_neck
+    characters: [drover, ash_drake]
+    pose: {drover: 'one great foot coming down on the herd', ash_drake: 'crushed and scattering, low on four legs'}
+    shot: low close shot of a huge foot landing
+    beat: impact
+    react: [the ground jumping, dust thrown in a ring, drakes flung aside]
+    action: a foot as thick as an old tree comes down among the drakes; some scatter, some are crushed
+    lighting: morning, dust
+  - id: p28
+    frame: bleed
+    location: scarrow_neck
+    characters: [drover]
+    pose: {drover: 'landed and standing square on its four pillar legs facing the line, crest fully raised, the dewlap under its jaw swelling'}
+    camera: {at: [500, 597], look_at: [590, 560], lens: wide, height: low}
+    shot: low wide shot from the line up at the dragon a hundred yards off
+    beat: aftermath
+    react: [dust still rolling out from where it landed, the valley floor cracked]
+    action: the Drover lands a hundred yards in front of the neck and stops; the whole valley shakes; its crest is up, every quill on end
+    lighting: morning, dust and smoke
+  - id: p29
+    frame: full
+    location: scarrow_neck
+    characters: [drover, wren]
+    pose: {drover: 'standing, its head lowered, looking along the line', wren: 'small in the foreground, seen from behind in the line'}
+    facing: {wren: back}
+    camera: {at: [497, 597], look_at: [590, 560], lens: normal, height: eye}
+    positions: {wren: [500, 597], drover: [590, 560]}
+    shot: over-the-shoulder shot from behind the lad
+    action: from behind the small lad, the dragon fills the view; its head alone is the size of a cart and its heaving chest the height of a house wall
+    props: [brenna_sword]
+    lighting: morning, smoke
+  - id: p30
+    frame: inset
+    location: scarrow_neck
+    characters: [drover]
+    pose: {drover: 'its small amber eye moving slowly along the line'}
+    shot: extreme close-up of the dragon's eye
+    action: a small deep-set amber eye under a heavy bony brow moves along the line from end to end, measuring
+    lighting: morning
+  - id: p31
+    frame: full
+    location: scarrow_neck
+    characters: [drover]
+    pose: {drover: 'mouth opening wide, a white glow rising in the back of its throat'}
+    shot: low close shot of the dragon's head
+    beat: windup
+    action: the Drover opens its mouth; a white glow comes up in the back of its throat
+    lighting: morning, a white glow from its throat
+  - id: p32
+    frame: wide
+    location: scarrow_neck
+    characters: [drover, iron_company]
+    pose: {drover: 'breathing a long rolling flood of fire to its left, away from the viewer''s end', iron_company: 'tiny figures at the far south end engulfed'}
+    camera: {at: [494, 599], look_at: [520, 250], lens: wide, height: eye}
+    shot: wide shot down the line to the south
+    beat: impact
+    react: [the gorse on the south shoulder bursting into flame, the burned willows alight, a black wall of smoke boiling up]
+    action: not on us, not first; the fire goes out of it in a long rolling flood, white at the heart, onto the south end of the line, the gorse on the south shoulder above it and the burned willows
+    lighting: morning, the white-hot glare of dragon fire far down the line
+    text:
+      - {type: narration, text: "Not on us. Not first."}
+  - id: p33
+    frame: wide
+    location: scarrow_neck
+    characters: []
+    style_ref: panels/24-p01.png
+    camera: {at: [494, 599], look_at: [500, 200], lens: tele, height: eye}
+    shot: telephoto of the burning south end
+    action: the south shoulder is alight from top to bottom; a black wall of smoke rolls down the burning hillside and along the line toward the camera, thick and choking
+    lighting: morning, orange firelight under a black wall of smoke
+  - id: p34
+    frame: full
+    location: scarrow_neck
+    characters: [drover]
+    pose: {drover: 'turning its head along the line, still breathing fire'}
+    shot: medium-wide shot of the dragon in profile
+    action: the Drover turns its head along the line, still breathing, and the fire comes with it toward the middle, toward us
+    lighting: morning, white fire, black smoke
+  # ── My place ────────────────────────────────────────────────────────────────
+  - id: p35
+    frame: full
+    location: scarrow_neck
+    characters: [wren]
+    pose: {wren: 'standing in the line, turning her head to look at the smoke rolling toward her'}
+    shot: medium close-up
+    action: the lad watches the black smoke roll up the neck from the right, the way he wanted it
+    props: [brenna_sword]
+    lighting: morning, black smoke coming in from the right
+  - id: p36
+    frame: full
+    location: scarrow_neck
+    characters: [wren, dagny]
+    pose: {wren: turning to the axewoman, dagny: 'looking down at the lad, her face black with soot'}
+    camera: {at: [507, 595], look_at: [500, 596.5], lens: normal, height: eye}
+    positions: {wren: [500, 597], dagny: [500, 596]}
+    blocking: the small lad on the right turns to the big axewoman on the left
+    shot: medium two-shot
+    action: the lad speaks to Dagny; her face is black with soot and there is blood that isn't hers in one braid
+    props: [brenna_sword, dagny_axe]
+    lighting: morning, smoke
+    text:
+      - {type: speech, speaker: wren, text: "Dagny. My place.", at: [0.751, 0.056], to: [0.725, 0.154]}
+  - id: p37
+    frame: full
+    location: scarrow_neck
+    characters: [wren, dagny, gage]
+    pose: {wren: 'stepping backward out of the line', dagny: 'moving sideways into the gap, her shoulder against the captain''s', gage: 'at the corner, fighting'}
+    camera: {at: [494, 600], look_at: [500, 597], lens: normal, height: eye}
+    positions: {wren: [498, 597], dagny: [500, 597], gage: [500, 598]}
+    shot: medium shot from behind the line
+    action: the lad steps back out of the line; Dagny moves into the gap without a word, her shoulder against the captain's
+    props: [brenna_sword, dagny_axe, company_spear]
+    lighting: morning, smoke
+  - id: p38
+    frame: wide
+    location: scarrow_neck
+    characters: [wren, bram_hessel, corin_hessel]
+    facing: {wren: back}
+    pose: {wren: 'climbing up the gorse slope away from the line into the smoke', bram_hessel: 'kneeling, shooting', corin_hessel: 'kneeling, shooting'}
+    camera: {at: [496, 594], look_at: [505, 615], lens: wide, height: eye}
+    positions: {wren: [503, 610], bram_hessel: [497, 597], corin_hessel: [497, 596]}
+    shot: wide shot from behind the twins
+    action: the lad goes back past the kneeling twins and up the steep gorse slope of the north shoulder into the smoke; the smoke comes over him
+    props: [brenna_sword]
+    lighting: morning, black smoke rolling over the slope
+  - id: p39
+    frame: full
+    location: scarrow_neck
+    characters: [gage]
+    pose: {gage: 'twisting round at the corner, shouting up the slope'}
+    shot: medium close-up
+    action: the captain twists round at the corner and roars after the lad
+    props: [company_spear, gage_pipe]
+    lighting: morning, smoke
+    text:
+      - {type: shout, speaker: gage, text: "ASH!"}
+  - id: p40
+    frame: inset
+    location: scarrow_shoulder
+    characters: [gage]
+    pose: {gage: 'only his legs and boots in frame, crashing up through the gorse'}
+    shot: close shot of boots in gorse
+    action: heavy boots crash up through the gorse into the smoke
+    lighting: morning, smoke
+    text:
+      - {type: sfx, text: "KRSH"}
+  # ── The door ────────────────────────────────────────────────────────────────
+  - id: p41
+    frame: full
+    location: scarrow_shoulder
+    characters: [wren]
+    pose: {wren: 'standing in the smoke in the half-helm, arms a little out from her sides, light pouring off her'}
+    camera: {at: [508, 616], look_at: [510, 618], lens: normal, height: eye}
+    shot: medium shot in the smoke
+    fx: [{power: wren, from: her skin, to: the air around her, flow: strike, shape: "ember-red light leaving her body, out along her arms and off her fingertips, a flicker off her shoulders and the top of her helm like the edge of a fire"}]
+    action: in the smoke the lad lets go; red light comes out through his skin, along his arms and off the ends of his fingers, off his shoulders and helm in a flicker like the edge of a fire; the smoke round him goes red
+    props: [brenna_sword]
+    lighting: thick black smoke lit red from within by the ember light coming off her
+  - id: p42
+    frame: full
+    location: scarrow_shoulder
+    characters: [wren]
+    pose: {wren: 'doubled over, one hand pressed flat to her chest, mouth open, unable to breathe'}
+    shot: medium close-up
+    fx: [{power: wren, from: her skin, to: the air around her, flow: hold, shape: "the ember aura flickering and choked"}]
+    action: the lad doubles over, mouth open, unable to get air, the light round him choking and flickering; spots swim in front of his eyes
+    lighting: red-lit smoke
+  - id: p43
+    frame: inset
+    location: scarrow_shoulder
+    characters: [wren]
+    pose: {wren: 'only her hand in frame, pushed inside the laced front of her jerkin holding a short knife'}
+    shot: close-up of a hand at the front of a laced jerkin
+    action: a small hand with a short knife pushes in through the laced front of the brown leather jerkin and cuts something underneath; the jerkin stays laced
+    props: [belt_knife]
+    lighting: red-lit smoke
+  - id: p44
+    frame: full
+    location: scarrow_shoulder
+    characters: [wren]
+    pose: {wren: 'straightening, head back, dragging in a huge breath, light flaring up off her'}
+    shot: low medium shot
+    fx: [{power: wren, from: her chest, to: the air around her, flow: strike, shape: "the ember aura flaring up bright with the breath, like a fire when the damper opens"}]
+    react: [the gorse round her boots catching fire]
+    action: the lad straightens and breathes all the way down; the light flares up with the breath like a fire when you open the damper, and the gorse round him catches
+    props: [brenna_sword]
+    lighting: bright ember-red light from her body, black smoke
+  - id: p45
+    frame: wide
+    location: scarrow_shoulder
+    characters: [wren]
+    pose: {wren: 'running up the gorse slope through the smoke, trailing red light'}
+    camera: {at: [500, 612], look_at: [515, 625], lens: wide, height: low}
+    shot: low wide shot
+    blur: "the smoke, streaking past"
+    action: the lad runs up the slope through the smoke at a run, a red light in the black, and comes out above it
+    props: [brenna_sword]
+    lighting: black smoke, ember-red light
+  - id: p46
+    frame: bleed
+    location: scarrow_shoulder
+    characters: [wren, drover]
+    pose: {wren: 'small in the foreground at the top of the frame, crouched on the gorse slope above, about to spring, light flickering off her', drover: 'below her at the foot of the slope, broadside on, its head turned away from her down along the line, breathing fire, its near foreleg planted at the bottom of the gorse'}
+    camera: {at: [520, 632], look_at: [530, 608], lens: wide, height: high}
+    positions: {wren: [522, 624], drover: [530, 608]}
+    shot: high shot from up the slope behind the lad, looking down at the dragon's back
+    action: below on the right, broadside on at the foot of the slope forty feet off, the Drover pours fire away down the line; its near foreleg is a column of dun scales as thick as a tree; the lad is above it
+    lighting: black smoke, the white glare of its fire away to the left, the red flicker off the lad
+  - id: p47
+    frame: full
+    location: scarrow_shoulder
+    camera: {at: [515, 615], look_at: [522, 620], lens: wide, height: low}
+    positions: {wren: [522, 618]}
+    characters: [wren]
+    pose: {wren: 'leaping down the slope, the sword drawn far back over her shoulder in both hands, body one long diagonal'}
+    shot: low dramatic shot as she comes down the slope
+    beat: windup
+    fx: [{power: wren, from: her arms, to: the blade, flow: gather, shape: "ember light running down her arms into the sword"}]
+    action: the lad comes down the slope at it with the sword drawn back, light running down his arms into the blade
+    props: [brenna_sword]
+    lighting: smoke, red light from her
+  - id: p48
+    frame: bleed
+    location: scarrow_shoulder
+    camera: {at: [512, 612], look_at: [525, 610], lens: wide, height: low}
+    positions: {wren: [522, 613], drover: [530, 608]}
+    characters: [wren, drover]
+    pose: {wren: 'at the end of a huge swing, the blade past the foreleg', drover: 'its foreleg split open above the joint, low on its four legs'}
+    shot: wide shot from low beside the foreleg
+    beat: impact
+    fx: [{power: wren, from: the blade, to: the dragon's foreleg, flow: strike, shape: "a long red arc of light thrown past the end of the sword through the smoke"}]
+    react: [the scales opening like bark under an axe, a spray of dark blood, smoke torn in a curve along the arc]
+    action: the swing goes on past the end of the blade in a long red arc through the smoke and hits the foreleg above the joint; the scales open like bark under an axe
+    props: [brenna_sword]
+    lighting: smoke lit by a red arc of light
+  - id: p49
+    frame: full
+    location: scarrow_shoulder
+    camera: {at: [518, 620], look_at: [527, 608], lens: wide, height: low}
+    positions: {drover: [530, 608]}
+    characters: [drover]
+    pose: {drover: 'screaming, mouth wide, the fire cut off, its head whipping round toward the viewer'}
+    shot: low close shot of the dragon's head turning
+    action: the Drover screams, high, from a throat that has only ever called; the fire stops, and the huge head swings round
+    lighting: smoke, no fire now
+    text:
+      - {type: sfx, text: "SKREEEEE", at: [0.374, 0.577]}
+  - id: p50
+    frame: full
+    location: scarrow_shoulder
+    camera: {at: [535, 618], look_at: [522, 614], lens: wide, height: low}
+    positions: {wren: [522, 614], drover: [528, 608]}
+    characters: [wren, drover]
+    pose: {wren: 'thrown flat on her face in the gorse', drover: 'its huge head and open mouth sweeping over her, low on its four legs'}
+    shot: low shot along the gorse
+    beat: aftermath
+    react: [the gorse flattened by the wind of it, smoke ripped apart]
+    action: the head comes round at the lad the size of a cart, mouth open; he goes flat in the gorse and it goes over him
+    lighting: smoke
+  - id: p51
+    frame: wide
+    location: scarrow_shoulder
+    characters: [drover, wren]
+    pose: {drover: 'its tail as thick as a tree sweeping round low out of the smoke', wren: 'getting up on one knee, turning too late'}
+    camera: {at: [516, 625], look_at: [535, 622], lens: wide, height: low}
+    positions: {wren: [522, 624]}
+    shot: low wide shot
+    beat: windup
+    blur: "the tail, smeared with speed"
+    action: a grey shape comes out of the smoke at the height of the lad's ribs, the dragon's tail swinging round the other way
+    lighting: smoke
+  - id: p52
+    frame: full
+    location: scarrow_shoulder
+    camera: {at: [530, 630], look_at: [521, 630], lens: normal, height: eye}
+    positions: {wren: [521, 630]}
+    characters: [wren]
+    pose: {wren: 'flung through the air, body folded around the blow, the helm flying off her head'}
+    shot: medium shot in mid-air
+    beat: impact
+    react: [the helm spinning away, a burst of gorse and smoke]
+    action: the tail hits the lad; he goes thirty feet through the air, folded round the blow, the half-helm flying off
+    lighting: smoke
+  - id: p53
+    frame: full
+    location: scarrow_shoulder
+    characters: [wren]
+    pose: {wren: 'crumpled on her side across grey rocks, bareheaded, blood running from her mouth, light flickering off her'}
+    camera: {at: [516, 640], look_at: [520, 642], lens: normal, height: low}
+    shot: low medium shot
+    beat: aftermath
+    fx: [{power: wren, from: her skin, to: the air around her, flow: hold, shape: "the ember aura guttering like a lamp in a draught"}]
+    action: the bareheaded lad lies crumpled on the rocks at the top of the gorse, his mouth full of blood, the light flickering off him like a lamp in a draught
+    lighting: smoke, a weak red flicker
+    text:
+      - {type: narration, text: "Two ribs. Maybe three."}
+  - id: p54
+    frame: full
+    location: scarrow_shoulder
+    camera: {at: [520, 640], look_at: [528, 612], lens: wide, height: low}
+    positions: {drover: [528, 612]}
+    characters: [drover]
+    pose: {drover: 'standing, the dewlap under its jaw swollen huge, calling'}
+    shot: low shot up at its throat
+    action: the Drover calls, the fold under its jaw swelling like a bellows
+    lighting: smoke
+  - id: p55
+    frame: full
+    location: scarrow_shoulder
+    characters: [ash_drake]
+    pose: {ash_drake: 'four of them coming up the slope out of the smoke, low in the gorse, low on four legs'}
+    camera: {at: [520, 642], look_at: [535, 630], lens: wide, height: low}
+    shot: low shot from the rocks down the slope
+    action: four drakes from the edge of the herd come up the slope at the viewer out of the smoke, low in the gorse
+    lighting: smoke, their throats glowing
+  - id: p56
+    frame: full
+    location: scarrow_shoulder
+    camera: {at: [528, 638], look_at: [520, 642], lens: normal, height: eye}
+    positions: {wren: [520, 642]}
+    characters: [wren]
+    pose: {wren: 'on her feet on the rocks, swaying, the sword dragged up level in both hands, blood on her chin'}
+    shot: medium shot
+    beat: windup
+    fx: [{power: wren, from: her chest, to: the blade, flow: gather, shape: "red light crawling back into the sword"}]
+    action: the lad gets up somehow and gets the sword up, and the light back into it
+    props: [brenna_sword]
+    lighting: smoke, red light
+  - id: p57
+    frame: bleed
+    location: scarrow_shoulder
+    camera: {at: [512, 644], look_at: [530, 634], lens: wide, height: low}
+    positions: {wren: [520, 642], ash_drake: [535, 632]}
+    characters: [wren, ash_drake]
+    pose: {wren: 'at the end of a flat two-handed swing, seen from the side, both hands together on the black leather grip, the plain straight grey steel blade pointing away from the body at knee height, its whole length in clear view from crossguard to point', ash_drake: 'four of them cut down in the gorse, low on four legs'}
+    shot: wide low shot across the slope
+    beat: impact
+    fx: [{power: wren, from: the swing, to: the drakes, flow: strike, shape: 'a flat curved red arc out in the air across the slope at knee height, well clear of the sword: the sword is a straight steel blade of normal length, the arc is separate light ahead of it'}]
+    react: [the gorse sheared off flat along the arc, the drakes falling in pieces, smoke cut in a line]
+    action: the lad has swung flat across the slope; the sword is a solid plain grey steel longsword with a straight crossguard, not glowing and not made of light; a separate thin arc of red light flies out ahead of the blade through the smoke at knee height and the drakes go down in the gorse
+    props: [brenna_sword]
+    lighting: smoke lit by a flat red arc
+  - id: p58
+    frame: tall
+    location: scarrow_shoulder
+    characters: [drover]
+    pose: {drover: 'reared up on its hind legs above the smoke, its two short wings spread wide, crest up, chest swelling, a white glow rising in its throat'}
+    camera: {at: [520, 640], look_at: [528, 612], lens: wide, height: low}
+    shot: worm's-eye shot up at the reared dragon
+    beat: windup
+    action: the Drover rears on its hind legs above the smoke, wings open, crest up; the glow comes up in the back of its throat, white, the way a forge goes white
+    lighting: smoke, a white-hot glow from its throat
+  - id: p59
+    frame: full
+    location: scarrow_shoulder
+    camera: {at: [526, 644], look_at: [520, 640], lens: normal, height: eye}
+    positions: {wren: [520, 641]}
+    characters: [wren]
+    pose: {wren: 'feet braced on the rocks, left hand thrown up, palm out'}
+    shot: medium shot from beside her
+    beat: windup
+    fx: [{power: wren, from: her left palm, to: the air in front of her, flow: strike, shape: "a curved sheet of red light spreading out of her palm like a cloak, red and black at its edges"}]
+    action: the lad puts his left hand up; light comes out of it in a curved sheet, red and black at the edges, between him and the fire
+    props: [brenna_sword]
+    lighting: red light from the shield, white glare beyond
+  - id: p60
+    frame: bleed
+    location: scarrow_shoulder
+    camera: {at: [516, 646], look_at: [524, 622], lens: wide, height: low}
+    positions: {wren: [520, 641], drover: [526, 618]}
+    characters: [wren, drover]
+    pose: {wren: 'braced behind the curved sheet of light, arm out, ribs grinding', drover: 'reared, breathing a white-hot torrent of fire down at her'}
+    shot: wide low shot from behind and beside the lad
+    beat: impact
+    fx: [{power: wren, from: her left palm, to: the fire, flow: hold, shape: "the curved red sheet splitting the dragon's fire, bending back toward her like a sail in a gale"}]
+    react: [the fire splitting and roaring past on either side, the gorse behind her bursting into flame, the rocks cracking in the heat]
+    action: the fire hits the sheet of light and splits and goes past him on either side; the gorse behind goes up and the rocks crack; the sheet bends back toward him under the weight like a sail in a gale
+    lighting: blinding white fire, red light, black smoke
+  - id: p61
+    frame: full
+    location: scarrow_shoulder
+    camera: {at: [524, 642], look_at: [520, 641], lens: normal, height: eye}
+    positions: {wren: [520, 641]}
+    characters: [wren]
+    pose: {wren: 'twisting her shoulder into the blast as the shield shatters, her left forearm caught in the fire'}
+    shot: medium close shot
+    beat: impact
+    fx: [{power: wren, from: her left palm, to: the air, flow: strike, shape: "the red sheet shattering into sparks"}]
+    react: [the sheet of light breaking apart into red sparks, flame washing over her arm]
+    action: the sheet breaks; the last of the fire comes through; the lad turns his shoulder to it and it goes over his left arm from the elbow to the wrist
+    lighting: white fire, sparks
+  - id: p62
+    frame: inset
+    location: scarrow_shoulder
+    characters: [wren]
+    pose: {wren: 'curled on the rocks, mouth open with no sound, eyes squeezed shut'}
+    shot: close-up of her face, the arm out of frame
+    action: the lad's face, mouth open on a scream there's no breath for
+    lighting: smoke, firelight
+  - id: p63
+    frame: full
+    location: scarrow_shoulder
+    characters: [drover]
+    pose: {drover: 'down on all four legs again, lunging up the slope with its mouth open'}
+    camera: {at: [520, 638], look_at: [526, 618], lens: wide, height: low}
+    shot: low shot down the slope into the open mouth
+    foreground: "the dragon's open mouth of short thick yellow teeth coming at the lens"
+    action: the Drover comes down on all fours and comes up the slope with its mouth open
+    lighting: smoke
+  - id: p64
+    frame: full
+    location: scarrow_shoulder
+    camera: {at: [512, 628], look_at: [522, 625], lens: wide, height: low}
+    positions: {wren: [520, 630], drover: [524, 620]}
+    characters: [wren, drover]
+    pose: {wren: 'running down the slope straight at it, ducking under the head', drover: 'its head coming down at her, low on four legs'}
+    shot: low shot from the side
+    beat: windup
+    action: the lad doesn't run away; he goes forward, down the slope at it, under the head as it comes down, under the jaw, toward the fold of skin swollen from the call
+    props: [brenna_sword]
+    lighting: smoke
+  - id: p65
+    frame: bleed
+    location: scarrow_shoulder
+    camera: {at: [522, 623], look_at: [523, 617], lens: wide, height: low}
+    positions: {wren: [522, 622], drover: [524, 618]}
+    characters: [wren, drover]
+    pose: {wren: 'under the dragon''s jaw, driving the sword straight up with both hands into the hanging dewlap, all her light going into it', drover: 'its head above her, the sword deep in its throat'}
+    shot: worm's-eye shot from under the dragon's jaw
+    beat: impact
+    fx: [{power: wren, from: her arms, to: the blade, flow: strike, shape: all the red light she has pouring up the sword into the dragon's throat}]
+    react: [fire spurting out round the blade from the wound, the dewlap convulsing]
+    action: the lad puts the sword up into the swollen fold under the throat with both hands and all the light he has; it goes in to the cross
+    props: [brenna_sword]
+    lighting: red light, fire spurting from the wound
+    text:
+      - {type: narration, text: "It went in to the cross.", at: [0.267, 0.96]}
+  - id: p66
+    frame: tall
+    location: scarrow_shoulder
+    camera: {at: [510, 630], look_at: [522, 620], lens: wide, height: low}
+    positions: {wren: [522, 620], drover: [524, 616]}
+    characters: [drover, wren]
+    pose: {drover: 'lifting its head high and shaking it like a dog with a rat', wren: 'hanging from the sword hilt under its jaw twenty feet off the ground, legs dangling, both hands locked on the grip'}
+    shot: low wide shot looking up
+    beat: aftermath
+    react: [long burning strings of fire dripping from the wound onto her hands and arms]
+    action: the dragon lifts its head and the lad with it, hanging from the sword, ten feet, twenty, up into the smoke; it shakes its head; fire drips down round the blade in long burning strings
+    props: [brenna_sword]
+    lighting: smoke, dripping fire
+  - id: p67
+    frame: full
+    location: scarrow_shoulder
+    camera: {at: [510, 630], look_at: [522, 620], lens: wide, height: low}
+    positions: {wren: [520, 622], drover: [524, 616]}
+    characters: [wren, drover]
+    pose: {wren: 'thrown through the air, the sword torn free in her hand', drover: 'its head flung sideways'}
+    shot: medium shot
+    beat: aftermath
+    action: it shakes again; the sword comes out and the lad goes flying
+    props: [brenna_sword]
+    lighting: smoke
+  - id: p68
+    frame: full
+    location: scarrow_shoulder
+    camera: {at: [510, 620], look_at: [518, 612], lens: normal, height: eye}
+    positions: {wren: [518, 612], drover: [526, 612]}
+    react: [the quills of the crest bent and snapping round her, a spray of blood from her thigh]
+    characters: [wren, drover]
+    pose: {wren: 'astride the dragon''s neck among the quills behind its head, one hand clenched on a quill, one spear-long quill driven through her right thigh', drover: 'its neck under her'}
+    shot: medium shot of her on its neck
+    beat: impact
+    action: the lad comes down on the dragon's neck among the quills of its crest, legs either side of its spine; one quill has gone through his thigh
+    props: [brenna_sword]
+    lighting: smoke
+  - id: p69
+    frame: wide
+    location: scarrow_shoulder
+    camera: {at: [505, 630], look_at: [525, 612], lens: wide, height: eye}
+    positions: {wren: [518, 612], drover: [526, 612]}
+    characters: [drover, wren]
+    pose: {drover: 'bucking and rolling, its short wings beating, lifting just off the ground on all four legs', wren: clinging to its neck}
+    shot: wide shot
+    tilt: -3
+    react: [the slope jumping, gorse and rocks thrown up, smoke whirling]
+    action: the Drover goes mad, bucking and rolling and throwing its head; its wings beat and it lifts a little off the ground, and can't fly, and comes down again; the slope jumps
+    lighting: smoke
+    focus: [0, 0.5]
+    ratio: 0.8
+  - id: p70
+    frame: full
+    location: scarrow_shoulder
+    camera: {at: [516, 616], look_at: [518, 611], lens: normal, height: high}
+    positions: {wren: [518, 612]}
+    characters: [wren]
+    pose: {wren: 'clinging to a quill with her left hand, turning the sword point-down in her right'}
+    shot: medium close shot from behind and above her
+    action: holding a quill with one hand, the lad turns the sword over in the other, point down, over the place at the back of the skull where the head joins the neck
+    props: [brenna_sword]
+    lighting: smoke
+    text:
+      - {type: narration, text: "They never let you near it."}
+  - id: p71
+    frame: full
+    location: scarrow_shoulder
+    camera: {at: [519, 608], look_at: [518, 612], lens: normal, height: low}
+    positions: {wren: [518, 612]}
+    characters: [wren]
+    pose: {wren: 'raising the sword point-down in both hands, her eyes burning ember, light pouring off her'}
+    shot: low close shot of her face and the raised sword
+    beat: windup
+    fx: [{power: wren, from: her whole body, to: the blade, flow: gather, shape: "every bit of her light pouring into the sword, the blade white at the heart and red round it, the colour of the inside of a forge"}]
+    action: the lad opens the door all the way; his eyes burn like two coals; the sword goes white at the heart and red round it, the colour of the inside of a forge
+    props: [brenna_sword]
+    lighting: white-hot and ember light from the blade lighting her face from above
+  - id: p72
+    frame: bleed
+    splash: true
+    location: scarrow_shoulder
+    camera: {at: [513, 617], look_at: [520, 612], lens: normal, height: high}
+    positions: {wren: [520, 612], drover: [522, 612]}
+    characters: [wren, drover]
+    pose: {wren: 'sitting astride the back of the dragon''s thick neck just behind its skull, a leg either side, among the quills, driving the white-hot sword straight down into the back of the skull with both hands', drover: 'on all four legs, seen from the side from its blunt snout to its shoulder, one head on one thick neck, its head jerking up, jaw open'}
+    shot: side view of the dragon's head, neck and shoulder, with the small rider on its neck
+    beat: impact
+    fx: [{power: wren, from: the blade, to: the back of the skull, flow: strike, shape: "a burst of white and red light where the blade goes in"}]
+    react: [a ring of light bursting out from the blade, the quills of the crest blown flat, smoke blasted outward]
+    action: the lad, riding the dragon, puts the sword into the back of its skull, with both hands, all the way to the cross, and leans on it
+    props: [brenna_sword]
+    lighting: a burst of white and ember light in the smoke
+  - id: p73
+    frame: full
+    location: scarrow_shoulder
+    camera: {at: [510, 612], look_at: [516, 612], lens: normal, height: eye}
+    positions: {drover: [524, 612]}
+    characters: [drover]
+    pose: {drover: 'utterly still, wings stopped, the dewlap slack, eyes going dull, dark blood pouring from a deep wound at the back of its skull, down through the quills and the side of its neck, and running from its nostrils and the corner of its mouth'}
+    shot: close shot of its bloodied head
+    action: it doesn't scream; it goes still all at once; its wings stop, its head stops, the fold under its jaw goes slack
+    lighting: smoke
+    gap: pause
+  - id: p74
+    frame: tall
+    location: scarrow_shoulder
+    blocking: exactly one dragon in the picture
+    camera: {at: [505, 628], look_at: [524, 614], lens: wide, height: low}
+    positions: {wren: [518, 614], drover: [526, 614]}
+    characters: [drover, wren]
+    pose: {drover: 'toppling over sideways like a great tree, dead, no glow, one head, exactly four thick legs, the two on the near side lifting off the ground', wren: 'small beside it, thrown clear of its neck, falling on her back through the air, both arms flung up, both legs together and bent at the knee, the body in one simple readable curve'}
+    shot: wide low shot
+    beat: aftermath
+    react: [drakes in the gorse below crushed under it, gorse and smoke bursting up]
+    action: the Drover goes over sideways onto the slope slowly the way a great tree goes; the lad comes off its neck and goes with it
+    lighting: smoke, dead, no glow
+  - id: p75
+    frame: wide
+    location: scarrow_shoulder
+    characters: [wren, drover]
+    pose: {wren: 'lying on her back in the gorse beside the dragon''s head, bareheaded, motionless, faint red light flickering at her edges', drover: 'dead, lying on its side, the right way up, the eye above the jaw, exactly four legs limp toward the front, no glow'}
+    camera: {at: [508, 630], look_at: [514, 618], lens: wide, height: high}
+    positions: {wren: [512, 621], drover: [526, 614]}
+    shot: high wide shot
+    action: the lad lies on his back in the gorse beside the huge dead head, smoke going over him
+    lighting: thinning smoke, a faint red flicker off the lad
+  # ── The herd breaks ─────────────────────────────────────────────────────────
+  - id: p76
+    frame: wide
+    location: scarrow_neck
+    characters: [ash_drake, slag_back]
+    pose: {ash_drake: 'stopped all over the valley, heads turning every way, low on four legs', slag_back: 'stopped among them'}
+    camera: {at: [500, 597], look_at: [800, 450], lens: wide, height: eye}
+    shot: wide shot over the heap into the valley
+    action: the call has stopped; out in the valley the herd stands and turns its heads east, west, every way, looking for it
+    lighting: morning, smoke drifting
+  - id: p77
+    frame: wide
+    location: scarrow_ridge
+    characters: [ash_drake, slag_back, cinder_kite]
+    pose: {ash_drake: 'scattering every way up the slopes in ones and twos and tens', slag_back: 'running off', cinder_kite: 'flapping away'}
+    camera: {at: [205, 420], look_at: [1000, 420], lens: wide, height: high}
+    shot: high wide view of the valley
+    action: the herd breaks and runs every way at once, up the valley, out over the shoulders, scattering like sheep when the dog's gone
+    lighting: morning, smoke over the neck
+  - id: p78
+    frame: full
+    location: scarrow_shoulder
+    blocking: straight down from above, only the lad, the crushed gorse, smoke and a few grey stones fill the frame; no dragon, no animal and no horizon in the picture
+    characters: [wren]
+    pose: {wren: 'lying on her back in the gorse looking up, red light flickering round her hands and hair, unable to move'}
+    camera: {at: [512, 623], look_at: [512, 621], lens: normal, height: overhead}
+    shot: overhead shot looking straight down at her
+    fx: [{power: wren, from: her skin, to: the air, flow: hold, shape: "long red flickers of light round her hands and hair that won't stop"}]
+    action: the lad lies on his back with blood at his mouth, the light still coming off him in long red flickers round his hands and his hair; he can't make it stop
+    lighting: thinning smoke, red flicker
+    text:
+      - {type: narration, text: "A true dragon still nearly kills you."}
+  - id: p79
+    frame: inset
+    location: scarrow_shoulder
+    characters: [wren]
+    pose: {wren: 'lying on her back, eyes open, staring up'}
+    shot: close-up of her face
+    action: the lad's face, staring up at the smoke, not getting up
+    lighting: thinning smoke
+    text:
+      - {type: narration, text: "Get up. They'll come."}
+  # ── The heart ───────────────────────────────────────────────────────────────
+  - id: p80
+    frame: full
+    location: scarrow_shoulder
+    blocking: exactly one dragon in the picture, the dead one behind her
+    camera: {at: [518, 626], look_at: [522, 620], lens: normal, height: eye}
+    positions: {wren: [522, 620], drover: [526, 614]}
+    characters: [wren, drover]
+    pose: {wren: 'rolling over and getting up onto her knees in the gorse, one hand pressed under her breastbone', drover: 'dead, lying on its side on the slope behind her, the right way up, its broad blunt head and its dun scaled back toward the viewer, its short wings folded, no glow'}
+    shot: medium shot
+    action: something turns over under the lad's breastbone, slow and heavy and hot; he rolls over and gets to his knees
+    lighting: thinning smoke
+    text:
+      - {type: narration, text: "The shard turned over."}
+  - id: p81
+    frame: full
+    location: scarrow_shoulder
+    blocking: exactly one dragon in the picture, only its chest and one foreleg in frame
+    characters: [wren, drover]
+    pose: {wren: 'kneeling at the dead dragon''s chest, setting the sword''s edge against it behind the foreleg', drover: 'dead, lying on its side, one huge barrel chest like a wall filling the left of the picture, one thick foreleg stretched out limp in front of it, no glow'}
+    camera: {at: [520, 624], look_at: [524, 616], lens: normal, height: eye}
+    positions: {wren: [522, 620], drover: [526, 614]}
+    shot: medium shot
+    action: the great dun wall of the dragon's chest is a yard from the kneeling lad; he puts the sword to it behind the foreleg, where the heart lies
+    props: [brenna_sword_black]
+    lighting: thinning smoke
+  - id: p82
+    frame: full
+    location: scarrow_shoulder
+    blocking: exactly one dragon in the picture, the one she is cutting; nothing behind her but burning gorse, smoke and the valley
+    camera: {at: [518, 626], look_at: [523, 618], lens: normal, height: eye}
+    positions: {wren: [522, 620], drover: [526, 614]}
+    characters: [wren, drover]
+    pose: {wren: 'cutting into the dragon''s side', drover: 'dead, on its side, its flank filling the foreground and running out of frame, no glow'}
+    shot: medium shot
+    fx: [{power: wren, from: her hands, to: the blade, flow: strike, shape: "the last of her red light along the edge"}]
+    action: the scales come apart, and the hide under them; it is like cutting into a wall; he cuts a hole the size of a door
+    props: [brenna_sword_black]
+    lighting: thinning smoke, red light on the blade
+  - id: p83
+    frame: full
+    location: scarrow_shoulder
+    camera: {at: [518, 626], look_at: [523, 618], lens: normal, height: eye}
+    positions: {wren: [522, 620], drover: [526, 614]}
+    characters: [wren, drover]
+    pose: {wren: 'kneeling, her right arm pushed into the hole in the dragon''s side up to the shoulder', drover: 'dead, on its side, no glow'}
+    shot: medium close shot
+    action: the lad puts his good arm into the heat of the dragon up to the shoulder, and further, and finds it; a red-gold light beats out round his arm from inside the hole
+    lighting: a red-gold light pulsing out of the hole in the dragon's side
+  - id: p84
+    frame: bleed
+    splash: true
+    location: scarrow_shoulder
+    camera: {at: [520, 626], look_at: [522, 620], lens: normal, height: low}
+    positions: {wren: [522, 620]}
+    characters: [wren]
+    pose: {wren: 'kneeling with her arm in the dragon to the shoulder, head thrown back, light pouring up her arm into her chest'}
+    shot: low medium shot
+    fx: [{power: wren, from: the dragon's heart, to: her chest, flow: gather, shape: "a river of red and gold light running out of the dragon up her arm into her chest, filling her"}]
+    react: [the gorse round her blown flat, smoke pushed back in a ring, her cropped hair lifting]
+    action: the light runs out of the heart into the lad's hand and up his arm and into his chest like a river in flood, and keeps coming; his head goes back
+    lighting: blazing red and gold light pouring up her arm, the smoke around lit gold
+  - id: p85
+    frame: inset
+    location: scarrow_shoulder
+    characters: [wren]
+    pose: {wren: 'only her burned left forearm in frame, the skin healing over it'}
+    shot: extreme close-up of a forearm
+    action: on a burned forearm new pale skin comes back from the wrist up like a sleeve being pulled on, red-gold light in its edge
+    lighting: red-gold light
+  - id: p86
+    frame: full
+    location: scarrow_shoulder
+    camera: {at: [518, 626], look_at: [522, 620], lens: normal, height: eye}
+    positions: {wren: [522, 620]}
+    characters: [wren]
+    pose: {wren: 'kneeling, drawing her arm out of the dragon''s side, the hand grey with ash'}
+    shot: medium close shot
+    action: the light is done; the lad draws out his hand and grey ash crumbles off it; inside the dark of the dragon's chest the heart has fallen to ash
+    lighting: thinning smoke, no more gold
+    text:
+      - {type: narration, text: "I wasn't hungry."}
+  - id: p87
+    frame: inset
+    location: scarrow_shoulder
+    characters: [wren]
+    pose: {wren: 'kneeling very still, eyes wide, frightened'}
+    shot: close-up of her face
+    action: the lad's face, very still, eyes wide and frightened
+    lighting: thinning smoke
+    text:
+      - {type: narration, text: "I'd never been so frightened."}
+  - id: p88
+    frame: full
+    location: scarrow_shoulder
+    camera: {at: [518, 626], look_at: [522, 620], lens: normal, height: eye}
+    positions: {wren: [522, 620]}
+    characters: [wren]
+    pose: {wren: 'kneeling, holding her hands up in front of her face, staring at them, her eyes glowing ember'}
+    shot: medium close shot
+    fx: [{power: wren, from: her skin, to: the air, flow: hold, shape: "light coming off her hands in sheets of red and gold like a bonfire, ember lines bright as wire under the skin from fingertips to shoulders"}]
+    action: the light comes off the lad's hands in sheets, red and gold, the lines of ember under the skin bright as wire from fingertips to shoulders; his eyes are two coals
+    lighting: her own red-gold light, the smoke thinning around her
+  - id: p89
+    frame: wide
+    location: scarrow_shoulder
+    characters: [wren, drover]
+    pose: {wren: 'kneeling beside the dead dragon, blazing with light', drover: 'dead, lying on its side, no glow'}
+    camera: {at: [505, 632], look_at: [518, 618], lens: wide, height: eye}
+    positions: {wren: [522, 620], drover: [526, 614]}
+    shot: wide shot through thinning smoke
+    action: the lad kneels beside the dead dragon in the thinning smoke, burning like a beacon
+    lighting: thinning smoke, her blaze of red-gold light
+  - id: p90
+    frame: full
+    location: scarrow_shoulder
+    blocking: exactly one dragon in the picture, the dead one behind her
+    camera: {at: [518, 626], look_at: [522, 620], lens: normal, height: eye}
+    positions: {wren: [522, 620], drover: [526, 614]}
+    characters: [wren, drover]
+    pose: {wren: 'kneeling with eyes shut and hands flat on her knees, breathing slowly', drover: 'dead, lying on its side on the slope behind her, the right way up, its broad blunt head and its dun scaled back toward the viewer, its short wings folded, no glow'}
+    shot: medium shot
+    fx: [{power: wren, from: the air around her, to: her skin, flow: gather, shape: "the light thinning from sheets to flickers, sinking back under the skin"}]
+    action: the lad shuts his eyes and breathes and puts his hands flat on his knees; the light goes down slowly, sullen, sheets to flickers, flickers under the skin
+    lighting: thinning smoke, a dying red flicker
+    text:
+      - {type: narration, text: "Calm. It goes down if you let it."}
+  - id: p91
+    frame: inset
+    location: scarrow_shoulder
+    characters: [wren]
+    pose: {wren: 'only her hands in frame, open, palms up'}
+    shot: extreme close-up of two small hands
+    action: two small grimy hands, palms up, only hands
+    lighting: grey smoky daylight
+  - id: p92
+    frame: wide
+    location: scarrow_ridge
+    characters: []
+    style_ref: panels/24-p01.png
+    camera: {at: [205, 420], look_at: [520, 620], lens: tele, height: high}
+    shot: telephoto from the ridge a mile off
+    action: from a mile off, smoke over the gorse on the north shoulder, the gorse burning, and something huge and dun lying still in it
+    lighting: morning, smoke
+    text:
+      - {type: narration, text: "Light in smoke reads as fire."}
+  - id: p93
+    frame: full
+    location: scarrow_shoulder
+    camera: {at: [518, 626], look_at: [522, 620], lens: normal, height: eye}
+    positions: {wren: [522, 620]}
+    characters: [wren]
+    pose: {wren: 'kneeling, buckling the remains of her jerkin tight, head down'}
+    shot: medium shot
+    action: the lad, head down, buckles what's left of his jerkin as tight as it will go; the left sleeve hangs in burned rags
+    lighting: grey smoky daylight
+  - id: p94
+    frame: wide
+    location: scarrow_shoulder
+    characters: [wren]
+    pose: {wren: 'only her two hands and forearms in frame, holding the sword up across her palms, one hand under the grip, the other under the middle of the blade'}
+    shot: close-up of a whole longsword lying across two hands, pommel near the left edge, point near the right edge
+    action: 'the plain longsword lies level across two small hands, its whole length in the picture: a long slim blade five times as long as the grip, black from the hilt to the point, and not a nick in it'
+    props: [brenna_sword_black]
+    lighting: grey smoky daylight
+  - id: p95
+    frame: wide
+    location: scarrow_shoulder
+    blocking: exactly one dragon in the picture
+    characters: [wren, drover]
+    facing: {wren: back}
+    pose: {wren: 'walking down the gorse slope out of the smoke in the half-helm, the black sword in her hand', drover: 'dead, lying on its side on the slope, the right way up, half hidden in smoke, its short wings folded, no glow'}
+    camera: {at: [512, 630], look_at: [500, 600], lens: wide, height: eye}
+    positions: {wren: [508, 618], drover: [526, 614]}
+    shot: wide shot from behind as she goes down
+    action: the lad in the half-helm goes down the slope out of the smoke toward the neck below
+    props: [brenna_sword_black]
+    lighting: grey smoky daylight
+  - id: p96
+    frame: wide
+    location: scarrow_neck
+    characters: [iron_company]
+    pose: {iron_company: 'men beating at the burning gorse with cloaks far off at the south end'}
+    camera: {at: [505, 605], look_at: [510, 450], lens: wide, height: high}
+    shot: high wide shot over the neck
+    action: the neck is full of dead drakes in heaps, and dead men among them; far off the south end still burns and men beat at it with cloaks; the last of the herd goes away up the slopes
+    lighting: grey smoky daylight
+  - id: p97
+    frame: full
+    location: scarrow_neck
+    characters: [iron_company]
+    facing: {iron_company: back}
+    pose: {iron_company: 'standing in a tight ring at the corner, backs turned, some kneeling, looking down at something in the middle that can''t be seen'}
+    camera: {at: [505, 604], look_at: [500, 598], lens: normal, height: eye}
+    shot: medium-wide shot of a ring of backs
+    action: the Iron Company is at the corner where it was, not in a line any more but standing in a ring with their backs to us; some of them are kneeling; what they look at is hidden by their bodies
+    lighting: grey smoky daylight
+    text:
+      - {type: narration, text: "They were standing in a ring."}

@@ -1,0 +1,964 @@
+# Part 27: The Pot and the Ladle (prose/chapters/ch-27.md). Scarrow, the day of the battle and the five days after.
+# The ring: Tam at the corner, his ladle in his belt, his eyes open; Odo's words; "He took the corner." Gage looks
+# at her helm, the black sword, the sleeve burned over whole skin. Three horns: Halden's knights come down, Halden
+# stands on the Drover with his sword up; the Church's man: "The heart's gone to ash." "Then I'll take its head."
+# Odo closes Tam's eyes; Dagny takes the ladle. Night: it comes back; light off her fingertips; down the beck, the
+# reflection with two coals for eyes; the pool, steaming; "It would have been easy"; Tam out of the drawer; "Both of
+# those were me." Dawn: her own eyes; the clean linen; Gage on the rock all night: "Who taught you to fight like that?"
+# "A dead man." "Don't do it twice." Noon: five graves under the rowan; Odo doesn't ask. The pot and the ladle: "He'd
+# want it on a fire." Hedge stew, rind first. On Tam's barrel: "Old Tam." The hospice on the fifth day: the herald,
+# "champion of the realm", "Aren't you proud?" "Yes." Quill's bill ("I'd not call it mad"). The burns row; no white;
+# Hild in the stillroom: "You haven't been here to count." Sim Duckett dies; "Are you my sister?" "Yes."
+# Looks: Ash helmed with the burned left sleeve (26/p95) to p29; bareheaded with the burned sleeve from p30, wet
+# from the pool at p37-p55; the novice habit and coif (24/p37) at the hospice from p75. Gage bareheaded (cap lost),
+# black with smoke, a raw burn down the left side of his face, from p02. Tam dead (pose) at p04-p26. Sim burned.
+# Memory panels made locally with memory_panel.py (not sent to Instinct): p39 from 05-p78, p45 from 25-p69,
+# p46 from 26-p51.
+# New: scarrow_pool, scarrow_rowan, crossroads_stillroom (sheets), hild_tent (no sheet); prop girth_bill; the
+# crossroads_ward map gains burns_row, sim_cot, bandage_table.
+# DRAFT 2026-12-10 for Bennet's review.
+part: 27
+part_title: The Pot and the Ladle
+cover: p74
+panels:
+  # ── The ring ────────────────────────────────────────────────────────────────
+  - id: p01
+    frame: full
+    location: scarrow_neck
+    characters: [wren, iron_company]
+    facing: {iron_company: back}
+    pose: {wren: 'walking toward the ring in the half-helm, the black sword in her hand', iron_company: 'standing in a ring with their backs turned, nobody looking round'}
+    camera: {at: [506, 606], look_at: [500, 599], lens: normal, height: eye}
+    positions: {wren: [503, 602]}
+    blocking: the lad walks in from the right toward the ring of backs at the corner; nobody turns
+    shot: medium-wide shot
+    action: the lad walks up toward the company standing in a ring; nobody looks round
+    props: [brenna_sword_black]
+    lighting: grey smoky daylight
+  - id: p02
+    frame: full
+    location: scarrow_neck
+    characters: [gage]
+    pose: {gage: 'standing in the middle of the ring, looking at the ground, bareheaded, the cold pipe in his hand'}
+    shot: medium shot of the captain
+    action: the captain stands in the middle of the ring, black with smoke from head to foot, his steel cap gone, a long raw burn down one side of his face, looking at the ground
+    props: [gage_pipe]
+    lighting: grey smoky daylight
+  - id: p03
+    frame: inset
+    location: scarrow_neck
+    characters: [dagny, wren]
+    pose: {dagny: 'stepping aside without looking, eyes on the ground', wren: 'stepping into the gap'}
+    shot: close two-shot
+    action: Dagny moves aside to let the lad into the ring without looking at him
+    lighting: grey smoky daylight
+  - id: p04
+    frame: tall
+    splash: true
+    gap: pause
+    location: scarrow_neck
+    characters: [old_tam]
+    pose: {old_tam: 'dead, lying on his back in the turf, his eyes open, his face peaceful, his arms at his sides'}
+    camera: {at: [500, 599], look_at: [500, 598], lens: normal, height: overhead}
+    positions: {old_tam: [500, 598]}
+    shot: overhead shot looking straight down
+    action: old Tam lies dead on his back in the turf at the corner of the line, a broken spear beside him and the bundle of spare spears scattered all round him, his ladle still stuck through his belt; his face is quite peaceful
+    props: [company_spear, tam_ladle]
+    lighting: grey smoky daylight
+  - id: p05
+    frame: inset
+    location: scarrow_neck
+    characters: [old_tam]
+    pose: {old_tam: 'dead, on his back, eyes open'}
+    shot: extreme close-up of an old man's open blue eyes
+    action: very bright blue eyes in a brown wrinkled face, open, looking up at the smoke
+    lighting: grey smoky daylight
+  - id: p06
+    frame: full
+    location: scarrow_neck
+    characters: [brother_odo, old_tam]
+    pose: {brother_odo: 'on his knees beside the body, hands folded, lips moving', old_tam: 'dead, lying on his back'}
+    shot: medium shot
+    action: the round little priest kneels beside Tam, already saying the words
+    lighting: grey smoky daylight
+  - id: p07
+    frame: half
+    location: scarrow_neck
+    characters: [bram_hessel, corin_hessel]
+    pose: {bram_hessel: 'standing shoulder to shoulder with his brother, crossbow hanging from his hand', corin_hessel: 'standing, crossbow hanging, silent'}
+    shot: medium two-shot
+    action: the twins stand together, their crossbows hanging from their hands, saying nothing at all
+    props: [hessel_crossbow]
+    lighting: grey smoky daylight
+  - id: p08
+    frame: half
+    location: scarrow_neck
+    characters: [dagny]
+    pose: {dagny: 'standing, speaking very low, not looking at the lad'}
+    shot: close-up
+    action: Dagny, sooty, speaks very low without looking round
+    lighting: grey smoky daylight
+    text:
+      - {type: whisper, speaker: dagny, text: "He took the corner. When you went. When the captain went after you.", at: [0.099, 0.871], to: [0.454, 0.516]}
+  - id: p09
+    frame: inset
+    location: scarrow_neck
+    characters: [wren]
+    pose: {wren: 'standing very still, looking down'}
+    shot: close-up of the lad's face under the helm
+    action: under the dented helm the lad's face does nothing at all
+    lighting: grey smoky daylight
+  - id: p10
+    frame: full
+    location: scarrow_neck
+    characters: [gage, wren]
+    pose: {gage: 'looking up from the ground across the body at the lad', wren: 'standing at the edge of the ring'}
+    camera: {at: [497, 599], look_at: [502, 598], lens: normal, height: eye}
+    positions: {gage: [499, 598.6], wren: [502, 597.6]}
+    blocking: over the captain's shoulder on the left, the lad stands across the ring on the right
+    shot: over-the-shoulder shot
+    action: the captain looks up across Tam at the lad, at his helm, his black sword, his jerkin buckled tight, his burned sleeve in rags
+    props: [brenna_sword_black]
+    lighting: grey smoky daylight
+  - id: p11
+    frame: inset
+    location: scarrow_neck
+    characters: [wren]
+    pose: {wren: 'only her left forearm in frame, hanging at her side'}
+    shot: extreme close-up of a forearm
+    action: the burned leather sleeve hangs off a small forearm in charred rags; the skin under it is smooth and white and not burned at all
+    lighting: grey smoky daylight
+  - id: p12
+    frame: inset
+    location: scarrow_neck
+    characters: [gage]
+    pose: {gage: 'only his hand in frame, holding the cold pipe'}
+    shot: extreme close-up of the pipe in his hand
+    action: the short black pipe in the captain's sooty hand, unlit
+    props: [gage_pipe]
+    lighting: grey smoky daylight
+  # ── Three horns ─────────────────────────────────────────────────────────────
+  - id: p13
+    frame: wide
+    location: scarrow_neck
+    characters: [iron_company]
+    pose: {iron_company: heads turning up toward the ridge}
+    camera: {at: [510, 598], look_at: [205, 600], lens: tele, height: low}
+    shot: low telephoto toward the ridge
+    action: the sellsword ring looks up; on the skyline three horns are raised against the sky
+    lighting: grey smoky daylight
+    text:
+      - {type: sfx, text: "HOOOOO", at: [0.786, 0.238]}
+  - id: p14
+    frame: wide
+    location: scarrow_neck
+    characters: [halden_knights, radiants]
+    pose: {halden_knights: 'riding down into the neck two by two at a walk, sunburst banners lifting in the wind', radiants: 'riding at the front, warm white-gold light going up off them'}
+    camera: {at: [505, 595], look_at: [400, 580], lens: wide, height: eye}
+    shot: wide shot of the column coming down
+    action: the white line comes down off the ridge two by two at a walk, the sunburst banners lifting in the wind off the fire; the Radiants ride at the front with warm white-gold light going up off them like a lamp behind a curtain
+    lighting: grey smoky daylight, warm white-gold glow from the Radiants
+  - id: p15
+    frame: full
+    location: scarrow_neck
+    characters: [halden, halden_horse, halden_knights, iron_company]
+    pose: {halden: 'riding past on his tall bay without looking down', halden_horse: 'walking', iron_company: 'the ring of sellswords standing aside'}
+    camera: {at: [503, 602], look_at: [500, 596], lens: normal, height: low}
+    shot: low medium shot from inside the ring
+    action: the knights ride past the ring, past the dead, without looking down, polished armour shining
+    lighting: grey smoky daylight
+  - id: p16
+    frame: wide
+    location: scarrow_shoulder
+    characters: [drover, halden_knights]
+    pose: {drover: 'dead, lying on its side on the burned gorse slope, the right way up, the eye above the jaw, four legs limp, no glow', halden_knights: 'riding up through the gap in the heaps of dead drakes toward it'}
+    camera: {at: [505, 600], look_at: [526, 614], lens: wide, height: eye}
+    shot: wide shot up the slope
+    action: the knights ride up through the gap in the heaps of dead drakes and out onto the slope to where the Drover lies on its side in the burned gorse, smoke going up off it
+    lighting: grey smoky daylight
+  - id: p17
+    frame: full
+    location: scarrow_shoulder
+    characters: [halden, drover]
+    pose: {halden: 'climbing up onto the dead dragon''s flank the way you''d climb onto a wagon', drover: 'dead, on its side, no glow'}
+    shot: medium shot
+    action: the golden-haired knight gets down off his horse and climbs up onto the dragon's flank
+    lighting: grey smoky daylight
+  - id: p18
+    frame: bleed
+    splash: true
+    location: scarrow_shoulder
+    characters: [halden, drover]
+    pose: {halden: 'standing tall on the dead dragon''s flank, his longsword held straight up over his head, the sun on the blade', drover: 'dead, lying on its side under him, no glow'}
+    camera: {at: [515, 600], look_at: [526, 614], lens: wide, height: low}
+    positions: {halden: [526, 614], drover: [526, 614]}
+    shot: low heroic shot up at the knight on the carcass
+    action: the golden-haired knight stands on the dead dragon and holds his sword up over his head in the sun, the light coming off the blade, the smoke parting behind him
+    lighting: a shaft of sun through the smoke on the knight and his sword
+  - id: p19
+    frame: wide
+    location: scarrow_ridge
+    characters: [halden_knights, iron_company]
+    pose: {halden_knights: 'mounted men waving their arms', iron_company: 'thousands of soldiers on the crest cheering, arms and spears raised'}
+    extras: ten thousand men along the ridge, arms raised, cheering
+    camera: {at: [300, 420], look_at: [205, 420], lens: wide, height: low}
+    shot: low wide shot up at the ridge
+    action: up on the ridge ten thousand men see him and cheer, arms and spears in the air, the noise coming down the valley
+    lighting: grey smoky daylight
+    text:
+      - {type: sfx, text: "RRAAAAAAHH"}
+  - id: p20
+    frame: full
+    location: scarrow_shoulder
+    characters: [radiants, drover]
+    pose: {radiants: 'one warrior-priest in white robes climbing up beside the knight and peering down into a huge cut in the carcass', drover: 'dead, on its side, a great hole cut behind the foreleg'}
+    shot: medium shot
+    action: one of the Church's men climbs up and looks down into the great door-sized hole cut behind the foreleg, for a long time
+    lighting: grey smoky daylight
+  - id: p21
+    frame: full
+    location: scarrow_shoulder
+    characters: [radiants, halden]
+    pose: {radiants: 'standing on the carcass, shaking his head', halden: 'standing beside him, sword lowered'}
+    shot: medium two-shot
+    action: the white-robed priest shakes his head to the knight
+    lighting: grey smoky daylight
+    text:
+      - {type: speech, speaker: radiants, text: "The heart's gone to ash, Sir Halden. It happens, with the old ones.", to: [0.572, 0.144], at: [0.43, -0.05]}
+  - id: p22
+    frame: inset
+    location: scarrow_neck
+    characters: [wren]
+    pose: {wren: 'standing in the ring, helm low, listening'}
+    shot: close-up of the lad's face under the helm brim
+    action: the lad, far below, hears every word; his jaw tightens under the helm
+    lighting: grey smoky daylight
+    text:
+      - {type: narration, text: "It doesn't happen."}
+  - id: p23
+    frame: full
+    location: scarrow_shoulder
+    characters: [halden]
+    pose: {halden: 'standing on the carcass looking out over the valley, the sword shining in his hand'}
+    shot: medium shot
+    action: the knight looks out at the army on the ridge and at the light on his sword
+    lighting: sun through smoke
+    text:
+      - {type: speech, speaker: halden, text: "A pity.", at: [0.522, 0.004], to: [0.339, 0.126]}
+      - {type: speech, speaker: halden, text: "Then I'll take its head.", wrap: 0.309, at: [0.67, 0.179], to: [0.339, 0.126]}
+  - id: p24
+    frame: inset
+    location: scarrow_neck
+    characters: [brother_odo, old_tam]
+    pose: {brother_odo: 'only his hand in frame, closing the dead man''s eyes with two fingers', old_tam: 'dead, lying on his back'}
+    shot: extreme close-up
+    action: two plump fingers gently close the old cook's blue eyes
+    lighting: grey smoky daylight
+  - id: p25
+    frame: full
+    location: scarrow_neck
+    characters: [dagny, old_tam]
+    pose: {dagny: 'kneeling beside the body, holding the long wooden ladle in both hands', old_tam: 'dead, lying on his back, eyes closed'}
+    shot: medium shot
+    action: Dagny kneels and takes the ladle out of Tam's belt and holds it
+    props: [tam_ladle]
+    lighting: grey smoky daylight
+  - id: p26
+    frame: inset
+    location: scarrow_neck
+    characters: [wren]
+    pose: {wren: 'standing with the helm pulled down low over her eyes'}
+    shot: close-up
+    action: the lad stands at the edge of the ring with his helm pulled right down over his eyes
+    lighting: grey smoky daylight
+    text:
+      - {type: narration, text: "I didn't know yet what colour they were."}
+  # ── It came back in the night ───────────────────────────────────────────────
+  - id: p27
+    frame: wide
+    scene_break: true
+    location: scarrow_neck
+    characters: [iron_company]
+    pose: {iron_company: 'a few sellswords sitting round a small fire, nobody at the pot'}
+    camera: {at: [480, 590], look_at: [496, 600], lens: wide, height: eye}
+    shot: wide shot of a small camp in the neck at dusk
+    action: the company's camp in the neck by the corner at dusk; a fire with nobody at the pot; nearby, a shape under a blanket with a lantern at its head
+    props: [tam_pot]
+    lighting: dusk, the fire low, smoke still drifting from the south end
+  - id: p28
+    frame: full
+    location: scarrow_neck
+    characters: [wren]
+    pose: {wren: 'sitting at the edge of the firelight in the helm, a full bowl untouched in her hands'}
+    shot: medium shot
+    action: the lad sits at the edge of the fire in his helm with a full bowl he doesn't eat
+    props: [company_bowl]
+    lighting: dusk, firelight
+  - id: p29
+    frame: wide
+    location: scarrow_neck
+    characters: [wren, iron_company]
+    pose: {wren: 'lying awake in a blanket at the end of a row of sleepers, bareheaded', iron_company: 'asleep in a row of blankets'}
+    camera: {at: [488, 592], look_at: [494, 600], lens: wide, height: eye}
+    shot: wide shot of sleepers
+    action: after midnight the lad lies awake at the end of the row of sleepers, eyes open
+    lighting: night, embers
+  - id: p30
+    frame: inset
+    location: scarrow_neck
+    characters: [wren]
+    pose: {wren: 'lying on her back, one hand held up in front of her face'}
+    shot: extreme close-up of a hand held up in the dark
+    fx: [{power: wren, from: her fingertips, to: the dark, flow: hold, shape: "faint ember light coming off the ends of her fingers"}]
+    action: a small hand held up in the dark; light is coming off the ends of the fingers
+    lighting: dark night, ember glow from the fingertips
+  - id: p31
+    frame: full
+    location: scarrow_neck
+    characters: [wren, iron_company]
+    pose: {wren: 'creeping past, bareheaded, hands tucked under her arms', iron_company: 'a sentry asleep on his feet, leaning on his spear'}
+    shot: medium shot
+    action: the lad slips past the sentry, who is asleep on his feet leaning on his spear
+    lighting: night, starlight
+  - id: p32
+    frame: wide
+    location: scarrow_neck
+    characters: [wren]
+    facing: {wren: back}
+    pose: {wren: 'walking alone along the beck away from the camp, her arms lit from inside'}
+    camera: {at: [480, 588], look_at: [300, 585], lens: wide, height: eye}
+    shot: wide shot from behind
+    fx: [{power: wren, from: her fingertips, to: her shoulders, flow: hold, shape: "ember-orange lines running up her bare arms bright as wire"}]
+    action: the lad walks alone along the water, away from the fires, the lines in his arms glowing ember-orange
+    lighting: night, starlight on the water, ember glow from her arms
+  - id: p33
+    frame: inset
+    location: scarrow_neck
+    characters: []
+    extras: a pale owl on a rock in the gorse turning its head
+    style_ref: panels/24-p01.png
+    shot: close shot of an owl
+    action: an owl on a rock on the hillside turns its head
+    lighting: night, starlight
+  - id: p34
+    frame: full
+    location: scarrow_neck
+    characters: [wren]
+    pose: {wren: 'bending over a still place between stones in the beck, looking down at her reflection'}
+    shot: overhead shot of a reflection in still water
+    action: in a still place between the stones the lad's reflection looks back up, a dark shape with two burning coals where its eyes should be
+    lighting: night, ember glow of eyes in the water
+  - id: p35
+    frame: wide
+    location: scarrow_pool
+    characters: []
+    style_ref: panels/24-p01.png
+    shot: wide shot of the pool at night
+    action: a mile below the neck the beck goes over a lip of rock into a round pool, black and deep and still, with alders round it
+    lighting: night, starlight
+  - id: p36
+    frame: full
+    location: scarrow_pool
+    characters: [wren]
+    facing: {wren: back}
+    pose: {wren: 'wading into the pool fully dressed, the water at her knees'}
+    shot: medium shot from behind
+    action: the lad walks into the black pool in his clothes
+    lighting: night, starlight, a faint glow from her
+  - id: p37
+    frame: full
+    location: scarrow_pool
+    characters: [wren]
+    pose: {wren: 'sitting on the stones at the bottom of the shallow end, the water up to her chest, hands on her knees under the water'}
+    shot: medium shot
+    action: the lad sits down on the stones in the water up to his chest; the water round him begins to steam
+    lighting: night, steam glowing faintly orange
+  - id: p38
+    frame: inset
+    gap: pause
+    location: greywood_ravine
+    style_ref: false
+    shot: medium-wide shot of a little girl alone by a pool, as a faded memory
+    action: a little girl sits alone by a black pool among stones with a sword across her knees; the image washed out like a memory
+    lighting: faded, desaturated memory tones with a soft white vignette
+    text:
+      - {type: narration, text: "I'd done this once before. It took hours."}
+  - id: p39
+    frame: full
+    location: scarrow_pool
+    characters: [wren]
+    pose: {wren: 'sitting in the water to the chest, light surging off her skin'}
+    shot: medium shot
+    fx: [{power: wren, from: her skin, to: the water, flow: strike, shape: "a wave of ember light rising off her skin into the water"}]
+    react: [the water round her hissing into steam]
+    action: the light rises through the lad like a wave coming up a beach and comes off his skin; the water round him hisses
+    lighting: night, ember light and steam
+  - id: p40
+    frame: inset
+    location: scarrow_pool
+    characters: [wren]
+    pose: {wren: 'sitting in the water, eyes half closed, tempted'}
+    shot: close-up of the face in steam
+    action: the lad's face in the steam, eyes glowing; he knows how far past the edges he could go
+    lighting: ember light from below
+    text:
+      - {type: narration, text: "It would have been easy."}
+  - id: p41
+    frame: full
+    location: scarrow_pool
+    characters: [wren]
+    pose: {wren: 'sitting very still in the water, hands flat on her knees, jaw set'}
+    shot: medium shot
+    action: the lad sits in the water with his hands on his knees and doesn't let it go
+    lighting: night, ember light, steam
+  - id: p42
+    frame: half
+    location: scarrow_pool
+    characters: []
+    style_ref: panels/24-p01.png
+    shot: close shot of the water's surface
+    action: the light on the black water goes from orange to red
+    lighting: night, red glow on water
+  - id: p43
+    frame: half
+    location: scarrow_pool
+    characters: []
+    style_ref: panels/24-p01.png
+    shot: close shot of the water's surface
+    action: the water goes dark, a faint glow like the bottom of a grate, then nothing
+    lighting: night, dark water
+  - id: p44
+    frame: full
+    location: scarrow_pool
+    characters: [wren]
+    pose: {wren: 'sitting in the dark water, arms wrapped round herself, shaking'}
+    shot: medium shot
+    action: the lad sits in the dark water and starts to shake, not from the cold
+    lighting: night, starlight only
+  - id: p45
+    frame: inset
+    location: scarrow_camp
+    style_ref: false
+    shot: close-up of an old man grinning, as a faded memory
+    action: old Tam grins his gap-toothed grin over lines in the dirt; the image washed out like a memory
+    lighting: faded, desaturated memory tones with a soft white vignette
+    text:
+      - {type: narration, text: "You always break them."}
+  - id: p46
+    frame: inset
+    location: scarrow_shoulder
+    style_ref: false
+    shot: wide shot of a huge tail swinging through smoke, as a faded memory
+    action: a dragon's tail as thick as a tree swings round low through the smoke; the image washed out like a memory
+    lighting: faded, desaturated memory tones with a soft white vignette
+    text:
+      - {type: narration, text: "I'd had my back to it."}
+  - id: p47
+    frame: full
+    location: scarrow_pool
+    characters: [wren]
+    pose: {wren: 'curled forward in the water, shaking, forehead on her knees'}
+    shot: high shot
+    action: the lad sits in the pool and shakes, the sky over the alders turning grey
+    lighting: the last of the night, the sky greying
+    text:
+      - {type: narration, text: "Both of those were me."}
+  # ── Dawn ────────────────────────────────────────────────────────────────────
+  - id: p48
+    frame: full
+    location: scarrow_pool
+    characters: [wren]
+    pose: {wren: 'kneeling on the stones at the edge, looking down at her reflection'}
+    shot: overhead shot of a reflection in still water
+    action: in the half-dark the reflection in the still water has grey-green eyes again, and nothing else
+    lighting: grey half-light before dawn
+  - id: p49
+    frame: half
+    location: scarrow_pool
+    characters: [wren]
+    pose: {wren: 'only her hands in frame, drawing a folded strip of clean white linen out of her wet jerkin'}
+    shot: close-up of hands
+    action: wet hands draw a clean folded strip of white linen out of the jerkin
+    props: [binding_linen]
+    lighting: grey half-light
+  - id: p50
+    frame: half
+    location: scarrow_pool
+    characters: [wren]
+    pose: {wren: 'standing under the alders, buckling the jerkin very tight over her wet shirt'}
+    shot: medium shot
+    action: under the alders the lad buckles the jerkin hard over a dripping shirt and doesn't wince
+    lighting: grey half-light
+  - id: p51
+    frame: wide
+    location: scarrow_neck
+    characters: [wren]
+    pose: {wren: 'walking up along the beck in the grey light, wet to the chest, hair flat'}
+    camera: {at: [450, 585], look_at: [480, 588], lens: wide, height: eye}
+    shot: wide shot
+    action: the lad walks back up along the water in the grey light
+    lighting: grey dawn
+  - id: p52
+    frame: full
+    location: scarrow_neck
+    characters: [gage]
+    pose: {gage: 'sitting on a rock beside the beck, the pipe in his hand, watching up the beck'}
+    camera: {at: [484, 588], look_at: [488, 590], lens: normal, height: eye}
+    positions: {gage: [488, 590]}
+    shot: medium shot
+    action: the captain sits on a rock, still black with yesterday's smoke, the burn raw down his face, his pipe in his hand; behind him at the corner a shape lies under a blanket with a lantern at its head
+    props: [gage_pipe, barn_lantern]
+    lighting: grey dawn, the small lantern still lit
+  - id: p53
+    frame: full
+    location: scarrow_neck
+    characters: [wren, gage]
+    pose: {wren: 'standing in front of him, wet to the chest, hair flat, dripping', gage: 'sitting on the rock, looking up at her'}
+    camera: {at: [485, 594], look_at: [487, 590], lens: normal, height: eye}
+    positions: {gage: [488, 590], wren: [486, 590]}
+    blocking: the dripping lad stands on the left; the captain sits on the rock on the right looking up at him
+    shot: medium two-shot
+    action: the lad stops in front of the captain, wet to the chest, his jerkin buckled over a dripping shirt
+    lighting: grey dawn
+  - id: p54
+    frame: inset
+    location: scarrow_neck
+    characters: [gage]
+    pose: {gage: 'looking at the lad''s bare left forearm'}
+    shot: close-up of the captain's eyes
+    action: the captain's eyes go to the lad's left arm, the burned-away sleeve, the skin under it smooth and white and whole
+    lighting: grey dawn
+  - id: p55
+    frame: full
+    location: scarrow_neck
+    characters: [gage]
+    pose: {gage: 'sitting on the rock, looking up, the pipe in his fingers'}
+    shot: medium close-up
+    action: the captain looks up at the lad for a long time
+    props: [gage_pipe]
+    lighting: grey dawn
+    text:
+      - {type: speech, speaker: gage, text: "Who taught you to fight like that?", to: [0.43, 0.16], at: [0.711, 0.057]}
+  - id: p56
+    frame: inset
+    location: scarrow_neck
+    characters: [wren]
+    pose: {wren: 'looking down at him, wet hair flat on her forehead'}
+    shot: close-up from below
+    action: the lad looks down at him with grey-green eyes
+    lighting: grey dawn
+    text:
+      - {type: speech, speaker: wren, text: "A dead man."}
+  - id: p57
+    frame: inset
+    location: scarrow_neck
+    characters: [gage]
+    pose: {gage: 'nodding once, turning the pipe over in his fingers'}
+    shot: close-up
+    action: the captain nods once and turns the pipe over in his fingers
+    props: [gage_pipe]
+    lighting: grey dawn
+  - id: p58
+    frame: full
+    location: scarrow_neck
+    characters: [gage, wren]
+    pose: {gage: sitting on the rock, wren: 'standing to attention, dripping'}
+    camera: {at: [485, 594], look_at: [487, 590], lens: normal, height: eye}
+    positions: {gage: [488, 590], wren: [486, 590]}
+    blocking: the lad on the left, the captain on the rock on the right
+    shot: medium two-shot
+    action: the captain speaks flatly; the lad answers straight
+    lighting: grey dawn
+    text:
+      - {type: speech, speaker: gage, text: "You left the line.", at: [0.156, 0.062], to: [0.36, 0.246], wrap: 0.253}
+      - {type: speech, speaker: wren, text: "Yes, Captain.", at: [0.556, 0.052], to: [0.742, 0.154]}
+  - id: p59
+    frame: full
+    location: scarrow_neck
+    characters: [gage, wren]
+    facing: {wren: back}
+    pose: {gage: putting the pipe back in his teeth and looking away, wren: walking past him}
+    camera: {at: [484, 588], look_at: [490, 592], lens: normal, height: eye}
+    positions: {gage: [488, 590], wren: [490, 593]}
+    shot: medium shot
+    action: the captain puts the pipe back and looks away again; the lad goes past him
+    props: [gage_pipe]
+    lighting: grey dawn
+    text:
+      - {type: speech, speaker: gage, text: "Don't do it twice.", wrap: 0.214, at: [0.213, 0.061], to: [0.412, 0.208]}
+  # ── The burial ──────────────────────────────────────────────────────────────
+  - id: p60
+    frame: wide
+    scene_break: true
+    location: scarrow_rowan
+    characters: [iron_company, dagny]
+    pose: {iron_company: 'sellswords digging graves in a row with spades in the turf under the tree', dagny: 'digging hard'}
+    shot: wide shot under the rowan
+    action: on the north shoulder above the corner, where the gorse didn't burn, the company digs in a row under a rowan with its berries red
+    lighting: bright cold noon
+  - id: p61
+    frame: full
+    location: scarrow_rowan
+    characters: [dagny, iron_company]
+    pose: {dagny: 'digging, shoulders heaving, refusing to hand over the spade', iron_company: 'a sellsword holding out his hand for the spade, then letting it drop'}
+    shot: medium shot
+    action: Dagny digs more than anybody and won't give up the spade when her turn is done; nobody makes her
+    lighting: bright cold noon
+  - id: p62
+    frame: wide
+    location: scarrow_rowan
+    characters: [brother_odo, iron_company, gage, dagny, wren, bram_hessel, corin_hessel]
+    pose: {brother_odo: 'standing at the head of five filled graves with his hands folded, speaking', iron_company: 'fifty-odd sellswords standing round bareheaded', gage: 'standing bareheaded', dagny: 'standing', wren: 'standing bareheaded', bram_hessel: 'standing', corin_hessel: 'standing'}
+    shot: wide shot
+    action: five long mounds of fresh earth in a row under the rowan; fifty-five sellswords stand round them bareheaded in the sun while the priest says the words at the head of the row
+    lighting: bright cold noon
+  - id: p63
+    frame: full
+    location: scarrow_rowan
+    characters: [brother_odo]
+    pose: {brother_odo: 'stopped in the middle of the words, mouth closed, eyes shut'}
+    shot: medium close-up
+    action: the priest's voice goes, once, at the last name; he waits with his eyes shut; then he goes on
+    lighting: bright cold noon
+  - id: p64
+    frame: full
+    location: scarrow_rowan
+    characters: [brother_odo, wren]
+    pose: {brother_odo: 'standing beside the lad with his hands folded, looking at the rowan berries', wren: 'standing, waiting for a question that doesn''t come'}
+    shot: medium two-shot
+    action: afterwards the priest stands beside the lad looking at five stones in their row and the red berries; he doesn't ask
+    lighting: afternoon
+  # ── The pot ─────────────────────────────────────────────────────────────────
+  - id: p65
+    frame: full
+    scene_break: true
+    location: scarrow_neck
+    characters: [wren]
+    pose: {wren: 'sitting on the wagon tongue at the edge of the camp, the black sword across her knees, rubbing it with a rag'}
+    shot: medium shot
+    action: the lad sits on the wagon tongue cleaning a sword that is black from end to end; nothing changes it
+    props: [brenna_sword_black, oil_rag]
+    lighting: afternoon
+  - id: p66
+    frame: full
+    location: scarrow_neck
+    characters: [gage, wren]
+    pose: {gage: 'setting a big black iron pot down on the ground in front of the lad, a long ladle through its handle', wren: 'sitting with the sword across her knees, looking up'}
+    shot: medium two-shot
+    action: the captain sets Tam's big black iron pot down in front of the lad, with Tam's ladle through its handle
+    props: [tam_pot, tam_ladle, brenna_sword_black]
+    lighting: afternoon
+  - id: p67
+    frame: inset
+    location: scarrow_neck
+    characters: []
+    style_ref: panels/24-p01.png
+    shot: close shot of a pot on the ground
+    action: a big black iron cook pot on the trodden ground, black with a hundred years of fires, a long wooden ladle through its handle
+    props: [tam_pot, tam_ladle]
+    lighting: afternoon
+  - id: p68
+    frame: full
+    location: scarrow_neck
+    characters: [gage, wren]
+    facing: {wren: back}
+    pose: {gage: 'standing, looking down at the lad, the cold pipe in his teeth', wren: 'in the foreground with the back to us, sitting on the wagon tongue, looking up at him; the bare black sword lies flat across the knees, the hilt sticking out clearly to the left'}
+    shot: medium shot from low behind the lad's shoulder
+    action: the captain stands over the lad, who looks up at him from the wagon tongue; on the sword the straight iron crossguard is a full span wide, set square across between the black blade and the black leather grip, with a flat round iron pommel at the end, exactly as on its sheet
+    props: [gage_pipe, brenna_sword_black]
+    lighting: afternoon
+    text:
+      - {type: speech, speaker: gage, text: "He said you could cook."}
+  - id: p69
+    frame: full
+    location: scarrow_neck
+    characters: [gage]
+    pose: {gage: taking the pipe out of his mouth and looking at it}
+    shot: medium close-up
+    action: the captain takes the pipe out and looks at it
+    props: [gage_pipe]
+    lighting: afternoon
+    text:
+      - {type: speech, speaker: gage, text: "Said you were a liar about it. You burned the oats on purpose.", at: [0.705, 0.07], to: [0.446, 0.337]}
+      - {type: speech, speaker: gage, text: "Thought it was the funniest thing he'd seen in years. Said why was none of my business.", at: [0.671, 0.554], to: [0.446, 0.337]}
+  - id: p70
+    frame: inset
+    location: scarrow_neck
+    characters: [gage]
+    pose: {gage: 'putting the pipe back, turning away'}
+    shot: close-up
+    action: the captain puts the pipe back and turns to go
+    props: [gage_pipe]
+    lighting: afternoon
+    text:
+      - {type: speech, speaker: gage, text: "He'd want it on a fire. Not in a wagon.", wrap: 0.296, at: [-0.186, 0.142], to: [0.551, 0.282]}
+  - id: p71
+    frame: full
+    location: scarrow_neck
+    characters: [wren]
+    pose: {wren: 'carrying the heavy pot in both arms to the fire and hanging it on the tripod'}
+    shot: medium shot
+    action: the lad carries the pot, heavier than he thought, to the fire and hangs it on the tripod
+    props: [tam_pot]
+    lighting: late afternoon
+  - id: p72
+    frame: full
+    location: scarrow_neck
+    characters: [wren, iron_company]
+    pose: {wren: 'stirring the pot with the long ladle', iron_company: 'eating from bowls round the fire in silence'}
+    shot: medium shot
+    action: at night the lad stirs a stew in Tam's pot with Tam's ladle; the company eats in silence
+    props: [tam_pot, tam_ladle, company_bowl]
+    lighting: night, firelight
+    text:
+      - {type: narration, text: "Hedge stew. Rind first. Nobody hit me for anything."}
+  - id: p73
+    frame: full
+    location: scarrow_neck
+    characters: [wren]
+    pose: {wren: 'sitting alone on the upturned barrel by the fire, the long ladle across her knees'}
+    shot: medium shot
+    action: long after the company is asleep the lad sits on Tam's barrel by the fire with the ladle across his knees, the way the old man sat
+    props: [meat_barrel, tam_ladle, tam_pot]
+    lighting: night, low firelight
+  - id: p74
+    frame: inset
+    location: scarrow_neck
+    characters: [wren]
+    pose: {wren: 'sitting on the barrel, lips moving, saying something very quietly to the fire'}
+    shot: close-up in firelight
+    action: the lad says something very quietly to the fire
+    lighting: night, firelight
+    text:
+      - {type: whisper, speaker: wren, text: "Old Tam."}
+      - {type: narration, text: "Ten years early. Because I'd been clever at a bridge."}
+  # ── The hospice ─────────────────────────────────────────────────────────────
+  - id: p75
+    frame: wide
+    scene_break: true
+    location: crossroads_hospice
+    characters: [herald, dawn_sisters, novices, wounded_men, wren]
+    pose: {herald: 'standing in the yard reading aloud from a scroll', dawn_sisters: 'standing listening', novices: 'standing listening, faces glowing', wounded_men: 'standing and leaning on crutches, listening', wren: 'standing at the back in the novice''s habit and coif'}
+    camera: {at: [30, 8], look_at: [20, 18], lens: wide, height: eye}
+    positions: {herald: [20, 18], wren: [27, 11]}
+    blocking: the herald stands before the barn doors reading; Sisters, novices and wounded men crowd the yard; the novice Wren stands at the back on the right
+    shot: wide shot of the yard
+    action: a herald in the royal colours reads a proclamation in the hospice yard to the Sisters, the novices and every wounded man who can walk out to hear it
+    props: [herald_scroll]
+    lighting: cool autumn morning
+    text:
+      - {type: narration, text: "Slain by the hand of Sir Halden Brask."}
+  - id: p76
+    frame: full
+    location: crossroads_hospice
+    characters: [herald]
+    pose: {herald: 'reading from the scroll, chin up'}
+    shot: medium shot
+    action: the herald reads on in a ringing voice
+    props: [herald_scroll]
+    lighting: cool autumn morning
+    text:
+      - {type: speech, speaker: herald, text: "...whom His Majesty names the champion of the realm.", at: [0.284, 0.081], to: [0.488, 0.297]}
+  - id: p77
+    frame: inset
+    location: crossroads_hospice
+    characters: [wren]
+    pose: {wren: 'standing at the back in the white coif, face still'}
+    shot: close-up
+    action: the novice's face in the white coif, quite still
+    lighting: cool autumn morning
+    text:
+      - {type: narration, text: "The free companies weren't in it."}
+  - id: p78
+    frame: full
+    location: crossroads_hospice
+    characters: [novices, wren]
+    pose: {novices: 'a novice squeezing Wren''s arm, glowing with excitement', wren: 'standing still'}
+    shot: medium two-shot
+    action: a glowing young novice squeezes Wren's arm and whispers to her
+    lighting: cool autumn morning
+    text:
+      - {type: whisper, speaker: novices, text: "The champion of the realm. Oh, Wren. Aren't you proud?"}
+      - {type: speech, speaker: wren, text: "Yes."}
+  - id: p79
+    frame: full
+    location: hild_tent
+    characters: [wren]
+    pose: {wren: 'picking a folded paper up off the camp table'}
+    shot: medium shot
+    action: in the abbess's tent the novice picks a small folded paper off the table
+    props: [girth_bill]
+    lighting: daylight through canvas
+  - id: p80
+    frame: inset
+    location: hild_tent
+    characters: [wren]
+    pose: {wren: 'only her hands in frame, holding the paper open'}
+    shot: close-up of a bill
+    action: a cheap grey tradesman's bill in two hands, a few scrawled lines
+    props: [girth_bill]
+    lighting: daylight through canvas
+    text:
+      - {type: narration, text: "One girth, mended. Two coppers."}
+  - id: p81
+    frame: inset
+    location: hild_tent
+    characters: [wren]
+    pose: {wren: 'only her hands in frame, turning the paper over'}
+    shot: close-up of the back of the bill
+    action: the back of the bill, filled edge to edge with a tiny cramped hand
+    props: [girth_bill]
+    lighting: daylight through canvas
+    text:
+      - {type: narration, text: "Nobody's yet offered L. a mule for his Rake. I'd not call it mad. Q."}
+  - id: p82
+    frame: inset
+    location: crossroads_ward
+    characters: [wren]
+    pose: {wren: 'kneeling by her travelling box, laying the folded bill inside'}
+    shot: close-up
+    action: the novice lays the folded bill in her box
+    props: [girth_bill, wren_box]
+    lighting: daylight
+  - id: p83
+    frame: wide
+    location: crossroads_ward
+    characters: [wounded_men, sim_duckett]
+    pose: {wounded_men: 'burned men lying wrapped in wet linen in a row of cots across the far end', sim_duckett: 'lying in the fourth cot, shaking'}
+    camera: {at: [6, 26], look_at: [6, 32], lens: wide, height: eye}
+    shot: wide shot of the burns row
+    action: at the far end of the barn a row of cots of its own, burned men wrapped in wet linen; the noise is the worst of it
+    props: [hospice_cot]
+    lighting: dim, slits of daylight between the planks
+  - id: p84
+    frame: full
+    location: crossroads_ward
+    characters: [sim_duckett]
+    pose: {sim_duckett: 'lying on a cot, arms and chest wrapped in wet linen, shaking so hard the cot moves'}
+    camera: {at: [6.5, 30], look_at: [6.5, 32], lens: normal, height: high}
+    positions: {sim_duckett: sim_cot}
+    shot: high medium shot
+    action: big Sim Duckett lies in the fourth cot, his arms and chest wrapped in linen wet through, shaking so hard the cot walks on the floor
+    props: [hospice_cot]
+    lighting: dim, slits of daylight
+  - id: p85
+    frame: full
+    location: crossroads_ward
+    characters: [wren, sister_agnet]
+    pose: {wren: standing at the bandage table, sister_agnet: 'tying off a roll of linen, not looking up'}
+    camera: {at: [5, 6], look_at: [7, 4], lens: normal, height: eye}
+    positions: {wren: [6, 4.6], sister_agnet: [7.6, 4]}
+    blocking: the novice stands on the left of the bandage table; Sister Agnet on the right rolls linen without looking up
+    shot: medium two-shot
+    action: the novice asks the Sister at the bandage table; the Sister doesn't look up from the linen
+    props: [lint_and_oil]
+    lighting: daylight from the doors
+    text:
+      - {type: speech, speaker: wren, text: "The burns row. Has it had the white?", at: [0.339, 0.049], to: [0.274, 0.238]}
+      - {type: speech, speaker: sister_agnet, text: "There isn't any. There were two jars after Scarrow. Mother gave them to the knights."}
+  - id: p86
+    frame: full
+    location: crossroads_stillroom
+    characters: [mother_hild]
+    pose: {mother_hild: 'sitting at the plank table writing in her ledger by the lamp'}
+    shot: medium shot from the doorway
+    action: the big abbess sits writing at the table by the lamp; behind her the blue flasks stand in a row on their shelf, and the shelf for the white below them is bare
+    lighting: lamplight
+  - id: p87
+    frame: inset
+    location: crossroads_stillroom
+    characters: []
+    style_ref: panels/24-p95.png
+    shot: extreme close-up of an empty shelf
+    action: a long bare shelf with a row of clean rings in the dust where squat jars once stood
+    lighting: lamplight
+  - id: p88
+    frame: full
+    location: crossroads_stillroom
+    characters: [wren, mother_hild]
+    pose: {wren: standing in the doorway, mother_hild: 'sitting at the table with her back to us, turned toward the door, both hands hidden in her wide sleeves, the pen laid down on the open book'}
+    shot: medium two-shot over the abbess's shoulder
+    action: the novice stands in the doorway; the abbess has laid down her pen on the open book and looks round at her
+    lighting: lamplight
+    text:
+      - {type: speech, speaker: wren, text: "The wards first. That was the bargain.", at: [0.585, 0.081], to: [0.19, 0.201]}
+      - {type: speech, speaker: wren, text: "How much of the white went out of the back door this summer, Mother?", at: [0.341, 0.414], to: [0.19, 0.201]}
+  - id: p89
+    frame: full
+    location: crossroads_stillroom
+    characters: [mother_hild]
+    pose: {mother_hild: 'turned on her stool, looking up gently'}
+    shot: medium close-up
+    action: the abbess looks at her with clear grey eyes, gentle
+    lighting: lamplight
+    text:
+      - {type: speech, speaker: mother_hild, text: "You said you'd count it, child. You haven't been here to count.", at: [0.669, 0.393], to: [0.524, 0.234]}
+      - {type: speech, speaker: mother_hild, text: "Four days in five, since the spring. And I've signed every one of them."}
+  - id: p90
+    frame: full
+    location: crossroads_stillroom
+    characters: [mother_hild]
+    pose: {mother_hild: 'sitting, hands folded on the ledger, not raising her voice'}
+    shot: medium shot
+    action: the abbess speaks without raising her voice
+    lighting: lamplight
+    text:
+      - {type: speech, speaker: mother_hild, text: "There are forty men in the burns row. And knights' sons in the end stalls whose fathers keep this hospice in bread.", at: [0.382, 0.527], to: [0.456, 0.269]}
+  - id: p91
+    frame: full
+    location: crossroads_stillroom
+    characters: [mother_hild]
+    pose: {mother_hild: picking the pen up again}
+    shot: medium close-up
+    action: the abbess picks her pen up again
+    lighting: lamplight
+    text:
+      - {type: speech, speaker: mother_hild, text: "Write to the Luminant, if you like. His man will ask to see the rolls.", at: [0.717, 0.415], to: [0.562, 0.235]}
+      - {type: speech, speaker: mother_hild, text: "I'd be sorry to lose you. You're good on the wards. When you're on them.", at: [0.325, 0.63], to: [0.562, 0.235]}
+  - id: p92
+    frame: inset
+    location: crossroads_stillroom
+    characters: [wren]
+    pose: {wren: 'standing in the doorway, very still'}
+    shot: close-up
+    action: the novice stands in the doorway with nothing to say
+    lighting: lamplight from inside
+    text:
+      - {type: narration, text: "I'd paid for her with my rolls."}
+  - id: p93
+    frame: full
+    scene_break: true
+    location: crossroads_ward
+    characters: [wren, sim_duckett]
+    pose: {wren: 'sitting on a stool by the cot holding his good left hand, a cup and a cloth in her other hand', sim_duckett: 'lying in the cot, shaking, talking'}
+    camera: {at: [5, 31], look_at: [6.5, 32], lens: normal, height: eye}
+    positions: {sim_duckett: sim_cot, wren: [5.6, 31.2]}
+    shot: medium two-shot
+    action: through the night the novice sits by Sim with a cup of water and a cloth, wetting his mouth, holding his good left hand where the linen stops at the wrist
+    props: [hospice_cot, horn_cup]
+    lighting: night, one tin lamp
+  - id: p94
+    frame: full
+    location: crossroads_ward
+    characters: [sim_duckett, wren]
+    pose: {sim_duckett: looking straight up at her, wren: 'bending over him, the coif down low'}
+    shot: close two-shot
+    action: near the end the big man looks straight up at the novice
+    props: [hospice_cot]
+    lighting: night, lamp
+    text:
+      - {type: speech, speaker: sim_duckett, text: "Are you my sister?", to: [0.78, 0.373], wrap: 0.274}
+      - {type: speech, speaker: wren, text: "Yes.", to: [0.418, 0.261]}
+  - id: p95
+    frame: wide
+    location: crossroads_ward
+    characters: [wren, sim_duckett]
+    pose: {wren: 'sitting very still by the cot, her hand on his', sim_duckett: 'dead, lying still, eyes closed'}
+    camera: {at: [3, 28], look_at: [6.5, 32], lens: wide, height: high}
+    positions: {sim_duckett: sim_cot, wren: [5.6, 31.2]}
+    shot: high wide shot
+    action: a little before light the big man lies still; the novice sits with her hand on his
+    props: [hospice_cot]
+    lighting: grey first light through the slits
+    text:
+      - {type: narration, text: "He never knew whose it was.", at: [0.704, 0.911]}

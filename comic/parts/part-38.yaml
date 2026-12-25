@@ -1,0 +1,1494 @@
+# Part 38: Quarter-Eve (prose/chapters/ch-38.md). Harrow's End, the quarter-eve, a quarter past ten to about eleven.
+# They come early: Rathe, Thole, two bearers with a hurdle, the sergeant looking at the floor. Nib's truckle empty, the
+# casement open an inch ("Good boy"). She weighs the window and the yard and chooses the one door nobody is watching;
+# in the comic Rathe insists on the litter (Bennet, 2026-12-20; the prose keeps her fall on the stair). The house shuts its doors. The assay house: lilies (the smell of 02-p65), the
+# fourteen steps, the bar. The round cellar: twelve cots, the grating at knee height, the child on the eleventh with her
+# pale eyes, Garrow's hands on her shoulders, Voss in shirtsleeves. The gloves off: the black hand, roots to the elbow.
+# Clement at his desk ("There is a child." "There is always a child"); "Open your mouth, nineteen"; the practised shake;
+# the drop. Voss explains: six years dying; the grey was the sickness, the black the remedy; "you have it in a quantity
+# that I had not thought possible"; "Fever ... I shall write to your father myself." She counts down. Rathe's quill at
+# her elbow. Five.
+# THE FIGHT (beat sheet, cellar map in bible.yaml): 1. her right hand out of the slack strap, the peeling knife from her
+# left sleeve, the straps cut; the quill into Rathe's thigh. 2. the cudgel guard comes across the floor from the stair:
+# the knife under his arm. 3. the young stair guard with a short sword: wrist turned, pinned to the east wall, "Don't."
+# He doesn't. 4. Garrow on his knees; Thole at the stair foot with a long knife; Voss untouched ("I see what she is").
+# "Her name." "Nineteen. It is how they are kept." 5. Voss's sword from under his coat on the chair; the frost line on the
+# edge. "Don't open it. Not in front of the book." 6. she breaks for the stair along the east cots; he cuts her off; a
+# lock of hair on the flags. 7. he herds her round the table: a nick at the shoulder, a line along the left forearm. 8.
+# the black hand closes on her wrist at the north side of the table: the pull, colour in his face, "Oh." 9. the knife
+# skids off the black arm; over the table on her hip to the south side. "And you are a well." 10. she takes the guard's
+# short sword from the stair foot. Hollin's saying; she crosses it. 11. under his reach: opened ribs to hip; the black
+# closes the cut. 12. along the east cots: forearm, face; the frost edge cuts her sword through. 13. the hilt thrown; the
+# tenth cot kicked into his legs; she runs for the stair. 14. Thole on the stair swings wild; Voss drags her down by the
+# ankle; the knife lost; on her back at the stair foot, the black hand on her throat, drinking; gold on the vault; his
+# hair darkening at the roots. "It doesn't hurt." 15. palms on the flags: she gives it to the hill; the cellar rings, the
+# flame lies flat, the drakes cry; the black goes dull. 16. Hob's knife from her boot into his throat. He falls back
+# against the table; the cup spills black; the years go back into his face.
+# After: Thole runs up and bars them in, "Murder!"; the handbell. The grating comes out: Hob and Nib from the drain.
+# "You're bleeding." The child: Nib undoes the straps; "I haven't got one. It's the number." "Linnet. It's a bird ...
+# the one that sings when nobody's looking." "All right." "There are forty ..." "You've done enough." Clement: "I have it
+# all down"; "Then tell all of it"; "Did you believe it?" The drain: "It's lilies." "That's the room." The stone at a
+# hundred and five; she's sick; Hob's hand on her back. The gully, the horses, the cone against the stars; she doesn't
+# look at the cottages. "I'd never in my life been so cold."
+# Looks: Wren in the habit with her boots on (ch 38), the coif crooked, then knocked off in the fight; injuries from p59
+# on. Voss in shirtsleeves, gloves off: the black left hand and forearm (ledger); younger after he drinks (p67, p85);
+# cut, then dead. Hob and Nib slimed from the drain, Nib with a black streak on his nose.
+# FLAG for Bennet: Nib's gap again ("his gap-toothed mouth", ch 38). Mana: no glow on the page except the gold light on
+# the vault under Voss's head (p84) and in her eyes; nobody else sees it.
+# Memory panels made locally with memory_panel.py (not sent to Instinct): none (the lilies are a smell, not a panel).
+# New: location assay_cellar (sheet, map), assay_drain, spoil_gully (sheets); characters garrow, stair_guard (sheets),
+# door_guard; props iron_cot, draught_cup, voss_sword, guard_sword (sheets), hurdle_litter, thole_knife,
+# hob_kitchen_knife.
+# DRAFT 2026-12-10 for Bennet's review.
+part: 38
+part_title: Quarter-Eve
+cover: p49
+panels:
+  # ── A quarter past ten ──────────────────────────────────────────────────────
+  - id: p01
+    frame: full
+    scene_break: true
+    location: harrow_guestroom
+    characters: [wren]
+    pose: {wren: 'lying in bed with her face to the wall, covers pulled up, a pillow under the sheet beside her for a second shape'}
+    shot: medium shot over the bed
+    action: the lamp turned down; she lies with her face to the wall, the covers up, a pillow under the sheet for a second shape; on the windowsill a cord lies coiled, ready
+    lighting: night, lamp turned very low
+    text:
+      - {type: narration, text: "They came at a quarter past ten."}
+    blocking: 'the bed is an ordinary narrow single bed: one long side flush against the left-hand wall, the headboard at its far end, the footboard at the end nearest us, so it runs straight away from us along the wall; she lies lengthwise in it, head on the pillow at the far end, back to us'
+  - id: p02
+    frame: inset
+    location: harrow_guestroom
+    characters: []
+    style_ref: panels/22-p07.png
+    shot: close-up of a door latch lifting
+    action: the iron latch of the door lifted from outside without a knock
+    lighting: night, lamplight under the door
+    text:
+      - {type: sfx, text: "clack"}
+  - id: p03
+    frame: full
+    location: harrow_guestroom
+    characters: [rathe, wren]
+    pose: {rathe: 'sitting on the edge of the bed with a lamp, his plump hand on her forehead', wren: lying still with her face to the wall}
+    shot: medium shot
+    action: the physician sits on the bed with a lamp, his shadow big on the ceiling, and lays his plump hand on her forehead
+    lighting: lamplight throwing big shadows up the walls
+    text:
+      - {type: speech, speaker: rathe, text: "I am sorry to wake you, my dear. Dear me. A little feverish. It comes on at night, you see.", at: [0.273, 0.101], to: [0.381, 0.254]}
+      - {type: speech, speaker: wren, text: "I'm quite well, Physician.", at: [0.42, 0.575], to: [0.163, 0.519]}
+    blocking: 'the bed is an ordinary narrow single bed: one long side flush against the left-hand wall, the headboard at its far end, the footboard at the end nearest us, so it runs straight away from us along the wall; she lies lengthwise in it, head on the pillow at the far end; he sits on its open right-hand side, beside her chest, feet on the floor'
+  - id: p04
+    frame: full
+    location: harrow_guestroom
+    characters: [rathe]
+    pose: {rathe: 'turning his head toward the door, sighing'}
+    shot: medium close-up
+    action: he sighs and turns his head toward the door
+    lighting: lamplight
+    text:
+      - {type: speech, speaker: rathe, text: "That is what the fever does. The Baron has asked me to move you.", at: [0.269, 0.496], to: [0.565, 0.285]}
+      - {type: speech, speaker: rathe, text: "A bed, and a nurse, and a clean room. Master Thole. If you would.", at: [0.736, 0.581], to: [0.669, 0.336]}
+  - id: p05
+    frame: wide
+    location: harrow_guestroom
+    characters: [wren, rathe, thole, greycoats, grey_sergeant]
+    pose: {wren: 'sitting up in bed in her grey habit with her cap crooked, sleepy and wide-eyed', rathe: 'on the edge of the bed with the lamp', thole: 'in the doorway', greycoats: 'two big men behind him holding a canvas litter between them', grey_sergeant: 'standing against the wall with his arms folded, looking at the floor'}
+    shot: wide shot of the room from the bed
+    action: she sits up with the stupid sleepy wide-eyed look of a girl woken by strangers; the steward in the doorway, two grey-coated men behind him with a long canvas litter on two poles, the sergeant against the wall looking at the floor
+    props: [hurdle_litter]
+    lighting: lamplight
+  - id: p06
+    frame: full
+    location: harrow_guestroom
+    characters: [wren]
+    pose: {wren: looking at the empty truckle}
+    shot: medium close-up
+    action: she looks at the truckle
+    lighting: lamplight
+    text:
+      - {type: speech, speaker: wren, text: "Where is Nib? He sleeps on the truckle.", at: [0.274, 0.467], to: [0.347, 0.269]}
+  - id: p07
+    frame: inset
+    location: harrow_guestroom
+    characters: []
+    style_ref: panels/22-p07.png
+    shot: close shot of an empty truckle bed and an open window
+    action: the truckle empty, the blanket thrown back, the shape of a small body still dented in the straw; beyond it the casement stands open an inch to the night
+    props: [truckle_bed]
+    lighting: lamplight, the flame leaning in a cold draught
+    text:
+      - {type: narration, text: "Good boy. Good, good boy."}
+  - id: p08
+    frame: full
+    location: harrow_guestroom
+    characters: [rathe]
+    pose: {rathe: 'vague, waving a plump hand'}
+    shot: medium close-up
+    action: the physician waves a plump hand
+    lighting: lamplight
+    text:
+      - {type: speech, speaker: rathe, text: "He is a wanderer, I think. They are. Will you walk, my dear, or shall we carry you?", at: [0.555, 0.578], to: [0.555, 0.255]}
+  - id: p09
+    frame: full
+    location: harrow_guestroom
+    characters: [wren]
+    pose: {wren: 'sitting in bed, eyes moving, thinking'}
+    shot: close-up
+    action: she weighs it, the window and the rope; a yard, a household of fifty, a guarded gate, her people at the wrong end of a lane
+    lighting: lamplight
+    text:
+      - {type: narration, text: "And I'd have told them, in front of every servant in the house, what I was."}
+  - id: p10
+    frame: full
+    location: harrow_guestroom
+    characters: [wren]
+    pose: {wren: 'sitting in bed, eyes lowered, deciding'}
+    shot: close-up
+    action: her eyes go down
+    lighting: lamplight
+    text:
+      - {type: narration, text: "There was one door in that house that nobody was watching. The one they were taking me to."}
+      - {type: speech, speaker: wren, text: "I'll walk. I'm very tired, Physician. I think I may need your arm.", at: [0.312, 0.667], to: [0.41, 0.385]}
+  # ── The hurdle ──────────────────────────────────────────────────────────────
+  - id: p11
+    frame: full
+    location: harrow_guestroom
+    characters: [wren, greycoats, rathe]
+    pose: {wren: 'lying on the canvas litter, eyes half shut', greycoats: 'two men carrying the litter, one at her shoulders and one at her feet', rathe: patting her hand}
+    shot: medium shot
+    action: she has asked to walk, but the physician will not hear of it; the two men carry her on the canvas, and the physician pats her hand
+    props: [hurdle_litter]
+    lighting: lamplight
+    text:
+      - {type: speech, speaker: rathe, text: "Too tired to walk, then. No, no, I must insist, my dear. They have brought the litter.", at: [0.257, 0.1], to: [0.527, 0.253]}
+  - id: p12
+    frame: wide
+    location: harrow_passage
+    characters: [thole, greycoats, rathe, wren]
+    pose: {thole: walking ahead with a lamp, greycoats: carrying the litter, rathe: 'walking beside it, humming', wren: lying on the litter}
+    shot: wide shot of a dark passage
+    action: down a narrow servants' passage past the kitchens in the dark; at every corner a candle goes out and a door that was ajar is quietly shut; the novice is in the picture once only, on the litter
+    props: [hurdle_litter]
+    lighting: dark, one lamp
+    text:
+      - {type: narration, text: "Every one of them knew what a hurdle was for, and not one would look.", at: [0.296, 0.941]}
+    blocking: the procession comes toward us along the passage; ahead of them on the right a plain door is closing, only an old cook's fingers on its edge to be seen
+    scene_break: true
+  - id: p13
+    frame: bleed
+    location: harrow_terrace
+    characters: [thole, greycoats, rathe, wren]
+    pose: {thole: 'ahead with the lamp', greycoats: 'carrying the litter across the yard', rathe: 'walking beside it', wren: 'lying on the litter looking up'}
+    extras: a man in grey rising from a stool beside the black iron-banded door of the round tower
+    shot: high wide shot across the night yard
+    action: across the dark yard under a huge black sky full of hard bright stars, the litter goes past the dry well to the squat round assay house, and the man on the stool beside its door rises
+    props: [hurdle_litter]
+    lighting: night, starlight and one lamp
+  - id: p14
+    frame: full
+    location: harrow_terrace
+    characters: [thole]
+    pose: {thole: 'holding up the lamp at the iron-banded door as it is unlocked'}
+    shot: medium shot
+    action: the steward holds up the lamp; a key turns in the iron-banded door
+    lighting: lamplight
+    text:
+      - {type: speech, speaker: offpanel, text: "There's a draught, so we must be quick."}
+  - id: p15
+    frame: inset
+    location: harrow_terrace
+    characters: [wren]
+    pose: {wren: 'lying on the litter, eyes opening, nostrils flaring'}
+    shot: extreme close-up
+    action: out of the dark comes a slow sweet breath like a hand laid over her mouth
+    lighting: lamplight
+    text:
+      - {type: narration, text: "Lilies."}
+  - id: p16
+    frame: tall
+    location: assay_cellar
+    characters: [greycoats, wren]
+    pose: {greycoats: 'carrying the litter down a curved stone stair', wren: 'on the litter, counting'}
+    camera: {at: [5, 3], look_at: [4.6, 0.5], lens: normal, height: low}
+    shot: low shot up a curved stone stair
+    action: down a curved stone stair of fourteen steps, every one counted, to a studded door and a third man in grey
+    props: [hurdle_litter]
+    lighting: lamplight
+  # ── The round room ──────────────────────────────────────────────────────────
+  - id: p17
+    frame: bleed
+    scene_break: true
+    state_at: p21
+    location: assay_cellar
+    present: {linnet: {at: cot11, pose: a small child lying strapped on the eleventh cot}, garrow: {at: [9.2, 4.6], pose: standing at the head of the child's cot}}
+    characters: [voss, linnet, garrow]
+    style_ref: panels/22-p07.png
+    camera: {at: [2.6, 2.2], look_at: [7.2, 4.4], lens: wide, height: eye}
+    shot: wide shot of a round vaulted cellar
+    action: a round vaulted cellar of black brick; a bright lamp on a table in the middle, a black cup and a glass dropper beside it; along the curved wall a row of narrow iron cots with leather straps hanging. One cot only, far across the room, has someone in it, a small grey child; every other cot is bare canvas, empty
+    lighting: one bright lamp in the middle, the vault black
+    text:
+      - {type: narration, text: "It was round."}
+    positions: {voss: chair, linnet: cot11, garrow: [9.2, 4.6]}
+    pose: {voss: 'sitting in the chair at the table with his back to us, in shadow, his face not seen', linnet: a small child lying strapped on the eleventh cot, garrow: standing at the head of the child's cot}
+  - id: p18
+    frame: inset
+    location: assay_cellar
+    scene: A cellar where the baron tests a draught on children. A small grey child of eight, known only as number nineteen, lies strapped on her back on one of the cots by her wrists and ankles. Wren, in a novice's habit, pretending to be half asleep with fever, has just been carried in on a litter and put on the cot next to hers.
+    characters: []
+    style_ref: panels/22-p07.png
+    camera: {at: [4, 3], look_at: [3.0, 0.8], lens: tele, height: low}
+    shot: close shot of an iron grating in a wall
+    action: in the wall at the height of a man's knee, a square of old iron grating rusted red with four pins at its corners
+    lighting: lamplight
+    text:
+      - {type: narration, text: "I looked at it for exactly as long as a woman looks who is being carried past it."}
+  - id: p19
+    frame: full
+    location: assay_cellar
+    characters: [linnet, garrow]
+    pose: {linnet: 'lying on her back on an iron cot, wrists strapped at her sides, eyes on the roof', garrow: 'standing at the head of the cot with both hands on her shoulders'}
+    camera: {at: [7, 4.6], look_at: [8.8, 4.2], lens: normal, height: eye}
+    positions: {linnet: cot11, garrow: [9.2, 4.6]}
+    shot: medium shot
+    action: on the eleventh cot lies a grey child of about eight, wrists strapped at her sides; a stout man in a leather apron stands at the head of the cot with both hands on her shoulders
+    props: [iron_cot]
+    lighting: lamplight
+  - id: p20
+    frame: inset
+    location: assay_cellar
+    characters: [linnet]
+    pose: {linnet: 'strapped flat on her back, shoulders square on the canvas, the back of her head resting on it, only her face turned a little to one side, looking toward the next cot'}
+    shot: extreme close-up of her face, seen from straight above the cot
+    action: a small child tied down on her back turns her face a little to the side and looks; the bare canvas is behind her head, nothing in front of her face; her eyes are so pale the lamp shows in them
+    lighting: lamplight
+  - id: p21
+    frame: full
+    location: assay_cellar
+    characters: [voss]
+    pose: {voss: 'sitting on the chair at the end of the table in his shirtsleeves, rising'}
+    camera: {at: [7.4, 2.4], look_at: [6.3, 4.3], lens: normal, height: eye}
+    positions: {voss: chair}
+    shot: medium shot
+    action: in his shirtsleeves, his coat hung on the chair-back, a tall spare grey-haired man rises, his long clever face as quiet as a church
+    lighting: lamplight
+    text:
+      - {type: speech, speaker: voss, text: "Lady Wren. I am so very sorry. I would have wished you not to be woken.", at: [0.33, 0.468], to: [0.318, 0.269]}
+  - id: p22
+    frame: full
+    location: assay_cellar
+    characters: [voss, grey_sergeant]
+    pose: {voss: standing by the table, grey_sergeant: 'turning to the stair, not looking at her'}
+    camera: {at: [3.6, 4.6], look_at: [6.2, 2], lens: wide, height: eye}
+    positions: {voss: [6.4, 3.4], grey_sergeant: [5.6, 0.6]}
+    shot: medium two-shot
+    action: the sergeant goes up the steps without looking at her; the bearers go after him with the poles
+    lighting: lamplight
+    text:
+      - {type: speech, speaker: voss, text: "Put her there. Thank you, Sergeant. You and your men may wait at the head of the stair.", at: [0.544, 0.48], to: [0.32, 0.325]}
+  - id: p23
+    frame: inset
+    location: assay_cellar
+    characters: []
+    style_ref: panels/22-p07.png
+    camera: {at: [5, 3], look_at: [3.8, 0.4], lens: tele, height: low}
+    shot: close-up of a studded door at the top of a stair
+    action: the great studded door shuts at the head of the stair, and a bar goes across it on the far side
+    lighting: lamplight
+    text:
+      - {type: sfx, text: "THUNK"}
+  - id: p24
+    frame: full
+    location: assay_cellar
+    present: {thole: {at: [6.0, 0.9], pose: 'standing at the foot of the stair, hands behind him'}}
+    characters: [wren, garrow]
+    pose: {wren: 'lying strapped on the twelfth cot, eyes half closed, her right hand swelled tight under the strap', garrow: buckling the strap at her right wrist}
+    camera: {at: [6.6, 3.6], look_at: [8.2, 2.8], lens: normal, height: high}
+    positions: {wren: cot12, garrow: [7.6, 3.2]}
+    shot: high medium shot
+    action: the stout man buckles the straps; as he draws the right one tight she swells her hand, and lets it ease
+    props: [iron_cot]
+    lighting: lamplight
+    text:
+      - {type: narration, text: "A finger's breadth of slack. It was the only thing I had."}
+  - id: p25
+    frame: full
+    location: assay_cellar
+    characters: [voss]
+    pose: {voss: 'laying two grey gloves one on the other on the cloth by the dropper'}
+    shot: medium close-up
+    action: he has taken off both gloves and laid them on the cloth beside the dropper, one on the other, neat as a pair of gloves in a hall
+    props: [draught_cup]
+    lighting: lamplight
+  - id: p26
+    frame: full
+    gap: pause
+    location: assay_cellar
+    characters: [voss]
+    pose: {voss: 'only his bare left hand and forearm in frame, lying on the table edge'}
+    shot: extreme close-up of a hand on a table edge
+    action: his left hand lying in the lamplight on the table's edge is black, black as ink, to the wrist, in a net of fine dark lines running up under the skin of the forearm like the roots of a tree, under the rolled cuff; the long fingers move a little on the cloth like a spider on a web
+    lighting: lamplight
+    text:
+      - {type: narration, text: "I'd seen a hand like it once, on a man who'd held a drake's heart too long. He'd had three days."}
+  # ── Nineteen ────────────────────────────────────────────────────────────────
+  - id: p27
+    frame: full
+    scene_break: true
+    location: assay_cellar
+    present: {clement: {at: [2.2, 1.0], pose: 'standing at his little desk against the wall with the pen in his fingers, white-faced'}}
+    characters: [clement]
+    pose: {clement: 'standing against the wall at a small portable desk, the book open, pen in his fingers, white as the page'}
+    camera: {at: [4, 3], look_at: [2.4, 1.3], lens: normal, height: eye}
+    positions: {clement: desk}
+    shot: medium shot
+    action: the young priest stands against the wall at a small desk with the book open and the pen in his fingers, white as the page, looking at the child
+    lighting: lamplight
+    text:
+      - {type: speech, speaker: offpanel, text: "Brother Clement. If you would take your seat."}
+      - {type: speech, speaker: clement, text: "My lord. I was told it was a fever. The novice was to be... observed.", at: [0.714, 0.574], to: [0.611, 0.36]}
+  - id: p28
+    frame: full
+    location: assay_cellar
+    characters: [voss]
+    pose: {voss: smiling at the priest}
+    shot: medium close-up
+    action: the baron smiles at him
+    lighting: lamplight
+    text:
+      - {type: speech, speaker: voss, text: "Quite right. A fever wants a witness, Brother, or the Court will ask why it had none. You will sign for the hour.", at: [0.283, 0.551], to: [0.392, 0.309]}
+      - {type: speech, speaker: offpanel, text: "There is a child."}
+  - id: p29
+    frame: full
+    location: assay_cellar
+    characters: [voss]
+    pose: {voss: holding a glass dropper up to the lamp in his pale right hand}
+    shot: medium close-up
+    action: he takes the dropper from the velvet with his right hand and holds it up to the lamp
+    props: [draught_cup]
+    lighting: lamplight through the glass
+    text:
+      - {type: speech, speaker: voss, text: "There is always a child, Brother. She is the control. Number nineteen, the usual measure.", at: [0.302, 0.534], to: [0.429, 0.306]}
+      - {type: speech, speaker: voss, text: "She is a very good girl. I think she may well see the winter.", at: [0.688, 0.751], to: [0.516, 0.287]}
+  - id: p30
+    frame: full
+    location: assay_cellar
+    characters: [voss, linnet, garrow]
+    pose: {voss: standing over the eleventh cot with a small glass tube in his right hand, linnet: lying strapped, garrow: 'at her head, holding her shoulders, not breathing'}
+    camera: {at: [6.8, 4.4], look_at: [8.8, 4.2], lens: normal, height: eye}
+    positions: {voss: [8.2, 4.6], linnet: cot11, garrow: [9.2, 4.6]}
+    shot: medium three-shot
+    action: he stands over the child with the little glass in his pale hand; the stout man at her head has stopped breathing
+    props: [iron_cot]
+    lighting: lamplight
+    text:
+      - {type: speech, speaker: voss, text: "Open your mouth, nineteen.", at: [0.303, 0.385], to: [0.295, 0.196]}
+  - id: p31
+    frame: full
+    location: assay_cellar
+    characters: [linnet]
+    pose: {linnet: 'lying strapped on the cot, giving a small weary practised shake of the head'}
+    shot: close-up
+    action: she shakes her head, a small, weary, practised shake, not violent, not afraid, out of habit, as one touches a wall in the dark
+    lighting: lamplight
+  - id: p32
+    frame: inset
+    location: assay_cellar
+    characters: [garrow, linnet]
+    pose: {garrow: 'taking her jaw in one broad hand', linnet: 'opening her mouth'}
+    shot: close-up
+    action: the stout man takes her jaw in one broad hand and she opens her mouth the way you'd open a door you'd been told to
+    lighting: lamplight
+  - id: p33
+    frame: full
+    location: assay_cellar
+    characters: [wren]
+    pose: {wren: 'lying strapped, looking up at the vault, eyes fixed'}
+    shot: close-up from above
+    action: she looks at the ceiling, at the black bricks and the lamplight along the vault
+    lighting: lamplight
+    text:
+      - {type: sfx, text: "tik"}
+      - {type: speech, speaker: offpanel, text: "There. It won't hurt for very long."}
+      - {type: narration, text: "Count to three, Cassian."}
+  # ── The explanation ─────────────────────────────────────────────────────────
+  - id: p34
+    frame: tall
+    scene_break: true
+    location: assay_cellar
+    characters: [voss, wren]
+    pose: {voss: 'standing over her cot with his back to the lamp, drying his right hand on a napkin', wren: strapped on the cot below him}
+    camera: {at: [8, 2], look_at: [7.2, 3.8], lens: wide, height: low}
+    positions: {voss: [7.4, 3.6], wren: cot12}
+    shot: low shot from the cot up at him
+    action: he stands over her with his back to the lamp, drying his right hand on a napkin
+    props: [iron_cot]
+    lighting: the lamp behind him, his face in shadow
+    text:
+      - {type: speech, speaker: voss, text: "I should like to explain, before we begin. The Church has its reasons, which I do not altogether understand.", at: [0.289, 0.427], to: [0.42, 0.22]}
+      - {type: speech, speaker: voss, text: "I find that I do not much care. I have my own.", at: [0.745, 0.494], to: [0.532, 0.204]}
+  - id: p35
+    frame: full
+    location: assay_cellar
+    characters: [voss]
+    pose: {voss: 'holding up his black left hand in the lamplight, turning it like a jeweller turns a stone'}
+    shot: medium close-up
+    action: he holds up the black hand in the lamplight and turns it, as a jeweller turns a stone
+    lighting: lamplight
+    text:
+      - {type: speech, speaker: voss, text: "I have been dying for six years. It began in the wrist. A little grey, a numbness.", at: [0.3, 0.567], to: [0.335, 0.269]}
+      - {type: speech, speaker: voss, text: "I found a thing that slowed it. A certain quality in a child's blood, and a preparation of the Church's own milk.", at: [0.65, 0.819], to: [0.441, 0.39]}
+  - id: p36
+    frame: full
+    location: assay_cellar
+    characters: [voss]
+    pose: {voss: looking at his black hand}
+    shot: close-up
+    action: he looks at the hand
+    lighting: lamplight
+    text:
+      - {type: speech, speaker: voss, text: "The grey was the sickness. The black is the remedy. It has not cured me. It has made me last.", at: [0.297, 0.465], to: [0.363, 0.3]}
+      - {type: speech, speaker: voss, text: "The children have a little. It is not enough. It wants something that has been alive for a very long time.", at: [0.657, 0.727], to: [0.382, 0.29]}
+  - id: p37
+    frame: inset
+    location: assay_cellar
+    characters: [clement]
+    pose: {clement: 'at the desk, voice cracking'}
+    shot: close-up
+    action: the priest's voice cracks
+    lighting: lamplight
+    text:
+      - {type: speech, speaker: clement, text: "My lord.", at: [0.255, 0.719], to: [0.381, 0.357]}
+  - id: p38
+    frame: full
+    location: assay_cellar
+    characters: [voss]
+    pose: {voss: 'bending over her, courteous'}
+    shot: close-up
+    action: he bends over her
+    lighting: lamplight
+    text:
+      - {type: speech, speaker: voss, text: "And you, my dear, have it in a quantity that I had not thought possible.", at: [0.269, 0.53], to: [0.496, 0.263]}
+      - {type: speech, speaker: voss, text: "The draught brings it up. The cup holds it where it is. And then I take what I need.", at: [0.446, 0.75], to: [0.591, 0.335]}
+  - id: p39
+    frame: full
+    location: assay_cellar
+    characters: [wren]
+    pose: {wren: 'lying strapped, flat-voiced'}
+    shot: close-up
+    action: it comes out in a voice she hardly knows, flat
+    lighting: lamplight
+    text:
+      - {type: speech, speaker: wren, text: "And then?", at: [0.106, 0.054], to: [0.259, 0.141]}
+  - id: p40
+    frame: full
+    location: assay_cellar
+    characters: [voss]
+    pose: {voss: with real regret}
+    shot: close-up
+    action: he answers with real regret
+    lighting: lamplight
+    text:
+      - {type: speech, speaker: voss, text: "Fever. The red lung. It comes on so fast. I shall write to your father myself.", at: [0.417, 0.484], to: [0.467, 0.288]}
+      - {type: speech, speaker: voss, text: "I shall say that you were a most gallant girl.", at: [0.202, 0.772], to: [0.402, 0.398]}
+      - {type: speech, speaker: voss, text: "I am not a cruel man, Lady Wren.", at: [0.737, 0.768], to: [0.539, 0.308]}
+  - id: p41
+    frame: full
+    location: assay_cellar
+    characters: [rathe, wren]
+    pose: {rathe: 'bending over her left arm at the end of the cot with a silver quill, his plump thumb finding the crook of her elbow', wren: 'lying strapped, eyes on the vault'}
+    camera: {at: [7.0, 2.2], look_at: [8.2, 2.8], lens: normal, height: high}
+    positions: {rathe: [7.6, 2.4], wren: cot12}
+    shot: high medium shot
+    action: the physician bends over her left arm with a small silver quill and touches the crook of her elbow with his plump thumb to find a place
+    props: [iron_cot, fever_vial]
+    lighting: lamplight
+    text:
+      - {type: narration, text: "Ten. Nine. Eight. Seven. Six."}
+  - id: p42
+    frame: inset
+    location: assay_cellar
+    characters: [wren]
+    pose: {wren: 'only her strapped right hand in frame, sliding out of the slack leather strap'}
+    shot: extreme close-up
+    action: her right hand slides out of the slack of the strap
+    lighting: lamplight
+    text:
+      - {type: narration, text: "Five."}
+  # ── The fight ───────────────────────────────────────────────────────────────
+  - id: p43
+    frame: full
+    scene_break: true
+    location: assay_cellar
+    characters: [wren]
+    pose: {wren: 'lying on the cot, her right hand pulling the slim bone-handled knife from her left sleeve and slashing the left wrist strap'}
+    camera: {at: [6.8, 3.6], look_at: [8.2, 2.8], lens: normal, height: high}
+    positions: {wren: cot12}
+    shot: close shot
+    beat: windup
+    action: the right hand goes into her left sleeve for the peeling knife and cuts the left strap at the wrist in one pass, the ankle strap with the second
+    props: [peeling_knife, iron_cot]
+    lighting: lamplight
+    react: [the cut leather strap springing apart]
+  - id: p44
+    frame: inset
+    location: assay_cellar
+    characters: [rathe]
+    pose: {rathe: 'looking down with his bright small eyes, mildly surprised, quill in his fingers'}
+    shot: close-up
+    action: the physician looks down with his bright small eyes
+    lighting: lamplight
+    text:
+      - {type: speech, speaker: rathe, text: "Oh.", at: [0.077, 0.081], to: [0.225, 0.17]}
+  - id: p45
+    frame: full
+    location: assay_cellar
+    scene: Wren has cut herself free of the straps on her cot and is fighting her way out of the cellar with a small peeling knife. Baron Voss stands watching by the table, calm.
+    present: {clement: {at: [2.2, 1.0], pose: 'flattened back against the wall behind his little desk, the pen still in his fingers, staring in horror, keeping as far from the fight as the wall allows'}, linnet: {at: cot11, pose: a small child lying strapped on the eleventh cot}, garrow: {at: [9.2, 4.6], pose: standing frozen at the head of the child's cot}}
+    characters: [wren, rathe]
+    pose: {wren: 'sitting up, driving the silver quill down into his thigh', rathe: 'screaming, recoiling'}
+    camera: {at: [6.8, 2.0], look_at: [7.8, 2.6], lens: normal, height: eye}
+    positions: {wren: [8.0, 2.8], rathe: [7.6, 2.4]}
+    shot: medium two-shot
+    beat: impact
+    action: she takes the quill from his hand and drives it into his thigh; he screams high and thin like a hare
+    lighting: lamplight
+    react: [the physician's spectacles of pink gone out of his face]
+    text:
+      - {type: sfx, text: "EEEEEE"}
+  - id: p46
+    frame: full
+    location: assay_cellar
+    present: {rathe: {at: [7.9, 1.9], pose: 'curled on the floor by the foot of the twelfth cot, both hands clutching his thigh, the silver quill still in it'}}
+    characters: [wren, door_guard]
+    pose: {wren: 'coming off the cot in a crouch, the little knife low in her left hand', door_guard: coming across the floor at her with a cudgel raised}
+    camera: {at: [8.8, 1.6], look_at: [6.6, 3.0], lens: wide, height: low}
+    positions: {wren: [7.4, 3.0], door_guard: [6.4, 2.6]}
+    shot: low wide shot
+    beat: windup
+    action: she comes off the canvas in a crouch, knife low in her left hand; the guard from the door comes across the floor with his cudgel up
+    lighting: lamplight
+  - id: p47
+    frame: full
+    location: assay_cellar
+    characters: [wren, door_guard]
+    pose: {wren: 'stepping in under his raised arm, the little knife driving into his armpit', door_guard: 'cudgel high, stopping'}
+    camera: {at: [5.6, 2.0], look_at: [6.8, 2.8], lens: normal, height: eye}
+    positions: {wren: [7.0, 2.8], door_guard: [6.6, 2.6]}
+    shot: medium close two-shot
+    beat: impact
+    action: she puts the little knife in under his arm as he lifts, in the soft place, where it goes in like a pin into cloth, and goes past him as he falls
+    react: [the cudgel falling from his hand, his breath going out of him]
+    lighting: lamplight
+  - id: p48
+    frame: full
+    location: assay_cellar
+    present: {door_guard: {at: [7.1, 2.6], pose: 'lying motionless on the floor on his side, his cudgel beside him'}}
+    characters: [stair_guard]
+    pose: {stair_guard: 'coming at her with a short sword drawn, steady'}
+    camera: {at: [7.2, 3.2], look_at: [6.2, 1.2], lens: normal, height: eye}
+    positions: {stair_guard: [6.4, 1.6]}
+    shot: medium shot
+    beat: windup
+    action: the second guard from the stair foot has drawn a plain short sword; he comes at her the narrow way of a man who's had the job of standing at a door, not afraid
+    props: [guard_sword]
+    lighting: lamplight
+  - id: p49
+    frame: tall
+    location: assay_cellar
+    characters: [wren, stair_guard]
+    pose: {wren: 'inside his swing, both hands on his sword wrist, twisting it the wrong way', stair_guard: 'face contorted, sword arm twisted'}
+    camera: {at: [6.0, 3.6], look_at: [7.2, 2.2], lens: wide, height: low}
+    positions: {wren: [7.0, 2.4], stair_guard: [7.2, 2.0]}
+    shot: low close shot
+    beat: impact
+    action: she steps inside the swing, takes his wrist, and turns it in a way a wrist doesn't go, with something in her that has been shut up three days and is glad of the work
+    props: [guard_sword]
+    lighting: lamplight
+    react: [the short sword dropping from his fingers]
+  - id: p50
+    frame: full
+    location: assay_cellar
+    characters: [wren, stair_guard]
+    pose: {wren: 'pinning him against the brick wall with the little knife at his throat', stair_guard: 'pressed against the wall, looking at her, very young'}
+    camera: {at: [7.4, 3.4], look_at: [8.9, 1.9], lens: normal, height: eye}
+    positions: {wren: [8.4, 2.0], stair_guard: [8.9, 1.8]}
+    shot: medium close two-shot
+    action: she puts him against the brick with the knife at his throat; he looks at her, not much more than a boy
+    props: [peeling_knife]
+    lighting: lamplight
+    text:
+      - {type: speech, speaker: wren, text: "Don't."}
+  - id: p51
+    frame: inset
+    location: assay_cellar
+    characters: [stair_guard]
+    pose: {stair_guard: 'slid down the wall, lying holding his arm, eyes shut'}
+    shot: medium close-up
+    action: he does not; she lets him down and he slides along the wall and lies there holding his arm with his eyes shut
+    lighting: lamplight
+  - id: p52
+    frame: full
+    location: assay_cellar
+    present: {stair_guard: {at: [8.9, 1.8], pose: 'slumped sitting against the wall, eyes shut, holding his hurt arm'}, garrow: {at: [8.2, 4.6], pose: 'stout, in his leather apron, on his knees on the floor beside the eleventh cot with both hands over his face'}}
+    characters: [garrow]
+    pose: {garrow: on his knees by the eleventh cot with both hands over his face}
+    camera: {at: [6.6, 3.6], look_at: [8.4, 4.4], lens: normal, height: eye}
+    positions: {garrow: [8.2, 4.6]}
+    shot: medium shot
+    action: the stout man has gone to his knees with both hands over his face
+    lighting: lamplight
+    text:
+      - {type: speech, speaker: garrow, text: "My lady, I only hold the shoulders. I only hold the shoulders, my lady, I've never...", at: [0.295, 0.085], to: [0.451, 0.251]}
+      - {type: speech, speaker: offpanel, text: "Be quiet, Garrow."}
+  - id: p53
+    frame: wide
+    location: assay_cellar
+    scene: Wren, crouched with her small knife, has put down the physician and both guards. Baron Voss has not moved; he stands facing her, calm and courteous, unarmed. They talk across the room. The child is still strapped on the cot.
+    present: {thole: {at: [6, 0.9], pose: 'at the foot of the stair with his back to the steps and a long knife held out in front of him in both hands, shaking'}}
+    characters: [voss, thole]
+    pose: {voss: 'standing by the table, the black hand held a little out from his side, a napkin in the other, watching politely', thole: 'behind him at the stair foot with a long knife drawn, face the colour of cheese'}
+    camera: {at: [8.4, 3.6], look_at: [5.6, 2.4], lens: wide, height: eye}
+    positions: {voss: [6.2, 3.6], thole: [6, 1]}
+    shot: wide shot across the cellar
+    action: the baron hasn't moved, watching it all with the polite attention of a man at a tournament; behind him the steward with his back to the stair and a long knife drawn, his face the colour of cheese
+    props: [thole_knife]
+    lighting: lamplight
+    text:
+      - {type: speech, speaker: thole, text: "My lord! Back! She's...", at: [0.166, 0.934], to: [0.169, 0.247]}
+      - {type: speech, speaker: voss, text: "I see what she is. It is a considerable disappointment, my dear. I had expected you to be sensible.", at: [0.725, 1.243], to: [0.796, 0.123]}
+  - id: p54
+    frame: full
+    location: assay_cellar
+    characters: [wren, voss]
+    pose: {wren: 'crouched, knife low', voss: taking a step}
+    camera: {at: [9, 1.4], look_at: [6.4, 3.4], lens: normal, height: eye}
+    positions: {wren: [7.8, 2.2], voss: [6.4, 3.4]}
+    shot: medium two-shot
+    action: he takes a step
+    lighting: lamplight
+    text:
+      - {type: speech, speaker: wren, text: "Let the child go.", at: [0.579, 0.337], to: [0.67, 0.459]}
+      - {type: speech, speaker: voss, text: "I shall do no such thing. She has had her dose.", at: [0.2, 0.435], to: [0.269, 0.195]}
+      - {type: speech, speaker: wren, text: "What is her name?", at: [0.538, 0.486], to: [0.722, 0.487]}
+  - id: p55
+    frame: full
+    location: assay_cellar
+    characters: [voss]
+    pose: {voss: 'head tilted a little, brows drawn together, both arms down, hands out of frame'}
+    shot: close-up
+    action: the baron frowns, puzzled, his glance going aside to the child on the cot; both arms are down at his sides, no hand near his face
+    lighting: lamplight
+    text:
+      - {type: speech, speaker: voss, text: "Nineteen. It is how they are kept.", at: [0.171, 0.07], to: [0.304, 0.179]}
+  - id: p56
+    frame: full
+    location: assay_cellar
+    characters: [wren]
+    pose: {wren: 'level, a very great distance in her eyes'}
+    shot: close-up
+    action: her voice is level, from a very great distance
+    lighting: lamplight
+    text:
+      - {type: speech, speaker: wren, text: "And the one before her. And the two who died here last year. A lady from the south, with a lease. A clerk.", at: [0.665, 0.744], to: [0.51, 0.439]}
+  - id: p57
+    frame: full
+    location: assay_cellar
+    characters: [voss]
+    pose: {voss: 'face tranquil, the black fingers moving at his side'}
+    shot: close-up
+    action: his tranquil magistrate's face doesn't change, and for one second something behind it shows, small and hard and very old, like a stone in a fruit
+    lighting: lamplight
+    text:
+      - {type: speech, speaker: voss, text: "They asked a great many questions. I was patient. There is no door. Put it down, and sit.", at: [0.29, 0.652], to: [0.456, 0.346]}
+  - id: p58
+    frame: full
+    location: assay_cellar
+    scene: Baron Voss and Wren, the girl in the grey novice's habit, are fighting for their lives in the cellar. She has a small peeling knife. He has just drawn a narrow sword, which he holds in his right hand; his bare left hand and forearm are black and can drain power by touch.
+    characters: [voss]
+    pose: {voss: 'drawing a narrow old sword from a worn black scabbard with his right hand, laying the scabbard on the chair'}
+    camera: {at: [7.6, 4.8], look_at: [6.3, 4.3], lens: normal, height: eye}
+    positions: {voss: [6.5, 4]}
+    shot: medium shot
+    beat: windup
+    action: he goes unhurried to the chair where his coat hangs and takes a sword from under it; he draws it with his right hand and lays the scabbard on the chair, as a man takes off his hat
+    props: [voss_sword]
+    lighting: lamplight
+    text:
+      - {type: speech, speaker: voss, text: "I was thought rather good, once. Before the wrist. I should prefer not to have to show you.", at: [0.336, 0.586], to: [0.377, 0.319]}
+  - id: p59
+    frame: inset
+    location: assay_cellar
+    characters: [voss]
+    pose: {voss: 'only the sword blade in frame, held level'}
+    shot: extreme close-up along a blade
+    fx: [{power: human, from: the guard, to: the point, flow: hold, shape: "a thin pale line of light coming up along the edge of the blade from the guard to the point, like frost on a wire"}]
+    action: a thin pale line comes up along the edge from the guard to the point, like frost on a wire
+    props: [voss_sword]
+    lighting: lamplight, a cold pale edge
+    text:
+      - {type: narration, text: "Don't open it. Not here. Not in front of the book."}
+  - id: p60
+    frame: wide
+    location: assay_cellar
+    characters: [wren, voss, thole]
+    pose: {wren: 'running low along the cots for the stair', voss: 'stepping across to cut her off, the blade sweeping flat across in front of her face', thole: 'at the stair foot, long knife shaking'}
+    camera: {at: [5.0, 3.4], look_at: [7.0, 1.6], lens: wide, height: eye}
+    positions: {wren: [7.4, 1.8], voss: [6.6, 1.6], thole: [6.0, 0.9]}
+    shot: wide shot
+    beat: windup
+    action: she breaks for the stair, low, past him along the cots, for the steward with his shaking knife; the baron is there as if he knew, the pale edge coming across in a short flat line in front of her face, and she throws herself back
+    props: [voss_sword, thole_knife]
+    lighting: lamplight
+  - id: p61
+    frame: inset
+    location: assay_cellar
+    characters: []
+    style_ref: panels/22-p07.png
+    camera: {at: [7.4, 2.6], look_at: [7.2, 1.8], lens: tele, height: overhead}
+    shot: extreme close-up of a lock of dark hair on flagstones
+    action: a lock of very dark hair lying on the flags, cut as clean as with scissors
+    lighting: lamplight
+    text:
+      - {type: speech, speaker: offpanel, text: "No. Not that way."}
+  - id: p62
+    frame: full
+    location: assay_cellar
+    characters: [voss]
+    pose: {voss: 'en garde in the school style, upright, weight back, the black hand held back like a fencer''s off hand'}
+    camera: {at: [8.2, 2.4], look_at: [6.6, 3.4], lens: normal, height: eye}
+    positions: {voss: [6.6, 3.4]}
+    shot: medium shot
+    action: he comes on, fighting the way they teach in the schools at Solmere, upright, weight back, all wrist and economy, the point always on the line
+    props: [voss_sword]
+    lighting: lamplight
+  - id: p63
+    frame: wide
+    location: assay_cellar
+    unseen: [rathe, stair_guard]
+    characters: [wren, voss]
+    pose: {wren: 'backing round the table, knife up', voss: 'following round it without hurrying, point extended'}
+    camera: {at: [5, 8.4], look_at: [5, 4.6], lens: wide, height: high}
+    positions: {wren: [4, 4.2], voss: [6, 4]}
+    shot: high wide shot over the table
+    beat: windup
+    action: she gives ground round the table with the lamp between them; he comes after her without hurrying; the point finds her twice, a nick at the shoulder through the habit, a line along the back of her left forearm
+    props: [voss_sword, draught_cup]
+    lighting: the lamp between them
+    text:
+      - {type: narration, text: "He wasn't trying for deep. He was herding me. Onto the hand.", at: [0.318, 0.893]}
+  - id: p64
+    frame: full
+    location: assay_cellar
+    scene: 'Baron Voss and Wren, the girl in the grey novice''s habit, are fighting for their lives in the cellar. They are standing beside the table, an arm''s length apart. His black left hand has hold of her wrist and is draining the dragon power out of her: a thin ember-gold light runs from her wrist into his black fingers and up his arm. He has the sword in his right hand, she has the small knife in her free hand.'
+    characters: [wren, voss]
+    pose: {wren: slipping right of a thrust, voss: 'his black left hand low and waiting, closing on her wrist'}
+    camera: {at: [3.6, 6.8], look_at: [5, 6.0], lens: normal, height: eye}
+    positions: {wren: [4.8, 6.0], voss: [5.4, 6.2]}
+    shot: medium two-shot
+    beat: impact
+    action: she goes right of a thrust, the way the blade wants her to go, and the black hand is there low and waiting and closes on her wrist
+    props: [voss_sword]
+    react: [her sleeve twisting in the black grip, the lamp flame shivering]
+    lighting: lamplight
+  - id: p65
+    frame: inset
+    location: assay_cellar
+    characters: [voss, wren]
+    pose: {voss: 'only his black hand in frame gripping her wrist', wren: 'only her wrist in grey sleeve in frame'}
+    shot: extreme close-up of a black hand gripping a slim wrist
+    fx: [{power: wren, from: her wrist, to: his black fingers, flow: gather, shape: "a thin thread of warm ember light drawn out of her wrist into the black fingers like a hot wire off a spool"}]
+    action: something goes out of her along her arm into his fingers, a thread, a slow hot wire drawn off a spool
+    lighting: lamplight, a thin warm glow between his fingers
+  - id: p66
+    frame: full
+    location: assay_cellar
+    characters: [voss, wren]
+    pose: {voss: 'on his feet in the middle of a fight, leaning in over her, his black left arm stretched down and out of the bottom of the frame where it grips her wrist, his sword arm drawn back; drawing a long breath through his nose, eyes wide and brightening, lips just parted', wren: 'only the edge of her white coif and grey shoulder, blurred, in the bottom corner of the frame, her back to us, straining away from him'}
+    shot: close-up of his face and shoulders, seen over her shoulder
+    action: Voss has just had the first taste of the power he is draining out of her wrist. Healthy colour floods up from his throat into his grey face, his eyes brighten, and he breathes it in with greedy delight
+    lighting: ember-gold light from below, from the power running up his arm; the cellar behind him dark
+    text:
+      - {type: speech, speaker: voss, text: "Oh.", at: [0.078, 0.038], to: [0.445, 0.119]}
+    blocking: the only strong light is the ember-gold glow of the stolen power, coming from below the frame where he grips her wrist, running up the dark lines of his black forearm and lighting his face from underneath; no lamp in the picture; neither hand is near his face
+  - id: p67
+    frame: full
+    location: assay_cellar
+    characters: [wren, voss]
+    pose: {wren: 'driving the knife into the inside of the black forearm', voss: 'fingers opening a hair'}
+    camera: {at: [3.6, 6.8], look_at: [5.1, 6.1], lens: normal, height: eye}
+    positions: {wren: [4.8, 6.0], voss: [5.4, 6.2]}
+    shot: close shot
+    beat: impact
+    action: she puts the knife into the inside of the black forearm as hard as she can; it skids like a blade on a boot, but his fingers open a hair
+    props: [peeling_knife]
+    react: [the knife point skidding off black skin with a scrape, his fingers springing open a hair]
+    lighting: lamplight
+  - id: p68
+    frame: wide
+    location: assay_cellar
+    scene: 'Baron Voss and Wren, the girl in the grey novice''s habit, are fighting for their lives in the cellar. She has torn her wrist out of his grip and put the table, with the lamp on it, between them. He has had one taste of her power: his face is fuller and less grey. He has the sword in his right hand, she has the small knife.'
+    characters: [wren]
+    pose: {wren: 'sliding over the table on her hip, things spilling, the lamp rocking'}
+    camera: {at: [2.6, 5.0], look_at: [5, 5], lens: normal, height: eye}
+    positions: {wren: table}
+    shot: medium wide shot
+    beat: windup
+    action: she tears her wrist free and goes back over the table on her hip and comes down on the far side among the spilled things, the lamp rocking
+    lighting: the rocking lamp throwing shadows round the vault
+  - id: p118
+    frame: inset
+    state_at: p68
+    location: assay_cellar
+    characters: [clement]
+    pose: {clement: 'flattened against the curved stone wall behind his little desk, shoulders up; his left forearm raised across the lower half of his face, eyes wide over his sleeve; his right hand held against his chest with the pen in its fingers'}
+    camera: {at: [4.2, 3.2], look_at: [2.3, 1.0], lens: normal, height: eye}
+    positions: {clement: [2.2, 1.0]}
+    shot: medium shot
+    action: the young notary presses himself into the wall behind his desk, trying to keep out of the fight; the open book on the desk, a drop of ink falling from his pen
+    lighting: the swinging lamp throwing the shadows of the two fighters across the wall over him
+    blocking: 'he has two arms and two hands only, both in front of his body: one at his face, one at his chest with the pen; the wall behind him and beside him is bare stone with nothing touching it'
+  - id: p69
+    frame: full
+    location: assay_cellar
+    characters: [voss]
+    pose: {voss: 'standing still, flexing his black hand slowly like a man trying a new glove, face fuller and less grey'}
+    shot: medium close-up
+    action: he doesn't follow; he looks at the black hand and flexes it slowly; the grey has gone out of his face, the skin under his eyes has filled
+    lighting: lamplight
+    text:
+      - {type: speech, speaker: voss, text: "Six years with a dropper, a drop at a time. And you are a well.", at: [0.274, 0.58], to: [0.433, 0.285]}
+      - {type: speech, speaker: voss, text: "Rathe, you may stop that noise. We shan't want the cup. The fever will do very well.", at: [0.685, 0.795], to: [0.548, 0.454]}
+  - id: p70
+    frame: inset
+    location: assay_cellar
+    characters: [wren]
+    pose: {wren: 'crouched behind the table, face set'}
+    shot: close-up
+    action: her face sets
+    lighting: lamplight
+    text:
+      - {type: narration, text: "I was not going to leave that room unless he was dead. Steel, then. Nothing he can drink."}
+  - id: p71
+    frame: full
+    location: assay_cellar
+    scene: Baron Voss and Wren, the girl in the grey novice's habit, are fighting for their lives in the cellar. She now has a guard's plain short sword in her right hand and the small knife in her left. He has his narrow sword in his right hand and reaches for her with the black left hand; whenever she cuts him, fine black root-lines close the wound.
+    present: {thole: {at: [5.2, 0.5], pose: 'backing up the lower steps of the stair away from her, the long knife held out in front of him, terrified'}}
+    characters: [wren]
+    pose: {wren: coming up from a crouch with the plain short sword in her right hand and the little knife in her left}
+    camera: {at: [5.2, 2.6], look_at: [6.0, 1.0], lens: normal, height: low}
+    positions: {wren: [6.0, 1.0]}
+    shot: low medium shot
+    beat: windup
+    action: the boy's short sword lies on the flags by the stair foot; she comes up with it in her right hand and the knife in her left
+    props: [guard_sword, peeling_knife]
+    lighting: lamplight
+    text:
+      - {type: narration, text: "A lady may show a blade. She may never cross one."}
+  - id: p72
+    frame: full
+    location: assay_cellar
+    unseen: [rathe, door_guard, stair_guard]
+    characters: [wren, voss]
+    pose: {wren: 'on the right, in a deep low lunge toward him, front knee bent, back leg straight; right arm stretched out with the short sword, its blade drawing a long cut across the right side of his ribs; left hand with the small knife held back behind her hip', voss: 'on the left, upright, overreaching: his black left arm stretched out over her head, the black fingers closing on empty air where her blade was a moment ago; his right hand with the narrow sword swung out wide to his side, its point away from her'}
+    camera: {at: [3.7, 3.9], look_at: [5.8, 2.4], lens: wide, height: eye}
+    positions: {wren: [5.4, 1.9], voss: [6.1, 2.9]}
+    shot: full-length side view of the two of them, both whole figures in frame
+    beat: impact
+    action: he has reached out with the black hand to catch her blade, and she has dipped it under his hand and cut him low, across the right side from the ribs to the hip, through the white shirt; there is an arm's length of space between their bodies
+    props: [guard_sword, voss_sword]
+    lighting: lamplight
+    react: [the white shirt opening red]
+    text:
+      - {type: narration, text: "He had been taught. I had been made."}
+    blocking: 'exactly two swords in the picture: hers, short and plain, touching his side; his, long and narrow, held out wide, touching nothing; exactly two arms each'
+  - id: p73
+    frame: inset
+    location: assay_cellar
+    characters: [voss]
+    pose: {voss: looking down at a long cut in his side}
+    shot: extreme close-up of a cut in a white shirt
+    action: the blood comes, and then along the lips of the cut a fine dark tracery creeps out of the skin like roots feeling for water, and the bleeding slows
+    lighting: lamplight
+    text:
+      - {type: speech, speaker: voss, text: "Yes. It does that now.", at: [1.083, 0.769], to: [0.641, 0.27]}
+  - id: p74
+    frame: wide
+    location: assay_cellar
+    unseen: [rathe, stair_guard]
+    characters: [wren, voss]
+    pose: {wren: parrying and cutting along the row of cots, voss: 'pressing faster, the black hand forward'}
+    camera: {at: [5.6, 6.6], look_at: [8, 5.6], lens: wide, height: eye}
+    positions: {wren: [7.8, 5.2], voss: [7.2, 6.4]}
+    shot: wide shot along the cots
+    beat: impact
+    action: they go the length of the room along the cots; he's quicker than a man his years has any right to be; she cuts him on the forearm and across the face from cheekbone to ear, and each time the black closes it
+    props: [voss_sword, guard_sword, iron_cot]
+    lighting: lamplight
+    react: [a bright line across his cheek closing black]
+    focus: [0.5, 0]
+  - id: p75
+    frame: full
+    location: assay_cellar
+    characters: [wren, voss]
+    pose: {voss: 'on the left, facing right, his right arm stretched forward from the shoulder at the end of a downward cut; his right fist closed round the grip in an ordinary sword hold, thumb and forefinger next to the crossguard, the blade running on forward and down out of the front of his fist, the round pommel at the back of his fist by his wrist; his black left hand drawn back behind him', wren: 'on the right, facing left, braced, her right fist round the grip of the short sword, crossguard above her fist, the blade pointing up; the small knife low in her left hand'}
+    camera: {at: [6.4, 4.6], look_at: [7.6, 5.8], lens: normal, height: eye}
+    positions: {wren: [7.8, 5.2], voss: [7.2, 6.4]}
+    shot: medium two-shot from the side, waist up, the two blades crossing in the middle of the frame
+    beat: impact
+    fx: [{power: human, from: his blade's edge, to: her blade, flow: strike, shape: the pale frost-line edge going clean through the short sword's steel}]
+    action: 'his long blade, its edge white as frost, comes straight down and shears through her short sword a hand''s breadth above its guard: the stub stays with the hilt in her fist, and the cut-off front half of the blade spins away in the air above them'
+    props: [voss_sword, guard_sword]
+    lighting: lamplight
+    react: [the front half of her blade spinning away up into the vault]
+    text:
+      - {type: sfx, text: "SHHING"}
+    blocking: 'exactly two swords: his is whole, long and narrow, running from his fist on the left down to the right; hers is in two pieces, the hilt and stub in her right hand and the loose front half in the air; bright sparks only at the cut'
+  - id: p119
+    frame: wide
+    state_at: p75
+    location: assay_cellar
+    unseen: [rathe, stair_guard]
+    characters: [wren, voss]
+    pose: {wren: 'on the left, her right arm flung out straight toward him at the end of a throw, her open hand empty, the small knife in her left hand', voss: 'on the right, his head jerked an inch to one side, eyes on the hilt going past his cheek, the narrow sword in his right hand'}
+    camera: {at: [6.0, 7.4], look_at: [7.9, 5.6], lens: normal, height: eye}
+    positions: {wren: [8.4, 4.9], voss: [7.4, 6.3]}
+    shot: wide side view, both from the waist up, with clear space between them
+    beat: impact
+    react: [his grey hair stirred by the passing hilt]
+    blur: the flying hilt
+    action: 'she has thrown the broken sword at his face: the hilt with its short stub of blade flies in a straight line from her open hand, across the gap between them, past his cheek'
+    blocking: the thrown hilt is in the air just in front of his face, on the line from her empty hand; she holds no sword now
+    lighting: lamplight
+  - id: p76
+    frame: full
+    state_at: p76
+    location: assay_cellar
+    scene: Baron Voss and Wren, the girl in the grey novice's habit, are fighting for their lives in the cellar. His blade has cut her short sword in two. She has only the small knife left and is trying to get to the stair. He is after her, sword in his right hand, black left hand reaching.
+    unseen: [door_guard, stair_guard]
+    characters: [wren, voss]
+    pose: {wren: 'on the left, on one standing leg, the other leg stretched out straight from the kick, the small knife in her left hand, her right hand empty', voss: 'on the right, behind the toppled bed, pitching forward over its long side, one knee down across the iron frame, the narrow sword still in his right hand, his black hand thrown out to catch himself'}
+    camera: {at: [6.4, 7.6], look_at: [8.4, 5.8], lens: wide, height: low}
+    positions: {wren: [8.0, 5.0], voss: [8.2, 6.4]}
+    shot: low wide shot
+    beat: impact
+    action: she has kicked an empty iron cot over into his legs; the long bed frame lies on its side between them with its canvas and its straps hanging loose, and he goes down on one knee across it
+    props: [iron_cot]
+    react: [the cot's straps whipping through the air, iron ringing on the flags]
+    lighting: lamplight
+    text:
+      - {type: sfx, text: "KRANG"}
+    blocking: 'the toppled bed is a full-length bed for a grown man, 190 cm long: it lies on its long side across the foreground and fills almost the whole width of the picture, from her foot on the left to past him on the right, as long as he is tall; its four short legs point toward us'
+  - id: p77
+    frame: full
+    location: assay_cellar
+    scene: Wren has got past Voss and runs up the stair, the only way out, with the small knife in her hand. Thole the steward is half-way up, between her and the barred door, with a long knife. Voss comes after her from behind and catches her by the ankle with his black left hand, then drags her back down; Thole stays up on the steps above them.
+    present: {thole: {at: [4.4, 0.4], pose: 'half-way up the stair, pressed back against the wall with the long knife held out in front of him, staring down'}}
+    characters: [thole, wren]
+    pose: {thole: 'half-way up the stair, turning and swinging wild with the long knife, screaming', wren: coming up the steps at him}
+    camera: {at: [5.0, 2.6], look_at: [4.6, 0.5], lens: normal, height: low}
+    positions: {thole: [4.4, 0.4], wren: [5.4, 0.5]}
+    shot: low shot up the stair
+    action: she runs for the stair; the steward, half-way up to the barred door, turns with his long knife and screams and swings at her wild
+    props: [thole_knife]
+    lighting: lamplight
+  - id: p78
+    frame: inset
+    location: assay_cellar
+    characters: [voss, wren]
+    pose: {voss: 'only his black hand in frame clamped on her ankle', wren: 'only her black boot and grey hem in frame on a stone step'}
+    shot: extreme close-up
+    beat: impact
+    action: behind her a black hand closes on her ankle
+    react: [her boot heel jerked off the step, the grey hem flying]
+    lighting: lamplight
+  - id: p79
+    frame: tall
+    location: assay_cellar
+    characters: [wren, voss]
+    pose: {wren: 'lying face down on the steps, her boots nearest to us at the bottom, her body stretched up the stair away from us and her head and arms highest up, farthest from him; both arms reaching up the stair toward the door, fingers clawing at the edge of a step above her head; her left ankle in his grip', voss: 'at the bottom, on the cellar floor in front of the first step, his back half to us, leaning back with his weight and hauling toward us, his black left hand locked round her left ankle, his narrow sword in his right hand'}
+    camera: {at: [6.0, 2.8], look_at: [5.6, 0.6], lens: wide, height: eye}
+    positions: {wren: [5.6, 0.5], voss: [6.2, 1.2]}
+    shot: wide shot of the stair from its foot
+    action: she was running up to the door and he drags her back down the stone stair by one ankle, feet first, toward himself; her small knife has flown out of her hand and bounces on a step; above her on the same stair the steward shrinks against the wall
+    lighting: lamplight
+    blocking: 'from bottom to top of the picture: him on the floor, her boots, her back, her head and reaching hands, then the empty steps, the steward against the wall, and the barred door at the top'
+  - id: p80
+    frame: full
+    location: assay_cellar
+    scene: 'Voss has Wren pinned flat on her back on the cellar floor at the foot of the stair. He kneels over her with a knee on her right arm, his sword point grounded beside her ear, and his black left hand on her throat, draining the dragon power out of her: ember-gold light runs up from her chest into his palm, and he grows younger as he drinks. She has no weapon in her hands.'
+    unseen: [rathe, door_guard, stair_guard]
+    characters: [voss, wren]
+    pose: {voss: 'kneeling over her, his left knee on her upper right arm, his black left hand closed on her throat; his right hand leans on the hilt of his narrow sword, its point resting on the stone beside her ear', wren: 'flat on her back on the flagstones, face up, winded, her head between his hand and the sword blade; her right arm pinned under his knee and her left arm lying out to the side, both hands outside the frame'}
+    camera: {at: [5.0, 1.0], look_at: [6.2, 1.2], lens: normal, height: high}
+    positions: {wren: [6.2, 1.2], voss: [6.4, 1.4]}
+    shot: high medium shot looking down on them, framed from her waist up
+    action: she lies on her back with the wind knocked out of her; he has her pinned by the arm and the throat
+    props: [voss_sword]
+    lighting: lamplight
+  - id: p81
+    frame: full
+    location: assay_cellar
+    characters: [voss, wren]
+    pose: {voss: 'kneeling upright over her, facing us; his left arm, on the right side of the picture, comes straight down and its black hand holds the front of her throat: the palm against her throat, the thumb on one side of her neck and the four fingers together on the other; his right hand out of the picture; mouth closed in a faint smile, eyes half shut, his face well above hers', wren: 'only her chin, throat and the high grey collar at the bottom edge of the frame, her head tipped back, his black hand round her throat'}
+    shot: close-up from floor level beside her head, looking up at him past her chin
+    action: 'he draws her power out of her through his hand: her ember-gold aura streams up out of her throat into his black palm and up his arm, and his face fills with health in its light; his mouth is nowhere near her and there is no blood on his face'
+    lighting: the ember-gold light of her power from below; the cellar dark behind him
+    fx: [{power: wren, from: her chest and throat, to: his black palm, flow: gather, shape: a steady stream of ember-gold light drawn up out of her through his black fingers and on up the dark lines of his forearm}]
+    blocking: one hand in the picture, his black left hand, with one thumb and four fingers, joined to a black wrist and forearm; it touches only her throat, never her mouth or chin
+  - id: p82
+    frame: bleed
+    gap: pause
+    location: assay_cellar
+    characters: [wren, voss]
+    pose: {wren: 'pinned on her back, eyes blazing', voss: 'bent over her, his black hand on her throat'}
+    camera: {at: [7.4, 2.4], look_at: [6.3, 1.3], lens: wide, height: low}
+    positions: {wren: [6.2, 1.2], voss: [6.4, 1.4]}
+    shot: low close shot of the two on the floor
+    fx: [{power: wren, from: her chest, to: his palm, flow: gather, shape: "ember-gold light dragged up out of her chest and throat into his black palm like iron to a lodestone, her eyes blazing gold under his bent head"}]
+    action: the door is dragged; the hearts and the Drover's coal come up through her toward his palm; the lamplight goes gold on the vault, hidden under his hand and bent head where nobody but he can see it
+    lighting: gold light on the black vault from between them
+    text:
+      - {type: sfx, text: "eeeeeee"}
+  - id: p83
+    frame: full
+    location: assay_cellar
+    characters: [voss]
+    pose: {voss: 'face filling and smoothing, the grey going out of his hair at the roots, eyes half shut'}
+    shot: close-up
+    action: his face is changing as she watches, filling, smoothing, the grey going out of his hair at the roots
+    lighting: gold light from below
+    text:
+      - {type: speech, speaker: voss, text: "There. There. You see. It doesn't hurt.", at: [0.227, 0.56], to: [0.424, 0.282]}
+      - {type: narration, text: "It felt like going to sleep.", at: [0.672, 0.808]}
+  - id: p84
+    frame: inset
+    location: assay_cellar
+    characters: [wren, voss]
+    pose: {wren: 'lying on her back across the picture, her head on the right; her left arm lies out from her shoulder along the floor toward us in its grey sleeve, a slim young woman''s hand palm down on the flagstone, one thumb and four fingers a little spread, no larger than her face', voss: 'behind her, out of focus, kneeling over her, his black left hand closed round the front of her throat under the jaw, thumb on one side of her neck and four fingers together on the other'}
+    shot: close-up at floor level of her hand in front, natural size, the two of them behind it
+    action: her hand lies flat on the stone, fingers spread, beginning to press; behind it Voss still kneels on her, holding her by the neck
+    lighting: dim lamplight; ember-gold glow where he grips her throat
+    text:
+      - {type: narration, text: "I gave it to the hill."}
+  - id: p85
+    frame: bleed
+    location: assay_cellar
+    scene: Voss still kneels over Wren, who lies on her back on the cellar floor, his black left hand on her throat. She is pouring all her power down through her flat palms into the stone floor, away from his hand, so that there will be nothing left for him to drain.
+    characters: [wren, voss]
+    pose: {wren: 'flat on her back on the floor at the foot of the stair, arms spread, both palms pressed to the flagstones', voss: 'still kneeling over her with his black left hand on her throat, head snapping up, startled'}
+    camera: {at: [6.6, 5.9], look_at: [5, 1.2], lens: wide, height: high}
+    positions: {wren: [6.2, 1.2], voss: [6.4, 1.4]}
+    shot: high wide shot of the round room
+    fx: [{power: wren, from: both her flat palms, to: the stone floor, flow: strike, shape: 'rivers of ember-gold light pouring out of her hands and racing away through the cracks between the flagstones in every direction, sinking into the stone'}]
+    action: 'she pours the whole of her power into the floor at once: light runs out from her hands through every crack in the flags, the lamp flame lies down flat in its chimney, and dust sifts from the vault; he still has her by the neck'
+    lighting: the ember-gold light in the cracks of the floor, from below; the lamp flame laid flat
+    react: [the lamp flame lying flat, dust falling from the vault, the straps on the cots trembling]
+    text:
+      - {type: sfx, text: "VRRMMMMM", at: [0.75, 0.451]}
+  - id: p86
+    frame: inset
+    location: assay_cellar
+    scene: 'Voss still kneels over Wren, who lies on her back on the cellar floor. She has just poured all her power down into the stone floor, so there is nothing left for him to drain: the black in his left hand, on her throat, has gone dull, his stolen strength is leaving him and his grip is failing. Nothing glows any more.'
+    characters: [voss, wren]
+    pose: {voss: 'only his black left hand and wrist in frame, round her throat', wren: 'only her mouth, chin and throat in frame, short black hair by her ear, the high round neck of the grey wool habit pushed down under his fingers'}
+    shot: extreme close-up of his hand on her throat, from her collar to her mouth
+    action: the black hand on her throat has gone dull and grey like dead ash, the gold light in its lines gone out; the fingers are beginning to loosen
+    lighting: plain dim lamplight, no glow
+  - id: p122
+    frame: wide
+    state_at: p86
+    location: assay_cellar
+    characters: [voss, wren]
+    pose: {voss: 'rocking back onto his heels, his black left hand sliding open off her throat, staring at it, puzzled; his knee has come up off her right arm', wren: 'flat on her back beneath him, eyes open and fixed on him, her freed right arm already moving down along her side'}
+    camera: {at: [5, 2.6], look_at: [6.3, 1.3], lens: normal, height: low}
+    positions: {wren: [6.2, 1.2], voss: [6.4, 1.4]}
+    shot: low medium two-shot from the side
+    action: his stolen strength has gone; his grip fails, his hand slips off her throat, and his weight comes back off her arm, so that her right arm is free
+    lighting: dim lamplight, no glow
+    focus: [0.5, 0]
+  - id: p87
+    frame: full
+    location: assay_cellar
+    characters: [wren, voss]
+    pose: {wren: 'still on her back on the floor, her right knee drawn up, her right arm bent, her fist in front of her chest holding the slim knife upright: all four fingers wrapped round the wooden grip, the thumb closed over them just below the crossguard, the blade rising out of the thumb side of her fist and pointing at his throat; her left hand on the floor; eyes on his throat', voss: 'kneeling back on his heels over her, hands empty and half raised, looking down at the knife, young smooth face, his smile just beginning to go'}
+    camera: {at: [5.0, 2.6], look_at: [6.3, 1.3], lens: normal, height: low}
+    positions: {wren: [6.2, 1.2], voss: [6.4, 1.4]}
+    shot: low medium shot from the side
+    beat: windup
+    action: lying under him, she has pulled the slim knife out of her right boot, and he has just seen it
+    props: [boot_knife]
+    lighting: lamplight
+  - id: p88
+    frame: full
+    gap: pause
+    location: assay_cellar
+    scene: Wren, on her back on the cellar floor with Voss kneeling over her, has pulled a slim knife from her boot and driven it into his throat. No power glows anywhere now.
+    characters: [voss, wren]
+    pose: {voss: 'kneeling over her, head forced back, eyes wide, mouth open without a sound; a smooth man of about 40, clean-shaven, grey hair gone dark at the roots, white stock at his neck', wren: 'only her right forearm in its grey sleeve and her fist in frame, reaching up from the bottom edge, all four fingers round the knife''s wooden grip'}
+    shot: close-up of his face and throat, from slightly below
+    beat: impact
+    action: her fist drives the slim knife up into the front of Voss's throat through the white stock; the first blood runs over her fingers
+    props: [boot_knife]
+    react: [his head snapping back, blood spraying across the grey sleeve]
+    lighting: lamplight
+    blocking: 'the knife is a real fighting knife as long as his face from chin to hairline: a wooden grip that fills her whole fist and sticks out below it, a plain iron crossguard above the fist, and a slim steel blade as long as her hand, half of it still showing between the crossguard and his throat'
+  - id: p89
+    frame: wide
+    location: assay_cellar
+    scene: Voss has fallen back half across the table in the middle of the cellar with a stab wound in his throat, and is dying. The black lines can no longer close the wound. No power glows anywhere; the only light is the lamp.
+    present: {voss: {at: table, pose: 'dead, lying on his back half across the table, head toward us, blood down his neck and white shirt'}}
+    characters: [voss]
+    pose: {voss: 'lying back half across the table among spilled things, hands fallen, blood running from his neck, dying'}
+    camera: {at: [5, 8.2], look_at: [5, 5], lens: normal, height: high}
+    positions: {voss: table}
+    shot: high wide shot of the table
+    action: he goes back over against the table with his hands in the air; the cup goes over and a black thread as thick as tar runs across the cloth; the dropper rolls off and smashes; he lies half across the table among the spilled things, the black lines crawling to the wound with nothing left in them
+    props: [draught_cup]
+    lighting: the lamp steadying
+    text:
+      - {type: sfx, text: "tsh", at: [0.635, 0.443]}
+  - id: p90
+    frame: inset
+    location: assay_cellar
+    characters: [voss]
+    pose: {voss: 'lying dead-weight on his back across the table, out of focus behind; his black left arm stretched out toward us along the tablecloth, the hand lying palm up'}
+    shot: close-up of his hand on the table, his body behind it
+    action: his black left hand lies palm up on the cloth, exactly four long fingers and a thumb, slowly curling closed on nothing; behind it his chest and the side of his bloodied neck on the table, the black cup on its side
+    lighting: lamplight
+  - id: p91
+    frame: full
+    location: assay_cellar
+    characters: [voss]
+    pose: {voss: 'dead on the table, looking up at the vault with faint polite surprise, older again'}
+    shot: close-up from above
+    action: he looks up at the vault with faint, polite surprise, as a man looks at a clock that has stopped; the years he took go back into his face; after a while he stops looking at it
+    lighting: lamplight
+  # ── Murder ──────────────────────────────────────────────────────────────────
+  - id: p92
+    frame: full
+    scene_break: true
+    location: assay_cellar
+    scene: Voss is dead on the table. Wren stands in the middle of the cellar with the slim knife. It is suddenly quiet.
+    present: {voss: {at: table, pose: 'dead, lying on his back half across the table, blood down his neck and white shirt'}, clement: {at: [2.2, 1.0], pose: 'flattened against the wall behind his little desk, the pen in his fingers, staring'}, thole: {at: [4.4, 0.4], pose: 'half-way up the stair, pressed against the wall with the long knife held out, staring down'}, garrow: {at: [8.2, 4.6], pose: 'stout, in his leather apron, on his knees on the floor beside the eleventh cot with both hands over his face'}, linnet: {at: cot11, pose: 'a small child lying strapped on the eleventh cot, looking'}, rathe: {at: [7.9, 1.9], pose: 'curled on the floor by the foot of the twelfth cot, both hands clutching his thigh'}, stair_guard: {at: [8.9, 1.8], pose: 'slumped sitting against the wall, eyes shut'}, door_guard: {at: [7.1, 2.6], pose: lying motionless on the floor on his side}}
+    unseen: [stair_guard]
+    characters: [wren]
+    pose: {wren: 'standing in the middle of the round room with a slim knife hanging from her hand, not breathing, coif gone, blood on her shoulder and arm'}
+    camera: {at: [5, 8], look_at: [5.6, 3.0], lens: wide, height: eye}
+    positions: {wren: [5.6, 3.0]}
+    shot: wide shot
+    action: she stands in the middle of the round room with the knife in her hand and doesn't breathe; it is very quiet; a drip runs off the end of the table onto the flags
+    props: [boot_knife]
+    lighting: the steady lamp
+    text:
+      - {type: narration, text: "I had killed a baron, in the presence of a notary, in the heart of the Church's own works."}
+  - id: p93
+    frame: full
+    location: assay_cellar
+    scene: Voss is dead on the table. The fight is over. Wren stands in the middle of the cellar with the slim knife. Thole the steward, who watched it all from the stair, is about to run for help and lock her in.
+    characters: [thole]
+    pose: {thole: 'half-way up the stair, pressed against the wall, the long knife shaking in front of him, mouth open, staring down across the room'}
+    camera: {at: [6, 3], look_at: [4.4, 0.4], lens: normal, height: low}
+    positions: {thole: [4.4, 0.4]}
+    shot: medium shot
+    action: the steward stares down from the stair in horror at something below, out of the frame
+    props: [thole_knife]
+    lighting: lamplight
+    text:
+      - {type: speech, speaker: thole, text: "My lord. My lord...", at: [0.136, 0.07], to: [0.378, 0.109]}
+  - id: p120
+    frame: tall
+    state_at: p93
+    location: assay_cellar
+    characters: [thole]
+    pose: {thole: 'at the top of the stair, seen from behind and below, beating on the barred door with his fist, his head turned back over his shoulder in terror, mouth wide, shouting'}
+    camera: {at: [5, 3], look_at: [3.9, 0.4], lens: normal, height: low}
+    positions: {thole: [3.9, 0.4]}
+    shot: low shot up the whole stair
+    props: [thole_knife]
+    action: the steward has run up to the top of the stair and hammers on the studded door with his fist, shouting to be let out
+    lighting: lamplight from below, his shadow big on the door
+    text:
+      - {type: shout, speaker: thole, text: "Murder! The baron! The novice, she's killed him!", at: [0.246, 0.303], to: [0.53, 0.12]}
+  - id: p121
+    frame: wide
+    state_at: p93
+    location: assay_cellar
+    characters: [thole]
+    pose: {thole: 'squeezing out sideways through the half-open door, coat flying, one hand on its edge, looking back down at her'}
+    shot: medium shot up at the open door at the top of the stair
+    action: the studded door at the head of the stair has been opened from outside and stands half open on torchlight; the steward bolts out through the gap
+    lighting: torchlight from beyond the door, the stair dark
+    camera: {at: [5, 3], look_at: [3.8, 0.4], lens: tele, height: low}
+    positions: {thole: [3.8, 0.4]}
+  - id: p94
+    frame: inset
+    location: assay_cellar
+    present: {thole: null}
+    characters: []
+    style_ref: panels/22-p07.png
+    camera: {at: [5, 3], look_at: [3.8, 0.4], lens: tele, height: low}
+    shot: close-up of a studded door at the top of a stair
+    action: the barred door at the head of the stair slams, and the bar drops across it from outside
+    lighting: lamplight
+    text:
+      - {type: sfx, text: "CLANG CLANG CLANG"}
+  - id: p95
+    frame: full
+    location: assay_cellar
+    characters: []
+    style_ref: panels/22-p07.png
+    camera: {at: [4, 3], look_at: [3.0, 0.8], lens: tele, height: low}
+    shot: close shot of an iron grating in a wall
+    action: the rusted grating comes out of the stone with a small dry iron grind
+    lighting: lamplight
+    text:
+      - {type: sfx, text: "grrnk"}
+  - id: p96
+    frame: full
+    location: assay_cellar
+    scene: Voss is dead on the table. The steward has run out and barred the door from outside. Hob the one-armed groom and the boy Nib have crawled in through the drain behind the grating to get Wren and the strapped-down child out.
+    characters: [groom, nib]
+    pose: {groom: 'standing up in the cellar with a long kitchen knife in his one good hand, drain slime on his coat', nib: 'crawling out of the hole behind him, a streak of black on his nose'}
+    camera: {at: [5, 3.4], look_at: [3.0, 0.9], lens: normal, height: eye}
+    positions: {groom: [3.4, 1.6], nib: [3.0, 1.0]}
+    shot: medium shot
+    action: a dark head comes through the hole on hands and knees, then another, narrow, with a streak of black on its nose; the groom stands up with a long kitchen knife in his one hand and the cold of the drain in his clothes, and looks at the room
+    props: [hob_kitchen_knife]
+    lighting: lamplight
+  - id: p97
+    frame: full
+    location: assay_cellar
+    characters: [groom, wren]
+    pose: {groom: 'taking her arm, shaking', wren: looking down at her bloody arm}
+    camera: {at: [4.9, 4.2], look_at: [4.2, 2.1], lens: normal, height: eye}
+    positions: {groom: [4, 2], wren: [4.8, 2.6]}
+    shot: medium two-shot
+    action: he looks at the cots, at the dead man, at her
+    lighting: lamplight
+    text:
+      - {type: speech, speaker: groom, text: "My lady.", at: [0.15, 0.093], to: [0.459, 0.138]}
+      - {type: speech, speaker: wren, text: "I'm all right.", at: [0.548, 0.412], to: [0.203, 0.218]}
+      - {type: speech, speaker: groom, text: "You're not. You're bleeding.", at: [0.214, 0.686], to: [0.508, 0.173]}
+  - id: p98
+    frame: inset
+    location: assay_cellar
+    characters: [wren]
+    pose: {wren: 'looking down, brows drawn together, faintly puzzled'}
+    shot: close-up of her face
+    action: she looks down at herself, out of frame, with a small puzzled frown, as if somebody else had been hurt
+    lighting: lamplight
+  - id: p99
+    frame: full
+    location: assay_cellar
+    characters: [groom, wren]
+    pose: {groom: 'his one hand on her arm, the shake going up it', wren: looking past him at the cots}
+    camera: {at: [4.9, 4.2], look_at: [4.2, 2.1], lens: normal, height: eye}
+    positions: {groom: [4, 2], wren: [4.8, 2.6]}
+    shot: medium two-shot
+    action: he takes her arm, he who has never touched her except to give her a leg up, and the shake in his fingers goes all the way up his arm
+    lighting: lamplight
+    text:
+      - {type: speech, speaker: groom, text: "The drain. It's the way. They're at the yard door. The guard's got dogs.", at: [0.663, 0.476], to: [0.539, 0.206]}
+      - {type: speech, speaker: wren, text: "The child.", at: [0.299, 0.57], to: [0.23, 0.245]}
+  - id: p100
+    frame: full
+    location: assay_cellar
+    characters: [nib]
+    pose: {nib: 'bent over an iron buckle with small quick fingers, his mouth shut hard'}
+    shot: medium close-up of the boy
+    action: the boy works at a stiff iron buckle at the edge of the frame, quick and careful, his face set, looking up to ask a question gently
+    lighting: lamplight
+    text:
+      - {type: speech, speaker: nib, text: "What's your name?", at: [0.114, 0.07], to: [0.259, 0.192]}
+  - id: p101
+    frame: full
+    location: assay_cellar
+    characters: [linnet]
+    pose: {linnet: 'looking at him, careful and flat'}
+    shot: close-up
+    action: her eyes in the lamplight are the colour of rain
+    lighting: lamplight
+    text:
+      - {type: speech, speaker: linnet, text: "I haven't got one. It's the number. It's nineteen.", at: [0.233, 0.659], to: [0.373, 0.34]}
+      - {type: speech, speaker: offpanel, text: "I know."}
+  - id: p102
+    frame: full
+    location: assay_cellar
+    present: {linnet: null}
+    characters: [nib, linnet]
+    pose: {nib: lifting her under the arms off the canvas, linnet: coming up light as paper}
+    camera: {at: [7, 4.6], look_at: [8.6, 4.3], lens: normal, height: eye}
+    positions: {nib: [8.2, 4.4], linnet: [8.4, 4.2]}
+    shot: medium two-shot
+    action: he gets the last buckle and takes her under the arms, and she comes up off the canvas like a thing made of paper
+    lighting: lamplight
+    text:
+      - {type: speech, speaker: nib, text: "Nobody who has a name has to keep it. You get another. Anybody can. Do you want one?", at: [0.275, 0.5], to: [0.311, 0.325]}
+      - {type: speech, speaker: linnet, text: "I don't know. I've never been anything.", at: [0.685, 0.592], to: [0.648, 0.315]}
+  - id: p103
+    frame: full
+    location: assay_cellar
+    characters: [nib]
+    pose: {nib: 'holding her, his face turned away, speaking fast'}
+    shot: close-up
+    action: he says it fast over his shoulder with his face turned away
+    lighting: lamplight
+    text:
+      - {type: speech, speaker: nib, text: "Linnet. It's a bird. A small brown one. It's the one that sings when nobody's looking.", at: [0.313, 0.537], to: [0.451, 0.339]}
+  - id: p104
+    frame: inset
+    location: assay_cellar
+    characters: [linnet]
+    pose: {linnet: 'saying it under her breath, as if holding something given to her'}
+    shot: extreme close-up
+    action: she says it once under her breath, as if it were a thing she'd been given to hold
+    lighting: lamplight
+    text:
+      - {type: speech, speaker: linnet, text: "Linnet.", at: [-0.052, 0.094], to: [0.464, 0.532]}
+      - {type: speech, speaker: offpanel, text: "It's yours.", at: [0.996, 0.55]}
+      - {type: speech, speaker: linnet, text: "All right.", at: [0.313, 0.87], to: [0.427, 0.553]}
+  - id: p105
+    frame: full
+    location: assay_cellar
+    characters: [wren, groom]
+    pose: {wren: 'turned half away from him, face twisted, voice breaking, hands empty at her sides', groom: 'standing close beside her, facing her, his one good left hand laid on her shoulder, thumb to the front, fingers over the back; his right arm bound in its sling'}
+    camera: {at: [4.9, 4.2], look_at: [4.2, 2.1], lens: normal, height: eye}
+    positions: {wren: [4.6, 2.4], groom: [4, 2]}
+    shot: medium two-shot
+    action: she has turned away, close to breaking; he has laid his one good hand on her shoulder to steady her
+    lighting: lamplight
+    text:
+      - {type: speech, speaker: wren, text: "There's more. In the cottages. Forty. Hob, there are forty... I can't take them. I had a knife. I haven't a horse...", at: [0.318, 0.642], to: [0.572, 0.247]}
+  - id: p106
+    frame: full
+    location: assay_cellar
+    characters: [groom]
+    pose: {groom: 'gentle, looking at her as at a horse about to bolt'}
+    shot: close-up
+    action: a tall thin freckled one-armed man with a drain's slime on his coat looks at her as a man looks at a horse that's going to bolt
+    lighting: lamplight
+    text:
+      - {type: speech, speaker: groom, text: "My lady. Nib'll get her to Quill. And Quill'll know what to do with the rest. You've done enough. Come on.", at: [0.393, 0.666], to: [0.341, 0.325]}
+  # ── The book ────────────────────────────────────────────────────────────────
+  - id: p107
+    frame: full
+    scene_break: true
+    location: assay_cellar
+    characters: [clement]
+    pose: {clement: 'standing at his little desk with the pen in his fingers, staring at the page'}
+    camera: {at: [4.2, 3], look_at: [2.4, 1.3], lens: normal, height: eye}
+    positions: {clement: desk}
+    shot: medium shot
+    action: she'd forgotten him; he stands at his little desk with the book open and the pen in his fingers, as he has for the whole of it
+    lighting: lamplight
+    text:
+      - {type: speech, speaker: clement, text: "Lady Wren. I have it all down. From the entry. Everything that was said.", at: [0.264, 0.517], to: [0.435, 0.271]}
+      - {type: speech, speaker: offpanel, text: "Then you'll write the rest."}
+  - id: p108
+    frame: full
+    location: assay_cellar
+    characters: [clement]
+    pose: {clement: 'eyes lifting to hers, dark and bright and terrified'}
+    shot: close-up
+    action: his eyes lift to hers, dark and bright and terrified
+    lighting: lamplight
+    text:
+      - {type: speech, speaker: clement, text: "I shall have to say that you killed a baron. I shall have to give the Court your name. I must tell the truth.", at: [0.319, 0.768], to: [0.466, 0.5]}
+  - id: p109
+    frame: full
+    location: assay_cellar
+    characters: [wren]
+    pose: {wren: 'facing him, bloody, steady'}
+    shot: close-up
+    action: she looks at him, and at the black cup on its side
+    lighting: lamplight
+    text:
+      - {type: speech, speaker: wren, text: "Then tell all of it. Write that there were twelve cots.", at: [0.193, 0.419], to: [0.32, 0.209]}
+      - {type: speech, speaker: wren, text: "Write that the girl on the eleventh was eight, and had a number and no name.", at: [0.745, 0.57], to: [0.477, 0.234]}
+      - {type: speech, speaker: wren, text: "Write what is in that cup. Write that the Baron said he would write to my father, and say that I had been very gallant."}
+  - id: p110
+    frame: full
+    location: assay_cellar
+    characters: [clement]
+    pose: {clement: 'head bowed, ink spreading on the page under his pen'}
+    shot: medium close-up
+    action: he stands with his head bowed and the ink spreading on the page under his pen
+    lighting: lamplight
+    text:
+      - {type: speech, speaker: clement, text: "I was told it was an examination. Under the seal.", at: [0.258, 0.514], to: [0.362, 0.274]}
+      - {type: speech, speaker: offpanel, text: "Did you believe it?"}
+  - id: p111
+    frame: inset
+    location: assay_cellar
+    characters: [wren]
+    pose: {wren: turning toward the hole in the wall}
+    shot: close-up
+    action: he doesn't answer; she turns to the hole
+    lighting: lamplight
+    text:
+      - {type: speech, speaker: wren, text: "Go home, Brother. Write your book.", at: [0.31, 0.965], to: [0.294, 0.579]}
+  # ── The drain ───────────────────────────────────────────────────────────────
+  - id: p112
+    frame: full
+    scene_break: true
+    location: assay_drain
+    characters: [nib, linnet]
+    pose: {nib: crawling ahead on hands and knees in the dark with the girl on his back, linnet: clinging on his back}
+    shot: low shot along a dark tunnel
+    action: in the dark of the drain, a small shape crawling ahead with a smaller one on its back
+    lighting: almost black, a faint square of light far behind
+    text:
+      - {type: speech, speaker: linnet, text: "It smells.", at: [0.13, 0.054], to: [0.573, 0.221]}
+      - {type: speech, speaker: nib, text: "It's a drain.", at: [0.225, 0.299], to: [0.682, 0.402]}
+      - {type: speech, speaker: linnet, text: "It's lilies.", at: [0.32, 0.5], to: [0.588, 0.247]}
+      - {type: speech, speaker: nib, text: "That's the room. We'll be out of it in a minute.", at: [0.576, 0.592], to: [0.686, 0.436]}
+  - id: p113
+    frame: tall
+    location: assay_drain
+    characters: [wren]
+    pose: {wren: 'crawling down the slanting drain on hands and knees, a cut palm, blood black on her cuff'}
+    shot: low shot from ahead
+    action: she goes down into the dark on her hands and knees with a cut palm and blood on her cuff; above, through the stone, the bell and the shouting
+    lighting: near darkness
+    text:
+      - {type: narration, text: "A hundred and eight strides to the beck. I counted every one."}
+  - id: p114
+    frame: inset
+    location: assay_drain
+    characters: [wren]
+    pose: {wren: 'only her hand in frame, touching a loose flat stone set in the drain wall'}
+    shot: extreme close-up
+    action: at the hundred and fifth her hand hits a loose flat stone, set in the wall by a boy who wanted to know the place
+    lighting: near darkness
+  - id: p115
+    frame: full
+    location: assay_drain
+    characters: [wren, groom]
+    pose: {wren: 'forehead against the cold drain wall, being sick', groom: 'behind her, his one hand on her back, waiting'}
+    shot: close shot in the dark
+    action: she puts her forehead against the cold of the drain and is sick; the groom puts his hand on her back and keeps it there until she's done
+    lighting: near darkness
+    text:
+      - {type: speech, speaker: offpanel, text: "It's all right, my lady. It's only a drain. It comes out."}
+  - id: p116
+    frame: bleed
+    scene_break: true
+    location: spoil_gully
+    characters: [wren, groom, nib, linnet, rusk_horse, bay_mare, hob_cob]
+    pose: {wren: 'standing in the dry stones of the beck, hands hanging, sleeve black to the elbow, looking back up the hill', groom: 'at the horses', nib: 'by the cob with the girl', linnet: 'held by the boy', rusk_horse: 'standing', bay_mare: 'standing', hob_cob: 'standing'}
+    shot: wide shot up the gully at night
+    action: out in the beck in a gully under the spoil, in a night with stars, the horses waiting; she stands in the dry stones with her hands hanging and looks back once up the hill at the lanterns moving in the yard and a round black cone against the stars
+    lighting: cold starlight, far lanterns
+  - id: p117
+    frame: full
+    location: spoil_gully
+    characters: [wren]
+    pose: {wren: 'turned away from the town, shivering'}
+    shot: close-up
+    action: up the hill the dogs start; she doesn't look at the cottages
+    lighting: cold starlight
+    text:
+      - {type: narration, text: "I'd never in my life been so cold."}

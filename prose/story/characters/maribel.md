@@ -170,3 +170,14 @@ and says she never had one. M." She means it as news of the house. It tells Wren
 1. When did she first suspect "money"? Option A: she guessed a hoard from the grain Wren told Father to hold at midwinter. Option B: she took it as a miracle and asked later.
 2. Reyne: the page makes them a couple before they are (ch 40, "I'm going to marry Tomas"). Proposal: the marriage is not new to her, only unsaid; ch 34's nine days is the beat.
 3. The ladder on the end wall of the house (ch 31) is still there in ch 41; she would have had it mended. Left as a sign that nobody came back to the leads.
+
+**The night after ch 41 (decided 2026-12-20, offstage).** Comes down from her room and says to Father "You gave her to
+them." He answers sideways, about the house; she does the sum herself (the strike saved the house, the servants and her
+marriage) and can't hate him cleanly after. Asks what if Wren doesn't get out; he says he'd have been wrong about her for
+seventeen years. Sees Mother's laid place and says nothing about it, ever, to Wren.
+**Ch 77 (decided 2026-12-20).** The sisters' reunion is hers and openly emotional: holds on, "we've been so worried". One
+sentence on why it was the only way ("If he hadn't struck it, they'd have had the house, and you'd still have been in the
+cart"), then his line about seventeen years, as proof of his faith. No exposition. She doesn't know about Clement's letter
+until ch 78.
+
+**Arc 6 (decided 2026-12-20).** Finds Clement's letter on her table, left by Edric without a word (ch 78); plans the break-in for Odo (ch 84) and tells Wren to wait at the drain. Arc 9: reads the letter in the Square (ch 126).

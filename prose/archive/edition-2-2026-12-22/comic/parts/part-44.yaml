@@ -1,0 +1,1111 @@
+# Part 44: The Ninth (prose/chapters/ch-44.md). Days 72-75: the river, the hill road, the Iron Company's camp at Pellam's
+# Mill. The arc 3 finale.
+# Quill's coal barge at midnight; the horses' hooves in rag; the children handed down asleep; "Eleven silver, little
+# miss. I'll put it on your account." Wendle going small; the sword across her knees, the ribbon under her thumb. Three
+# days by barns and the hill road; Quill's runner with a wagon and "Account. Not a gift."; hair cut to a hand's breadth,
+# the cap off for good. Rook: "Are they nice?" Dagny taller than the door, the twins, "a monk with a pot" (the man who'd
+# have given it under a rowan); Gage's pipe ("He's saving it"). Linnet: "Will they have a list?" Hob: "They'll count the
+# horses. And the bread." Rook: "Did they put you on the stone?" "Ninth." "Good." Pellam's Mill at dusk; the notice on
+# the sentry's tree; Jory Ludd: "Ash?" ... "It says Wren." Men look up like barley. Gage: "Is this you?" "Well. That's
+# that." Corin: "Lady Wren?"; Bram: "I told you ... look at his boots"; the laughter down the line. Dagny puts down her
+# cup: "Who did it?" "My father." She spits. Rook: "Are you the one who's taller than the door?" "That's because you're
+# thin." Two fingers on Rook's head: "When you've hair worth braiding, I'll do it." "Is there stew?" Odo with the pot and
+# Tam's ladle; Rook eats from a stranger's bowl. Linnet: "Who had it first?" Odo tastes it: "I'm the one who can best be
+# spared." "You do the rind first." She turns away with her hand over her eyes. Night at the wagon-box: Gage can't (sixty
+# men, a contract); her three asks: leave to ask, the letters in the tin, "say you didn't see me" ("I'll say it was
+# dusk"). "I'm going to find out what's gathering them." Gage's rule: go before the fight; Dagny's packed kit, the twins'
+# crossbows; the tobacco tin: "You do come back, lass." Morning: the ring of sixty; "I'm not asking to come back"; "We
+# knew you were a girl. It was the other thing."; the Drover wasn't alone; the letters (Kettleby Fell, Low Skerry, Heron
+# Tarn); Dagny: "And the terms?"; no man sent in first, even shares, nobody left behind. Merrick: "What d'you call it?"
+# Dagny lays down her axe: her brother at Ketter's; "I'm coming." The twins; "I've a wife, lass." They come in a tide:
+# Dagny, the twins, Merrick, the Allards, Pim, Jory: eight. Odo brings the pot and closes her hand round the ladle: "He'd
+# have wanted it used." Hob with Linnet asleep against his arm. "Eleven of us. And the pot." "Twelve." The naming round
+# the fire: the Seven Swords, the Ash Company ("No. Not that."); Rook: "The stone ... Then we're all ninth." Dagny spits:
+# "That'll do." Rook carried to the blankets; the light (nothing but a ribbon, a ladle, a tin, a note about oats); the
+# red smudge in the south. "Where's home?" "Wherever you are." She knows whose words. "It's not on a map." "All right."
+# Grey over the river; the sun rising.
+# Memory panels made locally with memory_panel.py (not sent to Instinct): p10 from 27-p60 (the graves under the rowan),
+# p13 from 03-p73 (the grey light in the Kindling egg). "Wherever you are" (p87) echoes ch 1 with no memory panel: the
+# callback stays unexplained.
+# FLAGs for Bennet: (1) the ch 44 count is muddled: "eight of them" recruits + Wren, Hob, Nib = eleven, matching Nib's
+# line, but the naming scene says "eleven of us, thirteen with the children"; the script follows Nib (eleven + the pot).
+# (2) ch 44 calls Nib "a boy of fourteen" in the naming scene; Nib is about 10 elsewhere (see the part 34-39 flags).
+# (3) Jory's "winter quarters at Wendle" and "the ford" fit ch 29 and ch 18.
+# Mana: none.
+# Looks: Wren in the smock, a stolen brown cloak, hair cut to a hand's breadth, no cap, the ribboned sword across her
+# back; Quill in his long coat; Gage with his coat unbuttoned; Odo barefoot.
+# New: locations coal_barge, pellam_camp (sheets, map), hill_barn; characters jory_ludd, merrick, allard_brothers, pim
+# (sheets), barge_woman; props tobacco_tin (sheet), village_letters, letter_tin.
+# DRAFT 2026-12-10 for Bennet's review.
+part: 44
+part_title: The Ninth
+cover: p84
+panels:
+  # ── The barge ───────────────────────────────────────────────────────────────
+  - id: p01
+    frame: wide
+    scene_break: true
+    location: coal_barge
+    characters: [groom, rusk_horse, hob_cob, barge_woman]
+    pose: {groom: leading two horses down a plank onto the barge with his one hand, rusk_horse: stepping down with its hooves wrapped in rag, hob_cob: following with its hooves wrapped in rag, barge_woman: 'at the tiller, silent'}
+    shot: wide shot of a black barge under willows at night
+    action: a long low black coal barge under the willows at midnight, a stout woman at the tiller; the one-armed groom leads the grey and the cob down the plank on hooves wrapped in rag
+    lighting: night, starlight, no lamp lit
+    text:
+      - {type: narration, text: "Quill's boat was a coal barge with a lamp that he would not light.", at: [0.347, 1.008]}
+  - id: p02
+    frame: full
+    location: coal_barge
+    characters: [quill, nib]
+    pose: {quill: 'handing a sleeping child down from his arms, careful', nib: 'reaching up to take her, a bag of bread on his back'}
+    shot: medium shot at the water's edge
+    action: the children are handed down asleep one at a time from the pawnbroker's arms
+    lighting: night
+  - id: p03
+    frame: full
+    location: coal_barge
+    characters: [quill]
+    pose: {quill: 'on the bank in a long coat with a lantern turned down, calling out as if selling something'}
+    shot: medium shot
+    action: he stands on the bank in his long coat with the lantern turned down and calls out loud, as if he were selling something
+    lighting: night, a turned-down lantern
+    text:
+      - {type: speech, speaker: quill, text: "Eleven silver, little miss. For the passage. I'll put it on your account.", at: [0.634, 0.558], to: [0.383, 0.222]}
+      - {type: speech, speaker: quill, text: "And for the cob I shall want it back by spring. Mind the girl's feet, she kicks.", at: [0.283, 0.75], to: [0.336, 0.335]}
+  - id: p04
+    frame: bleed
+    location: coal_barge
+    characters: [wren, barge_woman, groom, nib, rook, linnet, rusk_horse, hob_cob]
+    pose: {wren: 'sitting in the stern with the sword across her knees, thumb on the black ribbon, looking back at the town', barge_woman: 'at the tiller in the stern, poling', groom: 'sitting on the sacks in the hold beside the horses, his good hand on the grey''s halter', nib: curled on the sacks with a bag of bread, rook: asleep on the sacks under a cloak, linnet: asleep beside her, rusk_horse: 'standing in the long open hold, full size, its hooves wrapped in rag', hob_cob: 'standing beside the grey, full size, hooves in rag'}
+    shot: wide high shot from the bow along the whole barge
+    action: 'the long low black barge carries them all down the slow black river: in the open hold two full-size horses, a tall grey and a brown cob, stand on the sacks with their hooves wrapped in rag, the one-armed groom beside them, the boy curled up with his bread, the two little girls asleep under a cloak; in the stern the girl sits with the sword across her knees and watches the town go small; the stout woman poles'
+    props: [brenna_sword_ribboned]
+    lighting: night, stars on the water, the far lights of the town
+    text:
+      - {type: narration, text: "My third time going out of a place in the dark. I'd not thought it would be so quiet."}
+  # ── The road ────────────────────────────────────────────────────────────────
+  - id: p05
+    style_ref: panels/20-p71.png
+    frame: full
+    scene_break: true
+    location: hill_barn
+    characters: [runner_boy]
+    pose: {runner_boy: 'standing beside a farm wagon too big for him, holding out a slip of paper'}
+    shot: medium shot
+    action: on the second morning the boy from Quill's door finds them in a barn with a farm wagon too big for him and a sack of silver under the seat
+    lighting: day through the barn door
+    text:
+      - {type: narration, text: "Account. Not a gift."}
+  - id: p06
+    frame: full
+    location: hill_barn
+    characters: [wren]
+    pose: {wren: 'sitting on hay cutting her hair short with a knife'}
+    shot: medium close-up
+    action: she cuts her hair again with Hob's knife, to a hand's breadth
+    lighting: barn daylight
+  - id: p07
+    frame: wide
+    location: night_road
+    characters: [wren, rook, rusk_horse, groom, linnet, hob_cob, nib]
+    pose: {wren: 'riding the grey in front, bareheaded in a brown cloak, the sword across her back', rook: riding in front of her, rusk_horse: walking, groom: riding the cob behind her, linnet: 'sitting very upright in front of him, hands in her lap', hob_cob: walking, nib: 'last, sitting up on the box of the two-wheeled farm cart, driving a plain brown farm horse in its shafts, reins in his hands'}
+    shot: wide shot on a road under stars
+    action: 'the hill road at night under the stars: the girl rides the grey in front with her cap off for good and the child before her; behind her the groom on the cob with the other child upright before him; last, the boy drives the farm cart'
+    lighting: night, stars
+    focus: [0.5, 0]
+    props: [farm_cart]
+  - id: p08
+    frame: full
+    location: night_road
+    characters: [rook]
+    pose: {rook: 'in front of the rider, looking up'}
+    shot: close-up
+    action: in the lee of a wall on the second night
+    lighting: night
+    text:
+      - {type: speech, speaker: rook, text: "Are they nice? The soldiers. The ones we're going to.", at: [0.213, 0.085], to: [0.329, 0.25]}
+  - id: p09
+    frame: full
+    location: night_road
+    characters: [wren]
+    pose: {wren: 'thinking, looking into the dark'}
+    shot: close-up
+    action: she thinks about it for some while
+    lighting: night
+    text:
+      - {type: speech, speaker: wren, text: "There's a woman called Dagny who's taller than the door. She'll look at you as though you were a bad horse. She doesn't mean it.", at: [0.659, 0.634], to: [0.488, 0.393]}
+      - {type: speech, speaker: wren, text: "Two brothers who never stop arguing. A monk with a pot.", at: [0.224, 0.885], to: [0.359, 0.486]}
+  - id: p10
+    frame: inset
+    location: scarrow_rowan
+    style_ref: false
+    characters: []
+    shot: wide shot of a small grave under a rowan tree on a hillside, as a faded memory
+    action: a small grave under a rowan on the north shoulder of a hill; the image washed out like a memory
+    lighting: faded, desaturated memory tones with a soft white vignette
+    focus: [0, 0.5]
+  - id: p11
+    frame: full
+    location: night_road
+    characters: [wren, rook]
+    pose: {wren: riding, rook: 'gravely considering, half asleep against her'}
+    shot: close two-shot
+    action: the child considers it gravely
+    lighting: night
+    text:
+      - {type: speech, speaker: wren, text: "And a captain. He holds a pipe in his mouth that he never lights. He's saving it. For when he's paid off for good.", at: [0.686, 0.762], to: [0.333, 0.34]}
+      - {type: speech, speaker: rook, text: "That's the sort of thing a person would have to be very sure of.", at: [0.246, 0.997], to: [0.325, 0.351]}
+  - id: p12
+    frame: full
+    location: night_road
+    characters: [linnet, groom]
+    pose: {linnet: 'sitting very upright, hands in her lap, looking at the dark', groom: 'riding behind her, considering'}
+    shot: medium two-shot
+    action: the small girl sits very upright, as she has all the way from Wendle
+    lighting: night
+    text:
+      - {type: speech, speaker: linnet, text: "Will they have a list? Will they count us?", at: [0.2, 0.28], to: [0.445, 0.319]}
+      - {type: speech, speaker: groom, text: "They'll count the horses. And the bread. Mostly the bread.", at: [0.76, 0.636], to: [0.604, 0.156]}
+      - {type: speech, speaker: linnet, text: "Oh. That's all right, then.", at: [0.15, 0.7], to: [0.455, 0.34]}
+  - id: p13
+    frame: inset
+    location: ashgrove_chapel
+    style_ref: false
+    characters: []
+    shot: close-up of a crystal egg in small hands with a faint grey light, as a faded memory
+    action: a single thin grey light flickering inside a crystal egg held in a small girl's hands; the image washed out like a memory
+    lighting: faded, desaturated memory tones with a soft white vignette
+  - id: p14
+    frame: full
+    location: night_road
+    characters: [rook]
+    pose: {rook: 'eyes shut against the rider''s chest, not asleep'}
+    shot: close-up
+    action: she stirs; her eyes are shut
+    lighting: night
+    text:
+      - {type: speech, speaker: rook, text: "Did they put you on the stone? What did it say?", at: [0.231, 0.611], to: [0.616, 0.598]}
+      - {type: speech, speaker: offpanel, text: "Ninth. It's the lowest. The one nobody wants.", at: [0.729, 0.842]}
+      - {type: speech, speaker: rook, text: "Good.", at: [0.288, 0.97], to: [0.648, 0.676]}
+  # ── The tree ────────────────────────────────────────────────────────────────
+  - id: p15
+    frame: bleed
+    scene_break: true
+    location: pellam_camp
+    characters: [iron_company]
+    pose: {iron_company: 'small figures settling down round the fires'}
+    camera: {at: [60, 159], look_at: [70, 70], lens: wide, height: high}
+    positions: {iron_company: [60, 80]}
+    shot: high wide shot over the camp at dusk
+    action: a wide scatter of tents and fires and horse-lines on a long green flat above a river, the smoke going up blue into a pearl sky, the wagons drawn up along the river
+    lighting: dusk, pearl sky, blue smoke
+    text:
+      - {type: narration, text: "Pellam's Mill. I knew every one."}
+  - id: p16
+    frame: full
+    location: pellam_camp
+    characters: [jory_ludd]
+    pose: {jory_ludd: 'standing a little way off from the oak with his spear grounded, face working'}
+    camera: {at: [54, 156], look_at: [60, 150], lens: normal, height: eye}
+    positions: {jory_ludd: [57, 148]}
+    shot: medium shot
+    action: a notice with a red sunburst seal nailed to the big oak; the sentry stands a little off from it with his spear grounded and his face working, like a man told not to read a thing who has read it three times
+    props: [wanted_notice]
+    lighting: dusk
+  - id: p17
+    frame: full
+    location: pellam_camp
+    characters: [jory_ludd]
+    pose: {jory_ludd: 'lowering his spear across the path, feet apart, then his face changing'}
+    camera: {at: [60, 140], look_at: [60, 148], lens: normal, height: eye}
+    positions: {jory_ludd: [60, 147]}
+    shot: medium close-up
+    action: he lowers his spear across the path, feet apart, a man told to hold a gate who has never held one; then his voice changes
+    lighting: dusk
+    text:
+      - {type: speech, speaker: jory_ludd, text: "Halt.", at: [0.091, 0.038], to: [0.472, 0.211]}
+      - {type: speech, speaker: jory_ludd, text: "Ash?", at: [0.3, 0.053], to: [0.472, 0.206]}
+  - id: p18
+    frame: full
+    location: pellam_camp
+    characters: [wren, rook, linnet]
+    pose: {wren: 'on the path on foot by the grey, bareheaded, short hair blowing, the ribboned sword across her back', rook: small face over her arm, linnet: 'behind, grey and still'}
+    camera: {at: [60, 144], look_at: [60, 152], lens: normal, height: eye}
+    positions: {wren: [60, 152], rook: [61, 152], linnet: [62, 153]}
+    shot: medium shot from the sentry's side
+    action: her face bare in the dusk with the short hair blowing across it, a girl's body in a boy's smock, the sword with its black ribbon across her back; a small face over her arm, a smaller one beyond, grey and still
+    props: [brenna_sword_ribboned]
+    lighting: dusk
+    text:
+      - {type: speech, speaker: wren, text: "Jory.", at: [0.1, 0.036], to: [0.427, 0.211]}
+  - id: p19
+    frame: full
+    location: pellam_camp
+    characters: [jory_ludd]
+    pose: {jory_ludd: 'eyes going slowly to the tree, mouth coming open'}
+    camera: {at: [62, 141], look_at: [60, 149], lens: normal, height: eye}
+    positions: {jory_ludd: [60, 147]}
+    shot: close-up
+    action: his eyes go slowly to the tree; she sees him put it together; his mouth comes open
+    lighting: dusk
+    text:
+      - {type: speech, speaker: jory_ludd, text: "It says Wren. It says there's ten gold. It says a mole on the right cheek.", at: [0.716, 0.642], to: [0.391, 0.39]}
+  - id: p20
+    frame: full
+    location: pellam_camp
+    characters: [jory_ludd]
+    pose: {jory_ludd: 'stepping back as if from something hot, spear not raised'}
+    camera: {at: [62, 141], look_at: [60, 149], lens: normal, height: eye}
+    positions: {jory_ludd: [60, 146]}
+    shot: medium shot
+    action: he takes a step back as if he'd put his hand on something hot; he doesn't raise his spear and doesn't run
+    lighting: dusk
+    text:
+      - {type: speech, speaker: offpanel, text: "I need to see Gage."}
+      - {type: speech, speaker: jory_ludd, text: "Aye. Aye, I'll fetch him. Captain!", at: [0.349, 0.53], to: [0.576, 0.254]}
+  - id: p21
+    frame: wide
+    location: pellam_camp
+    characters: [iron_company]
+    pose: {iron_company: 'men at the fires looking up one at a time'}
+    camera: {at: [60, 152], look_at: [60, 100], lens: wide, height: eye}
+    positions: {iron_company: [60, 100]}
+    shot: wide shot over the fires
+    action: from every fire round the lines men begin to look up, one at a time, like barley when the wind goes down a field
+    lighting: dusk, firelight
+  # ── That's that ─────────────────────────────────────────────────────────────
+  - id: p22
+    frame: full
+    scene_break: true
+    location: pellam_camp
+    characters: [gage]
+    pose: {gage: 'walking up through the lines with his pipe in his teeth and his coat unbuttoned, stopping ten paces off'}
+    camera: {at: [60, 148], look_at: [60, 136], lens: normal, height: eye}
+    positions: {gage: [60, 138]}
+    shot: medium shot
+    action: the captain comes through the lines at a walk with his pipe in his teeth and his coat unbuttoned, stops ten paces off and looks at her a long moment, then past her, then at her again
+    props: [gage_pipe]
+    lighting: dusk
+  - id: p23
+    frame: full
+    location: pellam_camp
+    characters: [gage]
+    pose: {gage: 'taking the pipe out of his mouth, turning it over in his fingers'}
+    shot: close-up
+    action: he takes the pipe out of his mouth and turns it over in his fingers
+    props: [gage_pipe]
+    lighting: dusk
+    text:
+      - {type: speech, speaker: gage, text: "Is this you?", at: [0.118, 0.054], to: [0.395, 0.371]}
+      - {type: speech, speaker: offpanel, text: "Yes.", at: [0.58, 0.072]}
+      - {type: speech, speaker: gage, text: "Well. That's that.", at: [0.763, 0.337], to: [0.507, 0.376]}
+  - id: p24
+    frame: full
+    location: pellam_camp
+    characters: [corin_hessel, bram_hessel]
+    pose: {corin_hessel: 'mouth open, hands full of a half-eaten loaf', bram_hessel: 'at his heels, gone pink'}
+    camera: {at: [60, 146], look_at: [62, 138], lens: normal, height: eye}
+    positions: {corin_hessel: [61, 137], bram_hessel: [63, 136]}
+    shot: medium two-shot
+    action: one twin stands with his mouth open and his hands full of a half-eaten loaf, looking at her as if she'd been unmasked in a play; his brother at his heels
+    lighting: dusk
+    text:
+      - {type: speech, speaker: corin_hessel, text: "Lady Wren?", at: [0.111, 0.054], to: [0.305, 0.147]}
+      - {type: speech, speaker: bram_hessel, text: "I told you. At the Gazette. I said, look at his boots.", at: [0.748, 0.575], to: [0.802, 0.278]}
+      - {type: speech, speaker: corin_hessel, text: "You said look at the boots. You say that about everybody!", at: [0.234, 0.66], to: [0.443, 0.273]}
+  - id: p25
+    frame: full
+    location: pellam_camp
+    characters: [bram_hessel]
+    pose: {bram_hessel: 'pink, rubbing his nose, a long apologetic look'}
+    shot: close-up
+    action: he has gone rather pink; he looks at her over his brother's shoulder, long and steady and apologetic
+    lighting: dusk
+    text:
+      - {type: speech, speaker: bram_hessel, text: "I did know. I didn't say. I'm sorry, Ash. Wren. I didn't know which.", at: [0.256, 0.529], to: [0.468, 0.329]}
+      - {type: speech, speaker: offpanel, text: "It's both.", at: [0.77, 0.562]}
+      - {type: speech, speaker: bram_hessel, text: "Both. Good. I'll try and remember.", at: [0.662, 0.748], to: [0.491, 0.331]}
+  - id: p26
+    frame: wide
+    location: pellam_camp
+    characters: [iron_company]
+    pose: {iron_company: 'men at the fires laughing, heads back'}
+    camera: {at: [60, 152], look_at: [62, 100], lens: wide, height: eye}
+    positions: {iron_company: [60, 100]}
+    shot: wide shot down the line of fires
+    action: somebody laughs, then several, and it spreads down the line from fire to fire like oil on water, not unkind, the slow relieved laughter of sixty people told something they half knew
+    lighting: dusk, firelight
+  # ── Dagny ───────────────────────────────────────────────────────────────────
+  - id: p27
+    frame: full
+    scene_break: true
+    location: pellam_camp
+    characters: [dagny]
+    pose: {dagny: 'at the edge of the firelight with her axe on her shoulder, red braids pinned up, bending slowly to put a cup down on the grass without looking at it'}
+    camera: {at: [58, 148], look_at: [52, 132], lens: normal, height: eye}
+    positions: {dagny: [52, 132]}
+    shot: medium shot
+    action: the axewoman hasn't laughed; she looks at her, the children, the sword; she bends very slowly and puts her cup down by her foot without looking at it, and straightens
+    props: [dagny_axe]
+    lighting: dusk, firelight
+    text:
+      - {type: speech, speaker: dagny, text: "Right."}
+  - id: p28
+    frame: tall
+    location: pellam_camp
+    characters: [dagny, wren]
+    pose: {dagny: 'standing over her, a head and a half taller, looking down', wren: looking up}
+    camera: {at: [64, 146], look_at: [60, 150], lens: normal, height: low}
+    positions: {dagny: [59, 148], wren: [60, 151]}
+    shot: low two-shot
+    action: she comes across the grass in four strides and stands over her, a head and a half taller, and sees it all, the cropped hair, the smock, the road dust, and the thing in her face no washing will shift
+    lighting: dusk
+    text:
+      - {type: speech, speaker: dagny, text: "Who did it?", at: [0.111, 0.041], to: [0.269, 0.091]}
+  - id: p29
+    frame: full
+    gap: pause
+    location: pellam_camp
+    characters: [wren]
+    pose: {wren: 'looking up, flat'}
+    shot: close-up
+    action: it comes out flat; the first time she has said it aloud
+    lighting: dusk
+    text:
+      - {type: speech, speaker: wren, text: "My father.", at: [0.118, 0.053], to: [0.316, 0.24]}
+  - id: p30
+    frame: full
+    location: pellam_camp
+    characters: [dagny]
+    pose: {dagny: 'face doing something complicated, turning her head to spit neatly to one side'}
+    shot: close-up
+    action: her face does something complicated; she turns her head and spits neatly to one side
+    lighting: dusk
+    text:
+      - {type: speech, speaker: dagny, text: "Right.", at: [0.101, 0.035], to: [0.261, 0.125]}
+  - id: p31
+    frame: full
+    location: pellam_camp
+    characters: [rook, dagny]
+    pose: {rook: 'standing against the older girl''s leg, looking up, perfectly composed', dagny: looking down at her}
+    camera: {at: [64, 148], look_at: [59, 150], lens: normal, height: low}
+    positions: {rook: [60, 151], dagny: [59, 148.6]}
+    shot: low two-shot from the child's height
+    action: the child looks up at the tall woman with her face perfectly composed and files away the height, the axe and the braids
+    props: [dagny_axe]
+    lighting: dusk
+    text:
+      - {type: speech, speaker: rook, text: "Are you the one who's taller than the door?", at: [0.197, 0.308], to: [0.524, 0.421]}
+      - {type: speech, speaker: dagny, text: "I might be.", at: [0.757, 0.404], to: [0.425, 0.246]}
+      - {type: speech, speaker: rook, text: "You're looking at me like a bad horse.", at: [0.671, 0.751], to: [0.581, 0.531]}
+  - id: p32
+    frame: full
+    location: pellam_camp
+    characters: [dagny]
+    pose: {dagny: a corner of her mouth going just a hair}
+    shot: close-up
+    action: a corner of her mouth goes, once, just a hair
+    lighting: dusk
+    text:
+      - {type: speech, speaker: dagny, text: "Aye. That's because you're thin. We'll see to it. You've no braids.", at: [0.274, 0.594], to: [0.483, 0.412]}
+      - {type: speech, speaker: offpanel, text: "It's too short."}
+  - id: p33
+    frame: full
+    location: pellam_camp
+    characters: [dagny, rook]
+    pose: {dagny: touching the top of the child's head once with two fingers of a very large freckled hand, rook: standing still under it}
+    camera: {at: [64, 148], look_at: [59, 150], lens: normal, height: eye}
+    positions: {dagny: [59, 148.6], rook: [60, 151]}
+    shot: close shot
+    action: she puts out a very large freckled hand and touches the top of the child's head, once, with two fingers
+    lighting: dusk
+    text:
+      - {type: speech, speaker: dagny, text: "It'll grow. When you've hair worth braiding, I'll do it. That's a promise. Not a soft one.", at: [0.288, 0.488], to: [0.286, 0.243]}
+      - {type: speech, speaker: rook, text: "All right. Is there stew?", at: [0.489, 0.801], to: [0.623, 0.694]}
+  # ── Stew ────────────────────────────────────────────────────────────────────
+  - id: p34
+    frame: full
+    scene_break: true
+    location: pellam_camp
+    characters: [brother_odo, rook]
+    pose: {brother_odo: 'barefoot in his brown habit, leading the child by the hand toward the pot', rook: walking beside him}
+    camera: {at: [64, 112], look_at: [70, 100], lens: normal, height: eye}
+    positions: {brother_odo: [68, 104], rook: [67, 105]}
+    shot: medium shot
+    action: the round monk comes up barefoot with his beads in his hand, looks at the child and at her and at the sword, closes his eyes a moment with his lips moving, then takes the child by the hand to the black pot on its tripod
+    props: [tam_pot]
+    lighting: firelight
+    text:
+      - {type: speech, speaker: brother_odo, text: "Child. You'll be hungry.", at: [0.148, 0.07], to: [0.42, 0.152]}
+  - id: p35
+    frame: inset
+    location: pellam_camp
+    characters: [brother_odo]
+    pose: {brother_odo: 'only his hand in frame drawing a long worn wooden ladle from his belt'}
+    shot: extreme close-up
+    action: he takes a long-handled wooden ladle from his belt, worn smooth, with a burn near the bowl
+    props: [tam_ladle]
+    lighting: firelight
+    text:
+      - {type: narration, text: "I knew it."}
+  - id: p36
+    frame: full
+    location: pellam_camp
+    characters: [rook]
+    pose: {rook: 'face in a brimming bowl of stew, eating, not looking up'}
+    shot: close-up
+    action: she has her face in the bowl before he's let go, a stranger's bowl from a stranger's hands, and never looks up at him first
+    props: [company_bowl]
+    lighting: firelight
+    text:
+      - {type: narration, text: "In the old life she'd never once taken a cup from anybody's hand but mine."}
+  - id: p37
+    frame: full
+    location: pellam_camp
+    characters: [linnet, brother_odo]
+    pose: {linnet: 'standing at the end of the fire with her hands at her sides, looking at the bowl not his face', brother_odo: holding out a steaming bowl in both broad hands}
+    camera: {at: [62, 100], look_at: [70, 101], lens: normal, height: eye}
+    positions: {linnet: [66, 102], brother_odo: [69, 101]}
+    shot: medium two-shot
+    action: the small girl stands at the end of the fire in her frock too big, looking at the bowl he holds out in both broad hands, not at his face
+    props: [company_bowl]
+    lighting: firelight
+    text:
+      - {type: speech, speaker: linnet, text: "Who had it first?", at: [0.136, 0.054], to: [0.207, 0.189]}
+      - {type: speech, speaker: brother_odo, text: "First?", at: [0.351, 0.088], to: [0.506, 0.167]}
+      - {type: speech, speaker: linnet, text: "Who tasted it? Before.", at: [0.644, 0.609], to: [0.296, 0.394]}
+  - id: p38
+    frame: full
+    location: pellam_camp
+    characters: [brother_odo]
+    pose: {brother_odo: 'understanding moving slowly across his round face'}
+    shot: close-up
+    action: it goes across his face slowly, as the sun goes across a field, the pale eyes, the careful hands, the picked hem
+    lighting: firelight
+  - id: p39
+    frame: full
+    location: pellam_camp
+    characters: [brother_odo]
+    pose: {brother_odo: 'putting a spoonful of stew in his own mouth and swallowing, then holding the bowl out again'}
+    shot: medium close-up
+    action: he takes a spoon from his belt, puts it in the bowl and into his own mouth, swallows, and wipes it on his sleeve
+    props: [company_bowl]
+    lighting: firelight
+    text:
+      - {type: speech, speaker: brother_odo, text: "That's me. First. And I'll be first every time, as long as it's me that's doing the pot.", at: [0.534, -0.114], to: [0.256, 0.125]}
+      - {type: speech, speaker: brother_odo, text: "I'm a priest. I'm the one who can best be spared.", at: [0.511, 0.414], to: [0.639, 0.255], wrap: 0.219}
+  - id: p40
+    frame: full
+    location: pellam_camp
+    characters: [linnet]
+    pose: {linnet: 'sitting on the grass at the edge of the firelight with the bowl in her lap, eating with great care'}
+    shot: medium close-up
+    action: she takes the bowl, sits on the grass, looks at it and at him, and then with great care, as one tries what one has been told is safe, she eats
+    props: [company_bowl]
+    lighting: firelight
+    text:
+      - {type: speech, speaker: offpanel, text: "Careful. It's hot. You do the rind first."}
+      - {type: speech, speaker: offpanel, text: "A man I knew would hit you with this for doing it the other way. He was very particular.", at: [0.66, 0.903]}
+  - id: p41
+    frame: full
+    location: pellam_camp
+    characters: [wren]
+    facing: {wren: back}
+    pose: {wren: 'standing with her back to the fire, hand over her eyes'}
+    camera: {at: [70, 94], look_at: [68, 104], lens: normal, height: eye}
+    positions: {wren: [68, 104]}
+    shot: medium shot from behind
+    action: she turns away and stands with her back to the fire and her hand over her eyes a while, and nobody looks
+    lighting: firelight on her back
+  # ── Gage ────────────────────────────────────────────────────────────────────
+  - id: p42
+    frame: wide
+    scene_break: true
+    location: pellam_camp
+    characters: [gage, wren]
+    pose: {gage: 'sitting on an up-ended wagon-box, boots off, feet to the coals, turning an unlit pipe over in his fingers, a folded notice on his knee', wren: sitting beside him}
+    camera: {at: [86, 66], look_at: [96, 70], lens: normal, height: eye}
+    positions: {gage: [96, 70], wren: [96, 71.4]}
+    shot: medium wide shot at night
+    action: later, the fire low, the stars out, the river going by; the two of them on the up-ended wagon-box at the edge of the camp, he with his boots off and his feet to the coals, the notice folded on his knee
+    props: [gage_pipe, wanted_notice]
+    lighting: low firelight, stars
+    focus: [0.5, 0]
+  - id: p43
+    frame: full
+    location: pellam_camp
+    characters: [gage]
+    pose: {gage: 'looking at the coals, turning the pipe over and over'}
+    shot: close-up
+    action: he looks at the coals
+    props: [gage_pipe]
+    lighting: low firelight
+    text:
+      - {type: speech, speaker: gage, text: "I can't. I've sixty men and a contract to the first snow.", at: [0.214, 0.085], to: [0.388, 0.218]}
+      - {type: speech, speaker: gage, text: "A free company that breaks its word is sixty dead men and a name nobody'll hire.", at: [0.706, 0.631], to: [0.544, 0.351]}
+      - {type: speech, speaker: gage, text: "I can't walk out of the field with you. I'd like to. I'd like it very much."}
+  - id: p44
+    frame: full
+    location: pellam_camp
+    characters: [wren]
+    pose: {wren: 'speaking low, counting on her fingers'}
+    shot: close-up
+    action: she has them ready
+    lighting: low firelight
+    text:
+      - {type: speech, speaker: wren, text: "I haven't come to ask. I want three things. Leave to talk to your people.", at: [0.356, 0.537], to: [0.51, 0.356]}
+      - {type: speech, speaker: wren, text: "Anyone who wants to go is to be let go, without a word said.", at: [0.69, 0.858], to: [0.543, 0.382]}
+      - {type: speech, speaker: offpanel, text: "That I can give.", at: [0.785, 0.657]}
+  - id: p45
+    frame: inset
+    location: pellam_camp
+    characters: []
+    style_ref: panels/22-p07.png
+    shot: close-up of a battered tin full of letters
+    action: a battered black tin stuffed with folded letters in clumsy hands
+    props: [letter_tin]
+    lighting: lamp
+    text:
+      - {type: speech, speaker: offpanel, text: "The letters from the hill villages. They're in a tin, under your cot. They're the only work I've got.", at: [1.113, 0.786]}
+  - id: p46
+    frame: full
+    location: pellam_camp
+    characters: [gage]
+    pose: {gage: 'big weathered hands round the pipe, face hidden'}
+    shot: medium close-up
+    action: he sits with his big weathered hands round the pipe, his face hard to see
+    props: [gage_pipe]
+    lighting: low firelight
+    text:
+      - {type: speech, speaker: gage, text: "And the third?", at: [0.126, 0.054], to: [0.246, 0.137]}
+      - {type: speech, speaker: offpanel, text: "That you'll say you didn't see me.", at: [0.746, 0.228]}
+      - {type: speech, speaker: gage, text: "I'll not lie. I'll say a girl came through with two children and a sword, that I'd not known.", at: [0.313, 0.69], to: [0.411, 0.427]}
+      - {type: speech, speaker: gage, text: "I'll say it was dusk. It's very nearly true.", at: [0.741, 0.772], to: [0.606, 0.527]}
+  - id: p47
+    frame: full
+    location: pellam_camp
+    characters: [gage]
+    pose: {gage: turning to look at her}
+    shot: close-up
+    action: he looks at her
+    lighting: low firelight
+    text:
+      - {type: speech, speaker: gage, text: "I'll not ask what it is on that notice. I'll ask something else. What will you do?", at: [0.313, 0.58], to: [0.58, 0.339]}
+      - {type: speech, speaker: offpanel, text: "I'm going to find out what's gathering them.", at: [0.688, 0.782]}
+  - id: p48
+    frame: full
+    location: pellam_camp
+    characters: [wren]
+    pose: {wren: 'low and steady, looking at the coals'}
+    shot: close-up
+    action: she keeps her voice low
+    lighting: low firelight
+    text:
+      - {type: speech, speaker: wren, text: "The war the Crown's fighting is the wrong war. The real one's coming up from the south.", at: [0.587, 0.548], to: [0.436, 0.363]}
+      - {type: speech, speaker: wren, text: "Every drake at Scarrow was a Cinderlands kind, and they'd walked a long way."}
+      - {type: speech, speaker: wren, text: "I mean to take the work that nobody takes.", at: [0.739, 0.969], to: [0.45, 0.331]}
+      - {type: speech, speaker: offpanel, text: "That's a poor trade.", at: [0.204, 1]}
+      - {type: speech, speaker: wren, text: "It's the only one I know.", at: [0.434, 1.108], to: [0.442, 0.339]}
+  - id: p49
+    frame: inset
+    location: pellam_camp
+    characters: []
+    style_ref: panels/22-p07.png
+    shot: close-up of a log breaking in a campfire
+    action: a log breaks in the fire and sparks go up
+    lighting: low firelight
+  - id: p50
+    frame: full
+    location: pellam_camp
+    characters: [gage]
+    pose: {gage: 'turning the pipe, at last'}
+    shot: close-up
+    action: he is silent a long time; then he speaks
+    props: [gage_pipe]
+    lighting: low firelight
+    text:
+      - {type: speech, speaker: gage, text: "I've a rule for my own. If a man's going to go, he goes before the fight. Never during. Nobody thinks the less.", at: [0.652, 0.761], to: [0.518, 0.428]}
+      - {type: speech, speaker: gage, text: "The next is in nine days. It's a very good time to be somewhere else."}
+  - id: p51
+    frame: full
+    location: pellam_camp
+    characters: [gage]
+    pose: {gage: 'pipe back in his teeth, not looking at her'}
+    shot: close-up
+    action: he puts the pipe back in his teeth
+    props: [gage_pipe]
+    lighting: low firelight
+    text:
+      - {type: speech, speaker: gage, text: "There's a woman with two red braids who's been sitting by the wagon with her kit packed since noon.", at: [0.681, 0.652], to: [0.416, 0.388]}
+      - {type: speech, speaker: gage, text: "And two lads who've sold their crossbows to the farrier, and bought them back, three times.", at: [0.244, 0.906], to: [0.378, 0.443]}
+  - id: p52
+    frame: full
+    location: pellam_camp
+    characters: [gage, wren]
+    pose: {gage: holding out a small round tin, wren: taking it}
+    camera: {at: [90, 68], look_at: [96, 70.6], lens: normal, height: eye}
+    positions: {gage: [96, 70], wren: [96, 71.4]}
+    shot: close two-shot
+    action: he feels in his coat and holds out something heavy, a little round tin with a dented lid
+    props: [tobacco_tin]
+    lighting: low firelight
+    text:
+      - {type: speech, speaker: gage, text: "Take them. Take what's yours. I've put their shares down to the first snow. And take...", at: [0.529, 0.473], to: [0.339, 0.27]}
+  - id: p53
+    frame: inset
+    location: pellam_camp
+    characters: [wren]
+    pose: {wren: only her hands in frame holding a small round tin with a worn ship on its lid}
+    shot: extreme close-up
+    action: a little round tin with a dented lid and a picture of a ship on it, so worn the colours have gone
+    props: [tobacco_tin]
+    lighting: low firelight
+    text:
+      - {type: speech, speaker: wren, text: "You've been saving that for twenty years.", at: [1.195, 0.507], to: [0.313, 0.579]}
+  - id: p54
+    frame: full
+    location: pellam_camp
+    characters: [gage]
+    pose: {gage: 'looking into the dark, not at her'}
+    shot: close-up
+    action: he looks into the dark
+    lighting: low firelight
+    text:
+      - {type: speech, speaker: gage, text: "I'd sooner you had it a while. It'll be a thing to come back to.", at: [0.296, 0.54], to: [0.503, 0.307]}
+      - {type: speech, speaker: gage, text: "You do come back, lass. I'm told it's a habit with you.", at: [0.705, 0.626], to: [0.545, 0.35]}
+  # ── The ring ────────────────────────────────────────────────────────────────
+  - id: p55
+    frame: bleed
+    scene_break: true
+    location: pellam_camp
+    characters: [iron_company, dagny, bram_hessel, corin_hessel, gage, wren]
+    pose: {iron_company: 'sixty sellswords standing in a ring in the grey light, hands in their belts, quiet', dagny: 'at the front with her axe on her shoulder', bram_hessel: 'with a crossbow in his hands', corin_hessel: 'with a crossbow in his hands', gage: 'a little apart with his pipe, not looking', wren: 'standing in front of them on the grass, letters in her hand'}
+    camera: {at: [60, 154], look_at: [60, 132], lens: wide, height: high}
+    positions: {iron_company: [60, 128], dagny: [58, 131], bram_hessel: [63, 130], corin_hessel: [64.5, 130], gage: [74, 130], wren: [60, 136]}
+    shot: high wide shot
+    action: in the grey morning the company stands in a ring a hundred paces from the tree, sixty of them, quiet; she stands in front of them on the grass and doesn't climb on anything
+    props: [village_letters, dagny_axe, hessel_crossbow, gage_pipe]
+    lighting: grey morning
+  - id: p56
+    frame: full
+    location: pellam_camp
+    characters: [wren]
+    pose: {wren: 'standing on the grass, steady, letters in her hand'}
+    camera: {at: [60, 130], look_at: [60, 136], lens: normal, height: eye}
+    positions: {wren: [60, 136]}
+    shot: medium shot
+    action: it's very quiet
+    props: [village_letters]
+    lighting: grey morning
+    text:
+      - {type: speech, speaker: wren, text: "I'm not asking to come back. If you stay, you're not hunted. If you come, you are. I'll not lie to you about it.", at: [0.71, 0.638], to: [0.559, 0.361]}
+      - {type: speech, speaker: wren, text: "My name is Wren. I was a lad called Ash, and I lied to you for two years. I'm sorry for that too.", at: [0.29, 0.89], to: [0.485, 0.342]}
+  - id: p57
+    frame: inset
+    location: pellam_camp
+    characters: [corin_hessel]
+    pose: {corin_hessel: calling out from the back}
+    shot: close-up
+    action: from the back
+    lighting: grey morning
+    text:
+      - {type: speech, speaker: corin_hessel, text: "We knew you were a girl. It was the other thing.", at: [-0.187, 0.783], to: [0.313, 0.263]}
+  - id: p58
+    frame: full
+    location: pellam_camp
+    characters: [wren]
+    pose: {wren: holding up a letter}
+    camera: {at: [60, 130], look_at: [60, 136], lens: normal, height: eye}
+    positions: {wren: [60, 136]}
+    shot: medium close-up
+    action: she holds up the first of the letters
+    props: [village_letters]
+    lighting: grey morning
+    text:
+      - {type: speech, speaker: wren, text: "The Drover wasn't alone. Something moved them down out of the Cinderlands.", at: [0.277, 0.559], to: [0.452, 0.331]}
+      - {type: speech, speaker: wren, text: "And it's nine days since six of the Dawn's Lances and a Sister died in the Greywood.", at: [0.74, 0.781], to: [0.525, 0.322]}
+      - {type: speech, speaker: wren, text: "There's a thing out there that's gathering them. And it's coming this way.", at: [0.265, 0.873], to: [0.489, 0.342]}
+  - id: p59
+    frame: inset
+    location: pellam_camp
+    characters: [wren]
+    pose: {wren: 'face perfectly still, eyes giving nothing'}
+    shot: extreme close-up
+    action: her face doesn't let it show
+    lighting: grey morning
+    text:
+      - {type: narration, text: "The other half was in my chest, behind a door. It was getting to be a very crowded room.", at: [0.483, 0.926]}
+  - id: p60
+    frame: full
+    location: pellam_camp
+    characters: [wren]
+    pose: {wren: 'holding up the sheaf of letters, looking at Gage'}
+    camera: {at: [60, 130], look_at: [60, 136], lens: normal, height: eye}
+    positions: {wren: [60, 136]}
+    shot: medium shot
+    action: she holds up the sheaf
+    props: [village_letters]
+    lighting: grey morning
+    text:
+      - {type: speech, speaker: wren, text: "Kettleby Fell. Low Skerry. Heron Tarn. A pack takes the sheep, then a shepherd, then a child.", at: [0.342, 0.507], to: [0.515, 0.335]}
+      - {type: speech, speaker: wren, text: "They offered eleven silver and a cart of oats.", at: [0.793, 0.593], to: [0.572, 0.326]}
+      - {type: speech, speaker: wren, text: "They'll be answered now.", at: [0.505, 0.807], to: [0.554, 0.356]}
+  - id: p61
+    frame: full
+    location: pellam_camp
+    characters: [dagny]
+    pose: {dagny: 'at the front, the long haft of her axe resting on her right shoulder, the whole heavy solid wedge-shaped head showing above and behind her shoulder, unbroken'}
+    camera: {at: [60, 136], look_at: [58, 131], lens: normal, height: eye}
+    positions: {dagny: [58, 131]}
+    shot: medium close-up
+    action: she says it from the front, in exactly the voice she used at a ford about a sword
+    props: [dagny_axe]
+    lighting: grey morning
+    text:
+      - {type: speech, speaker: dagny, text: "And the terms?", at: [0.126, 0.054], to: [0.349, 0.137]}
+  - id: p62
+    frame: full
+    location: pellam_camp
+    characters: [wren]
+    pose: {wren: 'steady, swallowing'}
+    shot: close-up
+    action: she has them ready
+    lighting: grey morning
+    text:
+      - {type: speech, speaker: wren, text: "No man of ours is sent in first. Not for anyone's glory. No paper. The shares are even. The captain eats what the cook does.", at: [0.673, 0.619], to: [0.51, 0.365]}
+      - {type: speech, speaker: wren, text: "Nobody's left behind. I'll not say that it'll be safe. I'll say that it'll be yours.", at: [0.288, 0.851], to: [0.491, 0.353]}
+  - id: p63
+    frame: full
+    location: pellam_camp
+    characters: [merrick]
+    pose: {merrick: 'sword on his shoulder, looking at the ground'}
+    shot: medium close-up
+    action: a thin sergeant who has never in his life said a word at a fire stands with his sword on his shoulder, looking at the ground
+    lighting: grey morning
+    text:
+      - {type: speech, speaker: merrick, text: "What d'you call it?", at: [0.128, 0.07], to: [0.431, 0.194]}
+      - {type: speech, speaker: offpanel, text: "I haven't a name.", at: [0.79, 0.578]}
+  # ── The axe ─────────────────────────────────────────────────────────────────
+  - id: p64
+    frame: tall
+    gap: pause
+    scene_break: true
+    location: pellam_camp
+    characters: [dagny]
+    pose: {dagny: 'laying her axe flat on the grass at her feet with its blade turned away, straightening'}
+    camera: {at: [60, 136], look_at: [58, 131], lens: normal, height: low}
+    positions: {dagny: [58, 131]}
+    shot: low shot
+    action: slowly she lays her axe flat on the grass at her feet with its blade turned away, and straightens, and looks at her across the green in the early morning
+    props: [dagny_axe]
+    lighting: early morning, grey going gold
+  - id: p65
+    frame: full
+    location: pellam_camp
+    characters: [dagny]
+    pose: {dagny: 'mouth working, pale blue eyes steady'}
+    shot: close-up
+    action: her mouth works
+    lighting: early morning
+    text:
+      - {type: speech, speaker: dagny, text: "I'd a brother. At Ketter's. I've never said.", at: [0.255, 0.575], to: [0.457, 0.383]}
+      - {type: speech, speaker: dagny, text: "I've sat every night since with a cup and a thought. What did he die for? A dispatch.", at: [0.688, 0.775], to: [0.522, 0.431]}
+      - {type: speech, speaker: dagny, text: "I'll not do that twice.", at: [0.243, 0.845], to: [0.474, 0.44]}
+  - id: p66
+    frame: full
+    location: pellam_camp
+    characters: [dagny]
+    pose: {dagny: 'shrugging one shoulder, picking up her axe'}
+    shot: medium close-up
+    action: she shrugs her shoulder and picks up her axe
+    props: [dagny_axe]
+    lighting: early morning
+    text:
+      - {type: speech, speaker: dagny, text: "A girl who'd not let a man die, if it were any way to be helped, and wasn't a bit soft. I'm coming.", at: [0.324, 0.626], to: [0.411, 0.305]}
+  - id: p67
+    frame: full
+    location: pellam_camp
+    characters: [bram_hessel, corin_hessel]
+    pose: {bram_hessel: stepping forward with his crossbow, corin_hessel: stepping forward beside him}
+    camera: {at: [60, 138], look_at: [63, 130], lens: normal, height: eye}
+    positions: {bram_hessel: [63, 130], corin_hessel: [64.5, 130]}
+    shot: medium two-shot
+    action: the twins step forward
+    props: [hessel_crossbow]
+    lighting: early morning
+    text:
+      - {type: speech, speaker: bram_hessel, text: "I'm coming too.", at: [0.161, 0.057], to: [0.292, 0.178]}
+      - {type: speech, speaker: corin_hessel, text: "We were always coming. I'd like that on the record.", at: [0.599, 0.607], to: [0.714, 0.323]}
+      - {type: speech, speaker: bram_hessel, text: "I made a mental note.", at: [0.136, 0.678], to: [0.354, 0.254]}
+  - id: p68
+    frame: full
+    location: pellam_camp
+    characters: [iron_company]
+    pose: {iron_company: 'a big sellsword shaking his head slowly, others standing still behind'}
+    camera: {at: [60, 138], look_at: [52, 128], lens: normal, height: eye}
+    positions: {iron_company: [52, 128]}
+    shot: medium shot
+    action: a few others step forward; more don't; a big man she shared a fire with all winter catches her eye and shakes his head slowly
+    lighting: early morning
+    text:
+      - {type: speech, speaker: iron_company, text: "I've a wife, lass.", at: [0.161, 0.057], to: [0.411, 0.219]}
+  # ── The tide ────────────────────────────────────────────────────────────────
+  - id: p69
+    frame: wide
+    scene_break: true
+    location: pellam_camp
+    characters: [dagny]
+    pose: {dagny: 'sitting on the grass beside a huge dropped pack, wrapping the haft of her axe'}
+    camera: {at: [92, 60], look_at: [96, 70], lens: normal, height: eye}
+    positions: {dagny: [94, 68]}
+    shot: medium wide shot
+    action: they come a few at a time with their kit in a roll; the axewoman first, who drops a pack the size of a small pony at her feet without a word and sits by it and begins to wrap her haft
+    props: [dagny_axe]
+    lighting: grey evening
+    focus: [0.5, 0]
+  - id: p70
+    frame: bleed
+    location: pellam_camp
+    characters: [bram_hessel, corin_hessel, merrick, allard_brothers, pim, jory_ludd, dagny]
+    pose: {bram_hessel: 'sitting with his crossbow', corin_hessel: 'trying not to look pleased', merrick: 'sitting with his sword', allard_brothers: 'sitting side by side, pale', pim: 'sitting, one-eyed, silent', jory_ludd: 'twisting his cap', dagny: 'wrapping her axe haft'}
+    camera: {at: [86, 62], look_at: [96, 72], lens: wide, height: high}
+    positions: {bram_hessel: [92, 72], corin_hessel: [93, 73], merrick: [96, 74], allard_brothers: [98, 73], pim: [99, 71], jory_ludd: [97, 68], dagny: [94, 68]}
+    shot: high wide shot of a small circle on the grass
+    action: the twins with their crossbows; the thin sergeant with his sword; a pair of farm brothers gone quite white; a fat silent one-eyed lad; the young sentry twisting his cap; eight of them sitting in a circle on the grass, nobody saying anything
+    props: [hessel_crossbow, dagny_axe]
+    lighting: dusk
+    text:
+      - {type: narration, text: "That was all. Eight of them."}
+  - id: p71
+    frame: full
+    location: pellam_camp
+    characters: [brother_odo]
+    pose: {brother_odo: 'walking slowly barefoot across the grass, a big black pot held in both arms against his chest, a ladle in his belt'}
+    camera: {at: [92, 66], look_at: [84, 78], lens: normal, height: eye}
+    positions: {brother_odo: [86, 76]}
+    shot: medium shot
+    action: the monk comes last, without a pack; he carries the pot in both arms against his chest, black and dented, the ladle in his belt, and walks slowly across the grass barefoot
+    props: [tam_pot, tam_ladle]
+    lighting: firelight
+  - id: p72
+    frame: full
+    location: pellam_camp
+    characters: [brother_odo]
+    pose: {brother_odo: 'setting the pot down before her, straightening'}
+    shot: medium close-up
+    action: he sets it down before her and straightens
+    props: [tam_pot]
+    lighting: firelight
+    text:
+      - {type: speech, speaker: brother_odo, text: "I'm not made for travelling. But somebody should. It's no use, a pot, if it's only sat. He'd have wanted it used.", at: [0.702, 0.71], to: [0.589, 0.262]}
+  - id: p73
+    frame: inset
+    location: pellam_camp
+    characters: [brother_odo, wren]
+    pose: {brother_odo: closing her hand round the worn handle of a long wooden ladle with his own plump hands, wren: only her hand in frame}
+    shot: extreme close-up of hands
+    action: he closes her hand round the ladle's worn handle
+    props: [tam_ladle]
+    lighting: firelight
+    text:
+      - {type: speech, speaker: brother_odo, text: "He was a very particular man. Look after it.", at: [-0.132, 0.785], to: [0.181, 0.262]}
+  - id: p74
+    frame: full
+    location: pellam_camp
+    characters: [groom, linnet, nib]
+    pose: {groom: 'sitting on the wagon-box holding very still, his one hand on the head of a child asleep against his arm', linnet: asleep against his arm, nib: 'sitting beside him on the wagon-box, counting aloud'}
+    camera: {at: [90, 66], look_at: [96, 70], lens: normal, height: eye}
+    positions: {groom: [96, 70], linnet: [96, 70.6], nib: [96, 69.2]}
+    shot: medium shot
+    action: on the wagon-box the small girl has crawled across and fallen asleep against the groom's arm, and he holds still with his one hand on her head, like a man given a great glass of water to carry across a room
+    lighting: firelight
+    text:
+      - {type: speech, speaker: nib, text: "There's eleven of us. And the pot.", at: [0.665, 0.098], to: [0.716, 0.2]}
+      - {type: speech, speaker: groom, text: "Twelve. The pot's a person, I'd say. It's older than the rest of us.", at: [0.324, 0.739], to: [0.262, 0.326]}
+  # ── The name ────────────────────────────────────────────────────────────────
+  - id: p75
+    frame: bleed
+    scene_break: true
+    location: pellam_camp
+    characters: [wren, rook, dagny, bram_hessel, corin_hessel, allard_brothers, pim, groom, linnet, nib, merrick, jory_ludd]
+    pose: {wren: 'sitting with the child in her lap', rook: 'half asleep in her lap with a bowl, chin on her arm', dagny: 'sitting with her axe', bram_hessel: 'sitting', corin_hessel: 'sitting', allard_brothers: 'sharing a blanket', pim: 'eating with his one eye on the pot', groom: 'with a sleeping child against him', linnet: 'asleep', nib: 'with a streak of black on his nose', merrick: 'sitting silent', jory_ludd: 'sitting'}
+    camera: {at: [92, 62], look_at: [96, 72], lens: wide, height: high}
+    positions: {wren: [96, 68], rook: [96, 68], dagny: [93, 70], bram_hessel: [92, 73], corin_hessel: [93, 74.5], allard_brothers: [96, 76], pim: [99, 74], groom: [100, 71], linnet: [100, 71], nib: [100, 69], merrick: [98, 76], jory_ludd: [94, 76]}
+    shot: high wide shot of a ring round a small fire
+    action: very late, the stars turned; a ring round a fire of the Iron Company's cast-off wood; she looks round the faces
+    props: [tam_pot, dagny_axe]
+    lighting: late night, a small fire
+    text:
+      - {type: narration, text: "We were the leavings. Everything the world had written off and left by the side of a road."}
+  - id: p76
+    frame: full
+    location: pellam_camp
+    characters: [corin_hessel, bram_hessel]
+    pose: {corin_hessel: 'arguing, waving a hand', bram_hessel: arguing back}
+    camera: {at: [96, 66], look_at: [92.5, 73.5], lens: normal, height: eye}
+    positions: {bram_hessel: [92, 73], corin_hessel: [93, 74.5]}
+    shot: medium two-shot
+    action: the twins argue across the fire
+    lighting: firelight
+    text:
+      - {type: speech, speaker: corin_hessel, text: "It ought to have a ring. The Iron Company's the Iron Company because of the iron.", at: [0.317, 0.505], to: [0.314, 0.325]}
+      - {type: speech, speaker: bram_hessel, text: "The Seven Swords.", at: [0.727, 0.603], to: [0.673, 0.279]}
+      - {type: speech, speaker: corin_hessel, text: "There's eleven of us.", at: [0.518, 0.807], to: [0.34, 0.262]}
+  - id: p77
+    frame: full
+    location: pellam_camp
+    characters: [wren]
+    pose: {wren: speaking before she knows it}
+    shot: close-up
+    action: it's her own voice; she hadn't expected to speak
+    lighting: firelight
+    text:
+      - {type: speech, speaker: offpanel, text: "The Ash Company. Seeing as..."}
+      - {type: speech, speaker: wren, text: "No. Not that.", at: [0.259, 0.616], to: [0.533, 0.46]}
+  - id: p78
+    frame: full
+    location: pellam_camp
+    characters: [rook]
+    pose: {rook: 'eyes shut, face in the older girl''s arm, speaking thickly'}
+    shot: close-up
+    action: everyone looks at the child; she hasn't moved, her eyes shut, her face in the arm
+    lighting: firelight
+    text:
+      - {type: speech, speaker: rook, text: "The stone. The stone said Ninth. For you. It'd have said it for me, too, if the man with the book had caught me.", at: [0.428, 0.798], to: [0.328, 0.38]}
+  - id: p79
+    frame: full
+    location: pellam_camp
+    characters: [rook]
+    pose: {rook: 'yawning, eyes shut'}
+    shot: close-up
+    action: she yawns
+    lighting: firelight
+    text:
+      - {type: speech, speaker: rook, text: "Then we're all ninth. All of us. Nobody'd want to be it, so nobody would take it.", at: [0.332, 0.839], to: [0.34, 0.27]}
+  - id: p80
+    frame: inset
+    gap: pause
+    location: pellam_camp
+    characters: [dagny]
+    pose: {dagny: trying the word slowly}
+    shot: close-up
+    action: a silence round the fire; then she tries it as one tries a new axe-haft
+    lighting: firelight
+    text:
+      - {type: speech, speaker: dagny, text: "The Ninth.", at: [1.001, 0.139], to: [0.593, 0.279]}
+  - id: p81
+    frame: full
+    location: pellam_camp
+    characters: [bram_hessel, corin_hessel]
+    pose: {bram_hessel: 'turning to his brother, eyebrows up, startled and pleased', corin_hessel: 'saying a word aloud to the fire, trying the sound of it'}
+    camera: {at: [96, 66], look_at: [92.5, 73.5], lens: normal, height: eye}
+    positions: {bram_hessel: [92, 73], corin_hessel: [93, 74.5]}
+    shot: medium two-shot
+    action: the twins sit side by side on the grass by the fire, hands empty; one says a word aloud to try the sound of it and the other turns to him in pleased surprise
+    lighting: firelight
+    text:
+      - {type: speech, speaker: corin_hessel, text: "The Ninth.", at: [0.144, 0.065], to: [0.284, 0.262]}
+      - {type: speech, speaker: bram_hessel, text: "It's got a ring. It really has.", at: [0.711, 0.094], to: [0.729, 0.24]}
+  - id: p82
+    frame: full
+    location: pellam_camp
+    characters: [dagny]
+    pose: {dagny: spitting neatly into the fire}
+    shot: medium close-up
+    action: she spits in the fire, neatly, as a woman does who has sealed a bargain
+    lighting: firelight
+    text:
+      - {type: speech, speaker: dagny, text: "Aye. That'll do.", at: [0.16, 0.058], to: [0.36, 0.155]}
+  # ── Home ────────────────────────────────────────────────────────────────────
+  - id: p83
+    frame: full
+    scene_break: true
+    location: pellam_camp
+    characters: [wren, rook]
+    pose: {wren: 'laying the sleeping child on a saddle-blanket under the lee of a wagon and tucking a cloak round her feet', rook: 'asleep, heavy, hair standing up'}
+    camera: {at: [92, 76], look_at: [99, 80], lens: normal, height: eye}
+    positions: {wren: [98, 80], rook: [98.6, 80]}
+    shot: medium shot
+    action: when the fire is embers she carries the child to the blankets, lays her on a saddle-blanket in the lee of the wagon with her cloak over her, tucks it round her feet and sits down beside her on the grass
+    lighting: embers, starlight
+  - id: p84
+    frame: bleed
+    location: pellam_camp
+    characters: [wren, rook]
+    pose: {wren: 'sitting on the grass by the sleeping child, turning a black ribbon between finger and thumb', rook: 'lying flat on her side on the grass, curled up asleep under the cloak, head on a folded blanket by her thigh; her head, body and legs lie in one line along the ground'}
+    camera: {at: [94, 92], look_at: [100, 60], lens: wide, height: low}
+    positions: {wren: [98, 80], rook: [98.6, 80]}
+    shot: low wide shot past her toward the south
+    action: the camp very quiet, the river running in the dark, the stars enormous; over the black rim of the hills in the south a faint smudge of red, a town or a burning farm or the dawn
+    props: [brenna_sword_ribboned]
+    lighting: starlight, a faint red smudge on the southern horizon
+    text:
+      - {type: narration, text: "I had left everything I had ever been given on a table in a great hall. I'd never been so light."}
+  - id: p85
+    frame: inset
+    location: pellam_camp
+    characters: [wren]
+    pose: {wren: 'only her hands in frame turning a soft black ribbon on a sword hilt between finger and thumb'}
+    shot: extreme close-up
+    action: she turns the ribbon between finger and thumb; it is soft
+    props: [brenna_sword_ribboned]
+    lighting: starlight
+    text:
+      - {type: narration, text: "They've seen the eyes. They'll come."}
+  - id: p86
+    frame: full
+    location: pellam_camp
+    characters: [rook]
+    pose: {rook: 'lying on her back, eyes open to the stars, one small hand on the older girl''s knee'}
+    camera: {at: [98, 78], look_at: [98.6, 80], lens: normal, height: high}
+    positions: {rook: [98.6, 80]}
+    shot: high close shot looking down
+    action: in her sleep the child turns over and puts her small cold hand on her knee and holds on; her eyes are open, her face turned to the stars, small and serious, quite awake
+    lighting: starlight
+    text:
+      - {type: speech, speaker: rook, text: "Where's home? I don't know where we're going. I only wondered.", at: [0.709, 0.651], to: [0.506, 0.408]}
+  - id: p87
+    frame: full
+    gap: pause
+    location: pellam_camp
+    characters: [wren]
+    pose: {wren: 'looking down at the child, still'}
+    shot: close-up
+    action: she hears it come out of her mouth, and knows whose it was
+    lighting: starlight
+    text:
+      - {type: speech, speaker: wren, text: "Wherever you are.", at: [0.146, 0.051], to: [0.314, 0.228]}
+  - id: p88
+    frame: full
+    location: pellam_camp
+    characters: [rook]
+    pose: {rook: 'looking up at the stars, considering'}
+    shot: close-up
+    action: she considers it
+    lighting: starlight
+    text:
+      - {type: speech, speaker: rook, text: "That isn't a place. It's not on a map.", at: [0.193, 0.07], to: [0.293, 0.197]}
+      - {type: speech, speaker: offpanel, text: "It's the only kind I've found.", at: [0.292, 0.703]}
+  - id: p89
+    frame: full
+    location: pellam_camp
+    characters: [rook]
+    pose: {rook: 'eyes closing, almost asleep, hand still on the knee'}
+    shot: close-up
+    action: her breathing slows; after a long time, very clearly, almost asleep
+    lighting: starlight
+    text:
+      - {type: speech, speaker: rook, text: "All right."}
+  - id: p90
+    frame: bleed
+    location: pellam_camp
+    characters: [wren, rook]
+    facing: {wren: back}
+    pose: {wren: 'sitting on the grass seen from behind, beside the sleeping child, looking out over the river', rook: 'asleep under the cloak'}
+    camera: {at: [94, 84], look_at: [114, 80], lens: wide, height: low}
+    positions: {wren: [98, 80], rook: [98.6, 80]}
+    shot: low wide shot from behind toward the river and the eastern hills
+    action: she sits with it until it gets light; the sky goes grey over the river, and in the east, behind the hills, the sun begins slowly to rise
+    lighting: dawn, the first gold over the eastern hills
+    text:
+      - {type: narration, text: "In the east, behind the hills, the sun was beginning, slowly, to rise."}

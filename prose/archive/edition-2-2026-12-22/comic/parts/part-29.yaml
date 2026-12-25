@@ -1,0 +1,845 @@
+# Part 29: The First Breath (prose/chapters/ch-29.md). Spring, year 3: the thaw, then the first Dawnday after it.
+# The barracks at Wendle: "I need a day." "The Kindling." "Take two." The ledger line (11/p68 faded); Rook is six.
+# Late winter at the Fenn hen-house: Marta told the curate she had no child of six ("I'm not daft"; "Not while she's
+# under my roof"). The Kindling morning: the bell (Wren's own Kindling, 03/p65 faded), Rook on the gate behind the four
+# carvings with Maribel's green ribbons, the children going down the lane in their best; "Why can't I go?" "Because the
+# stone's wrong about some people." "Was it wrong about you?" "Yes." "It hardly flickered" (03/p73 faded). "That's
+# stupid." The hill: the breathing, twenty-three breaths, the world pours into her, the grass bends toward her; "It's
+# warm"; she laughs. "Not like you." The house with a door that locks from the inside; "You can come in." Down at noon,
+# the children coming home; her hand, not the sleeve. At the gate she doesn't ask. "Twenty days." Terms.
+# Looks: Ash bareheaded with a mended jerkin (the burned left sleeve patched below the elbow with darker leather,
+# derived) and the black sword; Gage with a new steel cap and the burn healed to a scar down the left side of his face
+# (derived). Rook at six: taller, longer plaits with Maribel's green ribbons, the brown wool dress and boots. Marta
+# unchanged. The Fenn farm in late winter (p10), then in spring (p21).
+# Memory panels made locally with memory_panel.py (not sent to Instinct): p08 from 11-p68, p24 from 03-p65,
+# p36 from 03-p73.
+# New: wendle_barracks, fenn_hill (sheets); prop gage_harness. Extras: the Kindling children (no sheets).
+# DRAFT 2026-12-10 for Bennet's review.
+part: 29
+part_title: The First Breath
+cover: p62
+panels:
+  # ── The barracks ────────────────────────────────────────────────────────────
+  - id: p01
+    frame: wide
+    scene_break: true
+    location: wendle_barracks
+    characters: [iron_company]
+    pose: {iron_company: 'sellswords loading wagons and saddling horses in a cobbled yard'}
+    shot: wide shot of the barracks yard
+    action: in the cobbled yard of an old stone barracks the company packs for the march east, loading wagons in the thin spring sun
+    lighting: thin pale spring sunlight, puddles on the cobbles
+    text:
+      - {type: narration, text: "Wendle. The thaw. The war was starting again."}
+  - id: p02
+    frame: inset
+    location: wendle_barracks
+    characters: [bram_hessel, dagny]
+    pose: {bram_hessel: 'lashing a crossbow to a pack saddle', dagny: 'hefting a sack onto a wagon'}
+    shot: medium shot
+    action: sellswords load the wagons, a crossbowman lashing his bow to a pack saddle, the axewoman heaving a sack up onto a wagon bed
+    lighting: thin spring sun
+  - id: p03
+    frame: full
+    location: wendle_barracks
+    characters: [gage, wren]
+    pose: {gage: sitting on an upturned crate mending a harness strap with a needle, wren: 'standing in front of him, bareheaded'}
+    shot: medium two-shot
+    action: the captain sits on a crate mending harness; the lad stands in front of him
+    props: [gage_harness, brenna_sword_black]
+    lighting: thin spring sun
+    text:
+      - {type: speech, speaker: wren, text: "I need a day. The first Dawnday after the thaw.", to: [0.527, 0.116], at: [0.28, 0.085]}
+  - id: p04
+    frame: inset
+    location: wendle_barracks
+    characters: [gage]
+    pose: {gage: looking up from the harness}
+    shot: close-up
+    action: the captain looks up, the scar of the burn pink down the side of his face
+    lighting: thin spring sun
+    text:
+      - {type: speech, speaker: gage, text: "The Kindling.", at: [1.05, 0.17], to: [0.546, 0.266]}
+  - id: p05
+    frame: inset
+    location: wendle_barracks
+    characters: [wren]
+    pose: {wren: 'standing, saying nothing'}
+    shot: close-up
+    action: the lad says nothing
+    lighting: thin spring sun
+  - id: p06
+    frame: full
+    location: wendle_barracks
+    characters: [gage]
+    pose: {gage: 'pulling a stitch tight with his teeth'}
+    shot: medium close-up
+    action: the captain looks at the harness, pulls a stitch tight with his teeth and spits out the end; he doesn't ask
+    props: [gage_harness]
+    lighting: thin spring sun
+  - id: p07
+    frame: inset
+    location: wendle_barracks
+    characters: [gage]
+    pose: {gage: bent over the harness again}
+    shot: close-up
+    action: the captain goes back to his mending
+    props: [gage_harness]
+    lighting: thin spring sun
+    text:
+      - {type: speech, speaker: gage, text: "Take two.", to: [0.468, 0.334], at: [0.246, 0.508]}
+  - id: p08
+    frame: inset
+    gap: pause
+    location: tithe_barn
+    style_ref: false
+    shot: extreme close-up of a line in a ledger, as a faded memory
+    action: a sooty fingertip under one line of tiny neat handwriting on a ruled page; the image washed out like a memory
+    lighting: faded, desaturated memory tones with a soft white vignette
+    text:
+      - {type: narration, text: "Girl. About 3. Pale. Lantern Hill."}
+  - id: p09
+    frame: full
+    location: ashgrove_chapel
+    characters: []
+    style_ref: panels/22-p07.png
+    shot: close shot of a crystal egg on a cushion
+    action: a clear crystal egg lies on a crimson velvet cushion on a stand, waiting
+    props: [resonance_stone, stone_stand]
+    lighting: cool chapel light
+    text:
+      - {type: narration, text: "Every child goes to the stone at six. Pale eyes grade Ninth."}
+  - id: p10
+    frame: full
+    location: fenn_farm
+    characters: [rook]
+    pose: {rook: 'sitting on the top bar of the gate, facing us, both legs hanging down on our side in front of the bars, elbows on her knees, chin on her fists'}
+    shot: medium shot of the girl on the gate, from the lane
+    action: a small pale-eyed girl sits up on the top bar of the farm gate, her legs hanging free in front of it on the lane side with nothing across them; beside her on the bar four little wooden carvings stand in a row, two on each side of her
+    props: [fenn_gate, applewood_fox, applewood_hare, captain, applewood_knight]
+    lighting: grey late-winter light
+    text:
+      - {type: narration, text: "Rook was six."}
+  # ── The hen-house ───────────────────────────────────────────────────────────
+  - id: p11
+    frame: wide
+    scene_break: true
+    location: fenn_farm
+    characters: [marta_fenn, wren, rook]
+    pose: {marta_fenn: 'standing by the hen-house throwing grain', wren: 'standing beside her', rook: 'crouched by the hen-house showing her toy horse to the chicks'}
+    shot: wide shot of the farmyard
+    action: at the end of the winter, old snow still in the hedge bottoms, the widow and the lad stand by the hen-house while the little girl crouches with the chicks
+    lighting: grey late-winter day
+  - id: p12
+    frame: full
+    location: fenn_farm
+    characters: [rook]
+    pose: {rook: 'crouched down, holding the little wooden horse out to a cluster of yellow chicks, very serious'}
+    shot: low medium shot
+    action: the little girl gravely holds the wooden horse with its red saddle out to show it to a handful of yellow chicks
+    props: [captain]
+    lighting: grey late-winter day
+  - id: p13
+    frame: full
+    location: fenn_farm
+    characters: [marta_fenn, wren]
+    pose: {marta_fenn: 'throwing a handful of grain to the hens, not looking at the lad', wren: looking at her}
+    shot: medium two-shot
+    action: the widow throws grain to the hens without looking round
+    lighting: grey late-winter day
+    text:
+      - {type: speech, speaker: marta_fenn, text: "The curate came round with the register. Asking after children of six.", at: [0.491, 0.737], to: [0.699, 0.253]}
+      - {type: speech, speaker: marta_fenn, text: "I told him I hadn't any.", wrap: 0.316, to: [0.597, 0.598]}
+  - id: p14
+    frame: inset
+    location: fenn_farm
+    characters: [wren]
+    pose: {wren: 'turning to stare at her'}
+    shot: close-up
+    action: the lad turns and looks at her
+    lighting: grey late-winter day
+  - id: p15
+    frame: full
+    location: fenn_farm
+    characters: [marta_fenn]
+    pose: {marta_fenn: 'throwing grain, eyes on the hens'}
+    shot: medium close-up
+    action: the widow goes on throwing grain
+    lighting: grey late-winter day
+    text:
+      - {type: speech, speaker: marta_fenn, text: "My niece was staying the winter, I said. She was five, and going home to my sister's in the hills.", to: [0.528, 0.177], at: [0.727, 0.405]}
+      - {type: speech, speaker: marta_fenn, text: "He wrote it down. He didn't see her.", to: [0.424, 0.275]}
+  - id: p16
+    frame: inset
+    location: fenn_farm
+    characters: [wren]
+    pose: {wren: 'speaking quietly'}
+    shot: close-up
+    action: the lad says her name
+    lighting: grey late-winter day
+    text:
+      - {type: speech, speaker: wren, text: "Marta."}
+  - id: p17
+    frame: full
+    location: fenn_farm
+    characters: [marta_fenn]
+    pose: {marta_fenn: 'turning to face the lad, chin up, grain in her fist'}
+    shot: medium close-up
+    action: the broad widow turns and faces him, chin up
+    lighting: grey late-winter day
+    text:
+      - {type: speech, speaker: marta_fenn, text: "I'm not daft. I know what they say on the ridges about pale-eyed children and the Church.", at: [0.729, 0.416], to: [0.549, 0.242]}
+      - {type: speech, speaker: marta_fenn, text: "I know why a soldier pays me every quarter to keep one."}
+  - id: p18
+    frame: full
+    location: fenn_farm
+    characters: [marta_fenn, rook]
+    pose: {marta_fenn: throwing the last of the grain, rook: small in the background with the chicks}
+    shot: medium shot
+    action: the widow throws the last of the grain; behind her the little girl plays with the chicks
+    lighting: grey late-winter day
+    text:
+      - {type: speech, speaker: marta_fenn, text: "She's not going down that lane to any stone. Not while she's under my roof.", to: [0.511, 0.164], at: [0.294, 0.092]}
+  - id: p19
+    frame: inset
+    location: fenn_farm
+    characters: [wren]
+    pose: {wren: 'looking at the widow, unable to speak'}
+    shot: close-up
+    action: the lad looks at her and can't say anything
+    lighting: grey late-winter day
+    text:
+      - {type: narration, text: "I didn't say anything at all. She didn't need me to.", at: [0.399, 0.901]}
+  - id: p20
+    frame: inset
+    location: fenn_farm
+    characters: [rook]
+    pose: {rook: 'looking up from the chicks, her pale eyes on the viewer'}
+    shot: close-up of the girl's pale eyes
+    action: the little girl looks up, her pale eyes the colour of new ice
+    lighting: grey late-winter day
+    text:
+      - {type: narration, text: "A hole in the Church's books. Still better than the stone."}
+  # ── The Kindling morning ────────────────────────────────────────────────────
+  - id: p21
+    frame: wide
+    scene_break: true
+    location: snow_road
+    characters: [wren, rusk_horse]
+    pose: {wren: 'riding alone in the dark', rusk_horse: 'walking'}
+    shot: wide shot of a rider on a dark road
+    action: the lad rides alone on the dark road from the barracks before dawn, the snow gone, the fields black and wet
+    lighting: the dark before dawn, a grey line in the east
+  - id: p22
+    frame: full
+    location: wendle_barracks
+    characters: [wren]
+    pose: {wren: 'lying awake on a straw pallet in a dark barrack room, eyes open'}
+    shot: close shot from above
+    action: on a night watch in the winter barracks the lad lies awake on a straw pallet, eyes open in the dark
+    lighting: night, a faint grey window
+    text:
+      - {type: narration, text: "I'd known for a month she'd ask."}
+  - id: p23
+    frame: bleed
+    location: fenn_farm
+    characters: [wren]
+    facing: {wren: back}
+    pose: {wren: 'walking up the lane, small'}
+    shot: high wide shot of the lane
+    action: at dawn the lad walks up a wet green lane past the crooked thorn tree coming into leaf, the hedges full of birds; far down in the valley a little chapel bell is ringing
+    lighting: clear spring dawn
+    text:
+      - {type: sfx, text: "dong... dong...", at: [0.253, 0.106]}
+  - id: p24
+    frame: inset
+    location: ashgrove_chapel
+    style_ref: false
+    shot: wide shot down a chapel aisle, as a faded memory
+    action: a small girl walks up a grey chapel aisle toward an acolyte in white, watched from the pews; the image washed out like a memory
+    lighting: faded, desaturated memory tones with a soft white vignette
+    text:
+      - {type: narration, text: "Eleven years ago. Our own chapel."}
+  - id: p25
+    frame: tall
+    location: fenn_farm
+    characters: [rook]
+    pose: {rook: 'sitting on the top bar of the gate behind the four carvings, watching down the lane, not waving'}
+    shot: low shot up the lane at the gate
+    action: the little girl sits on the top bar of the gate behind the fox, the hare, the horse with the red saddle and the little knight, all in a row facing down the lane; she is taller, her plaits longer
+    props: [fenn_gate, applewood_fox, applewood_hare, captain, applewood_knight]
+    lighting: clear spring morning
+  - id: p26
+    frame: inset
+    location: fenn_farm
+    characters: [rook]
+    pose: {rook: 'only the end of one plait in frame, over her shoulder'}
+    shot: extreme close-up of a plait end
+    action: the end of a black plait tied with a new green ribbon
+    lighting: spring morning
+    text:
+      - {type: narration, text: "Maribel. Rook let nobody else do the plaits.", at: [0.32, 0.892]}
+  - id: p27
+    frame: wide
+    location: fenn_lane
+    characters: []
+    extras: children of six in their best clothes going down the lane with their mothers - a boy in a coat too big for him with his hair wetted flat, two little girls in white holding hands, a farmer carrying a small boy on his shoulders in a cap with a feather
+    style_ref: panels/22-p07.png
+    shot: wide shot along the lane
+    action: the children go along the country lane in ones and twos in their best clothes toward the bell, passing a shut farm gate in the wall at the roadside without turning in, scrubbed and quiet and frightened, their mothers talking
+    lighting: spring morning
+  - id: p28
+    frame: full
+    location: fenn_farm
+    characters: [rook]
+    extras: two little girls in white dresses holding hands, looking up as they pass
+    pose: {rook: 'on the gate, looking back down at them, expressionless'}
+    shot: medium shot
+    action: the miller's two little girls in white look up at the pale girl on the gate as they pass; she looks back; nobody says anything
+    props: [fenn_gate]
+    lighting: spring morning
+  - id: p29
+    frame: full
+    location: fenn_farm
+    characters: [rook, wren]
+    pose: {rook: 'on the gate, watching the children out of sight', wren: 'standing at the gate'}
+    shot: medium two-shot
+    action: the lad stops at the gate; the girl watches the children all the way down to the thorn tree and round the bend
+    props: [fenn_gate, applewood_fox, applewood_hare, captain, applewood_knight]
+    lighting: spring morning
+  - id: p30
+    frame: inset
+    location: fenn_farm
+    characters: [rook]
+    pose: {rook: turning her pale eyes to the lad}
+    shot: close-up
+    action: the girl turns and looks at the lad
+    lighting: spring morning
+    text:
+      - {type: speech, speaker: rook, text: "Why can't I go?", wrap: 0.21, at: [0.242, 0.784], to: [0.457, 0.588]}
+  - id: p31
+    frame: inset
+    location: fenn_farm
+    characters: [wren]
+    pose: {wren: 'looking at the girl, searching for an answer'}
+    shot: close-up
+    action: the lad has no answer ready
+    lighting: spring morning
+    text:
+      - {type: narration, text: "I couldn't tell her the truth. I couldn't lie to her."}
+  - id: p32
+    frame: full
+    location: fenn_farm
+    characters: [wren, rook]
+    pose: {wren: 'leaning on the gate, speaking slowly', rook: 'on the gate, listening'}
+    shot: medium two-shot across the gate
+    action: the lad leans on the gate and tells her
+    props: [fenn_gate]
+    lighting: spring morning
+    text:
+      - {type: speech, speaker: wren, text: "Because the stone's wrong about some people.", to: [0.557, 0.157], at: [0.366, 0.077]}
+      - {type: speech, speaker: wren, text: "It's wrong about you. It'd give you a number, and then everybody would believe the number instead of you.", at: [0.573, 0.71], to: [0.624, 0.432]}
+  - id: p33
+    frame: full
+    location: fenn_farm
+    characters: [rook]
+    pose: {rook: 'sitting on the gate, hands on the bar either side of her, thinking hard'}
+    shot: medium close-up
+    action: the girl thinks about it for a long time, her hands on the bar either side of her
+    props: [fenn_gate]
+    lighting: spring morning
+    text:
+      - {type: speech, speaker: rook, text: "Was it wrong about you?", to: [0.471, 0.327], at: [0.202, 0.435]}
+  - id: p34
+    frame: inset
+    location: fenn_farm
+    characters: [wren]
+    pose: {wren: looking up at her}
+    shot: close-up
+    action: the lad looks up at her
+    lighting: spring morning
+    text:
+      - {type: narration, text: "Nobody had ever asked me that. Not in two lives.", at: [0.38, 0.932]}
+      - {type: speech, speaker: wren, text: "Yes."}
+  - id: p35
+    frame: full
+    location: fenn_farm
+    characters: [rook, wren]
+    pose: {rook: leaning down from the gate, wren: leaning on it}
+    shot: medium two-shot
+    action: the girl leans down from the gate
+    lighting: spring morning
+    text:
+      - {type: speech, speaker: rook, text: "What did it say?", wrap: 0.24, at: [0.816, 0.204], to: [0.71, 0.312]}
+      - {type: speech, speaker: wren, text: "Nothing. It hardly flickered.", at: [0.26, 0.469], to: [0.365, 0.331]}
+  - id: p36
+    frame: inset
+    location: ashgrove_chapel
+    style_ref: false
+    shot: close-up of a crystal egg with one faint flicker, as a faded memory
+    action: inside a crystal egg in a child's hands one thin grey light flickers faintly; the image washed out like a memory
+    lighting: faded, desaturated memory tones with a soft white vignette
+  - id: p37
+    frame: full
+    location: fenn_farm
+    characters: [rook]
+    pose: {rook: looking at the lad's sword and hands with great contempt for the stone}
+    shot: medium close-up
+    action: the girl looks at the lad's black sword and his hands on the gate, and sniffs
+    lighting: spring morning
+    text:
+      - {type: speech, speaker: rook, text: "That's stupid."}
+      - {type: speech, speaker: offpanel, text: "Yes.", at: [0.725, 0.272]}
+      - {type: speech, speaker: rook, text: "You're the best fighter there is.", at: [0.311, 0.612], to: [0.369, 0.397]}
+  - id: p38
+    frame: full
+    location: fenn_farm
+    characters: [rook, wren]
+    pose: {rook: 'looking down the lane again, her face very still', wren: 'straightening up from the gate'}
+    shot: medium two-shot
+    action: the girl looks down the lane again, her face shut, the bell still ringing; the lad straightens up
+    props: [fenn_gate]
+    lighting: spring morning
+    text:
+      - {type: speech, speaker: wren, text: "Come on. Get down. I want to show you something."}
+  # ── The hill ────────────────────────────────────────────────────────────────
+  - id: p39
+    frame: wide
+    scene_break: true
+    location: fenn_hill
+    characters: [rook, wren]
+    pose: {rook: 'climbing a steep sheep path ahead, not looking back', wren: 'climbing behind her'}
+    shot: wide shot of a steep green hillside
+    action: the girl goes up the steep wet hill on the sheep paths in front without once looking back to see if the lad is coming
+    lighting: spring morning
+  - id: p40
+    frame: bleed
+    location: fenn_hill
+    characters: [rook, wren]
+    pose: {rook: 'standing on the crest, small', wren: 'arriving at the rock'}
+    shot: wide shot from the crest over the valley
+    action: at the top a long ridge of grass with a grey rock outcrop, and the whole valley below, the river, the road, the roofs of the village at the ford, the little chapel and its bell tower with people going in; far off in the east, dark ridges
+    lighting: bright spring morning
+  - id: p41
+    frame: inset
+    location: fenn_hill
+    characters: []
+    style_ref: panels/22-p07.png
+    shot: telephoto toward the eastern horizon
+    action: far off to the east, past the river and the road and everything, a line of ridges lies dark on the horizon
+    lighting: spring morning, the ridges dark under a bright sky
+  - id: p42
+    frame: full
+    location: fenn_hill
+    characters: [wren, rook]
+    pose: {wren: 'sitting on the grass with her back against the rock', rook: 'standing in front of her with her hands on her hips'}
+    shot: medium two-shot
+    action: the lad sits down with his back to the rock; the girl stands in front of him with her hands on her hips as if he's brought her all this way to look at grass
+    lighting: spring morning
+    text:
+      - {type: speech, speaker: wren, text: "Sit down. In front of me. Cross your legs. Like this."}
+  - id: p43
+    frame: inset
+    location: fenn_hill
+    characters: [wren]
+    pose: {wren: 'sitting cross-legged against the rock, serious'}
+    shot: close-up
+    action: the lad, very serious
+    lighting: spring morning
+    text:
+      - {type: speech, speaker: wren, text: "There's a way of breathing."}
+  - id: p44
+    frame: full
+    location: fenn_hill
+    characters: [rook]
+    pose: {rook: 'sitting cross-legged on the grass, chest puffed out with a huge breath, eyes round'}
+    shot: medium shot
+    action: the girl sits cross-legged and breathes in with all her might, her chest out, her eyes round
+    lighting: spring morning
+    text:
+      - {type: speech, speaker: offpanel, text: "Breathe in. All the way. Through your nose. Hold it."}
+  - id: p45
+    frame: full
+    location: fenn_hill
+    characters: [wren, rook]
+    pose: {wren: 'leaning forward, one hand held flat just below the girl''s ribs', rook: 'sitting cross-legged, holding her breath'}
+    shot: medium two-shot from the side
+    action: the lad leans forward and shows her where, his hand flat below her ribs
+    lighting: spring morning
+    text:
+      - {type: speech, speaker: wren, text: "Now push it down. Not out. Down. Here. Like pushing something heavy down a well.", to: [0.489, 0.22]}
+  - id: p46
+    frame: inset
+    location: fenn_hill
+    characters: [rook]
+    pose: {rook: 'face screwed up and red, pushing'}
+    shot: close-up
+    action: the girl screws up her face and pushes, going red
+    lighting: spring morning
+  - id: p47
+    frame: full
+    location: fenn_hill
+    characters: [rook, wren]
+    pose: {rook: 'letting the breath go in a great gust, outraged', wren: calm}
+    shot: medium two-shot
+    action: the girl lets it all out at once in a great gust and gasps, outraged
+    lighting: spring morning
+    text:
+      - {type: speech, speaker: rook, text: "Nothing happened."}
+      - {type: speech, speaker: wren, text: "Again.", to: [0.65, 0.145]}
+  - id: p48
+    frame: full
+    location: fenn_hill
+    characters: [rook]
+    pose: {rook: 'sitting very straight, hands flat on her knees, eyes screwed shut, mouth set in a line'}
+    shot: medium shot
+    action: the girl sits straight with her hands flat on her knees and her eyes screwed shut, breathing out slowly through her mouth like blowing on soup
+    lighting: spring morning
+    text:
+      - {type: narration, text: "Ten times. Twenty."}
+  - id: p49
+    frame: half
+    location: fenn_hill
+    characters: [rook]
+    pose: {rook: 'breathing in, eyes screwed shut, chest out'}
+    shot: close-up
+    action: the girl breathes in again, eyes screwed shut
+    lighting: spring morning
+  - id: p50
+    frame: half
+    location: fenn_hill
+    characters: [rook]
+    pose: {rook: 'letting the breath out slowly through pursed lips'}
+    shot: close-up
+    action: she lets it out slowly through pursed lips, like blowing on soup
+    lighting: spring morning
+  - id: p51
+    frame: half
+    location: fenn_hill
+    characters: []
+    style_ref: panels/22-p07.png
+    shot: telephoto down at the village chapel
+    action: far below, the little chapel by the ford; the bell has stopped; the last of the people have gone in
+    lighting: spring morning
+  - id: p52
+    frame: half
+    location: fenn_hill
+    characters: [rook]
+    pose: {rook: 'breathing in again, stubborn, eyes shut'}
+    shot: close-up
+    action: the girl breathes in again, stubborn, and doesn't once ask to stop
+    lighting: spring morning
+  - id: p53
+    frame: full
+    gap: pause
+    location: fenn_hill
+    characters: [rook]
+    pose: {rook: 'gone completely still, eyes shut, breath held, hands flat on her knees'}
+    shot: medium shot
+    action: on the twenty-third breath the girl goes completely still, eyes shut, breath held, and doesn't let it go
+    lighting: spring morning
+  - id: p54
+    frame: inset
+    location: fenn_hill
+    characters: [wren]
+    pose: {wren: 'only her forearm in frame, the fine hairs on it standing on end'}
+    shot: extreme close-up of a forearm
+    action: the fine hairs on the lad's forearm stand up
+    lighting: spring morning
+    text:
+      - {type: narration, text: "I felt it before she did."}
+  - id: p55
+    frame: bleed
+    splash: true
+    location: fenn_hill
+    characters: [rook]
+    pose: {rook: 'sitting cross-legged in the middle, eyes shut, hands on her knees, perfectly still'}
+    shot: high shot looking down at the girl in the grass
+    fx: [{power: human, from: the grass, the rock and the morning air all round, to: her body, flow: gather, shape: "faint streams of pale cool light and air rushing in from every side into the small still girl like water into a drain"}]
+    react: [the grass all round her bending toward her in a ring, her plaits and the hem of her dress pulled toward her, the air shimmering]
+    action: the world pours into the small girl from everywhere at once, out of the grass and the rock and the morning air; the grass all round her bends toward her the way grass bends round the mouth of a drain
+    lighting: bright spring morning, a faint pale shimmer streaming in toward her
+  - id: p56
+    frame: inset
+    location: fenn_hill
+    characters: []
+    style_ref: panels/22-p07.png
+    shot: extreme close-up of grass blades
+    action: blades of grass and a few daisies all leaning the same way, toward something just out of frame
+    lighting: bright spring morning
+  - id: p57
+    frame: full
+    location: fenn_hill
+    characters: [wren]
+    pose: {wren: 'sitting against the rock, staring, stunned'}
+    shot: medium close-up
+    action: the lad stares at her, stunned
+    lighting: spring morning
+    text:
+      - {type: narration, text: "Faster than anyone's. Faster than mine had ever been."}
+  - id: p58
+    frame: full
+    location: fenn_hill
+    characters: [rook]
+    pose: {rook: 'eyes open, astonished, a hand pressed flat to her own stomach'}
+    shot: medium close-up
+    action: the girl opens her eyes, astonished, and puts her hand flat on her stomach
+    lighting: spring morning
+    text:
+      - {type: speech, speaker: rook, text: "It's warm. Here. It's moving. It's going round."}
+  - id: p59
+    frame: full
+    location: fenn_hill
+    characters: [rook, wren]
+    pose: {rook: looking up at the lad, wren: against the rock}
+    shot: medium two-shot
+    action: the girl looks up at him
+    lighting: spring morning
+    text:
+      - {type: speech, speaker: rook, text: "Is it supposed to do that?", to: [0.562, 0.293]}
+      - {type: speech, speaker: wren, text: "Yes.", at: [0.176, 0.242], to: [0.306, 0.157]}
+  - id: p60
+    frame: inset
+    location: fenn_hill
+    characters: [rook]
+    pose: {rook: 'looking down at her hand on her stomach'}
+    shot: close-up
+    action: the girl looks down at her hand on her stomach
+    lighting: spring morning
+    gap: pause
+  - id: p61
+    frame: tall
+    splash: true
+    location: fenn_hill
+    characters: [rook]
+    pose: {rook: 'sitting cross-legged, head thrown back, laughing out loud'}
+    shot: low shot of the girl against the sky
+    action: the girl sits on the top of the hill with the morning on her and laughs out loud, head back, at nothing, at the warm thing going round inside her
+    lighting: bright spring morning light on her face
+  - id: p62
+    frame: wide
+    location: fenn_hill
+    characters: [rook, wren]
+    pose: {rook: 'small on the crest, laughing', wren: 'sitting against the rock watching her'}
+    shot: wide shot from behind the rock over the valley
+    action: on the top of the hill the girl laughs and the lad watches her against the rock, the green valley below
+    lighting: bright spring morning
+    text:
+      - {type: narration, text: "I'd never heard her laugh. Not in this life."}
+  - id: p63
+    frame: full
+    location: fenn_hill
+    characters: [rook]
+    pose: {rook: 'breathing in again by herself, eyes shut'}
+    shot: medium shot
+    fx: [{power: human, from: the grass all round, to: her body, flow: gather, shape: "a faint pale rush toward her"}]
+    react: [the grass bending toward her again]
+    action: she does it again by herself without being told, and the grass bends toward her again
+    lighting: spring morning
+  - id: p64
+    frame: inset
+    location: fenn_hill
+    characters: [wren]
+    pose: {wren: 'sitting against the rock, watching, very still, her eyes wet'}
+    shot: close-up
+    action: the lad watches her with his back against the rock
+    lighting: bright spring morning
+    text:
+      - {type: narration, text: "I'd forgotten it could sound like this."}
+  - id: p65
+    frame: full
+    location: fenn_hill
+    characters: [rook, wren]
+    pose: {rook: turning to the lad, wren: against the rock}
+    shot: medium two-shot
+    action: the girl turns to ask
+    lighting: spring morning
+    text:
+      - {type: speech, speaker: rook, text: "Does everybody have it?", at: [0.504, 0.039], to: [0.278, 0.159]}
+      - {type: speech, speaker: wren, text: "Everybody has some.", at: [0.689, 0.406], to: [0.675, 0.296], wrap: 0.323}
+      - {type: speech, speaker: rook, text: "Do the children in the chapel have it?", to: [0.293, 0.377], wrap: 0.266, at: [0.351, 0.521]}
+  - id: p66
+    frame: full
+    location: fenn_hill
+    characters: [wren]
+    pose: {wren: looking at her steadily}
+    shot: medium close-up
+    action: the lad looks at her
+    lighting: spring morning
+    text:
+      - {type: speech, speaker: wren, text: "Some of them. A little. They'll find out today. Not like you.", wrap: 0.302}
+  - id: p67
+    frame: full
+    location: fenn_hill
+    characters: [rook]
+    facing: {rook: back}
+    pose: {rook: 'looking down at the valley and the chapel'}
+    shot: medium shot from behind her
+    action: the girl looks down at the valley, at the chapel and its little tower
+    lighting: spring morning
+  - id: p68
+    frame: inset
+    location: fenn_hill
+    characters: [rook]
+    pose: {rook: 'her face doing something without a name, looking at the chapel'}
+    shot: close-up
+    action: the girl's face does something there's no word for
+    lighting: spring morning
+  - id: p69
+    frame: full
+    location: fenn_hill
+    characters: [rook]
+    pose: {rook: 'sitting cross-legged, chin up, decided'}
+    shot: medium close-up
+    action: the girl announces it with her chin up
+    lighting: spring morning
+    text:
+      - {type: speech, speaker: rook, text: "When I'm big I'm going to have a house. With a room in it. With a door that locks from the inside.", at: [0.709, 0.629], to: [0.436, 0.282]}
+  - id: p70
+    frame: inset
+    location: fenn_hill
+    characters: [wren]
+    pose: {wren: 'not trusting herself to speak'}
+    shot: close-up
+    action: the lad doesn't trust himself to speak
+    lighting: spring morning
+  - id: p71
+    frame: full
+    location: fenn_hill
+    characters: [rook, wren]
+    pose: {rook: looking straight at the lad, wren: against the rock}
+    shot: medium two-shot
+    action: the girl looks straight at him
+    lighting: spring morning
+    text:
+      - {type: speech, speaker: rook, text: "So nobody can come in, unless I say. You can come in.", to: [0.689, 0.163]}
+      - {type: speech, speaker: wren, text: "Thank you.", to: [0.698, 0.324]}
+  - id: p72
+    frame: full
+    location: fenn_hill
+    characters: [rook]
+    pose: {rook: 'eyes shut, breathing in again, hands on her knees'}
+    shot: medium shot
+    fx: [{power: human, from: the grass all round, to: her body, flow: gather, shape: "a faint pale rush toward her"}]
+    react: [the grass bending toward her in the light]
+    action: she nods as if that's settled, shuts her eyes and breathes in again, and the grass round her bends toward her in the morning light
+    lighting: spring morning
+  # ── Down ────────────────────────────────────────────────────────────────────
+  - id: p73
+    frame: wide
+    scene_break: true
+    location: fenn_lane
+    characters: []
+    extras: the children coming home up the lane at noon with their mothers - a boy running ahead, two little girls in white still holding hands, one mother crying and one laughing, a small boy in a feathered cap asleep on his father's shoulders
+    style_ref: panels/22-p07.png
+    shot: high wide shot from the hillside, looking across and down at the lane
+    action: at noon the children come home along the country lane from the chapel in ones and twos, the village and chapel small behind them; one mother is crying, one is laughing; the boy with the feather in his cap is asleep on his father's shoulders
+    lighting: spring noon
+  - id: p74
+    frame: full
+    location: fenn_hill
+    characters: [rook]
+    pose: {rook: 'standing on the sheep path watching the lane below, saying nothing'}
+    shot: medium shot
+    action: the girl watches them from the hill and says nothing about them
+    lighting: spring noon
+  - id: p75
+    frame: full
+    location: fenn_hill
+    characters: [rook, wren]
+    pose: {rook: 'putting her hand out sideways without looking', wren: 'taking it'}
+    shot: medium two-shot from behind
+    action: on the steep part where the path goes over a bank, the girl puts out her hand without looking and the lad takes it
+    lighting: spring noon
+  - id: p76
+    frame: inset
+    location: fenn_hill
+    characters: [rook, wren]
+    pose: {rook: 'only her small right hand in frame, coming from the left, held in the lad''s hand', wren: 'only her left hand in frame, coming down from the right, slim and young, closed round the child''s hand'}
+    shot: extreme close-up of two joined hands, seen from behind them
+    action: a child's small right hand held in a slim young left hand, the fingers closed simply round it, one thumb over the back of the small hand; not a sleeve, a hand
+    lighting: spring noon
+    text:
+      - {type: narration, text: "Not my sleeve. My hand."}
+  - id: p77
+    frame: wide
+    location: fenn_farm
+    characters: [rook, wren, marta_fenn]
+    pose: {rook: 'walking hand in hand with the lad', wren: 'walking', marta_fenn: 'standing in the farmhouse door with her arms folded'}
+    shot: wide shot
+    action: hand in hand across the bottom field and round the back of the barn past the brambles into the yard, where the widow stands in the door with her arms folded, looking at them
+    lighting: spring noon
+  - id: p78
+    frame: full
+    location: fenn_hill
+    characters: [rook, wren]
+    pose: {rook: 'walking down the sheep path holding the lad''s hand, looking straight ahead', wren: 'walking beside her'}
+    shot: medium shot from below
+    action: the two of them come down the steep hillside hand in hand, the girl looking straight ahead
+    lighting: spring noon
+  - id: p79
+    frame: full
+    location: fenn_farm
+    characters: [rook]
+    pose: {rook: 'climbing up onto the gate bar behind the carvings'}
+    shot: medium shot
+    action: at the gate she lets go and climbs up onto the bar behind the fox and the hare and the horse and the knight
+    props: [fenn_gate, applewood_fox, applewood_hare, captain, applewood_knight]
+    lighting: spring noon
+  - id: p80
+    frame: full
+    gap: pause
+    location: fenn_farm
+    characters: [rook]
+    pose: {rook: 'sitting very still on the gate, looking at the lad, not asking'}
+    shot: medium close-up
+    action: the girl sits very still on the gate and looks at him with her pale eyes, and doesn't ask
+    props: [fenn_gate]
+    lighting: spring noon
+  - id: p81
+    frame: inset
+    location: fenn_farm
+    characters: [wren]
+    pose: {wren: 'answering the question she didn''t ask'}
+    shot: close-up
+    action: the lad answers anyway
+    lighting: spring noon
+    text:
+      - {type: speech, speaker: wren, text: "Twenty days."}
+  - id: p82
+    frame: inset
+    location: fenn_farm
+    characters: [rook]
+    pose: {rook: 'looking at her fingers, then nodding once'}
+    shot: close-up
+    action: the girl looks at her fingers, then at him, and nods once, terms
+    lighting: spring noon
+  - id: p83
+    frame: wide
+    location: fenn_farm
+    characters: [wren, rook]
+    pose: {wren: 'at the bottom of the lane by the thorn tree, looking back', rook: 'small on the gate at the top, one hand resting on the little knight''s head'}
+    shot: wide shot up the lane from the thorn tree
+    action: at the bottom of the lane the lad looks back; at the top the girl sits on the gate behind the four of them, her hand resting on the little knight's head
+    props: [fenn_gate, applewood_knight]
+    lighting: spring afternoon
+  - id: p84
+    frame: full
+    location: fenn_farm
+    characters: [rook]
+    pose: {rook: 'on the gate, holding the lad''s eyes, not waving'}
+    shot: telephoto of the girl on the gate
+    action: she doesn't wave; she holds his eyes the whole way down
+    props: [fenn_gate, applewood_knight]
+    lighting: spring afternoon
+    text:
+      - {type: narration, text: "She didn't wave. That was better."}
+  - id: p85
+    frame: inset
+    location: fenn_farm
+    characters: [rook]
+    pose: {rook: 'only her small hand in frame, resting on the head of the little wooden knight on the gate bar'}
+    shot: extreme close-up
+    action: a small hand rests on the head of the little applewood knight on the gate bar
+    props: [applewood_knight, fenn_gate]
+    lighting: spring afternoon

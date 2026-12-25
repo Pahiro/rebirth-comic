@@ -44,6 +44,15 @@ CAST = {
     "rusk": (["Rusk", "Tobin"], ["the sword master"]),
     "sim-duckett": (["Sim", "Duckett"], []),
     "voss": (["Voss"], []),
+    "merrick": (["Merrick"], ["the sergeant"]),
+    "allard-brothers": (["Allard", "Abel", "Rafe"], ["the brothers"]),
+    "pim": (["Pim"], []),
+    "jory-ludd": (["Jory"], []),
+    "eskil": (["Eskil"], ["Orm's son"]),
+    "ragnhild": (["Ragnhild"], ["the thane", "Salt-Eye"]),
+    "anselm": (["Anselm"], ["the Prior"]),
+    "orm": (["Orm"], ["the steersman"]),
+    "wick": (["Wick"], []),
 }
 
 

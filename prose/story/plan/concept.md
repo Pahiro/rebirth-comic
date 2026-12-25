@@ -14,6 +14,11 @@ The three themes every rule serves: **forced vs chosen** (scars, the shard, the 
 purpose vs many loves** (the dragons, the loops, why she stays human), and **the mask** (her temper,
 her tears, her eyes at the Sun Altar). If a new idea serves none of them, cut it.
 
+**It is a revenge story that love interrupts** (Bennet, 2026-12-22). Wren starts angry: at the betrayal, and at Rook's death. She
+keeps two lists, the people she'll save and the people she'll punish (Halden, Osric, Crane), and says both every night. She has a
+real dark side: she only punishes people caught in the act, but she baits them, her cruelty fits the crime, and she enjoys it.
+Maribel and Rook heal her, and at the end she gives her life so they can live theirs in joy. How it runs by chapter: `plan/rewrite-framework.md`.
+
 **Lore reaches the page only through a character feeling something** (2026-11-08): Hesk's grief,
 Auren's tiredness, Morvaine's pitch, Vharoth's delight. Never through narration that explains. The
 `prose/story/` docs are the bible and can be as detailed as they like; the comic shows a fraction of them.

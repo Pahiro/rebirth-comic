@@ -101,8 +101,8 @@ Vharoth felt it and "opened one eye" (ch 5). The arc 1 outline already gives tha
 the deep Cinderlands. It never came west, so nobody on the human side ever saw it. A creature whose only drive
 is to gather needs somewhere to gather towards. In the old life the packs drifted west with nothing in
 particular drawing them, and went back with the frost. This time their Elder's attention is fixed on the west,
-and the packs have a direction. The one dragon made for herding found a herd. **Wren is the cause and never
-learns it.** Her own guess in ch 23 ("somebody had killed it… somebody who wasn't here this time") is
+and the packs have a direction. The one dragon made for herding found a herd. **Wren is the cause.** *(Changed
+2026-12-22: she does learn it, in new ch 31, when the herd turns to face her; `plan/rewrite-framework.md`.)* Her own guess in ch 23 ("somebody had killed it… somebody who wasn't here this time") is
 wrong, the way her guess about "why here?" is wrong until Hesk corrects it (`power-and-seal.md`). Hesk, or
 Vharoth at the rematch, could confirm it in a line. It's never needed.
 

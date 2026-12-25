@@ -1,0 +1,566 @@
+# Part 1 = prose chapter 1, "A Heart for a Heart". 52 panels, four scenes.
+title: Untitled Rebirth
+part: 1
+auto_place: false    # balloons placed by hand; automatic placement only for lines set to pos: auto
+cover: p34            # panel shown on the site's contents page
+panels:
+  # ── Scene 1: the slope of the Throat ─────────────────────────────────────
+  - id: p01
+    frame: tall
+    location: throat_slope
+    characters: []
+    extras: hundreds of fallen soldiers, broken lances and shields half buried in grey ash across the slope
+    shot: extreme wide establishing shot, high angle
+    action: the vast black caldera rises out of a burnt wasteland under a churning sky of ash clouds; the slope below it is a battlefield of the dead slowly being buried by falling ash; leave empty sky at the top of the frame
+    lighting: dim orange glow from the slag rivers lighting the ash clouds from below
+    text:
+      - {type: narration, text: "Ash had been falling for twelve years.", at: [0.277, 0.055]}
+  - id: p02
+    frame: wide
+    location: throat_slope
+    characters: []
+    extras: a fallen soldier's gauntleted hand and dented helmet half buried in ash
+    shot: close-up at ground level
+    action: grey ash flakes settle softly on a dented steel helmet and a motionless gauntleted hand sticking up out of the ash
+    lighting: dim, cold grey light with a faint orange glow from behind
+    text:
+      - {type: narration, text: "It fell like snow in the north. Soft, endless, quiet. By the end of the war, nobody brushed it away any more.", at: [0.299, 0.229], size: 1.002}
+  - id: p03
+    frame: full
+    location: throat_slope
+    characters: [cassian]
+    facing: {cassian: back}
+    shot: wide shot from behind and below, looking up the slope
+    action: Cassian climbs the steep slope of black glass and ash alone toward the jagged rim, sword in his right hand, his tattered cloak dragging; a glowing slag river runs beside him; leave empty sky at the top of the frame
+    lighting: orange underglow from the slag river, ash-darkened sky
+    text:
+      - {type: narration, text: "I climbed the Throat through a field of it."}
+  - id: p04
+    frame: wide
+    location: throat_slope
+    characters: [dagny, pell]
+    pose: {dagny: 'lying dead on her back in the ash, eyes closed, motionless, her right fist still closed round the haft of her axe', pell: 'lying dead on his side, eyes closed, motionless, curled round his longbow and hugging it to his chest with both arms, knees drawn up, as if asleep'}
+    blocking: the big woman lies in the foreground on the left; the young man lies a few strides further up the slope on the right
+    shot: medium shot, slightly high angle
+    action: the two fallen mercenaries lie a few strides apart on the ash slope, still and peaceful, already lightly dusted with grey ash
+    lighting: dim grey light, faint orange glow from the slope
+    text:
+      - {type: narration, text: "Dagny, where the second firestorm caught her. Pell, curled around his bow like he was sleeping."}
+  - id: p05
+    frame: inset
+    overlap: 0.15
+    location: throat_slope
+    characters: [cassian]
+    shot: close-up of his face, three-quarter view
+    action: Cassian's grim, ash-streaked face, jaw clenched, eyes fixed up the slope
+    lighting: orange underglow on one side of the face, deep shadow on the other
+    text:
+      - {type: narration, text: "Forty-one of us started up the slope at dawn. I didn't count how many were still breathing.", at: [0.498, 0.864]}
+  - id: p06
+    frame: full
+    location: throat_slope
+    characters: [cassian, rook]
+    blocking: Cassian stands in the right foreground, half turned back; Rook limps up out of the smoke in the left background
+    shot: medium-wide two-shot
+    action: a small figure limps out of drifting smoke behind Cassian, leaning on a spear like a crutch; Cassian half turns his head without stopping
+    lighting: smoky grey light, orange glow from below
+    text:
+      - {type: speech, speaker: rook, text: "You're limping.", to: [0.222, 0.174], at: [0.212, 0.094]}
+      - {type: speech, speaker: cassian, text: "You're the one with a broken leg.", to: [0.749, 0.234], at: [0.766, 0.334]}
+  - id: p07
+    frame: full
+    location: throat_slope
+    characters: [rook]
+    shot: medium close-up, slightly low angle
+    action: Rook scowls, leaning her weight on her spear, her bent left leg held off the ground, ash in her hair
+    lighting: grey smoky light, orange rim light from below
+    text:
+      - {type: speech, speaker: rook, text: "It's not *broken*.", pos: top-left, to: [0.316, 0.125]}
+      - {type: speech, speaker: rook, text: "...It's a little bit broken.", pos: mid-right, to: [0.627, 0.407]}
+      - {type: speech, speaker: offpanel, text: "Go back down.", at: [0.203, 0.956]}
+  - id: p08
+    frame: half
+    location: throat_slope
+    characters: [cassian]
+    shot: close-up
+    action: Cassian looks down at her, stern and tired
+    lighting: grey light, orange underglow
+    text:
+      - {type: speech, speaker: cassian, text: "Rook.", to: [0.709, 0.148], at: [0.881, 0.064]}
+  - id: p09
+    frame: half
+    location: throat_slope
+    characters: [rook]
+    shot: close-up
+    action: Rook glares straight up at him, teeth bared
+    lighting: grey light, orange underglow
+    text:
+      - {type: shout, speaker: rook, text: "*No.*", pos: top-left, to: [0.33, 0.245]}
+  - id: p10
+    frame: full
+    location: throat_slope
+    characters: [rook]
+    shot: medium shot from a tall man's standing eye level, looking down at her
+    action: Rook plants the butt of her spear in the black glass and glares up, her strange pale eyes wet but furious
+    lighting: grey light, orange rim light
+    text:
+      - {type: speech, speaker: rook, text: "Everyone's dead, Cassian. Dagny's dead. Pell's dead.", pos: top-left, to: [0.361, 0.188]}
+      - {type: speech, speaker: rook, text: "I'm not sitting at the bottom of a mountain waiting to find out if you're dead too.", pos: mid-right, to: [0.5, 0.42]}
+  - id: p11
+    frame: wide
+    tilt: -3
+    location: throat_slope
+    characters: [cassian, rook]
+    shot: wide shot, low angle up the slope toward the rim
+    action: a wave of heat rolls down the slope from the caldera; the falling ash ignites into a swirl of sparks around the two small figures
+    lighting: a sudden flare of orange light from the rim
+    text:
+      - {type: sfx, text: "RRRMMMM", angle: -4, at: [0.695, 0.621]}
+      - {type: narration, text: "He was awake. He was waiting.", pos: bottom-left}
+  - id: p12
+    frame: full
+    location: throat_slope
+    characters: [cassian, rook]
+    blocking: Cassian kneels on one knee on the left so his eyes are level with Rook, who stands on the right leaning on her spear
+    shot: medium two-shot, side view
+    action: Cassian kneels in the ash in front of Rook, his sword resting point-down beside him, speaking to her face to face
+    lighting: grey light, warm sparks drifting between them
+    text:
+      - {type: speech, speaker: cassian, text: "Listen to me. Halden's holding the pass with the King's knights.", pos: top-left, to: [0.331, 0.222]}
+      - {type: speech, speaker: cassian, text: "If I don't come back down, you find him. He'll get you home.", to: [0.511, 0.455], at: [0.721, 0.572]}
+  - id: p13
+    frame: inset
+    overlap: 0.15
+    location: throat_slope
+    characters: [rook]
+    shot: close-up
+    action: Rook's face, her chin trembling, trying to look angry
+    lighting: grey light, warm sparks
+    text:
+      - {type: speech, speaker: rook, text: "You never told me where home is.", to: [0.287, 0.282], at: [0.053, 0.127]}
+  - id: p14
+    frame: full
+    location: throat_slope
+    characters: [cassian, rook]
+    pose: {rook: head bowed, her spear resting against her shoulder so only its upper shaft and blade show behind her: null}
+    blocking: Cassian on the left, Rook on the right; his big gauntleted hand rests on top of her head
+    shot: close two-shot from the chest up, cropped just below Rook's shoulders so none of her arms or hands are in frame
+    action: Cassian puts his hand on Rook's head and gently pushes it down so she cannot see his face; his own expression is soft for the first time
+    lighting: grey light, warm sparks drifting
+    text:
+      - {type: speech, speaker: cassian, text: "Wherever you are, brat.", pos: top-left, to: [0.25, 0.177]}
+      - {type: speech, speaker: cassian, text: "Stay alive. That's an order.", pos: mid-left, to: [0.284, 0.392]}
+  - id: p15
+    frame: half
+    location: throat_slope
+    characters: [rook]
+    shot: close-up from below
+    action: Rook's head is bowed under the hand, tears cutting clean lines through the ash on her cheeks
+    lighting: grey light
+    text:
+      - {type: speech, speaker: rook, text: "You don't give me orders, old man.", to: [0.266, 0.367], at: [-0.018, 0.134]}
+  - id: p16
+    frame: half
+    location: throat_slope
+    characters: [cassian]
+    facing: {cassian: back}
+    shot: medium shot from behind
+    action: Cassian stands and walks away up the slope into the smoke, sword in hand
+    lighting: orange glow ahead of him
+    text:
+      - {type: speech, speaker: cassian, text: "Today I do.", at: [0.702, 0.088]}
+
+  # ── Scene 2: the caldera ─────────────────────────────────────────────────
+  - id: p17
+    frame: wide
+    scene_break: true
+    location: throat_caldera
+    characters: [cassian]
+    shot: close-up insert of his gauntleted hand and the sword
+    action: Cassian's hand tightens on the worn leather grip of his plain dark sword; faint reforging lines show along the blade
+    lighting: harsh orange light from below
+    text:
+      - {type: narration, text: "I made the sword myself, in my father's smithy, when I was nobody. It had broken nine times since."}
+  - id: p18
+    frame: bleed
+    gap: pause
+    location: throat_caldera
+    characters: [cassian, vharoth]
+    pose: {vharoth: lying curled around the edge of the fire lake like a sleeping cat around a hearth}
+    blocking: Cassian is a tiny figure on the rim in the bottom-left corner; the colossal dragon fills the crater beyond him
+    shot: extreme wide shot from behind Cassian on the rim, looking down into the caldera
+    action: the colossal dragon lies curled around the lake of fire, dwarfing everything; Cassian stands small on the rim above; heat shimmer warps the air
+    lighting: the fire lake blazes orange-white, lighting the dragon's scales from below
+    text:
+      - {type: narration, text: "Vharoth the Unending lay curled around it like a cat around a hearth.", pos: top-left}
+  - id: p19
+    frame: inset
+    overlap: 0.12
+    location: throat_caldera
+    characters: [vharoth]
+    shot: extreme close-up of one eye
+    action: a huge molten-gold reptilian eye with a slit pupil slides open among the ember-dark scales
+    lighting: glowing gold light from the eye itself, orange glow below
+  - id: p20
+    frame: full
+    location: throat_caldera
+    characters: [cassian, vharoth]
+    blocking: the dragon's head rises on the right, towering; Cassian stands small on the black glass shore at the bottom left
+    shot: low-angle wide shot
+    action: the dragon's vast horned head rises from the fire lake, molten slag pouring off its jaw like water, looking down at the lone man
+    lighting: orange-white glow from the lake below, the dragon's eyes burning gold
+    text:
+      - {type: speech, speaker: vharoth, text: "Ah. The little smith. You came alone.", pos: top-right, to: [0.712, 0.147]}
+      - {type: speech, speaker: cassian, text: "Everyone else is dead.", pos: bottom-left, to: [0.265, 0.878]}
+  - id: p21
+    frame: full
+    location: throat_caldera
+    characters: [vharoth]
+    shot: close-up of the dragon's face, slightly low angle
+    action: the dragon's head lowers, studying the man with something like hunger and delight, smoke curling from his nostrils
+    lighting: orange underglow, gold glow from the eyes
+    text:
+      - {type: speech, speaker: vharoth, text: "Yes. I killed them. They were brave. They were not enough.", pos: top-left, to: [0.379, 0.323]}
+      - {type: speech, speaker: vharoth, text: "You have been enough for a very long time. I have been waiting for you, Cassian Vale.", pos: bottom-right, to: [0.5, 0.62]}
+  - id: p22
+    frame: wide
+    location: throat_caldera
+    characters: [cassian]
+    shot: close-up, low angle
+    action: Cassian raises his sword into a guard, eyes narrowed, ash streaming past him in the hot wind
+    lighting: orange underglow, hard shadows
+    text:
+      - {type: speech, speaker: cassian, text: "Then let's not keep you waiting.", pos: top-right, to: [0.527, 0.324]}
+  - id: p23
+    frame: tall
+    gap: pause
+    location: throat_caldera
+    characters: [cassian]
+    pose: {cassian: 'standing tall, his right hand wrapped firmly round the leather grip of his longsword between the crossguard and the pommel, the blade pointing straight down with its tip resting on the rock beside his right boot; his left hand empty at his side'}
+    shot: full-body shot, low angle
+    action: streams of glowing embers and light pour into Cassian from the fire, the rock and the air, swirling around him; a pale burning aura flares around his body and his sword; his eyes blaze white
+    lighting: Cassian himself is the brightest thing in the frame, glowing white-gold against the orange caldera
+    text:
+      - {type: narration, text: "I drew mana. Seven months ago I had broken through to a stage that existed only in old songs.", at: [0.323, 0.029]}
+      - {type: narration, text: "Ascendant.", pos: bottom-right}
+  - id: p24
+    frame: inset
+    overlap: 0.15
+    location: throat_caldera
+    characters: [vharoth]
+    shot: extreme close-up of the dragon's eye and jaw
+    action: the dragon's golden eye narrows with fierce joy, the corner of his jaw pulled back in something like a grin
+    lighting: white-gold light reflected in the eye
+    text:
+      - {type: speech, speaker: vharoth, text: "Yes. *Yes.*", pos: top-left, to: [0.6, 0.7]}
+
+  # ── The fight ────────────────────────────────────────────────────────────
+  - id: p25
+    frame: bleed
+    tilt: -5
+    location: throat_caldera
+    characters: [cassian]
+    shot: dynamic wide shot
+    action: a colossal column of white fire roars toward Cassian; he cuts straight into it with his glowing sword and the flames split around him like a river around a stone
+    lighting: blinding white-orange fire, Cassian a dark silhouette at its heart
+    text:
+      - {type: sfx, text: "FWOOOOM", pos: top-right, angle: -8}
+  - id: p26
+    frame: wide
+    tilt: 4
+    location: throat_caldera
+    characters: [cassian]
+    extras: the dragon's enormous spiked tail slamming down into the black glass
+    shot: wide action shot
+    action: the dragon's massive tail smashes down like a falling tower, blasting a crater of shattered black glass as Cassian leaps clear half a heartbeat before
+    lighting: orange fire glow, flying shards catching the light
+    text:
+      - {type: sfx, text: "KRA-KOOM", pos: top-left, angle: 6}
+  - id: p27
+    frame: tall
+    location: throat_caldera
+    characters: [cassian, vharoth]
+    blocking: Cassian runs up the dragon's left foreleg toward the base of the left wing
+    shot: dynamic low-angle shot along the dragon's foreleg
+    action: Cassian sprints up the dragon's scaled foreleg, his boots smoking, and drives his glowing sword deep into the joint of the dragon's wing
+    lighting: orange underglow, the sword blazing white
+  - id: p28
+    frame: wide
+    location: throat_caldera
+    characters: [vharoth]
+    shot: wide shot from low on the shore
+    action: the dragon rears and screams, its torn wing flung wide and bleeding glowing blood; above it the ash clouds tear open for a moment into a single break of pale daylight
+    lighting: a shaft of pale cold daylight through the break in the clouds, orange fire below
+    text:
+      - {type: sfx, text: "GRAAAAAHH", pos: top-left, angle: -6}
+      - {type: narration, text: "For a moment there was sky above the Throat. The first I had seen in twelve years.", pos: bottom-right}
+  - id: p29
+    frame: wide
+    tilt: -4
+    location: throat_caldera
+    characters: [cassian]
+    shot: dynamic medium shot
+    action: Cassian is hurled across the shore and slams into the black glass, which cracks beneath him; the armour of his left shoulder is melted away
+    lighting: orange fire glow, glass shards glittering
+    text:
+      - {type: sfx, text: "KRAK", pos: top-right, angle: 8}
+  - id: p30
+    frame: full
+    location: throat_caldera
+    characters: [vharoth]
+    shot: low-angle medium shot of the dragon's head and chest
+    action: the dragon roars with laughter, glowing blood running down his torn wing, his jaws wide
+    lighting: orange fire glow, gold eyes blazing
+    text:
+      - {type: shout, speaker: vharoth, text: "Again, little smith!", pos: top-left, to: [0.511, 0.182]}
+      - {type: shout, speaker: vharoth, text: "A thousand years I have waited for a fight like this! *Again!*", pos: bottom-right, to: [0.5, 0.48]}
+  - id: p31
+    frame: inset
+    overlap: 0.15
+    location: throat_caldera
+    characters: [cassian]
+    shot: close-up
+    action: Cassian pushes himself up on one arm, wiping blood from his mouth, staring at the laughing dragon with dawning understanding
+    lighting: orange glow on one side of his face
+    text:
+      - {type: narration, text: "He wasn't fighting to win. It was the only thing that still made him feel alive. And he knew it was the last time.", at: [0.492, 0.911]}
+  - id: p32
+    frame: tall
+    gap: pause
+    location: throat_caldera
+    characters: [vharoth]
+    shot: low-angle full shot of the rearing dragon
+    action: the dragon rears to full height for a final breath; his chest glows from inside like a forge, and through the pale scar down his chest the shape of a burning heart shows through the scales; the fire lake behind him has dimmed as its light is drawn into his throat
+    lighting: the dragon's chest is a blazing furnace glow; everything else darkens
+    text:
+      - {type: narration, text: "It ended the way the old songs say these things end. With one strike.", at: [0.347, 0.982]}
+  - id: p33
+    frame: full
+    location: throat_caldera
+    characters: [cassian]
+    shot: medium shot, dynamic, from the front
+    action: Cassian charges forward in a single blazing step, his sword drawn back, white light streaming off it like a comet's tail, his face a mask of grief and fury
+    lighting: blazing white light from the sword, the red forge-glow of the dragon's chest ahead of him
+    text:
+      - {type: narration, text: "Everything I had. Dagny and Pell. Old Tam. Brother Odo's prayers.", pos: top-left}
+      - {type: narration, text: "Rook, at the bottom of the mountain, crying into her spear.", pos: bottom-right}
+  - id: p34
+    frame: bleed
+    location: throat_caldera
+    characters: [cassian, vharoth]
+    blocking: Cassian is small against the vast scaled chest of the dragon, driving his sword in with both hands
+    shot: dramatic close shot from the side
+    action: Cassian drives his blazing sword through the pale scar and deep into the dragon's chest; a burst of light erupts from the wound
+    lighting: a blinding white-red burst from the wound
+  - id: p35
+    frame: wide
+    gap: pause
+    location: throat_caldera
+    characters: []
+    shot: one single continuous wide establishing shot of the whole crater, a single full-bleed image with no borders
+    action: the lake of fire has gone dark and grey, hissing and smoking; the whole caldera is suddenly dim and still
+    lighting: dim grey light, wisps of steam
+    text:
+      - {type: narration, text: "The fire went out.", pos: top-left}
+      - {type: narration, text: "The silence was the loudest thing I've ever heard.", pos: bottom-right}
+  - id: p36
+    frame: full
+    location: throat_caldera
+    characters: [cassian, vharoth]
+    pose: {vharoth: collapsed on his side on the black glass, dying}
+    blocking: Cassian stands on the dragon's chest at the top of the frame, hands still on his sword buried in the wound; the dragon's head lies on the glass at the bottom right, one eye rolled toward him
+    shot: medium-wide shot
+    action: the vast dragon lies collapsed, glowing blood welling around the sword in his chest; Cassian, standing on him, arms shaking, his boots smoking
+    lighting: dim grey light, the dull red glow of the wound
+    text:
+      - {type: speech, speaker: vharoth, text: "Well. Well. That was something.", pos: bottom-left, to: [0.75, 0.8]}
+  - id: p37
+    frame: full
+    location: throat_caldera
+    characters: [cassian, vharoth]
+    pose: {vharoth: lying on his side, dying: null}
+    blocking: the dragon's huge eye fills the left of the frame; Cassian is a small figure at the right, looking down at it
+    shot: close shot over the dragon's eye toward Cassian
+    action: the dragon's dimming golden eye looks up at the man who killed him
+    lighting: dim grey light, faint gold glow from the eye
+    text:
+      - {type: speech, speaker: vharoth, text: "These people you fight for. Their kings. Their priests. Do you think they will love you for this?", pos: top-left, to: [0.231, 0.402]}
+      - {type: speech, speaker: cassian, text: "I don't need them to love me.", pos: bottom-right, to: [0.78, 0.45]}
+  - id: p38
+    frame: inset
+    overlap: 0.15
+    location: throat_caldera
+    characters: [vharoth]
+    pose: {vharoth: lying on his side, dying: null}
+    shot: extreme close-up of the eye
+    action: the dragon's golden eye, half lidded, almost sad
+    lighting: dim, faint gold glow
+    text:
+      - {type: speech, speaker: vharoth, text: "No. You will need them to fear you less. And they will not.", to: [0.458, 0.639], at: [0.088, 0.878]}
+  - id: p39
+    frame: tall
+    location: throat_caldera
+    characters: [cassian]
+    shot: medium close-up, slightly low angle
+    action: a small, slow-pulsing red light crawls up the buried sword blade from the wound, into Cassian's hands and up his arms like a fever, toward his chest; he strains to let go of the hilt and cannot
+    lighting: dim grey light, the red glow of the light running up the steel and his arms
+    text:
+      - {type: speech, speaker: vharoth, text: "Nothing, in a thousand years, has been as good as this.", at: [0.301, -0.005], to: [0.083, -0.006]}
+      - {type: speech, speaker: vharoth, text: "I would like it again.", pos: mid-right, to: [0.829, 0.494]}
+  - id: p40
+    frame: full
+    location: throat_caldera
+    characters: [cassian]
+    shot: medium shot
+    action: Cassian staggers back from the sword, clutching his chest over his heart, a faint red glow seeping out between his gauntleted fingers
+    lighting: dim grey light, the red glow at his chest
+    text:
+      - {type: speech, speaker: cassian, text: "What did you do to me?", pos: top-left, to: [0.307, 0.16]}
+      - {type: speech, speaker: vharoth, text: "A heart for a heart. It will sleep. It will wait. When you need it most, it will wake.", to: [0.829, 0.88], at: [0.726, 0.884]}
+  - id: p41
+    frame: wide
+    location: throat_caldera
+    characters: [vharoth]
+    pose: {vharoth: lying on his side, dying: null}
+    shot: extreme close-up of the dragon's head on the glass
+    action: the dragon's great head rests on the black glass, his golden eye dimming, a last thread of smoke from his nostrils
+    lighting: dim grey light, fading gold
+    text:
+      - {type: speech, speaker: vharoth, text: "Find me again, little king.", to: [0.5, 0.6], at: [0.212, 0.208]}
+      - {type: speech, speaker: offpanel, text: "I'm not a king.", at: [0.787, 0.852]}
+  - id: p42
+    frame: inset
+    overlap: 0.15
+    location: throat_caldera
+    characters: [vharoth]
+    pose: {vharoth: lying on his side, dying: null}
+    shot: extreme close-up of the eye
+    action: the dragon's eye, almost closed, with a gleam of amusement in it
+    lighting: the last faint gold light
+    text:
+      - {type: speech, speaker: vharoth, text: "No. That is your whole problem.", to: [0.497, 0.368], at: [0.307, 0.192]}
+  - id: p43
+    frame: wide
+    gap: pause
+    location: throat_caldera
+    characters: [vharoth]
+    pose: {vharoth: dead, lying motionless on his side}
+    shot: extreme close-up of the eye
+    action: the dragon's eye has gone dark and dull, a grey film over the gold; ash begins to settle on the scales
+    lighting: flat dim grey light
+
+  # ── Scene 3: after ───────────────────────────────────────────────────────
+  - id: p44
+    frame: full
+    scene_break: true
+    location: throat_caldera
+    characters: [cassian, rook]
+    pose: {cassian: sitting slumped in the ash with his back against the dead dragon's jaw}
+    extras: the colossal dead dragon lying across the crater, his huge head on the shore
+    blocking: Rook stands on the crater rim at the top left, leaning on her spear; far below on the shore, Cassian sits small against the dead dragon's jaw at the bottom right
+    shot: high wide shot from the rim
+    action: Rook has reached the rim of the caldera and stares down at the vast dead dragon, the grey lake and the small figure of Cassian sitting against its jaw
+    lighting: dim grey light, wisps of steam rising from the dead lake
+    props: [cassian_sword]
+    text:
+      - {type: narration, text: "Rook found me an hour later. She had dragged herself up the whole slope on that leg.", pos: top-right}
+  - id: p53
+    frame: inset
+    location: throat_caldera
+    characters: [cassian, rook]
+    props: [cassian_flask]
+    shot: insert close-up of two hands
+    action: Cassian's big soot-black hand on the left holds out a battered steel flask; Rook's thin scarred hand on the right takes it
+    lighting: dim grey light, ash falling
+    text: []
+  - id: p45
+    frame: full
+    location: throat_caldera
+    characters: [cassian, rook]
+    pose: {cassian: sitting in the ash with his back against the dead dragon's jaw, rook: sitting beside him with her bad leg stretched out, her head leaning on his shoulder: null}
+    blocking: Cassian sits on the left, Rook on the right, the dragon's black-toothed jaw behind them
+    shot: medium two-shot
+    action: Rook sits beside Cassian in the ash and leans her head on his shoulder; both are exhausted and filthy; the falling ash has thinned
+    lighting: dim grey light, the ash clouds overhead showing their first faint edges
+    props: [cassian_sword]
+    text:
+      - {type: narration, text: "The ash kept falling. But for the first time in twelve years, I could see the edges of the clouds.", pos: top-left}
+      - {type: speech, speaker: rook, text: "Is it over?", pos: mid-right, to: [0.682, 0.446]}
+      - {type: speech, speaker: cassian, text: "It's over.", pos: bottom-left, to: [0.35, 0.45]}
+  - id: p46
+    frame: full
+    location: throat_caldera
+    characters: [cassian, rook]
+    pose: {cassian: sitting in the ash against the dragon's jaw, rook: sitting beside him}
+    blocking: Cassian on the left, Rook on the right
+    shot: medium close two-shot
+    action: Rook looks up at him; Cassian stares ahead at nothing, thinking, for the first time without a next battle
+    lighting: dim grey light
+    text:
+      - {type: speech, speaker: rook, text: "What do we do now?", pos: top-right, to: [0.695, 0.284]}
+      - {type: speech, speaker: cassian, text: "I don't know. Go home, I suppose.", pos: mid-left, to: [0.289, 0.399]}
+      - {type: speech, speaker: rook, text: "You still haven't told me where that is.", to: [0.68, 0.47], at: [0.703, 0.887]}
+  - id: p47
+    frame: inset
+    overlap: 0.15
+    location: throat_caldera
+    characters: [cassian]
+    shot: close-up of his bared chest
+    action: Cassian's fingers hold open his unbuckled breastplate; on the soot-streaked skin over his heart is a palm-sized scar shaped like a dragon scale, glowing faintly like a banked coal
+    lighting: dim grey light, the faint warm glow of the mark
+    text:
+      - {type: speech, speaker: offpanel, text: "What's *that*?", at: [0.053, 0.072]}
+      - {type: speech, speaker: cassian, text: "A gift. I think.", pos: bottom-right}
+  - id: p48
+    frame: half
+    location: throat_caldera
+    characters: [rook]
+    pose: {rook: sitting in the ash}
+    shot: close-up
+    action: Rook stares at the mark, wide-eyed and suspicious
+    lighting: dim grey light, warm glow on her face
+    text:
+      - {type: speech, speaker: rook, text: "From the *dragon*?", to: [0.5, 0.5], at: [0.791, 0.147]}
+  - id: p49
+    frame: half
+    location: throat_caldera
+    characters: [cassian]
+    pose: {cassian: sitting in the ash}
+    shot: close-up
+    action: Cassian pulls the breastplate closed again, frowning
+    lighting: dim grey light
+    text:
+      - {type: speech, speaker: cassian, text: "He said I'd need it.", to: [0.426, 0.258], at: [0.064, 0.387]}
+      - {type: speech, speaker: offpanel, text: "For what?", pos: bottom}
+  - id: p50
+    frame: tall
+    gap: pause
+    location: throat_slope
+    characters: [halden]
+    extras: a column of hundreds of mounted knights in white-and-gold armour riding up through the smoke, with heralds blowing long silver horns
+    shot: extreme wide shot from the rim, looking far down the slope to the mouth of the pass
+    action: far below, the royal knights ride up out of the pass; at their head a knight in spotless shining silver-white armour raises his sword in salute toward the rim
+    lighting: grey light, the polished armour gleaming even through the haze
+    props: [dawn_banners]
+    text:
+      - {type: sfx, text: "HOOOOOO", pos: top-right, angle: -4}
+      - {type: narration, text: "Halden. My shield-brother. Who had held the pass.", pos: bottom-left}
+  - id: p51
+    frame: full
+    location: throat_caldera
+    characters: [cassian, rook]
+    facing: {cassian: back, rook: back}
+    blocking: both seen from behind on the rim, Cassian on the left with his hand on Rook's head, Rook on the right waving one arm
+    shot: medium shot from behind
+    action: Rook waves down toward the distant knights; Cassian rests his hand on her head and simply watches them come
+    lighting: grey light
+  - id: p52
+    frame: inset
+    gap: pause
+    location: throat_caldera
+    characters: [cassian]
+    shot: extreme close-up of the gap at the top of his breastplate
+    action: through the gap in his breastplate the edge of the dragon-scale mark glows faintly, brighter, dimmer, brighter, like a slow heartbeat
+    lighting: darkness, the red pulse of the mark
+    text:
+      - {type: narration, text: "The mark on my chest was beating, very softly. Like something counting down.", at: [0.001, 0.014]}

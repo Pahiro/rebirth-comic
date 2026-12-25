@@ -1,0 +1,1180 @@
+# Part 18: The Ford (source/ch-18.md). A month after ch 17: two lives (a night ride down the beck, the wards in
+# the coif, Maribel's letters with her back to the others); the carter's news; the company to the Corran.
+# Day 1: Ketter's Ford, the burned willow brake full of holes; "How many?" / "Thirty. More."
+# Day 2: the army (Halden's knights, the Radiants' faint light, three free companies, the levies). The Ashgrove
+# levy passes the horse lines (Petch, the halberd, Ned talking, Will's apple); helm down; the grey left at
+# Brindle. The river: the company bathes; "He's shy." / "Look at his boots."; Gage: "Somebody's got to watch the
+# horses." She knows he knows. M3: the quartermaster in very good boots, "Four coppers the bushel"; the Ashgate
+# road memory (the horses eaten).
+# Day 3: dawn mist; the Black Wethers sent in alone; the drakes out of the bank; tar on the water and steam;
+# Halden's chin on his hand; "He's holding them."; the levy sent in (Petch, Ned, Will, the halberd); "Iron
+# Company. With me." The ford: held to Tempered; the halberd goes down (Jem); Will under with the drake, the spear
+# with nobody holding it; Ned under the drake: the kick, the collar, the arming sword snaps; the pitchfork in the
+# eye; the line. Noon: the far bank; the knights ride down; the Radiants' arcs; Halden's kind nod.
+# Night: the dispatch ("a stratagem"); the Wethers' nineteen and the captain's sword; "A stratagem." / "Eighty
+# men."; the broken hilt; "We'll get you a proper one, when we're paid."
+# Brindle: Petch at the cot ("My lady."; "Nobody saw where."). Day 9: Maribel's letter (the names at the chapel
+# door, M5; the only line in silver); Wren writes back the truth about the wards and nothing else.
+# Looks: Ash in the helm (v47), Ash bareheaded (v48), the habit and coif (v45). Halden at 21 in armour,
+# bareheaded and in his helm (new). New: the Wethers' captain, the quartermaster; groups: the Black Wethers,
+# Halden's knights, the Radiants; horses: Halden's bay, the company mare. Props: the broken sword (sheet).
+# Places: Ketter's Ford (map, sheet; aftermath at noon), the army camp (sheet), the Ashgate road (memory).
+# Bathing (p23-p26): adults only, seen from far off or from the chest up; nothing below the waist.
+part: 18
+part_title: The Ford
+panels:
+  - id: p01
+    frame: bleed
+    scene_break: true
+    location: beech_wood
+    characters: [wren, rusk_horse]
+    pose: {wren: 'riding the grey at a walk beside the stream, small and dark in the saddle', rusk_horse: walking}
+    shot: wide shot of a small rider on a grey horse going down beside the stream through the dark beech wood
+    action: a lone small rider in a half-helm on a grey horse walks down beside the stream through the beech wood at night, the bare grey trunks pale in the starlight
+    lighting: night, cold starlight, silver on the water
+    text:
+      - {type: narration, text: 'By the middle of autumn I had two lives again, and I was good at both of them.'}
+  - id: p02
+    frame: full
+    location: hospice_ward
+    characters: [wren, mother_hild]
+    props: [pens]
+    pose: {wren: 'standing at the end of the table, holding out a roll of paper', mother_hild: 'sitting at a small table signing a paper with a pen, not looking up'}
+    blocking: the novice standing on the left; the old Mother sitting at a small table on the right, head down over her pen
+    shot: medium shot down the ward to a small table by the wall
+    action: in the ward the novice in her white coif holds a roll of paper across a small table; the old Mother signs it with her pen without looking up
+    lighting: grey morning light from the high doors
+    text:
+      - {type: narration, text: 'A morning on the wards, where everybody could see me.'}
+      - {type: narration, text: Mother Hild signed my rolls without looking up. Sister Agnet never asked where I'd been., at: [0.655, 0.92]}
+  - id: p03
+    frame: full
+    location: novice_tent
+    characters: [wren, novices]
+    props: [maribel_letter, hospice_lamp]
+    pose: {wren: 'sitting on her cot with her back to the others, reading a letter', novices: 'on their cots behind her, talking'}
+    blocking: the novice in the coif on a cot in the foreground, her back turned to the other novices behind her
+    shot: medium shot of the girl on her cot with a letter, her back to the tent
+    action: the novice sits on her cot reading a folded letter, her back turned to the other novices talking on their cots under the lamp
+    lighting: warm lamplight in the tent
+    text:
+      - {type: narration, text: 'I answered her with the truth about the wards, and nothing else.'}
+  - id: p04
+    frame: bleed
+    location: fallow_mill
+    characters: [iron_company, carters]
+    props: [farm_cart]
+    extras: a carter by his cart with a sack of oats on his shoulder; the sellswords pulling down the tents in both rows
+    camera: {at: camp_edge, look_at: fire, lens: wide, height: eye}
+    shot: wide shot along the tent rows as the camp is struck
+    action: a carter stands by his cart with a sack of oats on his shoulder, talking; behind him the sellswords are pulling the tents down and loading the wagons
+    lighting: grey morning light
+    style_ref: panels/16-p01.png
+    text:
+      - {type: narration, text: 'Then a carter''s news: the vanguard was moving down to the Corran.'}
+  - id: p05
+    frame: bleed
+    scene_break: true
+    location: ketter_ford
+    camera: {at: [60, 12], look_at: [60, 80], lens: wide, height: high}
+    shot: extreme wide establishing shot across the ford
+    action: a broad slow brown river crosses the picture; black burned fields run down to it on the near side; across the ford a steep earth bank, and above it a whole hillside of black burned willow stumps
+    lighting: hazy warm afternoon light, very still
+    style_ref: panels/16-p01.png
+    text:
+      - {type: narration, text: 'Ketter''s Ford, the last crossing of the Corran for twenty miles.'}
+  - id: p06
+    frame: bleed
+    location: ketter_ford
+    camera: {at: company_edge, look_at: willow_brake, lens: tele, height: eye}
+    shot: long-lens shot of the far bank
+    action: 'the steep far bank of earth and roots, and above it the burned willow brake: black stumps and tangled black roots, and the whole bank full of dark holes; the fallen-in stone channel of an old mill-race; nothing moving'
+    lighting: hazy warm light, heat shimmer over the far bank
+    style_ref: panels/16-p01.png
+    text:
+      - {type: narration, text: "You couldn't see anything moving in it."}
+    ratio: 1
+  - id: p07
+    frame: inset
+    gap: pause
+    location: ketter_ford
+    characters: [wren]
+    pose: {wren: 'very still, face lifted slightly, nostrils flared, eyes narrowed under the helm'}
+    shot: close-up of the lad's face under the helm
+    action: the lad's face under the brim of the helm, very still, scenting the air
+    lighting: warm hazy light
+    text:
+      - {type: narration, text: 'You could smell it, though.', at: [0.331, 0.046]}
+  - id: p08
+    frame: full
+    location: ketter_ford
+    characters: [gage, wren]
+    props: [gage_pipe]
+    pose: {gage: 'standing on the bank looking across the river, pipe in his hand, not looking at the lad', wren: 'standing beside him, looking across'}
+    blocking: the captain on the right, the small lad on the left, both side by side on the near bank, both facing across the water
+    positions: {gage: [37, 39], wren: [35, 39]}
+    camera: {at: [44, 42], look_at: [36, 38], lens: normal, height: eye}
+    shot: medium shot of the two of them on the near bank, from the side
+    action: the grizzled captain and the small lad stand side by side on the near bank, both looking across the water; he holds his pipe and doesn't look at her
+    lighting: warm hazy light
+    text:
+      - {type: speech, speaker: gage, text: "How many?", to: [0.321, 0.118]}
+      - {type: narration, text: He didn't look at me when he asked. You don't look at the dog when you want to know if someone's at the door., at: [0.692, 0.748]}
+  - id: p09
+    frame: inset
+    location: ketter_ford
+    characters: [wren]
+    pose: {wren: 'looking across the river, speaking quietly'}
+    shot: close shot of the lad's face, looking across
+    action: the lad looks across the river, speaking low
+    lighting: warm hazy light
+    text:
+      - {type: speech, speaker: wren, text: "Thirty.", to: [0.502, 0.493], at: [0.816, 0.274]}
+      - {type: speech, speaker: wren, text: "More. There's a lot of holes.", at: [0.953, 0.841], to: [0.498, 0.505]}
+  - id: p10
+    frame: full
+    location: ketter_ford
+    characters: [gage]
+    props: [gage_pipe]
+    pose: {gage: 'walking away along the bank, pipe back in his teeth, his back half turned'}
+    positions:
+      gage: [36, 39]
+    camera:
+      at: [44, 42]
+      look_at: [30, 39]
+      lens: normal
+      height: eye
+    shot: medium shot of the captain walking away along the bank
+    action: the captain walks away along the near bank toward the alders, his cold pipe back in his teeth
+    lighting: warm hazy light
+  - id: p11
+    frame: bleed
+    location: ketter_ford
+    characters: [halden_knights, levy_men, iron_company]
+    extras: tents and horse lines going up all over the black fields; columns of men still coming down the road
+    camera: {at: on_the_rise, look_at: ford, lens: wide, height: high}
+    shot: extreme wide high shot from the rise over the army filling the black fields
+    action: 'the army fills the black fields down to the river: white-surcoated knights, tents going up, long columns still coming down the road; the river and the black far bank beyond'
+    lighting: hazy afternoon light
+    text:
+      - {type: narration, text: The army came down to the ford over two days.}
+  - id: p12
+    frame: wide
+    location: ford_camp
+    characters: [halden_knights]
+    props: [dawn_banners]
+    extras: squires leading the knights' big horses to water
+    shot: wide shot of the knights' pavilions and horses
+    action: knights in long white surcoats with the gold sunburst stand by white pavilions while squires lead their tall horses past
+    lighting: hazy afternoon light
+  - id: p13
+    frame: full
+    location: ford_camp
+    characters: [radiants]
+    pose: {radiants: 'standing in a small group apart, grave and still, one of them with a faint warm white-gold light at the edges of his body'}
+    shot: medium shot of the Church's warrior-priests standing apart
+    action: a dozen warrior-priests in white and gold stand apart from everyone in a quiet group; round the edges of the nearest one, who is frowning, there is a faint warm white-gold light, like a lamp behind a curtain
+    lighting: hazy afternoon light; a faint warm white-gold glow at the edge of one man
+  - id: p14
+    frame: full
+    location: ford_camp
+    characters: [wren, company_mare]
+    pose: {wren: 'rubbing down the mare''s flank with a twist of straw, her back to the road', company_mare: standing tethered on the horse line}
+    shot: medium shot of the lad at the horse lines
+    action: the lad rubs down a plain dark-bay mare on the horse line with a twist of straw, back turned to the road
+    lighting: low gold evening light
+    text:
+      - {type: narration, text: On the second evening the Ashgrove levy came down the road.}
+  - id: p15
+    frame: wide
+    location: ford_camp
+    characters: [petch, jem_hatch, ned_coster, will_carrow, levy_men]
+    pose: {petch: 'walking at the front, the boar-spear over his shoulder', jem_hatch: walking at the back of the column with the rusty halberd on his shoulder, ned_coster: 'walking in the middle, talking', will_carrow: 'walking, eating an apple'}
+    blocking: 'the column walks from left to right along the road in the evening light: the thin gamekeeper in front on the right, the stout red-bearded man and the gangly lad in the middle, the big bald man with the halberd at the back on the left'
+    shot: wide shot of a straggling column of farm men walking down the road
+    action: a column of farm men in their own coats walks down the road with spears and pitchforks; a thin wiry man in a long leather coat leads with a boar-spear; a halberd sticks up at the back
+    lighting: low gold evening light, long shadows
+    text:
+      - {type: narration, text: I knew them before I could see their faces., at: [0.359, -0.021]}
+  - id: p16
+    frame: full
+    location: ford_camp
+    characters: [wren, company_mare, petch, levy_men]
+    pose: {wren: 'facing the mare, her back to the road, head down, working', company_mare: standing, petch: 'small in the background, walking past', levy_men: walking past in the background}
+    blocking: the lad and the mare large in the foreground on the left, the lad's back to the road; the column of farm men small in the background on the right, twenty yards off, passing without looking
+    shot: medium shot over the mare's back, the column passing behind
+    action: in the foreground the lad keeps on rubbing down the mare with her back to the road; behind, twenty yards off, the farm men walk past without looking
+    lighting: low gold evening light
+    text:
+      - {type: narration, text: I'd left the grey at Brindle. Petch would have known him in the dark., at: [0.672, 0.993]}
+  - id: p17
+    frame: full
+    location: ford_camp
+    characters: [ned_coster, will_carrow]
+    pose: {ned_coster: 'walking and talking, waving a hand', will_carrow: 'walking beside him, eating an apple, not listening'}
+    blocking: the stout red-bearded man on the left talking, the gangly lad on the right with an apple
+    shot: medium shot of two farm men walking past
+    action: the stout red-bearded farmer walks along talking and waving a hand; the gangly young farm lad beside him is eating an apple
+    lighting: low gold evening light
+    text:
+      - {type: narration, text: "Nobody looked at the lad at the horse lines with his helm on.", at: [0.67, 1.001]}
+  - id: p18
+    frame: inset
+    location: ford_camp
+    characters: [wren]
+    pose: {wren: 'head down by the mare''s shoulder, eyes fixed on her own hands'}
+    shot: close shot of the lad's face, half hidden by the helm, against the mare
+    action: the lad's face, half shadowed by the helm, stays turned to the mare
+    lighting: low gold evening light
+    text:
+      - {type: narration, text: I'd known them all my life.}
+  - id: p19
+    frame: bleed
+    scene_break: true
+    location: ketter_ford
+    characters: [iron_company]
+    extras: the sellswords bathing in the river, seen from far off, in the water up to their waists and chests, only bare wet shoulders and backs and heads above the brown water; a tall woman with copper-red braids pinned on top of her head in the water to her shoulders; two straw-blond young men trying to duck each other; a short bow-legged old man standing knee-deep in his shirt like a heron; their clothes in heaps on the gravel
+    camera: {at: below_alders, look_at: shallows, lens: wide, height: high}
+    shot: wide high shot from under the alders down to the bathing place
+    action: below the alders the whole company is in the river in the evening light, splashing and shouting; nobody is shown below the waist; heaps of clothes lie on the gravel
+    lighting: warm gold evening light on the water
+    style_ref: panels/16-p01.png
+    text:
+      - {type: narration, text: "It was the last warm evening, and tomorrow there'd be a fight, and they knew it."}
+  - id: p20
+    frame: full
+    location: ketter_ford
+    characters: [wren]
+    pose: {wren: 'standing on the bank above the water, fully dressed, helm on, arms at her sides'}
+    extras: the bathers splashing in the river below her, small and far off, shoulders and heads only
+    positions: {wren: [14, 39]}
+    camera: {at: [10, 34], look_at: [16, 40], lens: normal, height: low}
+    shot: medium shot from low down of the lad standing alone on the bank
+    action: the lad stands alone at the top of the gravel bank, fully dressed, the helm on, looking down at the river
+    lighting: warm gold evening light
+    text:
+      - {type: speech, speaker: offpanel, text: "Ash! Get in, lad, you stink!", at: [0.757, 0.448]}
+  - id: p21
+    frame: wide
+    location: ketter_ford
+    extras: two identical straw-blond young men in the river up to their chests, bare wet shoulders, grinning up at the bank, one with his arm round the other's neck; behind them a tall woman with copper-red braids pinned on her head in the water to her shoulders, laughing
+    camera: {at: [14, 39], look_at: [16, 44], lens: normal, height: high}
+    shot: medium-wide shot down from the bank to the twins in the water
+    action: two identical straw-blond young men in the river up to their chests grin up at the bank, one with his arm round the other's neck; the water hides everything below their chests
+    lighting: warm gold evening light, splashes catching it
+    style_ref: panels/16-p01.png
+    text:
+      - {type: speech, speaker: offpanel, text: "He's shy."}
+      - {type: speech, speaker: offpanel, text: "He's from a good family. Look at his boots.", at: [0.739, 0.985]}
+  - id: p22
+    frame: inset
+    location: ketter_ford
+    characters: [wren]
+    pose: {wren: standing; only her boots and the gravel in frame}
+    shot: close insert of a pair of fine black leather knee boots on the gravel
+    action: a small pair of good black leather knee boots, too fine for a sellsword, stand on the wet gravel
+    lighting: warm gold evening light
+  - id: p23
+    frame: full
+    location: ketter_ford
+    characters: [gage]
+    props: [gage_pipe]
+    pose: {gage: 'sitting on a rock at the top of the bank, his boots off beside him, bare feet in the river, pipe in his teeth, not looking round'}
+    positions: {gage: [20, 40]}
+    camera: {at: [26, 44], look_at: [20, 40], lens: normal, height: eye}
+    shot: medium shot of the captain on his rock
+    action: the captain sits on a rock at the edge of the river with his boots off beside him and his bare feet in the water, his cold pipe in his teeth, gazing out across the water, not looking round
+    lighting: warm gold evening light
+    text:
+      - {type: speech, speaker: gage, text: "Ash."}
+  - id: p24
+    frame: inset
+    location: ketter_ford
+    characters: [gage]
+    props: [gage_pipe]
+    pose: {gage: 'still looking out at the water, speaking round the pipe'}
+    shot: close shot of the captain's profile and his pipe
+    action: the captain's weathered profile, the pipe in his teeth, eyes on the river
+    lighting: warm gold evening light
+    text:
+      - {type: speech, speaker: gage, text: "Somebody's got to watch the horses.", at: [-0.129, 0.11], to: [0.427, 0.341]}
+      - {type: speech, speaker: gage, text: "Go on.", at: [-0.267, 0.527], to: [0.544, 0.319]}
+  - id: p25
+    frame: full
+    location: ford_camp
+    characters: [wren, company_mare]
+    pose: {wren: 'standing with one hand on the mare''s neck, listening', company_mare: 'standing on the line, head turned toward her'}
+    shot: medium shot of the lad standing with the mare at the empty horse line in the dusk
+    action: at the horse line in the dusk the lad stands with one hand on the dark-bay mare's neck, head turned back toward the river beyond the alders
+    lighting: blue dusk
+    style_ref: panels/16-p94.png
+    text:
+      - {type: narration, text: He hadn't looked at me. He hadn't said it any differently., at: [0.678, 0.966]}
+  - id: p26
+    frame: tall
+    location: ford_camp
+    characters: [wren, company_mare]
+    pose: {wren: 'still, eyes wide, staring at nothing', company_mare: standing}
+    shot: close shot of the lad's face beside the mare's neck
+    action: close on the lad's face under the helm beside the mare's dark neck, eyes wide, understanding
+    lighting: blue dusk
+    text:
+      - {type: narration, text: 'The tent next to Tam''s. The first watch, every night. Sent for water whenever we stopped by a river.'}
+      - {type: narration, text: "He knew.", at: [0.779, 1.011]}
+  - id: p27
+    frame: tall
+    location: ford_camp
+    characters: [wren, company_mare]
+    pose: {wren: 'standing with her face pressed against the mare''s neck, the helm tipped back, eyes shut', company_mare: standing still}
+    shot: medium close shot of the lad with her face against the mare's neck in the dark
+    action: in the dark the lad stands with her face pressed against the mare's warm neck, eyes shut
+    lighting: dark night, faint starlight
+    style_ref: panels/16-p94.png
+    text:
+      - {type: narration, text: So I'd never have to stand on that bank and find a reason.}
+  - id: p28
+    frame: bleed
+    scene_break: true
+    location: ford_camp
+    characters: [quartermaster, grain_merchant]
+    props: [quartermaster_table]
+    pose: {quartermaster: sitting at the table signing a paper without reading it, grain_merchant: 'standing across the table, bowing low, hat to his chest'}
+    blocking: the fat quartermaster sitting at the table on the left; the thin merchant bowing on the right; covered wagons all round them with lamps on their tailboards
+    shot: wide shot into the lamplit square of supply wagons
+    action: in a square of covered wagons with lamps hanging from their tailboards, a fat man in very good boots sits at a trestle table and signs a paper without reading it; a thin merchant bows
+    lighting: night, warm lamplight in a dark camp
+    text:
+      - {type: speech, speaker: grain_merchant, text: "Four coppers the bushel. And a pleasure to serve the Crown, my lord.", to: [0.137, 0.52]}
+    ratio: 1
+  - id: p29
+    frame: inset
+    location: ford_camp
+    characters: [wren]
+    pose: {wren: 'standing in the shadow between two wagons, very still, watching'}
+    shot: close shot of the lad's face in the shadow of a wagon, lamplight on the helm
+    action: the lad stands in the black shadow between two wagons, only the rim of the helm catching the lamplight
+    lighting: night, dim lamplight at the edge of shadow
+    text:
+      - {type: narration, text: "Four coppers.", at: [0.248, 0.776]}
+  - id: p30
+    frame: bleed
+    location: ashgate_road
+    extras: sixty gaunt, starving soldiers in ragged cloaks standing in the snow, hollow-faced; a captain going from one empty wagon to the next, looking in
+    shot: wide shot of a snowy mountain road with empty wagons and starving soldiers
+    action: 'a winter road in the snow: empty supply wagons with their covers thrown back and nothing in them, gaunt soldiers standing in the falling snow, a captain looking into each empty wagon in turn'
+    lighting: cold grey winter light, falling snow, the colours drained almost to grey
+    style_ref: panels/16-p94.png
+    text:
+      - {type: narration, text: "In the second winter of the old war, the first time,"}
+      - {type: narration, text: 'sixty of us above the Ashgate road, four days without food,'}
+      - {type: narration, text: and the wagons were empty., at: [0.635, 0.889]}
+      - {type: narration, text: "Not at two silver the bushel. Not at any price.", at: [0.735, 0.966]}
+  - id: p31
+    frame: bleed
+    location: ashgate_road
+    extras: a thin boy's hand in a ragged glove holding a horse's bridle; the horse's head bowed, snow on its mane
+    shot: close insert of a gloved hand holding a horse's bridle in the snow
+    action: a thin hand in a ragged glove holds a bowed horse's bridle in the falling snow
+    lighting: cold grey winter light, the colours drained almost to grey
+    style_ref: panels/16-p94.png
+    text:
+      - {type: narration, text: 'It had all been sold the autumn before, by men in very good boots.', at: [-0.085, 0.103]}
+      - {type: narration, text: "We ate the horses that winter. I'd held mine while the farrier did it.", at: [0.364, 0.97]}
+  - id: p32
+    frame: full
+    location: ford_camp
+    characters: [quartermaster, wren]
+    props: [quartermaster_table]
+    pose: {quartermaster: 'looking up from the table, frowning into the dark', wren: 'small in the shadow between the wagons, turning away'}
+    blocking: the fat quartermaster at his lamplit table in the foreground on the right, looking up; the small lad far back in the shadow on the left, turning to go
+    shot: medium shot over the quartermaster's shoulder into the dark
+    action: the fat quartermaster looks up from his table and frowns into the dark at a small lad in a helm standing in the shadow of the wagons, who turns away
+    lighting: night, warm lamplight in the foreground, darkness behind
+  - id: p33
+    frame: bleed
+    scene_break: true
+    location: ketter_ford
+    camera: {at: company_edge, look_at: ford, lens: wide, height: eye}
+    shot: extreme wide shot of the misty river at dawn
+    action: a white sheet of mist lies along the river, the black far bank and the burned willows showing above it, everything very quiet before sunrise
+    lighting: grey-blue dawn light, white mist
+    style_ref: panels/16-p94.png
+    text:
+      - {type: narration, text: They sent the Black Wethers in at dawn.}
+  - id: p34
+    frame: bleed
+    location: ketter_ford
+    characters: [iron_company, wren, gage, dagny]
+    pose: {wren: 'standing in the company''s front rank, sword in hand', gage: 'standing at the front of the company, pipe in his teeth', dagny: 'standing beside the lad, the axe on her shoulder'}
+    blocking: 'seen from behind and above: the company stands at the edge of the alders on the left; the small lad between the big woman on the left and the captain on the right, all their backs to us, looking across the misty river'
+    positions: {wren: [37, 38], gage: [39, 38], dagny: [35, 38]}
+    camera: {at: [30, 30], look_at: ford, lens: wide, height: high}
+    shot: wide shot from behind the company at the edge of the alders, over their backs to the ford
+    action: the company stands in a ragged line at the edge of the alders, backs to us, looking across the misty ford; more of the army stands to the right in the black field
+    lighting: grey-blue dawn light, white mist
+  - id: p35
+    frame: bleed
+    location: ketter_ford
+    characters: [halden_knights, radiants]
+    props: [dawn_banners]
+    camera: {at: [44, 38], look_at: rise, lens: tele, height: low}
+    shot: long-lens shot up the black field to the rise behind the army
+    action: up on the rise above the black field the knights sit their tall horses in a long white line, the sunburst banners hanging limp in the still air; the Church's warrior-priests sit their white horses beside them
+    lighting: grey dawn light, still air
+  - id: p36
+    frame: full
+    location: ketter_ford
+    characters: [halden, halden_horse, halden_knights]
+    pose: {halden: 'sitting his horse bareheaded, turned to the knight beside him, talking and smiling', halden_horse: standing, halden_knights: sitting their horses in line on both sides}
+    positions: {halden: [60, 9]}
+    camera: {at: [60, 24], look_at: [60, 9], lens: tele, height: low}
+    shot: long-lens medium shot of the young commander in the middle of the line
+    action: in the middle of the white line a handsome golden-haired young knight in silver-white armour sits a tall bay bareheaded, turned to the man beside him, talking and smiling
+    lighting: grey dawn light
+  - id: p37
+    frame: bleed
+    location: ketter_ford
+    characters: [black_wethers, wethers_captain]
+    props: [wethers_banner]
+    pose: {wethers_captain: walking down alone to the edge of the water in front of his men}
+    blocking: the grey-bearded captain alone at the edge of the water on the right; his eighty men in black sheepskin behind him on the left, under a black banner with a white ram's head
+    positions: {wethers_captain: [60, 40]}
+    camera: {at: [46, 34], look_at: [62, 44], lens: normal, height: eye}
+    shot: wide shot of the small company at the water's edge
+    action: a small company of eighty men in black sheepskin coats with long spears stands at the river's edge under a black banner with a white ram's head; their grey-bearded captain walks down alone to the edge of the water
+    lighting: grey dawn light, mist on the water
+    text:
+      - {type: narration, text: 'The Black Wethers: eighty men out of the Southmarch sheep country.', wrap: 0.885, at: [0.421, 0.025]}
+  - id: p38
+    frame: inset
+    location: ketter_ford
+    characters: [wethers_captain]
+    pose: {wethers_captain: 'looking back over his shoulder up the field, his face very calm'}
+    shot: close-up of the grey-bearded captain looking back over his shoulder
+    action: the gaunt grey-bearded captain looks back over his shoulder, up toward the rise, calm and tired
+    lighting: grey dawn light
+  - id: p39
+    frame: full
+    location: ketter_ford
+    characters: [wethers_captain, black_wethers]
+    props: [wethers_banner]
+    pose: {wethers_captain: wading into the river with his sword drawn and held up, black_wethers: following him into the water}
+    positions: {wethers_captain: [61, 44]}
+    camera: {at: [50, 38], look_at: [62, 50], lens: normal, height: eye}
+    shot: medium shot as the captain walks into the river
+    action: the grey-bearded captain draws his sword and walks into the river; his men in black sheepskin follow him in
+    lighting: grey dawn light, mist on the water
+  - id: p40
+    frame: full
+    location: ketter_ford
+    characters: [dagny, gage]
+    props: [gage_pipe]
+    pose: {dagny: 'staring across at the river, speaking low', gage: 'taking the cold pipe out of his mouth, watching'}
+    blocking: the big woman on the left, the captain on the right, both watching the river
+    shot: medium shot of the big woman and the captain watching
+    action: the big red-braided woman stares across at the river; the captain beside her slowly takes his pipe out of his mouth
+    lighting: grey dawn light
+    text:
+      - {type: speech, speaker: dagny, text: 'Where''s the rest of it?'}
+  - id: p41
+    frame: bleed
+    location: ketter_ford
+    characters: [black_wethers]
+    props: [wethers_banner]
+    camera: {at: company_edge, look_at: ford, lens: normal, height: eye}
+    shot: wide shot across the river of the company wading in a long double line
+    action: the Black Wethers wade into the ford in a long double line, waist-deep, holding their spears up out of the water, the mist round their chests
+    lighting: grey dawn light, white mist
+    text:
+      - {type: narration, text: "They went slowly. You can't go fast in a river."}
+  - id: p42
+    frame: bleed
+    gap: pause
+    location: ketter_ford
+    characters: [ash_drake]
+    pose: {ash_drake: 'low on all four legs, sliding head-first down the steep far bank into the water'}
+    extras: thirty more ash-drakes exactly like it pouring out of the holes under the black willow roots and the fallen mill-race, sliding down the bank in a grey mass like earth giving way
+    camera: {at: company_edge, look_at: far_bank, lens: normal, height: eye}
+    shot: shot across the river at the far bank as the drakes pour out
+    action: 'the whole far bank moves: thirty grey ash-drakes pour out of the holes under the burned roots and slide down the bank in a grey mass into the river'
+    lighting: grey dawn light, ember-red glow in the drakes' throats
+    text:
+      - {type: narration, text: 'They came out all at once, the way they do.'}
+      - {type: narration, text: Thirty of them. More.}
+  - id: p43
+    frame: bleed
+    location: ketter_ford
+    characters: [ash_drake, black_wethers]
+    pose: {ash_drake: 'low in the water, smashing into the front rank of men, only its head and back above the water'}
+    camera: {at: company_edge, look_at: ford, lens: normal, height: eye}
+    shot: wide shot of the drakes hitting the front rank in midstream
+    action: 'the drakes hit the front rank in the river: spears go up, men go down, the brown water closes over them'
+    lighting: grey dawn light, churning water
+    text:
+      - {type: narration, text: "A man in a river is a great deal slower than a drake.", at: [0.329, 0.06]}
+  - id: p44
+    frame: bleed
+    location: ketter_ford
+    characters: [ash_drake, black_wethers]
+    pose: {ash_drake: 'standing chest-deep in the river, head thrust forward, spitting a jet of burning black tar across the water, low on all four legs'}
+    extras: burning tar spreading on the surface of the water in sheets of orange flame; white steam boiling up all round the men in the middle of the ford
+    camera: {at: company_edge, look_at: ford, lens: normal, height: eye}
+    shot: wide shot as the river turns to fire and steam
+    action: drakes standing in the water spit jets of burning black tar across it; the tar burns on the water, the mist turns orange, and the river boils up in white steam round the men in the middle so you can't see who is standing; no fire breath, no streams of flame from the mouths
+    lighting: orange light of burning tar through white steam and mist
+    text:
+      - {type: narration, text: You couldn't see who was standing and who wasn't. You could only hear it., at: [0.674, 0.941]}
+  - id: p45
+    frame: full
+    location: ketter_ford
+    characters: [wethers_captain]
+    pose: {wethers_captain: 'waist-deep in the river, sword raised high, shouting, turning to his men'}
+    extras: men in black sheepskin struggling in the steam around him; drakes' backs in the water
+    shot: medium shot of the grey-bearded captain in the steam, sword up
+    action: waist-deep in the boiling white steam the grey-bearded captain holds his sword up high, shouting, trying to pull his men back into a line
+    lighting: orange glow through white steam
+  - id: p46
+    frame: inset
+    location: ketter_ford
+    characters: [dagny]
+    pose: {dagny: 'teeth clenched, fists clenched on the axe haft, eyes on the river'}
+    shot: close-up of the big woman's face, teeth gritted
+    action: the big woman's freckled face, teeth gritted, eyes fixed on the river
+    lighting: grey dawn light with an orange glow from the river
+    text:
+      - {type: speech, speaker: dagny, text: "Go."}
+      - {type: speech, speaker: dagny, text: "Go, go, go. Send someone. Somebody *go*.", at: [1.16, 0.2], to: [0.505, 0.448]}
+  - id: p47
+    frame: wide
+    location: ketter_ford
+    characters: [halden_knights, radiants]
+    props: [dawn_banners]
+    pose: {radiants: 'sitting their white horses a little apart, very still, a faint warm white-gold light round their edges'}
+    camera: {at: [40, 38], look_at: rise, lens: tele, height: low}
+    shot: long-lens shot up the field to the unmoving line on the rise
+    action: the white line of knights on the rise hasn't moved; the banners still hang limp; the Church's men sit their horses a little apart, very still, faintly glowing
+    lighting: grey dawn light; faint warm white-gold glow at the edges of the Church's men
+    text:
+      - {type: narration, text: The white line hadn't moved., at: [0.714, 0.686]}
+  - id: p48
+    frame: full
+    location: ketter_ford
+    characters: [halden, halden_horse]
+    pose: {halden: 'sitting his horse bareheaded, chin resting on one gauntleted hand, watching the ford, not smiling', halden_horse: standing}
+    shot: medium close shot of the young commander watching with his chin on his hand
+    action: the golden-haired young knight sits his horse with his chin on his gauntleted hand, watching the ford below as calmly as a man watching a game of chess
+    lighting: grey dawn light
+    text:
+      - {type: narration, text: The way you'd watch a game of chess., at: [0.218, 0.613]}
+  - id: p49
+    frame: inset
+    location: ketter_ford
+    characters: [gage]
+    pose: {gage: 'putting the pipe away inside his coat, face hard, looking up at the rise'}
+    shot: close shot of the captain putting his pipe away
+    action: the captain tucks his pipe away inside his coat, his face hard, eyes on the rise
+    lighting: grey dawn light
+    text:
+      - {type: speech, speaker: gage, text: "He's holding them.", at: [-0.153, 0.144], to: [0.403, 0.222]}
+  - id: p50
+    frame: inset
+    location: ketter_ford
+    characters: [halden_knights]
+    pose: {halden_knights: one knight on the rise lifting a long horn to his lips}
+    shot: close shot of a knight on the rise blowing a long horn
+    action: on the rise a knight in a white surcoat lifts a long brass horn to his lips and blows
+    lighting: grey morning light
+    text:
+      - {type: narration, text: "The Wethers lasted a long time. Longer than they should have.", at: [1.033, 0.045]}
+      - {type: narration, text: Then a horn. I thought it was the knights at last. It was the levies., at: [1.026, 0.983]}
+  - id: p51
+    frame: bleed
+    location: ketter_ford
+    characters: [levy_men]
+    extras: hundreds of farm men in their own coats with pitchforks and old spears and woodsmen's axes streaming down the black field into the river; a halberd sticking up at the back of them
+    camera: {at: [34, 36], look_at: [60, 46], lens: wide, height: eye}
+    shot: wide shot as the levies stream past down the field into the water
+    action: a long untidy mass of farm men with pitchforks and old spears goes past down through the black field and into the steaming river
+    lighting: grey morning light, steam on the river
+    text:
+      - {type: narration, text: "sent in to hold up what was left of the Wethers until the drakes were tired.", at: [0.708, 0.99]}
+  - id: p52
+    frame: full
+    location: ketter_ford
+    characters: [petch, ned_coster, will_carrow, jem_hatch]
+    pose: {petch: wading into the river with his boar-spear levelled, ned_coster: wading in behind him holding his pitchfork over his head with both hands, will_carrow: wading in with his spear, jem_hatch: wading in at the back with the rusty halberd}
+    blocking: the thin gamekeeper in front on the right, waist-deep; the stout red-bearded man behind him in the middle with the pitchfork over his head; the gangly lad on the left with his spear; the big bald man with the halberd at the back
+    shot: medium-wide shot of the Ashgrove men going into the water
+    action: 'the Ashgrove men wade into the river: the thin gamekeeper first with his boar-spear, the stout farmer holding his pitchfork over his head with both hands as if the water were the danger, the gangly lad with his spear, the big man with the halberd behind'
+    lighting: grey morning light, steam ahead of them
+    text:
+      - {type: narration, text: 'At the back of them, the men of Ashgrove.'}
+  - id: p53
+    frame: full
+    location: ketter_ford
+    characters: [wren, gage]
+    pose: {wren: 'turning to the captain, speaking', gage: 'not answering, looking up at the rise'}
+    blocking: the small lad on the left turned toward the captain; the captain on the right looking away up the rise
+    shot: medium shot of the lad turning to the captain
+    action: the lad turns to the captain; the captain doesn't answer, his eyes on the rise behind them
+    lighting: grey morning light
+    text:
+      - {type: speech, speaker: wren, text: Captain.}
+  - id: p54
+    frame: full
+    location: ketter_ford
+    characters: [gage, iron_company]
+    pose: {gage: 'turning toward the river, spear in hand, speaking not loudly'}
+    shot: medium shot of the captain turning to the river with his spear
+    action: the captain turns to the river with a spear in his hand, the company gathering behind him
+    lighting: grey morning light
+    text:
+      - {type: narration, text: A second horn. Two notes. Free companies.}
+      - {type: speech, speaker: gage, text: "Iron Company.", to: [0.569, 0.418], at: [0.739, 0.238]}
+      - {type: speech, speaker: gage, text: "With me.", to: [0.551, 0.415], at: [0.346, 0.343]}
+  - id: p55
+    frame: bleed
+    scene_break: true
+    location: ketter_ford
+    characters: [wren, iron_company]
+    pose: {wren: 'running down off the bank into the water, sword in hand, no glow, no light, no sparks: her power is held down'}
+    positions:
+      wren: [44, 42]
+    camera:
+      at: [46, 50]
+      look_at: [42, 40]
+      lens: wide
+      height: low
+    shot: low wide shot from the water as the company runs in
+    action: the company runs down off the bank into the shallows in a wave of spray, the small lad among them with a sword
+    lighting: grey morning light, steam, spray
+    text:
+      - {type: narration, text: The water was cold enough to stop your heart.}
+  - id: p56
+    frame: full
+    location: ketter_ford
+    characters: [wren]
+    pose: {wren: 'waist-deep in the river, wading hard against the current, sword held up, no glow, no light, no sparks: her power is held down'}
+    extras: white steam all round; vague shapes of men shouting in it
+    shot: medium shot of the lad wading waist-deep through the steam
+    action: the lad wades waist-deep through white steam, the current pulling at her, the sword held up out of the water
+    lighting: white steam lit orange from burning tar
+    text:
+      - {type: narration, text: The smell was burned hair and wet scales and blood., at: [0.69, 0.884]}
+      - {type: narration, text: I knew where the levy was. I went for them., at: [0.628, 1.011]}
+  - id: p57
+    frame: wide
+    location: ketter_ford
+    characters: [ash_drake, wren]
+    pose: {ash_drake: 'swimming low in the water at her, only its head and spined back showing, like a log, low on all four legs under water', wren: 'turning toward it, sword coming up, no glow, no light,
+        no sparks: her power is held down'}
+    blocking: the drake coming in from the left low in the water; the lad on the right
+    shot: wide low shot across the water
+    action: a drake comes at the lad out of the steam, low in the water with only its head and grey back showing, like a log
+    lighting: white steam, orange glow
+  - id: p58
+    frame: full
+    location: ketter_ford
+    characters: [wren, ash_drake]
+    pose: {wren: 'driving the sword straight down into the top of the drake''s head with both hands, no glow, no light, no sparks: her power is held down', ash_drake: 'struck, head in the water, dead, no glow'}
+    shot: medium shot as the sword goes down into the drake's head
+    action: the lad drives the sword straight down through the top of the drake's flat head with both hands; water explodes up round them
+    lighting: white steam, orange glow
+  - id: p59
+    frame: inset
+    location: ketter_ford
+    characters: [wren]
+    pose: {wren: 'jaw clenched, straining, no glow, no light, no sparks: her power is held down'}
+    shot: close-up of the lad's face under the helm, straining
+    action: the lad's face under the helm, jaw clenched, straining against something inside
+    lighting: white steam, orange glow
+    text:
+      - {type: narration, text: I held it at Tempered., at: [-0.031, 0.1]}
+      - {type: narration, text: 'In the water, with the cold, it was like running uphill with a sack on my back.', at: [-0.046, 0.982]}
+  - id: p60
+    frame: bleed
+    location: ketter_ford
+    characters: [levy_men, ash_drake]
+    pose: {levy_men: 'packed in a tight knot back to back in the river, spears and pitchforks pointing out all round', ash_drake: 'circling the knot low in the water, darting in'}
+    extras: four more ash-drakes circling the knot of men in the water like dogs round sheep; a few last men in black sheepskin among the farm men
+    camera: {at: [50, 54], look_at: [62, 60], lens: wide, height: high}
+    shot: wide high shot of the knot of levy men in midstream with drakes circling
+    action: in the middle of the ford the levy men stand in a tight knot with their backs to the deep water, spears and pitchforks out all round, while drakes circle them, darting in and dragging a man out
+    lighting: white steam lit orange
+    text:
+      - {type: narration, text: There were not many Wethers left.}
+      - {type: narration, text: The drakes went round the levy the way dogs go round sheep., at: [0.681, 0.966]}
+  - id: p61
+    frame: inset
+    gap: pause
+    location: ketter_ford
+    props: [rusty_halberd]
+    shot: close insert of a rusty halberd falling into the water
+    action: a rusty old halberd topples sideways and falls into the churning brown water, nobody's hand on it
+    lighting: white steam, orange glow
+    style_ref: panels/16-p94.png
+  - id: p62
+    frame: full
+    location: ketter_ford
+    characters: [will_carrow, ash_drake]
+    pose: {will_carrow: 'his spear driven into the drake''s neck, being dragged off his feet into the water with it', ash_drake: thrashing in the water with a spear in its neck}
+    shot: medium shot of the farm lad going under with the drake
+    action: the gangly farm lad has his old spear in a drake's neck; the thrashing drake drags him off his feet and the two of them go under together
+    lighting: white steam, orange glow
+    text:
+      - {type: narration, text: Will Carrow.}
+  - id: p63
+    frame: full
+    location: ketter_ford
+    characters: [wren]
+    pose: {wren: 'surging through the waist-deep water as fast as she can, sword up, no glow, no light, no sparks: her power is held down'}
+    shot: medium shot of the lad driving through the water
+    action: the lad drives through the waist-deep water toward the place, spray flying, too slow
+    lighting: white steam, orange glow
+    text:
+      - {type: narration, text: As fast as Tempered goes. It wasn't fast enough.}
+  - id: p64
+    frame: full
+    location: ketter_ford
+    characters: [ash_drake]
+    props: [armoury_spear]
+    pose: {ash_drake: 'dead, floating on its side in the water, no glow, an old spear standing up out of its neck'}
+    shot: medium shot of the dead drake floating with the spear in it
+    action: a dead drake floats on its side in the brown water with an old spear standing up out of its neck; there is nobody holding the spear
+    lighting: white steam, the glow gone
+    style_ref: panels/16-p94.png
+    text:
+      - {type: narration, text: There was nobody holding the spear., at: [0.289, 0.226]}
+  - id: p65
+    frame: inset
+    location: ketter_ford
+    characters: [wren]
+    pose: {wren: 'staring down into the brown water, searching'}
+    shot: close shot of the lad staring down into the water
+    action: the lad stares down into the moving brown water, searching it
+    lighting: white steam
+    text:
+      - {type: narration, text: The current had him., at: [-0.054, 0.689]}
+      - {type: narration, text: "There's a thing you learn in a line. You don't stop for the one you've lost. You go to the next one.", at: [0.022, 0.955]}
+      - {type: narration, text: "I'd made that twenty yards at Tempered, no faster. I didn't let myself count what it had cost."}
+  - id: p66
+    frame: full
+    location: ketter_ford
+    characters: [ned_coster, ash_drake]
+    pose: {ned_coster: 'on his back in a foot of water, held under, jabbing the pitchfork blindly up with both hands', ash_drake: 'standing over him low on all four legs with its two front feet on his chest, pressing him under'}
+    positions: {ned_coster: [52, 58]}
+    camera: {at: [46, 56], look_at: [52, 58], lens: normal, height: low}
+    shot: medium shot of the drake standing on the farmer in the shallows
+    action: in a foot of water at the edge of the knot the stout red-bearded farmer lies on his back in a foot of water with a drake's front feet on his chest, held under, jabbing his pitchfork up blindly at its belly
+    lighting: white steam, orange glow
+    text:
+      - {type: narration, text: "The next one was Ned Coster."}
+  - id: p67
+    frame: full
+    location: ketter_ford
+    characters: [wren, ash_drake]
+    pose: {wren: 'kicking the drake hard in the ribs from the side, no glow, no light, no sparks: her power is held down', ash_drake: 'knocked sideways off its feet into deeper water, low on all four legs'}
+    shot: medium shot of the kick
+    action: the lad comes in from the side and kicks the drake in the ribs; it goes off the farmer sideways into the deeper water
+    lighting: white steam, spray
+    text:
+      - {type: narration, text: Everything Tempered allowed.}
+  - id: p68
+    frame: full
+    location: ketter_ford
+    characters: [wren, ned_coster]
+    pose: {wren: 'hauling the farmer up out of the water by the collar of his coat with one hand, sword in the other, no glow, no light, no sparks: her power is held down', ned_coster: 'being dragged up out of the river, choking'}
+    shot: medium shot of the lad dragging the farmer up by the collar
+    action: the small lad drags the stout choking farmer up out of the river by the collar of his coat and throws him back toward the knot of spears
+    lighting: white steam
+  - id: p69
+    frame: full
+    location: ketter_ford
+    characters: [wren, ash_drake]
+    pose: {wren: 'thrusting the sword into the drake''s open mouth, no glow, no light, no sparks: her power is held down', ash_drake: 'lunging with its mouth wide open and the glow at the back of its throat,
+        low on all four legs'}
+    shot: medium shot as the drake lunges and the sword goes into its mouth
+    action: the drake comes at the lad with its mouth wide open and the red glow deep in its throat; she drives the sword into its mouth to make it bite
+    lighting: ember-red glow from the drake's throat through steam
+    text:
+      - {type: narration, text: I put my sword into its mouth to make it bite.}
+  - id: p70
+    frame: inset
+    gap: pause
+    location: ketter_ford
+    characters: [ash_drake]
+    pose: {ash_drake: 'jaws clamped shut on a sword blade, snapping it'}
+    shot: extreme close-up of the drake's jaws clamping on the sword blade
+    action: the drake's black teeth clamp shut on the narrow blade and it snaps
+    lighting: ember-red glow
+  - id: p71
+    frame: bleed
+    location: ketter_ford
+    characters: [wren]
+    props: [broken_sword]
+    pose: {wren: staring at the broken hilt in her hand; only her hand and the hilt in frame}
+    shot: close insert of a small hand holding a snapped sword hilt
+    action: a small hand in a leather cuff holds the hilt of a sword with only a hand's breadth of jagged blade left on it
+    lighting: white steam
+    text:
+      - {type: narration, text: The arming sword I'd learned on at eight., at: [0.695, 0.205]}
+      - {type: narration, text: I'd known all summer it wouldn't last., at: [0.728, 0.948]}
+  - id: p72
+    frame: full
+    location: ketter_ford
+    characters: [wren, ash_drake]
+    props: [levy_pitchfork]
+    pose: {wren: 'snatching up a floating pitchfork from the water at her knee, no glow, no light, no sparks: her power is held down', ash_drake: 'shaking its head, choking, coming on again, low on all
+        four legs'}
+    shot: medium shot as she grabs the floating pitchfork
+    action: the drake chokes and shakes its head and comes on again; the lad has dropped the hilt and snatches up a pitchfork floating at her knee
+    lighting: white steam, ember glow
+  - id: p73
+    frame: full
+    location: ketter_ford
+    characters: [wren, ash_drake]
+    props: [levy_pitchfork]
+    pose: {wren: 'leaning her whole weight on the pitchfork, its three tines driven into the drake''s eye, no glow, no light, no sparks: her power is held down', ash_drake: 'pinned, dying, no glow'}
+    shot: medium shot of the lad leaning on the pitchfork
+    action: the lad drives all three tines of the pitchfork into the drake's eye and leans her weight on the shaft until it stops moving
+    lighting: white steam, the glow fading
+    text:
+      - {type: narration, text: The way he should have., at: [0.281, -0.017]}
+  - id: p74
+    frame: bleed
+    gap: pause
+    location: ketter_ford
+    characters: [dagny, gage, bram_hessel, corin_hessel, ash_drake]
+    props: [hessel_crossbow]
+    pose: {dagny: 'wading through the steam swinging her axe like a woodsman, roaring', gage: 'with a spear in one hand, holding a levy man up by the belt with the other', bram_hessel: on the near bank shooting a crossbow across the river, corin_hessel: 'beside him on the bank, spanning his crossbow', ash_drake: 'struck, falling back in the water'}
+    blocking: the big woman on the left in the water swinging her axe; the captain in the middle holding a man up by the belt; the two straw-blond crossbowmen small on the bank in the background on the right
+    shot: wide shot of the company coming through the steam
+    action: the big red-braided woman comes through the steam swinging her axe like a woodsman, roaring; the captain wades in with a spear in one hand, holding a man up by the belt with the other; on the bank behind them the twins shoot into the far bank
+    lighting: white steam lit orange
+    text:
+      - {type: narration, text: "After that it was ordinary."}
+  - id: p75
+    frame: bleed
+    location: ketter_ford
+    characters: [iron_company, levy_men, ash_drake]
+    pose: {iron_company: standing shoulder to shoulder in a straight line across the water with spears out, levy_men: standing in the line with them, ash_drake: 'breaking off, turning back, low on all four legs'}
+    camera: {at: [62, 48], look_at: [62, 64], lens: wide, height: eye}
+    shot: wide shot along the line of men in the river
+    action: sellswords and farm men stand shoulder to shoulder in one straight line across the water, spears out; the drakes break against it and turn back
+    lighting: the steam thinning, grey light
+    text:
+      - {type: narration, text: 'A line is all a drake is afraid of. Men standing together, not moving.', at: [0.616, 1.053]}
+  - id: p76
+    frame: full
+    location: ketter_ford
+    characters: [wren]
+    props: [wethers_spear]
+    pose: {wren: 'in the line, thrusting with a long spear, no glow, no light, no sparks: her power is held down'}
+    shot: medium shot of the lad in the line with a long spear
+    action: the lad stands in the line thrusting with a long spear taken off a dead man
+    lighting: grey light, thinning steam
+    text:
+      - {type: narration, text: 'I saved some men and didn''t save others, the way you do.', at: [0.658, 0.948]}
+  - id: p77
+    frame: bleed
+    location: ketter_ford
+    characters: [iron_company, ash_drake]
+    pose: {iron_company: 'climbing up through the black roots on the far bank with spears, digging at the holes', ash_drake: retreating into the holes}
+    camera: {at: [60, 70], look_at: willow_brake, lens: wide, height: low}
+    shot: wide low shot up the far bank as the company climbs into the burned roots
+    action: the drakes go back up the far bank into the holes, and the sellswords climb after them up through the black roots with spears, digging them out
+    lighting: grey late-morning light, smoke
+    text:
+      - {type: narration, text: "It took until noon.", at: [0.736, 1.1]}
+  - id: p78
+    frame: bleed
+    scene_break: true
+    location: ketter_ford
+    characters: [iron_company, wren, dagny]
+    pose: {wren: 'sitting in the mud at the top of the far bank, head down, exhausted', dagny: 'sitting beside her in the mud, the axe across her knees', iron_company: 'sitting in the mud along the bank,
+        exhausted'}
+    blocking: the exhausted company sits in the mud along the top of the far bank in the foreground; below them the quiet ford with bodies against the gravel bar; the army on the black fields across the
+      river
+    positions:
+      wren: [58, 78]
+      dagny: [61, 78]
+    camera:
+      at: [66, 84]
+      look_at: [50, 56]
+      lens: wide
+      height: high
+    shot: wide high shot from the far bank over the sitting company to the quiet ford
+    action: the survivors sit in the mud along the top of the far bank; below them the ford is quiet, and bodies of men and of wingless grey ash-drakes (long, low, lizard-like, four short legs, slate-grey scales, no wings) lie together against the gravel bar, the current going round them
+    lighting: grey noon light, drifting smoke
+    text:
+      - {type: narration, text: Sir Halden's knights came down when it was over.}
+  - id: p79
+    frame: bleed
+    location: ketter_ford
+    characters: [halden_knights, halden, halden_horse]
+    props: [dawn_banners]
+    pose: {halden: 'riding at the head of the column in his helm, visor up', halden_horse: walking}
+    camera: {at: far_bank_top, look_at: ford, lens: normal, height: high}
+    shot: wide shot of the white column riding into the ford
+    action: the knights ride into the ford at a walk in a long white column two by two with the banners up, their horses picking their way between the dead men and the dead wingless grey ash-drakes (long, low and lizard-like, no wings); the young commander rides at the front in his silver helm
+    lighting: grey noon light
+    text:
+      - {type: narration, text: "Sir Halden was at the front. He'd put his helmet on.", at: [0.705, 1.171]}
+  - id: p80
+    frame: bleed
+    location: ketter_ford
+    characters: [radiants]
+    pose: {radiants: 'two warrior-priests standing in the burned willows, arms flung out, great arcs of warm white-gold light pouring from them into the holes'}
+    camera: {at: [40, 74], look_at: willow_brake, lens: wide, height: low}
+    shot: wide low shot of two priests burning out the holes with light
+    action: up in the burned willows two of the Church's men fling out their arms and great arcs of warm white-gold light pour off them into the holes, burning them out; the light is huge and beautiful over the black roots
+    lighting: dazzling warm white-gold light with a faint sunburst shape in its flare against grey sky
+    text:
+      - {type: narration, text: "It was very beautiful. Everybody on the rise behind us cheered.", at: [0.344, 0.976]}
+  - id: p81
+    frame: full
+    location: ketter_ford
+    characters: [halden, halden_horse, wren]
+    pose: {halden: 'riding past at a walk in his helm with the visor up, looking down and nodding kindly', halden_horse: walking, wren: 'sitting in the mud with her head down, the helm hiding her face'}
+    blocking: the knight on the tall bay towering on the right, close enough to touch; the small lad sitting in the mud in the foreground on the left, head down
+    positions: {halden: [60, 76], wren: [58, 78]}
+    shot: low shot from the mud up at the knight riding past
+    action: the young knight in his silver helm rides past close enough to touch, looks down at the men sitting in the mud and nods to them kindly; the lad in the foreground keeps her head down
+    lighting: grey noon light
+    text:
+      - {type: narration, text: 'He nodded to us kindly, the way you''d nod to men who''d held your horse.'}
+      - {type: narration, text: 'He''d never once, in two lives, looked twice at a man sitting in the mud.', at: [0.675, 0.959]}
+  - id: p82
+    frame: bleed
+    scene_break: true
+    location: ford_camp
+    characters: [herald, halden_knights, iron_company, levy_men]
+    props: [herald_scroll]
+    pose: {herald: standing under the standard reading from an unrolled scroll by torchlight}
+    extras: the whole army crowded round in the dark, torches held up
+    shot: wide shot of the herald reading under the standard by torchlight
+    action: under the tall standard in the middle of the camp a herald in a crimson-and-gold tabard reads from a long scroll by torchlight to the whole army crowded round in the dark
+    lighting: night, flickering torchlight
+    text:
+      - {type: narration, text: 'They read his dispatch that night, so the whole army could hear.'}
+      - {type: narration, text: '*Sir Halden Brask, commanding the King''s vanguard in the Eastmarch, to His Majesty, greeting.*'}
+  - id: p83
+    frame: full
+    location: ford_camp
+    characters: [herald]
+    props: [herald_scroll]
+    pose: {herald: 'reading aloud from the scroll, head up'}
+    shot: medium shot of the herald reading
+    action: the herald reads aloud from the scroll, his face lit by torches
+    lighting: night, torchlight
+    text:
+      - {type: narration, text: "Sir Halden had forced the crossing at Ketter's Ford against a great pack of drakes,", at: [0.322, -0.034]}
+      - {type: narration, text: "having first drawn the beasts into the water by a stratagem,", at: [0.304, 0.068]}
+      - {type: narration, text: 'The Radiants of the Dawn, by whose fire the enemy had been destroyed.', at: [0.322, 0.884]}
+  - id: p84
+    frame: bleed
+    location: ford_camp
+    characters: [black_wethers]
+    props: [wethers_sword]
+    extras: nineteen men in black sheepskin round a small fire; a broadsword laid on the ground across an empty place in their circle
+    shot: wide shot across the camp to the Wethers' small fire
+    action: on the far side of the camp nineteen men in black sheepskin sit round a small fire; a broadsword lies across the empty place in the circle where their captain should have sat
+    lighting: night, a small red fire
+    style_ref: panels/16-p94.png
+    text:
+      - {type: narration, text: "The Black Wethers had gone into the river eighty strong."}
+      - {type: narration, text: 'Nineteen sat round their fire that night,'}
+      - {type: narration, text: with their captain's sword across the empty place., at: [0.7, 0.937]}
+      - {type: narration, text: "Their name hadn't been in it.", at: [0.713, 1.058]}
+    ratio: 1
+  - id: p85
+    frame: full
+    location: ford_camp
+    characters: [gage, dagny, old_tam]
+    pose: {gage: 'sitting on his stool with his hands hanging between his knees, looking at the fire', dagny: 'sitting on her bucket, scowling at the fire', old_tam: 'spitting into the fire, turning away toward the pot'}
+    blocking: the captain on his stool in the middle; the big woman on the left; the old cook on the right, turning away
+    shot: medium shot of the company round their fire
+    action: round the fire the captain sits on his stool with his hands between his knees, looking at the flames; the big woman scowls; the old cook spits in the fire and turns away to his pot
+    lighting: night, firelight
+    text:
+      - {type: speech, speaker: dagny, text: "A stratagem.", to: [0.29, 0.331], at: [0.423, 0.266]}
+      - {type: speech, speaker: old_tam, text: "Eighty men.", at: [0.739, 0.511], to: [0.83, 0.369]}
+  - id: p86
+    frame: full
+    location: ford_camp
+    characters: [wren]
+    props: [broken_sword]
+    pose: {wren: 'sitting at the edge of the firelight, bareheaded, turning the broken sword hilt over in her lap'}
+    shot: medium shot of the girl at the edge of the firelight
+    action: the lad sits at the edge of the firelight, turning a broken sword hilt over in her lap
+    lighting: night, the edge of the firelight
+    text:
+      - {type: narration, text: I'd fished it out of the shallows.}
+  - id: p87
+    frame: inset
+    location: ford_camp
+    characters: [gage]
+    pose: {gage: 'looking across the fire at the broken hilt, speaking gruffly'}
+    shot: close shot of the captain looking across the fire
+    action: the captain looks across the fire at the broken hilt
+    lighting: night, firelight
+    text:
+      - {type: speech, speaker: gage, text: "We'll get you a proper one,", at: [-0.223, 0.685], to: [0.365, 0.3]}
+      - {type: speech, speaker: gage, text: "when we're paid.", at: [0.372, 1.068], to: [0.372, 0.316]}
+  - id: p88
+    frame: full
+    scene_break: true
+    location: hospice_ward
+    characters: [petch, wounded_men]
+    pose: {petch: 'standing just inside the big doors, holding his cap in both hands, looking along the rows', wounded_men: on the cots}
+    shot: medium shot of the gamekeeper standing inside the barn doors
+    action: the thin gamekeeper in his long leather coat stands just inside the big barn doors, his cap in his hands, looking along the rows of cots
+    lighting: grey daylight from the open doors
+    text:
+      - {type: narration, text: 'Brindle, on the third day, in my habit.', at: [0.288, -0.012]}
+      - {type: narration, text: I'd been on the wards two hours when Petch walked in., at: [0.323, 0.112]}
+  - id: p89
+    frame: full
+    location: hospice_ward
+    characters: [petch, wren, wounded_men]
+    props: [hospice_cot]
+    pose: {petch: 'standing at the foot of the cot, looking down at her for a long moment', wren: 'kneeling by the cot with a basin, looking up', wounded_men: a man lying on the cot}
+    blocking: the novice kneeling by the cot on the left, looking up; the gamekeeper standing at the cot's foot on the right with his cap in his hands
+    shot: medium shot of the gamekeeper at the foot of the cot, the novice kneeling
+    action: 'the gamekeeper stands at the end of the cot and looks down at the kneeling novice for a long moment: at her coif, her habit, the basin'
+    lighting: grey daylight
+    text:
+      - {type: speech, speaker: petch, text: "My lady.", to: [0.626, 0.19], at: [0.53, 0.248]}
+      - {type: speech, speaker: wren, text: "Petch."}
+  - id: p90
+    frame: full
+    location: hospice_ward
+    characters: [petch]
+    pose: {petch: 'turning his cap round and round in his hands, eyes down, swallowing'}
+    shot: medium close shot of the gamekeeper turning his cap
+    action: the gamekeeper turns his cap round in his hands and swallows
+    lighting: grey daylight
+    text:
+      - {type: speech, speaker: petch, text: "We lost Will. Will Carrow. And Jem. At the ford.", to: [0.49, 0.27], at: [0.248, 0.074]}
+      - {type: speech, speaker: petch, text: "Will went down with a drake. Nobody saw where.", to: [0.523, 0.297], at: [0.723, 0.469]}
+  - id: p91
+    frame: inset
+    location: hospice_ward
+    characters: [wren]
+    pose: {wren: 'kneeling, looking up, her face very still'}
+    shot: close-up of the novice's still face in the coif
+    action: the novice's face in the white coif, very still
+    lighting: grey daylight
+    text:
+      - {type: speech, speaker: wren, text: "I'm sorry.", to: [0.479, 0.457], at: [1.067, 0.12]}
+      - {type: narration, text: "I'd seen where. I'd been twenty yards off.", at: [1.146, 0.762]}
+  - id: p92
+    frame: full
+    location: hospice_ward
+    characters: [petch, wren]
+    pose: {petch: looking round the barn at the rows and the Sisters, wren: kneeling by the cot}
+    extras: Sisters moving along the rows; a boy with a bandaged arm being laid on a cot
+    blocking: the gamekeeper standing on the right looking round the barn; the novice kneeling on the left
+    shot: medium shot of the gamekeeper looking round the ward
+    action: the gamekeeper looks round the barn, at the rows and the Sisters, at a boy with a burned arm being laid on a cot
+    lighting: grey daylight
+    text:
+      - {type: speech, speaker: petch, text: "He was a good lad.", to: [0.704, 0.275]}
+      - {type: speech, speaker: wren, text: "He was.", at: [0.163, 0.11], to: [0.173, 0.351]}
+      - {type: narration, text: "There was more in his face than that. He kept it, the way he'd kept everything for thirty years."}
+      - {type: speech, speaker: petch, text: "I'll tell his lordship you're well, my lady. I'll write. He'll want to know. You look well.", at: [0.597, 0.583], to: [0.721, 0.338]}
+      - {type: speech, speaker: wren, text: "Thank you, Petch.", to: [0.289, 0.515]}
+  - id: p93
+    frame: full
+    location: hospice_ward
+    characters: [petch]
+    pose: {petch: 'giving an awkward stiff bow, cap to his chest, then turning to go'}
+    shot: medium shot of the gamekeeper's awkward bow
+    action: the gamekeeper gives an awkward, stiff bow with his cap held to his chest
+    lighting: grey daylight
+    text:
+      - {type: narration, text: The bow of a man who'd never had to give many.}
+  - id: p94
+    frame: inset
+    location: hospice_ward
+    characters: [wren]
+    props: [wash_basin]
+    pose: {wren: 'kneeling, wringing out a cloth over the basin; only her hands and the basin in frame'}
+    shot: close insert of the novice's hands over the basin
+    action: a girl's hands in grey sleeves wring a cloth slowly over a basin of water
+    lighting: grey daylight
+    text:
+      - {type: narration, text: I didn't look up until my hands had stopped., at: [-0.09, 0.101]}
+  - id: p95
+    frame: full
+    scene_break: true
+    location: novice_tent
+    characters: [wren]
+    props: [maribel_letter, hospice_lamp]
+    pose: {wren: 'sitting on her cot with her back to the tent, reading a letter, bareheaded'}
+    shot: medium shot of the novice reading a letter on her cot
+    action: the novice sits on her cot with her back to the rest of the tent, reading a letter by the lamp
+    lighting: warm lamplight
+    text:
+      - {type: narration, text: "Maribel's letter came on the ninth day."}
+      - {type: narration, text: "*Father read the names at the chapel door on Dawnday,* she wrote.", at: [0.625, 0.865]}
+  - id: p96
+    frame: bleed
+    location: chapel_ground
+    characters: [lord_edric, farm_folk]
+    pose: {lord_edric: 'standing at the chapel''s arched side door reading from a paper, upright', farm_folk: 'standing on the grass in front of him, listening, a young woman in an apron crying'}
+    blocking: the tall gaunt lord on the step of the arched side door on the left; the people of the farms crowded on the grass on the right
+    shot: wide shot of the lord reading the names at the chapel door
+    action: the tall gaunt lord stands at the chapel's arched side door reading names from a paper; the farm people stand on the grass in front of him; a young woman in an apron is crying
+    lighting: grey morning light
+    text:
+      - {type: narration, text: "*He read them out without once stopping, and then he folded the paper up and went in.*"}
+      - {type: narration, text: "*Will Carrow and Jem Hatch. Bess from the laundry hasn't stopped crying.*", at: [0.705, 0.235]}
+      - {type: narration, text: '*Petch wrote that you looked well. Mother made Father read that part twice.*', at: [0.671, 0.335]}
+  - id: p97
+    frame: bleed
+    location: edric_study
+    props: [accounts_book, candle_stub]
+    shot: close insert of an open accounts book by a candle stub
+    action: 'an open accounts book under a short candle stub: column after column of entries, and loose papers of the Crown tucked in its pages'
+    lighting: night, a single candle
+    style_ref: panels/16-p94.png
+    text:
+      - {type: narration, text: "*Father is up every night with the accounts.*"}
+      - {type: narration, text: "*Your wage came at quarter-day, under the hospice seal. Father entered it in the book himself.*", at: [0.32, 0.913]}
+      - {type: narration, text: "*It is the only line in silver; the rest is paper.*", at: [0.257, 1.027]}
+    ratio: 1.2
+  - id: p98
+    frame: inset
+    location: novice_tent
+    characters: [wren]
+    props: [maribel_letter]
+    pose: {wren: holding the letter; only her hands and the last lines of the letter in frame}
+    shot: close insert of the end of the letter in her hands
+    action: a girl's hands hold the last page of a letter; the slanting writing ends in a single initial
+    lighting: warm lamplight
+    text:
+      - {type: narration, text: "*Tell me about the wards. Tell me something true. I know you won't.*"}
+      - {type: narration, text: "*M.*"}
+  - id: p99
+    frame: full
+    location: novice_tent
+    characters: [wren]
+    props: [pens, hospice_lamp]
+    pose: {wren: sitting on her cot writing on a sheet of paper on her knee}
+    shot: medium shot of the novice writing on her knee
+    action: the novice writes a letter on a sheet of paper on her knee by the lamp
+    lighting: warm lamplight
+    text:
+      - {type: narration, text: 'I wrote back about the boy''s arm, which would mend, and Agnet''s horehound, which was vile.'}
+      - {type: narration, text: 'All of it true. Nothing about the river, or a spear with nobody holding it.', at: [0.634, 1.023]}
+  - id: p100
+    frame: tall
+    location: hospice_ward
+    characters: [wren, mother_hild]
+    pose: {wren: handing a sealed letter across the table, mother_hild: 'sitting at her table, taking the letter without looking up'}
+    blocking: the novice standing on the left; the old Mother sitting at the table on the right, head down
+    shot: medium shot of the novice handing the letter to the Mother
+    action: the novice hands a sealed letter across the little table; the old Mother takes it without looking up
+    lighting: grey morning light
+

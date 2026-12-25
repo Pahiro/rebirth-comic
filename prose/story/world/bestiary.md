@@ -8,6 +8,10 @@ the way a soldier would, and the panel shows it.
 
 ## The rules
 
+- **Drakes are frightening to everyone but Wren** (Bennet, 2026-12-22). Bolts blind, ordinary blades skid off the scales, and a
+  shield line only holds. Killing one takes several people getting in under the foreleg, and usually costs one of them. Only a
+  mana edge cuts scale. Old ch 45 (the twins kill one with two bolts, Dagny kills one alone) breaks this and gets rewritten.
+
 - **Tiers stay as they are** (`power-and-seal.md`, "The dragon ladder"). Drakes are animals driven by hunger.
   Old drakes are any kind that has lived long enough to learn. True dragons have one drive. Elders have a
   dominion. From arc 2 on, a drake heart gives Wren nothing, whatever its kind.

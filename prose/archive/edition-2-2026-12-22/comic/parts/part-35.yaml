@@ -1,0 +1,664 @@
+# Part 35: The Lane (prose/chapters/ch-35.md). End of summer, year 3, days before Harrow's End.
+# She goes as the soldier: the jerkin and cap from behind the second beam, the linen bound, the sword in sacking, on the
+# grey, by the hill road. From the last rise, the Cobb valley and the shape on the gate. Rook at seven, a small grave
+# judge: "You've got thinner." "Did you bring one?" The heron ("He's standing in water." "Is it yours?" "It's near
+# mine."); "Now there's five." "I'll need another bar." Her hand, not the sleeve. The kitchen: Marta shelling beans,
+# Davy sent to the beck; the curate wants to "close the entry" and will send a clerk to the hills; "There isn't a
+# sister"; the lady with a basket and a groom is remarked on; "It's not her fault"; the shepherd's hut above Tarn Beck.
+# "They want to put me in a book." "I was in a list." "You won't be." "You said that." "All right." Dusk: the clerk at the
+# empty stone, the little book, the long look at the five figures on the gate; "I'm looking for the chapel" (it's
+# behind him); "I should have thought a lad would ride it." He wanted to see who'd answer. Last light: "I mean to stay."
+# "When?" Her eyes, the colour of new ice, and at the angle something that isn't ice. "Soon." "All right." She walks
+# back up alone and climbs the bar again to watch the road, the heron in her lap.
+# FLAG for Bennet: the lane's geography. Part 29 put the gate at the top of the lane and the thorn tree and stone at the
+# bottom; ch 35 has her talk "from the bar" as Wren stops at the thorn tree, and has them walk "past the thorn tree and the
+# empty stone" to "the gate". The script keeps the farm as drawn: the yard gate at the top, the parting at the bottom by
+# the thorn and the stone, and Rook climbs back onto the yard gate.
+# Looks: Wren as Ash with the flat cap and the mended jerkin; Rook at seven, hair cut straight at the chin, the brown
+# frock an inch too short (derived from the prose); Marta with her sleeves rolled. The Fenn farm at the end of summer.
+# Memory panel made locally with memory_panel.py (not sent to Instinct): p56 from 11-p20.
+# New: fenn_kitchen (sheet); applewood_heron (sheet); lane_clerk (sheet).
+# DRAFT 2026-12-10 for Bennet's review.
+part: 35
+part_title: The Lane
+cover: p07
+panels:
+  # ── The soldier ─────────────────────────────────────────────────────────────
+  - id: p01
+    frame: full
+    scene_break: true
+    location: ashgrove_stables
+    characters: [wren]
+    pose: {wren: 'in the dark of an empty stall, pulling a man''s leather jerkin on over a linen shirt, her back to the viewer'}
+    facing: {wren: back}
+    shot: medium shot from behind in a dark stall
+    action: before light in the empty stall, with her back to the horses, she pulls on the old leather jerkin over the bound linen
+    lighting: dark before dawn, one lantern
+    text:
+      - {type: narration, text: "I went as the soldier."}
+  - id: p02
+    frame: inset
+    location: ashgrove_stables
+    characters: [wren]
+    pose: {wren: 'pulling a flat brown cap down over her cropped hair'}
+    shot: close-up
+    action: she pulls the flat cap down low over her cropped hair
+    lighting: lantern
+    text:
+      - {type: narration, text: "A soldier on a grey horse. That was all Rook had ever known of me."}
+  - id: p03
+    frame: full
+    location: manor_front
+    characters: [wren, rusk_horse]
+    pose: {wren: 'leading the old grey out through the dark home farm, cap low', rusk_horse: 'walking'}
+    shot: medium shot in the dark
+    action: before light the lad leads the old grey out through the home farm gate, a long sacking bundle across its withers
+    props: [sword_in_sacking]
+    lighting: the dark before dawn
+  - id: p04
+    frame: wide
+    location: snow_road
+    characters: [wren, rusk_horse]
+    pose: {wren: 'riding the old grey at a walk, a long sacking bundle across the withers', rusk_horse: walking}
+    shot: wide shot of a rider on a hill road
+    action: by the hill road through green country, the new thatch pale on rebuilt barns, the stubble yellow as a fox, rooks on the ploughland, a lad rides an old grey horse with a long bundle in sacking across its withers
+    props: [sword_in_sacking]
+    lighting: end-of-summer morning sun
+    focus: [0.5, 0]
+  - id: p05
+    frame: bleed
+    location: fenn_hill
+    characters: [wren, rusk_horse]
+    pose: {wren: 'sitting the grey at the top of the rise, looking down', rusk_horse: 'standing'}
+    facing: {wren: back}
+    shot: wide shot from behind the rider over a valley
+    action: at the top of the last rise she stops the grey and looks down at the whole Cobb valley in the sun, the hill farms in their folds, the beck going down through the alders, and far off at the end of a lane a small grey house with a barn and a thorn tree
+    lighting: late summer afternoon sun
+  - id: p06
+    frame: inset
+    location: fenn_farm
+    characters: [rook]
+    pose: {rook: 'tiny and far off, sitting on the top bar of a gate'}
+    shot: telephoto of a small farm gate far off
+    action: far off, the gate at the top of the lane, and a small shape on it
+    props: [fenn_gate]
+    lighting: late summer afternoon
+    text:
+      - {type: narration, text: "I could see the shape on it."}
+  # ── The gate ────────────────────────────────────────────────────────────────
+  - id: p07
+    frame: tall
+    scene_break: true
+    location: fenn_farm
+    characters: [rook]
+    pose: {rook: 'sitting on the top bar of the gate with her back against the post, feet hooked under the second bar, hands in her lap, watching the lane'}
+    shot: low shot up at the girl on the gate
+    action: the small girl sits on the top bar of the gate with her back against the post and her feet hooked under the second bar, watching the lane; beside her on the bar the fox, the hare, the horse with the red saddle and the little knight stand in a row
+    props: [fenn_gate, applewood_fox, applewood_hare, captain, applewood_knight]
+    lighting: late summer afternoon
+  - id: p08
+    frame: full
+    location: fenn_farm
+    characters: [rook]
+    pose: {rook: 'sitting on the gate, grave as a small judge'}
+    shot: medium close-up
+    action: she's seven now, wrists sticking out of her sleeves, knees sharp, black hair cut straight across at the chin with kitchen scissors, a small round face beginning to find its bones; a very small, very grave judge
+    props: [fenn_gate]
+    lighting: late summer afternoon
+    text:
+      - {type: narration, text: "She was seven now."}
+  - id: p09
+    frame: full
+    location: fenn_farm
+    characters: [rook, wren, rusk_horse]
+    pose: {rook: 'on the gate, not moving', wren: getting down from the grey just below the gate, rusk_horse: standing}
+    shot: medium shot
+    action: she watches him come the whole length of the lane without moving; he gets down below the gate
+    props: [fenn_gate]
+    lighting: late summer afternoon
+    text:
+      - {type: speech, speaker: rook, text: "You've got thinner.", at: [0.129, 0.07], to: [0.616, 0.168]}
+      - {type: speech, speaker: wren, text: "Have I?", at: [0.307, 0.249], to: [0.57, 0.385]}
+  - id: p10
+    frame: full
+    location: fenn_farm
+    characters: [rook]
+    pose: {rook: considering him from the bar}
+    shot: medium close-up
+    action: she considers him
+    props: [fenn_gate]
+    lighting: late summer afternoon
+    text:
+      - {type: speech, speaker: rook, text: "Yes. Marta says you've got to be fed.", at: [0.164, 0.086], to: [0.39, 0.283]}
+      - {type: speech, speaker: offpanel, text: "Marta's right."}
+      - {type: speech, speaker: rook, text: "Marta's always right."}
+  - id: p11
+    frame: full
+    location: fenn_farm
+    characters: [rook, wren]
+    pose: {rook: 'slid off the gate, standing in front of him, her head at his hip, looking at the sacking on the saddle', wren: standing}
+    shot: medium two-shot
+    action: she slides off the gate and stands in front of him; she comes up to his hip; she looks at his hands, his face, and very carefully at the sacking across the saddle
+    lighting: late summer afternoon
+    text:
+      - {type: speech, speaker: rook, text: "Did you bring one?", at: [0.228, 0.524], to: [0.551, 0.496]}
+  - id: p12
+    frame: inset
+    location: ashgrove_stables
+    characters: [wren]
+    pose: {wren: 'only her hands in frame carving a little wooden bird with a knife by lantern light'}
+    shot: extreme close-up
+    action: by a stable lantern, a knife shaping a small heron out of a bit of limewood
+    props: [carving_knife]
+    lighting: lantern, night
+    text:
+      - {type: narration, text: "Three nights in the loft, Hob keeping watch."}
+  - id: p13
+    frame: inset
+    location: fenn_farm
+    characters: [rook]
+    pose: {rook: 'only her small hands in frame holding a little carved heron'}
+    shot: extreme close-up of a carving in small hands
+    action: a little carved heron on one leg in two small hands, the neck drawn in, the beak a hair too long
+    props: [applewood_heron]
+    lighting: late summer afternoon
+  - id: p14
+    frame: full
+    location: fenn_farm
+    characters: [rook]
+    pose: {rook: 'turning the heron over, feeling its edges with her thumb, very serious'}
+    shot: medium close-up
+    action: she turns it over and feels the edges with her thumb, like a woman checking a loaf
+    props: [applewood_heron]
+    lighting: late summer afternoon
+    text:
+      - {type: speech, speaker: rook, text: "He's standing in water."}
+      - {type: speech, speaker: offpanel, text: "He's on a marsh."}
+  - id: p15
+    frame: full
+    location: fenn_farm
+    characters: [rook, wren]
+    pose: {rook: looking up at him, wren: looking down}
+    shot: medium two-shot
+    action: she looks up
+    props: [applewood_heron]
+    lighting: late summer afternoon
+    text:
+      - {type: speech, speaker: rook, text: "I know. Is it yours?"}
+      - {type: speech, speaker: wren, text: "It's near mine.", at: [0.424, 0.109], to: [0.564, 0.203]}
+  - id: p16
+    frame: full
+    location: fenn_farm
+    characters: [rook]
+    pose: {rook: 'setting the heron down at the end of the row on the top bar and straightening it'}
+    shot: medium shot along the gate
+    action: she walks along the gate and sets the heron down at the end of the row, the fox, the hare, the horse, the knight, and straightens it
+    props: [fenn_gate, applewood_fox, applewood_hare, captain, applewood_knight, applewood_heron]
+    lighting: late summer afternoon
+  - id: p17
+    frame: inset
+    location: fenn_farm
+    characters: []
+    style_ref: panels/22-p07.png
+    shot: close shot along the top bar of a gate
+    action: five little wooden figures in a row along the weathered top bar of a gate, the heron at the end
+    props: [fenn_gate, applewood_fox, applewood_hare, captain, applewood_knight, applewood_heron]
+    lighting: late summer afternoon
+    text:
+      - {type: speech, speaker: offpanel, text: "Now there's five."}
+  - id: p18
+    frame: full
+    location: fenn_farm
+    characters: [rook, wren]
+    pose: {rook: stepping back to look at the row, wren: standing beside the gate}
+    shot: medium two-shot
+    action: she steps back to look at the row
+    props: [fenn_gate]
+    lighting: late summer afternoon
+    text:
+      - {type: speech, speaker: rook, text: "I'll need another bar.", at: [0.556, 0.177], to: [0.707, 0.385]}
+      - {type: speech, speaker: wren, text: "I'll bring you a bar.", at: [0.493, 0.441], to: [0.341, 0.319]}
+      - {type: speech, speaker: rook, text: "You always say that.", at: [0.484, 0.678], to: [0.707, 0.339]}
+  - id: p19
+    frame: inset
+    location: fenn_farm
+    characters: [wren]
+    pose: {wren: 'looking at the row of figures on the gate, the corner of his mouth moving'}
+    shot: close-up
+    action: the lad looks at the row of little figures
+    lighting: late summer afternoon
+  - id: p20
+    frame: full
+    location: fenn_farm
+    characters: [rook, wren]
+    pose: {rook: 'taking his hand, leading him toward the house', wren: letting himself be led}
+    shot: medium shot from behind
+    action: she takes his hand, not his sleeve, and leads him toward the house
+    lighting: late summer afternoon
+    text:
+      - {type: speech, speaker: rook, text: "Marta's in the kitchen. She's got a face on.", at: [0.751, 0.146], to: [0.643, 0.342]}
+  # ── The kitchen ─────────────────────────────────────────────────────────────
+  - id: p21
+    frame: full
+    scene_break: true
+    location: fenn_kitchen
+    characters: [marta_fenn]
+    pose: {marta_fenn: 'at the table shelling beans into a basin very fast, not looking up, sleeves rolled to the elbow'}
+    shot: medium shot
+    action: the broad widow sits at the table shelling beans into a basin with a speed that says she's been at it an hour; she doesn't look up
+    lighting: firelight and a small deep window
+  - id: p22
+    frame: full
+    location: fenn_kitchen
+    characters: [wren, rook]
+    pose: {wren: 'sitting on the settle by the fire', rook: 'sitting on the floor with her back against his shins, a little wooden horse in her lap'}
+    shot: medium shot
+    action: she jerks her chin at the settle and he sits; the girl sits on the floor with her back against his shins and the little horse in her lap
+    props: [captain]
+    lighting: firelight
+  - id: p23
+    frame: inset
+    location: fenn_kitchen
+    characters: [davy_fenn]
+    pose: {davy_fenn: 'half seen in the dark back-kitchen doorway, ducking away'}
+    shot: medium shot of a dark doorway
+    action: a gangly boy half seen in the dark back-kitchen doorway vanishes
+    lighting: dim
+    text:
+      - {type: speech, speaker: offpanel, text: "Davy. Take the cow to the beck. You can stay there till I call.", at: [-0.101, 0.728]}
+  - id: p24
+    frame: inset
+    location: fenn_farm
+    characters: [davy_fenn]
+    pose: {davy_fenn: 'leading a brown cow down toward the beck, looking back nervously'}
+    shot: medium shot
+    action: the gangly boy leads the cow out of the yard toward the beck, looking back nervously at the soldier's grey; the gate claps behind him
+    lighting: late summer afternoon
+    text:
+      - {type: sfx, text: "clap"}
+  - id: p25
+    frame: full
+    location: fenn_kitchen
+    characters: [marta_fenn]
+    pose: {marta_fenn: 'shelling a pod, speaking to the beans'}
+    shot: medium close-up
+    action: she says it to the beans
+    lighting: firelight
+    text:
+      - {type: speech, speaker: marta_fenn, text: "I've had the curate again. A fortnight ago. He asked for the niece.", at: [0.703, 0.515], to: [0.507, 0.217]}
+  - id: p26
+    frame: full
+    location: fenn_kitchen
+    characters: [marta_fenn]
+    pose: {marta_fenn: setting a pod down}
+    shot: medium close-up
+    action: she sets a pod down
+    lighting: firelight
+    text:
+      - {type: speech, speaker: marta_fenn, text: "I'd told him in the spring she'd be gone. And now it's autumn, and he says, very civil, that he's come to close the entry.", at: [0.477, 0.67], to: [0.502, 0.302]}
+  - id: p27
+    frame: inset
+    location: fenn_kitchen
+    characters: [rook]
+    pose: {rook: 'gone still against his legs'}
+    shot: close-up
+    action: the girl goes still against his legs
+    lighting: firelight
+    text:
+      - {type: speech, speaker: offpanel, text: "Close it how?"}
+  - id: p28
+    frame: full
+    location: fenn_kitchen
+    characters: [marta_fenn]
+    pose: {marta_fenn: wiping her hands on her apron}
+    shot: medium close-up
+    action: she wipes her hands on her apron
+    lighting: firelight
+    text:
+      - {type: speech, speaker: marta_fenn, text: "The new Luminant's order. Every child found and entered, by seven. A child moved out has to be entered at her new parish.", at: [0.673, 0.66], to: [0.575, 0.231]}
+      - {type: speech, speaker: marta_fenn, text: "I said my sister had moved. He said he'd send a clerk. To find the girl. In person.", at: [0.281, 0.896], to: [0.454, 0.418]}
+  - id: p29
+    frame: full
+    location: fenn_kitchen
+    characters: [marta_fenn]
+    pose: {marta_fenn: 'looking straight at him, perfectly calm, not blinking'}
+    shot: close-up
+    action: she looks at him then, her broad weathered face perfectly calm, not blinking
+    lighting: firelight
+    text:
+      - {type: speech, speaker: marta_fenn, text: "There isn't a sister, my lad. You know there isn't.", at: [0.235, 0.534], to: [0.436, 0.288]}
+      - {type: speech, speaker: offpanel, text: "I know."}
+  - id: p30
+    frame: full
+    location: fenn_kitchen
+    characters: [marta_fenn]
+    pose: {marta_fenn: starting on another pod}
+    shot: medium close-up
+    action: she starts on another pod
+    lighting: firelight
+    text:
+      - {type: speech, speaker: marta_fenn, text: "There's a lady who comes on the first Dawnday of the month with a basket and a groom.", at: [0.272, 0.505], to: [0.479, 0.242]}
+      - {type: speech, speaker: marta_fenn, text: "She holds the child's hand, and goes away again.", at: [0.744, 0.502], to: [0.524, 0.266]}
+      - {type: speech, speaker: marta_fenn, text: "A lady with a groom is a thing the lane remarks upon.", at: [0.532, 0.815], to: [0.525, 0.29]}
+  - id: p31
+    frame: inset
+    location: fenn_kitchen
+    characters: [wren]
+    pose: {wren: 'on the settle, mouth dry'}
+    shot: close-up
+    action: his mouth has gone dry
+    lighting: firelight
+    text:
+      - {type: speech, speaker: wren, text: "Maribel.", at: [0.222, 0.75], to: [0.48, 0.475]}
+  - id: p32
+    frame: full
+    location: fenn_kitchen
+    characters: [marta_fenn]
+    pose: {marta_fenn: dropping beans in the basin}
+    shot: medium close-up
+    action: she drops the beans in the basin
+    lighting: firelight
+    text:
+      - {type: speech, speaker: marta_fenn, text: "I don't ask. But it's a lane of thirty houses. They'd talk about a duke in a smock.", at: [0.641, 0.487], to: [0.494, 0.249]}
+      - {type: speech, speaker: marta_fenn, text: "It's not her fault. I wouldn't have you think it was.", at: [0.225, 0.682], to: [0.39, 0.33]}
+  - id: p33
+    frame: full
+    location: fenn_kitchen
+    characters: [wren, marta_fenn]
+    pose: {wren: on the settle, marta_fenn: 'at the table, steady'}
+    shot: medium two-shot
+    action: the two of them across the kitchen
+    lighting: firelight
+    text:
+      - {type: speech, speaker: wren, text: "I don't. I'd have done the same."}
+      - {type: speech, speaker: marta_fenn, text: "There's the shepherd's hut on the fell above Tarn Beck.", at: [0.594, 0.474], to: [0.817, 0.216]}
+      - {type: speech, speaker: marta_fenn, text: "If that clerk comes again, Davy takes her up there, and I say she's gone to her sister's.", at: [0.289, 0.731], to: [0.766, 0.269]}
+  - id: p34
+    frame: full
+    location: fenn_kitchen
+    characters: [rook]
+    pose: {rook: 'sitting with her back against his shins and her chin on her knees, the heron in her lap, looking at the fire'}
+    shot: medium shot from behind her
+    action: the girl sits with her chin on her knees and the heron in her lap, looking at the fire; he can't see her face
+    props: [applewood_heron]
+    lighting: firelight
+    text:
+      - {type: speech, speaker: rook, text: "They want to put me in a book.", at: [0.154, 0.07], to: [0.326, 0.357]}
+      - {type: speech, speaker: offpanel, text: "No."}
+  - id: p35
+    frame: full
+    location: fenn_kitchen
+    characters: [rook]
+    pose: {rook: 'turning the heron over in her hands, with precise contempt'}
+    shot: close-up
+    action: she turns the heron over, with a curious, precise contempt, as if she'd thought about it a good while
+    props: [applewood_heron]
+    lighting: firelight
+    text:
+      - {type: speech, speaker: rook, text: "I'm not in a book. I wasn't in a book when I was in the barn. I was in a list.", at: [0.274, 0.723], to: [0.289, 0.486]}
+      - {type: speech, speaker: rook, text: "I don't want to be on a list.", at: [0.683, 0.79], to: [0.362, 0.488]}
+  - id: p36
+    frame: full
+    location: fenn_kitchen
+    characters: [rook, wren]
+    pose: {rook: 'leaning her head back against his knee, eyes shut', wren: 'on the settle, looking down at her'}
+    shot: medium two-shot
+    action: she leans her head back against his knee and shuts her eyes
+    lighting: firelight
+    text:
+      - {type: speech, speaker: wren, text: "You won't be.", at: [0.145, 0.052], to: [0.385, 0.258]}
+      - {type: speech, speaker: rook, text: "You said that.", at: [0.67, 0.221], to: [0.616, 0.536]}
+      - {type: speech, speaker: wren, text: "I'm saying it again.", at: [0.302, 0.445], to: [0.431, 0.235]}
+      - {type: speech, speaker: rook, text: "All right.", at: [0.35, 0.64], to: [0.529, 0.573]}
+  # ── The clerk ───────────────────────────────────────────────────────────────
+  - id: p37
+    frame: full
+    location: fenn_kitchen
+    characters: [marta_fenn, wren, rook]
+    pose: {marta_fenn: 'shelling beans at the table, glancing at the two by the fire', wren: 'on the settle, one hand resting on the girl''s hair', rook: 'asleep against his knee'}
+    shot: wide shot of the kitchen
+    action: the widow goes on shelling and glances at the two by the fire; the girl has fallen asleep against the lad's knee
+    lighting: firelight, the window going gold
+  - id: p38
+    frame: wide
+    scene_break: true
+    location: fenn_farm
+    characters: [lane_clerk]
+    pose: {lane_clerk: 'standing at the bottom of the lane by a flat grey stone, head on one side, looking at it'}
+    shot: wide shot down the lane from the thorn tree
+    action: at dusk at the bottom of the lane by the old bridge over the beck, a man in a good dark coat and a flat cap stands at the flat grey stone under the thorn, his head on one side, as if it had said something
+    lighting: dusk
+  - id: p39
+    frame: full
+    location: fenn_farm
+    characters: [wren, rusk_horse]
+    pose: {wren: 'standing in the shadow of the thorn tree with a hand on the grey''s neck, watching', rusk_horse: 'standing'}
+    shot: medium shot
+    action: the lad stands in the thorn's shadow with a hand on the grey's neck and watches him
+    lighting: dusk
+  - id: p40
+    frame: full
+    location: fenn_farm
+    characters: [lane_clerk]
+    pose: {lane_clerk: 'writing in a little book taken from his satchel'}
+    shot: medium shot
+    action: he takes a little book from his satchel and writes in it
+    lighting: dusk
+  - id: p41
+    frame: full
+    location: fenn_farm
+    characters: [lane_clerk]
+    pose: {lane_clerk: 'mopping his face with a handkerchief, turning his head slowly up the lane'}
+    shot: medium close-up
+    action: he mops his face, and then, slowly, turns his head and looks up the lane at the gate
+    lighting: dusk
+  - id: p42
+    frame: inset
+    location: fenn_farm
+    characters: []
+    style_ref: panels/22-p07.png
+    shot: telephoto up the lane at five small figures on a gate bar
+    action: far up the lane, five tiny wooden figures in a row on the top bar of the gate
+    props: [fenn_gate, applewood_fox, applewood_hare, captain, applewood_knight, applewood_heron]
+    lighting: dusk
+    text:
+      - {type: narration, text: "He looked at them for longer than I could count."}
+  - id: p43
+    frame: full
+    location: fenn_farm
+    characters: [lane_clerk, wren, rusk_horse]
+    pose: {lane_clerk: 'stopped by the thorn tree, smiling agreeably, leaning lightly on a stick he doesn''t need', wren: by the grey, rusk_horse: standing}
+    shot: medium two-shot
+    action: he comes up the lane at an easy walk, the stick tapping, and stops by the thorn with an agreeable ordinary face
+    lighting: dusk
+    text:
+      - {type: speech, speaker: lane_clerk, text: "Good evening, lad.", at: [0.226, 0.56], to: [0.336, 0.322]}
+      - {type: speech, speaker: wren, text: "Sir.", at: [0.501, 0.589], to: [0.667, 0.455]}
+      - {type: speech, speaker: lane_clerk, text: "I'm looking for the chapel. The chapel of Cobb's Ford. I was told it was by a bridge.", at: [0.748, 0.799], to: [0.428, 0.577]}
+  - id: p44
+    frame: inset
+    location: fenn_farm
+    characters: []
+    style_ref: panels/22-p07.png
+    shot: medium shot of a small chapel beyond a bridge
+    action: across the little bridge behind him, forty yards off, a small chapel with a bell-cote and a porch and a notice nailed on its door
+    lighting: dusk
+  - id: p45
+    frame: full
+    location: fenn_farm
+    characters: [lane_clerk]
+    pose: {lane_clerk: turning to look behind him with pleasant surprise}
+    shot: medium close-up
+    action: he turns and looks with an air of pleasant surprise
+    lighting: dusk
+    text:
+      - {type: speech, speaker: offpanel, text: "It's behind you, sir."}
+      - {type: speech, speaker: lane_clerk, text: "Is it? So it is. How foolish. Do you live hereabouts?", at: [0.405, 0.537], to: [0.488, 0.348]}
+  - id: p46
+    frame: full
+    location: fenn_farm
+    characters: [wren, lane_clerk]
+    pose: {wren: 'cap low, answering', lane_clerk: glancing at the horse}
+    shot: medium two-shot
+    action: he glances at the grey
+    lighting: dusk
+    text:
+      - {type: speech, speaker: wren, text: "Just passing, sir. With the army. I'm taking a horse to the lines.", at: [0.266, 0.621], to: [0.294, 0.27]}
+      - {type: speech, speaker: lane_clerk, text: "A very good one. I should have thought a lad would ride it.", at: [0.718, 0.705], to: [0.687, 0.217]}
+  - id: p47
+    frame: full
+    location: fenn_farm
+    characters: [lane_clerk]
+    pose: {lane_clerk: 'his right hand holds his cap against his chest, his left hand wipes his forehead with the cuff; his stick leans against the hedge behind him'}
+    shot: medium close-up
+    action: he has taken off his cap and wipes his forehead with his sleeve; exactly two hands in the picture, one with the cap and one at his brow, no stick in his hands
+    lighting: dusk
+    text:
+      - {type: speech, speaker: offpanel, text: "It's not mine, sir."}
+      - {type: speech, speaker: lane_clerk, text: "No. No, of course not. Thank you, lad. The Dawn bless you.", at: [0.683, 0.481], to: [0.531, 0.318]}
+  - id: p48
+    frame: wide
+    location: fenn_farm
+    characters: [lane_clerk]
+    pose: {lane_clerk: 'stopped on the little bridge, looking back up openly'}
+    shot: wide shot down to the bridge
+    action: at the bridge he stops and looks up once, quite openly, at the thorn tree and the gate; then he goes over it and his dark coat goes small between the hedges
+    lighting: dusk
+  - id: p49
+    frame: inset
+    location: fenn_farm
+    characters: [wren, rusk_horse]
+    pose: {wren: 'only her hand in frame clenched in the grey mane', rusk_horse: 'only the mane in frame'}
+    shot: extreme close-up
+    action: her hand has gone to a fist in the grey's mane
+    lighting: dusk
+    text:
+      - {type: narration, text: "He asked for a chapel he was standing in front of. He wanted to see who'd answer."}
+  # ── Soon ────────────────────────────────────────────────────────────────────
+  - id: p50
+    frame: wide
+    location: fenn_farm
+    characters: []
+    style_ref: panels/22-p07.png
+    shot: wide shot of an empty lane at dusk
+    action: the empty lane at dusk, the hedges dark, the little bridge and the village roofs below
+    lighting: dusk
+  - id: p51
+    frame: wide
+    scene_break: true
+    location: fenn_farm
+    characters: [wren, rook, rusk_horse]
+    pose: {wren: 'leading the grey down the lane', rook: 'walking beside the horse with her hand up on its shoulder as high as she can reach', rusk_horse: 'walking'}
+    shot: wide shot down the lane
+    action: in the last light the lad leads the grey down the lane and the girl walks beside it with her hand up on its shoulder as high as she can reach
+    lighting: last light
+  - id: p52
+    frame: full
+    location: fenn_farm
+    characters: [rook, wren]
+    pose: {rook: 'standing on a flat stone by the thorn tree to be taller, looking at him', wren: standing by the grey}
+    shot: medium two-shot
+    action: at the bottom by the thorn tree and the empty stone she stops and stands up on the stone and looks at him
+    lighting: last light
+    text:
+      - {type: speech, speaker: rook, text: "Are you coming back?"}
+      - {type: speech, speaker: wren, text: "Yes.", at: [0.469, 0.098], to: [0.579, 0.144]}
+  - id: p53
+    frame: full
+    location: fenn_farm
+    characters: [rook]
+    pose: {rook: 'sharp, her small grave face set'}
+    shot: medium close-up
+    action: she says it sharply
+    lighting: last light
+    text:
+      - {type: speech, speaker: rook, text: "I know. You always come back. I mean to stay."}
+  - id: p54
+    frame: inset
+    location: fenn_farm
+    characters: [wren]
+    pose: {wren: 'looking at her, wishing he were someone else'}
+    shot: close-up
+    action: he'd have given a great deal to be someone else
+    lighting: last light
+    text:
+      - {type: speech, speaker: wren, text: "I know you do.", at: [0.204, 0.696], to: [0.378, 0.497]}
+      - {type: speech, speaker: offpanel, text: "When?"}
+  - id: p55
+    frame: full
+    gap: pause
+    location: fenn_farm
+    characters: [rook]
+    pose: {rook: 'looking up, perfectly still'}
+    shot: extreme close-up of her eyes
+    action: in the dusk her eyes are the colour of new ice, very pale and very clear, and at the edge of the light, at a certain angle, the colour goes to something that isn't ice at all, a faint warm glint
+    lighting: dusk, the last light catching her eyes at an angle
+  - id: p56
+    frame: inset
+    location: barn_pen
+    style_ref: false
+    shot: close-up of a tiny pale-eyed child's face, as a faded memory
+    action: a tiny starved child turns her face up into a thin line of light, mostly eyes, pale ice-coloured eyes; the image washed out like a memory
+    lighting: faded, desaturated memory tones with a soft white vignette, lantern
+    text:
+      - {type: narration, text: "I had seen it the day I met her, in a pen, by a lantern."}
+  - id: p57
+    frame: full
+    location: fenn_farm
+    characters: [wren]
+    pose: {wren: 'looking down at her, the word heavy'}
+    shot: close-up
+    action: so many things it could have been
+    lighting: dusk
+    text:
+      - {type: speech, speaker: wren, text: "Soon.", at: [0.11, 0.043], to: [0.245, 0.147]}
+  - id: p58
+    frame: full
+    location: fenn_farm
+    characters: [rook]
+    pose: {rook: 'looking all the way through him, face perfectly still'}
+    shot: close-up
+    action: she looks all the way through him, reading it, as she has read it from a hundred mouths in a pen with a peg on the outside
+    lighting: dusk
+    text:
+      - {type: narration, text: "Tonight. Soon. I'm coming back. She knew what the words weighed."}
+  - id: p59
+    frame: inset
+    location: fenn_farm
+    characters: [rook]
+    pose: {rook: 'nodding once'}
+    shot: close-up
+    action: she nods
+    lighting: dusk
+    text:
+      - {type: speech, speaker: rook, text: "All right."}
+  - id: p60
+    frame: tall
+    location: fenn_farm
+    characters: [rook]
+    facing: {rook: back}
+    pose: {rook: 'walking back up the lane alone, back straight, short black hair standing up at the crown'}
+    shot: low shot up the lane from behind her
+    action: she climbs down and walks back up the lane toward the house, alone, in the dusk, without looking round, her back straight and her short black hair standing up at the crown
+    lighting: dusk
+  - id: p61
+    frame: wide
+    location: fenn_hill
+    characters: [wren, rusk_horse]
+    pose: {wren: 'at the top of the rise on the grey, looking back', rusk_horse: standing}
+    facing: {wren: back}
+    shot: wide shot from behind the rider down the valley
+    action: at the top of the hill he looks back for the first time; far below, at the end of the lane, a small figure has climbed up again on the gate to watch him go
+    lighting: deep dusk
+    focus: [0, 0]
+  - id: p62
+    frame: full
+    location: fenn_farm
+    characters: [rook]
+    pose: {rook: 'sitting on the top bar of the gate with the heron in her lap, watching the road, not waving'}
+    shot: telephoto of the girl on the gate in the dusk
+    action: she sits on the gate with the heron in her lap and watches the road, the way she learned to watch it, as if somebody might come
+    props: [fenn_gate, applewood_heron, applewood_fox, applewood_hare, captain, applewood_knight]
+    lighting: deep dusk
+    text:
+      - {type: narration, text: "She didn't wave."}

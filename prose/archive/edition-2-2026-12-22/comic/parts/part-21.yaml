@@ -1,0 +1,1229 @@
+# Part 21: The Gate in Spring (source/ch-21.md). Year 2, spring; the binding is already done (end of part 20).
+# The march north through the burned country coming back green. The hill farmer: forty sheep, a cow, a shepherd's
+# boy; "There's a big one." / "An old one." The quarry (mapped): the twins on the left rim, Dagny's spears across
+# the mouth, five drakes that only look. The old drake comes over the rim behind the twins. She runs; the binding
+# takes her breath for the first time ("Breathe from the top. Short. Like a singer."). Brenna's sword across the
+# foreleg; the milky eye; held at Tempered; Corin's bolt; under the jaw; it goes off the rim through the end kiln
+# roof. The twins get the credit. Night: the heart in the broken kiln, mirrored on 5/p68-p71 (silhouette, the heart
+# held up, the lines up the arms, ash from open hands): a mouthful, and the hunger now knows. Tam: six silver gone.
+# "Back by dark, lad." The thorn tree in flower; Hob and two horses; Rook on the gate won't come down ("It's been
+# spring for days"); Maribel in the blue habit sees the soldier; Rook runs to the lady with Captain repainted.
+# Behind the barn: "I don't want to know." / "Come home at midwinter." / "I will." The thread to their door.
+# "The lady cried." "Before twenty. You said." She knows she won't make it.
+# Captions only for what the picture can't show (comic rule 8). Verbatim callbacks: "Come home at midwinter" (new
+# plant for ch 28) only; "I don't want to know" is Maribel's own echo of ch 12's "I don't want to know. I just want
+# you to come back." (planned in ending-and-arcs.md).
+# Looks: Ash in the half-helm at 16 (new sheet); bareheaded Ash at 16 (wren v52) for the fire and the kiln at night;
+# Maribel at about 20 in a dark-blue riding habit (new); Hob in his good coat (new); the hill farmer, the old drake,
+# the bay mare and the cob (new). New places: the north road in spring, the hill farm, the lime quarry (mapped; the
+# end kiln broken from p37), the broken kiln at night, the hill camp; the Fenn farm in spring (ledger, new sheet).
+# Props: captain_painted, maribel_basket, quarry_heart (sheets); belt_knife, hen_eggs.
+# Mirrors: p47-p50 = 5/p68-p71 (the first heart, at eight). p98/p102 = 19/p49-p50 (the three on the bar).
+part: 21
+part_title: The Gate in Spring
+cover: p73
+panels:
+  # ── The march north ─────────────────────────────────────────────────────────
+  - id: p01
+    frame: bleed
+    scene_break: true
+    location: north_road_spring
+    extras: "a long column of a sellsword company marching away up the road, small with distance: men on foot with spears over their shoulders, a few riders, two covered carts"
+    shot: high wide shot along the road
+    action: the long column of the company marches away north up the rutted road between black fields hazed with thin new green, small with distance under a pale spring sky
+    lighting: pale clear spring morning light
+    style_ref: panels/19-p86.png
+    text:
+      - {type: narration, text: "We marched north for seven days."}
+  - id: p02
+    frame: wide
+    location: north_road_spring
+    characters: [wren, rusk_horse]
+    pose: {wren: 'riding the grey at a walk, looking aside at the farmhouse', rusk_horse: walking}
+    extras: a man up on the farmhouse roof laying new thatch; other riders of the column ahead
+    blocking: the lad on the grey rides along the road on the left; on the right of the road a burned stone farmhouse with blackened walls has a half-finished roof of raw yellow new thatch, a man up on it working
+    shot: medium-wide side shot along the road
+    action: the helmeted lad rides past a burned farmhouse whose blackened walls carry a raw yellow half-finished new roof of thatch, a man up on it laying straw; black fields hazed with new green behind
+    lighting: pale spring sun
+    focus: [0.5, 0]
+  - id: p03
+    frame: inset
+    location: north_road_spring
+    shot: extreme close-up of a roadside ditch
+    action: bright new green grass shoots coming up thickly through black ash and charred stubble at the bottom of a ditch, one burned black twig across them
+    lighting: pale spring sun
+    style_ref: panels/19-p17.png
+  # ── The farmer ──────────────────────────────────────────────────────────────
+  - id: p04
+    frame: wide
+    scene_break: true
+    location: hill_farm_gate
+    characters: [quarry_farmer, gage]
+    extras: the company halted on the track behind, men and horses, small
+    blocking: the tall gaunt farmer stands at his field gate on the left; the captain stands facing him on the right, the halted company behind on the track
+    shot: medium-wide shot at the farm gate
+    action: a tall gaunt grey farmer with a shepherd's crook meets the captain at his field gate, the empty stone sheepfold behind him, the company halted on the track
+    lighting: cool bright afternoon, high cloud
+    text:
+      - {type: narration, text: "The Crown had sent us."}
+    focus: [0.5, 0.3]
+  - id: p05
+    frame: inset
+    location: hill_farm_gate
+    shot: close shot of the top of the sheepfold wall
+    action: torn tufts of grey fleece caught on the rough stones of an empty sheepfold wall, the fold behind empty, the gate hanging open
+    lighting: cool afternoon light
+    style_ref: panels/19-p17.png
+    text:
+      - {type: narration, text: "Forty sheep. A cow. A shepherd's boy."}
+  - id: p06
+    frame: full
+    location: hill_farm_gate
+    characters: [quarry_farmer]
+    pose: {quarry_farmer: "pointing up the hill with his crook, his tired eyes on it"}
+    shot: medium close shot of the farmer from slightly below
+    action: the hollow-cheeked farmer points up the hill with his crook, red-rimmed eyes that haven't slept, grey stubble
+    lighting: cool afternoon light
+    text:
+      - {type: speech, speaker: quarry_farmer, text: "A quarry. The old lime workings. They're in the kilns. The stone holds the heat."}
+  - id: p07
+    frame: wide
+    location: hill_farm_gate
+    characters: [quarry_farmer, gage, wren]
+    pose: {quarry_farmer: looking at the captain, gage: 'listening, arms folded', wren: 'standing a little behind the captain, listening'}
+    blocking: the farmer stands on the left at his gate; the captain stands in the middle with his arms folded; the helmeted lad stands a step behind the captain on the right; the white scar of the quarry is high on the hill behind them
+    shot: three-shot at the gate
+    action: the farmer speaks to the captain; the lad listens a step behind; high on the green hill behind them a long white quarry scar
+    lighting: cool afternoon light
+    text:
+      - {type: speech, speaker: quarry_farmer, text: "There's a big one. The others follow it.", to: [0.348, 0.429], at: [0.399, 0.842], wrap: 0.305}
+    focus: [0.5, 0]
+  - id: p08
+    frame: full
+    location: hill_farm_gate
+    characters: [gage, wren]
+    pose: {gage: his eyes slid sideways to the lad without turning his head, wren: looking up at the hill}
+    blocking: the captain in the near foreground on the left, his eyes sliding sideways; the lad just behind him on the right looking up at the hill
+    shot: close two-shot
+    action: the captain's eyes slide sideways to the lad without his head moving; the lad, under the dented helm, looks up at the hill
+    lighting: cool afternoon light
+    text:
+      - {type: narration, text: "He'd taken to doing that."}
+      - {type: speech, speaker: wren, text: "An old one.", to: [0.688, 0.169]}
+  # ── The quarry ──────────────────────────────────────────────────────────────
+  - id: p09
+    frame: bleed
+    scene_break: true
+    location: lime_quarry
+    extras: "a small column of men with spears climbing the cart track into the mouth of the cut, tiny with distance"
+    camera: {at: [30, -30], look_at: [30, 30], lens: wide, height: high}
+    shot: high wide shot down into the quarry from across the valley
+    action: a deep straight cut of white limestone in a green hillside, a row of five black-mouthed stone kilns at the back of it; a small column of men climbs the track into its mouth
+    lighting: grey-blue dawn, a thin mist lying in the bottom of the cut
+    style_ref: panels/19-p86.png
+  - id: p10
+    frame: wide
+    location: quarry_rim
+    characters: [bram_hessel, corin_hessel]
+    pose: {bram_hessel: "lying flat on his front on the grass at the rim, crossbow aimed down into the cut", corin_hessel: "kneeling beside his brother, crossbow at his shoulder"}
+    camera: {at: [2, 20], look_at: [9, 40], lens: normal, height: low}
+    positions: {bram_hessel: [6, 33], corin_hessel: [5, 36]}
+    blocking: the two blond twins are at the grassy edge of the left wall, looking down over it into the cut; the drop is on the right of the frame
+    shot: low shot along the rim behind the twins
+    action: the twins lie and kneel on the grass at the edge of the cut with their crossbows aimed down over the edge; below them the white floor of the quarry
+    lighting: grey dawn
+  - id: p11
+    frame: wide
+    location: lime_quarry
+    characters: [dagny, gage, wren]
+    facing: {dagny: back, gage: back, wren: back}
+    pose: {dagny: "standing in the line, her axe in both hands", gage: "standing in the line", wren: "standing in the line, hand on the sword hilt"}
+    extras: "twenty company spearmen in a line across the track, quilted jacks and steel caps, spears levelled up the cut"
+    camera: {at: [30, -2], look_at: [30, 40], lens: wide, height: eye}
+    positions: {dagny: [28, 8], gage: [32, 8], wren: [34, 8]}
+    blocking: seen from behind, the line of spearmen stretches across the quarry mouth; the big red-braided woman stands in the middle of it, the captain and the slight helmeted lad beside her on the right
+    shot: wide shot from behind the line, looking up the cut
+    action: the line of spears across the mouth of the cut, seen from behind; up the cut, the row of black kiln mouths at the back
+    lighting: grey dawn turning gold at the top of the cut
+    props: [dagny_axe]
+    text:
+      - {type: narration, text: "We waited."}
+  - id: p12
+    frame: tall
+    location: lime_quarry
+    characters: [ash_drake]
+    pose: {ash_drake: "sliding low out of a black kiln mouth onto the ground"}
+    extras: "four more ash-drakes sliding out of the other kiln mouths one after another"
+    camera: {at: [30, 20], look_at: [30, 49], lens: normal, height: low}
+    shot: low shot up the cut at the row of kilns
+    action: grey ash-drakes slide out of the black arched kiln mouths one after another, low to the ground, onto the bare floor littered with wool
+    lighting: the first sun just reaching into the cut, gold on the white rock, mist on the ground
+  - id: p13
+    frame: wide
+    location: lime_quarry
+    characters: [ash_drake]
+    pose: {ash_drake: "standing still, low, head up, staring"}
+    extras: "four more ash-drakes standing beside it in a row, all staring the same way; the line of spearmen small in the distance at the mouth"
+    camera: {at: [30, 44], look_at: [30, 4], lens: normal, height: low}
+    shot: low shot from behind the drakes toward the spear line
+    action: five grey drakes stand still in a row on the bare ground, heads up, staring down the cut at the distant line of spears; they don't come on
+    lighting: gold early sun, long shadows
+    text:
+      - {type: narration, text: "They didn't come on. They just looked."}
+  - id: p14
+    frame: inset
+    location: lime_quarry
+    characters: [gage]
+    pose: {gage: "frowning, his eyes moving along the drakes"}
+    shot: close-up of the captain
+    action: the captain frowns, his eyes moving along the row of drakes
+    lighting: gold early sun
+    text:
+      - {type: narration, text: "There was no big one."}
+  - id: p15
+    frame: full
+    location: lime_quarry
+    characters: [wren]
+    pose: {wren: 'turning his head sharply up and to the left, eyes wide'}
+    shot: close shot of the lad's face under the helm
+    action: under the dented half-helm the lad's head snaps up and round to the left, eyes wide; a faint heat shimmer in the air at the back of his neck
+    lighting: gold early sun
+    text:
+      - {type: narration, text: "I felt it before I saw it."}
+      - {type: shout, speaker: wren, text: "Bram!", at: [0.421, 0.66], to: [0.455, 0.475]}
+  # ── The old drake ───────────────────────────────────────────────────────────
+  - id: p16
+    frame: tall
+    gap: pause
+    location: lime_quarry
+    characters: [bram_hessel, corin_hessel, quarry_drake]
+    pose: {bram_hessel: "lying at the rim aiming down into the cut, not looking back", corin_hessel: "kneeling at the rim, starting to turn his head", quarry_drake: "rising silently over the grassy hilltop behind the twins, head low, jaws closed"}
+    camera: {at: [20, 16], look_at: [6, 36], lens: normal, height: low}
+    positions: {bram_hessel: [7, 33], corin_hessel: [6, 36], quarry_drake: [2, 37]}
+    blocking: from the quarry floor looking up at the left rim, the two twins are small at the top of the white wall; behind them, rising over the grass of the hilltop, the huge pale head and shoulders of the old drake, far bigger than both of them
+    shot: low shot from the quarry floor up at the left rim
+    action: high on the rim the twins aim down into the cut, and behind them, without a sound, the huge pale scarred head and shoulders of an old drake rise over the hilltop, its head alone as big as a man
+    lighting: gold early sun on the rim, the old drake's pale scales catching it
+  - id: p17
+    frame: full
+    location: quarry_rim
+    characters: [quarry_drake]
+    pose: {quarry_drake: "head low and still, looking down at the twins"}
+    shot: close-up of the old drake's head, three-quarter view from its right
+    action: the old drake's broad head, its pale scales cracked like the bark of an old tree, old white scars across them, its right eye milky white and blind, its throat glowing dull red
+    lighting: gold early sun from the side
+    text:
+      - {type: narration, text: "Old drakes learn. That's what makes them old."}
+  - id: p18
+    frame: wide
+    tilt: -4
+    location: lime_quarry
+    characters: [wren, dagny]
+    pose: {wren: "sprinting up the slope of loose white scree, sword drawn, body leaning hard forward", dagny: "roaring, axe raised, far behind in the line"}
+    extras: "the five ash-drakes charging the spear line at last, far behind"
+    camera: {at: [10, 34], look_at: [24, 10], lens: normal, height: high}
+    positions: {wren: [14, 24], dagny: [28, 8]}
+    blocking: the lad runs up the spoil heap toward the camera; far behind and below him on the right the drakes charge the spears and the big woman roars
+    shot: medium-wide shot of the lad running up the spoil heap
+    action: the lad sprints up the long heap of loose white stone, sword out, stones sliding away under his boots; far behind him the five drakes charge the line of spears
+    blur: "the sliding stones under his boots"
+    lighting: gold morning sun
+    props: [brenna_sword, dagny_axe]
+    text:
+      - {type: narration, text: "I was already running."}
+  - id: p19
+    frame: wide
+    location: lime_quarry
+    characters: [dagny, ash_drake]
+    pose: {dagny: 'roaring, bringing her axe down two-handed', ash_drake: lunging onto the spear points}
+    extras: spearmen bracing their spears, more drakes crashing into the line beside it
+    beat: impact
+    react: [white dust and grit thrown up in a cloud, spear shafts bending]
+    camera: {at: [20, 2], look_at: [34, 16], lens: normal, height: low}
+    positions: {dagny: [29, 9], ash_drake: [31, 13]}
+    shot: low shot along the spear line
+    action: the drakes crash into the line of spears; the big red-braided woman roars and swings her axe down at the nearest, white dust thrown up all round
+    lighting: gold morning sun, dust in the light
+    props: [dagny_axe]
+    text:
+      - {type: sfx, text: "RAAAAH", sfx: shout, at: [0.2, 0.837]}
+  - id: p20
+    frame: full
+    location: lime_quarry
+    characters: [wren]
+    pose: {wren: 'stumbling to a stop halfway up the scree, bent over, lips parted, one hand clutching at his ribs'}
+    camera: {at: [20, 14], look_at: [14, 24], lens: tele, height: eye}
+    positions: {wren: [14, 22]}
+    shot: medium shot of the lad on the white scree
+    action: halfway up the heap of white stone the lad stumbles to a stop, bent over, gasping, one hand clutching his ribs over the jerkin, the sword hanging from the other
+    lighting: gold morning sun
+    props: [brenna_sword]
+    text:
+      - {type: narration, text: "Halfway up, I ran out of breath."}
+  - id: p21
+    frame: inset
+    location: lime_quarry
+    characters: [wren]
+    pose: {wren: "gasping, eyes unfocused"}
+    shot: extreme close-up of the lad's eyes under the helm brim
+    action: the lad's eyes swim out of focus; small black spots like flakes of soot float across the picture in front of them
+    lighting: gold morning sun
+    text:
+      - {type: narration, text: "I'd never run out of breath. Not since I was eight."}
+  - id: p22
+    frame: inset
+    location: lime_quarry
+    characters: [wren]
+    pose: {wren: 'chest heaving against the jerkin, hand pressed flat on his ribs'}
+    shot: close shot of the lad's chest and hand
+    action: the front of the lad's leather jerkin heaving in short shallow jerks, his hand pressed flat over his ribs
+    lighting: gold morning sun
+    text:
+      - {type: narration, text: "The linen. Three times round, pulled hard."}
+    focus: [0, 0.5]
+    ratio: 1.5
+  - id: p23
+    frame: tall
+    location: lime_quarry
+    characters: [wren, quarry_drake, bram_hessel]
+    pose: {wren: "bent over on the scree with one hand on his knee, looking up", quarry_drake: "on the rim, a crossbow in its jaws, shaking it like a dog with a rat", bram_hessel: "thrown back on the grass, empty-handed"}
+    camera: {at: [16, 14], look_at: [8, 36], lens: normal, height: low}
+    positions: {wren: [14, 20], quarry_drake: [6, 35], bram_hessel: [8, 33]}
+    blocking: the lad is bent over on the white scree in the foreground at the bottom; high above on the left rim the old drake shakes a crossbow in its jaws and a twin sprawls back from it
+    shot: low shot up the spoil heap to the rim
+    action: the lad, bent double on the white scree with his hand on his knee, looks up; high above him on the rim the old drake has the twin's crossbow in its jaws and shakes it
+    lighting: gold morning sun
+    props: [hessel_crossbow, brenna_sword]
+  - id: p24
+    frame: inset
+    location: lime_quarry
+    characters: [wren]
+    pose: {wren: 'eyes half shut, taking small quick breaths from the top of the chest'}
+    shot: close-up of the lad's face, mouth open
+    action: the lad's eyes half close; he takes small quick shallow breaths through his open mouth, steadying
+    lighting: gold morning sun
+    text:
+      - {type: thought, speaker: wren, text: "Breathe from the top. Short. Like a singer.", at: [1.087, 0.19], wrap: 0.314}
+  - id: p25
+    frame: wide
+    location: quarry_rim
+    characters: [bram_hessel, corin_hessel, quarry_drake]
+    pose: {bram_hessel: 'on his back on the grass, scrambling away with his heels', corin_hessel: 'kneeling a little way off, winding his crossbow', quarry_drake: 'dropping the crossbow and lunging at the twin on the ground, jaws open; a crossbow bolt sticking out of its left shoulder'}
+    beat: windup
+    camera: {at: [5, 22], look_at: [7, 42], lens: normal, height: low}
+    positions: {bram_hessel: [7, 35], corin_hessel: [4, 32], quarry_drake: [6, 41]}
+    blocking: along the rim, the twin on his back is in the middle scrambling away toward the camera; the old drake lunges at him from beyond; the other twin kneels on the left winding his crossbow; the drop into the cut is on the right
+    shot: low shot along the rim
+    action: the twin on his back scrambles away with his heels as the old drake drops the crossbow and comes down at him with its jaws open, a bolt sticking out of its shoulder like a pin in a cushion; his brother kneels winding his crossbow
+    lighting: gold morning sun
+    props: [hessel_crossbow]
+    ratio: 0.8
+    focus: [0, 0.5]
+  - id: p26
+    frame: tall
+    location: quarry_rim
+    characters: [wren, quarry_drake]
+    pose: {wren: "coming over the top of the scree at a run, sword swinging two-handed in a flat arc at the drake's foreleg, body one long diagonal", quarry_drake: "reaching forward for the twin, its foreleg planted"}
+    beat: impact
+    react: [pale bark-like scales splitting above the joint, white grit flying off the rim]
+    foreground: "the sword's edge biting into the pale scales of the foreleg"
+    fx: [{power: wren, from: under the skin of his forearms, to: his hands on the hilt, flow: strike, shape: "thin ember-orange lines under the skin of both forearms, nothing outside the body"}]
+    camera: {at: [3, 30], look_at: [7, 38], lens: normal, height: low}
+    positions: {wren: [5, 34], quarry_drake: [7, 39]}
+    shot: low shot at the drake's foreleg
+    action: the lad, just up onto the turf, puts the sword across the old drake's foreleg above the joint; thin ember lines show under the skin of his forearms
+    lighting: gold morning sun
+    props: [brenna_sword]
+  - id: p27
+    frame: inset
+    location: quarry_rim
+    characters: [quarry_drake]
+    pose: {quarry_drake: foreleg only}
+    shot: extreme close-up of the blade in the scales
+    action: the plain grey sword blade bitten into thick pale bark-like scales, the small hammer shape struck into the steel just below the cross clear to see
+    lighting: gold morning sun
+    props: [brenna_sword]
+    text:
+      - {type: narration, text: "Brenna's sword. The first thing it had cut but air.", at: [-0.095, 0.044]}
+  - id: p28
+    frame: wide
+    tilt: -5
+    location: quarry_rim
+    characters: [wren, quarry_drake]
+    pose: {wren: 'thrown flat on his front on the rim, face down', quarry_drake: 'swinging round, screaming, its long tail sweeping through the air low over the lad'}
+    beat: aftermath
+    react: [the grass flattened under the sweeping tail, white grit sprayed off the rim]
+    blur: the tail, streaking from right to left
+    camera: {at: [2, 30], look_at: [7, 42], lens: wide, height: high}
+    positions: {wren: [6, 38], quarry_drake: [7, 43]}
+    shot: high shot looking down on the rim
+    action: the old drake swings round screaming and its tail sweeps round with it, a hand's breadth over the back of the lad lying flat on the rim
+    lighting: gold morning sun
+    props: [brenna_sword]
+    text:
+      - {type: sfx, text: "SKREEEEE", sfx: shout, at: [0.634, 0.547]}
+  - id: p29
+    frame: inset
+    location: quarry_rim
+    camera: {at: [1, 37], look_at: [14, 41], lens: normal, height: low}
+    positions: {wren: [4, 39]}
+    blocking: the lad crouches near the edge; beyond the edge behind him only empty air and, far across the gap, the grassy top of the far wall level with him
+    characters: [wren]
+    pose: {wren: "coming up out of a roll into a low crouch, sword up"}
+    shot: medium shot, low
+    action: the lad rolls and comes up in a low crouch with the sword up, grit falling off his back
+    lighting: gold morning sun
+    props: [brenna_sword]
+  - id: p30
+    frame: wide
+    location: quarry_rim
+    characters: [wren, quarry_drake]
+    pose: {wren: 'crouched on the turf, sword held low in both hands, facing the drake', quarry_drake: 'side-on along the edge, the drop just behind it, its milky blind right eye turned toward the lad'}
+    camera: {at: [1, 36], look_at: [10, 44], lens: normal, height: eye}
+    positions: {wren: [4, 40], quarry_drake: [8, 44]}
+    blocking: the lad crouches on the turf at the top on the left; the old drake stands side-on along the very edge of the rim on the right, the sheer drop into the cut just behind it, its blind milky eye on the lad's side
+    shot: medium-wide shot along the hilltop to the rim
+    action: the old drake stands side-on at the very edge, the drop into the cut behind it, its milky blind eye toward the lad crouched on the turf with his sword low
+    lighting: gold morning sun, dust drifting up out of the cut
+    props: [brenna_sword]
+    focus: [0.5, 0]
+  - id: p31
+    frame: inset
+    location: quarry_rim
+    characters: [quarry_drake]
+    pose: {quarry_drake: "turning its head so its good black left eye looks straight at the viewer"}
+    shot: close-up of the old drake's head turning
+    action: the old drake turns its head round until its one good small black eye is on us
+    lighting: gold morning sun
+    text:
+      - {type: narration, text: "It knew about its eye."}
+  - id: p32
+    frame: full
+    location: quarry_rim
+    camera: {at: [7, 42], look_at: [3, 39], lens: tele, height: low}
+    positions: {wren: [4, 40]}
+    blocking: behind the lad only a rising green slope and open sky
+    characters: [wren]
+    pose: {wren: "crouched, sword low, breathing short from the top of the chest, sweat on his face, perfectly still"}
+    fx: [{power: wren, from: his chest, to: his forearms, flow: hold, shape: "thin ember lines under the skin of the forearms, faint and pressed down, nothing outside the body, the eyes their own sage green"}]
+    shot: medium close shot of the lad, low angle
+    action: the lad holds still in his crouch with sweat on his face under the helm, breathing short and shallow; faint ember lines show under the skin of his forearms and go no further
+    lighting: gold morning sun
+    props: [brenna_sword]
+    text:
+      - {type: narration, text: "I held it at Tempered. I didn't let go."}
+  - id: p33
+    frame: inset
+    location: quarry_rim
+    camera: {at: [8, 30], look_at: [3, 33], lens: tele, height: eye}
+    positions: {corin_hessel: [4, 32]}
+    blocking: the twin kneels, straw-blond hair, a rising green slope behind him
+    characters: [corin_hessel]
+    pose: {corin_hessel: "kneeling on the grass, crossbow to his shoulder, one eye shut, aiming"}
+    shot: close shot of the twin aiming
+    action: the kneeling twin sights along his crossbow, one eye shut, very steady
+    lighting: gold morning sun
+    props: [hessel_crossbow]
+  - id: p34
+    frame: wide
+    location: quarry_rim
+    camera: {at: [4, 39], look_at: [8, 44], lens: wide, height: low}
+    positions: {quarry_drake: [8, 44]}
+    blocking: the drake rears at the very edge of the rim, only open sky behind and above it
+    characters: [quarry_drake]
+    pose: {quarry_drake: 'rearing back high on its hind legs, blind, screaming, head thrown up; a crossbow bolt standing out of its face where its good eye was'}
+    beat: impact
+    react: [its forefeet clawing at the air, grit spraying off the edge]
+    shot: low shot up at the rearing drake
+    action: the old drake rears back high, screaming, blind now, its head thrown up against the sky
+    lighting: gold morning sun behind it
+    text:
+      - {type: sfx, text: "THOK", sfx: wood}
+    focus: [0.5, 0]
+    ratio: 1
+  - id: p35
+    frame: bleed
+    gap: pause
+    location: quarry_rim
+    characters: [wren, quarry_drake]
+    pose: {wren: "driving in under the drake's jaw, the sword thrust into its chest behind the shoulder, his whole weight leaning on it, body one long diagonal from back foot to hilt", quarry_drake: "reared up over him, head thrown back, blind"}
+    beat: impact
+    react: [grit and grass torn up under his planted back foot, the old scales cracking round the sword]
+    fx: [{power: wren, from: under the skin of his forearms, to: the hilt, flow: strike, shape: "ember lines bright under the skin of both arms, no light outside the body"}]
+    camera: {at: [3, 41], look_at: [8, 44], lens: wide, height: low}
+    positions: {wren: [6, 43], quarry_drake: [8, 44]}
+    shot: worm's-eye shot from the ground under the rearing drake
+    action: the lad goes in under the rearing drake's jaw and drives the sword into its chest behind the shoulder, leaning his whole weight on it, the huge pale body towering over him against the sky
+    lighting: the sun behind the drake, the lad in its shadow, the ember lines in his arms
+    props: [brenna_sword]
+  - id: p36
+    frame: wide
+    location: lime_quarry
+    characters: [wren, quarry_drake]
+    pose: {wren: 'standing at the edge, arms flung out, hands just opening off the hilt', quarry_drake: 'toppling backwards off the rim into the cut, the sword hilt still standing out of its chest'}
+    beat: aftermath
+    camera: {at: [22, 30], look_at: [9, 46], lens: normal, height: low}
+    positions: {wren: [7, 45], quarry_drake: [11, 46]}
+    shot: low shot from the quarry floor up at the rim
+    action: at the back left corner of the cut the old drake goes over backwards off the rim, the sword still in it, falling straight down toward the low domed roof of the end kiln directly below the rim; at the edge above, the lad's hands fly open off the hilt just in time
+    lighting: gold morning sun
+    props: [brenna_sword]
+    focus: [0.5, 0]
+  - id: p37
+    frame: tall
+    location: lime_quarry
+    characters: [quarry_drake]
+    pose: {quarry_drake: "falling on its back onto the domed roof of the end kiln, all four legs in the air, the sword hilt standing out of its chest"}
+    beat: impact
+    react: [the stone dome of the end kiln caving in under it, a great cloud of white dust bursting up]
+    camera: {at: [30, 38], look_at: [15, 49], lens: normal, height: eye}
+    shot: shot across the quarry floor at the end kiln
+    action: the huge pale body crashes down on its back onto the domed roof of the end kiln, the left-most kiln in the back corner right under the rim, and that one roof caves in under it, white dust and stones bursting up; the other four kiln roofs beside it stay whole
+    lighting: gold morning sun through the dust
+    text:
+      - {type: sfx, text: "KRRRASH", sfx: stone}
+  - id: p38
+    frame: full
+    location: quarry_rim
+    characters: [wren]
+    pose: {wren: "standing at the very edge of the rim, empty hands hanging, chest heaving, gasping"}
+    camera: {at: [20, 36], look_at: [8, 46], lens: tele, height: low}
+    positions: {wren: [8, 46]}
+    shot: low shot up at the lad alone on the rim
+    action: the lad stands alone at the edge of the rim with nothing in his hands, gasping in short breaths from the top of his chest; white dust drifts up past him
+    lighting: gold morning sun, drifting dust
+  - id: p39
+    frame: wide
+    location: lime_quarry
+    characters: [dagny, gage, ash_drake]
+    pose: {dagny: "standing among the dead drakes, axe hanging, staring up", gage: "staring up at the rim", ash_drake: "dead, lying on its side, no glow"}
+    extras: "the spearmen standing among two more dead drakes, all staring up at the rim; the dust still rising from the broken kiln"
+    camera: {at: [36, 6], look_at: [12, 46], lens: wide, height: eye}
+    positions: {dagny: [30, 12], gage: [33, 10], ash_drake: [27, 16]}
+    shot: wide shot up the quarry from the mouth
+    action: below in the cut the drakes are dead or running; the company stands among them looking up at the small figure on the rim and at the end kiln in the back left corner, now only a low broken ring of wall with the huge dead old drake slumped on its side across it, its pale scaly back just above the broken wall, its long tail hanging out over the front to the floor; dust still rising
+    lighting: gold morning sun; the dead drakes have no glow
+    props: [dagny_axe, fallen_drake]
+  - id: p40
+    frame: full
+    location: quarry_rim
+    characters: [bram_hessel, corin_hessel]
+    pose: {bram_hessel: 'sitting up on the turf, pointing, talking fast', corin_hessel: 'standing over him with his crossbow, unimpressed'}
+    blocking: the twin sitting on the turf on the left; his brother standing over him on the right
+    camera: {at: [2, 30], look_at: [7, 36], lens: normal, height: eye}
+    positions: {bram_hessel: [6, 35], corin_hessel: [7, 37]}
+    shot: medium two-shot on the rim
+    action: the twin on the ground sits up talking fast and pointing; his brother stands over him with the crossbow, looking down at him
+    lighting: gold morning sun
+    props: [hessel_crossbow]
+    text:
+      - {type: speech, speaker: bram_hessel, text: "Corin. Corin, did you see that. I'd have had it.", at: [0.228, 0.187], to: [0.231, 0.28]}
+      - {type: speech, speaker: corin_hessel, text: "You'd have been *eaten*.", at: [0.676, 0.32], to: [0.691, 0.182], wrap: 0.257}
+  # ── The twins' kill ─────────────────────────────────────────────────────────
+  - id: p41
+    frame: wide
+    scene_break: true
+    location: hill_farm_gate
+    characters: [quarry_farmer, bram_hessel, corin_hessel]
+    pose: {quarry_farmer: telling it with his arms wide, bram_hessel: grinning, corin_hessel: grinning}
+    extras: two neighbour farmers listening at the gate
+    blocking: the farmer tells it at his gate on the left, arms wide; the twins stand grinning on the right; two neighbours listen
+    shot: medium-wide shot at the farm gate
+    action: at his gate the farmer tells the story to two neighbours with his arms wide, nodding at the grinning twins
+    lighting: late afternoon
+    text:
+      - {type: narration, text: "That was how the farmer told it."}
+    focus: [0.5, 0]
+  - id: p42
+    frame: full
+    location: broken_kiln
+    characters: [wren]
+    pose: {wren: "standing in the rubble, pulling the sword out with both hands"}
+    blocking: "the helmeted lad stands on the rubble at the drake's side, one boot braced on its side, pulling the sword up out of its side behind the shoulder; inside the low broken ring of the wrecked kiln, open sky overhead; the dead old drake lies slumped on its side across the ring, low on the rubble, its back toward the back wall and its belly toward the front: a long, low, heavy four-legged reptile with exactly four legs, two forelegs and two hind legs, lying limp and splayed on the rubble toward the front; its broad flat hornless head lies flat on its cheek on the rubble against the left wall, the right way up, the eye above the jaw, the mouth slack; its heavy body is as high as a man's shoulders where it lies, rising just above the top of the broken wall; the sword wound in its upper side behind the shoulder; its hindquarters against the right side of the ring and its long heavy tail hanging out over the front wall to the ground; dead, no glow anywhere, the throat dark grey; beyond the broken wall only the sheer white limestone rock face of the quarry rises close behind, with grass along its top edge; no ruins, no towers, no trees"
+    shot: medium shot inside the broken kiln
+    action: in the broken kiln, among fallen stones, the helmeted lad braces a boot and pulls the sword up out of the side of the dead old drake lying on its side
+    lighting: dusk, grey-blue light from the open sky; the dead drake has no glow
+    props: [brenna_sword, fallen_drake]
+  - id: p43
+    frame: inset
+    location: broken_kiln
+    characters: [wren]
+    pose: {wren: "wiping the sword blade clean on a tuft of grey sheep's wool"}
+    shot: close shot of hands and blade
+    action: the lad wipes the plain grey blade clean on a tuft of dirty grey sheep's wool
+    lighting: dusk
+    props: [brenna_sword]
+  - id: p44
+    frame: bleed
+    location: hill_camp
+    characters: [bram_hessel, corin_hessel, dagny, old_tam, wren]
+    pose: {bram_hessel: "by the fire, a cup raised, telling it", corin_hessel: "by the fire, a cup raised", dagny: "laughing, slapping the twin on the back", old_tam: "stirring his pot", wren: "sitting apart at the edge of the firelight, bareheaded, the sword across his knees"}
+    extras: "company men round the fire raising cups"
+    blocking: the twins stand by the cook fire in the middle with their cups raised and the big woman slaps one on the back; the old cook stirs the pot on the left; far right at the edge of the light the bareheaded lad sits alone with the sword across his knees
+    shot: wide shot of the camp fire at night
+    action: the company cheers the twins round the cook fire, cups raised; at the edge of the firelight the lad sits alone, bareheaded, the sword across his knees
+    lighting: night, the orange fire the only light
+    props: [tam_pot, brenna_sword]
+    text:
+      - {type: narration, text: "It was better that way."}
+  # ── The heart ───────────────────────────────────────────────────────────────
+  - id: p45
+    frame: bleed
+    scene_break: true
+    location: lime_quarry
+    characters: [wren]
+    pose: {wren: 'walking alone across the quarry floor, tiny'}
+    camera: {at: [30, 2], look_at: [22, 46], lens: wide, height: high}
+    positions: {wren: [24, 34]}
+    shot: high wide shot of the quarry at night
+    action: the white quarry pale under the stars, the kiln mouths black, the end kiln wrecked to a low broken ring with the huge dead drake slumped on its side across it, its pale scaly back and its tail over the front wall pale against the dark; one small figure crosses the floor toward it; nobody else anywhere in the quarry, no soldiers, no figures in the foreground
+    props: [fallen_drake]
+    lighting: night, no moon, faint starlight on the white stone
+    text:
+      - {type: narration, text: "None of it was dark to me."}
+    ratio: 1.1
+    focus: [0.5, 0]
+  - id: p46
+    frame: full
+    location: broken_kiln
+    characters: [wren]
+    pose: {wren: "kneeling in the rubble beside the dead drake's chest, the knife in his hand, one hand flat on his own breastbone"}
+    blocking: "the lad kneels on the strip of rubble between the mouth and the drake, beside its chest, the drake's side rising to his shoulders; inside the low broken ring of the wrecked kiln, open sky overhead; the dead old drake lies slumped on its side across the ring, low on the rubble, its back toward the back wall and its belly toward the front: a long, low, heavy four-legged reptile with exactly four legs, two forelegs and two hind legs, lying limp and splayed on the rubble toward the front; its broad flat hornless head lies flat on its cheek on the rubble against the left wall, the right way up, the eye above the jaw, the mouth slack; its heavy body is as high as a man's shoulders where it lies, rising just above the top of the broken wall; the sword wound in its upper side behind the shoulder; its hindquarters against the right side of the ring and its long heavy tail hanging out over the front wall to the ground; dead, no glow anywhere, the throat dark grey; beyond the broken wall only the sheer white limestone rock face of the quarry rises close behind, with grass along its top edge; no ruins, no towers, no trees"
+    shot: medium shot inside the broken kiln at night
+    action: the bareheaded lad kneels in the rubble by the dead drake's chest with a short knife, his other hand flat on his own breastbone
+    lighting: night, faint starlight from the open sky; the dead drake has no glow
+    props: [belt_knife, fallen_drake]
+    text:
+      - {type: narration, text: "It wanted this."}
+  - id: p47
+    frame: full
+    location: broken_kiln
+    characters: [wren]
+    pose: {wren: "kneeling at the drake's chest, seen in silhouette"}
+    blocking: "the lad kneels small beside the drake's chest, the drake's side rising to his shoulders; inside the low broken ring of the wrecked kiln, open sky overhead; the dead old drake lies slumped on its side across the ring, low on the rubble, its back toward the back wall and its belly toward the front: a long, low, heavy four-legged reptile with exactly four legs, two forelegs and two hind legs, lying limp and splayed on the rubble toward the front; its broad flat hornless head lies flat on its cheek on the rubble against the left wall, the right way up, the eye above the jaw, the mouth slack; its heavy body is as high as a man's shoulders where it lies, rising just above the top of the broken wall; the sword wound in its upper side behind the shoulder; its hindquarters against the right side of the ring and its long heavy tail hanging out over the front wall to the ground; dead, no glow anywhere, the throat dark grey; beyond the broken wall only the sheer white limestone rock face of the quarry rises close behind, with grass along its top edge; no ruins, no towers, no trees"
+    shot: medium-wide silhouette shot against the starlit sky over the broken wall
+    action: the lad kneels at the dead drake's chest with the knife, both of them a dark silhouette against the starlit sky over the broken wall; nothing is shown in detail
+    lighting: strong backlight from the starlit sky, figures in black silhouette
+    props: [belt_knife, fallen_drake]
+  - id: p48
+    frame: full
+    location: broken_kiln
+    characters: [wren]
+    pose: {wren: "kneeling, holding a heart up in both hands"}
+    blocking: "the heart held at chest height in both hands, small against his body; behind him only the low broken ring of black stone wall, chest-high, and beyond it the sheer white limestone rock face of the quarry under the night sky; no tall walls round him, no ruins, no towers"
+    shot: medium close shot
+    action: the lad kneels holding a dark red heart up in both cupped hands; the heart is the size of his two fists held together and no bigger, sitting inside his cupped hands with his fingers curled round it, much smaller than his head; a dull red light pulses faintly deep inside it, lighting his face from below
+    lighting: dark, the dull red glow from the heart on his face
+    props: [quarry_heart]
+  - id: p49
+    frame: full
+    location: broken_kiln
+    characters: [wren]
+    pose: {wren: "kneeling with both arms held out, palms up, staring at them"}
+    blocking: "the grey heart held in both cupped hands in front of his belt; behind him only the low broken ring of black stone wall, chest-high, and beyond it the sheer white limestone rock face of the quarry under the night sky; no tall walls round him, no ruins, no towers"
+    fx: [{power: wren, from: the heart in her hands, to: her wrists and arms, flow: gather, shape: "two thin lines of ember-orange light running up the veins like fire along a fuse"}]
+    shot: medium shot
+    action: two thin lines of ember-orange light run up the veins of the lad's wrists and arms; in the cupped hands the same heart, the same size as before (the size of his two fists, sitting inside his cupped hands), has gone dull ash-grey all over, lifeless, with no red and no glow left in it
+    lighting: the ember lines in the arms the only light
+  - id: p50
+    frame: inset
+    location: broken_kiln
+    extras: "a pair of slim open hands"
+    shot: extreme close-up of open hands
+    action: grey ash crumbles from a pair of slim open hands and falls onto broken stones
+    lighting: faint starlight
+    style_ref: panels/05-p71.png
+  - id: p51
+    frame: full
+    location: broken_kiln
+    characters: [wren]
+    pose: {wren: "kneeling with eyes shut, head tipped back a little"}
+    blocking: "behind him only the low broken ring of black stone wall, chest-high, and beyond it the sheer white limestone rock face of the quarry under the night sky; no tall walls round him, no ruins, no towers"
+    fx: [{power: wren, from: under her breastbone, to: her chest, flow: hold, shape: "a small faint warm glow under the breastbone, spreading a little way and no further"}]
+    shot: medium close shot
+    action: the lad kneels with his eyes shut; a small faint warm glow spreads under his breastbone, a little way
+    lighting: dark, the faint glow at his chest
+    text:
+      - {type: narration, text: "A warmth. Under the breastbone. A little way."}
+  - id: p52
+    frame: inset
+    location: broken_kiln
+    characters: [wren]
+    pose: {wren: "eyes opening, in the dark"}
+    shot: close-up of the lad's face
+    action: the glow is gone; the lad's eyes open in the dark
+    lighting: dark, faint starlight
+    text:
+      - {type: narration, text: "And then it was gone."}
+  - id: p53
+    frame: wide
+    location: broken_kiln
+    characters: [wren]
+    pose: {wren: "kneeling in the rubble, hands on his knees, head bowed"}
+    blocking: "the lad kneels small on the rubble beside the drake's chest, the drake's side rising to his shoulders; inside the low broken ring of the wrecked kiln, open sky overhead; the dead old drake lies slumped on its side across the ring, low on the rubble, its back toward the back wall and its belly toward the front: a long, low, heavy four-legged reptile with exactly four legs, two forelegs and two hind legs, lying limp and splayed on the rubble toward the front; its broad flat hornless head lies flat on its cheek on the rubble against the left wall, the right way up, the eye above the jaw, the mouth slack; its heavy body is as high as a man's shoulders where it lies, rising just above the top of the broken wall; the sword wound in its upper side behind the shoulder; its hindquarters against the right side of the ring and its long heavy tail hanging out over the front wall to the ground; dead, no glow anywhere, the throat dark grey; beyond the broken wall only the sheer white limestone rock face of the quarry rises close behind, with grass along its top edge; no ruins, no towers, no trees"
+    shot: wide shot, the lad small in the broken kiln
+    action: the lad kneels small in the rubble with his hands on his knees and his head bowed, beside the dark bulk of the dead drake, the stars over the broken wall
+    props: [fallen_drake]
+    lighting: faint starlight; the dead drake has no glow
+    text:
+      - {type: narration, text: "Worse than nothing. Now it knew what it was missing."}
+  - id: p54
+    frame: full
+    scene_break: true
+    location: lime_quarry
+    characters: [old_tam]
+    pose: {old_tam: 'standing at the broken end kiln, swearing, throwing a hand up'}
+    camera: {at: [24, 38], look_at: [15, 49], lens: normal, height: eye}
+    positions: {old_tam: [17, 45]}
+    shot: medium shot of the old cook at the broken end kiln
+    action: in the morning the old cook stands at the broken end kiln, a sack in his hand, throwing up his other hand and swearing at what's inside
+    lighting: grey morning light
+    props: [heart_sack]
+    text:
+      - {type: speech, speaker: old_tam, text: "Ravens! Or a fox! That's six silver gone!", at: [0.311, 0.084], to: [0.504, 0.295]}
+  # ── The day ─────────────────────────────────────────────────────────────────
+  - id: p55
+    frame: wide
+    location: hill_camp
+    characters: [wren, gage, rusk_horse]
+    pose: {wren: saddling the grey at the horse line, gage: 'standing by, looking at the grey and then at the hills to the west', rusk_horse: standing}
+    blocking: the lad saddles the grey at the horse line on the left; the captain stands by on the right, looking off at the western hills
+    shot: medium-wide shot at the horse lines
+    action: at the horse line in the morning the helmeted lad saddles the grey; the captain stands by and looks at the grey, then away at the hills to the west
+    lighting: clear spring morning
+    text:
+      - {type: speech, speaker: gage, text: "Back by dark, lad.", at: [0.745, 0.797], to: [0.769, 0.102]}
+  - id: p56
+    frame: inset
+    location: hill_camp
+    characters: [gage]
+    facing: {gage: back}
+    pose: {gage: "walking away between the tents"}
+    shot: medium shot of the captain walking away
+    action: the captain walks off between the tents without looking back
+    lighting: clear spring morning
+    text:
+      - {type: narration, text: "He didn't ask me where."}
+  # ── The thorn tree ──────────────────────────────────────────────────────────
+  - id: p57
+    frame: bleed
+    scene_break: true
+    location: fenn_farm
+    shot: wide shot of the bottom of the lane, the thorn tree in the middle
+    action: the crooked thorn tree at the bottom of the lane is white all over with blossom, every branch, as if it had snowed on it and nowhere else; white petals drift down onto the flat stone under it and onto the green lane
+    lighting: bright spring late-morning sun
+    style_ref: panels/19-p17.png
+    text:
+      - {type: narration, text: "I'd never seen it in flower."}
+  - id: p58
+    frame: wide
+    location: fenn_farm
+    characters: [groom, maribel_mare, hob_cob, wren, rusk_horse]
+    pose: {groom: "standing by the two horses holding both sets of reins in his one good hand, looking at the hens", maribel_mare: standing tied, hob_cob: standing tied, wren: "stopped dead at the bottom of the lane, holding the grey", rusk_horse: standing}
+    blocking: at the top of the green lane by the hen-house on the left, two horses stand tied, a bay mare with a side-saddle and a stout brown cob, with a one-armed groom holding them; the lad with the grey has stopped dead at the bottom of the lane in the near foreground on the right, seen from behind
+    facing: {wren: back}
+    shot: wide shot up the lane from behind the lad
+    action: up the green lane, by the hen-house, two horses stand tied, a bay mare with a side-saddle and a brown cob, and a groom in a good coat holds them with his one hand; at the bottom of the lane the lad has stopped dead with the grey
+    lighting: bright spring sun, smoke rising from the farmhouse chimney
+  - id: p59
+    frame: full
+    location: fenn_farm
+    characters: [groom, maribel_mare, hob_cob]
+    pose: {groom: "looking down the lane for a moment, then turning his eyes back to the hens with great care", maribel_mare: standing tied, hob_cob: standing tied}
+    shot: medium shot of the groom by the horses
+    action: the one-armed groom looks down the lane for a long moment, then turns very carefully back to the brown hens pecking at his feet, as if they were the most interesting hens he had ever seen
+    lighting: bright spring sun
+  # ── The gate ────────────────────────────────────────────────────────────────
+  - id: p60
+    frame: full
+    location: fenn_farm
+    characters: [rook]
+    pose: {rook: "sitting very still on the top bar of the gate, looking past the viewer down the lane, small hands gripping the bar"}
+    shot: medium shot of the small girl on the gate, from the lane
+    action: the small girl sits on the top bar of the yard gate very still, not looking at us, looking past us down the lane; three small wooden animals stand on the bar beside her facing down the lane
+    lighting: bright spring sun
+    props: [applewood_fox, applewood_hare, captain_painted]
+  - id: p61
+    frame: inset
+    location: fenn_farm
+    shot: close shot of three small wooden animals on a gate bar
+    action: on the weathered gate bar three small wooden animals stand in a row facing down the lane, a carved fox, a wooden horse and a carved hare; the horse has a bright freshly painted red saddle, red paint smudged down its legs
+    lighting: bright spring sun
+    props: [applewood_fox, applewood_hare, captain_painted]
+    style_ref: panels/19-p50.png
+    text:
+      - {type: narration, text: "Somebody had helped her paint him."}
+  - id: p62
+    frame: wide
+    location: fenn_farm
+    characters: [rook, wren, rusk_horse]
+    pose: {rook: 'sitting on the top bar, looking past the lad down the lane, not at him', wren: 'standing at the gate, looking up at her', rusk_horse: standing}
+    blocking: the small girl sits on the gate's top bar on the right, her face turned away down the lane; the helmeted lad stands at the gate on the left looking up at her, the grey behind him
+    shot: medium two-shot at the gate
+    action: the lad stands at the gate looking up; the small girl on the top bar looks past him down the lane at the white tree
+    lighting: bright spring sun
+    props: [applewood_fox, applewood_hare, captain_painted]
+    text:
+      - {type: speech, speaker: wren, text: "I said spring.", to: [0.38, 0.366], at: [0.45, 0.687]}
+  - id: p63
+    frame: full
+    location: fenn_farm
+    characters: [rook]
+    pose: {rook: 'looking straight ahead down the lane, chin up, face set, holding the gate bar very hard on either side of her'}
+    shot: medium close shot of the small girl
+    action: the small girl says it to the lane, not to him, chin up, her pale eyes dry
+    lighting: bright spring sun
+    text:
+      - {type: speech, speaker: rook, text: "It's been spring for *days*.", at: [0.772, 0.531], to: [0.492, 0.379]}
+  - id: p64
+    frame: inset
+    location: fenn_farm
+    characters: [rook]
+    pose: {rook: "hands only, gripping the gate bar"}
+    shot: extreme close-up of small hands
+    action: two small hands gripping the weathered gate bar so hard the knuckles are white
+    lighting: bright spring sun
+    text:
+      - {type: narration, text: "She'd counted."}
+  - id: p65
+    frame: inset
+    location: fenn_farm
+    characters: [wren]
+    pose: {wren: "looking up, quiet"}
+    shot: close-up of the lad under the helm
+    action: the lad looks up at her from under the dented helm
+    lighting: bright spring sun
+    text:
+      - {type: speech, speaker: wren, text: "Rook."}
+  # ── The lady ────────────────────────────────────────────────────────────────
+  - id: p66
+    frame: tall
+    gap: pause
+    location: fenn_farm
+    characters: [marta_fenn, maribel]
+    pose: {marta_fenn: stepping out of the farmhouse door wiping her hands on her apron, maribel: 'coming out of the door behind her, talking over her shoulder, the basket on her arm'}
+    blocking: the broad widow comes out of the farmhouse door first, on the left, wiping her hands; behind her on the right a young woman in a dark-blue riding habit steps into the sun, talking back over her shoulder
+    shot: medium-wide shot of the farmhouse door
+    action: the farmhouse door opens; the broad widow comes out wiping her hands, and behind her, in a dark-blue riding habit and hat with a basket on her arm, a young woman steps out into the sun, still talking over her shoulder
+    lighting: bright spring sun
+    props: [maribel_basket]
+    text:
+      - {type: sfx, text: "creak", sfx: wood}
+      - {type: speech, speaker: maribel, text: "...a dozen, if the brown hen's laying.", to: [0.721, 0.262]}
+  - id: p67
+    frame: full
+    location: fenn_farm
+    characters: [maribel]
+    pose: {maribel: 'stopped dead in the yard, turned toward the gate, quite still'}
+    shot: medium shot of the young woman
+    action: the young woman in the blue habit turns toward the gate and stops dead, her basket on her arm
+    lighting: bright spring sun
+    props: [maribel_basket]
+    zoom: 1.5
+    focus: [0, 0.5]
+  - id: p68
+    frame: full
+    location: fenn_farm
+    characters: [wren, rusk_horse]
+    pose: {wren: "standing at the gate, quite still", rusk_horse: "standing behind him"}
+    shot: full-length shot of the lad from across the yard
+    action: the lad stands full length at the gate, seen from across the yard; the dented half-helm, the man's jerkin, the breeches, the knee boots, the sword on his hip; the grey with a soldier's saddle behind him
+    lighting: bright spring sun
+    text:
+      - {type: narration, text: "She looked at all of it, one thing at a time."}
+  - id: p69
+    frame: inset
+    location: fenn_farm
+    characters: [maribel]
+    pose: {maribel: "face perfectly still, showing nothing"}
+    shot: close-up of the young woman's face under the hat
+    action: the young woman's face shows nothing at all
+    lighting: bright spring sun
+  - id: p70
+    frame: wide
+    location: fenn_farm
+    characters: [rook, wren, maribel]
+    pose: {rook: "running across the yard, the wooden horse in her hand", wren: "standing at the gate, turning his head after her", maribel: "standing in the yard"}
+    blocking: the small girl runs across the yard from the gate on the left toward the young woman in blue on the right; the lad stands at the gate on the left watching her go past
+    shot: wide shot across the yard
+    action: the small girl has climbed down; she runs past the lad without looking at him, across the yard to the lady in the blue habit, the wooden horse in her hand
+    lighting: bright spring sun
+    props: [captain_painted, maribel_basket]
+  - id: p71
+    frame: full
+    location: fenn_farm
+    characters: [rook, maribel]
+    pose: {rook: "standing in front of the lady, holding the wooden horse up to her", maribel: "her hand resting on the small girl's head, her eyes still on the gate, not on the child"}
+    blocking: the small girl stands in front of the young woman, holding the wooden horse up; the young woman's hand has come down on the child's head, but she is looking past her toward the gate on the left
+    shot: medium two-shot
+    action: the small girl holds the wooden horse up to the lady; the lady's hand comes down onto her head, but she doesn't look at the child; she is still looking at the gate
+    lighting: bright spring sun
+    props: [captain_painted, maribel_basket]
+  - id: p72
+    frame: full
+    location: fenn_farm
+    characters: [maribel]
+    pose: {maribel: 'composed, polite, a stranger''s face'}
+    shot: medium close shot of the young woman
+    action: the young woman speaks, composed and polite, her face a stranger's
+    lighting: bright spring sun
+    text:
+      - {type: speech, speaker: maribel, text: "Good morning.", at: [0.294, 0.397], to: [0.414, 0.272], wrap: 0.212}
+      - {type: narration, text: "The voice for a stranger in the street."}
+  - id: p73
+    frame: inset
+    location: fenn_farm
+    characters: [wren]
+    pose: {wren: still at the gate}
+    shot: close-up of the lad under the helm
+    action: the lad answers from the gate
+    lighting: bright spring sun
+    text:
+      - {type: speech, speaker: wren, text: "Good morning.", wrap: 0.196}
+  - id: p74
+    frame: full
+    location: fenn_farm
+    characters: [marta_fenn, rook]
+    pose: {marta_fenn: "holding out her hand to the small girl", rook: "looking up"}
+    blocking: the broad widow on the left holds out her hand to the small girl on the right
+    shot: medium two-shot
+    action: the widow looks from one of them to the other and holds out her big hand to the small girl
+    lighting: bright spring sun
+    props: [captain_painted]
+    text:
+      - {type: speech, speaker: marta_fenn, text: "Come on, love. The brown hen's laid in the barn again."}
+  - id: p75
+    frame: wide
+    location: fenn_farm
+    characters: [rook, marta_fenn]
+    facing: {marta_fenn: back}
+    pose: {rook: "walking away holding the widow's hand, looking back over her shoulder", marta_fenn: "walking away toward the barn"}
+    shot: wide shot of the two going to the barn
+    action: the small girl goes with the widow to the barn door, holding her hand, the wooden horse in the other; at the door she looks back once
+    lighting: bright spring sun
+    props: [captain_painted]
+  - id: p76
+    frame: inset
+    location: fenn_farm
+    characters: [groom, hob_cob]
+    pose: {groom: "bent over, examining the cob's lifted left forefoot with his one hand", hob_cob: "standing with one forefoot lifted"}
+    shot: medium shot of the groom and the cob
+    action: by the hen-house the one-armed groom has become deeply interested in the cob's left forefoot, studying it closely
+    lighting: bright spring sun
+  - id: p103
+    frame: inset
+    overlap: 0.15
+    location: fenn_farm
+    characters: [davy_fenn]
+    facing: {davy_fenn: back}
+    pose: {davy_fenn: 'at the woodpile with his back to the yard, a wooden yoke still over his shoulders, bent over the logs as if busy'}
+    shot: medium shot of a lanky farm boy at the woodpile, seen from behind
+    action: the farm boy has come out of the byre with a yoke over his shoulders, seen the lad, and found something that needs doing at the woodpile, with his back firmly to the yard
+    lighting: bright spring sun
+    text:
+      - {type: narration, text: "Davy had found something that needed doing at the woodpile, with his back to the yard."}
+  # ── Behind the barn ─────────────────────────────────────────────────────────
+  - id: p77
+    frame: wide
+    scene_break: true
+    location: fenn_farm
+    characters: [maribel, wren]
+    pose: {maribel: 'standing looking at the lad, the basket on her arm', wren: standing waiting}
+    blocking: behind the barn, by the dark bramble patch; the young woman in blue on the left, the lad on the right; the barn's back wall behind them hides the house
+    shot: medium-wide two-shot behind the barn
+    action: the two stand by the brambles behind the barn, out of sight of the house; the young woman looks at the lad a long time
+    lighting: bright spring sun, the barn's shadow
+    props: [maribel_basket]
+    focus: [0.5, 0]
+  - id: p78
+    frame: inset
+    location: fenn_farm
+    characters: [maribel, wren]
+    pose: {maribel: "one finger touching the sword hilt", wren: "standing still"}
+    shot: close shot of a hand and a sword hilt
+    action: a woman's fingertip touches the plain black leather grip of the sword at the lad's hip, once, and draws back
+    lighting: bright spring sun
+    props: [brenna_sword]
+  - id: p79
+    frame: full
+    location: fenn_farm
+    characters: [maribel, wren]
+    pose: {maribel: looking at the lad, wren: answering}
+    blocking: the young woman on the left, the lad on the right
+    shot: two-shot over the lad's shoulder
+    action: the young woman speaks quietly; the lad answers
+    lighting: bright spring sun
+    text:
+      - {type: speech, speaker: maribel, text: "There's no hospice."}
+      - {type: speech, speaker: wren, text: "There's a hospice. I'm in it. Some of the time.", to: [0.751, 0.213]}
+  - id: p80
+    frame: inset
+    location: fenn_farm
+    characters: [maribel]
+    pose: {maribel: "eyes shut"}
+    shot: close-up of the young woman's face
+    action: the young woman shuts her eyes
+    lighting: bright spring sun
+  - id: p81
+    frame: full
+    location: fenn_farm
+    characters: [maribel, wren]
+    pose: {maribel: 'eyes open, decided, chin up', wren: quiet}
+    blocking: the young woman on the left, the lad on the right
+    shot: medium two-shot
+    action: the young woman opens her eyes; she has decided something
+    lighting: bright spring sun
+    text:
+      - {type: speech, speaker: maribel, text: "I don't want to know.", wrap: 0.278}
+      - {type: speech, speaker: wren, text: "I know.", to: [0.757, 0.21]}
+  - id: p82
+    frame: full
+    location: fenn_farm
+    characters: [maribel]
+    pose: {maribel: "looking at the sword at the lad's hip"}
+    shot: medium close shot of the young woman, looking down
+    action: the young woman looks down at the sword as she says it
+    lighting: bright spring sun
+    text:
+      - {type: speech, speaker: maribel, text: "Not where you go, or what you do there, or what that's for."}
+  - id: p83
+    frame: full
+    location: fenn_farm
+    characters: [maribel, wren]
+    pose: {maribel: talking steadily, wren: listening}
+    blocking: the young woman on the left, the lad on the right
+    shot: medium two-shot
+    action: the young woman speaks steadily; the lad answers quietly
+    lighting: bright spring sun
+    text:
+      - {type: speech, speaker: maribel, text: "I've come up here every month since the snow. I've never asked her name. Don't tell me.", to: [0.39, 0.211]}
+      - {type: speech, speaker: wren, text: "I wasn't going to.", to: [0.68, 0.314], wrap: 0.263}
+  - id: p84
+    frame: full
+    location: fenn_farm
+    characters: [maribel]
+    pose: {maribel: 'looking away across the field at the hill, hands folded quite still on the basket handle'}
+    shot: medium shot of the young woman in profile
+    action: the young woman looks away across the field at the hill, her hands folded quite still on the handle of the basket
+    lighting: bright spring sun
+    props: [maribel_basket]
+    text:
+      - {type: speech, speaker: maribel, text: "Good. You're thinner.", wrap: 0.319}
+      - {type: speech, speaker: offpanel, text: "I'm not."}
+  - id: p85
+    frame: inset
+    location: fenn_farm
+    characters: [maribel]
+    pose: {maribel: "her mouth twisting for a moment"}
+    shot: close-up of the young woman's face
+    action: the young woman's mouth does something for a moment before she says it
+    lighting: bright spring sun
+    text:
+      - {type: speech, speaker: maribel, text: "You look like a soldier."}
+  - id: p86
+    frame: full
+    location: fenn_farm
+    characters: [maribel, wren]
+    pose: {maribel: 'talking, a little dry', wren: listening}
+    blocking: the young woman on the left, the lad on the right
+    shot: medium two-shot
+    action: the young woman talks, a little dry; the lad listens
+    lighting: bright spring sun
+    text:
+      - {type: speech, speaker: maribel, text: "I write Father's letters now. He can't see by candle any more, and he won't say so.", to: [0.374, 0.237]}
+      - {type: speech, speaker: maribel, text: "The commissary pays faster for me than he ever did for him.", to: [0.35, 0.288], at: [0.364, 0.46]}
+  - id: p87
+    frame: full
+    location: fenn_farm
+    characters: [maribel]
+    pose: {maribel: "almost smiling, then not"}
+    shot: medium close shot of the young woman
+    action: the young woman almost smiles, then doesn't
+    lighting: bright spring sun
+    text:
+      - {type: speech, speaker: maribel, text: "Somebody in this family has to be good at something you can say out loud."}
+  - id: p88
+    frame: tall
+    gap: pause
+    location: fenn_farm
+    characters: [maribel]
+    pose: {maribel: 'looking straight at the viewer, steady'}
+    shot: close-up of the young woman looking straight at us
+    action: the young woman looks straight at the lad, steady and level, under the brim of her riding hat
+    lighting: bright spring sun
+    text:
+      - {type: speech, speaker: maribel, text: "Come home at midwinter.", at: [0.78, 0.419], to: [0.499, 0.315]}
+  - id: p89
+    frame: full
+    location: fenn_farm
+    characters: [maribel, wren]
+    pose: {maribel: 'cutting her off, firm', wren: starting to speak}
+    blocking: the young woman on the left, the lad on the right
+    shot: medium two-shot
+    action: the lad starts to answer and the young woman cuts across her
+    lighting: bright spring sun
+    text:
+      - {type: speech, speaker: wren, text: "Mari—", at: [0.814, 0.048], to: [0.782, 0.214]}
+      - {type: speech, speaker: maribel, text: "No. Not *try*. The Sisters give their novices leave at midwinter. I asked.", at: [0.388, 0.567], to: [0.329, 0.259]}
+  - id: p90
+    frame: full
+    location: fenn_farm
+    characters: [maribel, wren]
+    pose: {maribel: looking straight at the lad, wren: looking back at her}
+    blocking: the young woman on the left, the lad on the right, face to face
+    shot: close two-shot
+    action: the two face each other by the brambles
+    lighting: bright spring sun
+    text:
+      - {type: speech, speaker: maribel, text: "Wherever you are. Whatever you are. Come home at midwinter.", to: [0.409, 0.193]}
+      - {type: speech, speaker: wren, text: "I will.", to: [0.623, 0.305]}
+  - id: p91
+    frame: wide
+    location: fenn_farm
+    characters: [maribel, wren]
+    facing: {maribel: back}
+    pose: {maribel: "walking away round the corner of the barn with her basket", wren: "standing still by the brambles"}
+    blocking: the young woman walks away round the corner of the barn on the left; the lad stays standing by the brambles on the right
+    shot: medium-wide shot behind the barn
+    action: the young woman nods once, picks up her basket and goes round the corner of the barn; the lad stays by the brambles
+    lighting: bright spring sun
+    props: [maribel_basket]
+  - id: p92
+    frame: wide
+    location: fenn_farm
+    characters: [wren]
+    facing: {wren: back}
+    pose: {wren: "standing alone by the brambles, looking down the hill"}
+    extras: "far down the lane, small with distance, a lady riding side-saddle on a bay mare and a groom on a brown cob, going down through the white blossom"
+    shot: wide shot from behind the lad down the hill
+    action: the lad stands alone by the brambles; far below, a lady on a bay mare and a groom on a cob ride down the lane past the white tree
+    lighting: bright spring sun
+    text:
+      - {type: narration, text: "A thread. It led straight to our door."}
+  # ── The lady cried ──────────────────────────────────────────────────────────
+  - id: p104
+    frame: full
+    scene_break: true
+    location: fenn_farm
+    characters: [rook, marta_fenn, wren]
+    props: [hen_eggs, captain_painted]
+    pose: {rook: 'holding up an egg in each hand to the widow, the wooden horse tucked under her arm', marta_fenn: 'taking the eggs from her, but looking over them at the lad, steady and unreadable', wren: 'standing by the brambles in the background, watching'}
+    blocking: the small girl on the left hands up two eggs; the widow in the middle takes them, her eyes over the eggs on the lad; the lad small by the brambles on the right
+    shot: medium-wide shot across the yard
+    action: the small girl gives the eggs to the widow; the widow takes them and looks over them at the lad for a long moment, the way a woman looks at something she decided about a while ago, then turns to carry them to the farmhouse door
+    lighting: bright spring sun
+    text:
+      - {type: narration, text: "Whatever she'd decided we were, she'd decided it a while since. It was none of her business while the quarters were paid."}
+  - id: p93
+    frame: full
+    location: fenn_farm
+    characters: [rook, wren]
+    pose: {rook: 'standing in front of the lad, empty-handed, the wooden horse tucked under her arm', wren: looking down at her}
+    blocking: the small girl stands in front of the lad by the brambles, looking up; the lad on the right looks down at her
+    shot: medium two-shot from the side
+    action: the small girl, her hands empty now, comes and stands in front of the lad with the wooden horse under her arm
+    lighting: bright spring sun
+    props: [captain_painted]
+    text:
+      - {type: speech, speaker: rook, text: "The lady cried.", to: [0.276, 0.264], wrap: 0.227}
+  - id: p94
+    frame: full
+    location: fenn_farm
+    characters: [rook]
+    pose: {rook: "holding the wooden horse up, frowning at it"}
+    shot: medium close shot of the small girl
+    action: the small girl holds up the wooden horse with its new red saddle and frowns at it
+    lighting: bright spring sun
+    props: [captain_painted]
+    text:
+      - {type: speech, speaker: rook, text: "When she saw him. The first time. Then she helped me paint him."}
+  - id: p95
+    frame: full
+    location: fenn_farm
+    characters: [rook, wren]
+    pose: {rook: looking up at the lad, wren: looking down at her}
+    blocking: the small girl on the left looks up; the lad on the right looks down
+    shot: two-shot over the small girl's shoulder
+    action: the small girl looks up at the lad
+    lighting: bright spring sun
+    props: [captain_painted]
+    text:
+      - {type: speech, speaker: rook, text: "Do you know why?", wrap: 0.257, to: [0.665, 0.205]}
+      - {type: speech, speaker: wren, text: "No.", to: [0.398, 0.522]}
+  - id: p96
+    frame: inset
+    location: fenn_farm
+    characters: [rook]
+    pose: {rook: "looking up steadily with her pale eyes, not believing it"}
+    shot: close-up of the small girl's face
+    action: the small girl looks at him a while longer with her pale eyes; she doesn't believe him, and she doesn't say so
+    lighting: bright spring sun
+  - id: p97
+    frame: wide
+    location: fenn_farm
+    characters: [rook, wren]
+    pose: {rook: 'on the lowest branches of a small apple tree, climbing, the wooden horse tucked in the front of her dress', wren: 'standing under the tree close by, one hand up near her'}
+    shot: medium-wide shot of the apple tree in the yard
+    action: the small girl climbs the little apple tree to the third branch, the wooden horse tucked in the front of her dress, showing off; the lad stands right under her, close enough to touch
+    lighting: bright spring sun
+    props: [captain_painted]
+    focus: [0.5, 0]
+  # ── Before twenty ───────────────────────────────────────────────────────────
+  - id: p98
+    frame: full
+    scene_break: true
+    location: fenn_farm
+    characters: [rook]
+    pose: {rook: "leaning along the top bar of the gate, setting the wooden horse down between the fox and the hare"}
+    shot: medium shot of the small girl on the gate
+    action: the small girl has climbed back up on the gate and sets the wooden horse back on the top bar, between the carved fox and the carved hare
+    lighting: early afternoon sun
+    props: [applewood_fox, applewood_hare, captain_painted]
+  - id: p99
+    frame: full
+    location: fenn_farm
+    characters: [rook, wren, rusk_horse]
+    pose: {rook: 'sitting on the top bar, looking down at him', wren: 'standing by the gate holding the grey''s reins, ready to go', rusk_horse: standing}
+    blocking: the small girl sits on the gate's top bar on the right; the lad stands at the gate on the left with the grey's reins in his hand
+    shot: medium two-shot at the gate
+    action: the small girl on the gate looks down at the lad, who stands ready to go with the grey's reins in his hand
+    lighting: early afternoon sun
+    props: [applewood_fox, applewood_hare, captain_painted]
+    text:
+      - {type: speech, speaker: rook, text: "Are you coming back?", to: [0.651, 0.181], wrap: 0.314}
+      - {type: speech, speaker: wren, text: "Yes.", at: [0.57, 0.236], to: [0.532, 0.315]}
+      - {type: speech, speaker: rook, text: "When?", at: [0.798, 0.335], to: [0.711, 0.269]}
+      - {type: speech, speaker: wren, text: "Before you've counted to twenty days. I promise.", to: [0.515, 0.33], at: [0.632, 0.501]}
+  - id: p100
+    frame: full
+    location: fenn_farm
+    characters: [rook, wren]
+    pose: {rook: 'looking at her fingers, then up, stubborn', wren: looking up at her}
+    blocking: the small girl on the gate on the right, the lad below on the left
+    shot: medium two-shot from below the gate
+    action: the small girl looks at her fingers, thinking, then back down at him, stubborn
+    lighting: early afternoon sun
+    props: [applewood_fox, applewood_hare, captain_painted]
+    text:
+      - {type: speech, speaker: rook, text: "I can count to a hundred now.", to: [0.715, 0.194]}
+      - {type: speech, speaker: wren, text: "Then I'll be back before a hundred.", to: [0.407, 0.397], at: [0.39, 0.197], wrap: 0.281}
+      - {type: speech, speaker: rook, text: "Before *twenty*. You said.", to: [0.69, 0.187], at: [0.729, 0.453]}
+  - id: p101
+    frame: tall
+    location: fenn_farm
+    characters: [wren, rusk_horse]
+    pose: {wren: "walking down the lane leading the grey, looking back over his shoulder", rusk_horse: walking}
+    shot: wide shot from the bottom of the lane up the hill
+    action: the lad walks down the green lane through falling white petals, leading the grey, looking back over his shoulder up the hill; the white thorn tree in the near foreground
+    lighting: early afternoon sun, drifting white petals
+  - id: p102
+    frame: bleed
+    location: fenn_farm
+    characters: [rook]
+    pose: {rook: "sitting on the gate behind the three wooden animals, watching down the lane, very small with distance"}
+    shot: long shot up the lane to the gate at the top
+    action: at the top of the green lane, very small, the girl sits on the gate behind the fox, the horse and the hare, all of them facing down the lane, watching
+    lighting: early afternoon sun, white petals drifting across the lane
+    props: [applewood_fox, applewood_hare, captain_painted]
+    text:
+      - {type: narration, text: "I knew already I wasn't going to make it."}

@@ -1,0 +1,915 @@
+# Part 39: Home (prose/chapters/ch-39.md). Six days from Harrow's End to Ashgrove (days 55-60).
+# The second night: sick in a ditch behind a hedge; Hob's canteen; the black sleeve torn off and sunk in a pond; Hob's
+# old brown coat ("It's not clean. It's warm."). On the bank: "I didn't see it ... I'd have come." The house: forty souls
+# eat because the baron's in his chair; "it's us that did it. And it'll be them that pay"; "Then I'm going with you. I'm
+# not asking." "It's the one thing I've done in my life that I'd want said." The Forty-Mile Stone, the third morning:
+# Nib on the cob with Linnet, the nineteen picked out of her hem; the message for Quill (the children, the grey wagon
+# from Cross Keys, *fever* in the Church's book; Rook off every list; the old bridge below Cobb's Ford at every dawn);
+# "I'm not sorry he's dead ... the lady from the south ... had a little dog"; "You were the bravest person in that
+# house." "I don't want to be." Linnet: "You came in on the bed. Like us." "And then you got up." "Go on, Nib." Into the
+# mist. The fourth afternoon: Thole and five riders in buff at Cross Keys; round by the sheep road and the river, a mile
+# in the stream; at dawn Thole in the inn yard with his hands on his hips. "I don't have to hide ... I'm going to have
+# to be very good, for a week." "I'll hold the horses." Ashgrove at dusk on the sixth day: Petch at the gate with a
+# lantern ("There's fourteen of us would stand at that door"). The library: Edric without his spectacles, Clement's
+# letter flat under both hands; "Are you hurt?"; he unwinds the rag; Isolde sent for water. Clement's letter (lettered
+# as narration). "I will ask you some questions ... as of a steward." The hour. The pen laid parallel; his hands
+# shaking; "I decided not to know ... It has not been a good one"; "I let you go"; "It wasn't luck." The Church will
+# come: five days or six, a writ, the altar at Solmere. The paper is out of it. "I am keeping you where I can add you
+# up." He never once said she'd been wrong. Maribel on the fourth stair: "It was sixteen days. I counted"; "What do you
+# need?"; Cobb's Ford at dawn, Rook to Nib at the old bridge; "All right"; "I haven't the time to be thanked." Isolde on
+# the landing with the basin: "I should like to brush your hair"; her hand on her head for the length of a breath. The
+# nursery bed in her boots; five days; the thing with its head on its paws.
+# FLAG for Bennet: Nib's gap ("He grinned, with the gap", ch 39), as in parts 34, 36, 38. The coif (a spare, "the cropped
+# hair under the lawn") is back on from the ride home; in the hall she has it in her hand.
+# Looks: Wren in the habit with the left sleeve torn off at the shoulder, Hob's old brown patched coat to her knees, a rag
+# round her left palm; Hob in his shirtsleeves after; Linnet in a horse blanket, the hem picked clean. Maribel in her
+# stockings with her hair down; Isolde in a dark gown.
+# New: locations forty_mile_stone, cross_keys, river_ford (sheets); characters thole_riders, thole_bay; props
+# clement_letter (sheet), canteen, wash_basin.
+# DRAFT 2026-12-10 for Bennet's review.
+part: 39
+part_title: Home
+cover: p31
+panels:
+  # ── The ditch ───────────────────────────────────────────────────────────────
+  - id: p01
+    frame: full
+    scene_break: true
+    location: ironhills_track
+    characters: [wren]
+    pose: {wren: 'on her knees in the wet behind a hedge, head down, sick'}
+    shot: medium shot in the dark
+    action: behind a hedge on the hill road in the dark, she's on her knees in the wet, being sick
+    lighting: night, moonlight
+    text:
+      - {type: narration, text: "I was sick in a ditch on the second night."}
+  - id: p02
+    frame: full
+    location: ironhills_track
+    characters: [groom, rusk_horse, bay_mare]
+    pose: {groom: 'standing a little way off with the reins in his one hand, looking at the stars', rusk_horse: 'standing', bay_mare: 'standing'}
+    shot: medium wide shot
+    action: the groom stands a little way off with the reins in his one hand and looks at the stars
+    lighting: night, moonlight
+  - id: p03
+    frame: inset
+    location: ironhills_track
+    characters: [wren]
+    pose: {wren: 'only her left arm in frame, the grey sleeve black and stiff from cuff to elbow'}
+    shot: extreme close-up
+    action: in the moonlight her sleeve is black from the cuff to the elbow, and has stiffened
+    lighting: moonlight
+    text:
+      - {type: speech, speaker: offpanel, text: "Take it off."}
+  - id: p04
+    frame: full
+    location: ironhills_track
+    characters: [wren]
+    pose: {wren: 'tearing the grey sleeve away at the shoulder seam'}
+    shot: medium close-up
+    action: she tears the cloth at the shoulder seam and pulls it away like a skin
+    lighting: moonlight
+    text:
+      - {type: sfx, text: "rrrip"}
+  - id: p05
+    frame: wide
+    location: ironhills_track
+    characters: [groom]
+    pose: {groom: 'throwing a weighted bundle of cloth over a hedge'}
+    shot: wide shot over a hedge at night
+    action: he rolls it round a stone and throws it into the middle of a pond on the far side of the hedge without a word
+    lighting: moonlight on the pond
+    text:
+      - {type: sfx, text: "plunk"}
+  - id: p06
+    frame: full
+    location: ironhills_track
+    characters: [groom]
+    pose: {groom: 'holding out his old brown patched coat with his one hand, in his shirtsleeves'}
+    shot: medium shot
+    action: he takes off his own coat, the old brown one with the leather patches, and holds it out
+    lighting: moonlight
+    text:
+      - {type: speech, speaker: groom, text: "It's not clean. It's warm. I'd sooner you'd had it than not.", at: [0.272, 0.444], to: [0.38, 0.201]}
+  - id: p07
+    frame: full
+    location: ironhills_track
+    characters: [wren, groom, rusk_horse]
+    pose: {wren: 'sitting against a thorn tree in a man''s brown coat that comes to her knees, her cut palm wrapped in a rag in her lap', groom: 'sitting on the bank with his knees up and his one hand hanging between them', rusk_horse: 'cropping the verge'}
+    shot: wide shot of the bank
+    action: they sit on the bank; she's in his coat, which comes to her knees; the grey crops the verge; the country is very quiet
+    lighting: moonlight
+  - id: p08
+    frame: full
+    location: ironhills_track
+    characters: [groom]
+    pose: {groom: speaking to his boots}
+    shot: medium close-up
+    action: he says it to his boots
+    lighting: moonlight
+    text:
+      - {type: speech, speaker: groom, text: "I didn't see it. I came up the hole when it was done. The grating was stiff.", at: [0.294, 0.537], to: [0.424, 0.303]}
+      - {type: speech, speaker: groom, text: "I'd have come. I'd have done it, if it had been me at the door.", at: [0.756, 0.643], to: [0.651, 0.441]}
+      - {type: speech, speaker: offpanel, text: "You were there when it mattered."}
+  - id: p09
+    frame: full
+    location: ironhills_track
+    characters: [groom]
+    pose: {groom: counting on the fingers of his one hand}
+    shot: close-up
+    action: he counts them off on his fingers like a column of figures he's afraid of
+    lighting: moonlight
+    text:
+      - {type: speech, speaker: groom, text: "Lord Edric. Lady Isolde. Lady Maribel. Petch's lads. Bess. The kitchen. There's forty souls on that estate that eat because the baron's in his chair.", at: [0.316, 0.651], to: [0.367, 0.341]}
+  - id: p10
+    frame: full
+    location: ironhills_track
+    characters: [groom]
+    pose: {groom: 'looking up, his long freckled face grey in the dark'}
+    shot: close-up
+    action: his long freckled face is grey in the dark; each word is costing him
+    lighting: moonlight
+    text:
+      - {type: speech, speaker: groom, text: "I'm not saying it was wrong. I saw the cots. I'm saying it's us that did it. And it'll be them that pay.", at: [0.333, 0.622], to: [0.428, 0.323]}
+      - {type: speech, speaker: groom, text: "It's a long way, my lady, to the end of a lane. It's a long way to look back.", at: [0.718, 0.853], to: [0.438, 0.417]}
+  - id: p11
+    frame: full
+    location: ironhills_track
+    characters: [wren, groom]
+    pose: {wren: against the thorn tree, groom: on the bank}
+    shot: medium two-shot
+    action: the two of them on the bank
+    lighting: moonlight
+    text:
+      - {type: speech, speaker: groom, text: "You'll go home. They'll take you.", at: [0.693, 0.375], to: [0.535, 0.164]}
+      - {type: speech, speaker: wren, text: "I know.", at: [0.506, 0.504], to: [0.254, 0.226]}
+      - {type: speech, speaker: groom, text: "Then I'm going with you. I'm not asking.", at: [0.171, 0.592], to: [0.54, 0.158]}
+  - id: p12
+    frame: full
+    location: ironhills_track
+    characters: [groom]
+    pose: {groom: 'drawing a breath, plain'}
+    shot: close-up
+    action: he draws a breath
+    lighting: moonlight
+    text:
+      - {type: speech, speaker: offpanel, text: "They'll say you helped."}
+      - {type: speech, speaker: groom, text: "I did. It's the one thing I've done in my life that I'd want said.", at: [0.287, 0.662], to: [0.529, 0.348]}
+  # ── The Forty-Mile Stone ────────────────────────────────────────────────────
+  - id: p13
+    frame: bleed
+    scene_break: true
+    location: forty_mile_stone
+    characters: [nib, linnet, hob_cob, wren, groom, rusk_horse, bay_mare]
+    pose: {nib: 'on the cob with the girl in front of him', linnet: 'sitting in front of the boy on the cob, a horse blanket round her shoulders, hands on the pommel, chin up', hob_cob: 'standing', wren: 'on the grey', groom: 'on the bay', rusk_horse: 'standing', bay_mare: 'standing'}
+    shot: wide shot of a crossroads in mist
+    action: on the third morning at the Forty-Mile Stone, where the hill road comes down to the high road and an old grey stone stands in nettles, the mist lying in the hollows; the road goes on east into the morning toward Wendle
+    lighting: early morning mist
+  - id: p14
+    frame: full
+    location: forty_mile_stone
+    characters: [linnet]
+    pose: {linnet: 'sitting on the cob, thin grey hands round the pommel, chin up, eyes on nothing'}
+    shot: medium close-up
+    action: the girl sits with her thin grey hands round the pommel, a blanket round her shoulders, her chin up, very small and very old in the early light
+    lighting: early morning
+  - id: p15
+    frame: inset
+    location: forty_mile_stone
+    characters: [linnet]
+    pose: {linnet: 'only the hem of her grey frock in frame'}
+    shot: extreme close-up
+    action: the hem of a grey frock where the black thread has been picked out with a nail, a few loose ends where the number was
+    lighting: early morning
+  - id: p16
+    frame: full
+    location: forty_mile_stone
+    characters: [nib]
+    pose: {nib: 'on the cob, determined'}
+    shot: medium close-up
+    action: the boy on the cob
+    lighting: early morning
+    text:
+      - {type: speech, speaker: nib, text: "I'll take her. It's two days if I go by the beck road and don't stop at the inns.", at: [0.325, 0.604], to: [0.338, 0.269]}
+      - {type: speech, speaker: offpanel, text: "Quill. All of it. Everything you saw."}
+  - id: p17
+    frame: full
+    location: forty_mile_stone
+    characters: [wren]
+    pose: {wren: 'on the grey in the brown coat, speaking slow and low'}
+    shot: medium close-up
+    action: she makes her voice go slow
+    lighting: early morning
+    text:
+      - {type: speech, speaker: wren, text: "Tell him there are children in that place who will not see the winter. The Church sends them in a grey wagon from Cross Keys.", at: [0.657, 0.574], to: [0.541, 0.344]}
+      - {type: speech, speaker: wren, text: "Tell him the physician wrote fever on me, in the Church's own book. He's to make it known.", at: [0.284, 0.845], to: [0.379, 0.492]}
+      - {type: speech, speaker: wren, text: "The Sisters, the free companies, men who don't like the Church much.", at: [0.698, 1.07], to: [0.509, 0.638]}
+  - id: p18
+    frame: full
+    location: forty_mile_stone
+    characters: [wren, nib]
+    pose: {wren: stopping, nib: answering for her}
+    shot: medium two-shot
+    action: she stops; he says it for her
+    lighting: early morning
+    text:
+      - {type: speech, speaker: wren, text: "And say...", at: [0.094, 0.053], to: [0.2, 0.138]}
+      - {type: speech, speaker: nib, text: "Rook.", at: [0.295, 0.436], to: [0.578, 0.223]}
+  - id: p19
+    frame: full
+    location: forty_mile_stone
+    characters: [wren]
+    pose: {wren: low and exact}
+    shot: close-up
+    action: low and exact
+    lighting: early morning
+    text:
+      - {type: speech, speaker: wren, text: "There's a child at Cobb's Ford who's to be on nobody's list.", at: [0.212, 0.431], to: [0.449, 0.234]}
+      - {type: speech, speaker: wren, text: "He's to find her a quiet place nobody knows, not even the Fenns.", at: [0.664, 0.525], to: [0.556, 0.351]}
+      - {type: speech, speaker: wren, text: "Then you come back with the girl to the old bridge below Cobb's Ford, and wait at every dawn.", at: [0.269, 0.743], to: [0.465, 0.217]}
+      - {type: speech, speaker: wren, text: "Somebody will come with a message that's mine.", at: [0.725, 0.829], to: [0.486, 0.237]}
+  - id: p20
+    frame: full
+    location: forty_mile_stone
+    characters: [nib]
+    pose: {nib: 'grinning, then the grin going out like a candle, his small hard face crumpling under its black streak'}
+    shot: close-up
+    action: he grins, and the grin goes out like a candle in a draught, and his small hard face crumples
+    lighting: early morning
+    text:
+      - {type: speech, speaker: offpanel, text: "And that I'm sorry."}
+      - {type: speech, speaker: nib, text: "Quill'll like that. I'm not sorry he's dead. I'm not.", at: [0.767, 0.496], to: [0.52, 0.337]}
+  - id: p21
+    frame: full
+    location: forty_mile_stone
+    characters: [nib]
+    pose: {nib: wiping his nose on the back of his hand}
+    shot: close-up
+    action: he wipes his nose on the back of his hand
+    lighting: early morning
+    text:
+      - {type: speech, speaker: nib, text: "I'd do it again. I'd hold the rope. Only I keep thinking about the lady from the south.", at: [0.312, 0.764], to: [0.344, 0.455]}
+      - {type: speech, speaker: nib, text: "With the lease. The cook's girl said she had a little dog.", at: [0.783, 0.858], to: [0.432, 0.427]}
+  - id: p22
+    frame: full
+    location: forty_mile_stone
+    characters: [wren, nib]
+    pose: {wren: 'standing at his stirrup looking up', nib: 'sitting very straight on the cob, shoulders back'}
+    shot: medium two-shot from low
+    action: she gets down and stands at his stirrup; he sits very straight, fourteen at most, a cut on his chin and straw in his hair and a child on his saddle-bow
+    lighting: early morning
+    text:
+      - {type: speech, speaker: wren, text: "You did very well. You were the bravest person in that house."}
+  - id: p23
+    frame: full
+    location: forty_mile_stone
+    characters: [nib]
+    pose: {nib: 'chin up, voice shaking'}
+    shot: close-up
+    action: his voice shakes
+    lighting: early morning
+    text:
+      - {type: speech, speaker: nib, text: "I know that, too. I don't want to be.", at: [0.229, 0.617], to: [0.41, 0.417]}
+  - id: p24
+    frame: inset
+    location: forty_mile_stone
+    characters: [wren, nib]
+    pose: {wren: 'only her hand in frame on his knee', nib: 'only his small cold hand with a black nail in frame laid quickly over hers'}
+    shot: extreme close-up
+    action: she puts her hand on his knee; he puts his own small cold hand with a black nail over it quickly, holds it, and lets go
+    lighting: early morning
+  - id: p25
+    frame: full
+    location: forty_mile_stone
+    characters: [linnet]
+    pose: {linnet: 'turning her head to look down at her rescuer, careful, not smiling'}
+    shot: close-up
+    action: the girl on the saddle-bow turns her head and looks at her a long moment, not smiling
+    lighting: early morning
+    text:
+      - {type: speech, speaker: linnet, text: "You came in on the bed. Like us.", at: [0.174, 0.069], to: [0.309, 0.169]}
+      - {type: speech, speaker: offpanel, text: "Yes.", at: [0.735, 0.405]}
+  - id: p26
+    frame: full
+    location: forty_mile_stone
+    characters: [linnet]
+    pose: {linnet: thinking about it}
+    shot: close-up
+    action: she thinks about it
+    lighting: early morning
+    text:
+      - {type: speech, speaker: linnet, text: "And then you got up. I didn't think anybody would.", at: [0.208, 0.086], to: [0.378, 0.272]}
+      - {type: speech, speaker: offpanel, text: "Neither did I.", at: [0.842, 0.562]}
+  - id: p27
+    frame: inset
+    location: forty_mile_stone
+    characters: [linnet]
+    pose: {linnet: 'turning back, setting her chin, small hands round the pommel'}
+    shot: close-up
+    action: she turns back and sets her chin
+    lighting: early morning
+    text:
+      - {type: speech, speaker: linnet, text: "Thank you. Go on, Nib.", at: [0.755, 0.805], to: [0.438, 0.392]}
+  - id: p28
+    frame: wide
+    location: forty_mile_stone
+    characters: [nib, linnet, hob_cob]
+    facing: {nib: back, linnet: back}
+    pose: {nib: 'riding away down the slope', linnet: 'in front of him', hob_cob: 'walking away into the mist'}
+    shot: wide shot from behind down the slope
+    action: a small boy on a cob with a girl in front of him goes down the slope on the old road into the mist, and the mist takes them
+    lighting: early morning mist
+  # ── Cross Keys ──────────────────────────────────────────────────────────────
+  - id: p29
+    frame: bleed
+    scene_break: true
+    location: cross_keys
+    characters: [thole, thole_bay, thole_riders]
+    pose: {thole: 'riding in front on a tall bay, sitting his horse like a clerk', thole_bay: 'galloping', thole_riders: 'five riders galloping behind him'}
+    shot: high wide shot from a ridge down the valley
+    action: on the fourth afternoon, a fine dry day, six riders come hard along the white road in the valley, five in plain buff with steel caps and one in front on a tall bay who sits his horse like a clerk; at the foot of the hill the inn leans on its milestone with a dog asleep in the road
+    lighting: dry clear afternoon
+  - id: p30
+    frame: full
+    location: ironhills_track
+    characters: [wren, groom]
+    pose: {wren: lying on the ridge looking down, groom: beside her}
+    shot: medium two-shot on a ridge
+    action: from the ridge they watch
+    lighting: afternoon
+    text:
+      - {type: speech, speaker: groom, text: "Thole. He's been to the Church.", at: [0.17, 0.07], to: [0.289, 0.217]}
+      - {type: speech, speaker: wren, text: "He knows my name. We'll not go through. We'll go round.", at: [0.72, 0.182], to: [0.67, 0.361]}
+  - id: p31
+    frame: bleed
+    location: river_ford
+    characters: [wren, groom, rusk_horse, bay_mare]
+    pose: {wren: 'riding the grey in the river', groom: 'riding the bay ahead of her', rusk_horse: 'wading, water to its belly', bay_mare: 'wading'}
+    shot: wide shot along the river at night
+    action: the longest night of her life; along the river with the water to the horses' bellies and the stars very cold, a mile in the stream
+    lighting: night, cold starlight on the water
+  - id: p32
+    frame: full
+    location: river_ford
+    characters: [wren, groom, rusk_horse, bay_mare]
+    pose: {wren: 'leading the grey up the bank along a line of flat stones', groom: 'ahead with the bay', rusk_horse: 'stepping on stones', bay_mare: 'stepping on stones'}
+    shot: medium shot
+    action: they get out on a gravel bar and go back up the bank along a line of stones where the horses' feet leave nothing
+    lighting: night
+    text:
+      - {type: narration, text: "I'd done it for other people in other lives."}
+  - id: p33
+    frame: wide
+    location: cross_keys
+    characters: [thole, thole_riders, thole_bay]
+    pose: {thole: 'standing in the inn yard with his hands on his hips, thin back to the viewer, looking up and down the road', thole_riders: 'stopped round the milestone', thole_bay: 'standing'}
+    facing: {thole: back}
+    shot: high wide shot from far off
+    action: at dawn from a high place, the riders stopped round the milestone; the thin man stands in the yard with his hands on his hips looking at the road west, and east, and at the dog
+    lighting: dawn
+  - id: p34
+    frame: full
+    location: ironhills_track
+    characters: [groom, wren]
+    pose: {groom: turning his head, wren: looking down at the road}
+    shot: medium two-shot
+    action: from the high place they look down
+    lighting: dawn
+    text:
+      - {type: speech, speaker: groom, text: "He'll try Ashgrove. We're two days ahead.", at: [0.271, 0.498], to: [0.223, 0.269]}
+      - {type: speech, speaker: wren, text: "We'll be one, by the time we get there. I don't have to hide.", at: [0.645, 0.592], to: [0.519, 0.316]}
+      - {type: speech, speaker: wren, text: "It's the one place in the kingdom that's mine to walk into.", at: [0.243, 0.795], to: [0.526, 0.279]}
+  - id: p35
+    frame: full
+    location: ironhills_track
+    characters: [wren]
+    pose: {wren: trying to smile}
+    shot: close-up
+    action: she tries to smile
+    lighting: dawn
+    text:
+      - {type: speech, speaker: offpanel, text: "There's what you did."}
+      - {type: speech, speaker: wren, text: "There's what they say I did. Hob, I'm going to have to be very good, for a week.", at: [0.405, 0.564], to: [0.476, 0.348]}
+  - id: p36
+    frame: inset
+    location: ironhills_track
+    characters: [groom]
+    pose: {groom: nodding once}
+    shot: close-up
+    action: he nods once, as if told the price of something and meaning to pay it
+    lighting: dawn
+    text:
+      - {type: speech, speaker: groom, text: "Aye. I'll hold the horses.", at: [-0.016, 0.813], to: [0.26, 0.46]}
+  # ── The gate ────────────────────────────────────────────────────────────────
+  - id: p37
+    frame: full
+    scene_break: true
+    location: manor_gate
+    characters: [petch]
+    pose: {petch: 'standing under a lantern hung on the oak gatepost, hat in his hands'}
+    camera: {at: [22, 4], look_at: [22, 11], lens: normal, height: eye}
+    positions: {petch: [22.5, 10]}
+    shot: medium shot
+    action: at dusk on the sixth day a lantern hangs from a hook on the raw oak gatepost, and under it, with his hat in his hands, stands the old gamekeeper
+    lighting: dusk, one lantern
+  - id: p38
+    frame: full
+    location: manor_gate
+    characters: [petch, wren, rusk_horse]
+    pose: {petch: 'looking up at her, something crossing his face', wren: on the grey in the brown coat, rusk_horse: standing}
+    camera: {at: [18, 6], look_at: [22, 10], lens: normal, height: eye}
+    positions: {petch: [22.5, 10], wren: [21, 8.5], rusk_horse: [21, 8.5]}
+    shot: medium two-shot
+    action: he looks at the grey, the coat to her knees, her face; something goes across his own that she's never seen him allow
+    lighting: lantern
+    text:
+      - {type: speech, speaker: petch, text: "My lady. His lordship's in the library. He's been there since noon. There was a rider.", at: [0.39, 0.631], to: [0.268, 0.334]}
+  - id: p39
+    frame: full
+    location: manor_gate
+    characters: [petch]
+    pose: {petch: putting his hat on and taking it off}
+    shot: medium close-up
+    action: he puts his hat on, and takes it off
+    lighting: lantern
+    text:
+      - {type: speech, speaker: petch, text: "A lad on a lathered horse, with a letter. He's had the lamp since. He's not said a word. Lady Isolde's sat with him.", at: [0.67, 0.496], to: [0.422, 0.28]}
+  - id: p40
+    frame: wide
+    location: manor_front
+    characters: []
+    style_ref: panels/22-p07.png
+    shot: wide shot up the drive to a dark house
+    action: at the end of the drive the house stands dark against the last of the light, one window lit on the ground floor in the middle of the front
+    lighting: last light, one yellow window
+  - id: p41
+    frame: full
+    location: manor_gate
+    characters: [petch]
+    pose: {petch: 'standing very straight, an old man in a worn coat'}
+    shot: medium close-up
+    action: he stands very straight
+    lighting: lantern
+    text:
+      - {type: speech, speaker: offpanel, text: "I'll go in by the garden."}
+      - {type: speech, speaker: petch, text: "My lady. Whatever it is. There's fourteen of us would stand at that door. I'd like it said.", at: [0.387, 0.638], to: [0.479, 0.403]}
+  - id: p42
+    frame: inset
+    location: manor_gate
+    characters: [wren]
+    pose: {wren: walking away up the drive on foot}
+    facing: {wren: back}
+    camera: {at: [22, 3], look_at: [22, 20], lens: normal, height: eye}
+    positions: {wren: [22, 11]}
+    shot: medium shot from behind
+    action: she goes up the drive on foot
+    lighting: dusk
+    text:
+      - {type: speech, speaker: wren, text: "I'll say it.", at: [0.123, 0.116], to: [0.495, 0.378]}
+  # ── The library ─────────────────────────────────────────────────────────────
+  - id: p43
+    frame: wide
+    scene_break: true
+    location: manor_library
+    characters: [lord_edric, lady_isolde]
+    pose: {lord_edric: 'sitting at the long table among the ledgers, both hands flat on a single sheet of paper, spectacles off, head bowed', lady_isolde: standing behind his chair in the dark with her hand on its carved back}
+    shot: wide shot from the door
+    action: the lord sits at the long table among the ledgers with the lamp pulled close and a single sheet flat on the green leather under both hands, his spectacles off; the lady stands behind his chair in the dark with her hand on its carved back
+    props: [clement_letter]
+    lighting: one lamp pulled close, the room dark
+    text:
+      - {type: speech, speaker: offpanel, text: "Father."}
+      - {type: speech, speaker: lord_edric, text: "Wren.", at: [0.433, 0.792], to: [0.374, 0.45]}
+  - id: p44
+    frame: full
+    location: manor_library
+    characters: [lord_edric]
+    pose: {lord_edric: 'lifting his head, no spectacles, eyes red-rimmed and dry'}
+    shot: close-up
+    action: without his spectacles his face is strange, long and grey and naked, a white mark either side of the nose; his eyes are red-rimmed and dry; they go over her once, slowly, like a column of figures
+    lighting: lamplight
+    text:
+      - {type: speech, speaker: lord_edric, text: "Are you hurt?", at: [0.13, 0.053], to: [0.243, 0.165]}
+      - {type: speech, speaker: offpanel, text: "No.", at: [0.219, 0.388]}
+  - id: p45
+    frame: full
+    location: manor_library
+    characters: [lord_edric, wren]
+    pose: {lord_edric: 'holding her wrist and turning her palm up under the lamp, unwinding the rag', wren: 'standing, letting him'}
+    shot: medium two-shot
+    action: he comes round the table and takes her hand by the wrist as he'd take a ledger from a shelf, turns it up under the lamp and unwinds the strip
+    lighting: lamplight
+    text:
+      - {type: speech, speaker: lord_edric, text: "That is not true. It wants washing. It wants a stitch. Isolde. Will you ask Mags for water and a clean cloth?", at: [0.332, 0.664], to: [0.318, 0.38]}
+  - id: p46
+    frame: full
+    location: manor_library
+    characters: [lady_isolde]
+    pose: {lady_isolde: 'walking past very straight, not looking at her daughter''s face'}
+    shot: medium shot
+    action: the lady goes past without looking at her daughter's face, very straight
+    lighting: lamplight
+    text:
+      - {type: speech, speaker: lady_isolde, text: "Yes.", at: [0.088, 0.038], to: [0.355, 0.095]}
+  - id: p47
+    frame: full
+    location: manor_library
+    characters: [lord_edric]
+    pose: {lord_edric: 'still holding her wrist, nodding at the paper, not looking at her'}
+    shot: medium close-up
+    action: he holds her hand and doesn't look at her; he nods at the paper on the table
+    props: [clement_letter]
+    lighting: lamplight
+    text:
+      - {type: speech, speaker: lord_edric, text: "I have read it forty times."}
+  - id: p48
+    frame: full
+    location: manor_library
+    characters: []
+    style_ref: panels/22-p07.png
+    shot: extreme close-up of a letter on green leather
+    action: a single sheet folded small, in a thin careful clerkly hand, flat on green leather under the lamp
+    props: [clement_letter]
+    lighting: lamplight
+    text:
+      - {type: narration, text: "Your daughter Wren has killed the Baron Voss. I was present. It was not as it will be told."}
+      - {type: narration, text: "She was bound on a cot and a child was dosed before her eyes. There was a child."}
+  - id: p49
+    frame: inset
+    location: manor_library
+    characters: []
+    style_ref: panels/22-p07.png
+    shot: extreme close-up of the foot of a letter
+    action: the foot of the letter, two initials
+    props: [clement_letter]
+    lighting: lamplight
+    text:
+      - {type: narration, text: "I should have asked more questions at your table. B.C."}
+  - id: p50
+    frame: full
+    location: manor_library
+    characters: [lord_edric]
+    pose: {lord_edric: 'letting go of her wrist, looking at the page'}
+    shot: medium close-up
+    action: he lets go of her wrist and looks at the page
+    props: [clement_letter]
+    lighting: lamplight
+    text:
+      - {type: speech, speaker: lord_edric, text: "He rode hard to say that. I do not think he has ever done anything like it in his life.", at: [0.241, 0.101], to: [0.499, 0.265]}
+      - {type: speech, speaker: lord_edric, text: "He is a man who has seen something that does not fit, and cannot rest until he has put it on a page.", at: [0.333, 0.698], to: [0.52, 0.373]}
+  - id: p51
+    frame: full
+    location: manor_library
+    characters: [lord_edric]
+    pose: {lord_edric: 'drawing a clean sheet toward him, pen up, not dipped, looking over the empty nib'}
+    shot: medium shot
+    action: he draws a clean sheet toward him and takes up the pen without dipping it, and looks at her over the empty nib
+    lighting: lamplight
+    text:
+      - {type: speech, speaker: lord_edric, text: "Sit down, Wren. I will ask you some questions, as I'd ask them of a steward. I shall not leave anything out. From the beginning.", at: [0.292, 0.693], to: [0.478, 0.408]}
+  - id: p52
+    frame: wide
+    location: manor_library
+    characters: [lord_edric, wren]
+    pose: {lord_edric: 'writing at the table, not looking up', wren: 'sitting across the table in the brown coat, talking'}
+    shot: wide shot of the two at the table
+    action: it takes an hour; she says it as she'd say it to a captain; he writes and doesn't look up; she doesn't tell him what she did on the floor
+    lighting: the lamp burning lower
+    text:
+      - {type: narration, text: "He asked how many cots, and what was in the cup."}
+  - id: p53
+    frame: full
+    location: manor_library
+    characters: [wren]
+    pose: {wren: 'sitting at the table, speaking flatly'}
+    shot: close-up
+    action: she answers flatly
+    lighting: lamplight
+    text:
+      - {type: speech, speaker: wren, text: "Church milk. Black, with something in it. He said he was dying. Six years. His hand was black to the elbow.", at: [0.628, 0.593], to: [0.487, 0.335]}
+      - {type: speech, speaker: wren, text: "He said the children had a little of what he needed. He said I had a great deal."}
+  - id: p54
+    frame: inset
+    location: manor_library
+    characters: [lord_edric]
+    pose: {lord_edric: 'only his thin ink-stained hands in frame, laying the pen exactly parallel to the page edge, then in his lap, shaking'}
+    shot: extreme close-up
+    action: he lays the pen exactly parallel to the edge of the page and puts both thin ink-stained hands in his lap; they're shaking
+    lighting: lamplight
+  - id: p55
+    frame: full
+    location: manor_library
+    characters: [lord_edric]
+    pose: {lord_edric: 'speaking low, dry, colourless'}
+    shot: close-up
+    action: in a voice she's never heard, low and dry and entirely without colour
+    lighting: lamplight
+    text:
+      - {type: speech, speaker: lord_edric, text: "I have known for a long time that you had something that a stone could not hear.", at: [0.267, 0.556], to: [0.473, 0.359], wrap: 0.337}
+      - {type: speech, speaker: lord_edric, text: "I did not ask what it was. I want that said.", at: [0.82, 0.677], to: [0.511, 0.378]}
+      - {type: speech, speaker: lord_edric, text: "I saw a girl salute over a grave. I decided not to know.", at: [0.669, 0.872], to: [0.489, 0.368]}
+      - {type: speech, speaker: lord_edric, text: "It was a kind of economy. It has not been a good one.", at: [0.251, 0.999], to: [0.49, 0.367]}
+  - id: p56
+    frame: full
+    location: manor_library
+    characters: [lord_edric]
+    pose: {lord_edric: lifting his eyes}
+    shot: close-up
+    action: he lifts his eyes
+    lighting: lamplight
+    text:
+      - {type: speech, speaker: lord_edric, text: "I let you go. I had a Church order in my hand, and every canon in your grandfather's library.", at: [0.326, 0.657], to: [0.52, 0.381]}
+      - {type: speech, speaker: lord_edric, text: "And I said to myself that there was no door.", at: [0.791, 0.739], to: [0.564, 0.437]}
+      - {type: speech, speaker: lord_edric, text: "And I put you on a horse.", at: [0.62, 0.921], to: [0.533, 0.435]}
+  - id: p57
+    frame: full
+    location: manor_library
+    characters: [lord_edric]
+    pose: {lord_edric: looking at the blood on the cloth}
+    shot: medium close-up
+    action: he looks at the blood on the cloth, at her sleeve, at the lamp
+    lighting: lamplight
+    text:
+      - {type: speech, speaker: lord_edric, text: "The one thing a clever girl cannot do is to know the shape of a trap that she has never seen.", at: [0.306, 0.529], to: [0.426, 0.311]}
+      - {type: speech, speaker: offpanel, text: "It wasn't luck."}
+  - id: p58
+    frame: inset
+    location: manor_library
+    characters: [wren]
+    pose: {wren: 'sitting very still, knowing it'}
+    shot: close-up
+    action: she knows it's true
+    lighting: lamplight
+    text:
+      - {type: narration, text: "A boy who counted strides. A man with one arm. A kitchen girl who talked.", at: [-0.091, 0.765]}
+      - {type: narration, text: "A notary who put down a pen. I'd had to let them."}
+  - id: p59
+    frame: full
+    location: manor_library
+    characters: [lord_edric]
+    pose: {lord_edric: 'putting his spectacles back on, his face coming back long and lined and polite'}
+    shot: medium close-up
+    action: he puts his spectacles on; his face comes back, long and lined and polite
+    props: [edric_spectacles]
+    lighting: lamplight
+    text:
+      - {type: speech, speaker: lord_edric, text: "The Church will come. Five days, or six. They will have a writ.", at: [0.239, 0.573], to: [0.447, 0.314]}
+      - {type: speech, speaker: lord_edric, text: "They will ask me to give her up."}
+  - id: p60
+    frame: full
+    location: manor_library
+    characters: [lord_edric, wren]
+    pose: {lord_edric: not flinching, wren: facing him across the table}
+    shot: medium two-shot
+    action: he doesn't flinch
+    lighting: lamplight
+    text:
+      - {type: speech, speaker: lord_edric, text: "Do you know what they'll do with her?", at: [0.311, 0.446], to: [0.327, 0.2]}
+      - {type: speech, speaker: wren, text: "They'll put her on the altar. In the great square at Solmere. And they'll call it justice.", at: [0.649, 0.636], to: [0.758, 0.304]}
+      - {type: speech, speaker: lord_edric, text: "They will make a very affecting sermon of it. I have five days, I think. I shall use them.", at: [0.264, 0.878], to: [0.307, 0.156]}
+  - id: p61
+    frame: full
+    location: manor_library
+    characters: [lord_edric]
+    pose: {lord_edric: turning his spectacles over}
+    shot: medium close-up
+    action: he turns the spectacles over
+    props: [edric_spectacles]
+    lighting: lamplight
+    text:
+      - {type: speech, speaker: lord_edric, text: "The debt, at least, is out of it. It goes to his heir, who will want money, not a road.", at: [0.336, 0.557], to: [0.471, 0.316]}
+      - {type: speech, speaker: lord_edric, text: "It goes to his heir, a cousin who will want money, not a road.", at: [0.738, 0.781], to: [0.548, 0.374]}
+  - id: p62
+    frame: full
+    location: manor_library
+    characters: [wren]
+    pose: {wren: 'leaning in, urgent'}
+    shot: close-up
+    action: she leans in
+    lighting: lamplight
+    text:
+      - {type: speech, speaker: wren, text: "If I give myself up, it's mine. It isn't the house's. Or send me away tonight.", at: [0.268, 0.46], to: [0.408, 0.3]}
+      - {type: speech, speaker: wren, text: "Hob has a horse. By the time they come, there's nobody to give up.", at: [0.647, 0.657], to: [0.487, 0.293]}
+  - id: p63
+    frame: full
+    location: manor_library
+    characters: [lord_edric]
+    pose: {lord_edric: not looking up}
+    shot: close-up
+    action: he doesn't look up
+    lighting: lamplight
+    text:
+      - {type: speech, speaker: lord_edric, text: "If you run, they take the house in your place, and look for you anyway.", at: [0.356, 0.569], to: [0.484, 0.309]}
+      - {type: speech, speaker: lord_edric, text: "A person who is here is a person, and I know how to answer for a person.", at: [0.711, 0.794], to: [0.492, 0.3]}
+      - {type: speech, speaker: lord_edric, text: "I should prefer that the Church look for you where I can see it.", at: [0.249, 0.986], to: [0.487, 0.289]}
+  - id: p64
+    frame: full
+    location: manor_library
+    characters: [wren, lord_edric]
+    pose: {wren: standing, lord_edric: 'at the table, gentle'}
+    shot: medium two-shot
+    action: he says it quite gently
+    lighting: lamplight
+    text:
+      - {type: speech, speaker: wren, text: "You're keeping me here to be taken.", at: [0.207, 0.478], to: [0.214, 0.269]}
+      - {type: speech, speaker: lord_edric, text: "I am keeping you where I can add you up.", at: [0.518, 0.57], to: [0.745, 0.405]}
+  - id: p65
+    frame: full
+    location: manor_library
+    characters: [lord_edric]
+    pose: {lord_edric: taking up the pen}
+    shot: medium close-up
+    action: he takes up the pen
+    lighting: lamplight
+    text:
+      - {type: speech, speaker: lord_edric, text: "I shall not tell you what I shall do, because I do not know.", at: [0.333, 0.46], to: [0.538, 0.25]}
+      - {type: speech, speaker: lord_edric, text: "Go to bed. Say nothing to your mother, nothing to your sister.", at: [0.768, 0.547], to: [0.621, 0.3]}
+      - {type: speech, speaker: lord_edric, text: "I should like it if for once in your life you would do as you are told.", at: [0.384, 0.785], to: [0.592, 0.293]}
+  - id: p66
+    frame: full
+    location: manor_library
+    characters: [lord_edric]
+    facing: {lord_edric: back}
+    pose: {lord_edric: 'bent over the table, thin stooped back, the lamp on his thin hair'}
+    shot: medium shot from behind
+    action: his thin stooped back and the lamp on his hair
+    lighting: lamplight
+    text:
+      - {type: narration, text: "In the whole of that talk he had never once said that I'd been wrong."}
+  # ── The stairs ──────────────────────────────────────────────────────────────
+  - id: p67
+    frame: full
+    scene_break: true
+    location: manor_stairs
+    characters: [maribel]
+    pose: {maribel: 'sitting on the fourth step from the bottom in the dark, in her stockings, knees under her chin, hair down her back'}
+    shot: medium shot
+    action: she sits on the fourth step from the bottom in the dark in her stockings, her knees under her chin, her hair down her back, her face perfectly white
+    lighting: dark, a little light from the library door
+  - id: p68
+    frame: full
+    location: manor_stairs
+    characters: [maribel, wren]
+    pose: {maribel: 'rising from the fourth step, one hand on the banister, her eyes fixed on her sister''s face and going over her: the coat, the cap in her hand, the cropped hair, the rag', wren: 'seen from behind at the foot of the stair, cap in her hand'}
+    shot: over-the-shoulder shot past Wren
+    action: she gets to her feet on the stair, looking straight at her sister standing at the foot of it; nothing lies on the steps or the floor
+    lighting: dark
+    text:
+      - {type: speech, speaker: maribel, text: "You came back. You said a fortnight. It was sixteen days. I counted.", at: [0.34, 0.538], to: [0.368, 0.262]}
+    scene: Late night, the foot of the main stair of the manor. Wren has just come out of her father's study, in Hob's old coat, a cap in her hand, cropped hair, a strip of rag round her left hand. Her sister Maribel waited up for her on the stairs.
+    facing: {wren: back}
+  - id: p69
+    frame: full
+    location: manor_stairs
+    characters: [maribel, wren]
+    pose: {maribel: 'taking the hand with the rag, looking at it', wren: standing at the foot of the stairs}
+    shot: medium two-shot
+    action: she comes down and takes the hand with the rag and looks at it
+    lighting: dark
+    text:
+      - {type: speech, speaker: maribel, text: "Never mind. Is it over?", at: [0.131, 0.07], to: [0.246, 0.166]}
+      - {type: speech, speaker: wren, text: "No.", at: [0.748, 0.155], to: [0.713, 0.279]}
+  - id: p70
+    frame: tall
+    location: manor_stairs
+    characters: [maribel, wren]
+    pose: {maribel: 'arms round her sister''s neck, holding on hard, shaking', wren: 'held'}
+    shot: medium two-shot
+    action: she crosses the floor and puts her cold arms round her sister's neck and holds on so hard it hurts; the shake goes through her once, shoulders to heels, and is put away
+    lighting: dark
+  - id: p71
+    frame: full
+    location: manor_stairs
+    characters: [maribel, wren]
+    pose: {maribel: 'standing close in front of her sister, holding her face gently in both her cold hands, looking at it as if she''d lost it', wren: 'her face held between her sister''s two hands, looking back at her'}
+    shot: close two-shot
+    action: she stands back and takes her sister's face in her two cold hands, gently, and looks at it
+    lighting: dark
+    text:
+      - {type: speech, speaker: maribel, text: "What do you need?"}
+  - id: p72
+    frame: full
+    location: manor_stairs
+    characters: [wren, maribel]
+    pose: {wren: 'her face held between her sister''s hands, speaking very low', maribel: 'only her two slender young hands in frame, resting lightly on either side of her sister''s face, fingertips on her cheeks, gentle, not gripping'}
+    shot: close-up
+    action: her sister's two slim hands rest lightly on her face; she says what she hadn't meant to say yet
+    lighting: dark
+    text:
+      - {type: speech, speaker: wren, text: "I need you to go to Cobb's Ford. At dawn, as you would on any first Dawnday, with the basket and the groom.", at: [0.322, 0.66], to: [0.407, 0.374]}
+      - {type: speech, speaker: wren, text: "You're to bring Rook out. By the hill road.", at: [0.75, 0.75], to: [0.602, 0.399]}
+      - {type: speech, speaker: wren, text: "A boy called Nib will be at the old bridge below the ford within three days.", at: [0.315, 1.022], to: [0.534, 0.459]}
+      - {type: speech, speaker: wren, text: "You'll give her to him. And you'll tell no one.", at: [0.817, 1.105], to: [0.602, 0.402]}
+  - id: p73
+    frame: full
+    location: manor_stairs
+    characters: [maribel]
+    pose: {maribel: weighing a question and putting it away}
+    shot: close-up
+    action: the question goes across her face; she weighs it and puts it away
+    lighting: dark
+    text:
+      - {type: speech, speaker: maribel, text: "Why?"}
+      - {type: speech, speaker: offpanel, text: "Because the Church is coming for me. And they'll look for who else I've been seen with.", at: [0.388, 0.713]}
+  - id: p74
+    frame: full
+    location: manor_stairs
+    characters: [maribel]
+    pose: {maribel: 'standing very straight in her stockings, hair down'}
+    shot: medium close-up
+    action: she stands very straight
+    lighting: dark
+    text:
+      - {type: speech, speaker: maribel, text: "All right. I'll need the grey cloak. And Mags. And I'll want to leave at five, and say that I'm for the chapel.", at: [0.304, 0.608], to: [0.443, 0.301]}
+  - id: p75
+    frame: inset
+    location: manor_stairs
+    characters: [maribel]
+    pose: {maribel: turning away}
+    shot: close-up
+    action: she turns
+    lighting: dark
+    text:
+      - {type: speech, speaker: offpanel, text: "Mari."}
+      - {type: speech, speaker: maribel, text: "No. I haven't the time to be thanked. Go and wash that hand.", at: [0.826, 0.949], to: [0.709, 0.468]}
+  # ── The landing ─────────────────────────────────────────────────────────────
+  - id: p76
+    frame: full
+    scene_break: true
+    location: manor_stairs
+    characters: [lady_isolde]
+    pose: {lady_isolde: standing at the turn of the stair with a basin in her hands and a white cloth over her arm}
+    shot: low shot from the foot of the stair, looking up the straight flight
+    action: 'looking up the straight flight of dark oak stairs from below: the panelled wall on the left, the carved banister on the right; at the top, on the small landing where the stair turns, the lady stands in her dark gown in the light of one candle on the wall, with a white china basin in her hands and a clean white cloth over her arm; behind her only the dark panelling of the landing and the next flight turning away up into the dark. She''d have heard every word'
+    props: [wash_basin]
+    lighting: one candle
+  - id: p77
+    frame: inset
+    location: manor_stairs
+    characters: [lady_isolde, wren]
+    pose: {lady_isolde: 'only her cold small ringed hand in frame pulling back from the basin', wren: 'only her hand in frame taking the basin'}
+    shot: extreme close-up
+    action: their fingers touch on the china; a cold small hand with a ring, shaking, pulled back as if burned
+    props: [wash_basin]
+    lighting: candle
+  - id: p78
+    frame: full
+    location: manor_stairs
+    characters: [lady_isolde]
+    pose: {lady_isolde: 'speaking to the wall, voice steady'}
+    shot: close-up
+    action: her voice is perfectly steady; she says it to the wall
+    lighting: candle
+    text:
+      - {type: speech, speaker: lady_isolde, text: "Mags has the nursery lit. You'll wish to sleep in your clothes. You always do.", at: [0.656, 0.619], to: [0.52, 0.276]}
+      - {type: speech, speaker: lady_isolde, text: "I should like to brush your hair. But I don't think that you'd care to be touched."}
+  - id: p79
+    frame: inset
+    location: manor_stairs
+    characters: [wren]
+    pose: {wren: voice failing}
+    shot: close-up
+    action: her voice won't come
+    lighting: candle
+    text:
+      - {type: speech, speaker: wren, text: "I'd... I'd like it.", at: [1.013, 0.145], to: [0.333, 0.256]}
+  - id: p80
+    frame: full
+    gap: pause
+    location: manor_stairs
+    characters: [lady_isolde, wren]
+    pose: {lady_isolde: 'her hand resting lightly on the top of her daughter''s cropped head', wren: 'standing still with the basin'}
+    shot: medium two-shot
+    action: she looks at the cropped hair where a braid used to be; her fingers hover, and come down, and lie on the top of her daughter's head for the length of a breath
+    lighting: candle
+  - id: p81
+    frame: inset
+    location: manor_stairs
+    characters: [lady_isolde]
+    pose: {lady_isolde: hands folded at her waist}
+    shot: close-up
+    action: she takes her hand away and folds her hands at her waist
+    lighting: candle
+    text:
+      - {type: speech, speaker: lady_isolde, text: "Go up. It is late.", at: [0.171, 0.116], to: [0.395, 0.162]}
+  - id: p82
+    frame: wide
+    location: nursery
+    characters: [wren]
+    pose: {wren: 'lying on her back on top of the covers of the old nursery bed in a clean dove-grey day dress and black ankle boots, washed, clean face and hands, her left hand resting palm-down on her chest, eyes open'}
+    shot: wide shot of the dark nursery
+    action: she lies on the old nursery bed on top of the covers, washed and in a clean dress, boots on; the other bed empty across the room; untouched broth on the washstand; the lime tree scratching at the glass
+    lighting: night, dim
+    text:
+      - {type: narration, text: "Five days."}
+    scene: Night, the old nursery at the top of the house. Wren has washed and changed into a clean grey dress; she lies on the bed on top of the covers in her dress and boots, as she always does, awake.
+  - id: p83
+    frame: full
+    location: nursery
+    characters: [wren]
+    pose: {wren: 'lying on top of the covers in a clean dove-grey dress, washed, clean face, awake, eyes open on the ceiling'}
+    shot: close-up from above
+    action: she lies awake, clean, in a fresh grey dress, on top of the covers
+    lighting: night
+    text:
+      - {type: narration, text: "The thing at the bottom of me lay in the dark with its head on its paws. I didn't sleep."}

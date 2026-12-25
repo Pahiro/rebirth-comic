@@ -1,0 +1,1231 @@
+# Part 17: Ash (source/ch-17.md). Day 1 (a week after ch 16's sale, early autumn): the dead men's things in the
+# lean-to; the half-helm; Hew's jerkin ("I'd taken it off him myself"); the slate washed off. The beech wood: the
+# coif off, Ash on ("a lad in a cap for six years"). Fallow Mill: the black wheel, twenty tents in two rows "the way
+# Gage had always pitched them", Tam's pot. The Hessel twins (the gap); "Ash." / "Well. Ash." / "Still not saying
+# much."; a man's pay; "I'm Corin." / "You're Bram." The company: she knows every line before it's said and laughs
+# a beat late; Tam's heron in a bucket; Odo, "my soul or my feet"; Dagny on her bucket. The bout: the left shoulder
+# (a tell she knows from the first life), held to Tempered, made late, a draw; "I like him." Gage in the door.
+# Days 2-3: forage through the burned country. Thorley's End: the air wrong; "Captain."; the fist; four drakes;
+# Corin under the wheel; up the cart, the sword to the cross; Dagny's "That's mine."; the blood, wiped on Hew's
+# cuff; Gage sees. Dick Sallow of Wendle; "That's twice." / "Once." / "It was a river. Practically."; Tam takes
+# the hearts, and the shard isn't hungry for them. Night: Tam's fire, The Miller's Grey Mare with the words wrong;
+# the gap where Pell sat; the bread (M1, and the quartermaster for ch 18's M3); the applewood: nothing (first blank).
+# Looks: Wren 15 in the habit and coif (v45), bare-headed habit (v44), Ash in the half-helm, Ash bareheaded.
+# New: Old Tam, the Hessel twins (Corin draws from Bram's sheet: sheet_as), carters, forage horses. Props: the
+# half-helm, Tam's pot and ladle, the applewood block. Places: the lean-to, the beech wood, Fallow Mill (map),
+# the forage lanes, Thorley's End (map).
+# Mirrors: the empty place at the fire (Pell, never named); Gage's silence after the bout and after the blood.
+part: 17
+part_title: Ash
+cover: p77
+cover_focus: 0.3
+panels:
+  - id: p01
+    frame: bleed
+    scene_break: true
+    location: dead_lean_to
+    shot: wide establishing shot into the open front of the lean-to behind the barn
+    action: 'a lean-to of grey planks against the back wall of the stone barn, by the midden heap, in the first grey light; under its sloping roof the dead men''s things: boots in pairs, coiled belts, coats folded in piles, a broken pike in the corner, a heap of old helmets in the middle, tumbled the way they came off'
+    lighting: cold grey first light, mist
+    style_ref: panels/16-p97.png
+    text:
+      - {type: narration, text: "Boots, mostly, because boots were worth something.", at: [0.68, 0.678]}
+  - id: p02
+    frame: full
+    location: dead_lean_to
+    characters: [wren]
+    pose: {wren: 'standing at the open front of the lean-to, looking in, a folded paper tucked in her sleeve'}
+    shot: medium shot of the girl at the lean-to from the side
+    action: the novice in her white coif stands at the open front of the lean-to in the grey light, looking at the heaps; a folded paper shows at the cuff of her sleeve
+    lighting: cold grey first light
+    text:
+      - {type: narration, text: 'A week later, at first light.'}
+      - {type: narration, text: "*Novice Wren Ashgrove. At the outlying stations.*", at: [0.707, 0.892]}
+  - id: p03
+    frame: full
+    location: dead_lean_to
+    characters: [wren]
+    props: [half_helm]
+    pose: {wren: 'crouching at the heap of helmets, lifting one in both hands to look at it'}
+    shot: medium close shot of the girl at the heap of helmets
+    action: the novice crouches at the heap of old helmets and lifts out a pot-shaped steel half-helm with a nose-guard and a hammered dent in the crown
+    lighting: cold grey first light
+    text:
+      - {type: narration, text: It covered everything a person would look at., at: [0.675, 0.947]}
+  - id: p04
+    frame: full
+    location: dead_lean_to
+    characters: [wren]
+    props: [half_helm]
+    pose: {wren: 'standing at the pile of coats, holding up a brown leather jerkin by its shoulders, the half-helm under her arm'}
+    shot: medium shot of the girl holding up the jerkin
+    action: the novice holds up a brown leather jerkin by the shoulders, worn soft and a little big, the stitching gone at one cuff
+    lighting: cold grey first light
+  - id: p05
+    frame: inset
+    location: dead_lean_to
+    characters: [wren]
+    pose: {wren: 'very still, looking down at the jerkin in her hands, her face closed'}
+    shot: close-up of the girl's face over the jerkin
+    action: the girl looks down at the jerkin in her hands, very still
+    lighting: cold grey light
+    text:
+      - {type: narration, text: I knew whose it was before I turned it over.}
+      - {type: narration, text: I'd taken it off him myself. The dead don't need coats., at: [-0.06, 0.911]}
+  - id: p06
+    frame: inset
+    location: hospice_ward
+    props: [name_slate]
+    shot: close insert of a small slate on a nail at the end of a row of cots
+    action: a wet grey rag wipes across the small slate hung at the end of a row of cots, smearing away one chalked line; the hand holding the rag is out of frame
+    lighting: dim daylight
+    style_ref: panels/16-p97.png
+    text:
+      - {type: narration, text: 'A week, and then it was washed off for somebody else''s.'}
+  - id: p07
+    frame: inset
+    gap: tight
+    location: dead_lean_to
+    characters: [wren]
+    props: [half_helm]
+    pose: {wren: 'folding the leather jerkin over her arm, the half-helm under the other arm'}
+    shot: medium close shot of the girl's hands folding the jerkin over her arm
+    action: the girl folds the brown jerkin over her arm and turns to go
+    lighting: cold grey light
+  - id: p08
+    frame: wide
+    scene_break: true
+    location: hospice
+    characters: [wren, rusk_horse, dawn_sisters]
+    pose: {wren: leading the grey horse by the bridle between the tents, rusk_horse: walking}
+    blocking: the girl in her coif leads the grey horse out between the rows of tents on the left; two Sisters with buckets pass on the right without looking at her
+    shot: wide shot across the hospice tents at dawn
+    action: a novice leads a grey horse out between the tents at dawn; the Sisters going about their work don't look up
+    lighting: early morning, low grey light
+    text:
+      - {type: narration, text: Nobody asked me where I was taking him.}
+  - id: p09
+    frame: bleed
+    location: beech_wood
+    characters: [wren, rusk_horse]
+    pose: {wren: 'riding the grey up beside the stream, small in the frame', rusk_horse: walking up the slope}
+    shot: wide shot up the stream into the beech wood
+    action: the girl rides the grey up beside a stream coming down over grey rocks into a beech wood, its leaves turning yellow
+    lighting: early morning sun low through yellow beech leaves
+  - id: p10
+    frame: inset
+    location: beech_wood
+    characters: [wren]
+    facing: {wren: back}
+    pose: {wren: 'seen from behind, pulling the white coif off her head, her cropped dark hair showing'}
+    shot: medium close shot of the girl from behind among the beech trunks
+    action: the girl, seen from behind, pulls the white coif off her cropped dark hair; yellow beech leaves above
+    lighting: cold morning light through the leaves
+  - id: p11
+    frame: inset
+    location: beech_wood
+    characters: [wren]
+    pose: {wren: 'pushing the short sword through the frog on her belt, over the brown jerkin; her head out of frame'}
+    shot: 'close insert of hands at a belt: chest to thighs, head out of frame'
+    action: two small hands push a short arming sword through the leather frog on a black belt, over a too-big brown leather jerkin
+    lighting: cold morning light
+  - id: p12
+    frame: tall
+    location: beech_wood
+    characters: [wren, rusk_horse]
+    pose: {wren: 'standing beside the grey, one hand on the saddle, the helm down over her brows', rusk_horse: standing}
+    blocking: the girl dressed as a lad stands full length beside the grey on the left, the horse on the right, beech trunks behind
+    shot: full-length shot of the lad beside the grey horse in the beech wood
+    action: a slight young sellsword lad in a dented steel half-helm and a too-big leather jerkin, a short sword at the hip, stands beside the grey horse among the beech trunks
+    lighting: morning sun through yellow leaves
+    text:
+      - {type: narration, text: 'I didn''t need a glass. I''d been a lad in a cap for six years, at night, in the Greywood.', at: [0.36, 0.064]}
+      - {type: narration, text: The jerkin hid what wanted hiding., at: [0.658, 0.914]}
+  - id: p13
+    frame: bleed
+    scene_break: true
+    location: fallow_mill
+    characters: [iron_company, old_tam]
+    props: [tam_pot, tam_ladle]
+    pose: {old_tam: 'small in the middle distance, stirring the pot over the fire'}
+    camera: {at: [40, 49], look_at: [38, 18], lens: wide, height: high}
+    shot: extreme wide high shot over the camp from the rise to the south
+    action: 'the Iron Company''s camp: the burned mill house with no roof and its black water-wheel standing in the beck, two rows of patched tents, horses under the willows, a cook fire with a big iron pot on a tripod and an old man stirring it, sellswords moving among the tents'
+    lighting: clear mid-morning light, thin cook smoke
+    text:
+      - {type: narration, text: Fallow Mill.}
+      - {type: narration, text: "You heard the Iron Company before you saw it, too."}
+  - id: p14
+    frame: full
+    location: fallow_mill
+    characters: [old_tam]
+    props: [tam_pot, tam_ladle]
+    pose: {old_tam: 'stirring the big iron pot with a long ladle, his back half to the camera'}
+    shot: medium shot of the old cook at the pot
+    action: a short, bow-legged old man stirs a big black iron pot hanging from a tripod over the fire with a ladle as long as his arm
+    lighting: mid-morning light, fire glow under the pot
+    text:
+      - {type: narration, text: "Somebody was singing. Somebody else was telling him to stop.", at: [0.648, 0.965]}
+  - id: p15
+    frame: full
+    location: fallow_mill
+    characters: [wren, rusk_horse]
+    pose: {wren: 'sitting the grey very still under the willows at the edge of the camp, eyes on the camp, jaw tight', rusk_horse: standing}
+    positions: {wren: [33, 12]}
+    camera: {at: [26, 15], look_at: horse_line, lens: normal, height: eye}
+    shot: medium-wide shot of the rider at the camp's edge, from the side
+    action: the lad sits the grey motionless under the yellowing willows at the edge of the camp, looking at it
+    lighting: mid-morning light through willow leaves
+    text:
+      - {type: narration, text: "I'd had a summer to get ready for this. I wasn't.", at: [0.739, 0.935]}
+  - id: p16
+    frame: full
+    location: fallow_mill
+    characters: [bram_hessel]
+    pose: {bram_hessel: 'stepping out from behind a wagon, a crossbow over his shoulder, a hunk of bread in his other hand, looking up at the rider'}
+    shot: medium shot of the young crossbowman coming round a wagon
+    action: a lean young man with short straw-blond hair steps out from behind a wagon, a crossbow on his shoulder and a hunk of bread in his other hand, looking up at someone
+    props: [hessel_crossbow]
+    lighting: mid-morning light
+    text:
+      - {type: speech, speaker: bram_hessel, text: "You lost, or just looking?", at: [0.612, 0.111], to: [0.433, 0.308]}
+  - id: p17
+    frame: tall
+    location: fallow_mill
+    characters: [bram_hessel]
+    pose: {bram_hessel: 'grinning, showing the gap where his upper left eye-tooth should be'}
+    shot: close-up of the crossbowman's grin
+    action: the young man's narrow clever face, grinning, a gap in his teeth where an eye-tooth should be
+    lighting: mid-morning light
+    text:
+      - {type: narration, text: 'Nobody could tell the Hessel twins apart. When Bram lost a tooth at twelve, Corin knocked his own out the same week.', at: [0.652, -0.005]}
+      - {type: narration, text: The only way to tell them apart was to ask them something. One of them would lie., at: [0.325, 0.831]}
+  - id: p18
+    frame: inset
+    location: fallow_mill
+    characters: [wren]
+    pose: {wren: 'sitting the grey, looking down from under the helm, speaking shortly'}
+    shot: medium close-up of the lad on the horse, from below
+    action: the lad looks down from the saddle, face shadowed by the helm
+    lighting: mid-morning light
+    text:
+      - {type: speech, speaker: wren, text: "Name's Ash.", at: [0.906, 0.089], to: [0.503, 0.293]}
+      - {type: speech, speaker: wren, text: "The captain said to find him.", at: [0.796, 0.643], to: [0.503, 0.293]}
+  - id: p19
+    frame: full
+    location: fallow_mill
+    characters: [bram_hessel, wren, rusk_horse]
+    pose: {bram_hessel: 'looking the rider up and down, chewing, then shouting over his shoulder', wren: sitting the grey, rusk_horse: standing}
+    blocking: the crossbowman on the left, on foot, looking up and down the rider; the lad on the grey on the right
+    shot: medium-wide two-shot
+    action: the crossbowman looks the rider over, helm, jerkin, sword and good grey horse, then turns his head to shout
+    lighting: mid-morning light
+    text:
+      - {type: speech, speaker: bram_hessel, text: "Did he?", at: [0.352, 0.148], to: [0.214, 0.22]}
+      - {type: speech, speaker: bram_hessel, text: "Captain!", at: [0.188, 0.49], to: [0.179, 0.25]}
+  - id: p20
+    frame: full
+    location: fallow_mill
+    characters: [gage]
+    pose: {gage: 'stepping out of the doorway of the burned mill house, the pipe in his teeth, flexing the fingers of his left hand'}
+    shot: medium shot of the captain in the doorway of the roofless mill
+    action: a thick-set grizzled captain steps out through the black doorway of the roofless mill house, a cold pipe in his teeth, opening and closing the fingers of his left hand
+    lighting: mid-morning light, soot-black stone
+  - id: p21
+    frame: inset
+    location: fallow_mill
+    characters: [gage]
+    pose: {gage: 'stopped dead, looking at the lad, his face unreadable'}
+    shot: close-up of the captain stopping
+    action: the captain stops and looks, his face giving nothing away
+    lighting: mid-morning light
+    text:
+      - {type: speech, speaker: gage, text: "Well."}
+      - {type: speech, speaker: gage, text: "Ash."}
+  - id: p22
+    frame: full
+    location: fallow_mill
+    characters: [gage, wren, rusk_horse]
+    pose: {gage: 'standing close in front of the lad, looking him over slowly', wren: 'standing beside the grey, having just got down, arms at her sides', rusk_horse: standing}
+    blocking: the captain on the right looks the lad over; the lad on the left stands beside the grey, a head shorter than him
+    shot: medium two-shot
+    action: 'the captain looks the lad over slowly: the helm, the sword, the jerkin with the cuff gone, the good black boots'
+    lighting: mid-morning light
+    text:
+      - {type: narration, text: 'He didn''t ask where I''d come from, or what my name was. I''d known he wouldn''t.', at: [0.383, 0.954]}
+      - {type: narration, text: "It still went through me.", pos: below}
+  - id: p23
+    frame: full
+    location: fallow_mill
+    characters: [gage, wren]
+    pose: {gage: 'talking round his pipe, dry, then jerking his head toward the cook fire', wren: 'answering, still'}
+    blocking: the captain on the right jerks his head toward the cook fire behind him; the lad on the left
+    shot: medium two-shot, the cook fire in the background
+    action: the captain speaks round his pipe and jerks his head at the cook fire behind him, where the old cook stirs the pot
+    lighting: mid-morning light
+    text:
+      - {type: speech, speaker: gage, text: "Still not saying much.", at: [0.314, 0.053], to: [0.664, 0.276]}
+      - {type: speech, speaker: wren, text: "No, Captain.", to: [0.216, 0.308]}
+      - {type: speech, speaker: gage, text: "Good. Tam says enough for the whole company.", to: [0.653, 0.281], at: [0.661, 0.536]}
+      - {type: speech, speaker: gage, text: "A man's pay, a silver a week when we're paid, and a man's share of anything we sell.", to: [0.674, 0.288]}
+  - id: p24
+    frame: full
+    location: fallow_mill
+    characters: [gage, wren]
+    pose: {gage: counting the rules off flatly, wren: standing straight}
+    blocking: the captain on the right; the lad on the left
+    shot: medium close two-shot
+    action: the captain lays down the rules flatly; the lad listens
+    lighting: mid-morning light
+    text:
+      - {type: speech, speaker: gage, text: "You'll stand where Dagny tells you and eat what Tam gives you. If you run, you run before the fighting, not during.", to: [0.677, 0.23]}
+      - {type: speech, speaker: gage, text: "That's all the rules there are.", to: [0.705, 0.22]}
+      - {type: speech, speaker: wren, text: "Yes, Captain.", to: [0.269, 0.399]}
+  - id: p25
+    frame: full
+    location: fallow_mill
+    characters: [gage, bram_hessel, wren]
+    pose: {gage: already turning away toward the mill house, bram_hessel: protesting with his bread, wren: standing between them}
+    blocking: the captain on the right, turning away toward the mill house; the crossbowman on the left; the lad in the middle
+    shot: medium-wide three-shot
+    action: the captain turns away to the mill house; the crossbowman protests; the lad stands between them
+    lighting: mid-morning light
+    text:
+      - {type: speech, speaker: gage, text: "Bram. Show the lad where to put his horse.", at: [0.773, 0.109], to: [0.834, 0.257]}
+      - {type: speech, speaker: bram_hessel, text: "I'm Corin.", at: [0.438, 0.183], to: [0.209, 0.315]}
+      - {type: speech, speaker: gage, text: "You're Bram.", to: [0.86, 0.263], at: [0.538, 0.478]}
+  - id: p26
+    frame: inset
+    location: fallow_mill
+    characters: [bram_hessel]
+    pose: {bram_hessel: grinning sideways at the lad with his gap tooth}
+    shot: close-up of the twin grinning
+    action: the crossbowman grins sideways with his gap
+    lighting: mid-morning light
+    text:
+      - {type: speech, speaker: bram_hessel, text: "Worth a try.", to: [0.622, 0.372]}
+  - id: p27
+    frame: wide
+    location: fallow_mill
+    characters: [wren, iron_company]
+    pose: {wren: standing small in the middle}
+    blocking: the lad stands in the middle; the sellswords drift in from all sides, some pretending to do other things, all looking at him
+    shot: wide high shot of the sellswords drifting in round the new lad
+    action: the sellswords of the company drift in from the tents all at once, pretending to be busy, all looking at the new lad in the middle
+    lighting: mid-morning light
+    text:
+      - {type: narration, text: 'A company looks at a new man all at once, pretending not to.'}
+      - {type: narration, text: "I knew every one of them.", at: [0.72, 0.869]}
+  - id: p28
+    frame: inset
+    location: fallow_mill
+    characters: [wren]
+    pose: {wren: 'very still under the helm, her eyes going from face to face'}
+    shot: close-up of the lad's eyes under the helm
+    action: the girl's eyes under the helm move from face to face
+    lighting: mid-morning light
+    text:
+      - {type: narration, text: 'I knew what each of them would say before they said it,', wrap: 0.378, at: [-0.23, 0.622]}
+      - {type: narration, text: and I had to hear it for the first time., wrap: 0.376, at: [-0.185, 0.992]}
+  - id: p29
+    frame: full
+    location: fallow_mill
+    characters: [old_tam, wren]
+    props: [tam_ladle]
+    pose: {old_tam: 'walking up with the long ladle in his hand, squinting at the lad', wren: standing}
+    blocking: the short old cook comes in from the left with the ladle; the lad on the right
+    shot: medium two-shot
+    action: the short, bow-legged old cook comes over from the fire with the long ladle still in his hand and looks the lad up and down as if he were a pot that might need more salt
+    lighting: mid-morning light
+    text:
+      - {type: narration, text: Old Tam.}
+      - {type: narration, text: 'He looked at me the way he looked at everybody: as if I were a pot that might need more salt.', at: [0.584, 0.757]}
+  - id: p30
+    frame: inset
+    location: fallow_mill
+    characters: [old_tam]
+    props: [tam_ladle]
+    pose: {old_tam: 'sucking his teeth, squinting up'}
+    shot: close-up of the old cook's walnut face
+    action: the old cook's wrinkled walnut face with its very blue eyes, sucking his teeth
+    lighting: mid-morning light
+    text:
+      - {type: speech, speaker: old_tam, text: "You're the lad from the bridge. Took the head off that big one in the water. I saw it. One cut.", to: [0.593, 0.367]}
+      - {type: speech, speaker: old_tam, text: "You eat?", to: [0.497, 0.474]}
+      - {type: speech, speaker: offpanel, text: "Yes."}
+  - id: p31
+    frame: full
+    location: fallow_mill
+    characters: [old_tam, wren]
+    props: [tam_ladle]
+    pose: {old_tam: pointing the ladle at the lad, wren: standing}
+    blocking: the old cook on the left points the ladle at the lad on the right
+    shot: medium two-shot
+    action: the old cook points his ladle at the lad like a finger
+    lighting: mid-morning light
+    text:
+      - {type: speech, speaker: old_tam, text: "You don't look it. You look like a heron in a bucket.", to: [0.303, 0.181]}
+      - {type: speech, speaker: old_tam, text: "Supper's when I say it is. If you complain about it, you cook it.", to: [0.326, 0.276], at: [0.374, 0.547]}
+      - {type: narration, text: He'd said it to every new man for twelve years. Nobody ever complained., at: [0.561, 0.918]}
+  - id: p32
+    frame: full
+    location: fallow_mill
+    characters: [bram_hessel, corin_hessel]
+    props: [hessel_crossbow]
+    pose: {bram_hessel: 'standing on the left, arms folded, looking the lad over', corin_hessel: 'standing on the right, a crossbow on his shoulder, looking the lad over'}
+    blocking: the two identical twins stand side by side looking at the camera, one with arms folded, one with a crossbow on his shoulder
+    shot: medium two-shot of the twins from the lad's eye level
+    action: two identical young men with the same straw-blond hair, the same yellow coats and the same gap in their teeth stand side by side and look the lad over together
+    lighting: mid-morning light
+    text:
+      - {type: speech, speaker: bram_hessel, text: "He's small."}
+      - {type: speech, speaker: corin_hessel, text: "He's young.", to: [0.327, 0.276]}
+      - {type: speech, speaker: bram_hessel, text: "He's small *and* young. That's two things wrong with him.", at: [0.783, 0.555], to: [0.609, 0.471]}
+  - id: p33
+    frame: full
+    location: fallow_mill
+    characters: [bram_hessel, corin_hessel]
+    pose: {bram_hessel: elbowing his brother, corin_hessel: 'shoving back, grinning'}
+    blocking: the twins side by side, turning on each other, the left one elbowing, the right one shoving back
+    shot: medium two-shot
+    action: the identical twins turn on each other, elbowing and grinning
+    lighting: mid-morning light
+    text:
+      - {type: speech, speaker: corin_hessel, text: "Took the head off a drake, though.", to: [0.7, 0.213]}
+      - {type: speech, speaker: bram_hessel, text: "Lucky.", at: [0.183, 0.182], to: [0.281, 0.244]}
+      - {type: speech, speaker: corin_hessel, text: "Twice as lucky as you've ever been.", at: [0.622, 0.516], to: [0.725, 0.317]}
+      - {type: speech, speaker: bram_hessel, text: "That's not hard. You've met me.", to: [0.341, 0.334]}
+  - id: p34
+    frame: inset
+    location: fallow_mill
+    characters: [wren]
+    pose: {wren: 'laughing, a beat too late, eyes not laughing'}
+    shot: close-up of the lad's mouth and chin under the nose-guard
+    action: the lad laughs under the helm; the mouth laughs and the eyes in the brim's shadow don't
+    lighting: mid-morning light
+    text:
+      - {type: narration, text: I laughed a beat late. It was the hardest thing I'd done since the bridge.}
+  - id: p35
+    frame: full
+    location: fallow_mill
+    characters: [brother_odo, wren]
+    pose: {brother_odo: blessing the lad simply with two raised fingers, wren: standing still for it}
+    blocking: the short round monk on the left blesses the lad on the right with two fingers
+    shot: medium two-shot
+    action: a short round bald monk in a brown habit blesses the lad very simply with two fingers
+    lighting: mid-morning light
+    text:
+      - {type: narration, text: 'He asked if I needed anything for my soul or my feet, in that order.', at: [0.346, 0.026]}
+  - id: p36
+    frame: inset
+    location: fallow_mill
+    characters: [brother_odo]
+    pose: {brother_odo: 'looking up kindly, straight at the lad under the helm'}
+    shot: close-up of the monk's kind face, from the lad's eye level
+    action: the monk's mild round brown eyes look straight up under the helm, kind and nothing else
+    lighting: mid-morning light
+    text:
+      - {type: narration, text: "He'd never seen a novice behind a curtain."}
+  - id: p37
+    frame: inset
+    location: fallow_mill
+    characters: [brother_odo, wren]
+    pose: {brother_odo: asking gently, wren: looking away}
+    blocking: the monk on the left; the lad on the right, turning his head away
+    shot: medium close two-shot
+    action: the monk asks gently; the lad looks away
+    lighting: mid-morning light
+    text:
+      - {type: speech, speaker: wren, text: "My feet are fine, Brother.", to: [0.712, 0.197]}
+      - {type: speech, speaker: brother_odo, text: "And the other?", to: [0.086, 0.325]}
+      - {type: narration, text: I didn't answer that. He nodded as if I had.}
+  - id: p38
+    frame: full
+    location: fallow_mill
+    characters: [dagny]
+    props: [dagny_axe]
+    pose: {dagny: 'sitting on an upturned bucket by the horse line, re-wrapping the haft of her axe with a strip of new leather'}
+    positions: {dagny: [44, 12]}
+    camera: {at: [44, 22], look_at: horse_line, lens: normal, height: eye}
+    shot: medium shot of the big woman on her bucket by the horses
+    action: a very tall red-haired woman sits on an upturned bucket by the horse line, winding new leather round the haft of her axe; two thick red braids hang past her waist
+    lighting: mid-morning light under the willows
+    text:
+      - {type: narration, text: "And Dagny."}
+  - id: p39
+    frame: inset
+    location: fallow_mill
+    characters: [dagny]
+    props: [dagny_axe]
+    pose: {dagny: 'looking over the axe at the lad, biting off a thread'}
+    shot: close-up of the big woman looking over her axe
+    action: the big woman looks over her axe blade and bites off a thread
+    lighting: mid-morning light
+    text:
+      - {type: speech, speaker: dagny, text: "So you're the lad.", at: [0.364, 0.575], to: [0.593, 0.354]}
+      - {type: speech, speaker: dagny, text: "Took the head off a drake in one, Tam says. In the dark. Off the parapet.", to: [0.647, 0.405], at: [1.05, 0.866]}
+      - {type: speech, speaker: dagny, text: "Tam's half blind.", at: [0.467, 1.162], to: [0.593, 0.354]}
+  - id: p40
+    frame: full
+    location: fallow_mill
+    characters: [dagny, old_tam]
+    props: [tam_pot]
+    pose: {dagny: 'putting the axe down, calling over her shoulder', old_tam: 'far off at the pot, shouting back'}
+    blocking: the big woman in the foreground on the right putting her axe down; the old cook small in the background on the left at the pot, shouting back
+    shot: medium-wide shot, the cook fire in the background
+    action: the big woman puts down her axe and calls across the camp; the old cook shouts back from his pot
+    lighting: mid-morning light
+    text:
+      - {type: speech, speaker: old_tam, text: "I'm not.", at: [0.174, 0.158], to: [0.182, 0.334]}
+      - {type: speech, speaker: dagny, text: "You're half blind and all deaf.", at: [0.707, 0.389], to: [0.592, 0.187]}
+  - id: p41
+    frame: tall
+    location: fallow_mill
+    characters: [dagny, wren]
+    pose: {dagny: 'standing up to her full height, grinning down', wren: looking up at her}
+    blocking: the huge woman fills the left of the frame, standing up and up, a head and a half taller than the lad on the right
+    shot: tall low-angle two-shot
+    action: the huge woman stands up, and up, until she towers a head and a half over the lad, grinning down
+    lighting: mid-morning light
+    text:
+      - {type: speech, speaker: dagny, text: Let's see what he's got.}
+  - id: p42
+    frame: wide
+    scene_break: true
+    location: fallow_mill
+    characters: [dagny, wren, iron_company]
+    props: [axe_haft, company_waster]
+    pose: {dagny: taking a headless axe-haft from someone, wren: taking a wooden waster}
+    positions: {dagny: [14, 27], wren: [21, 29], iron_company: miller_yard}
+    camera: {at: yard_south, look_at: mill_house, lens: wide, height: eye}
+    shot: wide shot across the beaten yard to the burned mill
+    action: the sellswords make a cheering ring on the beaten yard in front of the burned mill; someone hands the big woman an axe-haft with no head; someone hands the lad a wooden waster
+    lighting: mid-morning light
+    text:
+      - {type: narration, text: There's always a cheer., at: [0.259, -0.009]}
+  - id: p43
+    frame: inset
+    location: fallow_mill
+    characters: [wren]
+    props: [company_waster]
+    pose: {wren: 'holding the waster loosely, thinking, eyes on the big woman'}
+    shot: medium close-up of the lad with the waster
+    action: the lad stands with the waster held loosely, thinking
+    lighting: mid-morning light
+    text:
+      - {type: narration, text: I knew her. I'd sparred with Dagny a thousand times., at: [-0.13, 0.66]}
+  - id: p44
+    frame: inset
+    location: fallow_mill
+    characters: [dagny]
+    props: [axe_haft]
+    pose: {dagny: 'rolling her left shoulder, a small movement, the haft held up'}
+    shot: close insert of the big woman's left shoulder and arm in the brigandine
+    action: the big woman's left shoulder rolls, just a little, just once, under the riveted plates
+    lighting: mid-morning light
+    text:
+      - {type: narration, text: 'Before the big blow, the one that ended things, she rolled her left shoulder.', at: [1.027, 0.111]}
+      - {type: narration, text: 'Just once. If you were watching for it, you had half a breath.', at: [1.026, 0.377]}
+  - id: p45
+    frame: inset
+    location: fallow_mill
+    characters: [wren]
+    pose: {wren: 'eyes narrow under the helm, utterly calm'}
+    shot: extreme close-up of the eyes under the steel brim
+    action: grey-green eyes under the steel brim, calm
+    lighting: mid-morning light
+    text:
+      - {type: narration, text: "I could have put her on the ground in three moves. I could have put her on the ground in one.", wrap: 0.432, at: [-0.198, 0.164]}
+      - {type: narration, text: "And I had to be Tempered.", at: [-0.316, 0.459], wrap: 0.327}
+  - id: p46
+    frame: wide
+    location: fallow_mill
+    characters: [dagny, wren]
+    props: [axe_haft, company_waster]
+    pose: {dagny: sweeping the haft low at the lad's legs, wren: 'stepping back and to the side, the haft passing under'}
+    positions: {dagny: [15, 28], wren: [18, 29]}
+    camera: {at: [17, 38], look_at: mill_house, lens: normal, height: eye}
+    shot: wide shot of the two fighters side on
+    action: the big woman sweeps the haft low at the lad's legs; the lad steps back and aside and lets it go past
+    lighting: mid-morning light, dust kicked up
+    text:
+      - {type: speech, speaker: dagny, text: "Go on, then,"}
+  - id: p47
+    frame: full
+    location: fallow_mill
+    characters: [dagny, wren]
+    props: [axe_haft, company_waster]
+    pose: {dagny: chopping the haft down at the lad's head, wren: 'taking the blow on the raised waster, knocked back a step'}
+    positions: {dagny: [16, 28], wren: [19, 28]}
+    camera: {at: [17, 36], look_at: [17, 28], lens: normal, height: eye}
+    shot: medium two-shot side on, at the moment of the block
+    action: the big woman chops down at the lad's head; the lad takes it on the waster and is knocked back a step
+    lighting: mid-morning light
+    text:
+      - {type: narration, text: She was strong. She'd always been strong., at: [0.628, 0.94]}
+  - id: p48
+    frame: full
+    location: fallow_mill
+    characters: [dagny, wren]
+    props: [axe_haft, company_waster]
+    pose: {dagny: 'lunging, overextended', wren: ducking in under the haft and touching the waster's point to her ribs}
+    positions: {dagny: [16, 28], wren: [17.5, 28.5]}
+    camera: {at: [17, 35], look_at: [17, 28], lens: normal, height: low}
+    shot: medium two-shot from low down
+    action: the lad ducks in under the haft and touches the point of the waster lightly to the big woman's ribs
+    lighting: mid-morning light
+    text:
+      - {type: speech, speaker: offpanel, text: "Oh, he's quick,"}
+  - id: p49
+    frame: inset
+    location: fallow_mill
+    characters: [dagny]
+    pose: {dagny: 'laughing, delighted'}
+    shot: close-up of the big woman laughing
+    action: the big freckled woman laughs, delighted
+    lighting: mid-morning light
+    text:
+      - {type: speech, speaker: dagny, text: "Little sod,", at: [1.077, 0.486], to: [0.507, 0.308]}
+  - id: p50
+    frame: wide
+    location: fallow_mill
+    characters: [dagny, wren, iron_company]
+    props: [axe_haft, company_waster]
+    pose: {dagny: 'driving forward, the haft going left and right like a flail', wren: 'backing across the yard, blocking every blow'}
+    positions: {dagny: [14, 28], wren: [19, 28]}
+    camera: {at: [17, 40], look_at: mill_house, lens: wide, height: eye}
+    shot: wide shot across the ring
+    action: the big woman drives the lad back across the yard, the haft going at him left and right like a flail; the lad takes every blow on the waster and doesn't strike back; the ring of sellswords yells
+    lighting: mid-morning light, dust
+    text:
+      - {type: narration, text: I took every blow and didn't counter., at: [0.332, 1.148]}
+  - id: p51
+    frame: inset
+    location: fallow_mill
+    characters: [wren]
+    props: [company_waster]
+    pose: {wren: 'gripping the waster, the forearm tense'}
+    shot: close insert of a small hand gripping the waster at the frayed cuff of a leather jerkin
+    action: a small hand grips the waster; at the frayed cuff of the brown jerkin, faint ember-orange lines glow just under the skin of the wrist, held down, barely there
+    lighting: mid-morning light; the faintest ember glow at the wrist
+    text:
+      - {type: narration, text: The mana wanted to come up into my arms., at: [0.027, 0.102]}
+      - {type: narration, text: "I held it down.", at: [-0.255, 0.343]}
+      - {type: narration, text: It was like running downhill and not letting your legs go., at: [-0.009, 0.879]}
+  - id: p52
+    frame: inset
+    location: fallow_mill
+    characters: [dagny]
+    props: [axe_haft]
+    pose: {dagny: rolling her left shoulder as she lifts the haft high overhead}
+    shot: close insert of the big woman's left shoulder as the haft goes up
+    action: the big woman's left shoulder rolls as the haft goes up high over her head
+    lighting: mid-morning light
+    text:
+      - {type: narration, text: Half a breath. I could have stepped inside it., at: [1.022, 0.232]}
+  - id: p53
+    frame: tall
+    location: fallow_mill
+    characters: [dagny, wren]
+    props: [axe_haft, company_waster]
+    pose: {dagny: bringing the haft down overhead with both hands, wren: 'the waster up just in time, driven down onto one knee in the dirt'}
+    positions:
+      dagny: [16, 28]
+      wren: [18, 28.5]
+    camera:
+      at: [17, 33]
+      look_at: [17, 28]
+      lens: normal
+      height: low
+    shot: tall shot from low down at the moment the blow lands
+    action: the big woman brings the haft down overhead with both hands; the lad gets the waster up just in time and is driven down onto one knee in the dirt
+    lighting: mid-morning light, dust
+    text:
+      - {type: narration, text: I made myself late.}
+  - id: p54
+    frame: full
+    location: fallow_mill
+    characters: [dagny, wren]
+    props: [axe_haft, company_waster]
+    pose: {dagny: 'standing over the lad, the end of the haft at his throat', wren: 'on one knee, arms shaking, the waster''s point against the inside of her knee'}
+    blocking: the big woman standing on the left, the end of her haft at the lad's throat; the lad kneeling on the right, the point of his waster against the inside of her knee
+    positions: {dagny: [16, 28], wren: [17.5, 28.5]}
+    camera: {at: [17, 35], look_at: [17, 28], lens: normal, height: eye}
+    shot: medium two-shot side on, both frozen
+    action: 'frozen: the lad on one knee with the point of the waster at the inside of the big woman''s knee; she holds the end of the haft at his throat'
+    lighting: mid-morning light, dust settling
+    text:
+      - {type: narration, text: 'The inside of her knee, where the big vein is.', at: [0.687, 0.062]}
+  - id: p55
+    frame: full
+    location: fallow_mill
+    characters: [dagny, wren]
+    pose: {dagny: 'hauling the lad up by the hand like a sack, then clapping his back', wren: 'pulled up off the ground, the helm knocked down over his eyes'}
+    blocking: the big woman on the left hauls the lad up; the lad on the right, his helm knocked down over his eyes
+    shot: medium two-shot
+    action: the big woman pulls the lad up off the ground like a sack and claps him on the back so hard his helm goes down over his eyes
+    lighting: mid-morning light
+    text:
+      - {type: speech, speaker: dagny, text: "Well.", at: [0.634, 0.056], to: [0.292, 0.125]}
+      - {type: speech, speaker: dagny, text: "That's a draw, then.", at: [0.261, 0.402], to: [0.292, 0.125]}
+  - id: p56
+    frame: full
+    location: fallow_mill
+    characters: [dagny, wren, iron_company]
+    pose: {dagny: 'one arm flung out to the company, shouting cheerfully', wren: pushing the helm back up}
+    blocking: the big woman on the left addresses the ring; the lad on the right pushes his helm back up
+    shot: medium-wide shot, the ring of sellswords behind
+    action: the big woman announces to the whole company; the lad pushes his helm back up
+    lighting: mid-morning light
+    text:
+      - {type: speech, speaker: dagny, text: "I like him.", to: [0.317, 0.233], at: [0.233, 0.352]}
+      - {type: speech, speaker: dagny, text: "He's quick, and he doesn't talk. Tam, feed him.", to: [0.312, 0.247], at: [0.27, 0.581]}
+  - id: p57
+    frame: inset
+    location: fallow_mill
+    characters: [gage]
+    pose: {gage: 'leaning in the black doorway of the mill house, pipe in his teeth, watching, expressionless'}
+    shot: medium shot across the yard of the captain in the doorway
+    action: across the yard the captain leans in the soot-black doorway of the mill house, pipe in his teeth, watching, saying nothing
+    lighting: mid-morning light, the doorway dark behind him
+    text:
+      - {type: narration, text: He'd watched the whole thing., at: [-0.044, 0.119]}
+  - id: p103
+    frame: full
+    location: fallow_mill
+    characters: [dagny, wren, iron_company]
+    props: [company_waster]
+    pose: {dagny: 'turning the dropped wooden waster over in her big hands, looking at the lad, not the waster', wren: 'standing close beside her, helm pushed back, still breathing hard'}
+    blocking: the big woman on the left, half turned from the ring, the waster in her hands; the lad on the right beside her; the company behind them in the background, arguing among themselves, paying no attention
+    shot: medium two-shot, the arguing ring soft behind them
+    action: while the sellswords argue in the background, the big woman picks up the waster the lad dropped, turns it over in her hands and speaks to him low, just for him
+    lighting: mid-morning light
+    text:
+      - {type: speech, speaker: dagny, text: "That last, at my knee. You knew where you were, down in the dirt."}
+      - {type: speech, speaker: dagny, text: "Most new lads don't.", at: [0.285, 0.41], to: [0.334, 0.222]}
+  - id: p104
+    frame: inset
+    location: fallow_mill
+    characters: [wren, dagny]
+    props: [company_waster]
+    pose: {wren: 'looking up at her, face blank and plain', dagny: 'looking down at the lad a moment longer, then grinning'}
+    blocking: the lad in the foreground on the right, looking up; the big woman on the left, grinning down at him
+    shot: close two-shot, low on the lad
+    action: the lad shrugs it off with one word; the big woman looks at him a moment longer, grins, and lets it go
+    lighting: mid-morning light
+    text:
+      - {type: speech, speaker: wren, text: "Luck.", at: [0.581, 0.638], to: [0.751, 0.417]}
+      - {type: narration, text: "She looked at me a moment longer, and grinned, and let it go.", at: [0.824, 1.126]}
+  - id: p58
+    frame: bleed
+    scene_break: true
+    location: forage_lanes
+    characters: [wren, rusk_horse, iron_company, carters, forage_horses]
+    props: [farm_cart]
+    pose: {wren: 'riding the grey beside the carts, small in the frame', rusk_horse: walking}
+    shot: extreme wide high shot of the cart column on a black lane
+    action: a long line of forage carts with their teams goes along a lane between burned black hedges through fields of black stubble, sellswords walking beside them, one rider on a grey among them
+    lighting: flat grey daylight
+    text:
+      - {type: narration, text: "The work was forage."}
+      - {type: narration, text: An army eats grass the way a fire eats wood.}
+  - id: p59
+    frame: bleed
+    location: forage_lanes
+    characters: [iron_company, carters, forage_horses]
+    props: [farm_cart]
+    extras: a burned farmhouse shell behind a standing barn; men forking hay out of the barn onto the carts
+    shot: wide shot of a burned farm with a standing barn
+    action: at a farm where the house is a black shell, the barn still stands; carters and sellswords fork hay out of it onto the carts
+    lighting: flat grey daylight
+    text:
+      - {type: narration, text: The drakes that hadn't gone east had gone to ground out here.}
+      - {type: narration, text: Two days of it.}
+    ratio: 1
+    focus: [1, 0.5]
+  - id: p60
+    frame: inset
+    location: forage_lanes
+    props: [farm_cart]
+    shot: close low shot of a cart wheel turning in a rut
+    action: an iron-rimmed cart wheel rolls through a rut and grey ash puffs up round it
+    lighting: flat grey daylight
+    style_ref: panels/16-p01.png
+    text:
+      - {type: narration, text: Nobody spoke much., at: [1.041, 0.13]}
+  - id: p61
+    frame: wide
+    location: thorley_end
+    characters: [iron_company, carters, forage_horses]
+    props: [farm_cart]
+    extras: the carts going down the sunken lane in a line, nose to tail
+    camera: {at: lane_top, look_at: yard, lens: wide, height: high}
+    shot: wide high shot from the top of the sunken lane
+    action: the line of carts turns down a narrow sunken lane between high earth banks with burned hedges on top, toward a farmyard at the bottom
+    lighting: grey morning light, very still
+    text:
+      - {type: narration, text: The third morning. Thorley's End., at: [0.299, 0.921]}
+    focus: [0, 0]
+  - id: p62
+    frame: full
+    scene_break: true
+    location: thorley_end
+    characters: [wren, rusk_horse]
+    pose: {wren: 'sitting the grey at the top of the lane, very still, head lifted, listening', rusk_horse: 'ears laid back, uneasy'}
+    positions: {wren: [25, 6]}
+    camera: {at: [23, 9], look_at: [25, 4], lens: normal, height: low}
+    shot: medium shot from low down of the rider at the top of the lane
+    action: the lad sits the grey at the top of the sunken lane, very still, head lifted; no birds in the empty grey sky
+    lighting: grey morning light, dead still air
+    text:
+      - {type: narration, text: "I knew before we got there.", at: [0.671, 0.734]}
+      - {type: narration, text: 'The air''s wrong: warmer than it should be, and too still, and the birds have gone.', at: [0.634, 0.851]}
+  - id: p63
+    frame: inset
+    location: thorley_end
+    characters: [wren, rusk_horse]
+    pose: {wren: one hand flat on the grey's neck; only the hand and the horse's neck and ears in frame, rusk_horse: ears pinned back}
+    shot: close insert of a small hand on the grey horse's neck, the horse's ears laid back
+    action: a small hand in a brown leather cuff lies flat on the grey horse's mottled neck; the horse's ears are pinned back
+    lighting: grey morning light
+    text:
+      - {type: narration, text: He'd felt it too., at: [0.017, 0.93]}
+  - id: p64
+    frame: bleed
+    location: thorley_end
+    characters: [iron_company, carters, forage_horses]
+    props: [farm_cart]
+    extras: the carts nose to tail all the way down the lane, sellswords walking beside them
+    camera: {at: lane_top, look_at: yard, lens: wide, height: high}
+    shot: extreme wide high shot down the sunken lane to the farmyard
+    action: the sunken lane runs down between high banks to the farmyard; the burned house stands on the left with its black doorway, the whole barn on the right with its doors shut; the carts go down in a line, nose to tail, with no room to turn
+    lighting: grey morning light, dead still
+    text:
+      - {type: narration, text: There was no room to turn., at: [0.316, 0.92]}
+  - id: p65
+    frame: full
+    location: thorley_end
+    characters: [gage]
+    pose: {gage: 'walking at the head of the line, looking back over his shoulder, a spear in his hand'}
+    positions: {gage: [25, 30]}
+    camera: {at: [25, 14], look_at: [25, 30], lens: tele, height: eye}
+    shot: medium shot of the captain at the head of the line, looking back
+    action: at the head of the line of carts the captain looks back over his shoulder, a spear in his hand, studying the lad's face
+    lighting: grey light
+    text:
+      - {type: speech, speaker: offpanel, text: "Captain,"}
+  - id: p66
+    frame: inset
+    location: thorley_end
+    characters: [gage]
+    pose: {gage: holding up his clenched left fist}
+    shot: close insert of the captain's raised fist
+    action: the captain's raised fist
+    lighting: grey light
+  - id: p67
+    frame: inset
+    gap: pause
+    location: thorley_end
+    shot: close shot of the black doorway of the burned house
+    action: the empty black doorway of the burned house, silent; nothing moves
+    lighting: grey light, the doorway pitch black
+    style_ref: panels/16-p94.png
+  - id: p68
+    frame: bleed
+    location: thorley_end
+    characters: [ash_drake, forage_horses]
+    props: [farm_cart]
+    pose: {ash_drake: 'low on all four legs, lunging across the yard into the lead cart''s horses, throat glowing', forage_horses: rearing in panic}
+    extras: three more ash-drakes exactly like it pouring out of the black doorway and the empty windows of the burned house behind it
+    camera: {at: [31, 31], look_at: house, lens: wide, height: high}
+    shot: wide shot from the bank above the lead cart across the yard as the drakes burst out
+    action: four ash-drakes burst out of the black doorway and windows of the burned house at once; the first is already across the yard and into the lead cart's rearing horses
+    lighting: grey light, ember-red glow in the drakes' throats
+    text:
+      - {type: narration, text: "Four of them."}
+  - id: p69
+    frame: wide
+    location: thorley_end
+    characters: [forage_horses, carters]
+    props: [farm_cart]
+    extras: the carter falling under the cart; the second team piling into the back of the first
+    camera: {at: lane_mid, look_at: lead_cart, lens: normal, height: eye}
+    shot: wide shot down the lane as the lead cart goes over
+    action: the lead cart slews across the foot of the lane and crashes over on its side, spilling hay, the carter going under it; the second team piles into it from behind
+    lighting: grey light, flying hay and dust
+    text:
+      - {type: narration, text: Somebody was screaming., at: [0.672, 1.356]}
+  - id: p70
+    frame: full
+    location: thorley_end
+    characters: [dagny]
+    props: [dagny_axe]
+    pose: {dagny: 'running past toward the front, roaring, the axe coming off her shoulder, her braids flying'}
+    shot: medium shot as the big woman runs past the camera
+    action: the big woman runs past toward the front, roaring, red braids flying, swinging the axe off her shoulder
+    lighting: grey light
+    text:
+      - {type: narration, text: 'Dagny''s voice came over all of it, roaring.'}
+  - id: p71
+    frame: full
+    location: thorley_end
+    characters: [corin_hessel, ash_drake]
+    props: [farm_cart]
+    pose: {corin_hessel: 'lying on his back in the mud, one leg pinned under the cart''s wheel, no crossbow, staring up', ash_drake: 'low on all four legs standing on top of the overturned cart above him, its mouth opening, the throat glowing ember-red'}
+    blocking: the overturned cart lies on its side across the frame; the twin lies on his back in front of it, his leg under its wheel; the drake stands on top of the cart above him, head lowered
+    positions: {corin_hessel: [26.5, 35], ash_drake: [25, 33]}
+    camera: {at: [24, 40], look_at: lead_cart, lens: normal, height: low}
+    shot: medium-wide shot from low down on the far side of the overturned cart
+    action: on the far side of the overturned cart a twin lies on his back with his leg under the wheel and his crossbow gone; a drake stands on top of the cart above him with its mouth opening and the glow coming up at the back of its throat
+    lighting: grey light, the ember glow in the drake's throat
+  - id: p72
+    frame: bleed
+    location: thorley_end
+    characters: [wren]
+    props: [farm_cart]
+    pose: {wren: 'scrambling up the side of the overturned cart, the short sword in one hand'}
+    shot: medium close shot of the lad climbing the side of the cart
+    action: the lad scrambles up the planks of the overturned cart, sword in hand; at the frayed cuffs of the leather jerkin a faint ember heat shows on the wrists, kept under the sleeves
+    lighting: grey light, a faint ember glow at the wrists only
+    text:
+      - {type: narration, text: 'What came up into my arms stayed under the skin, under Hew''s sleeves.', at: [0.317, 0.871]}
+  - id: p73
+    frame: tall
+    location: thorley_end
+    characters: [wren, ash_drake]
+    props: [farm_cart]
+    pose: {wren: 'coming over the top of the cart, driving the sword up two-handed under the drake''s jaw to the crossguard', ash_drake: 'low on all four legs on the cart, its head coming down, the sword in under its jaw'}
+    positions: {wren: [25, 32], ash_drake: [25, 33]}
+    camera: {at: [27, 38], look_at: [25, 33], lens: normal, height: low}
+    shot: tall shot from low down as the lad comes over the top of the cart
+    action: the lad comes over the top of the cart as the drake's head comes down and drives the short sword up under its jaw, where the scales are thin, his whole weight behind it, in to the crossguard
+    lighting: grey light, ember-red glow in the drake's throat
+  - id: p74
+    frame: full
+    location: thorley_end
+    characters: [wren, ash_drake]
+    pose: {wren: ducking her helmed head as a jet of burning tar goes up past it, ash_drake: 'head thrown up, mouth open, spitting a jet of burning black tar up into the sky, low on all four legs on the cart'}
+    shot: medium shot as the drake's spit goes up
+    action: the drake's head jerks up and the jet of burning black tar it spits goes up past the lad's helm into the air instead of down on the twin, sparks and burning drops falling onto the burned hedge on the bank; no fire breath, no stream of flame
+    lighting: the burning tar flaring orange against the grey sky
+  - id: p75
+    frame: full
+    location: thorley_end
+    characters: [wren, ash_drake]
+    pose: {wren: 'one boot on the drake''s head, driving the sword down behind its eye', ash_drake: 'lying on its side on the ground, four legs, twitching'}
+    shot: medium shot from above of the lad finishing the drake
+    action: the lad stands with one boot on the drake's head and drives the sword down behind its eye
+    lighting: grey light, the throat glow going out
+  - id: p76
+    frame: full
+    location: thorley_end
+    characters: [dagny, ash_drake, wren]
+    props: [dagny_axe]
+    pose: {dagny: 'standing over a dead drake with one boot on its back, wrenching her axe free of its spine', ash_drake: 'dead, sprawled low along the foot of the bank, no glow', wren: 'turning, sword in hand'}
+    blocking: the big woman on the left with one boot on a dead drake at the foot of the bank, pulling her axe out of its spine; the lad on the right, turning
+    shot: medium two-shot
+    action: behind the lad, the big woman stands over a third drake that came along the bank for him, one boot on its back, pulling her axe out of its spine
+    lighting: grey light; the dead drake has no glow
+    text:
+      - {type: narration, text: 'A crack behind me, and a shriek.'}
+      - {type: speech, speaker: dagny, text: "That's mine,", to: [0.252, 0.487]}
+      - {type: speech, speaker: wren, text: "Yes,", to: [0.778, 0.525], at: [0.71, 0.813]}
+  - id: p77
+    frame: inset
+    location: thorley_end
+    characters: [wren]
+    pose: {wren: 'wiping her mouth on the frayed left cuff of the jerkin, a smear of blood on her chin'}
+    shot: close-up of the lad wiping his mouth on his cuff
+    action: the lad wipes a smear of blood off his mouth with the frayed cuff of the leather jerkin, leaving a dark stain on it
+    lighting: grey light
+    text:
+      - {type: narration, text: "Then my mouth filled with blood."}
+  - id: p78
+    frame: full
+    location: thorley_end
+    characters: [gage, ash_drake]
+    props: [farm_cart]
+    pose: {gage: 'standing at the end of the cart, a bloody spear in his hand, looking straight at the lad', ash_drake: 'dead, lying in the lane behind him, no glow'}
+    blocking: the captain stands at the end of the overturned cart with a spear; a dead drake lies in the lane behind him
+    shot: medium shot of the captain from the lad's eye level
+    action: the captain stands at the end of the overturned cart with a bloody spear, the fourth drake dead in the lane behind him, looking at the lad's mouth and the stained cuff
+    lighting: grey light; the dead drake has no glow
+    text:
+      - {type: narration, text: He was looking at my mouth. At the cuff.}
+  - id: p79
+    frame: inset
+    gap: pause
+    location: thorley_end
+    characters: [gage]
+    pose: {gage: 'silent, unreadable'}
+    shot: close-up of the captain's face
+    action: the captain's weathered face, saying nothing
+    lighting: grey light
+  - id: p80
+    frame: full
+    scene_break: true
+    location: thorley_end
+    characters: [brother_odo]
+    props: [farm_cart]
+    pose: {brother_odo: 'kneeling in the lane, one hand raised in blessing over a dead man'}
+    extras: a dead carter in a smock laid out in the lane, his face covered with his hat
+    shot: medium shot of the monk kneeling over the dead carter
+    action: the round monk kneels in the lane beside a dead carter laid out on the ground and says the words over him
+    lighting: grey light
+    text:
+      - {type: narration, text: 'The carter was Dick Sallow, from Wendle.'}
+  - id: p81
+    frame: full
+    location: thorley_end
+    characters: [corin_hessel, bram_hessel]
+    pose: {corin_hessel: 'lying on his back in the lane, swearing at the sky', bram_hessel: standing over him looking down with enormous contempt}
+    shot: high shot looking down past the standing twin at the one on the ground
+    action: one twin lies in the lane swearing at the sky; the other stands over him looking down with enormous contempt
+    lighting: grey light
+    text:
+      - {type: narration, text: 'Corin. His leg wasn''t broken, though he told everybody it was.'}
+  - id: p82
+    frame: full
+    location: thorley_end
+    characters: [bram_hessel, wren]
+    pose: {bram_hessel: 'turning to the lad, pointing down at his brother', wren: 'standing, sword sheathed'}
+    blocking: the standing twin on the left, pointing down at his brother out of frame; the lad on the right
+    shot: medium two-shot
+    action: the standing twin turns to the lad and points down at his brother
+    lighting: grey light
+    text:
+      - {type: speech, speaker: bram_hessel, text: "That's twice,", to: [0.338, 0.094]}
+      - {type: speech, speaker: wren, text: "Once,", to: [0.754, 0.218]}
+      - {type: speech, speaker: bram_hessel, text: "He'll say twice. He'll say you pulled him out of a river.", at: [0.398, 0.43], to: [0.304, 0.22]}
+      - {type: speech, speaker: bram_hessel, text: "Won't you?", to: [0.8, 0.401]}
+  - id: p83
+    frame: inset
+    location: thorley_end
+    characters: [corin_hessel]
+    pose: {corin_hessel: 'lying on his back, arguing from the ground'}
+    shot: close-up of the twin on the ground, from above
+    action: the twin on the ground argues up at them
+    lighting: grey light
+    text:
+      - {type: speech, speaker: corin_hessel, text: "It was a river,", to: [0.507, 0.23]}
+      - {type: speech, speaker: corin_hessel, text: "Practically.", to: [0.481, 0.305]}
+  - id: p84
+    frame: bleed
+    location: thorley_end
+    characters: [old_tam, ash_drake]
+    props: [heart_sack, drake_heart]
+    pose: {old_tam: 'bending over a dead drake with a knife, a sack in his other hand', ash_drake: 'dead, lying on its side, no glow'}
+    extras: three more dead ash-drakes lying in the yard, no glow
+    camera: {at: yard_low, look_at: house, lens: wide, height: eye}
+    shot: wide shot of the farmyard with the dead drakes
+    action: four dead drakes lie in the farmyard; the old cook goes from one to the next with a knife, grunting, cutting out the hearts and putting them in a sack
+    lighting: grey light; the dead drakes have no glow, only the faint ember glow of a heart in the cook's hand
+    text:
+      - {type: narration, text: 'Six silver a heart from the Church buyer in Wendle, and the company would drink half of it.', at: [0.646, 0.203]}
+    ratio: 1
+  - id: p85
+    frame: full
+    location: thorley_end
+    characters: [wren]
+    pose: {wren: 'standing quite still, watching, one hand pressed flat to her chest'}
+    shot: medium shot of the lad standing watching
+    action: the lad stands still in the yard watching the cook, one hand pressed flat against his chest
+    lighting: grey light
+    text:
+      - {type: narration, text: "Eight years ago one of those would have been the most important thing in the world to me.", wrap: 0.525, at: [0.734, 0.137]}
+      - {type: narration, text: "I'd have killed for it, and I had."}
+  - id: p86
+    frame: inset
+    location: thorley_end
+    props: [heart_sack, drake_heart]
+    shot: close insert of the open neck of a bloody sack full of drake hearts
+    action: the open neck of a bloody sack; inside, dark red drake hearts with a dull ember glow deep in them
+    lighting: grey light, the faint ember glow in the hearts
+    style_ref: panels/16-p94.png
+    text:
+      - {type: narration, text: 'The shard turned over once in my chest, and settled.', at: [-0.23, 0.164], wrap: 0.389}
+      - {type: narration, text: It would have been like eating snow., at: [-0.186, 0.818], wrap: 0.426}
+      - {type: narration, text: It was still hungry. It just wasn't hungry for that., at: [-0.287, 1.236], wrap: 0.313}
+  - id: p87
+    frame: bleed
+    scene_break: true
+    location: fallow_mill
+    props: [tam_pot]
+    camera:
+      at: [40, 49]
+      look_at: [38, 18]
+      lens: wide
+      height: high
+    shot: extreme wide shot of the dark camp, one fire burning
+    action: the camp at night, dark tents and the black shape of the roofless mill; one cook fire burning in the middle, the only light, with figures round it
+    lighting: night, the single orange fire the only light
+    style_ref: panels/16-p94.png
+  - id: p88
+    frame: bleed
+    location: fallow_mill
+    characters: [gage, dagny, bram_hessel, corin_hessel, brother_odo]
+    props: [tam_pot, gage_pipe]
+    pose: {gage: on a stool with the pipe in his teeth, dagny: on her upturned bucket, bram_hessel: 'on a log, arguing', corin_hessel: 'on the same log, arguing back, one leg stuck out stiff', brother_odo: 'on the ground, back against a wagon wheel, eyes closed'}
+    blocking: 'round the fire from left to right: the captain on a stool, the big woman on her bucket, an empty gap of bare ground, the twins on one log, the monk on the ground against a wheel with his eyes closed'
+    shot: wide shot of the circle round the fire
+    action: 'the company round the fire the way they always sit: the captain on his stool, the big woman on her bucket, a gap, the twins on a log arguing, the monk dozing against a wheel'
+    lighting: night, firelight on faces
+  - id: p89
+    frame: full
+    location: fallow_mill
+    characters: [old_tam]
+    props: [tam_pot, tam_ladle]
+    pose: {old_tam: 'singing loudly with his eyes shut, waving the ladle in time'}
+    shot: medium shot of the old cook singing across the fire
+    action: on the far side of the fire the old cook sings with his eyes shut, beating time with the ladle
+    lighting: night, firelight from below
+    text:
+      - {type: narration, text: He'd never known the words., at: [0.648, 0.67]}
+      - {type: narration, text: 'If you corrected Tam, he''d start again from the beginning.', at: [0.623, 0.944]}
+  - id: p90
+    frame: full
+    location: fallow_mill
+    characters: [wren]
+    props: [half_helm]
+    pose: {wren: 'sitting on the ground at the edge of the firelight, back against a tent pole, the half-helm resting on her knees, listening'}
+    shot: medium shot of the lad at the edge of the firelight
+    action: at the edge of the light the lad sits with his back against a tent pole and the dented helm on his knees, cropped dark hair bare, listening
+    lighting: night, firelight on one side of her face, darkness behind
+  - id: p91
+    frame: bleed
+    gap: pause
+    location: fallow_mill
+    characters: [dagny, bram_hessel]
+    pose: {dagny: 'on her bucket at the left edge of the frame, only her side showing', bram_hessel: 'on the log at the right edge, only his side showing'}
+    blocking: the big woman's bucket at the far left edge and the twins' log at the far right edge; between them, in the middle of the frame, an empty patch of bare firelit ground with nobody on it
+    shot: wide shot across the fire at the empty place in the circle
+    action: 'an empty place in the circle across the fire, between a bucket and a log: bare trodden ground in the firelight with nobody sitting on it'
+    lighting: night, firelight
+    text:
+      - {type: narration, text: 'The first time, a boy sat there with a bow across his knees, who''d never told anybody his name.', at: [0.314, -0.187]}
+      - {type: narration, text: "Here there was only a gap."}
+  - id: p92
+    frame: inset
+    location: fallow_mill
+    characters: [wren]
+    pose: {wren: 'looking across the fire at the empty place, her face still and sad'}
+    shot: close-up of the girl's bare face in the firelight
+    action: the girl's bare face in the firelight, looking across at the empty place
+    lighting: night, firelight
+    text:
+      - {type: narration, text: 'He''d be thirteen now, somewhere in the gutters of Varn.'}
+      - {type: narration, text: Nobody had pulled him out. I didn't know where to begin to look.}
+  - id: p93
+    frame: inset
+    location: fallow_mill
+    characters: [wren]
+    props: [applewood_block]
+    pose: {wren: taking a small plain knife and a rough block of pale wood out of the jerkin; only her hands in frame}
+    shot: close insert of hands with a small knife and a block of pale applewood
+    action: two small hands take out a small plain knife and a rough, shapeless block of pale applewood
+    lighting: night, firelight
+  - id: p94
+    frame: full
+    location: fallow_mill
+    characters: [old_tam]
+    props: [tam_pot, tam_ladle, bread_sack]
+    pose: {old_tam: 'scowling, holding up a half-empty sack of bread in one hand, complaining'}
+    shot: medium shot of the old cook with the bread sack
+    action: the old cook stops singing and holds up a half-empty sack of loaves, scowling
+    lighting: night, firelight
+    text:
+      - {type: speech, speaker: old_tam, text: "Short. Again. They give us a sack for sixty and it's a sack for forty, and they sign for sixty.", at: [0.28, 0.556], to: [0.448, 0.294]}
+  - id: p95
+    frame: full
+    location: fallow_mill
+    characters: [old_tam]
+    props: [tam_pot, tam_ladle]
+    pose: {old_tam: 'spitting into the fire, disgusted'}
+    shot: medium close shot of the old cook spitting into the fire
+    action: the old cook spits into the fire in disgust
+    lighting: night, firelight, a hiss of sparks
+    text:
+      - {type: speech, speaker: old_tam, text: "I've seen it."}
+      - {type: speech, speaker: old_tam, text: "Quartermaster's clerk counts it on and his master signs it off,"}
+      - {type: speech, speaker: old_tam, text: "and the difference goes out the back of the wagon to some lord in Brindle who's paying for his daughter's wedding."}
+      - {type: speech, speaker: old_tam, text: "Every war. Every one.", at: [0.71, 0.999], to: [0.612, 0.76]}
+      - {type: narration, text: Everybody agreed with Tam about bread., pos: below}
+  - id: p96
+    frame: full
+    location: fallow_mill
+    characters: [wren]
+    props: [applewood_block]
+    pose: {wren: 'turning the block of applewood slowly in her hands, thinking hard'}
+    shot: medium close shot of the girl turning the wood in her hands
+    action: the girl turns the block of applewood slowly in her hands, her eyes far away
+    lighting: night, firelight
+    text:
+      - {type: narration, text: He was right. And this war would go the way the last one had., at: [0.358, 0.764]}
+  - id: p97
+    frame: wide
+    location: kings_road
+    shot: wide shot of a long army supply column on a dusty road at dusk
+    action: a long column of supply wagons and marching men on a broad road, a long cloud of dust hanging over it in the low light
+    lighting: dusk, low dusty light
+    style_ref: panels/16-p01.png
+    text:
+      - {type: narration, text: Which army would starve and which would be fed., wrap: 0.894}
+      - {type: narration, text: 'What the men would be paid in by the third year, and what that would buy.', at: [0.733, 1.02]}
+  - id: p98
+    frame: full
+    location: fallow_mill
+    characters: [wren]
+    props: [applewood_block]
+    pose: {wren: 'sitting with the wood in her lap, looking into the fire'}
+    shot: medium shot of the girl looking into the fire
+    action: the girl sits with the wood in her lap, looking into the fire
+    lighting: night, firelight
+    text:
+      - {type: narration, text: "It was the only kind of knowing about money I'd ever had. Cassian had been a sellsword, not a merchant."}
+      - {type: narration, text: 'He''d known what a sack of grain cost in the second winter, and who got rich off it.'}
+      - {type: narration, text: None of it was any use to a girl with no name of her own and no purse., at: [0.707, 0.986]}
+  - id: p99
+    frame: inset
+    location: fallow_mill
+    characters: [wren]
+    pose: {wren: 'face hard, decided, firelit'}
+    shot: close-up of the girl's face
+    action: the girl's face in the firelight, hard and thinking
+    lighting: night, firelight
+    text:
+      - {type: narration, text: "You can't trade on what you remember. Somebody has to put the money down, and sign.", at: [1.063, 0.431], wrap: 0.368}
+      - {type: narration, text: "I had a silver a week now. A man's pay.", at: [1.046, 0.715]}
+  - id: p100
+    frame: inset
+    location: fallow_mill
+    props: [applewood_block]
+    shot: close insert of the rough block of applewood held in two small hands
+    action: a rough, shapeless block of pale applewood in two small hands, covered in shallow knife cuts that make no shape at all
+    lighting: night, firelight
+    style_ref: panels/16-p94.png
+    text:
+      - {type: narration, text: "I'd been carving it for a month.", at: [-0.267, 0.335], wrap: 0.391}
+  - id: p101
+    frame: bleed
+    location: fallow_mill
+    characters: [wren]
+    props: [applewood_block]
+    pose: {wren: 'holding the knife against the wood, not cutting'}
+    shot: close-up of the knife resting on the wood, the girl's still face above it
+    action: the knife rests against the wood and doesn't move; the girl's face above it is still
+    lighting: night, firelight
+    text:
+      - {type: narration, text: "The fox had come out of me as if it had been waiting in the wood. The hare had too.", at: [0.713, 0.13]}
+      - {type: narration, text: 'I''d sat with this one every night since the stone, and nothing came.', at: [0.679, 0.96]}
+  - id: p102
+    frame: bleed
+    location: fallow_mill
+    props: [tam_pot]
+    camera: {at: camp_edge, look_at: fire, lens: wide, height: high}
+    shot: extreme wide shot of the dark camp, the fire burned low
+    action: the dark camp, the cook fire burned down to a red glow among the black tents
+    lighting: night, a dim red glow of embers, starlight
+    style_ref: panels/16-p94.png
+    text:
+      - {type: narration, text: 'Tam had started the song again, with a different horse.'}
+

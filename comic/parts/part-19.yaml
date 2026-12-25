@@ -716,7 +716,7 @@ panels:
     action: long ink-stained fingers lay the pen down exactly square with the counter's edge
     lighting: one candle
     text:
-      - {type: speech, speaker: quill, text: "What else.", to: [0.556, 0.105], at: [1.016, 0.092]}
+      - {type: speech, speaker: quill, text: "What else?", to: [0.556, 0.105], at: [1.016, 0.092]}
   - id: p65
     frame: full
     location: quill_shop
@@ -761,9 +761,9 @@ panels:
     action: the pawnbroker has stopped laughing; he speaks slowly, watching the lad
     lighting: one candle
     text:
-      - {type: speech, speaker: quill, text: "There's a factor from one of the Ironhills companies been at him too. Twice. Offered him less than a mule.", at: [0.307, 0.572], to: [0.535, 0.315]}
+      - {type: speech, speaker: quill, text: "There's a factor been at him too. Twice. Baron Voss's man, from the deep workings up at Harrow's End. Offered him less than a mule.", at: [0.307, 0.572], to: [0.535, 0.315]}
       - {type: speech, speaker: quill, text: "Lowrie told him to go to the Dark."}
-      - {type: speech, speaker: quill, text: "Why would a mining company want a dead claim, little miss?"}
+      - {type: speech, speaker: quill, text: "Why would Voss want a dead claim, little miss?"}
   - id: p69
     frame: inset
     location: quill_shop

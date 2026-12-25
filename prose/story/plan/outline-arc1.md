@@ -1,5 +1,106 @@
 # Arc 1 outline: Ninth Grade (DRAFT v0.4, 14 chapters)
 
+> **Partly superseded.** `rewrite-framework.md` (2026-12-22) lists which chapters of this arc are rewritten or revised. Chapters it
+> doesn't name stay as they are, and the "Edition 2" entries below (old numbers) still describe them.
+
+## Edition 3: Arc 1 (new 1-15)
+
+What changes is in `rewrite-framework.md`; that file is the only place the list is kept. Scene lists are added
+here, one chapter at a time, for Bennet's sign-off.
+
+### Pilot: new ch 11 and 12 (scene lists, signed off by Bennet 2026-12-22; prose drafted in `prose/rewrite/`)
+
+Rebuilt after `story-judge` found the first draft's carriage logic broken (`characters/reviews/judge-rewrite-plan.md`).
+Old ch 11 becomes two chapters. New ch 11 shows one sale from start to finish, and Wren lets it happen. In new ch 12 she
+puts the Duke through the same sale. **She doesn't have to. The way out is clear, and she stops because she wants to.**
+
+**How a sale works (all of it shown in ch 11):** a spoon from Fane's brown bottle → a sack over the head → a numbered tag →
+into a closed van → the driver faces front, paid not to look and not to hear → two knocks, and he drives. The buyer always
+rides separately, so nobody can say he was seen with a van. That's why a van leaves without him.
+
+**Wants, and what they'd do if Wren weren't there**
+
+- **Wren:** the Duke caught in the act, and the children out. Underneath, never said: to enjoy it.
+- **Rook (4):** the soldier who said "Tonight". She'd stay in the heap and stay quiet.
+- **Nib (12):** to look unafraid for the others, and to bring Quill his change.
+- **Tobe and Perrin** *(names proposed)*, the two bridge boys from Wren's cart: to stay together.
+- **Merrow:** a rich new buyer, pleased, and not to look at what he's doing. He'd sell two vans full and go to bed.
+- **Fane:** a book that adds up.
+- **The hooded buyer (Thole, unnamed until arc 3):** boys who'll last, and no witness.
+- **The drivers:** their money. **Rusk:** her alive. **Quill:** Nib.
+
+#### New ch 11: Merchandise
+
+| # | Scene | What changes | What it adds | Lost if cut |
+|---|---|---|---|---|
+| 1 | **Counted in.** The closed cart. She holds her wounds open. The two bridge boys tell her their names, and each other's. Fane's lantern: "Five." A spoon from a brown bottle for the one who's crying | She's in, and she knows two names | Fane doesn't know her. The spoon, given almost kindly | The bottle; the names |
+| 2 | **The pens.** Children who don't wake. "Nib?" / "He wants his change." | Nib is found; the barn has hope | Quill's debt can be paid | Why Nib trusts her |
+| 3 | **"You're warm."** Rook, the eyebrow, which wall. "Are you taking me?" / "Tonight." | A search across two lives ends in a promise with a deadline | The heart of the arc, kept almost whole | Everything |
+| 4 | **One sale.** Two vans, and four men in the barn. Tobe and Perrin: spoon, sack, tags, out. The buyer's man goes with them. Two knocks. **The first van leaves** | Two children are gone. **She could have moved, and she waited,** *because* the man was outside and the Duke hadn't named a price for her | Every step of the trade. The bill for doing it her way | Ch 12 comes from nowhere |
+| 5 | **"Ten gold."** The man comes back, *therefore* all four are inside. The Duke prices her. She lifts her face, and he says her name aloud | For one breath he sees what he is. **Fane and the buyer hear the name** | The act, caught | The trap closing |
+
+**Ends on:** "You said I should come and see them, Your Grace. So I came." / *I put the lantern out.*
+
+#### New ch 12: Disposed
+
+| # | Scene | What changes | What it adds | Lost if cut |
+|---|---|---|---|---|
+| 1 | **Four blind men.** She can see. Fane and the buyer go down. The buyer's man draws, and dies on his own knife. The Duke hasn't moved | Her first kill with these hands. The Duke is hers | Her skill, unhindered | She'd look weak |
+| 2 | **The way out is clear.** Candle. She opens the pens, and Nib gets the children up and moving to the closed cart and the grey wagon. He asks about Tobe and Perrin. *Because* she has no answer, she turns to the Duke. She tells Nib to go on loading | The rescue is under way without her, and **she chooses to stay behind** | The easier way is in plain sight, and she passes it over | Her choice; without it the punishment is only a trick |
+| 3 | **The bargain.** He's sensible. She asks him the names of the two boys, and he looks to the book. Then she lets him bargain: he'll give up Maribel, go home, and be taken ill. The van will take him before the house wakes. The bottle is only so that he can't call out until she's gone. It doesn't hurt; he has said so himself. The dead man's knife lies by the candle. *Therefore* he drinks, and thinks he has got off lightly | He agrees, and walks | His reasonableness is what puts him in the van | The self-made trap |
+| 4 | **The van.** He walks across the yard and climbs in by himself. Then the sack, and the tag. He understands, and shouts. **A window lights. His own man comes to the door with a lamp, *and* Rook is standing in the middle of the yard,** come to find the soldier who said tonight. The man listens to his master calling. He has had his orders about sale nights. He goes in, and the light goes out. Two knocks | The Duke is merchandise, by his own rules. **Wren's delay nearly cost her Rook.** As the van goes, she smiles, and Nib sees it | The one moment she could lose everything, and the horror of the silence he built | The chapter |
+| 5 | **The book.** Fane and the buyer go in the third pen, alive: neither can name her without naming the barn, she thinks. Rook's line: four silver, for her keep. She takes Fane's pen and writes the Duke in, in the steward's own form. *Disposed* | Her hand is in the ledger. **Sparing two witnesses is the mistake that comes back** | Rook's price beside his | The bill for arc 3 |
+| 6 | **He held the horses.** The road, Rook asleep on her. Rusk at the thorn woods. "You could have told me." The Duke has been "sent on". He looks at her hands, and the ink. "Is she here?" / "Yes." He doesn't sing. *Because* he hears two are missing, he'll ride after the van once she's home | Rusk is afraid for her | The cost to someone who loves her | The human weight |
+| 7 | **His change.** Quill's yard: the copper and two buttons. He counts thirty-four. The book says thirty-six. He turns to the back, to an account she never opened: the Ironhills, years of names, and a column ruled for *Returned* | She learns what Tobe and Perrin were sent to, and what she enjoyed sending him to | Joy first, so the turn lands | The hook |
+
+**Ends on:** nobody has ever come back. She could be sorry about the Duke, and isn't. She's sorry about the two boys, and he is
+the reason she was still in the barn. **Pull:** where did they go, and what is she turning into?
+
+**What is said once only:** the smile (scene 4) is the only time the page shows that she enjoyed it. Rusk's look and Quill's book do other work.
+
+**Timeline**
+
+- **Friday, full dark:** counted in at Sallow Cross. The Duke is already at the house; he walks over.
+- **Just after midnight:** the buyer on his own horse, two vans. **Half past:** the first van leaves. **Quarter to one:** the lantern goes out.
+- **About quarter past one:** the second van leaves with the Duke. **Half past:** the children are on the road.
+- **An hour before dawn:** Rusk. **Dawn, Saturday:** Quill.
+- **First light:** the household opens the pen. Fane runs. The buyer catches up with the second van, opens the sack, and **decides to
+  take delivery**. Off the page; Voss tells it in arc 3.
+- **New ch 13:** Rusk rides east after the first van and comes back with nothing. The boys' trail ends in red mud.
+
+**Who knows what at the end**
+
+- **Wren:** the Ironhills, but no house and no name for the buyer. **Nib:** what she did, and the smile. He tells nobody.
+- **Rusk:** the Duke was "sent on", and two boys are missing. He tells Edric only about the strays and the ten gold.
+- **Quill:** everything in the book. **Rook:** the soldier did what the soldier said.
+- **Fane:** her name. He runs, *because* he knows whose table she sits at.
+- **The buyer, then Voss:** her name. **Voss keeps it from the Church** *(proposal)*: he's dying, she walked out of a barn four men
+  couldn't leave, and he wants whatever she has for himself. So he spends two years quietly buying up her father's debt.
+
+**Checks made**
+
+- She's Tempered at fifteen, so the fight is no contest; the danger is the time she takes, and Rook.
+- The first van has an hour's start by the time she could follow, and she can't leave thirty-four children. She'll still wonder.
+- Nib has been in the pen two weeks and has seen one sale, tonight, the same one as the reader.
+- She must not learn "Harrow's End" or "Voss" here.
+- Rook walks past the Duke without looking at him, as in the old chapter, now in the yard. Wick's memory of the carriage cushions (old ch 46) needs changing.
+- The boys are not a new rescue to come. **They're never found** (decided); the cot numbers at Harrow's End are the only answer.
+
+**Old panels, first look (99 in old part 11):** p01-p44 mostly fit new ch 11, with scene 4 new. In new ch 12 the fight, the dead
+man, Rook's line, Rusk and Quill's yard mostly survive; scenes 2 to 4 and every shot of Nib on the black carriage are new.
+
+**Decisions**
+
+1. **Decided (Bennet, 2026-12-22): the buyer hears her name.**
+2. **Decided (Bennet, 2026-12-22): the Duke walks** to the van himself.
+3. **Decided (Bennet, 2026-12-22): Rusk is told only "sent on"** and sees the ink.
+4. **Decided (Bennet, 2026-12-22): Tobe and Perrin are lost for good.**
+5. **Decided (Bennet, 2026-12-22): the way out is clear, and Wren stops for the Duke because she wants to.**
+
+---
+
+# Edition 2 (old numbers, kept for reference)
+
 Narration is first person, past tense, from Cassian, who becomes Wren. The prologue (chapters 1
 and 2) is pure Cassian. From chapter 3 the "I" is a man in a girl's life, and it softens as she grows.
 Arc 1 is chapters 1–14 of Season 1 (see `ending-and-arcs.md`). Chapters 1–12 are written

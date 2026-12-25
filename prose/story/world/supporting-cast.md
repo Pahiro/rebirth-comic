@@ -186,8 +186,9 @@ Rook is the series' heart, so she needs wants that aren't just about Wren.
 - **What she wants as a teenager: to be Wren's equal.** To be needed, not protected. Her first command
   is in arc 8.
 - **What she wants for herself: where she came from.** Wren never found Rook's birth village (ch 7),
-  but Merrow's ledger names the place she was bought (ch 11: Lantern Hill, the village Quill's tinker searched for Wren in ch 7; the headwoman hid her from him, then gave her to the charity "for her safety", and the village paid four silver for her keep). In arc 8, Rook goes looking on her own:
-  a burned-out village, and a grave. Or a mother who sold her. That's Rook's own arc in arc 8, and
+  but Merrow's ledger names the place she was bought (ch 11: Lantern Hill, the village Quill's tinker searched for Wren in ch 7; the headwoman hid her from him, then gave her to the charity "for her safety", and the village paid four silver for her keep). In arc 8, Rook goes looking:
+  **a grave** (decided, Bennet 2026-12-17: Rook keeps no living blood family; Wren is her only attachment of that
+  kind). The headwoman who gave her up is alive; see `plan/series-map.md`, arc 8. That's Rook's own arc in arc 8, and
   it's where she decides that the Ninth is the family she chooses.
 - **What she becomes:** a spear teacher. By the epilogue she teaches dragon-touched children at a
   school she founded, with the faded red ribbon still on her spear.

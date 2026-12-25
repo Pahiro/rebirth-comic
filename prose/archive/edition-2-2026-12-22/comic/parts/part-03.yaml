@@ -1,0 +1,1024 @@
+# Part 3: Ninth Grade (source/ch-03.md). Wren from her first hour to the Kindling Rite at six.
+# Memory panels (Rook, the old King, the Luminant) are tinted: they are Wren remembering.
+part: 3
+auto_place: false    # balloons placed by hand; automatic placement only for lines set to pos: auto
+part_title: Ninth Grade
+panels:
+  # ---- They called me Wren (the birth chamber, the first hour) ----
+  - id: p01
+    frame: bleed
+    location: birth_chamber
+    characters: [lady_isolde, baby_wren]
+    pose: {lady_isolde: sitting up against the pillows in the four-poster bed, cradling the swaddled baby against her chest: null, baby_wren: held against her mother's chest in the crook of her arm}
+    shot: medium shot from the side of the bed
+    action: the exhausted young mother gazes down at the tiny swaddled newborn in her arms, smiling through tears; the baby's face is screwed up, mid-cry
+    lighting: warm low candlelight and the glow of the fireplace
+    text:
+      - {type: narration, text: "They called me Wren.", pos: top-left}
+      - {type: speech, speaker: lady_isolde, text: "Wren. Little Wren. She's so small.", pos: top-right, to: [0.529, 0.175]}
+  - id: p02
+    frame: inset
+    overlap: 0.15
+    location: birth_chamber
+    characters: [baby_wren]
+    pose: {baby_wren: held in her mother's arms, only the baby's face and swaddling in frame: null}
+    shot: extreme close-up of the newborn's face
+    action: the newborn baby frowns up out of the swaddling with a furious, offended scowl, far too grown-up an expression for a baby
+    lighting: warm candlelight
+    text:
+      - {type: narration, text: "I didn't get a say in it.", pos: top-left}
+      - {type: narration, text: "I had been alive for an hour, and I had spent all of it screaming a name nobody understood.", wrap: 0.657, at: [0.504, 0.922]}
+  - id: p03
+    frame: half
+    location: birth_chamber
+    characters: [baby_wren]
+    pose: {baby_wren: lying on her back on white linen}
+    shot: close-up of two tiny baby hands against white linen
+    action: the newborn's two tiny pink hands splay and flail in the air, fingers spread like starfish, going nowhere
+    lighting: soft warm candlelight
+    text:
+      - {type: narration, text: "a soldier for twelve years and a hero for one day. Now I couldn't hold up my own head.", wrap: 0.747, at: [0.619, 0.914], size: 1.002}
+  - id: p04
+    frame: half
+    location: birth_chamber
+    characters: [baby_wren]
+    pose: {baby_wren: lying on her back on white linen, fast asleep}
+    shot: close-up of the sleeping newborn's face
+    action: the baby has dropped off to sleep mid-frown, mouth open, milk on her lips
+    lighting: soft warm candlelight
+    text:
+      - {type: narration, text: "When I was fed, I fell asleep in the middle of a thought.", pos: top}
+  - id: p05
+    frame: wide
+    location: birth_chamber
+    characters: [nurse, baby_wren]
+    pose: {baby_wren: lying on her back on a folded towel on the side table}
+    blocking: the nurse stands on the left bent over the side table, changing the baby's cloth; the baby lies on the right, staring straight up
+    shot: medium-wide side-on shot
+    action: the plump nurse changes the baby's cloth on the side table, cooing and smiling; the baby lies perfectly still and stares blankly at the ceiling, utterly unamused
+    lighting: warm candlelight and firelight
+    text:
+      - {type: narration, text: "I wet myself. A woman I didn't know changed me, cooing, and I lay there and stared at the ceiling.", at: [0.35, 0.876]}
+      - {type: speech, speaker: nurse, text: "There's my good girl. There she is.", to: [0.52, 0.146], at: [0.237, 0.215]}
+  - id: p06
+    frame: full
+    location: sun_altar
+    characters: [rook]
+    pose: {rook: kneeling on the white stone with her hands bound behind her, her head up: null}
+    positions: {rook: [50, 45]}
+    camera: {at: before_pillar, look_at: [50, 45], lens: normal, height: high}
+    shot: high-angle medium shot, as a faded memory
+    action: the beaten girl kneels on the white stone of the altar platform, staring up into the camera without flinching; the whole image faded and washed out like a memory, edges dissolving into white
+    lighting: faded, desaturated memory tones with a soft white vignette
+    text:
+      - {type: narration, text: "I thought about the Throat. About Dagny and Pell in the ash.", pos: top-left}
+      - {type: narration, text: "About Rook on her knees on the white stone.", at: [0.322, 0.931]}
+  - id: p07
+    frame: inset
+    overlap: 0.15
+    location: sun_altar
+    characters: [rook]
+    camera: {at: before_pillar, look_at: [50, 45], lens: tele, height: high}
+    shot: extreme close-up of her swollen, bloodied eyes, as a faded memory
+    action: the girl's bruised, swollen eyes look straight out, steady and fierce; the image fading at the edges
+    lighting: faded, desaturated memory tones
+    text:
+      - {type: whisper, speaker: rook, text: "Don't look away. Okay?", to: [0.584, 0.691], at: [0.757, 0.894]}
+      - {type: narration, text: "I didn't look away from anything, those first weeks. There was nothing else to do.", pos: below}
+
+  # ---- The third day: Father ----
+  - id: p08
+    frame: tall
+    scene_break: true
+    location: birth_chamber
+    props: [cradle]
+    characters: [lord_edric]
+    shot: steep low-angle shot from inside the cradle, looking up past its carved hood
+    action: a tall man in a long burgundy coat stands at the foot of the cradle looking down into it, his face cool and unreadable, the way a man looks at a bill
+    lighting: grey morning daylight from the window
+    text:
+      - {type: narration, text: "My father came on the third day.", pos: top-left}
+      - {type: narration, text: "Lord Edric Ashgrove was a tall man with tired eyes and an expensive coat that had been mended at the cuffs.", pos: bottom-left}
+  - id: p09
+    frame: half
+    location: birth_chamber
+    characters: [lord_edric]
+    shot: close-up of his face, looking down
+    action: the tall lord looks down, flat and tired, mouth closed
+    lighting: grey morning daylight
+    text:
+      - {type: speech, speaker: lord_edric, text: "A girl.", to: [0.585, 0.593], at: [0.738, 0.774]}
+  - id: p10
+    frame: half
+    location: birth_chamber
+    characters: [lady_isolde]
+    pose: {lady_isolde: propped up against the pillows in the four-poster bed}
+    shot: close-up of her face against the pillows
+    action: the pale young mother looks up at her husband from the bed, tired, a little defiant
+    lighting: grey morning daylight
+    text:
+      - {type: speech, speaker: lady_isolde, text: "A healthy girl.", to: [0.422, 0.685], at: [0.422, 0.895]}
+  - id: p11
+    frame: full
+    location: birth_chamber
+    props: [cradle]
+    characters: [lord_edric]
+    shot: close-up of a man's hand resting on the edge of the cradle hood
+    action: the lord's hand rests lightly on the carved wooden edge of the cradle and goes no further; the darned, mismatched mending on the cuff of his fine burgundy coat is plain to see
+    lighting: grey morning daylight
+    text:
+      - {type: speech, speaker: lord_edric, text: "Yes. Of course.", to: [0.101, 0.02], at: [0.238, 0.071]}
+      - {type: speech, speaker: lord_edric, text: "Good. That's good, Isolde.", at: [0.377, 0.528], to: [0.236, 0.437]}
+  - id: p12
+    frame: wide
+    location: birth_chamber
+    props: [cradle]
+    characters: [baby_wren, lord_edric, steward]
+    pose: {baby_wren: lying on her back in the cradle}
+    blocking: the cradle in the foreground on the left; far behind it the chamber door stands half open, and through the gap the lord and a thin grey-haired steward talk in the corridor, small and far off
+    shot: wide shot across the chamber from beside the cradle toward the half-open door
+    action: through the half-open door the lord and the steward stand close, the steward holding open a ledger book and pointing at a column; in the cradle in the foreground, the baby lies wide awake, listening
+    lighting: grey daylight, the corridor beyond darker
+    text:
+      - {type: narration, text: "Then he went to talk to the steward about money, and I heard them through the door for an hour.", pos: top-left}
+  - id: p13
+    frame: wide
+    location: birth_chamber
+    characters: [lady_isolde, midwife, lord_edric]
+    pose: {lady_isolde: lying back against the pillows in the four-poster bed, eyes half closed: null}
+    blocking: the pale mother lies in the curtained bed in the foreground on the left; beyond the foot of the bed the chamber door stands half open, and on the dim landing outside the stout midwife speaks quietly to the lord, one hand on his sleeve, while he stares down at the floorboards
+    shot: wide shot from beside the bed toward the half-open door
+    action: the exhausted mother rests, too weak to sit up; out on the landing, small and far off, the midwife delivers hard news in a low voice and the lord does not look up
+    lighting: grey daylight in the chamber, the landing beyond in shadow
+    text:
+      - {type: narration, text: "My mother stayed in that bed for most of a month.", pos: top-left}
+      - {type: narration, text: "The midwife came back twice. Each time she and my father talked on the stairs, too low for even an old soldier to catch.", at: [0.655, 0.792]}
+  - id: p14
+    frame: inset
+    location: birth_chamber
+    props: [cradle]
+    characters: [baby_wren]
+    pose: {baby_wren: lying on her back in the cradle}
+    shot: extreme close-up of the baby's eyes
+    action: the baby's dark-grey eyes are narrowed and focused, listening, calculating, far too knowing
+    lighting: grey daylight
+    text:
+      - {type: narration, text: "I had lain in a lot of tents and listened to a lot of officers.", pos: top-left}
+      - {type: narration, text: "I knew what a house sounded like when it was going under.", pos: below}
+
+  # ---- The mark, the mana, the Ninefold Draw ----
+  - id: p15
+    frame: full
+    scene_break: true
+    location: nursery
+    props: [cradle]
+    characters: [baby_wren]
+    pose: {baby_wren: lying on her back in the cradle, awake}
+    shot: high-angle shot looking down into the cradle
+    action: the baby lies awake in the dark nursery; under the swaddling, deep behind her breastbone, a tiny ember-red glow pulses faintly through the skin
+    lighting: dark blue night, the only light the faint red pulse in her chest and moonlight from the window
+    text:
+      - {type: narration, text: "The mark came with me.", pos: top-left}
+      - {type: narration, text: "It wasn't on my skin any more. It was under it, behind the breastbone, where the shard of Vharoth's heart had gone in.", pos: bottom}
+  - id: p16
+    frame: inset
+    overlap: 0.15
+    location: nursery
+    characters: [baby_wren]
+    pose: {baby_wren: lying on her back in the cradle}
+    shot: close-up of the front of the baby's thick cream swaddling blanket, which covers her completely
+    action: two soft points of light shine through the thick wool from beneath the blanket, side by side like two lanterns behind a curtain, a small quick pale-pink glow and a slow, deep ember-red glow with a tiny dark fleck at its centre; no anatomy visible, only light through cloth
+    lighting: dark, two pulses of light
+    text:
+      - {type: sfx, text: "thmpthmpthmp", pos: top-left, angle: -6}
+      - {type: sfx, text: "THUM.", pos: bottom-right, angle: 4}
+      - {type: narration, text: "Two hearts. One fast and frightened, like any baby's. One slow.", pos: below}
+  - id: p17
+    frame: bleed
+    location: nursery
+    props: [cradle]
+    characters: [baby_wren]
+    pose: {baby_wren: lying on her back in the cradle}
+    shot: wide shot of the dark nursery
+    action: the dark nursery is full of countless drifting motes of pale silver-gold light, like dust in a sunbeam, all of them slowly flowing and streaming down into the cradle and into the tiny baby's chest
+    lighting: the soft silver-gold glow of the drifting motes against blue darkness
+    text:
+      - {type: narration, text: "And around it, the world was full of mana.", pos: top-left}
+      - {type: narration, text: "This time nobody had told me anything. My channels were as fine as hairs and completely open,", at: [0.627, 0.401]}
+      - {type: narration, text: "and mana poured into me the way light pours into a room when you pull the curtain.", pos: bottom-left}
+  - id: p18
+    frame: full
+    location: nursery
+    props: [cradle]
+    characters: [baby_wren]
+    pose: {baby_wren: lying on her back in the cradle, eyes closed: null}
+    shot: close-up of the baby in the cradle from above
+    action: the baby lies with her eyes shut and her tiny mouth set, deliberately drawing a long slow breath; the silver-gold motes spiral down into her chest in a neat, tight funnel
+    lighting: silver-gold mana light on her face, blue darkness around
+    text:
+      - {type: narration, text: "So I did what I knew how to do. I breathed.", pos: top-left}
+      - {type: narration, text: "There's a form called the Ninefold Draw. The Church teaches a version with seven breaths, which is wrong.", at: [0.637, 0.236]}
+      - {type: narration, text: "It costs every knight in the kingdom about a third of his strength. I knew the real one.", pos: bottom}
+  - id: p19
+    frame: inset
+    location: nursery
+    characters: [baby_wren]
+    pose: {baby_wren: lying on her back in the cradle, eyes squeezed shut}
+    shot: extreme close-up of the baby's face
+    action: the baby's face is clenched with effort, cheeks puffed, holding her breath
+    lighting: silver-gold mana light
+    text:
+      - {type: narration, text: "In, and hold, and turn the breath down into the belly, and hold, and press.", pos: below}
+  - id: p20
+    frame: full
+    location: nursery
+    props: [cradle]
+    characters: [baby_wren]
+    pose: {baby_wren: lying rigid on her back in the cradle, fists clenched}
+    shot: close-up of the baby in the cradle, tilted
+    tilt: -4
+    action: the baby has gone rigid and bright red, back arched, mouth open in a soundless scream; the motes of light around her crush inward into her chest in a violent bright knot
+    lighting: harsh flickering silver-gold and red light
+    text:
+      - {type: narration, text: "It hurt. It hurt the way it hurts a grown man to tear a muscle, except my whole body was the muscle.", pos: top-left}
+  - id: p21
+    frame: full
+    location: nursery
+    props: [cradle]
+    characters: [nurse, chaplain, baby_wren]
+    pose: {baby_wren: lying limp on her back in the cradle, flushed and damp with fever: null}
+    blocking: the cradle in the middle; the nurse kneels at its left side weeping into her apron; the old chaplain stands on its right with one hand raised over it in blessing
+    shot: medium shot across the cradle
+    action: the feverish baby lies limp and flushed in the cradle; the nurse weeps beside her; the frail old chaplain holds a hand over the cradle and murmurs a blessing, gentle and resigned
+    lighting: pale grey daylight through drawn curtains
+    text:
+      - {type: narration, text: "I ran a fever for three days. The wet nurse wept and sent for a priest.", pos: top-left}
+      - {type: speech, speaker: chaplain, text: "Some babies are simply not meant to stay, my dear. The Dawn keeps them.", to: [0.747, 0.49], at: [0.692, 0.803]}
+  - id: p22
+    frame: full
+    location: nursery
+    props: [cradle]
+    characters: [baby_wren]
+    pose: {baby_wren: 'lying on her back in the cradle, sleeping peacefully'}
+    shot: close-up of the sleeping baby in the cradle, swaddled to the chin in a thick cream wool blanket
+    action: the fever has broken and the baby sleeps peacefully, her face calm; through the thick blanket over her chest a single small, warm red-gold glow shines softly, like a coal banked under ash; no anatomy visible, only light through cloth
+    lighting: quiet blue night, the warm red-gold knot glowing
+    text:
+      - {type: narration, text: "I stayed.", pos: top-left}
+      - {type: narration, text: "When the fever broke there was a knot of heat under my breastbone,", at: [0.646, 0.267]}
+      - {type: narration, text: "a seed of a core, wrapped around the shard like a hand around a coal.", pos: bottom}
+  - id: p23
+    frame: inset
+    location: nursery
+    characters: [baby_wren]
+    pose: {baby_wren: lying on her back in the cradle}
+    shot: extreme close-up of a tiny baby fist clutching the edge of the blanket
+    action: a tiny baby's fist closes tight around the edge of the cream blanket
+    lighting: soft moonlight
+    text:
+      - {type: narration, text: "I was five weeks old.", pos: below}
+
+  # ---- Maribel ----
+  - id: p24
+    frame: wide
+    scene_break: true
+    location: nursery
+    props: [cradle]
+    characters: [maribel, baby_wren]
+    pose: {maribel: standing on tiptoe on the low wooden stool beside the cradle, gripping its edge, baby_wren: lying on her back in the cradle}
+    blocking: the cradle on the right; the little girl on the stool at its left side, peering in
+    shot: wide shot of the nursery in early morning
+    action: a little girl of three in a green pinafore has climbed onto a stool beside the cradle and leans over its edge, peering in with enormous seriousness
+    lighting: soft pale early-morning sunlight through the window
+    text:
+      - {type: narration, text: "The first person to suspect me was three.", pos: top-left}
+  - id: p25
+    frame: full
+    location: nursery
+    props: [cradle]
+    characters: [maribel]
+    shot: point-of-view shot from inside the cradle looking up at the little girl's face over its edge
+    action: the little girl's round face looms over the cradle's edge, chin on her hands, staring down with big, grave grey eyes
+    lighting: soft morning sunlight behind her
+    text:
+      - {type: narration, text: "Maribel Ashgrove climbed onto a stool to look into my cradle every morning, before her nurse could stop her.", pos: top-left}
+      - {type: speech, speaker: maribel, text: "She's looking at me.", pos: bottom-right, to: [0.5, 0.55]}
+  - id: p26
+    frame: half
+    location: nursery
+    characters: [nurse]
+    shot: medium shot of the nurse in the doorway
+    action: the nurse bustles in the doorway with a folded stack of linen, amused
+    lighting: soft morning light
+    text:
+      - {type: speech, speaker: nurse, text: "Babies look at everything.", to: [0.493, 0.59], at: [0.422, 0.859]}
+  - id: p27
+    frame: half
+    location: nursery
+    characters: [maribel]
+    pose: {maribel: standing on the stool, gripping the cradle edge: null}
+    shot: close-up of the little girl, turned toward the doorway
+    action: the little girl shakes her head firmly, utterly sure of herself
+    lighting: soft morning light
+    text:
+      - {type: speech, speaker: maribel, text: "No. She's looking at me. Like Papa looks at the steward.", to: [0.5, 0.5], at: [0.497, 0.774]}
+  - id: p28
+    frame: inset
+    overlap: 0.15
+    location: nursery
+    props: [cradle]
+    characters: [baby_wren, maribel]
+    pose: {baby_wren: lying on her back in the cradle, eyes turned firmly away to the side, maribel: leaning over the cradle edge}
+    shot: close-up from above the cradle
+    action: the baby stares pointedly off to one side at nothing; above her the little girl's eyes narrow in deep suspicion
+    lighting: soft morning light
+    text:
+      - {type: narration, text: "I stopped looking at her. Maribel narrowed her eyes.", pos: below}
+  - id: p29
+    frame: full
+    location: nursery
+    props: [cradle, captain]
+    characters: [maribel, baby_wren]
+    pose: {maribel: standing on the stool, leaning into the cradle: null, baby_wren: lying on her back in the cradle with the wooden horse on her chest}
+    shot: medium close-up over the cradle
+    action: the little girl carefully lays a small carved wooden toy horse on the baby's chest, very solemn, as if handing over a sword
+    lighting: soft morning sunlight
+    text:
+      - {type: narration, text: "The next morning she brought me her wooden horse.", pos: top-left}
+      - {type: speech, speaker: maribel, text: "That's Captain. He's brave. You can have him until you can talk.", to: [0.4, 0.4], at: [0.649, 0.88]}
+  - id: p30
+    frame: full
+    location: nursery
+    props: [cradle, captain]
+    characters: [maribel, baby_wren]
+    pose: {maribel: standing on the stool by the cradle, arms flung wide: null, singing: null, baby_wren: lying on her back in the cradle with the wooden horse on her chest}
+    blocking: the little girl on the left on her stool; the cradle on the right
+    shot: medium shot
+    action: the little girl sings at the top of her voice with her eyes shut and her arms out, off-key; the baby lies under the wooden horse and looks up at her
+    lighting: warm morning sunlight
+    text:
+      - {type: speech, speaker: maribel, text: "Cap-tain is a BRAVE horse... he's braver than a bear... and he eats... um... all the apples...", to: [0.431, 0.2], at: [0.734, 0.129]}
+      - {type: narration, text: "She sang badly and she didn't know all the words, so she made them up, and they were mostly about Captain.", pos: bottom-right}
+  - id: p31
+    frame: inset
+    location: nursery
+    props: [captain]
+    characters: [baby_wren]
+    pose: {baby_wren: lying on her back with the wooden horse on her chest}
+    shot: close-up of the baby's face and the toy horse
+    action: the baby lies very still with the wooden horse on her chest, her eyes shining wet
+    lighting: warm morning sunlight
+    text:
+      - {type: narration, text: "Something in my chest that wasn't the shard hurt in a way I didn't have a name for.", pos: below}
+
+  # ---- The naming ----
+  - id: p32
+    frame: wide
+    scene_break: true
+    location: ashgrove_chapel
+    characters: [chaplain, baby_wren, lord_edric, lady_isolde, maribel, nurse]
+    pose: {baby_wren: held in the old chaplain's arms over the stone font}
+    blocking: the old chaplain stands at the round stone font in front of the altar, holding the baby; the lord and lady stand to the right of the font; the little girl holds the nurse's hand behind them
+    shot: wide shot down the aisle toward the altar
+    action: the naming in the small grey chapel; the old chaplain holds the swaddled baby over the font, the family standing by
+    lighting: pale gold daylight through the round sun-wheel window
+    text:
+      - {type: narration, text: "I learned the year from a prayer.", at: [0.347, 0.9]}
+  - id: p33
+    frame: full
+    location: ashgrove_chapel
+    characters: [chaplain, baby_wren]
+    pose: {baby_wren: lying in the old chaplain's hands, being lowered into the water of the font: null}
+    shot: medium close-up of the chaplain at the font
+    action: the frail old chaplain lowers the baby into the water of the font, eyes closed in prayer
+    lighting: soft gold window light
+    text:
+      - {type: speech, speaker: chaplain, text: "...blessed in the second year of the reign of our King Osric, third of that name, may the Dawn keep him.", to: [0.49, 0.251], at: [0.708, 0.354]}
+  - id: p34
+    frame: inset
+    overlap: 0.15
+    location: ashgrove_chapel
+    characters: [baby_wren]
+    pose: {baby_wren: lying on her back in the water of the font, held from below}
+    shot: close-up looking down at the baby in the water
+    action: the baby lies in the cold water of the stone font, water lapping round her ears, eyes wide open and thinking hard
+    lighting: cool reflected light on the water
+    text:
+      - {type: sfx, text: "splsh", pos: top-left, angle: -6}
+      - {type: narration, text: "The cold water ran into my ears and I did the sums.", pos: below}
+  # Image made locally: memory_panel.py from 02-p27.png cropped to the king under the canopy (--crop 0,90,450,690). Instinct's attempt (r-0317/r-0365) cancelled.
+  - id: p35
+    frame: full
+    location: sun_altar
+    characters: [king_osric]
+    camera: {at: before_pillar, look_at: dais, lens: tele, height: eye}
+    shot: medium shot of the old king under the canopy of the royal dais, as a faded memory
+    action: the old, thin, grey-bearded king sits under the white-and-gold canopy and watches, cold and still; the image washed out like a memory, edges fading to white
+    lighting: faded, desaturated memory tones with a soft white vignette
+    text:
+      - {type: narration, text: "The King who had stood under the canopy and watched me burn had been old.", pos: top-left}
+      - {type: narration, text: "Here he was young. He had been crowned the year before I was born.", pos: top-right}
+      - {type: narration, text: "The Ashfall War was fifteen years away.", pos: bottom-left}
+      - {type: narration, text: "Cassian Vale, the smith's son from Ember Cross, should have been six.", at: [0.503, 1.143]}
+
+  # ---- Growing up ----
+  - id: p36
+    frame: wide
+    scene_break: true
+    location: nursery
+    characters: [toddler_wren, nurse]
+    pose: {toddler_wren: sitting down hard on her bottom on the rag rug, mid-fall: null, nurse: kneeling on the rug with her arms held out}
+    blocking: the nurse kneels on the left with her arms held out; the toddler on the right has just plopped down on the rug
+    shot: medium-wide shot at floor level
+    action: the toddler sits down hard on her bottom on the rag rug, wobbling, with a face of perfect patience; the nurse claps and laughs
+    lighting: warm daylight
+    text:
+      - {type: narration, text: "I didn't walk early. I could have. I made myself wait until I was a year old, like the other babies in the books,", at: [0.403, -0.119], wrap: 0.856}
+      - {type: narration, text: "and I fell over the right number of times.", pos: bottom-right}
+  - id: p37
+    frame: full
+    location: nursery
+    characters: [toddler_wren, maribel, nurse]
+    pose: {toddler_wren: standing unsteadily on the rug, maribel: kneeling in front of the toddler, nurse: standing in the background}
+    blocking: the toddler stands on the left; the little sister kneels in front of her on the right, mouth wide open in a delighted shriek; the nurse in the background drops her linen
+    shot: medium shot
+    action: the toddler says her first word; the little girl in front of her shrieks with joy, hands to her cheeks; the nurse drops a pile of linen in surprise
+    lighting: warm daylight
+    text:
+      - {type: speech, speaker: toddler_wren, text: "Mari.", pos: top-left, to: [0.25, 0.4]}
+      - {type: shout, speaker: maribel, text: "SHE SAID MARI! SHE SAID MY NAME!", to: [0.65, 0.45], at: [0.466, 0.128]}
+      - {type: narration, text: "My first word was \"Mari,\" because she had been working on me for months. She shrieked so loudly that the whole house came running.", pos: bottom}
+  - id: p38
+    frame: wide
+    location: nursery
+    props: [cradle]
+    characters: [nurse, toddler_wren]
+    pose: {nurse: asleep in the rocking chair by the fire, head lolling, toddler_wren: sitting up cross-legged in the cradle, eyes closed}
+    blocking: the nurse asleep in the rocking chair on the left by the dying fire; the cradle on the right with the toddler sitting up in it
+    shot: wide shot of the dark nursery
+    action: the nurse snores in the rocking chair; in the cradle the toddler sits upright and still with her eyes closed, a thin stream of silver-gold motes flowing into her chest
+    lighting: the red embers of a dying fire, blue moonlight, faint silver-gold mana light
+    text:
+      - {type: narration, text: "At night, when the nurse was asleep, I breathed.", pos: top-left}
+      - {type: sfx, text: "snrrk", pos: mid-left, angle: -4}
+  - id: p39
+    frame: full
+    location: void
+    style_ref: false
+    characters: []
+    shot: close-up of a slowly turning core of power
+    action: a dense, dark ember-red sphere of power turns slowly in blackness like a mill wheel, heavy and hot, ringed with faint glowing channels, a black splinter at its heart
+    lighting: deep red glow in total darkness
+    text:
+      - {type: narration, text: "Two years old: I could hold the Ninefold Draw for an hour.", pos: top-left}
+      - {type: narration, text: "Three: I could feel the core turning in me like a mill wheel, slow and heavy and patient.", at: [0.682, 0.226]}
+      - {type: narration, text: "It wasn't growing the way a human core grows.", at: [0.267, 0.684]}
+      - {type: narration, text: "It was denser. Darker. It ran hot.", pos: bottom-left}
+  - id: p40
+    frame: tall
+    scene_break: true
+    location: ashgrove_manor
+    characters: [wren]
+    pose: {wren: climbing out of an upper window onto the narrow stone ledge below the eaves, one bare foot on the ledge}
+    shot: low-angle shot up the dark manor wall at the window
+    action: a small girl in a white nightdress climbs out of the nursery window onto the narrow stone ledge under the eaves, calm and careful, high up the dark wall
+    lighting: cold blue moonlight, the window dark behind her
+    text:
+      - {type: narration, text: "Four.", pos: top-left}
+  - id: p41
+    frame: wide
+    location: ashgrove_manor
+    characters: [wren]
+    pose: {wren: walking along the narrow eaves ledge, one hand trailing on the wall}
+    shot: wide shot from out in the night air, the whole upper floor and the bell tower in frame
+    action: a tiny white figure walks along the narrow ledge high on the moonlit manor wall toward the squat old bell tower at the end, the long drop below
+    lighting: cold blue moonlight
+    text:
+      - {type: narration, text: "I climbed out of the nursery window in my nightdress and walked along the roof ledge to the old bell tower.", pos: top-left}
+  - id: p42
+    frame: tall
+    location: ashgrove_manor
+    characters: [wren]
+    pose: {wren: hanging from the bell rope by her right hand alone, arm straight: null, her feet dangling in the air: null, her left arm relaxed at her side: null}
+    shot: low-angle shot up inside the open belfry
+    action: inside the open belfry the small girl hangs from the frayed bell rope by one hand, completely still, her face calm and concentrating; the dark bell above her
+    lighting: moonlight slanting into the belfry
+    text:
+      - {type: narration, text: "And I hung from the bell rope by one hand for a count of two hundred to see if I could.", pos: top-left}
+      - {type: thought, speaker: wren, text: "...one ninety-nine. Two hundred.", to: [0.576, 0.421], at: [0.72, 0.541]}
+      - {type: narration, text: "I could.", pos: bottom-left}
+  - id: p43
+    frame: full
+    location: nursery
+    props: [small_bed]
+    characters: [wren]
+    pose: {wren: curled on her side in her small bed under the quilt, knees drawn up: null}
+    shot: close-up of the girl in bed in the dark
+    action: the small girl lies curled up in bed, crying silently into the pillow, her face crumpled
+    lighting: dim blue moonlight
+    text:
+      - {type: narration, text: "I climbed back in, got into bed, and cried quietly for a while,", pos: top-left}
+      - {type: narration, text: "because I was four and I was a grown man and I was very tired, and there was nobody in the world I could tell.", at: [0.657, 0.906]}
+  - id: p44
+    frame: full
+    location: nursery
+    props: [small_bed]
+    characters: [maribel, wren]
+    pose: {maribel: climbing under the quilt behind her little sister, wren: curled on her side in the bed}
+    blocking: the younger girl lies curled facing the camera; the older girl slides in behind her, putting her cold bare feet against her sister's legs
+    shot: medium close-up of the bed
+    action: the older sister climbs into the bed without asking and snuggles in behind the crying little girl, pressing her cold feet against her legs; the older sister is clearly the bigger child, about 8, a head taller than her 5-year-old little sister
+    lighting: dim blue moonlight
+    text:
+      - {type: narration, text: "Maribel found me. She didn't ask.", pos: top-left}
+      - {type: speech, speaker: maribel, text: "You had a bad dream.", to: [0.589, 0.197], at: [0.73, 0.128]}
+  - id: p45
+    frame: inset
+    overlap: 0.15
+    location: nursery
+    props: [small_bed]
+    characters: [wren]
+    pose: {wren: lying on her side on the pillow}
+    shot: extreme close-up of the little girl's wet eyes
+    action: the little girl's tear-wet eyes, half closing
+    lighting: dim blue moonlight
+    text:
+      - {type: whisper, speaker: wren, text: "Yes.", pos: top-right, to: [0.5, 0.7]}
+      - {type: narration, text: "It was true enough.", pos: below}
+
+  # ---- Ember Cross ----
+  - id: p46
+    frame: wide
+    scene_break: true
+    location: ember_cross_fair
+    characters: [lord_edric, lady_isolde, maribel, wren, nurse]
+    facing: {lord_edric: back, lady_isolde: back, maribel: back, wren: back, nurse: back}
+    blocking: the family walks away from the camera into the fair, the tall lord and the lady in front, the two little girls in blue coats between them, the nurse behind
+    shot: wide shot from behind
+    action: a small noble family walks into the busy autumn fair, the two little girls in matching blue coats; the older sister is clearly the bigger child, about 8, a head taller than her 5-year-old little sister
+    lighting: crisp bright autumn sunlight
+    text:
+      - {type: narration, text: "When I was five, my father took us to the autumn fair at Ember Cross.", at: [0.343, -0.048]}
+      - {type: narration, text: "It was a day's ride from Ashgrove. I had known that for two years and had said nothing.", at: [0.668, 0.952]}
+  - id: p47
+    frame: full
+    location: ember_cross_fair
+    characters: [lady_isolde, wren, maribel]
+    pose: {lady_isolde: kneeling, buttoning the younger girl's coat}
+    blocking: the lady kneels in the centre doing up the younger girl's top button; the older girl stands on the right, already buttoned, chin high
+    shot: medium shot
+    action: the lady kneels and briskly buttons the younger girl's good blue coat up to the collar, her own smile tight; the older girl stands proudly in her matching coat; the older sister is clearly the bigger child, about 8, a head taller than her 5-year-old little sister
+    lighting: crisp autumn sunlight
+    text:
+      - {type: narration, text: "Mother made Maribel and me wear our good blue coats so we'd look like a house that could still afford them.", pos: top-left}
+  - id: p48
+    frame: inset
+    location: ember_cross_fair
+    characters: [lord_edric]
+    extras: a red-faced horse dealer in a leather jerkin, three horses on lead ropes
+    shot: medium shot at the horse pen
+    action: the tall lord shakes hands with a beaming horse dealer over a pen of three horses, his own face closed and blank
+    lighting: crisp autumn sunlight
+    text:
+      - {type: narration, text: "Father sold three horses and a field, and came back with his face like a closed door.", pos: below}
+  - id: p49
+    frame: half
+    location: ember_cross_fair
+    characters: [nurse]
+    facing: {nurse: back}
+    shot: medium shot of the nurse at a ribbon stall
+    action: the nurse leans over a stall hung with bright ribbons, absorbed, her back turned
+    lighting: crisp autumn sunlight
+    text:
+      - {type: narration, text: "I slipped away while the nurse was buying ribbons.", at: [0.479, 0.858]}
+  - id: p50
+    frame: half
+    location: ember_cross_fair
+    characters: [wren]
+    facing: {wren: back}
+    extras: legs and skirts of a busy crowd
+    shot: low shot at child height through the crowd
+    action: the small girl in the blue coat slips away between the legs and skirts of the crowd
+    lighting: crisp autumn sunlight
+  - id: p51
+    frame: bleed
+    location: kiln_lane
+    characters: [wren]
+    facing: {wren: back}
+    pose: {wren: standing still at the top of the lane}
+    shot: wide shot from behind the girl at the top of the lane, looking down it
+    action: the tiny girl in the blue coat stands alone at the top of the cobbled lane; at its bottom, by the stream, the old smithy with its tall black chimney trails smoke
+    lighting: golden autumn afternoon light, smoke drifting
+    text:
+      - {type: narration, text: "The smithy was where it had always been, at the bottom of Kiln Lane, by the stream.", pos: top-left}
+      - {type: narration, text: "The same blackened chimney.", pos: bottom-right}
+  - id: p52
+    frame: inset
+    overlap: 0.15
+    location: kiln_lane
+    characters: []
+    shot: close-up of the hanging wooden sign over the smithy door
+    action: a weathered hand-cut wooden sign hangs over a door, carved with a hammer and a horseshoe, with a blank smooth band burned dark across the bottom
+    lighting: golden autumn light
+    text:
+      - {type: sfx, text: "VALE", angle: 0, at: [0.604, 0.701], wrap: 0.185, sfx: wood}
+      - {type: narration, text: "The same sign: a hammer and a horseshoe,", pos: below}
+      - {type: narration, text: "and the letters VALE burned into the wood by a man who had never learned to spell anything else.", pos: below}
+  - id: p53
+    frame: full
+    location: kiln_lane
+    characters: [wren]
+    pose: {wren: standing stiffly in the lane, both hands deep in her coat pockets}
+    shot: medium close-up of the girl from the front, the smithy blurred behind
+    action: the small girl stands frozen in the lane with her hands jammed in her coat pockets, lips parted, unable to breathe
+    lighting: golden autumn light
+    text:
+      - {type: sfx, text: "CLANG", pos: top-right, angle: 8}
+      - {type: sfx, text: "CLANG", pos: mid-left, angle: -6}
+      - {type: narration, text: "I stood in the lane and listened to the hammer ring, and I couldn't breathe.", pos: bottom}
+  - id: p54
+    frame: wide
+    location: kiln_lane
+    characters: [vale_smith, vale_mother, brenna]
+    pose: {vale_smith: hammering at the anvil inside the open forge, vale_mother: sitting on the bench by the door with a basket of mending on her lap, brenna: running across the yard waving a stick}
+    blocking: the smith works at the anvil in the open forge in the centre; his wife sits on the bench by the door on the left; in the muddy yard on the right a girl chases chickens
+    shot: wide shot of the smithy front and yard
+    action: a big young smith hammers glowing iron with his sleeves rolled up; his wife mends on the bench outside; a thin girl chases squawking chickens round the yard with a stick
+    lighting: golden autumn light and the orange glow of the forge
+    text:
+      - {type: narration, text: "He was younger than I remembered. They both were.", pos: top-left}
+      - {type: sfx, text: "BAWK", pos: bottom-right, angle: 6}
+  - id: p55
+    frame: inset
+    location: kiln_lane
+    characters: [brenna]
+    pose: {brenna: running, stick raised: null}
+    shot: close-up of the girl laughing
+    action: the thin gap-toothed girl laughs as she runs, plait flying
+    lighting: golden autumn light
+    text:
+      - {type: narration, text: "Brenna. My little sister. She would grow up to marry a miller and have four sons and name the eldest after me,", at: [0.095, -0.078], wrap: 0.758}
+      - {type: narration, text: "and she would write to me every winter of the war, and I would never once write back in time.", pos: below}
+  - id: p56
+    frame: full
+    location: kiln_lane
+    characters: [wren]
+    shot: extreme close-up of the girl's face
+    action: the little noble girl's face, pale and stricken, her grey-green eyes too old
+    lighting: golden autumn light
+    text:
+      - {type: narration, text: "Except she was nine. And I wasn't eleven.", pos: top-left}
+      - {type: narration, text: "I wasn't anything.", pos: bottom-right}
+  - id: p57
+    frame: full
+    location: kiln_lane
+    characters: [vale_mother, wren]
+    pose: {vale_mother: sitting on the bench, mending put aside: null, leaning forward with a warm smile: null}
+    blocking: the smith's wife on the bench on the left, leaning toward the girl; the girl stands on the right in the lane
+    shot: medium two-shot from the side
+    action: the smith's wife has put down her mending and smiles kindly at the little noble girl in the blue coat standing alone in the lane
+    lighting: golden autumn light
+    text:
+      - {type: speech, speaker: vale_mother, text: "Lost, love?", pos: top-left, to: [0.273, 0.24]}
+      - {type: speech, speaker: wren, text: "Is that your daughter?", pos: top-right, to: [0.797, 0.298]}
+  - id: p58
+    frame: full
+    location: kiln_lane
+    characters: [vale_mother]
+    pose: {vale_mother: sitting on the bench, laughing: null}
+    shot: medium close-up of the smith's wife
+    action: the smith's wife laughs, glancing fondly toward the yard
+    lighting: golden autumn light
+    text:
+      - {type: speech, speaker: vale_mother, text: "That's my Bren. My only one.", to: [0.5, 0.4], at: [0.214, 0.013]}
+      - {type: speech, speaker: vale_mother, text: "We'd hoped for a boy to take the forge, but the Dawn didn't send one.", pos: bottom-right, to: [0.342, 0.158]}
+  - id: p59
+    frame: inset
+    overlap: 0.15
+    location: kiln_lane
+    characters: [wren]
+    shot: close-up of the girl's face
+    action: the little girl has gone white as milk, eyes wide and blank
+    lighting: golden autumn light, gone pale
+    text:
+      - {type: speech, speaker: offpanel, text: "Where's your nurse, sweetheart? You've gone white as milk.", pos: below}
+  - id: p60
+    frame: full
+    location: ember_cross_fair
+    characters: [nurse, wren]
+    pose: {nurse: kneeling and gripping the little girl by both shoulders, wren: standing limp in her grip}
+    shot: medium shot
+    action: the frantic nurse kneels and shakes the little girl by the shoulders, red-faced and tearful; the girl stares through her
+    lighting: late golden afternoon light
+    text:
+      - {type: narration, text: "I don't remember walking back up the lane. I remember the nurse shaking me by the shoulders,", pos: top-left}
+  - id: p61
+    frame: wide
+    location: ember_cross_fair
+    characters: [maribel, wren, lord_edric]
+    pose: {maribel: holding her little sister's hand tight, wren: walking beside her sister}
+    blocking: the two little girls in blue coats walk hand in hand on the left; the tall lord looms on the right, shouting down at them
+    shot: medium-wide shot
+    action: the older girl grips her little sister's hand and walks her along, glaring up at their father as he shouts; the older sister is clearly the bigger child, about 8, a head taller than her 5-year-old little sister
+    lighting: low evening light
+    text:
+      - {type: shout, speaker: lord_edric, text: "Do you have ANY idea how that looked?", to: [0.724, 0.29], at: [0.768, 0.706]}
+      - {type: narration, text: "and Maribel holding my hand all the way back to the inn, and not letting go even when Father shouted.", pos: below}
+  - id: p62
+    frame: full
+    scene_break: true
+    location: inn_room
+    characters: [wren, maribel]
+    pose: {wren: lying on her back in the wide bed, eyes open, maribel: asleep on her side beside her sister}
+    shot: high-angle shot down at the bed
+    action: in the moonlit inn room the little girl lies awake staring at the ceiling beams while her sister sleeps beside her; the older sister is clearly the bigger child, about 8, a head taller than her 5-year-old little sister
+    lighting: cold moonlight from the small window
+    text:
+      - {type: narration, text: "That night I lay awake and made myself say it, the way you make yourself look at a wound.", pos: top-left}
+      - {type: thought, speaker: wren, text: "There is no Cassian Vale. There never was. Nobody is waiting for him. Nobody will ever know.", pos: bottom-right, to: [0.45, 0.45]}
+  - id: p63
+    frame: tall
+    location: void
+    style_ref: false
+    characters: []
+    extras: six faint, ghostly grey silhouettes standing in a row in drifting ash, soldiers in battered armour, one bald monk, an old man, and a small girl with a spear
+    shot: wide shot
+    action: six faint ghostly figures stand in a row in the dark, half dissolved into drifting grey ash, their faces lost in shadow
+    lighting: dim grey light, drifting ash
+    text:
+      - {type: narration, text: "Then, because I couldn't help it, I said the other names.", pos: top-left}
+      - {type: thought, speaker: wren, text: "Brannoc Gage. Dagny. Pell. Old Tam. Brother Odo. Rook.", pos: mid}
+      - {type: narration, text: "They were all still out there. Some of them weren't born yet.", pos: bottom-left}
+      - {type: narration, text: "All of them were going to die in the same war, in the same places, unless somebody stopped it.", pos: below}
+  - id: p64
+    frame: inset
+    location: inn_room
+    characters: [wren]
+    pose: {wren: lying on her back in the bed}
+    shot: extreme close-up of the girl's eyes in the dark
+    action: the little girl's eyes are wide open and dry now, hard and steady
+    lighting: a thin bar of moonlight across her eyes
+    text:
+      - {type: narration, text: "And nobody knew that but me.", pos: below}
+
+  # ---- The Kindling Rite ----
+  - id: p65
+    frame: wide
+    scene_break: true
+    location: ashgrove_chapel
+    props: [resonance_stone]
+    characters: [acolyte, wren, lord_edric, lady_isolde]
+    extras: a few richly dressed visiting noble families seated in the pews
+    blocking: the young acolyte stands at the front before the altar holding the stone on its cushion; the small girl walks up the aisle toward him; her parents sit in the front pew on the right; visiting families in the pews behind
+    shot: wide shot down the aisle toward the altar
+    action: the Kindling Rite in the grey chapel; a small girl in a slate-blue dress and pinafore walks up the aisle toward a young shaved-headed acolyte in white, watched from the pews
+    lighting: pale grey daylight and the gold glow of the sun-wheel window
+    text:
+      - {type: narration, text: "Every child in the kingdom is tested in the year they turn six.", at: [0.322, 0.021]}
+      - {type: narration, text: "The Kindling Rite was held in the chapel at Ashgrove, because we were a noble house,", at: [0.481, 0.836], wrap: 0.86}
+      - {type: narration, text: "even a poor one, and the Church came to us.", pos: below-right}
+  - id: p66
+    frame: inset
+    overlap: 0.15
+    location: ashgrove_chapel
+    props: [resonance_stone]
+    characters: []
+    extras: a small child's two hands
+    shot: close-up of a small child's two hands holding the stone, as a faded memory
+    action: a small child's hands hold the crystal egg, which glows a clear, steady gold from within; the image soft and faded like a memory
+    lighting: warm clear gold glow, faded memory tones
+    text:
+      - {type: narration, text: "Three years earlier Maribel had made the stone glow a clear, steady gold. \"Third Grade.\"", pos: top-left}
+      - {type: narration, text: "Father had smiled. It was the last time I'd seen him smile like that.", pos: below}
+  - id: p67
+    frame: full
+    location: ashgrove_chapel
+    props: [resonance_stone]
+    characters: [acolyte, wren]
+    blocking: the acolyte on the left bends forward holding out the stone on its velvet cushion; the small girl on the right looks up at it
+    shot: medium two-shot from the side
+    action: the young bald acolyte bends and holds the crystal egg out on its crimson velvet cushion to the small girl, with a kind, practised smile
+    lighting: soft gold window light
+    text:
+      - {type: speech, speaker: acolyte, text: "Hold it in both hands, my lady. Breathe. Don't be afraid. It only listens.", to: [0.542, 0.183], at: [0.771, 0.117], wrap: 0.306}
+  - id: p68
+    frame: inset
+    location: ashgrove_chapel
+    props: [resonance_stone]
+    characters: []
+    extras: a big, rough-knuckled teenage boy's two hands, a smith's hands
+    shot: close-up of a boy's big rough hands around the stone, as a faded memory
+    action: a big rough boy's hands hold the crystal egg, which glows a weak, ordinary amber; the image faded like a memory
+    lighting: weak amber glow, faded memory tones
+    text:
+      - {type: narration, text: "Cassian had made it glow a weak, ordinary amber. Fifth Grade. A smith's son, the examiner had said, would make a decent sergeant.", pos: below}
+  - id: p69
+    frame: full
+    location: ashgrove_chapel
+    props: [resonance_stone]
+    characters: [wren]
+    shot: close-up of a little girl's two small hands closing round the stone on its cushion
+    action: two small pale hands close around the cold grey crystal egg on its crimson cushion
+    lighting: cool grey light on the crystal
+    text:
+      - {type: narration, text: "I put my hands on it. It was cold.", pos: top-left}
+      - {type: narration, text: "I breathed.", pos: bottom-right}
+  - id: p70
+    frame: bleed
+    location: void
+    style_ref: false
+    characters: []
+    shot: wide shot of an abstract inner world
+    action: a thin, pale grey tendril of light feels its way through the dark along a branching network of fine glowing silver channels, like a hand groping in a dark room, toward a deep red glow at the centre
+    lighting: darkness, faint silver channels, a red glow in the distance
+    text:
+      - {type: narration, text: "And I felt it look for me.", pos: top-left}
+      - {type: narration, text: "The stone reached into me the way a hand feels for a latch in a dark room, along the channels, toward the core.", pos: bottom-right}
+  - id: p71
+    frame: full
+    location: void
+    style_ref: false
+    characters: []
+    shot: close-up of the pale grey tendril of light reaching a dense red-black core
+    action: the pale grey tendril of light touches the dense, dark, ember-red core with its black splinter at the heart, and slides straight past it, curling away into the dark
+    lighting: deep red glow, a thin grey line of light
+    text:
+      - {type: narration, text: "It found the core. It found what was wrapped in the heart of it: the shard, slow and hot and patient.", pos: top-left}
+      - {type: narration, text: "And it slid straight past.", pos: bottom-right}
+  - id: p72
+    frame: inset
+    overlap: 0.15
+    location: void
+    style_ref: false
+    characters: []
+    shot: extreme close-up of the black splinter inside the red core
+    action: the black splinter at the heart of the red core beats once, slow and heavy, unseen
+    lighting: deep red pulse in total darkness
+    text:
+      - {type: sfx, text: "THUM.", pos: top-right, angle: 4}
+      - {type: narration, text: "It was made to hear a human heart, and what was beating in me was something else.", pos: below}
+  - id: p73
+    frame: full
+    location: ashgrove_chapel
+    props: [resonance_stone]
+    characters: [wren]
+    shot: close-up of the girl's small hands round the stone
+    action: inside the crystal egg in the girl's hands a single thin grey light flickers faintly, like a candle at the far end of a hall
+    lighting: one faint grey flicker in the crystal, cool grey light
+    text:
+      - {type: narration, text: "The stone flickered once. A thin grey light, like a candle at the far end of a hall.", pos: top-left}
+      - {type: narration, text: "Then nothing.", pos: bottom-right}
+  - id: p74
+    frame: full
+    location: ashgrove_chapel
+    characters: [acolyte]
+    shot: close-up of the acolyte's face
+    action: the young acolyte's smile stays fixed exactly in place, his eyes gone careful and sorry
+    lighting: soft gold window light
+    text:
+      - {type: narration, text: "The acolyte's smile stayed exactly where it was, which was how I knew it was bad.", pos: top-left}
+      - {type: speech, speaker: acolyte, text: "Ninth Grade. That's... perfectly common, my lady. Many fine ladies are Ninth Grade.", pos: bottom-right, to: [0.5, 0.55]}
+  - id: p75
+    frame: wide
+    location: ashgrove_chapel
+    characters: [lady_isolde]
+    extras: a richly dressed visiting noble family in the pew behind, a plump lady hiding a smirk behind her fan
+    pose: {lady_isolde: seated in the front pew, turning sharply to look back over her shoulder: null}
+    blocking: the lady in the front pew in the foreground on the right, turning; the smirking visitors in the pew behind on the left
+    shot: medium-wide shot along the pews
+    action: in the pew behind, a visiting noblewoman titters behind her fan; in front, the lady turns sharply in her seat to look at her, cold as ice
+    lighting: grey daylight
+    text:
+      - {type: sfx, text: "hehe", pos: top-left, angle: -4}
+      - {type: narration, text: "Behind me, very quietly, somebody laughed. One of the visiting families. I heard my mother's skirts move as she turned to look at them.", at: [0.488, 0.804], wrap: 0.87}
+  - id: p76
+    frame: full
+    location: ashgrove_chapel
+    characters: [lord_edric]
+    pose: {lord_edric: seated in the front pew}
+    shot: medium close-up of the lord's face, from the girl's eye level
+    action: the lord looks at his small daughter without anger, flat and tired, as at a sum that won't come out right
+    lighting: grey daylight
+    text:
+      - {type: narration, text: "I looked at my father. He wasn't angry. I could have stood angry.", pos: top-left}
+      - {type: narration, text: "He simply looked at me the way he had on the third day, over the edge of the cradle:", at: [0.305, 0.865]}
+      - {type: narration, text: "a sum that wouldn't come out right.", pos: bottom-right}
+  - id: p77
+    frame: wide
+    location: ashgrove_chapel
+    characters: [lord_edric, steward, wren]
+    facing: {lord_edric: back, wren: back}
+    blocking: the small girl stands in the foreground on the left at the front of the aisle, seen from behind; far down the aisle the lord walks out through the open double doors, where the steward waits
+    shot: wide shot down the aisle toward the doors, from behind the girl
+    action: the tall lord walks away down the aisle and out through the chapel doors to the waiting steward; the little girl stands alone at the front and watches him go
+    lighting: bright daylight beyond the open doors, the chapel dim
+    text:
+      - {type: narration, text: "Then he nodded to the acolyte, and thanked him, and walked out of the chapel to talk to the steward.", at: [0.369, 0.825], wrap: 0.876}
+
+  # ---- Good ----
+  - id: p78
+    frame: wide
+    scene_break: true
+    location: nursery
+    props: [small_bed]
+    characters: [maribel, wren]
+    pose: {maribel: climbing under the quilt into the bed, wren: lying on her back in the small bed}
+    shot: medium-wide shot of the bed in the dark nursery
+    action: the older sister in her nightdress climbs into her little sister's bed in the dark; the older sister is clearly the bigger child, about 8, a head taller than her 5-year-old little sister
+    lighting: dim blue moonlight from the window
+    text:
+      - {type: narration, text: "That night Maribel climbed into my bed with her cold feet.", at: [0.315, 0.067]}
+  - id: p79
+    frame: full
+    location: nursery
+    props: [small_bed]
+    characters: [maribel, wren]
+    pose: {maribel: lying on her side facing her sister, propped on one elbow: null, wren: lying on her back}
+    shot: close-up of the two girls' faces on the pillow
+    action: the older girl glares fiercely at the dark ceiling, jaw set, furious on her sister's behalf; the older sister is clearly the bigger child, about 8, a head taller than her 5-year-old little sister
+    lighting: dim blue moonlight
+    text:
+      - {type: speech, speaker: maribel, text: "I don't care what the stupid stone says. I don't.", to: [0.389, 0.37], at: [0.728, 0.092]}
+      - {type: speech, speaker: maribel, text: "You're the cleverest person in this whole house. You ARE.", pos: bottom-left, to: [0.332, 0.493]}
+  - id: p80
+    frame: half
+    location: nursery
+    props: [small_bed]
+    characters: [wren]
+    pose: {wren: lying on her back on the pillow}
+    shot: close-up of the little girl's face
+    action: the little girl looks sideways at her sister, deadpan
+    lighting: dim blue moonlight
+    text:
+      - {type: speech, speaker: wren, text: "I know.", to: [0.5, 0.6], at: [0.759, 0.085]}
+  - id: p81
+    frame: half
+    location: nursery
+    props: [small_bed]
+    characters: [maribel, wren]
+    pose: {maribel: hugging her sister tight, wren: squashed in the hug}
+    shot: close-up of the two girls
+    action: the older sister bursts out laughing in surprise and hugs her little sister so hard it squashes her; the older sister is clearly the bigger child, about 8, a head taller than her 5-year-old little sister
+    lighting: dim blue moonlight
+    text:
+      - {type: sfx, text: "squeeze", pos: top, angle: -6}
+  - id: p82
+    frame: full
+    location: nursery
+    props: [small_bed]
+    characters: [maribel, wren]
+    pose: {maribel: asleep with her head on her sister's shoulder, wren: lying on her back, awake}
+    shot: high-angle shot down at the bed
+    action: the older sister sleeps with her head on the little girl's shoulder; the little girl lies awake, and under her nightdress, behind her breastbone, a faint ember-red glow beats slowly; the older sister is clearly the bigger child, about 8, a head taller than her 5-year-old little sister
+    lighting: dim blue moonlight, the faint red pulse
+    text:
+      - {type: narration, text: "I lay there with my sister asleep on my shoulder and the shard beating slowly under my breastbone, and I thought about the stone.", pos: top-left}
+  # Image made locally: memory_panel.py from 02-p33.png (whole panel). Instinct's attempt (r-0317/r-0365) cancelled.
+  - id: p83
+    frame: full
+    location: sun_altar
+    characters: [luminant_crane]
+    positions: {luminant_crane: [50, 40]}
+    camera: {at: square_south, look_at: [50, 40], lens: tele, height: low}
+    shot: low-angle shot up the steps at the preacher, as a faded memory
+    action: the High Luminant in white and gold preaches from the top of the white steps, arms spread wide over the crowd; the image faded and washed out like a memory
+    lighting: faded, desaturated memory tones with a soft white vignette
+    text:
+      - {type: narration, text: "The Church tested every child in the kingdom. The Church decided who was worth training and who was worth watching.", pos: top-left}
+      - {type: narration, text: "The Church had stood on the Sun Altar and told ten thousand people that Cassian Vale was a monster.", pos: bottom-right}
+  - id: p84
+    frame: inset
+    overlap: 0.15
+    location: nursery
+    props: [small_bed]
+    characters: [wren]
+    pose: {wren: lying on her back on the pillow}
+    shot: extreme close-up of the little girl's eyes open in the dark
+    action: the little girl's grey-green eyes, wide awake in the dark, very calm
+    lighting: a thin line of moonlight
+    text:
+      - {type: narration, text: "And the Church's stone had looked straight into me, and seen nothing.", pos: below}
+  - id: p85
+    frame: full
+    location: nursery
+    props: [small_bed]
+    characters: [wren]
+    pose: {wren: lying on her back on the pillow}
+    shot: close-up of the little girl's face in the dark
+    action: the little girl stares at the ceiling, thinking, the corner of her mouth beginning to lift
+    lighting: dim blue moonlight
+    text:
+      - {type: narration, text: "Ninth Grade. Nobody watches a Ninth Grade girl. Nobody guards against her. Nobody wonders where she goes at night.", pos: top-left}
+      - {type: narration, text: "For the first time in two lives, I smiled in the dark.", pos: bottom-right}
+  - id: p86
+    frame: bleed
+    gap: pause
+    location: nursery
+    props: [small_bed]
+    characters: [wren]
+    pose: {wren: lying on her back on the pillow}
+    shot: extreme close-up of the lower half of the little girl's face
+    action: the little girl smiles in the dark, a small, sharp, knowing smile, a faint red glint deep in her eyes
+    lighting: deep shadow, a thin line of moonlight, a faint red glint
+    text:
+      - {type: thought, speaker: wren, text: "Good.", pos: mid-right, to: [0.758, 0.446]}

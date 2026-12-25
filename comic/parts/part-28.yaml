@@ -1,0 +1,956 @@
+# Part 28: Leave (prose/chapters/ch-28.md). A fortnight after Scarrow, then midwinter leave at Ashgrove.
+# Maribel's letter (Halden's letter read at dinner twice, the sum come out right; the mortgage, Grandmother's
+# silver; "Come home at midwinter"); Wren's reply ("I'm coming home"), the one true thing. The snow road with Hob:
+# "It's like sitting next to a stove." Ashgrove: Isolde holds her face ("You're home"); Maribel on the stairs ("You're
+# burning." "Hob had a hot brick"); Edric with the spectacles behind his back ("It will all come right ... when
+# you're married"); she hears him add wrong. Mags and Rusk's cup. Supper: Isolde talks and laughs; Tarrow's civil
+# letter. The sleepless nights; the shaking hands; the spark; "It's not the blankets." The yard: "You're lying."
+# The fourth night: "One true thing"; the captain's voice ("Stay in the morning room"); the yard in the snow,
+# barefoot; "what came out was mine." The apology she doesn't know how to make; "I chose you, every single time";
+# "you're going to have to ask"; the feet on her shins; "Don't you dare burn me"; she sleeps; Maribel stayed.
+# Looks: Wren in the novice habit and coif at the hospice, with a grey cloak on the road and in the yard by day; a
+# new nightdress (age 16) from p48; nightdress and cloak barefoot in the snow at p76. Maribel (20) in a winter
+# house gown, hair pinned up, from p25; cream nightdress; a cloak in the yard. Isolde in grey wool and a shawl.
+# Mags in mourning black. Hob in a winter driving coat. Edric unchanged (spectacles as a prop).
+# p04-p07 illustrate Maribel's letter (Ashgrove in the autumn, before Wren comes home).
+# New: snow_road (sheet); props edric_spectacles, grandmother_silver. Ledger: manor_front, practice_yard and
+# great_hall under winter (snow; the hall's new small-paned windows).
+# DRAFT 2026-12-10 for Bennet's review.
+part: 28
+part_title: Leave
+cover: p91
+panels:
+  # ── The letter ──────────────────────────────────────────────────────────────
+  - id: p01
+    frame: wide
+    scene_break: true
+    location: crossroads_hospice
+    characters: [wren, rusk_horse]
+    pose: {wren: riding into the yard on the grey in the novice's habit and coif, rusk_horse: walking}
+    camera: {at: [22, 2], look_at: [22, 18], lens: wide, height: eye}
+    positions: {wren: [22, 8]}
+    shot: wide shot through the gate gap
+    action: the novice rides the old grey horse in through the gap in the wall of the hospice yard, the barn ahead
+    lighting: grey autumn midday
+    text:
+      - {type: narration, text: "A fortnight after Scarrow.", at: [0.291, 0.953]}
+  - id: p02
+    frame: full
+    location: hild_tent
+    characters: [wren]
+    pose: {wren: 'standing at the camp table, breaking the seal of a letter'}
+    shot: medium shot
+    action: in the abbess's tent the novice breaks the seal of a letter in a neat slanting hand
+    props: [maribel_letter]
+    lighting: daylight through canvas
+  - id: p03
+    frame: inset
+    location: hild_tent
+    characters: [wren]
+    pose: {wren: 'only her hands in frame, holding the letter open'}
+    shot: close-up of a letter
+    action: two sheets of good cream paper close-written in a neat slanting hand
+    props: [maribel_letter]
+    lighting: daylight through canvas
+    text:
+      - {type: narration, text: "Sir Halden has written to Father. A long letter, very handsome."}
+  - id: p04
+    frame: full
+    location: great_hall
+    characters: [lord_edric, lady_isolde]
+    pose: {lord_edric: 'sitting at the head of the table reading a letter with his finger under the line', lady_isolde: 'sitting at the foot, watching him'}
+    shot: medium shot down the dinner table
+    action: at dinner the lord reads a long letter a second time to himself, his finger under the lines; the lady watches him over the candles
+    props: [halden_letter]
+    lighting: candlelight
+    text:
+      - {type: narration, text: "Father read it at dinner twice."}
+  - id: p05
+    frame: inset
+    location: great_hall
+    characters: [lord_edric]
+    pose: {lord_edric: 'looking up from the letter down the table, a small satisfied look'}
+    shot: close-up
+    action: the lord looks up down the table with the look of a man whose sum has come out right
+    lighting: candlelight
+    text:
+      - {type: narration, text: "The way he used to look at the account books.", at: [0.808, 0.953]}
+  - id: p06
+    frame: full
+    location: edric_study
+    characters: [lord_edric, steward]
+    pose: {lord_edric: 'standing at the desk, not looking at it', steward: 'wrapping silver candlesticks in sacking'}
+    shot: medium shot
+    action: in the study the old steward wraps a pair of tall silver candlesticks in sacking on the desk; the lord stands with his back half turned
+    props: [grandmother_silver]
+    lighting: grey daylight, one candle
+    text:
+      - {type: narration, text: "Father has sold Grandmother's silver. I write the letters. I know."}
+  - id: p07
+    frame: inset
+    location: morning_room
+    characters: [maribel]
+    pose: {maribel: 'sitting at the round table writing a letter, frowning'}
+    shot: close-up
+    action: the elder sister writes at the morning room table, frowning
+    props: [goose_pen]
+    lighting: grey daylight from the tall window
+    text:
+      - {type: narration, text: "He says it will all come right when you're married. I don't.", at: [0.11, 0.079]}
+  - id: p08
+    frame: inset
+    location: hild_tent
+    characters: [wren]
+    pose: {wren: 'reading, the letter lowered a little'}
+    shot: close-up of the novice's face over the letter
+    action: the novice's face over the letter, very still
+    props: [maribel_letter]
+    lighting: daylight through canvas
+    text:
+      - {type: narration, text: "Come home at midwinter. You said you would. M."}
+  - id: p09
+    frame: full
+    location: novice_tent
+    characters: [wren]
+    pose: {wren: 'sitting on her cot writing on a board on her knees by the lamp, the coif off'}
+    shot: medium shot
+    action: at night the novice sits on her cot writing a letter on a board on her knees by the tin lamp
+    props: [letter_sheet, goose_pen, hospice_lamp, hospice_cot]
+    lighting: night, one tin lamp
+    text:
+      - {type: narration, text: "There was only Sir Halden, standing on it."}
+  - id: p10
+    frame: inset
+    location: novice_tent
+    characters: [wren]
+    pose: {wren: 'only her hand in frame, writing a last line at the bottom of the sheet'}
+    shot: extreme close-up of a pen at the bottom of a page
+    action: the pen writes one short line at the bottom of the page
+    props: [letter_sheet, goose_pen]
+    lighting: lamplight
+    text:
+      - {type: narration, text: "I'm coming home."}
+  - id: p11
+    frame: inset
+    location: novice_tent
+    characters: [wren]
+    pose: {wren: 'looking down at the letter on her knees'}
+    shot: close-up
+    action: the novice looks at the line for a long while
+    props: [letter_sheet]
+    lighting: lamplight
+    text:
+      - {type: narration, text: "The one true thing in the letter."}
+  - id: p12
+    frame: full
+    location: outpost_camp
+    characters: []
+    style_ref: panels/24-p01.png
+    camera: {at: [24, 22], look_at: [20, 20], lens: normal, height: eye}
+    shot: medium shot of the cook fire
+    action: at the sellsword camp the big black iron pot hangs waiting on its tripod over the fire
+    props: [tam_pot]
+    lighting: late afternoon
+  # ── The snow road ───────────────────────────────────────────────────────────
+  - id: p13
+    frame: bleed
+    scene_break: true
+    location: snow_road
+    characters: [groom, wren, cart_horse]
+    pose: {groom: 'driving a small cart, the reins in his one good hand', wren: 'sitting beside him on the seat in a cloak over her habit', cart_horse: 'walking in the snow'}
+    shot: high wide shot of a small cart on a white road
+    action: a small cart goes west at a walk along a white road through white burned country, the black hedges and scorched trees standing up out of the snow like letters on a page
+    props: [farm_cart, wren_box]
+    lighting: flat white midwinter light, a white sky
+    text:
+      - {type: narration, text: "Midwinter."}
+  - id: p14
+    frame: full
+    location: snow_road
+    characters: [groom, wren]
+    pose: {groom: 'driving, the reins in his left hand, looking at the road', wren: 'sitting beside him, her hands in her lap'}
+    shot: medium two-shot on the cart seat
+    action: the groom drives with the reins in his one hand and looks at the road; the novice sits beside him in her cloak, her box behind
+    props: [farm_cart, wren_box]
+    lighting: flat white light
+  - id: p15
+    frame: full
+    location: snow_road
+    characters: [groom, wren]
+    pose: {groom: 'sitting on the cart seat driving, eyes on the road, speaking without turning his head', wren: 'sitting beside him on the cart seat, turning to look at him'}
+    shot: medium two-shot on the cart seat, from the front
+    action: halfway home, both of them sitting side by side up on the seat of the moving cart, the groom speaks without looking round; the novice turns to him
+    props: [farm_cart]
+    lighting: flat white light
+    text:
+      - {type: speech, speaker: groom, text: "You've changed, my lady.", at: [0.233, 0.421], to: [0.27, 0.159]}
+  - id: p16
+    frame: full
+    location: snow_road
+    characters: [groom]
+    pose: {groom: 'clicking his tongue at the horse, eyes on the road'}
+    shot: medium close-up
+    action: the groom clicks his tongue at the cart horse, his burn-scarred face to the road
+    lighting: flat white light
+    text:
+      - {type: speech, speaker: groom, text: "Not to look at. To sit beside.", to: [0.55, 0.216], at: [0.258, 0.373]}
+      - {type: speech, speaker: groom, text: "It's like sitting next to a stove.", at: [0.749, 0.433], to: [0.575, 0.215]}
+  # ── Home ────────────────────────────────────────────────────────────────────
+  - id: p17
+    frame: wide
+    scene_break: true
+    location: manor_front
+    characters: [groom, wren, cart_horse]
+    pose: {groom: 'driving the cart into the forecourt', wren: 'on the seat', cart_horse: 'walking'}
+    shot: wide shot of the manor in snow
+    action: the grey manor comes up out of the snow with smoke going up from every chimney; the cart comes into the forecourt
+    props: [farm_cart]
+    lighting: midwinter afternoon, white sky
+  - id: p18
+    frame: full
+    location: manor_front
+    characters: [lady_isolde]
+    pose: {lady_isolde: 'standing in the open doorway at the top of the steps, hands folded, a shawl round her shoulders'}
+    shot: medium shot from the forecourt
+    action: the lady stands in the open door at the top of the steps in grey wool and a shawl, her hands folded; she has been watching from the window
+    lighting: midwinter afternoon
+  - id: p19
+    frame: full
+    location: manor_front
+    characters: [lady_isolde, wren]
+    pose: {lady_isolde: 'standing at the foot of the snowy steps, holding Wren''s face in both hands', wren: 'just down off the cart, looking up at her'}
+    shot: medium two-shot
+    action: the lady holds her daughter's face in both hands and only looks at her; her face is entirely open
+    lighting: midwinter afternoon
+    text:
+      - {type: speech, speaker: lady_isolde, text: "You're home."}
+      - {type: speech, speaker: wren, text: "I'm home, Mother.", to: [0.653, 0.237], wrap: 0.263, at: [0.726, 0.148]}
+  - id: p20
+    frame: full
+    location: manor_front
+    characters: [lady_isolde]
+    pose: {lady_isolde: 'stepping back, hands coming together in front of her, her face still soft'}
+    shot: medium shot
+    action: the lady steps back and folds her hands again, but not all the armour goes back on
+    lighting: midwinter afternoon
+    text:
+      - {type: speech, speaker: lady_isolde, text: "Come in out of the cold. You're shivering.", wrap: 0.322, to: [0.46, 0.274], at: [0.294, 0.421]}
+  - id: p21
+    frame: inset
+    location: manor_front
+    characters: [wren]
+    pose: {wren: 'only her hands in frame, trembling at her sides'}
+    shot: close-up of two hands
+    action: the novice's hands shake at her sides; her breath doesn't smoke and the snow melts where she stands
+    lighting: midwinter afternoon
+    text:
+      - {type: narration, text: "I wasn't. My hands were."}
+  - id: p22
+    frame: full
+    location: manor_stairs
+    characters: [maribel]
+    pose: {maribel: 'stopped halfway down the stairs with one hand on the rail, looking down'}
+    shot: low shot up the stairs
+    action: the elder sister has stopped halfway down the stairs with one hand on the rail, looking at her sister in the habit
+    lighting: grey winter daylight
+  - id: p23
+    frame: full
+    location: great_hall
+    characters: [maribel, wren]
+    pose: {maribel: 'holding her sister tight, arms round her', wren: 'holding on too, her chin on her sister''s shoulder'}
+    shot: medium two-shot
+    action: the sisters hold on to each other; over their shoulders the hall's tall windows, boarded after the Ashfall, have new glass in small square panes, the frames patched
+    lighting: grey winter daylight through small panes
+  - id: p24
+    frame: full
+    location: great_hall
+    characters: [maribel, wren]
+    pose: {maribel: 'drawing back, frowning closely at her sister', wren: standing}
+    shot: medium two-shot
+    action: the elder sister lets go and looks close, frowning, as at a letter that doesn't add up
+    lighting: grey winter daylight
+    text:
+      - {type: speech, speaker: maribel, text: "You came.", to: [0.633, 0.234], at: [0.48, 0.058]}
+      - {type: speech, speaker: wren, text: "I said I would.", to: [0.36, 0.323], at: [0.355, 0.425], wrap: 0.201}
+      - {type: speech, speaker: maribel, text: "You say all sorts of things.", to: [0.66, 0.216], wrap: 0.254}
+  - id: p25
+    frame: full
+    location: great_hall
+    characters: [maribel, wren]
+    pose: {maribel: 'the backs of her fingers resting lightly against her sister''s cheek, her palm turned away from the face', wren: standing still under it}
+    shot: close two-shot
+    action: the elder sister rests the backs of her loosely curled fingers against her sister's cheek, feeling for a fever, the way their mother used to
+    lighting: grey winter daylight
+    text:
+      - {type: speech, speaker: maribel, text: "You're hot. Are you ill?", at: [0.204, 0.49], to: [0.23, 0.159]}
+      - {type: speech, speaker: wren, text: "No.", to: [0.586, 0.445], at: [0.429, 0.568]}
+      - {type: speech, speaker: maribel, text: "You're burning.", to: [0.352, 0.32], at: [0.66, 0.677]}
+  - id: p26
+    frame: full
+    location: great_hall
+    characters: [wren, groom]
+    pose: {wren: answering lightly, groom: 'standing behind her carrying her box on his good shoulder, saying nothing'}
+    shot: medium shot
+    action: the novice answers lightly; behind her the groom carries her box in and says nothing
+    props: [wren_box]
+    lighting: grey winter daylight
+    text:
+      - {type: speech, speaker: wren, text: "It's the cart. Hob had a hot brick.", to: [0.631, 0.345], at: [0.499, 0.448]}
+  - id: p27
+    frame: full
+    location: great_hall
+    characters: [lord_edric]
+    pose: {lord_edric: 'coming out of the study door, one hand held behind his back'}
+    shot: medium shot
+    action: the lord comes out of his study with one hand behind his back
+    lighting: grey winter daylight
+    text:
+      - {type: speech, speaker: lord_edric, text: "Wren.", to: [0.401, 0.152], at: [0.308, 0.125]}
+      - {type: speech, speaker: offpanel, text: "Father.", at: [0.21, 0.277]}
+  - id: p28
+    frame: inset
+    location: great_hall
+    characters: [lord_edric]
+    pose: {lord_edric: 'only his hand behind his back in frame, holding small spectacles'}
+    shot: close-up behind his back
+    action: behind his back his hand holds a pair of small round wire spectacles out of sight
+    props: [edric_spectacles]
+    lighting: grey winter daylight
+  - id: p29
+    frame: full
+    location: great_hall
+    characters: [lord_edric]
+    pose: {lord_edric: 'standing very straight, speaking carefully'}
+    shot: medium close-up
+    action: the lord speaks carefully, as a man carries something full to the brim
+    lighting: grey winter daylight
+    text:
+      - {type: speech, speaker: lord_edric, text: "Sir Halden has written. Again. The champion of the realm.", at: [0.218, 0.444], to: [0.507, 0.28]}
+      - {type: speech, speaker: lord_edric, text: "He asks very particularly after his devout bride. You'll write to him while you're here. From this house.", to: [0.56, 0.266]}
+  - id: p30
+    frame: full
+    location: great_hall
+    characters: [lord_edric, wren]
+    pose: {lord_edric: 'nodding, turning back to his study door', wren: standing in her habit}
+    shot: medium two-shot
+    action: the lord nods and turns back to his study
+    lighting: grey winter daylight
+    text:
+      - {type: speech, speaker: wren, text: "Yes, Father."}
+      - {type: speech, speaker: lord_edric, text: "Good. It will all come right, you know, when you're married. All of it.", to: [0.818, 0.171], at: [0.675, 0.455]}
+  - id: p31
+    frame: inset
+    location: edric_study
+    characters: [lord_edric]
+    pose: {lord_edric: 'sitting at the desk, spectacles on, adding a column in an account book with his finger'}
+    shot: close-up through a half-open door
+    action: through the study door the lord sits with his spectacles on adding a long column in an account book, his lips moving, going back to the third line again
+    props: [edric_spectacles, accounts_book]
+    lighting: one candle
+    text:
+      - {type: narration, text: "I could hear everything."}
+  # ── The kitchen ─────────────────────────────────────────────────────────────
+  - id: p32
+    style_ref: panels/22-p07.png
+    frame: full
+    location: manor_kitchen
+    characters: [old_mags]
+    pose: {old_mags: 'at the long table, a sheet dropping from her hands as she looks up at the door'}
+    shot: medium shot
+    action: old Mags in her black looks up from folding linen at the long table and drops the sheet
+    lighting: firelight from the hearth, grey window
+  - id: p33
+    frame: full
+    location: manor_kitchen
+    characters: [old_mags, wren]
+    pose: {old_mags: 'kissing the novice hard on the cheek, her hands on her shoulders', wren: 'bending to be kissed'}
+    shot: medium two-shot
+    action: Mags kisses her on both cheeks, hard, and stands back and blows her nose
+    lighting: firelight
+  - id: p34
+    frame: inset
+    location: manor_kitchen
+    characters: []
+    style_ref: panels/22-p07.png
+    shot: close shot of the end of a kitchen table
+    action: at the end of the long scrubbed table, by the fire, a full cup of small beer stands in front of an empty place
+    props: [rusk_cup]
+    lighting: firelight
+  - id: p35
+    frame: full
+    location: manor_kitchen
+    characters: [old_mags, wren]
+    pose: {old_mags: 'sniffing, looking at the cup', wren: looking at the cup}
+    shot: medium two-shot
+    action: Mags sees her looking at the cup and sniffs
+    props: [rusk_cup]
+    lighting: firelight
+    text:
+      - {type: speech, speaker: old_mags, text: "Dawnday. I know it's not. He'd have wanted it at midwinter.", at: [0.693, 0.543], to: [0.631, 0.402]}
+      - {type: speech, speaker: wren, text: "Yes. He would.", to: [0.332, 0.296], at: [0.244, 0.612], wrap: 0.22}
+  - id: p36
+    frame: full
+    location: manor_kitchen
+    characters: [bess, wren]
+    pose: {bess: 'in the doorway, twisting her apron, anxious', wren: turning to her}
+    shot: medium two-shot
+    action: Bess from the laundry comes in twisting her apron
+    lighting: firelight
+    text:
+      - {type: speech, speaker: bess, text: "Did you see Ned Coster at the hospice, my lady?", to: [0.632, 0.177], at: [0.609, 0.382]}
+      - {type: speech, speaker: wren, text: "He was well at the ford.", to: [0.276, 0.378]}
+  # ── Supper ──────────────────────────────────────────────────────────────────
+  - id: p37
+    frame: wide
+    scene_break: true
+    location: great_hall
+    characters: [lord_edric, lady_isolde, maribel, wren]
+    pose: {lord_edric: 'at the head of the table', lady_isolde: 'at the foot, leaning forward, talking', maribel: 'on one side', wren: 'opposite her in the habit and coif'}
+    shot: wide shot of the dinner table
+    action: the family at supper in the long hall by candlelight; the lady is talking, which she never does at supper
+    lighting: candlelight, dark small-paned windows
+  - id: p38
+    frame: full
+    location: great_hall
+    characters: [lady_isolde]
+    pose: {lady_isolde: 'laughing out loud at the table, a hand to her chest'}
+    shot: medium close-up
+    action: the lady laughs out loud at the table, telling of the farm boy who couldn't tell a B from a D
+    lighting: candlelight
+  - id: p39
+    frame: inset
+    location: great_hall
+    characters: [lord_edric]
+    pose: {lord_edric: 'looking up from his plate, startled'}
+    shot: close-up
+    action: the lord looks up from his plate as if somebody had dropped a dish
+    lighting: candlelight
+  - id: p40
+    frame: full
+    location: great_hall
+    characters: [lady_isolde]
+    pose: {lady_isolde: 'smiling at her younger daughter, quite simply'}
+    shot: medium close-up
+    action: the lady smiles down the table at her younger daughter
+    lighting: candlelight
+    text:
+      - {type: speech, speaker: lady_isolde, text: "I'm glad you're home.", wrap: 0.32, to: [0.489, 0.312], at: [0.279, 0.446]}
+  - id: p41
+    frame: inset
+    location: great_hall
+    characters: [wren, maribel]
+    pose: {wren: 'putting her shaking hands down in her lap under the table', maribel: 'watching from across the table'}
+    shot: close-up at table height
+    action: the novice's hands shake on the tablecloth; she puts them in her lap; across the table her sister sees
+    lighting: candlelight
+  - id: p42
+    frame: full
+    location: great_hall
+    characters: [lord_edric]
+    pose: {lord_edric: 'speaking to his plate, turning his fork over'}
+    shot: medium close-up
+    action: the lord clears his throat and speaks to his plate
+    lighting: candlelight
+    text:
+      - {type: speech, speaker: lord_edric, text: "A steward of the Marquess of Tarrow's has written. A very civil letter.", at: [0.683, 0.521], to: [0.467, 0.287]}
+      - {type: speech, speaker: lord_edric, text: "He would be glad to relieve us of the depot. I have written that I am used to the weight."}
+  - id: p43
+    frame: full
+    location: great_hall
+    characters: [lady_isolde, lord_edric]
+    pose: {lady_isolde: looking down the table at her husband, lord_edric: going back to his plate}
+    shot: medium two-shot down the table
+    action: the lady looks at her husband down the length of the table; he goes back to his plate
+    lighting: candlelight
+    text:
+      - {type: speech, speaker: lady_isolde, text: "Edric.", to: [0.211, 0.28]}
+      - {type: speech, speaker: lord_edric, text: "It was a very civil letter.", to: [0.788, 0.348], at: [0.672, 0.597]}
+  # ── Sleepless ───────────────────────────────────────────────────────────────
+  - id: p44
+    frame: full
+    scene_break: true
+    location: nursery
+    characters: [wren, maribel]
+    pose: {wren: 'lying on her back in the bed, eyes wide open, staring at the ceiling', maribel: 'asleep beside her on her side'}
+    shot: high shot over the bed
+    action: in the old nursery bed the elder sister sleeps; the younger lies on her back staring at the ceiling, listening
+    props: [sisters_bed]
+    lighting: night, a faint snow-light from the window
+  - id: p45
+    frame: half
+    location: edric_study
+    characters: [lord_edric]
+    pose: {lord_edric: 'at the desk at midnight, adding, spectacles on'}
+    shot: medium shot
+    action: the lord at his desk at midnight, still adding
+    props: [edric_spectacles, accounts_book]
+    lighting: one candle
+  - id: p46
+    frame: half
+    location: ashgrove_stables
+    characters: [groom, rusk_horse]
+    pose: {groom: 'standing in the grey horse''s stall, murmuring to it', rusk_horse: 'standing, ears turned to him'}
+    shot: medium shot
+    action: the groom in the stables talks softly to the grey horse
+    lighting: one lantern
+  - id: p47
+    frame: half
+    location: manor_front
+    characters: []
+    style_ref: panels/24-p01.png
+    shot: close shot of a snowy roof edge
+    action: snow slides off the edge of a long barn roof in the dark
+    lighting: night, snow-light
+  - id: p48
+    frame: half
+    location: nursery
+    characters: [lady_isolde]
+    pose: {lady_isolde: 'lying awake in bed, turning over'}
+    shot: medium shot
+    action: in her own room the lady lies awake and turns over, and turns over again
+    lighting: night
+  - id: p49
+    frame: full
+    location: nursery
+    characters: [wren]
+    pose: {wren: 'lying very still on her back, hands on the blanket'}
+    shot: close shot from above
+    fx: [{power: wren, from: her chest, to: her hands, flow: hold, shape: "a faint ember warmth rising under the skin of her hands like a slow wave"}]
+    action: the heat rises through her in a long slow wave like the sea coming up a beach, a faint glow under the skin of her hands; she lies very still until it goes down
+    props: [sisters_bed]
+    lighting: night, snow-light
+    text:
+      - {type: narration, text: "It wasn't hungry. That was what frightened me most."}
+  - id: p50
+    frame: full
+    location: nursery
+    characters: [wren]
+    facing: {wren: back}
+    pose: {wren: 'standing at the window in her nightdress, looking out'}
+    shot: medium shot from behind
+    action: at dawn she stands at the nursery window watching the snow come down on the practice yard
+    lighting: grey dawn
+  - id: p51
+    frame: full
+    location: morning_room
+    characters: [lady_isolde, wren]
+    pose: {lady_isolde: 'sewing by the fire, needle going in and out', wren: 'sitting rigid on a chair, hands clenched in her lap'}
+    shot: medium shot
+    action: in the quiet morning room the lady sews by the fire and the clock ticks; the novice sits rigid, hands clenched
+    lighting: winter afternoon, firelight
+  - id: p52
+    frame: inset
+    location: morning_room
+    characters: [wren]
+    pose: {wren: 'getting up abruptly from the chair'}
+    shot: close-up
+    action: the novice gets up suddenly and goes out
+    lighting: winter afternoon
+  - id: p53
+    frame: wide
+    location: manor_front
+    characters: [wren]
+    pose: {wren: 'walking fast round the house through the snow in her cloak'}
+    shot: wide shot
+    action: the novice walks round the house in the snow, twice
+    lighting: winter afternoon
+  - id: p54
+    frame: inset
+    location: morning_room
+    characters: [wren]
+    pose: {wren: 'only her hand in frame, writing, the pen shaking'}
+    shot: close-up of a shaking pen
+    action: a hand writes a letter, the pen shaking, the letters wobbling like an old woman's
+    props: [letter_sheet, goose_pen]
+    lighting: winter daylight
+    text:
+      - {type: narration, text: "To Sir Halden. I tore it up."}
+  - id: p55
+    frame: full
+    location: morning_room
+    characters: [lady_isolde, wren]
+    pose: {lady_isolde: watching her daughter's hands, wren: putting her hands under the table}
+    shot: medium two-shot
+    action: the lady watches her daughter's hands
+    lighting: winter daylight
+    text:
+      - {type: speech, speaker: lady_isolde, text: "You're cold."}
+      - {type: speech, speaker: wren, text: "No, Mother.", to: [0.683, 0.195]}
+      - {type: speech, speaker: lady_isolde, text: "You keep saying no.", at: [0.266, 0.403], to: [0.316, 0.317], wrap: 0.282}
+  - id: p56
+    frame: full
+    location: nursery
+    characters: [maribel, wren]
+    pose: {maribel: 'lying in bed, her hand on her sister''s wrist, jerking back', wren: 'lying beside her'}
+    shot: close shot in the dark
+    react: [a tiny blue spark jumping between their skin]
+    action: in the dark the elder sister's hand finds her sister's wrist; a little blue spark cracks between them
+    props: [sisters_bed]
+    lighting: dark, one tiny blue spark
+    text:
+      - {type: sfx, text: "snap"}
+  - id: p57
+    frame: full
+    location: nursery
+    characters: [maribel, wren]
+    pose: {maribel: holding her hand to her chest, wren: 'lying still, looking at the ceiling'}
+    shot: close two-shot in the dark
+    action: the elder sister takes her hand back fast
+    props: [sisters_bed]
+    lighting: dark
+    text:
+      - {type: speech, speaker: maribel, text: "Ow."}
+      - {type: speech, speaker: maribel, text: "Wren."}
+      - {type: speech, speaker: wren, text: "It's the wool. The blankets.", to: [0.781, 0.372], at: [0.731, 0.202]}
+  - id: p58
+    frame: inset
+    location: nursery
+    characters: [maribel]
+    pose: {maribel: 'lying awake, staring into the dark'}
+    shot: close-up
+    action: the elder sister lies awake in the dark, staring
+    lighting: dark
+    text:
+      - {type: speech, speaker: maribel, text: "It's not the blankets.", wrap: 0.302, at: [0.156, 0.81], to: [0.341, 0.505]}
+  # ── The yard ────────────────────────────────────────────────────────────────
+  - id: p59
+    frame: wide
+    scene_break: true
+    location: practice_yard
+    characters: [wren]
+    pose: {wren: 'standing alone in the snowy yard in her cloak, looking at the rack'}
+    shot: wide shot
+    action: the novice stands in the snowy practice yard looking at the rack, where the old waster with the grip worn black still hangs with snow on it
+    props: [rusk_waster]
+    lighting: grey winter day
+  - id: p60
+    frame: full
+    location: practice_yard
+    characters: [maribel, wren]
+    pose: {maribel: standing beside her sister in a cloak, wren: not looking at her}
+    shot: medium two-shot
+    action: the elder sister comes out and stands beside her in a cloak
+    lighting: grey winter day
+    text:
+      - {type: speech, speaker: maribel, text: "You're not sleeping.", wrap: 0.293, to: [0.359, 0.157], at: [0.318, 0.291]}
+      - {type: speech, speaker: wren, text: "I'm sleeping.", to: [0.65, 0.272], wrap: 0.172}
+  - id: p61
+    frame: full
+    location: practice_yard
+    characters: [maribel]
+    pose: {maribel: 'facing her sister, very steady'}
+    shot: medium close-up
+    action: the elder sister faces her, steady
+    lighting: grey winter day
+    text:
+      - {type: speech, speaker: maribel, text: "You lie there like a soldier on watch all night. You're hot all the time. Your hands shake.", at: [0.293, 0.499], to: [0.451, 0.336]}
+      - {type: speech, speaker: maribel, text: "What's happened to you?", to: [0.587, 0.379]}
+  - id: p62
+    frame: full
+    location: practice_yard
+    characters: [wren, maribel]
+    pose: {wren: looking at the rack, maribel: watching her}
+    shot: medium two-shot
+    action: the novice keeps her eyes on the rack
+    lighting: grey winter day
+    text:
+      - {type: speech, speaker: wren, text: "Nothing. The wards are hard. I'm tired.", at: [0.677, 0.432], to: [0.571, 0.252], wrap: 0.286}
+      - {type: speech, speaker: maribel, text: "Don't.", to: [0.284, 0.207], at: [0.258, 0.515]}
+  - id: p63
+    frame: full
+    location: practice_yard
+    characters: [maribel]
+    pose: {maribel: 'speaking quietly, her voice steady'}
+    shot: medium close-up
+    action: the elder sister speaks quietly
+    lighting: grey winter day
+    text:
+      - {type: speech, speaker: maribel, text: "I don't want to know what you do. I still don't. But I want to know if you're ill. If you're hurt.", at: [0.717, 0.564], to: [0.331, 0.325]}
+      - {type: speech, speaker: maribel, text: "I just want to know if you're all right.", wrap: 0.296}
+  - id: p64
+    frame: full
+    location: practice_yard
+    characters: [wren, maribel]
+    facing: {wren: back}
+    pose: {wren: turning away toward the house, maribel: standing alone by the rack}
+    shot: medium shot
+    action: the novice turns and goes back into the house; her sister stands alone by the rack
+    lighting: grey winter day
+    text:
+      - {type: speech, speaker: wren, text: "I'm all right.", to: [0.141, 0.294], at: [0.216, 0.246]}
+      - {type: speech, speaker: maribel, text: "You're lying. You've never once lied to me badly. That's how I know.", at: [0.493, 0.598], to: [0.659, 0.341]}
+  # ── The fourth night ────────────────────────────────────────────────────────
+  - id: p65
+    frame: full
+    scene_break: true
+    location: nursery
+    characters: [maribel, wren]
+    pose: {maribel: 'sitting on the end of the bed in her nightdress, looking at her sister', wren: 'sitting up in bed'}
+    shot: medium two-shot
+    action: at bedtime the elder sister sits on the end of the bed in her nightdress with the candle on the chest beside her, and looks at her sister
+    props: [sisters_bed, chamber_candle]
+    lighting: one candle
+  - id: p66
+    frame: full
+    location: nursery
+    characters: [maribel]
+    pose: {maribel: 'leaning forward, hands clasped'}
+    shot: medium close-up
+    action: the elder sister leans forward in the candlelight
+    props: [chamber_candle]
+    lighting: candlelight
+    text:
+      - {type: speech, speaker: maribel, text: "One true thing. That's all. I've asked in every letter since the summer. Just one.", at: [0.66, 0.742], to: [0.501, 0.365]}
+  - id: p67
+    frame: full
+    location: nursery
+    characters: [maribel]
+    pose: {maribel: 'her face crumpling, hands twisting'}
+    shot: close-up
+    action: the elder sister's face, frightened
+    lighting: candlelight
+    text:
+      - {type: speech, speaker: maribel, text: "I'm frightened. That's my true thing. I'm frightened for you, and I want—", at: [0.686, 0.812], to: [0.51, 0.437]}
+  - id: p68
+    frame: inset
+    gap: pause
+    location: nursery
+    characters: [wren]
+    pose: {wren: 'sitting in bed, her face gone cold and level and empty'}
+    shot: close-up
+    action: the younger sister's face goes cold and level, with nothing on it at all
+    lighting: candlelight from below
+    text:
+      - {type: speech, speaker: wren, text: "You want.", at: [0.716, 0.818], to: [0.489, 0.441]}
+  - id: p69
+    frame: full
+    location: nursery
+    characters: [wren]
+    pose: {wren: 'sitting very still, speaking evenly, eyes hard'}
+    shot: medium close-up, low
+    action: the girl speaks in a cold level voice, like a captain to a man who ran
+    lighting: candlelight
+    text:
+      - {type: speech, speaker: wren, text: "You've wanted not to know since we were children. You chose it, Maribel.", at: [0.714, 0.526], to: [0.512, 0.305]}
+      - {type: speech, speaker: wren, text: "Because not knowing was safe and it was easy. And now you'd like to know, tonight, because it suits you.", to: [0.48, 0.325]}
+  - id: p70
+    frame: full
+    location: nursery
+    characters: [wren]
+    pose: {wren: 'not moving, eyes on her sister'}
+    shot: close-up
+    action: the girl goes on, exact as a surgeon's knife
+    lighting: candlelight
+    text:
+      - {type: speech, speaker: wren, text: "You don't get to stop being comfortable just because you've started being scared.", at: [0.618, 0.68], to: [0.447, 0.363]}
+  - id: p71
+    frame: inset
+    location: nursery
+    characters: [maribel]
+    pose: {maribel: 'gone white, her mouth open'}
+    shot: close-up
+    action: the elder sister has gone white
+    lighting: candlelight
+  - id: p72
+    frame: full
+    location: nursery
+    characters: [wren]
+    pose: {wren: getting up off the bed}
+    shot: medium shot
+    action: the younger sister gets up off the bed
+    lighting: candlelight
+    text:
+      - {type: speech, speaker: wren, text: "Stay in the morning room. It's what you're good at. Leave the rest of it to me.", at: [0.317, 0.452], to: [0.427, 0.275]}
+  - id: p73
+    frame: half
+    location: nursery
+    characters: [wren]
+    facing: {wren: back}
+    pose: {wren: 'closing the door quietly behind her'}
+    shot: medium shot
+    action: she goes out and shuts the door behind her, quietly
+    lighting: candlelight on the door
+  - id: p74
+    frame: half
+    location: nursery
+    characters: [maribel]
+    pose: {maribel: 'sitting alone on the end of the bed, staring at the shut door'}
+    shot: medium shot
+    action: the elder sister sits alone on the end of the bed, staring at the door
+    props: [chamber_candle]
+    lighting: candlelight
+  - id: p75
+    frame: wide
+    location: practice_yard
+    characters: [wren]
+    pose: {wren: 'standing in the middle of the dark yard in her nightdress and a cloak, barefoot in the snow, arms wrapped round herself, shaking'}
+    shot: wide shot
+    action: in the dark she stands in the middle of the practice yard in her nightdress and cloak, barefoot in the snow, shaking
+    lighting: night, snow falling, faint snow-light
+  - id: p76
+    frame: full
+    location: practice_yard
+    characters: [wren]
+    pose: {wren: 'standing barefoot in the snow, head bowed, shaking'}
+    shot: low close shot at her feet and up
+    react: [the snow melting in a dark ring round her bare feet, steam rising]
+    action: round her bare feet the snow melts away in a dark ring, steaming; she shakes, not with cold
+    lighting: night, snow-light
+    text:
+      - {type: narration, text: "It had only taken the lid off. What came out was mine.", at: [0.319, 0.733]}
+  - id: p77
+    frame: inset
+    location: practice_yard
+    characters: []
+    style_ref: panels/22-p07.png
+    shot: close-up of a wooden sword on a rack
+    action: an old wooden practice sword on the rack, its grip worn black, snow on it
+    props: [rusk_waster]
+    lighting: night, snow-light
+  - id: p78
+    frame: wide
+    location: practice_yard
+    characters: [wren]
+    pose: {wren: 'small in the yard, looking up at the house'}
+    shot: wide shot up at the house
+    action: from the yard, a candle in the nursery window goes out
+    lighting: night, snow falling
+  # ── Sorry ───────────────────────────────────────────────────────────────────
+  - id: p79
+    frame: full
+    scene_break: true
+    location: nursery
+    characters: [maribel, wren]
+    pose: {maribel: 'lying on her side with her back to her sister, the blankets up to her ear', wren: 'lying on her back on her own side, a foot of cold sheet between them'}
+    shot: high shot over the bed in the dark
+    action: the elder sister lies with her back turned, the blankets to her ear; the younger lies on her back with a foot of cold sheet between them
+    props: [sisters_bed]
+    lighting: dark, faint snow-light
+  - id: p80
+    frame: full
+    location: nursery
+    characters: [wren]
+    pose: {wren: 'lying on her back, speaking to the ceiling'}
+    shot: close-up
+    action: the younger sister speaks to the ceiling
+    lighting: dark
+    text:
+      - {type: speech, speaker: wren, text: "I shouldn't have said it.", to: [0.469, 0.32], at: [0.283, 0.522]}
+      - {type: speech, speaker: wren, text: "Since the autumn, I'm not right. I can't tell you what it is. I'm not myself.", at: [0.653, 0.684], to: [0.535, 0.326]}
+  - id: p81
+    frame: inset
+    location: nursery
+    characters: [maribel]
+    pose: {maribel: 'face in the pillow, back turned'}
+    shot: close-up
+    action: the elder sister speaks into the pillow without turning
+    lighting: dark
+    text:
+      - {type: speech, speaker: maribel, text: "That's not an apology.", wrap: 0.264, to: [0.665, 0.305], at: [-0.139, 0.467]}
+      - {type: speech, speaker: offpanel, text: "No."}
+      - {type: speech, speaker: maribel, text: "Then make one.", wrap: 0.208}
+  - id: p82
+    frame: full
+    location: nursery
+    characters: [wren]
+    pose: {wren: 'lying on her back, eyes shut tight'}
+    shot: close-up
+    action: the younger sister, who has never once said it and meant it, says it
+    lighting: dark
+    text:
+      - {type: speech, speaker: wren, text: "I'm sorry. Mari. It wasn't true and I said it anyway because I knew it would hurt you. I'm sorry.", at: [0.314, 0.858], to: [0.496, 0.554]}
+  - id: p83
+    frame: full
+    location: nursery
+    characters: [maribel]
+    pose: {maribel: 'turned over to face her sister, voice shaking'}
+    shot: close-up in the dark
+    action: the elder sister turns over; her voice is shaking and she doesn't stop
+    lighting: dark
+    text:
+      - {type: speech, speaker: maribel, text: "You don't get to talk to me like that. I'm not one of your soldiers. I'm not somebody you can put somewhere.", at: [0.374, 0.712], to: [0.531, 0.444]}
+  - id: p84
+    frame: full
+    location: nursery
+    characters: [maribel]
+    pose: {maribel: 'crying and furious, propped on one elbow'}
+    shot: close-up
+    action: the elder sister, furious and crying
+    lighting: dark
+    text:
+      - {type: speech, speaker: maribel, text: "I chose it because it was you. Because you needed me not to.", at: [0.395, 0.725], to: [0.487, 0.523]}
+      - {type: speech, speaker: maribel, text: "I chose you, every single time."}
+  - id: p85
+    frame: full
+    location: nursery
+    characters: [maribel, wren]
+    pose: {maribel: 'propped on one elbow above her sister, looking down at her, glaring', wren: 'lying flat on her back, the back of her head sunk in the pillow, her face turned straight up, her neck straight, looking up at her sister'}
+    shot: close two-shot from directly beside the bed
+    action: in the dark the younger sister lies flat on her back with her head resting on the pillow and looks up; the elder leans over her, propped on one elbow, and glares down
+    lighting: dark
+    text:
+      - {type: speech, speaker: maribel, text: "And I'm good at the morning room. One day you're going to need me to be good at it, and you're going to have to ask.", at: [0.278, 0.61], to: [0.457, 0.381]}
+      - {type: speech, speaker: wren, text: "I know. I'll ask.", at: [0.726, 0.85], to: [0.613, 0.623]}
+  - id: p86
+    frame: inset
+    location: nursery
+    characters: []
+    style_ref: panels/22-p07.png
+    shot: close shot of the blanket at the foot of the bed
+    action: under the blanket two shapes of feet cross the cold strip of sheet between them
+    props: [sisters_bed]
+    lighting: dark
+  - id: p87
+    frame: full
+    location: nursery
+    characters: [maribel, wren]
+    pose: {maribel: 'lying close, eyes shut', wren: 'lying very still on her back, holding it down'}
+    shot: close two-shot
+    action: the elder sister's feet find her sister's shins; the younger lies very still, holding it all down
+    props: [sisters_bed]
+    lighting: dark
+    text:
+      - {type: speech, speaker: maribel, text: "Don't you dare burn me.", to: [0.519, 0.316], at: [0.27, 0.159]}
+      - {type: speech, speaker: wren, text: "I won't.", at: [0.408, 0.626], to: [0.708, 0.482]}
+  - id: p88
+    frame: full
+    location: nursery
+    characters: [maribel, wren]
+    pose: {maribel: 'half asleep, her hand round her sister''s wrist', wren: lying still}
+    shot: close shot of two hands on a blanket
+    action: the elder sister's hand finds her sister's wrist and holds it; nothing happens at all
+    props: [sisters_bed]
+    lighting: dark
+    text:
+      - {type: speech, speaker: maribel, text: "You're still too hot. You're like a warming pan.", at: [0.251, 0.381], to: [0.213, 0.184]}
+      - {type: speech, speaker: maribel, text: "It's quite nice, actually.", at: [0.253, 0.578], to: [0.196, 0.484]}
+  - id: p89
+    frame: wide
+    location: practice_yard
+    characters: []
+    style_ref: panels/22-p07.png
+    shot: wide shot of the snowy yard at night from the house
+    action: the snow comes down on the quiet practice yard; the house is dark
+    lighting: night, snow falling
+    text:
+      - {type: narration, text: "I slept. For the first time since Scarrow."}
+  - id: p90
+    frame: full
+    location: nursery
+    characters: [maribel, wren]
+    pose: {maribel: 'asleep, curled against her sister', wren: 'asleep on her back'}
+    shot: high shot over the bed
+    action: the two sisters asleep in the old bed, the elder curled against the younger
+    props: [sisters_bed]
+    lighting: night, snow-light
+  - id: p91
+    frame: full
+    location: nursery
+    characters: [wren, maribel]
+    pose: {wren: 'lying awake in the morning light, turning her head', maribel: 'still asleep beside her'}
+    shot: medium close shot
+    action: the younger sister wakes in the light and turns her head; her sister is still there
+    props: [sisters_bed]
+    lighting: white winter morning light
+    text:
+      - {type: narration, text: "She'd stayed."}

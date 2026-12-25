@@ -34,6 +34,7 @@ import handoff  # noqa: E402
 
 STATIC = Path(__file__).resolve().parent / "static"
 app = Flask(__name__, static_folder=None)
+letter.FRAMED.size = 24           # frames kept in memory: about 8 panels with their neighbours
 app.json.sort_keys = False          # keep panel key order as written
 COMIC: Path = None
 FONTS = None
@@ -47,6 +48,16 @@ def part_path(part):
 
 def load_part(part):
     return yaml.safe_load(part_path(part).read_text(encoding="utf-8"))
+
+
+PARTS = letter.Cache()
+PARTS.size = 4
+
+
+def part_readonly(part):
+    """The parsed part, kept until the file changes. Parsing takes longer than lettering a panel, so
+    renders use this. Callers must not change it."""
+    return PARTS.get(letter.stamp(part_path(part)), lambda: load_part(part))
 
 
 def load_json(path, default):
@@ -137,6 +148,14 @@ def panel_block(lines, pid):
     return start, end
 
 
+def write_part(path, out):
+    """Back up, then swap the new file in whole: a render may be reading it while a save runs."""
+    shutil.copy(path, path.with_suffix(".yaml.bak"))
+    tmp = path.with_suffix(".yaml.tmp")
+    tmp.write_text(out, encoding="utf-8")
+    os.replace(tmp, path)
+
+
 def save_panel(part, panel):
     path = part_path(part)
     text = path.read_text(encoding="utf-8")
@@ -153,8 +172,7 @@ def save_panel(part, panel):
     got = next(p for p in back["panels"] if p["id"] == panel["id"])
     if got != panel:
         raise ValueError("the edited panel didn't read back identically; nothing was saved")
-    shutil.copy(path, path.with_suffix(".yaml.bak"))
-    path.write_text(out, encoding="utf-8")
+    write_part(path, out)
 
 
 # ── panel delete / restore / reorder: move whole panel blocks, keep comments and ids ──
@@ -174,8 +192,7 @@ def write_lines(part, lines, expect_ids):
     if got != expect_ids:
         raise ValueError("the part file didn't read back as expected; nothing was saved")
     path = part_path(part)
-    shutil.copy(path, path.with_suffix(".yaml.bak"))
-    path.write_text(out, encoding="utf-8")
+    write_part(path, out)
 
 
 def cut_block(lines, pid):
@@ -335,7 +352,7 @@ def render_panel(part, panel, clear=False):
     edited panel's balloons are editable; the neighbours' come back as 'ghosts' for collision checks."""
     auto_place = False
     try:
-        script = load_part(part)
+        script = part_readonly(part)
         auto_place = bool(script.get("auto_place", True))
         panels = [p for p in script.get("panels") or [] if not p.get("skip")]
         i = next(n for n, p in enumerate(panels) if p["id"] == panel["id"])
@@ -557,13 +574,24 @@ def save(part, pid):
             save_panel(part, panel)
         except Exception as e:     # noqa: BLE001
             return jsonify({"error": str(e)}), 400
-    errors, warns = [], []
-    try:
-        errors, warns, _ = cs.check(COMIC, part)
-    except SystemExit as e:
-        errors = [str(e)]
-    mine = lambda xs: [x for x in xs if re.search(rf"\b{re.escape(pid)}\b", x)]   # noqa: E731
-    return jsonify({"ok": True, "errors": mine(errors), "warnings": mine(warns), "all_errors": len(errors)})
+    return jsonify({"ok": True})
+
+
+@app.get("/api/check/<int:part>")
+def check_part(part):
+    """Script check for the panels in ?ids=p01,p02. It takes a second or two of solid CPU, so it runs
+    in its own process: in a thread it would hold up the renders."""
+    code = ("import json, sys; from pathlib import Path; sys.path.insert(0, sys.argv[1]); import check_script as cs\n"
+            "try: e, w, _ = cs.check(Path(sys.argv[2]), int(sys.argv[3]))\n"
+            "except SystemExit as x: e, w = [str(x)], []\n"
+            "print(json.dumps([e, w]))")
+    r = subprocess.run([sys.executable, "-c", code, str(SCRIPTS), str(COMIC), str(part)], capture_output=True, text=True)
+    if r.returncode:
+        return jsonify({"error": (r.stderr.strip().splitlines() or ["the check failed"])[-1]}), 500
+    errors, warns = json.loads(r.stdout.strip().splitlines()[-1])
+    ids = [re.escape(i) for i in request.args.get("ids", "").split(",") if i]
+    mine = lambda xs: [x for x in xs if ids and re.search(rf"\b({'|'.join(ids)})\b", x)]   # noqa: E731
+    return jsonify({"errors": mine(errors), "warnings": mine(warns)})
 
 
 @app.post("/api/status/<int:part>/<pid>")

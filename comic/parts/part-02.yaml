@@ -508,7 +508,7 @@ panels:
     action: Halden answers quietly, glancing at the roaring crowd below
     lighting: cold dawn light
     text:
-      - {type: speech, speaker: offpanel, text: "Why.", pos: top-right}
+      - {type: speech, speaker: offpanel, text: "Why?", pos: top-right}
       - {type: speech, speaker: halden, text: "You know why. Look at it from his side, Cass. The war is over. The dragon is dead.", pos: mid-left, to: [0.453, 0.382]}
   - id: p41
     frame: full

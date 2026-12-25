@@ -1,0 +1,956 @@
+# Part 41: Struck (prose/chapters/ch-41.md). Ashgrove, day 65, morning.
+# From the gallery window: the column up the drive in pairs; twenty Lances in white on matched greys, Lisle in black on a
+# tall bay, Crewe with the scar (Ketter's Ford, 18 faded; Gage's line). Edric goes down to meet them; the doors shut. Mags
+# at nine: "Go and look him in the face." The great hall full: the household in rows, Petch's fourteen, Ned Coster; the
+# Roll on the table by the fire; Lisle with the writ; the Lances along the screens; Maribel tallow-faced by Isolde, who
+# has left off her armour. Wren stands as a girl being surrendered. The writ read. Halden's letter ("I send my own
+# captain"); Crewe's pale friendly eyes. "I receive it." "I have no daughter of that name." The Roll opened; "Edric";
+# "No."; the line drawn through her name; "No daughter of his"; "You are a stranger." Maribel breaks loose and stops
+# herself on the word; "Be silent"; Mags takes her out. "Father. Is that all?" Something under ice; "Yes." The anger, and
+# the door opens by itself: her eyes go gold in front of the hall; the Lances' hands to their hilts; "She's Radiant...";
+# Edric looks into her eyes and does not flinch (pride? only the light). It goes; the cold comes in. "That will be in my
+# report." The Church accepts; the house released; she is outlaw. Sister Aubrey. Edric's terms ("already set down").
+# Out between four Lances; Isolde with the napkin folded small against her breast; Edric's hand on the closed book. The
+# yard: the white jar and the horn cup; "It's only milk"; the lock goes through her door by door; the Draw gone; at the
+# bottom a door the milk can't find, a bell a long way off. She sags. "It will hold till dusk"; Crewe: "a very ordinary
+# girl" (he doesn't believe a word). The black cart; the chain to the floor ring; through the slit, the household lined
+# along the drive, Petch's fist to his breast and all fourteen after him; Ned Coster; Hob at the stable door mouthing
+# "Ten"; at the gate, Isolde's curtain lifts a hand's breadth; her ironed hands flat in her lap, the grave salute; the
+# curtain falls. "Not yet."
+# Mana: her eyes ember-gold in the hall (p61-p62), the whole hall lit as by a lamp, nothing else; the dawnmilk shown as
+# the colour going out of her face, no light.
+# Memory panels made locally with memory_panel.py (not sent to Instinct): p05 from 18-p35 (the white line on the rise),
+# p40 from 39-p45 (the cut palm under the lamp).
+# FLAG for Bennet: ch 41 has Maribel "torn loose from Mags" though Mags isn't placed beside her; the script puts Mags at
+# the end of the board by Maribel from p27. Ned Coster again: drawn at the back (part 18 look) with "his young face"
+# in the prose (see part 31 flag).
+# Looks: Wren in the blue girlhood gown and lawn cap; Edric in his best black coat; Isolde in black silk; Maribel in a grey
+# gown. New: characters crewe, lisle, sister_aubrey (sheets); lances, lance_greys, lisle_bay, household; props
+# ashgrove_roll, prison_cart (sheets), lisle_writ, halden_seal_letter, isolde_napkin.
+# DRAFT 2026-12-10 for Bennet's review.
+part: 41
+part_title: Struck
+cover: p51
+panels:
+  # ── The column ──────────────────────────────────────────────────────────────
+  - id: p01
+    frame: full
+    scene_break: true
+    location: long_gallery
+    characters: [wren]
+    pose: {wren: 'standing at the long window, her cheek against the edge of the curtain, her right hand holding the curtain''s edge, her left hand hanging at her side with the palm turned in against her skirt, the back of that hand clean and unmarked, looking down'}
+    shot: medium shot from inside the gallery
+    action: she watches from the long window of the gallery with her face against the curtain, in the blue gown and cap
+    lighting: clear morning light through the window
+    text:
+      - {type: narration, text: "They came up the drive in pairs."}
+  - id: p02
+    frame: bleed
+    location: manor_front
+    characters: [lances, lance_greys, lisle, lisle_bay, crewe]
+    pose: {lances: 'twenty knights in white riding two by two at a walk', lance_greys: 'matched dapple greys walking in step', lisle: 'riding in front on a tall bay', lisle_bay: 'walking', crewe: 'riding a little behind him on his own'}
+    camera: {at: [22, 47], look_at: [22, 10], lens: wide, height: high}
+    positions: {lances: [22, 14], lance_greys: [22, 14], lisle: [22, 22], lisle_bay: [22, 22], crewe: [22, 19]}
+    shot: high wide shot from an upper window down the drive
+    action: down the drive between the lime stumps and the new gateposts, in the sun, a long column of white comes two by two at a walk, twenty knights on matched greys, silent; in front a man in black on a tall bay, and a little behind him on his own a captain in white
+    lighting: clear sunny autumn morning, last lime leaves falling
+    text:
+      - {type: narration, text: "Twenty."}
+  - id: p03
+    frame: full
+    location: manor_front
+    characters: [lisle, lisle_bay]
+    pose: {lisle: 'riding, a rolled parchment in a case at his saddle, magistrate''s tired face', lisle_bay: 'walking'}
+    camera: {at: [25, 32], look_at: [22, 24], lens: normal, height: eye}
+    positions: {lisle: [22, 24], lisle_bay: [22, 24]}
+    shot: medium shot
+    action: a lean brown clean-shaven man with a magistrate's tired face, in a plain black coat, a rolled parchment in a case at his saddle
+    props: [lisle_writ]
+    lighting: sun
+  - id: p04
+    frame: full
+    location: manor_front
+    characters: [crewe]
+    pose: {crewe: 'riding with his hands folded on the pommel, scarred jaw, pleasant face'}
+    shot: medium close-up
+    action: the captain in white with gold at his collar and a scar down the left side of his jaw
+    lighting: sun
+    text:
+      - {type: narration, text: "I knew the second man."}
+  - id: p05
+    frame: inset
+    location: ketter_ford
+    style_ref: false
+    characters: []
+    shot: wide shot of a line of white knights on a rise above a misty river, as a faded memory
+    action: a line of knights in white on grey horses sitting still on a rise above a misty river; the image washed out like a memory
+    lighting: faded, desaturated memory tones with a soft white vignette
+    text:
+      - {type: narration, text: "Crewe. Halden's captain. He'd hold that line till the second coming, if he were told."}
+  - id: p06
+    frame: wide
+    location: manor_front
+    characters: [lord_edric, lady_isolde, lisle, lisle_bay, lances, lance_greys]
+    pose: {lord_edric: 'standing at the foot of the steps in his best black coat, spectacles on, hands behind him, shoulders gone still', lady_isolde: standing at the door, lisle: 'dismounted beside his tall bay, hat off, making a small perfect bow', lisle_bay: 'standing, reins hanging', lances: 'twenty knights in white surcoats on matched grey horses, halted two by two in a long column filling the drive behind the man in black, sitting still', lance_greys: standing in pairs}
+    camera: {at: [22, 47], look_at: [22, 40], lens: wide, height: high}
+    positions: {lord_edric: [22, 42], lady_isolde: [22, 46], lisle: [22, 39.5], lisle_bay: [20.8, 39], lances: [22, 32], lance_greys: [22, 32]}
+    shot: high wide shot from the window
+    action: the lord goes down the steps to meet them; the man in black has dismounted and makes a small perfect bow, hat off; behind him the long column of twenty white knights on grey horses sits halted on the drive; the lord's shoulders go still
+    lighting: sun
+  # ── Mags ────────────────────────────────────────────────────────────────────
+  - id: p07
+    frame: full
+    scene_break: true
+    location: nursery
+    characters: [old_mags]
+    pose: {old_mags: 'standing in the nursery doorway in black with her apron on, hands in front of her, old face working'}
+    shot: medium shot
+    action: at nine the old servant stands in the nursery doorway in her black and her apron, her old face working
+    lighting: morning
+    text:
+      - {type: speech, speaker: old_mags, text: "Your mother bade me say you're to come. She'd have come herself. She was told to stay in the hall.", at: [0.291, 0.101], to: [0.714, 0.256]}
+  - id: p08
+    frame: full
+    location: nursery
+    characters: [old_mags, wren]
+    pose: {old_mags: 'straightening the girl''s cap and smoothing her collar', wren: 'standing still in the blue gown'}
+    shot: close two-shot
+    action: she puts up a hand and straightens the cap, as she's straightened a hundred caps, and smooths the collar
+    lighting: morning
+  - id: p09
+    style_ref: panels/22-p07.png
+    frame: full
+    location: nursery
+    characters: [old_mags]
+    pose: {old_mags: 'holding the girl gently at arm''s length, her old hands resting lightly on the girl''s shoulders, her lined face soft and proud, eyes wet, a small brave smile'}
+    shot: close-up
+    action: she holds her at arm's length by the shoulders, once, with great tenderness, and looks at her
+    lighting: morning
+    text:
+      - {type: speech, speaker: old_mags, text: "I've said it thirty years. He's a good master. I've never been sorry.", at: [0.245, 0.086], to: [0.403, 0.231]}
+      - {type: speech, speaker: old_mags, text: "I'm not sorry now. Go on, then, my lady. Go and look him in the face.", at: [0.748, 0.586], to: [0.518, 0.423]}
+  # ── The hall ────────────────────────────────────────────────────────────────
+  - id: p10
+    frame: bleed
+    scene_break: true
+    location: great_hall
+    characters: [household, petch, levy_men, ned_coster, lances, lord_edric, lisle, lady_isolde, maribel, old_mags]
+    pose: {household: 'standing silent in rows along the walls and in the gallery', petch: 'at the head of his men', levy_men: 'fourteen men in their own coats', ned_coster: 'at the back with his hat in his hands', lances: 'a double rank of knights in white along the screens by the doors', lord_edric: 'at the head of the long table by the fire, behind a great open book', lisle: 'at the right of the table with a parchment', lady_isolde: 'standing to the left of the table in black silk', maribel: 'at her mother''s side in a grey gown, hair coming down', old_mags: 'beside the girl'}
+    camera: {at: [5.4, 1.2], look_at: [4.4, 14], lens: wide, height: high}
+    positions: {lances: [5, 2.6], lord_edric: [2.6, 13.8], lisle: [3.8, 13.2], lady_isolde: [1.4, 12.6], maribel: [1.2, 11.8], old_mags: [1.2, 11.0], petch: [8.0, 10], levy_men: [8.2, 12], household: [8.0, 8], ned_coster: [7.6, 6]}
+    shot: high wide shot up the length of the hall from the doors
+    action: the great hall full as it hasn't been since the Ashfall; the whole household in silent rows along the walls and in the gallery; the Lances in a double rank along the screens; at the head of the hall before the fire the long table, and on it a great book in an open case
+    props: [ashgrove_roll]
+    lighting: morning light from the tall windows, the fire burning
+  - id: p11
+    frame: inset
+    location: great_hall
+    characters: []
+    style_ref: panels/22-p07.png
+    camera: {at: [4.2, 12.4], look_at: [2.6, 13.2], lens: tele, height: high}
+    shot: close shot of a great red book on a green cloth
+    action: a great register bound in dark red leather with an oak tooled in tarnished gold, open in its case on a green cloth, a brass-bound inkwell and a pen beside it
+    props: [ashgrove_roll]
+    lighting: firelight and window light
+    text:
+      - {type: narration, text: "The Roll. Every birth, every marriage, every death. He's had the case open since the dawn."}
+  - id: p12
+    frame: full
+    location: great_hall
+    characters: [maribel, lady_isolde]
+    pose: {maribel: 'face the colour of tallow, looking at her sister coming in', lady_isolde: 'in black silk, hands folded at her waist, looking at the table, not at the napkin by her place'}
+    camera: {at: [4.4, 11.0], look_at: [1.3, 12.2], lens: normal, height: eye}
+    positions: {maribel: [1.2, 11.8], lady_isolde: [1.4, 12.6]}
+    shot: medium two-shot
+    action: the elder daughter looks at her sister as a woman looks at what she is about to have to see; beside her the lady in black silk, without her armour, looks at the table; by her place someone has left her napkin
+    props: [isolde_napkin]
+    lighting: window light
+  - id: p13
+    frame: tall
+    location: great_hall
+    characters: [wren]
+    pose: {wren: 'walking up the hall between the silent rows in the blue gown, holding her father''s eyes'}
+    camera: {at: [5, 15], look_at: [5, 6], lens: normal, height: eye}
+    positions: {wren: [5, 8]}
+    shot: medium shot from the head of the hall
+    action: she walks up the length of the hall between the silent rows and holds his eyes all the way
+    lighting: window light
+  - id: p14
+    frame: full
+    location: great_hall
+    characters: [lord_edric]
+    pose: {lord_edric: 'standing behind the open Roll, face long, grey, tired and polite'}
+    camera: {at: [4.6, 12.6], look_at: [2.6, 13.8], lens: normal, height: eye}
+    positions: {lord_edric: [2.6, 13.8]}
+    shot: medium close-up
+    action: there is nothing in his face; it tells her no more than a closed door
+    props: [ashgrove_roll]
+    lighting: firelight
+    text:
+      - {type: narration, text: "He will say it. He will give me up."}
+  - id: p15
+    frame: full
+    location: great_hall
+    characters: [wren]
+    pose: {wren: 'standing before the table, hands folded, chin down, eyes lowered, a little pale'}
+    camera: {at: [6.8, 12.2], look_at: [4, 12.8], lens: normal, height: eye}
+    positions: {wren: [4.6, 12.6]}
+    shot: medium shot
+    action: she stops before the table as she's practised for five days, hands folded, chin down, eyes lowered, a girl who is going to be sensible
+    lighting: window light
+    text:
+      - {type: speech, speaker: offpanel, text: "Lord Ashgrove. You know why I have come."}
+      - {type: speech, speaker: offpanel, text: "I do.", at: [0.24, 0.423]}
+  # ── The writ ────────────────────────────────────────────────────────────────
+  - id: p16
+    frame: full
+    scene_break: true
+    location: great_hall
+    characters: [lisle]
+    pose: {lisle: reading a long parchment held in both hands}
+    camera: {at: [5, 11], look_at: [3.8, 13.2], lens: normal, height: eye}
+    positions: {lisle: [3.8, 13.2]}
+    shot: medium shot
+    action: the examiner reads the writ standing, in a voice that makes no more of one word than another
+    props: [lisle_writ]
+    lighting: window light
+    text:
+      - {type: speech, speaker: lisle, text: "In the name of the Dawn, whose light is upon all houses...", at: [0.231, 0.086], to: [0.444, 0.173]}
+      - {type: speech, speaker: lisle, text: "Whereas Aldric, Baron Voss, a faithful son of the Church, was in his own house at Harrow's End set upon and slain...", at: [0.327, 0.693], to: [0.471, 0.208]}
+      - {type: speech, speaker: lisle, text: "...by Wren, a daughter of the House of Ashgrove.", at: [0.793, 0.772], to: [0.533, 0.223]}
+  - id: p17
+    frame: full
+    location: great_hall
+    characters: [lisle]
+    pose: {lisle: 'reading, not looking up'}
+    shot: close-up
+    action: he doesn't look up
+    props: [lisle_writ]
+    lighting: window light
+    text:
+      - {type: speech, speaker: lisle, text: "The Church demands of the Lord of Ashgrove that he surrender her to the Church's justice, in the Square of the Dawn at Solmere.", at: [0.339, 0.735], to: [0.449, 0.349]}
+      - {type: speech, speaker: lisle, text: "And failing this, his house to answer for it, in all its lands and its name.", at: [0.7, 0.991], to: [0.507, 0.403]}
+  - id: p18
+    frame: inset
+    location: great_hall
+    characters: []
+    style_ref: panels/22-p07.png
+    camera: {at: [3, 12], look_at: [0.3, 15], lens: tele, height: low}
+    shot: close-up of a log in a grate
+    action: a log shifts in the great grate
+    lighting: firelight
+  - id: p19
+    frame: full
+    location: great_hall
+    characters: [lisle]
+    pose: {lisle: 'lowering the parchment, taking out a small creamy letter with a blue seal'}
+    shot: medium close-up
+    action: he lowers the parchment and takes a second page from under it, small and thick and creamy, with a seal in blue wax
+    props: [halden_seal_letter]
+    lighting: window light
+    text:
+      - {type: speech, speaker: lisle, text: "I am Corvin Lisle. I am sorry for the occasion.", at: [0.221, 0.487], to: [0.355, 0.276]}
+      - {type: speech, speaker: lisle, text: "I am further charged to read a letter, from the Champion of the realm, Sir Halden Brask.", at: [0.685, 0.597], to: [0.498, 0.362]}
+  - id: p20
+    frame: full
+    location: great_hall
+    characters: [lisle]
+    pose: {lisle: reading the small letter}
+    shot: close-up
+    action: he reads
+    props: [halden_seal_letter]
+    lighting: window light
+    text:
+      - {type: speech, speaker: lisle, text: "I knew the Lady Wren as a novice at Brindle, where she served the wounded with a devotion I have never forgotten.", at: [0.311, 0.581], to: [0.515, 0.32]}
+      - {type: speech, speaker: lisle, text: "I think that she has been ill used, or led astray.", at: [0.298, 1], to: [0.526, 0.386]}
+      - {type: speech, speaker: lisle, text: "I beg the Church to take her alive, by those who will use no violence. I send my own captain.", at: [0.749, 0.835], to: [0.525, 0.333]}
+  - id: p21
+    frame: full
+    location: great_hall
+    characters: [crewe]
+    pose: {crewe: 'inclining his head a hair to the family, pale blue friendly eyes resting on her'}
+    camera: {at: [4.6, 8], look_at: [5, 2.6], lens: normal, height: eye}
+    positions: {crewe: [5, 2.8]}
+    shot: medium close-up
+    action: the captain with the scar inclines his head a hair; his pale blue friendly eyes rest on her for as long as it takes a man to read a notice on a wall
+    lighting: window light
+    text:
+      - {type: narration, text: "A better story. He has made himself the man who forgave her. Take her quietly. Take her alive. And do not let her talk.", at: [0.313, 0.886]}
+  - id: p22
+    frame: full
+    location: great_hall
+    characters: [lisle, lord_edric]
+    pose: {lisle: apologetic, lord_edric: 'unmoving, one hand on the Roll, knuckles white'}
+    camera: {at: [5.4, 12], look_at: [3.2, 13.6], lens: normal, height: eye}
+    positions: {lisle: [3.8, 13.2], lord_edric: [2.6, 13.8]}
+    shot: medium two-shot
+    action: the lord hasn't moved; his hand on the Roll, the knuckles white as bone
+    props: [ashgrove_roll]
+    lighting: firelight
+    text:
+      - {type: speech, speaker: lisle, text: "The Church asks for your answer here, now, in this hall. I am sorry. It is not usual.", at: [0.296, 0.086], to: [0.659, 0.173]}
+      - {type: speech, speaker: lord_edric, text: "I receive it.", at: [0.621, 0.539], to: [0.415, 0.419]}
+  # ── Struck ──────────────────────────────────────────────────────────────────
+  - id: p23
+    frame: full
+    scene_break: true
+    location: great_hall
+    characters: [lord_edric]
+    pose: {lord_edric: 'level, one hand on the Roll'}
+    shot: close-up
+    action: he speaks levelly
+    lighting: firelight
+    text:
+      - {type: speech, speaker: lord_edric, text: "The writ names a person. Wren, a daughter of this House.", at: [0.242, 0.442], to: [0.423, 0.28]}
+      - {type: speech, speaker: offpanel, text: "It does, my lord.", at: [0.698, 0.628]}
+  - id: p24
+    frame: inset
+    location: great_hall
+    characters: [wren]
+    pose: {wren: 'chin down, eyes on the table, waiting'}
+    shot: close-up
+    action: her heart goes slowly in her chest, like a bell
+    lighting: window light
+    text:
+      - {type: narration, text: "I surrender her. I give her to the Church.", at: [0.704, 0.982]}
+  - id: p25
+    frame: full
+    gap: pause
+    location: great_hall
+    characters: [lord_edric]
+    pose: {lord_edric: perfectly level}
+    shot: close-up
+    action: he says it in the voice in which he reads the names
+    lighting: firelight
+    text:
+      - {type: speech, speaker: lord_edric, text: "I have no daughter of that name.", at: [0.232, 0.559], to: [0.444, 0.378]}
+  - id: p26
+    frame: full
+    location: great_hall
+    characters: [lord_edric]
+    pose: {lord_edric: turning the heavy pages of the Roll back with steady hands}
+    camera: {at: [4.4, 12.8], look_at: [2.6, 13.6], lens: normal, height: high}
+    positions: {lord_edric: [2.6, 13.8]}
+    shot: medium shot from above
+    action: he opens the Roll and turns the heavy pages back through the years with a dry whisper, his hands steady
+    props: [ashgrove_roll]
+    lighting: firelight
+    text:
+      - {type: speech, speaker: offpanel, text: "My lord?"}
+      - {type: speech, speaker: lord_edric, text: "I have a daughter named Maribel. I had another. I have not had her since this morning.", at: [0.735, 0.651], to: [0.509, 0.392]}
+  - id: p27
+    frame: full
+    location: great_hall
+    characters: [lady_isolde]
+    pose: {lady_isolde: speaking low and very clear}
+    shot: close-up
+    action: her voice is low and very clear; she has never in her life used his name in a hall
+    lighting: window light
+    text:
+      - {type: speech, speaker: lady_isolde, text: "Edric.", at: [0.105, 0.034], to: [0.572, 0.377]}
+      - {type: speech, speaker: offpanel, text: "It is done, Isolde.", at: [0.312, 0.536]}
+      - {type: speech, speaker: lady_isolde, text: "Edric, please...", at: [0.378, 0.732], to: [0.577, 0.406]}
+      - {type: speech, speaker: offpanel, text: "I will ask you not to speak.", at: [0.678, 0.856]}
+  - id: p28
+    frame: full
+    location: great_hall
+    characters: [wren]
+    pose: {wren: 'head coming up, crying out'}
+    shot: close-up
+    action: it comes from the bottom of her chest, loud in the quiet, not a novice's voice
+    lighting: window light
+    text:
+      - {type: speech, speaker: wren, text: "Father. No.", at: [0.119, 0.054], to: [0.366, 0.236]}
+  - id: p29
+    frame: inset
+    location: great_hall
+    characters: [lord_edric]
+    pose: {lord_edric: 'only his ink-stained hand in frame, drawing a line through a name with a pen'}
+    shot: extreme close-up of a pen on an old page
+    action: he dips the pen and draws a single line, slowly and neatly, through the name from the first letter to the last, in black ink on the old page
+    props: [ashgrove_roll]
+    lighting: firelight
+  - id: p30
+    frame: full
+    location: great_hall
+    characters: [lord_edric]
+    pose: {lord_edric: 'writing beneath it, reading aloud, not looking up'}
+    shot: close-up
+    action: underneath, in his small cramped hand, he writes a sentence and reads it aloud
+    props: [ashgrove_roll]
+    lighting: firelight
+    text:
+      - {type: speech, speaker: lord_edric, text: "Struck from the Roll of the House of Ashgrove by the Lord of the House on this day...", at: [0.27, 0.059], to: [0.488, 0.244]}
+      - {type: speech, speaker: lord_edric, text: "...for a cause that he does not give.", at: [0.795, 0.463], to: [0.645, 0.27]}
+      - {type: speech, speaker: lord_edric, text: "No daughter of his.", at: [0.148, 0.531], to: [0.515, 0.324]}
+  - id: p31
+    frame: full
+    location: great_hall
+    characters: [lord_edric]
+    pose: {lord_edric: 'closing the Roll, still not looking up'}
+    shot: medium close-up
+    action: he lays down the pen and closes the Roll, still without looking up
+    props: [ashgrove_roll]
+    lighting: firelight
+    text:
+      - {type: speech, speaker: lord_edric, text: "I will ask you not to speak, Wren. You have nothing to say to me. You are a stranger.", at: [0.355, 0.448], to: [0.512, 0.25]}
+  - id: p32
+    frame: inset
+    location: great_hall
+    characters: [wren]
+    pose: {wren: 'struck still'}
+    shot: extreme close-up of her eyes
+    action: the word goes through her like a cold wire
+    lighting: window light
+  - id: p33
+    frame: full
+    location: great_hall
+    characters: [lord_edric]
+    pose: {lord_edric: 'looking at the Examiner, his hand flat on the closed cover'}
+    shot: medium close-up
+    action: he lays his hand flat on the cover and looks at the examiner
+    props: [ashgrove_roll]
+    lighting: firelight
+    text:
+      - {type: speech, speaker: lord_edric, text: "The person you seek is no member of my household. I have no power over her and no duty to her.", at: [0.634, 0.548], to: [0.582, 0.231]}
+      - {type: speech, speaker: lord_edric, text: "She stands before you as a stranger. You may do with her as you see fit.", at: [0.259, 0.761], to: [0.552, 0.243]}
+  # ── Maribel ─────────────────────────────────────────────────────────────────
+  - id: p34
+    frame: wide
+    scene_break: true
+    location: great_hall
+    characters: [maribel, old_mags, lances]
+    pose: {maribel: 'running up the side of the table, hair coming down, crying out', old_mags: catching her at the end of the board, lances: unmoving along the screens}
+    camera: {at: [6.4, 9], look_at: [1.6, 12], lens: wide, height: eye}
+    positions: {maribel: [1.4, 12.6], old_mags: [1.2, 11.6]}
+    shot: wide shot
+    action: the elder daughter tears loose and runs up the length of the table with her hair coming down, her voice cracked right across; the old servant catches her at the end of the board; the knights don't move
+    lighting: window light
+    text:
+      - {type: speech, speaker: maribel, text: "Father, you can't. You can't, she's Wren! She didn't, you don't know, she was...", at: [0.324, 0.996], to: [0.448, 0.468]}
+  - id: p35
+    frame: full
+    location: great_hall
+    characters: [maribel]
+    pose: {maribel: 'mouth open on a word, eyes wide, stopping herself'}
+    shot: close-up
+    action: her mouth stays open on a word; her eyes go to her sister, to the examiner, to the white line of men against the wall; and she shuts it behind her teeth
+    lighting: window light
+  - id: p36
+    frame: full
+    location: great_hall
+    characters: [lord_edric]
+    pose: {lord_edric: not raising his voice}
+    shot: medium close-up
+    action: he doesn't raise his voice
+    lighting: firelight
+    text:
+      - {type: speech, speaker: lord_edric, text: "Maribel. Be silent.", at: [0.148, 0.051], to: [0.414, 0.311]}
+      - {type: speech, speaker: offpanel, text: "I won't!", at: [0.351, 0.439]}
+      - {type: speech, speaker: lord_edric, text: "You will go to your room. Now. Mags.", at: [0.708, 0.648], to: [0.529, 0.34]}
+  - id: p37
+    frame: full
+    location: great_hall
+    characters: [maribel]
+    pose: {maribel: 'looking at her sister, face crumpling, held back by the arms'}
+    shot: close-up
+    action: she looks at her father, and then at her sister, her face crumpling
+    lighting: window light
+    text:
+      - {type: narration, text: "She knows. She knows what it would cost."}
+  - id: p38
+    frame: full
+    location: great_hall
+    characters: [old_mags, maribel]
+    facing: {old_mags: back, maribel: back}
+    pose: {old_mags: 'taking her out through the screens', maribel: 'struggling, being led'}
+    camera: {at: [3, 10], look_at: [5, 1], lens: normal, height: eye}
+    positions: {old_mags: [4.4, 2], maribel: [4.8, 2.2]}
+    shot: medium shot from behind
+    action: the old servant takes her out, struggling, through the screens, and the door shuts
+    lighting: window light
+  # ── Is that all ─────────────────────────────────────────────────────────────
+  - id: p39
+    frame: full
+    scene_break: true
+    location: great_hall
+    characters: [wren]
+    pose: {wren: 'standing before the table in the blue gown, perfectly still'}
+    camera: {at: [2.6, 11.8], look_at: [4.6, 12.6], lens: normal, height: eye}
+    positions: {wren: [4.6, 12.6]}
+    shot: medium shot
+    action: she stands before the Roll in a blue gown she wore at fourteen with a hundred people looking
+    lighting: window light
+    text:
+      - {type: narration, text: "The bill. The sum that wouldn't come out right. It fitted everything I knew."}
+  - id: p40
+    frame: inset
+    location: manor_library
+    style_ref: false
+    characters: []
+    shot: close-up of a hand turning a cut palm up under a lamp, as a faded memory
+    action: a thin ink-stained hand turning a girl's cut palm up under a lamp; the image washed out like a memory
+    lighting: faded, desaturated memory tones with a soft white vignette
+    text:
+      - {type: narration, text: "And it didn't fit at all. Are you hurt? I let you go.", at: [0.168, 0.987]}
+  - id: p41
+    frame: full
+    location: great_hall
+    characters: [wren]
+    pose: {wren: 'looking at her father, voice not her own'}
+    shot: close-up
+    action: her voice isn't hers
+    lighting: window light
+    text:
+      - {type: speech, speaker: wren, text: "Father. Is that all?", at: [0.206, 0.59], to: [0.423, 0.421]}
+  - id: p42
+    frame: full
+    location: great_hall
+    characters: [lord_edric]
+    pose: {lord_edric: 'looking at her, something moving deep in his eyes, then gone'}
+    shot: extreme close-up of his eyes behind spectacles
+    action: for one second something moves deep in the back of his eyes, like a fish under ice; then it's gone
+    lighting: firelight
+  - id: p43
+    frame: inset
+    location: great_hall
+    characters: [lord_edric]
+    pose: {lord_edric: perfectly polite}
+    shot: close-up
+    action: his face is long and tired and perfectly polite
+    lighting: firelight
+    text:
+      - {type: speech, speaker: lord_edric, text: "Yes.", at: [0.093, 0.081], to: [0.405, 0.472]}
+  - id: p44
+    frame: full
+    location: great_hall
+    characters: [wren]
+    pose: {wren: 'anger rising in her face'}
+    shot: close-up
+    action: it's anger; it's up before she knows it
+    lighting: window light
+    text:
+      - {type: narration, text: "He stood there with the ink still wet and said yes, as if I'd asked him the hour."}
+  # ── It came by itself ───────────────────────────────────────────────────────
+  - id: p45
+    frame: tall
+    gap: pause
+    scene_break: true
+    location: great_hall
+    characters: [wren]
+    pose: {wren: 'standing rigid, eyes blazing gold, arms straight at her sides, fists closed, backs of the hands to the viewer, smooth and unmarked'}
+    camera: {at: [3, 12.2], look_at: [4.6, 12.6], lens: normal, height: low}
+    positions: {wren: [4.6, 12.6]}
+    shot: low medium shot
+    fx: [{power: wren, from: deep in her chest, to: her eyes, flow: strike, shape: 'her eyes blazing ember-gold, the whole iris lit like a coal, fine glowing ember lines up the sides of her neck, a warm gold light thrown out over the hall'}]
+    action: gold light pours from her eyes and lights every face and banner round her
+    lighting: a warm gold glare thrown from her eyes across the hall
+    scene: 'The great hall at Ashgrove. Her father has just struck her name from the family Roll and said yes, that is all. Wren''s anger has broken the hold she keeps on her power: her eyes blaze gold and light the whole hall. She did not mean to do it.'
+    injury: {wren: ''}
+    focus: [0.5, 0]
+    ratio: 1.5
+  - id: p46
+    frame: wide
+    location: great_hall
+    characters: [lances, household]
+    pose: {lances: hands dropping to their sword hilts, household: 'recoiling along the walls, a woman crying out in the gallery'}
+    camera: {at: [4.6, 13.2], look_at: [5.6, 3], lens: wide, height: eye}
+    positions: {lances: [5, 2.6], household: [7.6, 7]}
+    shot: wide shot down the hall
+    action: the knights' hands drop to their hilts; a cry goes up from the gallery, high and thin; the whole hall lit gold
+    lighting: gold light thrown down the hall
+    text:
+      - {type: speech, speaker: offpanel, text: "Radiant. Dawn above, that's no Ninth. She's Radiant...", at: [0.782, 0.174]}
+  - id: p47
+    frame: full
+    location: great_hall
+    characters: [lord_edric]
+    pose: {lord_edric: 'standing behind the Roll in the gold glare, looking straight into her eyes, not flinching, face white'}
+    shot: close-up
+    action: he stands in the full gold glare with his hand on the Roll, the light on his grey hair and spectacles, and looks into her eyes directly, steadily, for the first time in his life, and doesn't flinch; his face is white
+    lighting: gold glare on his face
+  - id: p48
+    frame: inset
+    location: great_hall
+    characters: [lord_edric]
+    pose: {lord_edric: an expression never seen on his face before}
+    shot: extreme close-up
+    action: an expression she has never seen on his face
+    lighting: gold light
+    text:
+      - {type: narration, text: "For one second I thought it was pride. No. It was only the light.", at: [0.289, 0.076]}
+  - id: p49
+    frame: full
+    location: great_hall
+    characters: [wren]
+    pose: {wren: 'swaying, the glow gone out of her, sweat on her face'}
+    shot: medium close-up
+    action: it goes out of her like water out of a basin; the hall comes dark; she sways with the heat on her face and the sweat cold on her back
+    lighting: dim, the gold gone
+  - id: p50
+    frame: full
+    location: great_hall
+    characters: [wren]
+    pose: {wren: 'standing alone in the middle of the empty floor, face cold'}
+    camera: {at: [5, 20], look_at: [4.6, 12.6], lens: wide, height: high}
+    positions: {wren: [4.6, 12.6]}
+    shot: high wide shot of her alone in the middle of the hall
+    action: the household is drawn up round the walls, about forty servants and tenants in a thin line, Petch's fourteen men in their own coats among them, and twenty knights in white in a double rank by the screens; between them a wide empty floor; she stands alone in the middle of it, and not one of them is someone she could go to
+    lighting: dim window light
+    text:
+      - {type: narration, text: "I had been given up in front of a crowd once before, by the man who stood at my back."}
+  - id: p51
+    frame: full
+    location: great_hall
+    characters: [lisle, lord_edric]
+    pose: {lisle: very soft, lord_edric: behind the Roll}
+    camera: {at: [5.4, 12], look_at: [3.2, 13.6], lens: normal, height: eye}
+    positions: {lisle: [3.8, 13.2], lord_edric: [2.6, 13.8]}
+    shot: medium two-shot
+    action: the examiner speaks very softly
+    props: [ashgrove_roll]
+    lighting: dim
+    text:
+      - {type: speech, speaker: lisle, text: "That will be in my report.", at: [0.14, 0.07], to: [0.413, 0.335]}
+      - {type: speech, speaker: lord_edric, text: "I am sure it will.", at: [0.41, 0.129], to: [0.655, 0.138]}
+  # ── Terms ───────────────────────────────────────────────────────────────────
+  - id: p52
+    frame: full
+    scene_break: true
+    location: great_hall
+    characters: [lisle]
+    pose: {lisle: 'folding the parchment, a reluctant respect'}
+    shot: medium close-up
+    action: he looks at the lord with a kind of reluctant respect, as at a man who has made a very expensive purchase
+    props: [lisle_writ]
+    lighting: dim
+    text:
+      - {type: speech, speaker: lisle, text: "The Church accepts the lord's declaration. The House does not answer for a stranger.", at: [0.292, 0.576], to: [0.378, 0.315]}
+      - {type: speech, speaker: lisle, text: "The Church will take the stranger herself.", at: [0.705, 0.66], to: [0.539, 0.354]}
+      - {type: speech, speaker: offpanel, text: "I assumed you would."}
+  - id: p53
+    frame: full
+    location: great_hall
+    characters: [lisle, crewe]
+    pose: {lisle: not looking at her, crewe: stepping forward}
+    camera: {at: [6.6, 9], look_at: [4, 9.4], lens: wide, height: eye}
+    positions: {lisle: [3.8, 11], crewe: [4.2, 7.6]}
+    shot: medium two-shot
+    action: he doesn't look at her; the captain steps forward
+    lighting: dim
+    text:
+      - {type: speech, speaker: lisle, text: "I have a physician in the column. Sister Aubrey. I had hoped that she would not be needed.", at: [0.272, 0.574], to: [0.314, 0.325]}
+      - {type: speech, speaker: lisle, text: "A rider, from the Ironhills, with a report... Captain.", at: [0.726, 0.66], to: [0.763, 0.344]}
+  - id: p54
+    frame: full
+    location: great_hall
+    characters: [lord_edric]
+    pose: {lord_edric: not looking toward the yard}
+    shot: close-up
+    action: he doesn't look toward the yard
+    lighting: firelight
+    text:
+      - {type: speech, speaker: lord_edric, text: "The Sister will give what she judges needful. I should like it written that I hope she judges it small.", at: [0.532, 0.629], to: [0.535, 0.347]}
+      - {type: speech, speaker: offpanel, text: "She will judge it as she is trained, my lord."}
+  - id: p55
+    frame: full
+    location: great_hall
+    characters: [lord_edric]
+    pose: {lord_edric: voice not quite level}
+    shot: close-up
+    action: for the first time his voice isn't quite level; behind him the log falls in and sparks go up
+    lighting: firelight, sparks
+    text:
+      - {type: speech, speaker: offpanel, text: "It is customary to leave the person in the household's charge until the road. I think, after what I've seen, that it can't be done.", at: [0.296, 0.74]}
+      - {type: speech, speaker: lord_edric, text: "No. I do not suppose it can.", at: [0.723, 0.801], to: [0.508, 0.445]}
+  - id: p56
+    frame: full
+    location: great_hall
+    characters: [lord_edric]
+    pose: {lord_edric: quite dry}
+    shot: medium close-up
+    action: his voice is quite dry
+    lighting: firelight
+    text:
+      - {type: speech, speaker: lord_edric, text: "That the Church makes no inquiry into any household, or any person to whom this stranger has ever shown a kindness.", at: [0.324, 0.741], to: [0.518, 0.378]}
+      - {type: speech, speaker: lord_edric, text: "I should like it set down.", at: [0.737, 0.526], to: [0.533, 0.379]}
+  - id: p57
+    frame: full
+    location: great_hall
+    characters: [lisle]
+    pose: {lisle: a small correct bow}
+    shot: medium close-up
+    action: he makes a small correct bow
+    lighting: dim
+    text:
+      - {type: speech, speaker: lisle, text: "It is already set down. I'm sorry for it, Lord Ashgrove. I was told that it was a difficult house.", at: [0.321, 0.455], to: [0.571, 0.299]}
+      - {type: speech, speaker: offpanel, text: "It was."}
+  # ── Out ─────────────────────────────────────────────────────────────────────
+  - id: p58
+    frame: full
+    scene_break: true
+    location: great_hall
+    characters: [lances, wren]
+    pose: {lances: 'four knights in white around her, one at each arm, one before, one behind', wren: 'walking with her head up between them'}
+    camera: {at: [5, 1.6], look_at: [4.6, 9], lens: normal, height: eye}
+    positions: {wren: [4.8, 7], lances: [4.8, 7]}
+    shot: medium shot down the hall
+    action: four of them come from the line without a word and take her arms, not hurting her; she walks with her head up
+    lighting: dim window light
+  - id: p59
+    frame: full
+    location: great_hall
+    characters: [lady_isolde]
+    pose: {lady_isolde: 'standing by the table, eyes down, holding a small square folded napkin flat against her breast with both hands'}
+    camera: {at: [4.4, 11.4], look_at: [1.4, 12.6], lens: normal, height: eye}
+    positions: {lady_isolde: [1.4, 12.6]}
+    shot: medium close-up
+    action: the lady hasn't moved; she has picked up the napkin and folded it small and square, and holds it flat against her breast with both hands, as one holds a letter not yet opened; she doesn't look up
+    props: [isolde_napkin]
+    lighting: dim
+  - id: p60
+    frame: full
+    location: great_hall
+    characters: [lord_edric]
+    pose: {lord_edric: 'standing behind the closed Roll with his hand on it, face grey as ash, looking at the cover'}
+    camera: {at: [4.6, 12.0], look_at: [2.6, 13.8], lens: normal, height: eye}
+    positions: {lord_edric: [2.6, 13.8]}
+    shot: medium shot
+    action: the lord stands behind the Roll with his hand on the closed book, his face grey as ash, looking at the cover, not at her; the book lies in a plain oblong oak case with straight sides and square corners, seen straight on, its lid open flat
+    props: [ashgrove_roll]
+    lighting: dim firelight
+  # ── The cup ─────────────────────────────────────────────────────────────────
+  - id: p61
+    frame: wide
+    scene_break: true
+    location: manor_gate
+    characters: [sister_aubrey, wren, lances, crewe]
+    pose: {sister_aubrey: 'by the mounting block with a covered tray, not meeting her eyes', wren: 'held by two knights', lances: 'two knights holding her arms, one behind with his hands on her shoulders', crewe: 'standing in front with his arms folded'}
+    camera: {at: [18, 36], look_at: [25, 41], lens: normal, height: eye}
+    positions: {sister_aubrey: [26.5, 41.5], wren: [24, 40], lances: [24, 40], crewe: [22.5, 38.5]}
+    shot: medium wide shot of the forecourt
+    action: in the sunny forecourt a woman in a nun's grey habit stands by the mounting block with a covered tray; two knights hold the girl's arms; the captain stands in front with his arms folded
+    props: [cup_tray]
+    lighting: bright sun
+  - id: p62
+    frame: inset
+    location: manor_gate
+    characters: []
+    style_ref: panels/22-p07.png
+    shot: close-up of a tray
+    action: on the tray a white jar with the wheel of the dawn on its stopper and a plain horn cup
+    props: [dawnmilk_jar]
+    lighting: sun
+    text:
+      - {type: narration, text: "Lilies."}
+  - id: p63
+    frame: full
+    location: manor_gate
+    characters: [sister_aubrey]
+    pose: {sister_aubrey: 'speaking to the cup, not to her'}
+    shot: close-up
+    action: the woman in grey says it to the cup
+    lighting: sun
+    text:
+      - {type: speech, speaker: sister_aubrey, text: "It will not hurt. It's only milk.", at: [0.172, 0.591], to: [0.449, 0.353]}
+      - {type: speech, speaker: offpanel, text: "I know what it is."}
+      - {type: speech, speaker: sister_aubrey, text: "I am so sorry.", at: [0.728, 0.695], to: [0.542, 0.37]}
+  - id: p64
+    frame: full
+    location: manor_gate
+    characters: [wren, sister_aubrey, lances]
+    pose: {wren: 'head held back by gentle hands, drinking from a horn cup', sister_aubrey: 'tipping the horn cup against her lips', lances: 'holding her head and arms gently'}
+    camera: {at: [22, 37], look_at: [24.6, 40.6], lens: normal, height: eye}
+    positions: {wren: [24, 40], sister_aubrey: [25, 41], lances: [24, 40]}
+    shot: close shot
+    action: they don't hold her nose; they hold her head; the woman in grey tips the cup and she drinks the whole of it, because it's only a question of time
+    lighting: sun
+  - id: p65
+    frame: full
+    location: manor_gate
+    characters: [wren]
+    pose: {wren: 'head tipped back, eyes shut, colour draining from her face, arms held down at her sides out of frame'}
+    shot: close-up
+    action: the drugged drink goes down and the strength goes out of her; her hands are not in the picture
+    lighting: sun, her face going grey
+    text:
+      - {type: narration, text: "It was a lock. The Draw went, like a hand taken off a rope."}
+    scene: The yard at Ashgrove, in the sun. Sister Aubrey has just made Wren drink a cup of dawnmilk, which shuts off her power. Two Lances hold her arms.
+    injury: {wren: her face gone grey and slack}
+  - id: p66
+    frame: inset
+    location: manor_gate
+    characters: [wren]
+    pose: {wren: 'only her hand in frame, fingers going slack and pale'}
+    shot: extreme close-up
+    action: the cold comes into her fingers
+    lighting: sun
+    text:
+      - {type: narration, text: "I'm going to die in a gutter with Halden's face over me."}
+  - id: p67
+    frame: full
+    gap: pause
+    location: manor_gate
+    characters: [wren]
+    pose: {wren: 'eyes shut, very still, a faint flicker of awareness'}
+    shot: extreme close-up
+    action: and it comes to the very bottom, to the last door, and stops, like water at a stone
+    lighting: sun
+    text:
+      - {type: narration, text: "There was a door that the milk could not find."}
+      - {type: narration, text: "It didn't take it."}
+  - id: p68
+    frame: full
+    location: manor_gate
+    characters: [wren, lances]
+    pose: {wren: 'sagging, knees gone, head rolled, hair in her face', lances: 'taking her weight by the arms'}
+    camera: {at: [20, 37], look_at: [24, 40], lens: normal, height: eye}
+    positions: {wren: [24, 40], lances: [24, 40]}
+    shot: medium shot
+    action: she lets her knees go slowly as a girl's do, lets her head roll and her mouth go slack, and hangs from the arms of two men in white; the empty cup rolls on the cobbles
+    props: [horn_cup]
+    lighting: sun
+  - id: p69
+    frame: full
+    location: manor_gate
+    characters: [sister_aubrey, crewe]
+    pose: {sister_aubrey: soft, crewe: 'arms folded, looking at the girl'}
+    camera: {at: [20, 38], look_at: [24.5, 40], lens: normal, height: eye}
+    positions: {sister_aubrey: [26, 41.4], crewe: [22.5, 38.8]}
+    shot: medium two-shot
+    action: the woman in grey and the captain
+    lighting: sun
+    text:
+      - {type: speech, speaker: sister_aubrey, text: "There. It's done. It will hold till dusk. I'd give her another at dusk, and every dawn and dusk after. She's very strong.", at: [0.31, 0.684], to: [0.334, 0.38]}
+  - id: p70
+    frame: full
+    location: manor_gate
+    characters: [crewe]
+    pose: {crewe: 'looking at her for a good while, pleasant'}
+    shot: close-up
+    action: the man with the scar stands looking at her for a good while
+    lighting: sun
+    text:
+      - {type: speech, speaker: crewe, text: "Then she's a very ordinary girl, and I shall be very glad to be rid of her.", at: [0.277, 0.618], to: [0.402, 0.288]}
+      - {type: narration, text: "That is a man who does not believe a word of it."}
+  # ── The cart ────────────────────────────────────────────────────────────────
+  - id: p71
+    frame: full
+    scene_break: true
+    location: manor_gate
+    characters: []
+    style_ref: panels/22-p07.png
+    shot: medium wide shot of a black prison cart at the foot of the drive
+    action: at the foot of the drive a black box on wheels, iron-banded, a barred slit at the back, two plain bays, a knight on the box and one at either wheel
+    props: [prison_cart]
+    lighting: sun
+  - id: p72
+    frame: full
+    location: cart_inside
+    characters: [wren]
+    pose: {wren: 'lying limp on her back on the plank bench, eyes shut, iron cuffs on her wrists, her hands folded one over the other in her lap, the backs of both hands smooth and unmarked, ankles chained to a ring in the floor'}
+    shot: medium shot inside the cart
+    action: she lies on the bench in the dark with her hands folded and her ankles chained to a ring in the floor; the door at the end of the cart is closing and the last strip of daylight narrows across her
+    props: [church_chains]
+    lighting: dark, a thin strip of light from the slit
+    text:
+      - {type: sfx, text: "KLUNK"}
+    injury: {wren: ''}
+    scene: Inside the closed black prison cart at Ashgrove. Wren has been drugged with dawnmilk, and two Lances have just laid her on the plank bench and chained her. She seems to be unconscious. The cart has not moved off yet.
+  - id: p73
+    frame: inset
+    location: cart_inside
+    characters: [wren]
+    pose: {wren: 'lying on the plank bench, cheek against the old wood, eyes opening a crack in the dark, her hands out of frame'}
+    shot: extreme close-up
+    action: lying with her cheek on the old wood, she opens her eyes a crack in the dark
+    lighting: near dark, one strip of daylight from the barred slit
+    text:
+      - {type: narration, text: "It was there. Cold, very faint, whole. Five days on the King's Road. Think."}
+    scene: Inside the closed black prison cart on the King's Road. Wren, drugged with dawnmilk but secretly awake, is chained to a ring in the floor and shackled at the wrists. The cart has not moved off yet. She is pretending to be unconscious.
+    injury: {wren: ''}
+  - id: p74
+    frame: bleed
+    location: manor_gate
+    characters: [household, petch, levy_men, ned_coster]
+    pose: {household: 'standing silent in a line along the edge of the gravel, caps off, aprons over the laundry maids'' faces', petch: 'at the head of them with his spear grounded, jaw set', levy_men: 'fourteen men in their own coats, hats off', ned_coster: 'at the end with his hat crushed in his hands'}
+    camera: {at: [20, 14], look_at: [22, 4], lens: wide, height: eye}
+    positions: {petch: [24, 10], levy_men: [24.5, 7], household: [19.5, 8], ned_coster: [24.5, 4]}
+    shot: wide shot through a barred slit
+    action: through the barred slit at the back, as the cart comes down the drive, the household stands in a line on either side of the gravel, silent in the cold bright morning; the old gamekeeper at the head of his fourteen, spear grounded
+    lighting: cold bright morning
+  - id: p75
+    frame: full
+    location: manor_gate
+    characters: [petch]
+    pose: {petch: 'bringing his fist to his breast'}
+    camera: {at: [22, 6], look_at: [24, 10], lens: normal, height: eye}
+    positions: {petch: [24, 10]}
+    shot: medium shot through bars
+    action: as the cart passes him he brings his fist to his breast, the sign a levy man gives the sergeant who has brought them home
+    lighting: morning sun
+  - id: p76
+    frame: wide
+    location: manor_gate
+    characters: [levy_men, lances, wren]
+    pose: {levy_men: 'fourteen men in their own coats standing in one line along the grass verge at the side of the drive, well clear of the gravel, each bringing his fist to his breast as the cart passes, one after another down the line', lances: 'two mounted knights in white riding at the cart wheels, glancing at each other'}
+    camera: {at: [22, 2], look_at: [24.5, 9], lens: wide, height: eye}
+    positions: {levy_men: [25.5, 7], lances: [23.2, 4]}
+    shot: wide shot along a line of men
+    action: the closed prison cart rolls down the middle of the drive between the gates; along the verge beside it the fourteen levy men stand in a line out of its way and bring their fists to their breasts, one after another, honouring the girl inside as she passes; the knights at the wheels look at one another; nobody says a word
+    lighting: morning sun
+    props: [prison_cart]
+    unseen: [wren]
+  - id: p77
+    frame: inset
+    location: manor_gate
+    characters: [ned_coster]
+    pose: {ned_coster: 'at the end of the line with his hat crushed in his big hands, face working'}
+    shot: close-up through bars
+    action: at the end of the line the young farmer with his hat crushed in his big hands, his face working
+    lighting: morning sun
+    text:
+      - {type: narration, text: "I'd dragged him out of a ford by the collar, and he'd never known who it was.", at: [-0.006, 0.858]}
+  - id: p78
+    frame: full
+    location: manor_gate
+    characters: [groom]
+    pose: {groom: 'standing in a stable doorway leaning on a pitchfork, his one hand white on the shaft, lips shaping a word'}
+    camera: {at: [30, 30], look_at: [39.5, 32], lens: normal, height: eye}
+    positions: {groom: [39.4, 32]}
+    shot: medium shot through bars
+    action: in a stable doorway a long thin freckled man leans on a pitchfork he doesn't need, his one hand white on the shaft; his eyes meet hers through the bars and his lips say a word she can't hear
+    props: [pitchfork]
+    lighting: morning sun
+    text:
+      - {type: narration, text: "Ten."}
+  - id: p79
+    frame: tall
+    location: manor_front
+    characters: []
+    style_ref: panels/22-p07.png
+    shot: low shot up at a grey house front from the gate
+    action: the house standing up out of the mist, grey and silent, a ladder leaning on the end wall; at a first-floor window the edge of a heavy green velvet curtain lifted a hand's breadth, a pale hand holding the cloth
+    lighting: morning mist
+  - id: p80
+    frame: inset
+    location: cart_inside
+    characters: [wren]
+    pose: {wren: 'only her two shackled hands in frame, lying flat in her dark blue lap, fingers straight and together, backs of both hands to the viewer, smooth and unmarked'}
+    shot: extreme close-up
+    action: her two hands in iron cuffs lie flat in her lap, fingers straight and together, like a salute nobody can see
+    props: [church_chains]
+    lighting: a strip of light from the slit
+    scene: Inside the closed black prison cart on the King's Road. Wren, drugged with dawnmilk but secretly awake, is chained to a ring in the floor and shackled at the wrists. Through the barred slit she has just seen her mother's hand at the curtain, and this is the only goodbye she can make.
+    injury: {wren: ''}
+  - id: p81
+    frame: full
+    location: valley_road
+    characters: [lances, lance_greys]
+    pose: {lances: the long column of riders in white closing round a black cart, lance_greys: walking}
+    shot: wide shot of a column on a road
+    action: the curtain falls; the cart goes out onto the road and the long column of white closes round it; the gravel gives place to dust
+    props: [prison_cart]
+    lighting: morning
+    text:
+      - {type: narration, text: "Not yet, I told it."}

@@ -2,6 +2,7 @@
 """Build the audio script for a chapter from its prose and its voice labels.
 
     build.py ch-20          # check and write audio/scripts/ch-20.json
+    build.py rw-11          # new chapter 11 of the rewrite (prose/rewrite/ch-11.md, labels/rw-11.txt)
     build.py all            # every chapter that has a labels file
 
 Inputs:

@@ -15,6 +15,7 @@ left and right, and a camera inside the treehouse never shows the treehouse.
 import math
 
 HALF_FOV = {"tele": 15, "normal": 30, "wide": 45}     # half the horizontal view angle, degrees
+MAX_MAP_PX = 4000                                     # longest side of a drawn map, px (image APIs refuse huge files)
 HEIGHTS = {"eye": "eye-level", "low": "low angle, camera near the ground looking up",
            "high": "high angle looking down", "overhead": "steep overhead view looking down"}
 
@@ -161,14 +162,20 @@ def draw_map(map_, path, camera=None, positions=None, title=None):
     """Top-down plan as a PNG: landmarks, viewpoints, and optionally a camera's view cone."""
     from PIL import Image, ImageDraw, ImageFont
     W, H = map_["size"]
-    s = max(40, 900 / max(W, H))  # px per metre
+    # px per metre: at least 40 so small rooms stay legible, but the long side never past MAX_MAP_PX
+    # (a 2000 m valley at 40 px/m came out 80080 px wide and the image API refused it).
+    s = min(max(40, 900 / max(W, H)), MAX_MAP_PX / max(W, H))
     pad = 40
     img = Image.new("RGB", (int(W * s + 2 * pad), int(H * s + 2 * pad)), "white")
     d = ImageDraw.Draw(img)
     font = ImageFont.load_default(size=14)
     P = lambda x, y: (pad + x * s, pad + (H - y) * s)       # y up on the map, down in the image
     d.rectangle([P(0, H), P(W, 0)], outline=(180, 180, 180))
-    for name, lm in (map_.get("landmarks") or {}).items():
+    # big areas first, then lines and points on top, so a valley floor never hides the beck across it
+    lms = sorted((map_.get("landmarks") or {}).items(),
+                 key=lambda kv: (0, -kv[1]["size"][0] * kv[1]["size"][1]) if "size" in kv[1] and "line" not in kv[1]
+                 else (1, 0) if "line" in kv[1] else (2, 0))
+    for name, lm in lms:
         if "line" in lm:
             d.line([P(*p) for p in lm["line"]], fill=(110, 80, 50), width=4)
             mid = lm["line"][len(lm["line"]) // 2]

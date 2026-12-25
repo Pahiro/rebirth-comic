@@ -462,7 +462,7 @@
    "n": 61,
    "voice": "WREN_YOUNG",
    "role": "dialogue",
-   "text": "\"All of it. Every word. The numbers on the hems. The cottages. The cots. The wards in the day shift and the whistle at six. Joss, in the kitchen. The man on the stool at the door. The cook's girl, who said what isolation was.\"",
+   "text": "\"All of it. Everything you saw. The numbers on the hems. The cots. The grey wagon from Cross Keys.\"",
    "direction": "slow, giving orders",
    "pause_after": 0.25
   },
@@ -477,7 +477,7 @@
    "n": 63,
    "voice": "WREN_YOUNG",
    "role": "dialogue",
-   "text": "\"Tell him that there are children in that place who will not see the winter. Tell him the Church sends them in a grey wagon from Cross Keys. Tell him the physician wrote fever on me, in his own hand, in the Church's own book. Tell him that he's to make it known to anyone he can. The Sisters, and the free companies, and men who don't like the Church much.\"",
+   "text": "\"Tell him there are children in that place who won't see the winter. And tell him the physician wrote fever on me, in his own hand. He'll know what that's worth.\"",
    "stress": [
     "fever"
    ],
@@ -525,7 +525,7 @@
    "n": 69,
    "voice": "WREN_YOUNG",
    "role": "dialogue",
-   "text": "\"Say there is a child at Cobb's Ford who is not to be on any list. He's to find a place for her. A quiet one, that nobody knows, not even the Fenns. I'll send for her. It'll be a week. It may be less. And when you've given him all of it, you're to come back, with the girl, to the old bridge below Cobb's Ford, and wait there at every dawn. Somebody will come with a message that's mine.\"",
+   "text": "\"Say there's a child at Cobb's Ford who's to be on nobody's list. He's to find her a quiet place, that not even the Fenns know. Then you come back to the old bridge below the ford, and wait there every dawn. Somebody will come from me.\"",
    "direction": "gently",
    "pause_after": 0.5
   },
@@ -820,7 +820,7 @@
    "n": 109,
    "voice": "HOB",
    "role": "dialogue",
-   "text": "\"He'd have ridden to Ashgrove first. For the paper. And then to Solmere for the Church.\"",
+   "text": "\"He's been to the Church.\"",
    "pause_after": 0.5
   },
   {
@@ -1862,7 +1862,7 @@
    "n": 249,
    "voice": "EDRIC",
    "role": "dialogue",
-   "text": "\"Not tomorrow. This Clement will go to Solmere with his book. There is the Court, and the Luminant, and somebody in a grey coat will take horse. I should think five days, or six. They will have a writ.\"",
+   "text": "\"Not tomorrow. Five days, I should think, or six.\"",
    "direction": "level",
    "pause_after": 0.25
   },
@@ -1877,7 +1877,7 @@
    "n": 251,
    "voice": "EDRIC",
    "role": "dialogue",
-   "text": "\"A baron is dead who was a friend of the Church, and he was killed by a daughter of this house. A lord answers for his household. They will ask me to deliver the person of the one who did it.\"",
+   "text": "\"A baron is dead who was a friend of the Church, and a daughter of this house killed him. A lord answers for his household. They will ask me to give her up.\"",
    "direction": "level",
    "pause_after": 0.5
   },
@@ -1981,7 +1981,7 @@
    "n": 265,
    "voice": "EDRIC",
    "role": "dialogue",
-   "text": "\"The paper, at least, is out of it. The Baron put it back a quarter, in writing, the morning you rode out; it was his half of the bargain. It goes to his heir with the rest of him, a cousin at Solmere who has never seen the depot and will want money, not a road. And I am told, by nobody, that there is grain at Wendle which will sell at the frost. I have not asked whose.\"",
+   "text": "\"The debt, at least, is out of it. It goes to his heir, who will want money, not a road. And I am told, by nobody, that there is grain at Wendle which will sell at the frost. I have not asked whose.\"",
    "direction": "dry; a sum already done",
    "pause_after": 0.5
   },
@@ -2109,27 +2109,12 @@
    "n": 282,
    "voice": "EDRIC",
    "role": "dialogue",
-   "text": "\"A person who is gone is a gap in a household, and the Church writes a gap into an attainder the day a writ goes unanswered. A person who is here is a person, and I know how to answer for a person. It is the difference of one word, Wren, and I have some experience of what one word costs.\"",
-   "direction": "not looking up; a sum",
-   "pause_after": 0.25
-  },
-  {
-   "n": 283,
-   "voice": "WREN_NARRATOR",
-   "role": "narration",
-   "text": "He went on.",
-   "pause_after": 0.25
-  },
-  {
-   "n": 284,
-   "voice": "EDRIC",
-   "role": "dialogue",
-   "text": "\"And a girl who vanishes is searched for among everyone she has been seen with. I should prefer that the Church look for you where I can see it.\"",
+   "text": "\"If you run, they take the house in your place, and then they look for you anyway, among everyone you have ever been seen with. I should prefer that the Church look for you where I can see it.\"",
    "direction": "not looking up; a sum",
    "pause_after": 0.5
   },
   {
-   "n": 285,
+   "n": 283,
    "voice": "WREN_YOUNG",
    "role": "dialogue",
    "text": "\"You're keeping me here to be taken.\"",
@@ -2137,7 +2122,7 @@
    "pause_after": 0.5
   },
   {
-   "n": 286,
+   "n": 284,
    "voice": "EDRIC",
    "role": "dialogue",
    "text": "\"I am keeping you where I can add you up.\"",
@@ -2145,14 +2130,14 @@
    "pause_after": 0.5
   },
   {
-   "n": 287,
+   "n": 285,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "He said it quite gently.",
    "pause_after": 0.5
   },
   {
-   "n": 288,
+   "n": 286,
    "voice": "EDRIC",
    "role": "dialogue",
    "text": "\"I shall not tell you what I shall do,\"",
@@ -2160,14 +2145,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 289,
+   "n": 287,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "said my father.",
    "pause_after": 0.5
   },
   {
-   "n": 290,
+   "n": 288,
    "voice": "EDRIC",
    "role": "dialogue",
    "text": "\"I will not say it, because I do not know. And because if I said it, you would argue.\"",
@@ -2175,14 +2160,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 291,
+   "n": 289,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "He took up the pen.",
    "pause_after": 0.25
   },
   {
-   "n": 292,
+   "n": 290,
    "voice": "EDRIC",
    "role": "dialogue",
    "text": "\"Go to bed. Wash your hand. Say nothing to your mother, nothing to your sister. When they come, I will say what is to be said.\"",
@@ -2190,14 +2175,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 293,
+   "n": 291,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "He looked up.",
    "pause_after": 0.25
   },
   {
-   "n": 294,
+   "n": 292,
    "voice": "EDRIC",
    "role": "dialogue",
    "text": "\"I should like it, if you do not mind, if for once in your life you would do as you are told.\"",
@@ -2205,42 +2190,42 @@
    "pause_after": 0.5
   },
   {
-   "n": 295,
+   "n": 293,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I stood. I looked at him a moment longer, at his thin stooped back and the lamp on his hair, and the cold clear colourless eyes behind the glass.",
    "pause_after": 0.5
   },
   {
-   "n": 296,
+   "n": 294,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "In the whole of that talk he had never once said that I'd been wrong.",
    "pause_after": 2.0
   },
   {
-   "n": 297,
+   "n": 295,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "Maribel was on the stairs.",
    "pause_after": 0.5
   },
   {
-   "n": 298,
+   "n": 296,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "She sat on the fourth step from the bottom, in her stockings, in the dark, with her knees under her chin and her hair down her back. I don't know how long she had been there. I had come out of the library and shut the door, and put my back to it, and found myself looking at her across the black-and-white floor of the hall.",
    "pause_after": 0.5
   },
   {
-   "n": 299,
+   "n": 297,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "She didn't speak. She looked at me. She looked at Hob's coat, and the cap in my hand, and the cropped hair underneath, and the strip of rag, and my face. Her own was perfectly white.",
    "pause_after": 0.5
   },
   {
-   "n": 300,
+   "n": 298,
    "voice": "MARIBEL",
    "role": "dialogue",
    "text": "\"You came back,\"",
@@ -2248,21 +2233,21 @@
    "pause_after": 0.25
   },
   {
-   "n": 301,
+   "n": 299,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "said Maribel.",
    "pause_after": 0.5
   },
   {
-   "n": 302,
+   "n": 300,
    "voice": "WREN_YOUNG",
    "role": "dialogue",
    "text": "\"Yes.\"",
    "pause_after": 0.5
   },
   {
-   "n": 303,
+   "n": 301,
    "voice": "MARIBEL",
    "role": "dialogue",
    "text": "\"You said a fortnight.\"",
@@ -2270,14 +2255,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 304,
+   "n": 302,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "She got to her feet.",
    "pause_after": 0.25
   },
   {
-   "n": 305,
+   "n": 303,
    "voice": "MARIBEL",
    "role": "dialogue",
    "text": "\"It was sixteen days. I counted.\"",
@@ -2285,21 +2270,21 @@
    "pause_after": 0.5
   },
   {
-   "n": 306,
+   "n": 304,
    "voice": "WREN_YOUNG",
    "role": "dialogue",
    "text": "\"Mari.\"",
    "pause_after": 0.5
   },
   {
-   "n": 307,
+   "n": 305,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "She came down the last steps and took my hand, the one with the rag, and looked at the rag.",
    "pause_after": 0.25
   },
   {
-   "n": 308,
+   "n": 306,
    "voice": "MARIBEL",
    "role": "dialogue",
    "text": "\"Never mind,\"",
@@ -2307,14 +2292,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 309,
+   "n": 307,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "she said, very fast.",
    "pause_after": 0.25
   },
   {
-   "n": 310,
+   "n": 308,
    "voice": "MARIBEL",
    "role": "dialogue",
    "text": "\"Is it over?\"",
@@ -2325,14 +2310,14 @@
    "pause_after": 0.5
   },
   {
-   "n": 311,
+   "n": 309,
    "voice": "WREN_YOUNG",
    "role": "dialogue",
    "text": "\"No.\"",
    "pause_after": 0.5
   },
   {
-   "n": 312,
+   "n": 310,
    "voice": "MARIBEL",
    "role": "dialogue",
    "text": "\"No.\"",
@@ -2340,14 +2325,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 313,
+   "n": 311,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "She said it flatly. Then she crossed the floor, and put her cold arms round my neck, in her stockings, in the hall, and held on so hard that it hurt. She shook. I felt it go through her, from her shoulders to her heels, once, and be put away. She stood back. She took my face in her two cold hands and looked at it as if she'd lost it.",
    "pause_after": 0.5
   },
   {
-   "n": 314,
+   "n": 312,
    "voice": "MARIBEL",
    "role": "dialogue",
    "text": "\"What do you need?\"",
@@ -2355,14 +2340,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 315,
+   "n": 313,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "said my sister.",
    "pause_after": 0.5
   },
   {
-   "n": 316,
+   "n": 314,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I had not meant to say it. I'd meant to wait. I'd planned to ask her in the morning, over bread, with the door shut. But she stood there with her hands on my face, and I looked at her, and I thought: she'll never ask.",
@@ -2372,28 +2357,28 @@
    "pause_after": 0.5
   },
   {
-   "n": 317,
+   "n": 315,
    "voice": "WREN_YOUNG",
    "role": "dialogue",
    "text": "\"I need you to go to Cobb's Ford,\"",
    "pause_after": 0.25
   },
   {
-   "n": 318,
+   "n": 316,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I said.",
    "pause_after": 0.5
   },
   {
-   "n": 319,
+   "n": 317,
    "voice": "MARIBEL",
    "role": "dialogue",
    "text": "\"Tomorrow.\"",
    "pause_after": 0.5
   },
   {
-   "n": 320,
+   "n": 318,
    "voice": "WREN_YOUNG",
    "role": "dialogue",
    "text": "\"At dawn. As you would on any first Dawnday, with the basket, and the groom. It mustn't look like anything.\"",
@@ -2401,14 +2386,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 321,
+   "n": 319,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "My voice was very low.",
    "pause_after": 0.25
   },
   {
-   "n": 322,
+   "n": 320,
    "voice": "WREN_YOUNG",
    "role": "dialogue",
    "text": "\"Marta will know. You're to bring Rook out. Not in the cart, not through the lane. By the hill road. A boy called Nib will be waiting at the old bridge below the ford within three days, with a message that's mine. If he isn't there yet, you wait. You'll give her to him.\"",
@@ -2416,28 +2401,28 @@
    "pause_after": 0.5
   },
   {
-   "n": 323,
+   "n": 321,
    "voice": "MARIBEL",
    "role": "dialogue",
    "text": "\"Rook.\"",
    "pause_after": 0.5
   },
   {
-   "n": 324,
+   "n": 322,
    "voice": "WREN_YOUNG",
    "role": "dialogue",
    "text": "\"And you'll tell no one.\"",
    "pause_after": 0.5
   },
   {
-   "n": 325,
+   "n": 323,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "She looked at me. I saw the question go across her face. I saw her look at it, and weigh it, and put it away.",
    "pause_after": 0.5
   },
   {
-   "n": 326,
+   "n": 324,
    "voice": "MARIBEL",
    "role": "dialogue",
    "text": "\"Why?\"",
@@ -2445,21 +2430,21 @@
    "pause_after": 0.25
   },
   {
-   "n": 327,
+   "n": 325,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "she said, softly, as if she were speaking of the weather.",
    "pause_after": 0.5
   },
   {
-   "n": 328,
+   "n": 326,
    "voice": "WREN_YOUNG",
    "role": "dialogue",
    "text": "\"Because the Church is coming for me. And they'll look for who else I've been seen with.\"",
    "pause_after": 0.5
   },
   {
-   "n": 329,
+   "n": 327,
    "voice": "MARIBEL",
    "role": "dialogue",
    "text": "\"There'll be a clerk on that lane. You heard what Brother Clement said about the visits.\"",
@@ -2467,7 +2452,7 @@
    "pause_after": 0.5
   },
   {
-   "n": 330,
+   "n": 328,
    "voice": "WREN_YOUNG",
    "role": "dialogue",
    "text": "\"I did.\"",
@@ -2475,7 +2460,7 @@
    "pause_after": 0.5
   },
   {
-   "n": 331,
+   "n": 329,
    "voice": "MARIBEL",
    "role": "dialogue",
    "text": "\"All right,\"",
@@ -2483,21 +2468,21 @@
    "pause_after": 0.25
   },
   {
-   "n": 332,
+   "n": 330,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "said Maribel.",
    "pause_after": 0.5
   },
   {
-   "n": 333,
+   "n": 331,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "She didn't say anything else. She let go of my face. She stood very straight in the hall in her stockings, with her hair down, and said, in a voice I'd heard once, at my Kindling, telling a hall what it could do with its stone,",
    "pause_after": 0.25
   },
   {
-   "n": 334,
+   "n": 332,
    "voice": "MARIBEL",
    "role": "dialogue",
    "text": "\"I'll need the grey cloak. And Mags. And I'll want to leave at five, and say that I'm for the chapel.\"",
@@ -2505,14 +2490,14 @@
    "pause_after": 0.5
   },
   {
-   "n": 335,
+   "n": 333,
    "voice": "WREN_YOUNG",
    "role": "dialogue",
    "text": "\"Mari.\"",
    "pause_after": 0.5
   },
   {
-   "n": 336,
+   "n": 334,
    "voice": "MARIBEL",
    "role": "dialogue",
    "text": "\"No. I haven't the time to be thanked.\"",
@@ -2520,14 +2505,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 337,
+   "n": 335,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "She turned.",
    "pause_after": 0.25
   },
   {
-   "n": 338,
+   "n": 336,
    "voice": "MARIBEL",
    "role": "dialogue",
    "text": "\"Go and wash that hand.\"",
@@ -2535,42 +2520,42 @@
    "pause_after": 2.0
   },
   {
-   "n": 339,
+   "n": 337,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "My mother was on the landing.",
    "pause_after": 0.5
   },
   {
-   "n": 340,
+   "n": 338,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "She stood at the turn of the stair in the grey light of a candle, with a basin in her hands and a clean white cloth over her arm, in her good dark gown. She'd have been there, I think, for the whole of the time. She'd have heard every word, and been silent, as she was silent in every room of that house.",
    "pause_after": 0.5
   },
   {
-   "n": 341,
+   "n": 339,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "She looked at me. Her eyes went to the rag on my hand, and then to my face, and stayed.",
    "pause_after": 0.5
   },
   {
-   "n": 342,
+   "n": 340,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "She did not say anything. She held out the basin.",
    "pause_after": 0.5
   },
   {
-   "n": 343,
+   "n": 341,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I took it. Our fingers touched. It was a cold small hand with the ring on it, and it shook, and she pulled it back as if the china had burned.",
    "pause_after": 0.5
   },
   {
-   "n": 344,
+   "n": 342,
    "voice": "ISOLDE",
    "role": "dialogue",
    "text": "\"Mags has the nursery lit,\"",
@@ -2578,14 +2563,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 345,
+   "n": 343,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "said my mother. Her voice was perfectly steady.",
    "pause_after": 0.25
   },
   {
-   "n": 346,
+   "n": 344,
    "voice": "ISOLDE",
    "role": "dialogue",
    "text": "\"There is broth. You'll wish to sleep in your clothes. You always do.\"",
@@ -2593,14 +2578,14 @@
    "pause_after": 0.5
   },
   {
-   "n": 347,
+   "n": 345,
    "voice": "WREN_YOUNG",
    "role": "dialogue",
    "text": "\"Mother.\"",
    "pause_after": 0.5
   },
   {
-   "n": 348,
+   "n": 346,
    "voice": "ISOLDE",
    "role": "dialogue",
    "text": "\"I should like to brush your hair.\"",
@@ -2608,14 +2593,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 349,
+   "n": 347,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "She said it to the wall.",
    "pause_after": 0.25
   },
   {
-   "n": 350,
+   "n": 348,
    "voice": "ISOLDE",
    "role": "dialogue",
    "text": "\"But I don't think that you'd care to be touched. I won't, if you'd rather.\"",
@@ -2623,7 +2608,7 @@
    "pause_after": 0.5
   },
   {
-   "n": 351,
+   "n": 349,
    "voice": "WREN_YOUNG",
    "role": "dialogue",
    "text": "\"I'd...\"",
@@ -2631,14 +2616,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 352,
+   "n": 350,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "My voice wouldn't come.",
    "pause_after": 0.25
   },
   {
-   "n": 353,
+   "n": 351,
    "voice": "WREN_YOUNG",
    "role": "dialogue",
    "text": "\"I'd like it.\"",
@@ -2646,28 +2631,28 @@
    "pause_after": 0.5
   },
   {
-   "n": 354,
+   "n": 352,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "She nodded.",
    "pause_after": 0.5
   },
   {
-   "n": 355,
+   "n": 353,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "She took a step. She put the cloth into my free hand, and then she stood, very upright, in the candle, and looked at the cropped hair under the cap, where there had been a braid, once, that she had done every morning. She raised her hand, and her fingers hovered, and came down, and lay on the top of my head as a woman lays a hand on a child she has been afraid for, lightly, for the length of a breath.",
    "pause_after": 0.5
   },
   {
-   "n": 356,
+   "n": 354,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "Then she took it away. She folded her hands at her waist.",
    "pause_after": 0.5
   },
   {
-   "n": 357,
+   "n": 355,
    "voice": "ISOLDE",
    "role": "dialogue",
    "text": "\"Go up,\"",
@@ -2675,14 +2660,14 @@
    "pause_after": 0.25
   },
   {
-   "n": 358,
+   "n": 356,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "said my mother.",
    "pause_after": 0.25
   },
   {
-   "n": 359,
+   "n": 357,
    "voice": "ISOLDE",
    "role": "dialogue",
    "text": "\"It is late.\"",
@@ -2690,21 +2675,21 @@
    "pause_after": 0.5
   },
   {
-   "n": 360,
+   "n": 358,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I went up.",
    "pause_after": 0.5
   },
   {
-   "n": 361,
+   "n": 359,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I lay on the old nursery bed in my clothes with my boots on, as I had lain a hundred nights, and the other bed empty across the room, and the crack in the sill. There was broth on the washstand that I didn't touch. The house made its small night noises, the beam and the stair, and the lime tree scratching at the glass. Below me, a long way down, I knew there was a lamp still lit in the library and a man at a table, with a pen, not writing.",
    "pause_after": 0.5
   },
   {
-   "n": 362,
+   "n": 360,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "Five days, I thought.",
@@ -2714,7 +2699,7 @@
    "pause_after": 0.5
   },
   {
-   "n": 363,
+   "n": 361,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I thought of a child on a gate-bar with a heron in her lap. I thought of a clean, quiet girl in a grey frock with a number picked out of its hem, saying you came in on the bed. I thought of a thin plump pink man with a hollow silver quill in his thigh, and a long clever face looking at a ceiling.",
@@ -2724,14 +2709,14 @@
    "pause_after": 0.5
   },
   {
-   "n": 364,
+   "n": 362,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "The thing at the bottom of me was quite still. It lay, in the dark, with its head on its paws.",
    "pause_after": 0.5
   },
   {
-   "n": 365,
+   "n": 363,
    "voice": "WREN_NARRATOR",
    "role": "narration",
    "text": "I didn't sleep.",

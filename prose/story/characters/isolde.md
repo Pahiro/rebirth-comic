@@ -184,4 +184,8 @@ looks once at the second beam; "It is not the same as being afraid for you." Tie
 **Holding to:** "She learned it from me." (ch-40.md:69).
 **The ribbon (Bennet, 2026-11-25):** Wren's christening ribbon, black because the priest said the baby was not meant to stay (ch-03.md:63-66); kept in a drawer; brought out at ch-14.md:165 and ch-40.md:45; tied on the sword in ch 43. Arc 10 tells it.
 
+**The laid place (decided 2026-12-20, offstage).** From the supper after ch 41, she has Wren's place laid, every night.
+Silenced in public, she answers in form, the only weapon she has. Edric sits to it without a word. Never mentioned to Wren
+(nor by Maribel); paid in ch 133, when Wren sees it and Isolde pulls out the chair.
+
 **Ch 41.** "Edric... please" (ch-41.md:117-123); told "I will ask you not to speak" (ch-41.md:125); folds the napkin flat against her breast (ch-41.md:257); the curtain lifted at the window (ch-41.md:351).
